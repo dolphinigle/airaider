@@ -587,7 +587,7 @@ Artists make games, rugs, pottery, paintings, figurines and jewelry. Its gold le
 
 ### Mess Hall / Dining Hall
 
-Mercs eat here, served by a Server. Its gold level: Bigger Portions.
+Mercs eat here, fulfilling their Food need. Its gold level: Bigger Portions.
 
 1. **Mess Hall.**
    - **Upper floors.** A plain plank room with three round tables, each one slice of a giant tree trunk, and log stools under open shutters. *Space:* a plain room, three round tables sawn from giant tree trunks under open shutters. *Mood:* hungry and happy. *Some of its things:* a soup pot, a fruit basket, wooden plates, a bread board.
@@ -615,7 +615,7 @@ Mercs eat here, served by a Server. Its gold level: Bigger Portions.
 
 ### Taproom / Tavern
 
-Mercs drink here, served by a Barkeep. Its gold level: Bigger Kegs.
+Mercs drink here, fulfilling their Drink need. Its gold level: Bigger Kegs.
 
 1. **Taproom.**
    - **Upper floors.** A rough log taproom with a bar made of planks on barrels, and one long table cut from a single tree trunk. *Space:* a rough low taproom, one long table under its shuttered windows. *Mood:* homely and merry. *Some of its things:* milk jugs, clay cups, firewood, hanging onions.
@@ -643,7 +643,7 @@ Mercs drink here, served by a Barkeep. Its gold level: Bigger Kegs.
 
 ### Wash House / Bathhouse
 
-Mercs wash here, helped by an Attendant. Its gold level: Hotter Water.
+Mercs wash here, fulfilling their Hygiene need. Its gold level: Hotter Water.
 
 1. **Wash House.**
    - **Upper floors.** A steamy plank washroom with big wooden tubs around a log-fired stove, and buckets hanging on every post. *Space:* a steamy washroom, big wooden tubs standing around a log-fired stove. *Mood:* simple and refreshing. *Some of its things:* a bench, salt scrub in a bowl, rough towels, long-handled brushes.
@@ -671,7 +671,7 @@ Mercs wash here, helped by an Attendant. Its gold level: Hotter Water.
 
 ### Laundry / Wardrobe
 
-What mercs wear: a Launderer washes it, mends it and hands it out. Its gold level: Stronger Lye.
+Mercs get clean and mended clothes here, fulfilling their Clothing need. Its gold level: Stronger Lye.
 
 1. **Laundry.**
    - **Upper floors.** An airy plank room with linen on lines strung across it to a wide open hatch, and washtubs on the floor. *Space:* an airy plank room, washing lines strung across it to a wide open hatch. *Mood:* cheerful and homely. *Some of its things:* baskets of hats, a scrubbing board, soap, a kettle.
@@ -699,7 +699,7 @@ What mercs wear: a Launderer washes it, mends it and hands it out. Its gold leve
 
 ### Infirmary / Hospital
 
-Wounds are treated here by a Doctor. Its gold level: Cleaner Linens.
+Mercs are treated here, fulfilling their Medicine need. Injuries are healed here too. Its gold level: Cleaner Linens.
 
 1. **Infirmary.**
    - **Upper floors.** A small plank ward with three straw beds under clean blankets, their heads to a row of open windows. *Space:* a small ward, straw beds with their heads to a row of open windows. *Mood:* caring and simple. *Some of its things:* drying herbs, a wash basin, rolls of bandages, a carved crutch.
@@ -728,7 +728,7 @@ Wounds are treated here by a Doctor. Its gold level: Cleaner Linens.
 
 ### Common Room / Lounge
 
-Mercs play, smoke and listen to music after work. Its gold level: Livelier Nights.
+Mercs play, smoke and listen to music here, fulfilling their Entertainment need. Its gold level: Livelier Nights.
 
 1. **Common Room.**
    - **Upper floors.** A plank room with a round clay fireplace in the middle, a ring of log seats about it, and a window bench. *Space:* a plank room with a round clay fireplace, a ring of log seats about it. *Mood:* easygoing and friendly. *Some of its things:* dice on a barrel top, a jar of smokeleaf, a tin whistle, a bearskin.
@@ -756,7 +756,7 @@ Mercs play, smoke and listen to music after work. Its gold level: Livelier Night
 
 ### Dormitory / Quarters
 
-Mercs sleep and rest here. A Maid keeps it tidy. Its gold level: Softer Beds.
+Mercs sleep here, fulfilling their Quarters need. Its gold level: Softer Beds.
 
 1. **Dormitory.**
    - **Upper floors.** A plank room with two rough double bunks, one at each side, and animal hides on the floor between them. *Space:* a plank room with a double bunk at each side and an open floor between them. *Mood:* simple and friendly. *Some of its things:* patched blankets, muddy boots, coats on pegs, a lantern on a barrel.
@@ -871,7 +871,7 @@ Overseers with bows keep watch over the thralls. Its gold level: Sharper Eyes.
 
 ### Thrall Mess / Thrall Dining Hall
 
-Thralls eat here. Its gold level: Fuller Bowls.
+Thralls eat here, fulfilling their Food need. Its gold level: Fuller Bowls.
 
 1. **Thrall Mess.**
    - **Upper floors.** A bare plank room with straw on the floor, one long log trough of vegetables and small barred windows. *Space:* a bare room, one long food trough on its straw floor. *Mood:* poor and hungry. *Some of its things:* a water barrel, rough bowls, a sack of turnips, a wooden ladle.
@@ -902,7 +902,7 @@ Thralls eat here. Its gold level: Fuller Bowls.
 
 ### Discipline Yard / Punishment Grounds
 
-Hard labor and punishment for thralls. Its gold level: Harsher Punishments.
+Thralls do hard labor and are punished here, fulfilling their Discipline need. Its gold level: Harsher Punishments.
 
 1. **Discipline Yard.**
    - **Upper floors.** A bare plank balcony with a huge wooden water butt at each end, one full and one empty, open past a log rail. *Space:* a bare plank balcony, a huge water butt standing at each end. *Mood:* tiring and pointless. *Some of its things:* a flax beater, a big pulley, buckets with yokes, a pile of stones.
@@ -933,7 +933,7 @@ Hard labor and punishment for thralls. Its gold level: Harsher Punishments.
 
 ### Captive Yard / Captive Grounds
 
-Rest and care for thralls: herbs, cots, rugs, salve. Its gold level: Kinder Guards.
+Thralls rest and are cared for here, fulfilling their Wellbeing need. Its gold level: Kinder Guards.
 
 1. **Captive Yard.**
    - **Upper floors.** A wide balcony of logs and planks, open at the back past a log rail, with a lean-to for shade and rough benches. *Space:* a plain, wide balcony. *Mood:* plain and peaceful. *Some of its things:* a pot of herb tea, a water barrel, firewood, clean rags.

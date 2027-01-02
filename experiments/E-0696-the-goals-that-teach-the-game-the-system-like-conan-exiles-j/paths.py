@@ -51,7 +51,8 @@ PATHS=[
 ('w3', 'Gold levels', 'w2', 1, 0, [('Buy a gold level for any building', ''), ('Reach +250% efficiency in any building', '')]),
 ('n1', 'Introduction to Morale', 'b1', 0, 0, [('Serve any need of your mercs', 'Build the Mess Hall, Taproom or Wash House.'), ('Serve three needs of your mercs', ''), ('Get a merc to level 4', '')]),
 ('n2', 'The first winter', 'n1', 0, 1, [('Store enough food before winter', ''), ('Get through winter with nobody hungry', '')]),
-('n3', 'A better life', 'n1 b2', 0, 0, [('Assign a worker to a Morale building', ''), ('Unlock a new good that serves a need', ''), ('Stop serving one good to your mercs', ''), ('Get a merc to level 7', '')]),
+('n3', 'A better life', 'n1 b2', 0, 0, [('Unlock a new good that serves a need', ''), ('Stop serving one good to your mercs', ''), ('Get a merc to level 7', '')]),
+('n5', 'Morale workers', '', 0, 1, [('Buy a worker slot in a Morale building', 'Raise a Morale building to tier II, then buy its worker upgrade, such as “One more: Server”.'), ('Assign a worker to a Morale building', '')]),
 ('n4', 'Rising higher', 'n3', 1, 1, [('Get a merc to level 10', ''), ('Get a merc to level 15', ''), ('Get a merc to level 20', '')]),
 ('e1', 'The first recruit', '', 0, 1, [('Reveal a recruit in Fortune', ''), ('Take a recruit into your company', '')]),
 ('e7', 'More recruits', 'e1', 0, 0, [('Build the Hostel', ''), ('Build another Dormitory', ''), ('Grow your company to 6 manpower', '')]),
@@ -116,6 +117,7 @@ APPEAR={'q6':'The first time somebody is hurt once the Morale buildings are open
 'c1':'When you reach 77 Prestige',
 'f1':'When you reach 102 Prestige',
 'e6':'When you reach 77 Prestige',
+'n5':'When you reach 77 Prestige',
 'q7':'When you first reach Prestige rung 6',
 'q8':'The first time somebody runs away',
 'q1':'When the game starts',
@@ -181,7 +183,8 @@ TOP={'q1':'The big weekly adventure.',
 'w3':'Gold levels increase efficiency at the cost of gold and, later, Prestige.',
 'n1':'Morale is needed to level up. Serving needs increases it.',
 'n2':'Winter comes after autumn and lasts four weeks. The Farm grows no food then, and the Market is closed. Food does not spoil, so fill your stores in autumn.',
-'n3':'Every new good you serve increases Morale. Turn a good off to save it.',
+'n5':'A worker in a Morale building raises the Morale of everybody it serves. Only buildings of tier II and higher have room for one.',
+ 'n3':'Every new good you serve increases Morale. Turn a good off to save it.',
 'n4':'',
 'e1':'Recruits you win wait in Fortune until you open them. Each needs a bed and a weekly wage.',
 'e2':'Find a recruit with the skill you need.',
@@ -218,4 +221,4 @@ TOP={'q1':'The big weekly adventure.',
 'i3':'Workshops turn goods into better ones.'}
 
 # OPENS (D-1103 point 4435): the Prestige at which a goal stands in the menu, where its building opens; with a goal before it, both are needed. Its card comes at its APPEAR, which may be later.
-OPENS={'q1': 0, 'e1': 10, 'b1': 15, 'e7': 22, 'i3': 22, 'm1': 25, 'x1': 28, 'o1': 28, 'r1': 34, 'q7': 38, 'q9': 51, 'c1': 77, 'e6': 77, 's1': 102, 'f1': 102, 'e4': 271, 'p5': 77, 'e5': 143}
+OPENS={'q1': 0, 'e1': 10, 'b1': 15, 'e7': 22, 'i3': 22, 'm1': 25, 'x1': 28, 'o1': 28, 'r1': 34, 'q7': 38, 'q9': 51, 'c1': 77, 'e6': 77, 'n5': 77, 's1': 102, 'f1': 102, 'e4': 271, 'p5': 77, 'e5': 143}

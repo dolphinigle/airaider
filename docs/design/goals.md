@@ -14,7 +14,7 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 - **Unlocked is not appearing** (3017). Unlocked: it stands in the menu. A path is unlocked once its building can be built (`OPENS`, by Prestige) and the path before it is done (4435). Appears: the game opens the card by itself, once, unless the path is completed.
 - **"The first quest" is active when a game starts; up to five goals are active** at the top right with their steps (3014). A card that appears becomes active if there is room; the player can put any goal there or take it away. **A card comes at its moment** (4435, 4437); where two are due at the same moment, the second comes the next week.
 - **Every step counts at any time, also before its path opens, and stays done in every later company** (2987). The deeds are tallied from week 1 and kept outside the saves.
-- **Every path pays the same** (2998): 3 points for making your own character, once. A company starts with 40, so any 20 paths reach the target of 100, and all 65 reach 235.
+- **Every path pays the same** (2998): 3 points for making your own character, once. A company starts with 40, so any 20 paths reach the target of 100, and all 66 reach 238.
 - **Hard** is only a mark. Some paths are done in any order, others in the order written (3001).
 - **The paths never lock the game:** everything can be built and done without them.
 - **A menu of its own, "Goals"** (3077): the open goals as cards, scrolling, and the player's list of up to five at the side; a finished goal is gone from it (3074).
@@ -218,10 +218,14 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 
 **A better life**: after Introduction to Morale and The first upgrades; any order.
 "Every new good you serve increases Morale. Turn a good off to save it."
-- Assign a worker to a Morale building
 - Unlock a new good that serves a need
 - Stop serving one good to your mercs
 - Get a merc to level 7
+
+**Morale workers**: from 77 Prestige; in order. Appears: when you reach 77 Prestige.
+"A worker in a Morale building raises the Morale of everybody it serves. Only buildings of tier II and higher have room for one."
+1. Buy a worker slot in a Morale building. *Raise a Morale building to tier II, then buy its worker upgrade, such as “One more: Server”.*
+1. Assign a worker to a Morale building
 
 **Rising higher** (hard): after A better life; in order.
 1. Get a merc to level 10
