@@ -24,7 +24,7 @@ EVEN={(l,s) for l in('desert','tundra') for s in Y4}   # and these move by Plain
 NEARER={('taiga',s):(530,30) for s in('summer','autumn','winter','spring')}   # the loose trees before this row stand so many rows nearer, so lower (the designer: "a bit lowered on second layer")
 BIG={('mountains',s,n):v for s in Y4 for n,v in(('far',(2.17,836,0)),('middle',(1.557,836,0)))}   # so many times larger about this point, then lie(). The Mountains: the Gate shows huge peaks over the valley, and a low share keeps more of the valley in view the higher one goes (the designer: "if you go up it should show more of the second layer")
 DROP={('savanna',s):lambda p:p['row']<376 and abs(p['at'][0]-737)<4 for s in Y4}   # one little bush that stood behind the farthest rocks and looked out over them (the designer); the cliffs stay
-OWN={('marsh','spring'),('marsh','autumn')}   # their standing things are the summer's sheets painted again in the season (reseason.py): they keep the colours they were given
+OWN={('marsh','spring'):'w',('marsh','autumn'):'w',**{('waterside',q):'wb' for q in('autumn','winter','spring')}}   # their standing things (kinds w, b) are the summer's sheets painted again in the season (reseason.py): they keep the colours they were given
 class Job:
     def __init__(s,l,season):
         s.l,s.s=l,season; s.D=f'{DATA}{l}-{season}/'; s.v=C.table()['lands'][l]; s.F=s.v['seasons'][season]; s.J=json.load(open(s.D+'pieces.json')); s.notes=[]; s.glow=l=='volcanic'; os.makedirs(s.D+'out',exist_ok=True); [os.remove(f) for f in glob.glob(s.D+'out/*')]
@@ -36,7 +36,9 @@ class Job:
         c,al=split(pic(f'{s.D}raw/pics/{n}'))
         if (getattr(s,'l',''),n[0]) in(('riverlands','f'),('riverlands','m'),('jungle','f'),('jungle','m')): import bowl; c=bowl.unpink(c,al,90 if s.l=='jungle' else 16)   # the background's pink that hung in the leaves
         d=.12
-        if n[0]=='w' and (s.l,s.s) in OWN: return c,al
+        if n[0] in OWN.get((s.l,s.s),''): return c,al
+        if n[0] in 'mf' and s.s!='summer' and s.l in('savanna','waterside'):   # the background's purple in the thin grass along the edge: no purple there (the designer on the Savanna)
+            m=np.clip((c[...,2]-c[...,1]*1.02)/.08,0,1)*np.clip((c[...,0]-c[...,1]*.98)/.06,0,1)*(maximum_filter1d(maximum_filter1d((al<.5).astype('uint8'),91,0),91,1)>0); l_=c@np.array([.3,.59,.11],np.float32); w_=np.array([1.06,1.,.9],np.float32) if s.s!='winter' else np.array([1.0,1.,1.02],np.float32); c=c*(1-m[...,None])+(l_[...,None]*w_).clip(0,1)*m[...,None]
         if n[0]=='f' and s.s=='winter':   # bare trees: no loose flakes in the air, and no darker than they were drawn (the old ones were black)
             R,k=label(al>.25); z=np.bincount(R.ravel()); edge=set(np.concatenate([R[0],R[-1],R[:,0],R[:,-1]])); al=al*~np.isin(R,[g for g in range(1,k+1) if z[g]<2500 and g not in edge]); al=np.where((al<=.25)&(G((R>0).astype(np.float32),2)<.05),0,al).astype(np.float32); d=.03 if s.l=='marsh' else d
         return np.clip(c+np.clip(low(q,qa)-low(c,al),-d,.12),0,1),al
@@ -92,7 +94,7 @@ class Job:
             for b,m in enumerate(ms):
                 if b not in own: s.notes.append(f'empty: cut-out {m["cut"]} on w-{n}'); continue
                 z=np.isin(R,own[b]); z=G(z.astype(np.float32),1)>.05; ys,xs=np.where(z); y0,y1,x0,x1=int(ys.min()),int(ys.max())+1,int(xs.min()),int(xs.max())+1; t=a[y0:y1,x0:x1].copy(); t[...,3]*=z[y0:y1,x0:x1]; T.append((m,x0,y0,t))
-            if s.l=='waterside' and s.s!='winter':   # one palm is painted turquoise (in winter all are good, only bluer): a mirrored one of its neighbours stands there
+            if s.l=='waterside':   # one palm is painted turquoise: a mirrored one of its neighbours stands there
                 P_=[(b,np.median(t[3][t[3][...,3]>.8][:,:3],0)) for b,t in enumerate(T) if t[3].shape[0]>1.1*t[3].shape[1] and t[3].shape[0]*u>50]; P_=[(b,m[2]/m[1]) for b,m in P_ if m[1]>m[2]]; good=[b for b,r in P_ if r<.65]
                 for b,r in P_:
                     if r<.65 or not good: continue

@@ -25,6 +25,9 @@ internal sealed class WeekPlayback(KitTools kit, OpenThings open, PeopleWords pe
     /// <summary>What was heard as the squad was sent: neither it nor whoever shouted it opens the quest.</summary>
     public Shout? Shouted { private get; set; }
 
+    /// <summary>What whoever asks for this quest has written on its notice.</summary>
+    public Task<string?> AskedFor(Quest quest) => Task.Run(() => _quests.NoticeOf(quest));
+
     /// <summary>It covers the whole page.</summary>
     public bool IsOpen { get; private set; }
 

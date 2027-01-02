@@ -31,6 +31,9 @@ public sealed class QuestWords(string contentFolder, string language)
     /// <param name="from">The faction's country. None: ordinary people ask.</param>
     public Seq<string> NoticesOf(Key<Place> place, Key<Country>? from) => (_words.Find<string[]>($"{Notices}/{place}", NameOf(from)) ?? []).ToSeq();
 
+    /// <summary>What hangs on the board for this quest. None: nobody has written one.</summary>
+    public string? NoticeOf(Quest quest) => NoticesOf(quest.Place, quest.Client) is { Count: > 0 } notices ? notices[quest.Telling % notices.Count] : null;
+
     /// <summary>What the envoy says as we set out: one for each notice of the faction, in the same order.</summary>
     public Seq<SpokenLine> OpeningsOf(Key<Place> place, Key<Country> from) =>
         (_words.Find<string[][]>($"{Openings}/{place}", from.Name) ?? []).Select(line => new SpokenLine(line[0], new(line[1]))).ToSeq();

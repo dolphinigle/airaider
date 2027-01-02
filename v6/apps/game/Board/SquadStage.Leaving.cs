@@ -24,7 +24,7 @@ internal sealed partial class SquadStage
         foreach (Actor one in squad) one.Take("celebrate");
         double goes = CheersAlone;
         if (shout is not null && _stand.TryGetValue(shout.By, out Actor? by)) goes = Says(time, by, shout, hears);
-        time.Over(goes, RingsFade, share => _rings.Modulate = new(1, 1, 1, 1 - share));
+        time.Over(goes, RingsFade, share => _rings.Modulate = _numbers.Modulate = new(1, 1, 1, 1 - share));
         time.At(goes, () => _kit.Sound("send-off"));
         double last = goes;
         foreach ((int number, Actor one) in squad.Index())

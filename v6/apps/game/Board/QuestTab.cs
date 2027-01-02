@@ -6,33 +6,33 @@ using Misfits.Views;
 
 namespace Misfits.Game.Board;
 
-/// <summary>One of the week's quests over the squad's page, on its giver's paper: its name, how hard it is, its chance.</summary>
+/// <summary>One of the week's quests over the squad's page, on its giver's paper (picture quest-2-assignment): how hard it is above, its name, its chance on the seal at the foot.</summary>
 internal sealed partial class QuestTab : Pressable
 {
-    public const float High = 88;
-    private const float Widest = 252, Skull = 20, Seal = 50, Head = 8;
+    public const float High = 106, Wide = 244;
+    private const float Skull = 20, Strip = 26, Seal = 54, Head = 8, Edge = 12;
     private readonly bool _isOpen;
 
-    /// <summary>How wide each of so many is, that none is cut off.</summary>
-    public static float WideOf(int count, float room, float gap) => Math.Min(Widest, MathF.Floor((room - (count - 1) * gap) / Math.Max(1, count)));
-
-    public QuestTab(KitTools kit, QuestNotice notice, QuestChance? chance, bool isOpen, float wide, Action opens) : base(kit, opens)
+    public QuestTab(KitTools kit, QuestNotice notice, QuestChance? chance, bool isOpen, Action opens) : base(kit, opens)
     {
         // A notice's paper, as wide as the tab: it is so high.
-        float paper = wide * 1140 / 872;
-        (_isOpen, CustomMinimumSize) = (isOpen, new(wide, High));
+        const float Paper = Wide * 1140 / 872;
+        (_isOpen, Size, CustomMinimumSize) = (isOpen, new(Wide, High), new(Wide, High));
         // The paper's upper edge, and close under it its foot: the strip for the giver's name is too small here.
         Cut(0, Head, 0);
-        Cut(Head, High - Head, paper - High + Head);
-        AddChild(new Words(kit, notice.Called, TextSize.Small, Weight.Heavy) { Align = HorizontalAlignment.Center, GivesWay = true, Position = new(18, 8), Size = new(wide - 36, 28) });
-        for (int skull = 0; skull < notice.Skulls; skull++) AddChild(new Icon(kit, "quest-and-route/difficulty", null) { CustomMinimumSize = Vector2.Zero, Position = new(22 + skull * (Skull + 3), 49), Size = new(Skull, Skull) });
-        AddChild(new Ornament(kit, "win-seal") { Position = new(wide - Seal - 16, 33), Size = new(Seal, Seal) });
-        AddChild(new Words(chance is null ? "…" : NoticeCard.Percent(chance.Won), TextSize.Small, Weight.Heavy) { Ink = Colours.Card, Align = HorizontalAlignment.Center, GivesWay = true, Position = new(wide - Seal - 15, 42), Size = new(Seal - 2, 30) });
+        Cut(Head, High - Head, Paper - High + Head);
+        Plate strip = new(Colours.Rarity(Math.Min(5, notice.Skulls + 1)).Darkened(.15f)) { Position = new(Edge, 6), Size = new(Wide - 2 * Edge, Strip) };
+        float from = (strip.Size.X - notice.Skulls * (Skull + 4) + 4) / 2;
+        for (int skull = 0; skull < notice.Skulls; skull++) strip.AddChild(new Icon(kit, "quest-and-route/difficulty", null) { CustomMinimumSize = Vector2.Zero, Position = new(from + skull * (Skull + 4), 3), Size = new(Skull, Skull) });
+        AddChild(strip);
+        AddChild(new Words(kit, notice.Called, TextSize.Plain, Weight.Heavy) { Align = HorizontalAlignment.Center, GivesWay = true, Least = (int)TextSize.Small - 3, Position = new(Edge + 2, 31), Size = new(Wide - 2 * Edge - 4, 32) });
+        AddChild(new Ornament(kit, "win-seal") { Position = new((Wide - Seal) / 2, High - Seal + 5), Size = new(Seal, Seal) });
+        AddChild(new Words(chance is null ? "…" : NoticeCard.Percent(chance.Won), TextSize.Small, Weight.Heavy) { Ink = Colours.Card, Align = HorizontalAlignment.Center, GivesWay = true, Position = new((Wide - Seal) / 2 + 3, High - Seal + 18), Size = new(Seal - 6, 28) });
 
-        void Cut(float top, float high, float from)
+        void Cut(float top, float high, float at)
         {
-            Control part = new() { ClipContents = true, MouseFilter = MouseFilterEnum.Ignore, Position = new(0, top), Size = new(wide, high) };
-            part.AddChild(new Ornament(kit, GiverPaper.Of(notice).Piece) { Position = new(0, -from), Size = new(wide, paper) });
+            Control part = new() { ClipContents = true, MouseFilter = MouseFilterEnum.Ignore, Position = new(0, top), Size = new(Wide, high) };
+            part.AddChild(new Ornament(kit, GiverPaper.Of(notice).Piece) { Position = new(0, -at), Size = new(Wide, Paper) });
             AddChild(part);
         }
     }
@@ -41,7 +41,7 @@ internal sealed partial class QuestTab : Pressable
     {
         if (_isOpen)
         {
-            StyleBoxFlat glow = new() { BgColor = Colors.Transparent, ShadowColor = Colours.Picked, ShadowSize = 9 };
+            StyleBoxFlat glow = new() { BgColor = Colors.Transparent, ShadowColor = Colours.Picked, ShadowSize = 12 };
             DrawStyleBox(glow, new Rect2(Vector2.Zero, Size).Grow(-4));
         }
         DrawFocus(new(Vector2.Zero, Size));
