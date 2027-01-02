@@ -1,4 +1,4 @@
-"""python3 bowl.py LAND [cut]: the Forest and the Jungle in summer. The Forest is a hilltop over one broad wooded bowl (the designer, 2 January 2027). Few layers, each painted as one picture from the chosen concept (panorama-all/forest-bowl): back (mountains), bowl (the valley), woods (the near belt), front (the fort's ground with small woods at both sides). The mist between them is the game's, not painted.
+"""python3 bowl.py LAND [SEASON] [cut]: the Forest and the Jungle in summer. The Forest is a hilltop over one broad wooded bowl (the designer, 2 January 2027). Few layers, each painted as one picture from the chosen concept (panorama-all/forest-bowl): back (mountains), bowl (the valley), woods (the near belt), front (the fort's ground with small woods at both sides). The mist between them is the game's, not painted.
 Each far layer: which of its rows lies at which height of the screen in the Gate view, its size and its factor; its place follows from the one formula."""
 import json,sys,os,numpy as np; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); import see,join,cut as C; from PIL import Image
 G=(4000,-392,1.2); P,sc=see.place(*G)[:2]
@@ -13,8 +13,8 @@ LANDS={'forest':{'SET':{'back':(150,145,1.45,.04,0),'bowl':(0,262,1.5,.09,0),'r3
 'COUNTRY':('ground',377,1.45,1.0,.016,((690,.5),(777,.6))),   # its layer, the horizon's height on the screen at the Gate, its size across and down (a plain may lie flatter than painted; what stands on it keeps its shape), the horizon's factor, page rows and their factors
 'SMALL':.45}}
 AIR=[[0,.26],[.04,.20],[.09,.13],[.16,.10],[.25,.07],[.36,.05],[.5,.03],[.62,.02]]   # lighter than elsewhere: the far forest must not go faint (the designer)
-def use(l):
-    global LAND,B,O,HD,SET,MIST,SMALL,HI; LAND=l; HI=HIS.get(l,{}); B=C.DATA+l+'-bowl/raw/pics/'; O=C.DATA+l+'-summer/out/'; HD=C.DATA+l+'-hi/'; SET,MIST,SMALL=(LANDS[l][k] for k in('SET','MIST','SMALL'))
+def use(l,s='summer'):   # the other seasons: the summer's layers painted again in that season, panorama-all/<land>-bowl-<season>, -hi-<season>
+    global LAND,SEASON,B,O,HD,SET,MIST,SMALL,HI; LAND=l; SEASON=s; e='' if s=='summer' else '-'+s; HI=HIS.get(l,{}); B=C.DATA+l+'-bowl'+e+'/raw/pics/'; O=C.DATA+l+'-'+s+'/out/'; HD=C.DATA+l+'-hi'+e+'/'; SET,MIST,SMALL=(LANDS[l][k] for k in('SET','MIST','SMALL'))
 def rim(c,a,z=1.):   # the painter's light edge goes. Two points off, then every ring of the next twelve gets the colour balance of the leaves farther in; z: so many times larger than the concept
     from scipy import ndimage as N
     a=N.gaussian_filter(N.grey_erosion(a,size=(round(4*z)|1,)*2),.7); d=N.distance_transform_edt(a>.5); m=(d>12*z)&(d<=22*z)
@@ -23,6 +23,10 @@ def rim(c,a,z=1.):   # the painter's light edge goes. Two points off, then every
     for i in range(3): v=np.bincount(q.ravel(),c[...,i].ravel(),minlength=14)/np.maximum(n,1); g[:13,i]=np.minimum(1,t[i]/np.maximum(v[:13],.01))
     g[0]=g[1]; return c*g[q],a
 RAW=False
+NOW={'summer':'in summer','autumn':'in late autumn','winter':'in winter','spring':'in early spring'}
+SEEN={'forest':{'autumn':' It is late autumn: gold, amber, orange and russet crowns, some bare ones of fine twigs.','winter':' It is winter: bare crowns, each a soft round tuft of fine grey-brown twigs with snow on it, snow between them.','spring':' It is early spring: airy crowns of small fresh leaves, some still bare, a few in white blossom.'},
+'jungle':{'autumn':' It is the late rainy season: green, with some thin, yellowed or rusty crowns.','winter':' It is a short cold winter: green, with a thin dusting of snow on the tops, and some bare grey-brown crowns.','spring':' It is spring: bright light green new leaves between the old dark ones, a few crowns with small white blossom.'},
+'riverlands':{'autumn':' It is late autumn: golden and russet crowns, dull olive grass.','winter':' It is a cold winter without snow: bare crowns of fine grey-brown twigs, withered straw-brown grass, a little white frost on the tips, no snow.','spring':' It is early spring: fresh light green, with white and pale pink blossom.'}}
 TONE={}   # red, green, blue of the leaves, contrast, light: every layer richer than the one behind it (the designer: the layer before the mountains was "more subdued than the hills itself")
 GREEN={'bowl':np.array([1.3,1,.74],np.float32)}   # it was painted too blue; the air is the game's
 def tone(c,a,t):
@@ -34,7 +38,7 @@ def load(k):
     c,a=join.split(B+k+'.png',*Image.open(B+k+'.png').size); c,a=rim(c,a)
     if (LAND,k) in TONE: c=tone(c,a,TONE[LAND,k])
     if (LAND,k)==('riverlands','back') and not RAW: c=deep(c,np.arange(len(c)))
-    return (np.dstack([c*(GREEN.get(k,1) if LAND=='forest' else 1),a]).clip(0,1)*255).round().astype('uint8')
+    return (np.dstack([c*(GREEN.get(k,1) if LAND=='forest' and SEASON in('summer','spring') else 1),a]).clip(0,1)*255).round().astype('uint8')
 # ---- full size: each layer's part that can ever be seen (measured over all places of the camera) painted again in pieces, panorama-all/forest-hi
 #         rows of the picture, width of a piece, columns, rows of pieces, the size of things
 HIS={}; HIS['forest']={'back':(40,443,806,3,1,"The mountains are many kilometres away, and the woods at their feet are a soft fleece of tiny crowns."),
@@ -100,11 +104,14 @@ def cut():
             c=im.crop((x,y,x+cw,y+cw//2)); 
             if (np.asarray(c)[...,3]>60).mean()<.02: continue
             q=Image.new('RGBA',c.size,(255,0,255,255)); q.alpha_composite(c); q.convert('RGB').resize((1774,887),Image.BICUBIC).save(HD+f'ask/{n}.png'); todo.append(n)
-            open(HD+f'prompts/{n}.txt','w').write(f"""The attached picture is a piece of our own painting, one layer of {WORD[LAND]} of our own side-on fantasy game, in summer, enlarged so much that it is blurred.
+            open(HD+f'prompts/{n}.txt','w').write(f"""The attached picture is a piece of our own painting, one layer of {WORD[LAND]} of our own side-on fantasy game, {NOW[SEASON]}, enlarged so much that it is blurred.
 
 Paint the same piece again as a sharp full-size final. Keep the layout exactly: every crown, trunk, stone, river, fold, slope and peak in the same place, at the same size, in the same colours, in the same even daylight. What is cut off by the picture's edge stays cut off there. The flat magenta, where there is some, stays flat magenta.
 
-It lies behind brightly painted rooms, so it must be calm: clear simple shapes, soft contrast, clear air. {HI[k][5]} The crowns along the upper line are as deep and green as those below them, with natural leafy edges against the magenta: no light rim, no white edge, no outline, no fringe of another colour. No mist, no path, no clearing. Add nothing else.""")
+It lies behind brightly painted rooms, so it must be calm: clear simple shapes, soft contrast, clear air. {HI[k][5] if SEASON=='summer' else HI[k][5].replace('Mild summer country: ','')+SEEN[LAND][SEASON]} {'The crowns along the upper line are as deep and green as those below them,' if SEASON=='summer' else 'The crowns along the upper line have the same colours as those below them,'} with natural leafy edges against the magenta: no light rim, no white edge, no outline, no fringe of another colour. No mist, no path, no clearing. Add nothing else.""")
+    if LAND=='riverlands' and SEASON!='summer':   # the river and the blue hills far away are the same all year
+        for n in[n for n in todo if n.startswith(('shoal-','back-'))]:
+            t=HD+f'raw/pics/{n}.png'; os.path.exists(t) or os.link(C.DATA+f'riverlands-hi/raw/pics/{n}.png',t)
     open(HD+'todo.txt','w').write('\n'.join(todo)+'\n'); print(len(todo),'pictures')
 def whole(path,c,al):   # what was cut out INSIDE the land (purple lupins read as background) comes back as it was painted: background is only what hangs together with the picture's upper edge or is pure magenta
     from scipy import ndimage as N
@@ -139,7 +146,7 @@ def go(keep=False):   # keep: the near ground as join.py has just joined it from
         n,e,o=MIST[k]; L+=[{'name':'close' if k in('woods','bank','near','slope') else 'far' if k=='back' else 'middle','share':f,'under':None,'whole':whole,'pieces':W},{'name':'mist','share':f,'foot':round(y+n*j),'high':e,'thick':o}]
     if LANDS[LAND].get('COUNTRY'): L=country(L)
     if keep: L.append(next(l for l in R['layers'] if l['name']=='front'))
-    else: f=C.front(LAND,'summer',C.table()['lands'][LAND]); q=1440; f.crop((0,0,3840,q)).save(O+'front-bowl.webp',quality=92,method=4); L.append({'name':'front','share':1,'pieces':[{'f':'front-bowl.webp','at':[-325,-47],'size':[2332,round(q/C.K,3)],'share':1}]})
+    else: f=C.front(LAND,SEASON,C.table()['lands'][LAND]); q=1440; f.crop((0,0,3840,q)).save(O+'front-bowl.webp',quality=92,method=4); L.append({'name':'front','share':1,'pieces':[{'f':'front-bowl.webp','at':[-325,-47],'size':[2332,round(q/C.K,3)],'share':1}]})
     L.append(next(l for l in R['layers'] if l['name']=='deep')); R['layers']=L
     R['look']['air']=AIR; json.dump(R,open(O+'near.json','w')); return 'the bowl: '+', '.join(k for k in SET if not os.path.exists(O+f'n-{k}-0.webp'))+' still small'
 def country(L):   # a layer that has no end, the Plains way (the designer: "the 2nd last should be an infinite with stand ins like in plains"): its bare country is a ground whose rows move from the horizon's factor to the front's, and what stands on it are pictures of their own, each at its foot's row
@@ -212,8 +219,8 @@ def wood(f):   # the two side pictures in place of the old tall trees, on the sa
         for x in range(1196,w-1196): n_=int((o[1236::-1,x,3]<110).argmax()); o[:max(0,1236-n_-3),x]=0
     o[...,:3]/=np.maximum(o[...,3:]/255,1/255); return Image.fromarray(o.clip(0,255).round().astype('uint8'),'RGBA')
 if __name__=='__main__':
-    use(sys.argv[1])
-    if sys.argv[2:]==['cut']: cut()
+    SE=next((a for a in sys.argv[2:] if a in NOW),'summer'); use(sys.argv[1],SE)
+    if 'cut' in sys.argv[2:]: cut()
     else:
         import moves; print(go(any(p['f']=='front-rest.webp' for l in json.load(open(O+'near.json'))['layers'] if l['name']=='front' for p in l['pieces'])))   # a front that join.py has made sharp stays
-        print(moves.go(sys.argv[1]+'-summer'))
+        print(moves.go(sys.argv[1]+'-'+SE))

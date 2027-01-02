@@ -76,9 +76,16 @@ About 800 pictures a season, 3,200 in all, a minute each. Old faults mended on t
 
 ## Mended land by land after the designer's look (2 January 2027; point 4457): summer first
 
-**State (2 January, 18:30): all 14 summers are accepted, Riverlands last ("good now, finally").** All are in full detail and joined. Waterside's island is accepted, the Desert has no road. Jungle's nearest leaves were cleaned of the key's pink afterwards (`unpink()`, reach 90).
+**State (2 January, 19:40): all 14 summers are accepted, Riverlands ("yes rivelrands good. jungle is fine") the last. The other three seasons of 13 lands are being made, by the session alone ("ok for the rest just do yourslef, generate theri 4 seasons things").**
 
-**Next:** (1) `moves.py` for the other lands: their old marks in assets `v6/land/effects.json` belong to the old pictures; a layer whose painting stayed keeps its marks, turned into page units; a new one (Jungle, Forest, Mountains, Hills, Savanna and others) gets its own. (2) The other three seasons of 13 lands (Taiga has all four), from the accepted summer. (3) `export.py`, all 56 in Chrome again, then tell folder 1.
+**How the seasons are made.** What was set for a summer (how low a layer lies, the horizon, the curve, what is dropped) now holds for all four (`each`, `Y4` in `join.py`, `layer.py`, `rim.py`). The plants change, never light, rock or water (point 3480); no snow in Desert, Riverlands, Marsh, Waterside, Savanna, Wasteland.
+1. `season.py` has every new summer picture painted again in the three seasons (75: the layers of Forest, Jungle, Riverlands; Hills' sides, the Mountains' far range, Waterside's island), `drawlist.sh LIST LANES` draws any list. The shapes hold to the point.
+2. `bowl.py LAND SEASON cut` cuts those layers, drawn in `<land>-hi-<season>`; `recut.py` cuts the lands again whose front or far layer changed; `missing.py LAND-SEASON...` lists what is undrawn.
+3. `fine.py cut|put`: the near ground without leaves as large as a person (Forest, Hills, Volcanic, Marsh, Wasteland, Plains in autumn, Marsh in winter): the blobs are taken out of the guide, the summer piece beside it shows how small things are. Words alone had not helped.
+4. `grove.py`, `dune.py join SEASON`: the Desert; only the oasis' bushes are drawn again. `waterline.py SEASON`: Waterside's island.
+5. `join.py LAND SEASON`, then `moves.py`, then look with your own eyes.
+
+**Next:** (1) join and look at all 39; (2) `moves.py` for the other lands: their old marks in assets `v6/land/effects.json` belong to the old pictures; a layer whose painting stayed keeps its marks, turned into page units; a new one (Jungle, Forest, Mountains, Hills, Savanna and others) gets its own; (3) `export.py`, all 56 in Chrome again, then tell folder 1.
 
 **How Riverlands is made:** `bowl.py riverlands cut`, draw `riverlands-hi`, `join.py riverlands summer` (front and all), `moves.py`. The river (`shoal.png`, painted from the concept t1 as the Gate sees it, `shoal-0` to `-3` in detail) is turned by `river()` into the ground's rows, so every ripple keeps its shape; its far edge fades in over the far shore's own water, so the coast and its mirror are seen. No lilies (the designer). The farthest layer is the concept's soft blue hills (`riverlands-leap` hills.png), never a snowy mountain; `deep()` lays them deeper, because the game's air makes far things paler: painted in the concept's own blue they looked like snow. `ease()` brings the near hill down to the low ground beside it, `whole()` keeps purple flowers that the magenta key took for background, `unpink()` takes the key's pink out of the leaves.
 
