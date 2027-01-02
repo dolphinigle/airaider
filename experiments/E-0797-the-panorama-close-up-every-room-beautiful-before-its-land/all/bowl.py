@@ -7,8 +7,8 @@ LANDS={'forest':{'SET':{'back':(150,145,1.45,.04,0),'bowl':(0,262,1.5,.09,0),'r3
 'MIST':{'back':(330,150,.5),'bowl':(420,170,.4),'r3':(480,120,.35),'r2':(560,110,.3),'r1':(640,100,.3),'woods':(760,90,.3)},'SMALL':.58},
 'jungle':{'SET':{'back':(150,120,1.45,.04,0),'bowl':(0,330,1.5,.11,1),'r2':(0,372,1.15,.23,1),'r1':(0,430,1.0,.36,1),'woods':(0,480,.78,.5,1)},
 'MIST':{'back':(420,150,.5),'bowl':(480,150,.4),'r2':(560,110,.35),'r1':(640,100,.3),'woods':(760,90,.3)},'SMALL':.45},
-'riverlands':{'SET':{'back':(0,150,1.5,.04,0),'river':(0,235,1.5,.09,0),'isles':(.62,505,.6,.2,1),'bank':(.65,625,.5,.45,1)},
-'BRIDGE':(.85,1158,255),'COUNTRY':('river',235,1.5,.02,549,.2,690,.5),   # the layer it stands for, the horizon's height on the screen at the Gate, size, the horizon's factor, then page rows and their factors
+'riverlands':{'SET':{'back':(0,150,1.5,.04,0),'river':(0,235,1.5,.09,0),'isles':(.635,505,.6,.2,1),'bank':(.65,625,.5,.45,1)},
+'BRIDGE':(.7,1215,260),'COUNTRY':('river',235,1.5,.02,549,.2,690,.5),   # the layer it stands for, the horizon's height on the screen at the Gate, size, the horizon's factor, then page rows and their factors
 'MIST':{'back':(260,120,.45),'river':(420,130,.3),'isles':(640,90,.3),'bank':(700,70,.25)},'SMALL':.45}}
 AIR=[[0,.26],[.04,.20],[.09,.13],[.16,.10],[.25,.07],[.36,.05],[.5,.03],[.62,.02]]   # lighter than elsewhere: the far forest must not go faint (the designer)
 def use(l):
@@ -86,18 +86,27 @@ def country(L):   # a layer that has no end, the Plains way (the designer: "the 
         if m.sum()<40: continue
         y1=sl[0].start+int(np.where(m.any(1))[0][-1])+1; im=Image.fromarray((q.clip(0,1)*255).round().astype('uint8'),'RGBA'); im=im.resize((im.width*2,im.height*2),Image.LANCZOS); fx=sl[1].start+np.where(m[max(0,len(m)-4):].any(0))[0]; w=wet[min(H-1,y1-1),fx.clip(0,W-1)].mean(); row=max(y1,h0+2)*j+y+47
         im.save(O+f'on-{i}.webp',quality=92,method=4); S.append({'f':f'on-{i}.webp','s':[0,0,im.width,im.height],'at':[round(x+sl[1].start*j,3),round(y+sl[0].start*j,3)],'size':[round(im.width/2*j,3),round(im.height/2*j,3)],'row':round(row,1),'wet':round(float(w),2)})
-    moved=[]   # a ground painted anew has its water elsewhere: what stands in it goes to the nearest dry place, not the bridge (the one that is grey stone)
+    big=''; moved=[]   # a ground painted anew has its water elsewhere: what stands in it goes to the nearest dry place, not the bridge (the one that is grey stone)
     def under_(p,dx=0,dr=0): r=int((p['row']+dr-y-47)/j); q0=(p['at'][0]+dx-x)/j; q1=q0+p['size'][0]/j; d=(q1-q0)*.12; q=wet[max(0,r-4):r+1,int(max(0,q0+d)):int(max(1,min(W,q1-d)))]; return float(q.mean()) if q.size else 1.
     for p in S[:]:
         im=np.asarray(Image.open(O+p['f'])).astype(int); m=im[...,3]>200; c_=im[m][:,:3].mean(0); stone=p['size'][0]>150 and c_.max()-c_.min()<45
         if p['size'][0]/j>500:   # the bridge: where the new ground lets it cross from bank to bank (searched: both ends dry, the middle wet)
-            z,bx,br=LANDS[LAND]['BRIDGE']; w,h=(v*z for v in p['size']); p.update(at=[round(x+bx*j,3),round(y+br*j-h,3)],size=[round(w,3),round(h,3)],row=round(br*j+y+47,1)); print('the bridge',p); continue
+            big=p['f']; z,bx,br=LANDS[LAND]['BRIDGE']; w,h=(v*z for v in p['size']); p.update(at=[round(x+bx*j,3),round(y+br*j-h,3)],size=[round(w,3),round(h,3)],row=round(br*j+y+47,1)); print('the bridge',p); continue
         if stone: continue   # rocks may lie in the water
         if under_(p)<.12: continue
         T=sorted((abs(dx)+5*abs(dr),dx,dr) for dx in range(-260,261,6) for dr in range(-24,25,4)); t=next((t for t in T if p['row']+t[2]>rows['sea'][0]+3 and under_(p,t[1],t[2])<.05),None)
         if not t: S.remove(p); moved.append('gone'); continue
         p['at']=[round(p['at'][0]+t[1],3),round(p['at'][1]+t[2],3)]; p['row']=round(p['row']+t[2],1); moved.append(abs(t[1]))
     print('moved to dry land',moved)
+    N_=[]   # far things are small (the designer: "rmb they are FAR"): none higher on the screen than a third of its foot's way down from the horizon; a wood that shrinks is several small ones over the same stretch
+    for p in S:
+        f=see.share(rows,p['row']); yy=P(0,p['row']-47,f)[1]; z=min(1,(.33*(yy-px)+10)/(p['size'][1]*sc(f)))
+        if p['size'][0]/j>220 and p['f']==big or z>=1: N_.append(p); continue
+        w,h=(v*z for v in p['size']); n=max(1,min(5,round(.8/z))); x0,w0=p['at'][0],p['size'][0]; foot=p['at'][1]+p['size'][1]
+        for i in range(n):
+            dr=((i*7)%5-2)*1.6*j if n>1 else 0; c={**p,'at':[round(x0+(w0-w)*((i+.5)/n if n>1 else .5)+((i*5)%3-1)*w*.15,3),round(foot+dr-h,3)],'size':[round(w,3),round(h,3)],'row':round(p['row']+dr,1)}
+            if c['row']>rows['sea'][0]+2 and (n==1 or under_(c)<.2): N_.append(c)
+    print(len(S),'things are now',len(N_)); S=N_
     S.sort(key=lambda p:p['row']); print(len(S),'things stand on it, feet in water:',[(p['f'],round(p['at'][0]),p['row'],p['wet']) for p in S if p['wet']>.5]); [p.pop('wet') for p in S]
     i=next(i for i,l in enumerate(L) if l.get('pieces') and l['pieces'][0]['f'].startswith(f'n-{k}')); L[i:i+1]=[{'name':'ground','rows':rows,'pieces':[{'f':'country.webp','at':[round(x,3),round(y,3)],'size':[round(W*j,3),round(H*j,3)]}]},{'name':'standing','pieces':S}]
     for l in L[:i]: l['share']=f0; [p.update(share=f0) for p in l.get('pieces',[])]
