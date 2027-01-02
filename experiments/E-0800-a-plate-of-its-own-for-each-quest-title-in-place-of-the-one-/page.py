@@ -1,27 +1,37 @@
-"""page.py: the nine banners of quest-plates/play.html as one file with its pictures inside, for an artifact: airaider-data/quest-plates/one.html."""
-import re, json, base64, io, os; from PIL import Image
-D = '/mnt/work/airaider/airaider-data/'; Q = D + 'quest-plates/'; t = open(Q + 'play.html').read(); pl = open(Q + 'plates.js').read(); rows = open(D + 'place-banners/rows.js').read()
-KEYS = {'crypt': 'Crypt', 'blood-moon': 'Blood Moon', 'dread-fog': 'Dread Fog', 'place/forest': 'Forest', 'place/ice': 'Ice', 'place/coast': 'Coast', 'place/castle': 'Castle', 'place/otherworld': 'Otherworld', 'bounty-on-an-enemy': 'Bounty'}
-R = json.loads(rows.split('=', 1)[1].rstrip().rstrip(';')); R.update(json.loads(pl[pl.index('{'):pl.index(');\n')])); R = {k: {**R[k], 'sounds': []} for k in KEYS}
-def file(n):
-    if n.startswith('plate-'): return Q + n + '.webp'
-    if re.match(r'(danger|good|rise|bounty|faction|banner|emblem|i)-', n): return D + f'quest-banners-page/five/{n}.webp'
-    return D + ('quest-banners-page/' if re.match(r'(moon|fog)-', n) else 'place-banners/') + n + '.webp'
-names = {'stage-moon', 'w-strip', 'i-foe', 'i-gold'} | {p[k] for r in R.values() for p in r['pieces'] for k in ('picture', 'or') if p.get(k)} | set(re.findall(r'pic:"([^"]+)"', pl)); pics, small = {}, {}
+"""page.py: every title with its own plate on one page (pictures inside), moving by titles.json: quest-plates/one.html. Player: page.js. --bare: pictures by path, for quick stills."""
+import json, base64, io, os, re, sys; from PIL import Image
+here = os.path.dirname(os.path.abspath(__file__)); D = '/mnt/work/airaider/airaider-data/'; Q = D + 'quest-plates/'; T = '/mnt/work/airaider/assets/v6/quest-ui/titles/'
+R = json.load(open(T[:-1] + '.json')); P = json.load(open(Q + 'plates.json')); R['place/crypt'] = json.load(open(Q + 'crypt-row.json')); R.pop('faction-s-region', None)
+say = lambda n, *m: [n, *m]; foe = lambda s: ['i-foe', s]; gold = lambda s: ['i-gold', s]; em = lambda k: [f'emblem-{k}', 'Extra favour']
+SAYS = {'combat-start': say('Combat Start'), 'quest-complete': say('Quest Complete'), 'quest-failed': say('Quest Failed'), 'blood-moon': say('Blood Moon', foe('Enemies +40%'), gold('Rewards +40%')), 'dread-fog': say('Dread Fog', foe('Squad starts at half HP'), gold('Rewards +100%')),
+ 'land-in-danger': say('A Land in Danger', foe('Enemies +25%'), gold('Rewards +25%')), 'land-s-good-week': say('A Good Week', gold('Gold +40%')), 'enemy-on-the-rise': say('Trolls on the Rise', foe('Enemies +25%'), gold('Rewards +25%')), 'bounty-on-an-enemy': say('Bounty on Trolls', gold('Gold +40%')), 'plain': say('A Quiet Road'),
+ **{'faction-s-region/' + k: say(n, em(k)) for k, n in {'catfolk-bazaar': 'The Catfolk Bazaar', 'dragon-throne': 'The Dragon Throne', 'eastern-empire': 'The Eastern Empire', 'elven-woods': 'The Elven Woods', 'northern-jarldom': 'The Northern Jarldom', 'orc-horde': 'The Orc Horde', 'southern-isles': 'The Southern Isles', 'western-kingdom': 'The Western Kingdom', 'wolfkin-tribes': 'The Wolfkin Tribes'}.items()},
+ **{'place/' + k: say(n) for k, n in {'crypt': 'The Crypt', 'forest': "The Robbers' Woods", 'snowy-woods': 'The Snowy Pines', 'jungle': 'The Strangling Jungle', 'swamp': 'The Slime Swamp', 'hills': 'The Burial Mounds', 'mountains': 'The Hawk Cliffs', 'volcano': "The Dragon's Peak", 'desert': 'The Sandworm Desert', 'wastes': 'The Totem Plain', 'river': 'The Salmon River', 'coast': 'The Pirate Cove', 'ice': 'The Frozen Fjord', 'cave': 'The Troll Caves', 'ruins': 'The Old Aqueduct', 'temple': 'The Thunder Temple', 'town': 'The Brewery Town', 'castle': 'The Black Iron Keep', 'otherworld': 'The Moon Palace'}.items()}}
+GROUPS = [('The quest', ['combat-start', 'quest-complete', 'quest-failed']), ('Its conditions', ['blood-moon', 'dread-fog', 'land-in-danger', 'land-s-good-week', 'enemy-on-the-rise', 'bounty-on-an-enemy']), ('The factions', [k for k in SAYS if k.startswith('faction')]), ('The places', [k for k in SAYS if k.startswith('place/')] + ['plain'])]
+# The mock's deal: a wolfkin man, an elf woman and an orc man were there; the crypt's two treasures
+party = json.load(open([*__import__('glob').glob('/mnt/work/airaider/4/experiments/E-0791*/party.json')][0])); first = lambda w: f'party-{party.index(w) + 1}'
+DEAL = {**{f'party:{i}': first(w) for i, w in enumerate(['orc-man', 'southerner-woman', 'wolfkin-man', 'elf-woman', 'northerner-man', 'catkin-woman'])}, 'hoard:0': 'own-1', 'hoard:1': 'own-2'}
+R = {k: {a: b for a, b in R[k].items() if a not in ('sounds', 'deals')} for k in SAYS}
+for r in R.values():
+    for p in r['pieces']: p['picture'] = DEAL.get(p['picture'], p['picture'])
+    for t in r.get('throws', []): t['pictures'] = ['complete-6', 'complete-7', 'complete-8'] if t['pictures'][0].startswith('hoard') else t['pictures']
+def path(n):
+    for f in (f'{Q}{n}.webp', f'{T}{n}.webp', f'{D}place-banners/{n}.webp', f'{D}quest-banners-page/five/{n}.webp', glob_own(n)):
+        if os.path.exists(f): return f
+    raise SystemExit('missing ' + n)
+def glob_own(n): import glob; return (glob.glob(f'/mnt/work/airaider/4/experiments/E-0791*/cut/{n}.webp') or ['-'])[0]
+def size(n):
+    w = [p.get('wide') or (p['most'][0] * 1.2 if p.get('most') else 0) or 200 for r in R.values() for p in r['pieces'] if n in (p['picture'], p.get('or'))]
+    return max(w) * 1.25 if w else 120
+names = {'stage-moon'} | {m[0] for s in SAYS.values() for m in s[1:]} | {p[k] for r in R.values() for p in r['pieces'] for k in ('picture', 'or') if p.get(k)} | {n for r in R.values() for t in r.get('throws', []) for n in t['pictures']} | {'plate-' + P[k]['plate'] for k in SAYS if k in P}
+if missing := [k for k in SAYS if k not in P]: print('no plate yet:', missing); P.update({k: P['plain'] for k in missing})
+pics, full = {}, {}
 for n in sorted(names):
-    im = Image.open(file(n)); w = im.width; f = 1 if n in ('stage-moon',) else min(1, 900 / w if n.startswith('plate-') else 420 / w)
-    wide = max((p.get('wide') or 0) for r in R.values() for p in r['pieces'] if n in (p['picture'], p.get('or'))) if any(n in (p['picture'], p.get('or')) for r in R.values() for p in r['pieces']) else 0
-    if n == 'stage-moon': im = im.convert('RGB'); im.thumbnail((1600, 900))
-    elif f < 1: im = im.resize((round(w * f), round(im.height * f)), Image.LANCZOS); small[n] = f
-    b = io.BytesIO(); im.save(b, 'WEBP', quality=86, method=4); pics[n] = 'data:image/webp;base64,' + base64.b64encode(b.getvalue()).decode()
-t = t[:t.index('<script src="../place-banners/rows.js">')] + '<script>window.ROWS=' + json.dumps(R) + ';\n' + pl[pl.index('const PLATES'):] + 'const PICS=' + json.dumps(pics) + ',SMALL=' + json.dumps(small) + ';</script>' + t[t.index('<script>{\n'):]
-t = re.sub(r'const src=n=>.*?,snd=n=>[^;]*;', 'const src=n=>PICS[n],snd=n=>"";', t, count=1, flags=re.S)
-t = t.replace('p.wide?p.wide/W:p.scale??1', 'p.wide?p.wide/W:(p.scale??1)/(SMALL[n]||1)')
-t = t.replace("const s=R.strip,P=PLATES[key]||", "const s=R.strip,P=(!window.__old&&PLATES[key])||")
-t = t.replace("(PLATES[key]||{pic:'w-strip'}).pic,", "'w-strip',(PLATES[key]||{pic:'w-strip'}).pic,")
-css = '''<style>body{margin:0;background:#2b1d16;color:#fff3da;font:400 17px/1.5 Merriweather,Georgia,serif}header,nav,footer{padding:14px max(16px,3vw)}h1{font-size:clamp(28px,4vw,42px);line-height:1.1;margin:0 0 6px}p{margin:0;max-width:70ch}nav{display:flex;flex-wrap:wrap;gap:8px;padding-top:0}canvas{display:block;width:100%;height:auto;max-height:72vh;object-fit:contain;cursor:pointer}button{font:700 16px Merriweather,Georgia,serif;min-height:44px;padding:8px 16px;border:2px solid #f0b93a;border-radius:5px;background:none;color:#fff3da;cursor:pointer}button[aria-pressed=true]{background:#f0b93a;color:#2b1206}button:focus-visible{outline:3px solid #fff3da;outline-offset:2px}</style>'''
-head = '''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Quest banners</title><meta name="claude:search" content="Nine moving quest title banners for a fantasy game, each with a plate of its own: crypt stone, blood moon, dread fog, forest log, ice, ship board, iron, night sky, leather. Design mock to review.">''' + css + '</head><body>'
-bar = '<header><h1>Quest banners</h1><p>Each title has its own plate now. Press a name to play it over a quest.</p></header><nav>' + ''.join(f'<button data-k="{k}" aria-pressed="{str(k == "crypt").lower()}">{v}</button>' for k, v in KEYS.items()) + '</nav>'
-body = t[t.index('<canvas'):].replace('</canvas><div>', '</canvas><nav style="padding-top:12px">').replace('</button></div>', '</button><button id="old" aria-pressed="false">Show the old strip</button></nav>', 1).replace("'place/forest';R=", "'crypt';R=")
-body = body.replace('addEventListener(\'hashchange\',go);go();', '''const load=async k=>{location.hash;KEY=k;await go();play(1)};document.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-k]').forEach(x=>x.setAttribute('aria-pressed',x===b));load(b.dataset.k)});const o=document.getElementById('old');o.onclick=()=>{window.__old=!window.__old;o.setAttribute('aria-pressed',!!window.__old);play(1)};go();''').replace("decodeURIComponent(location.hash.slice(1))||'crypt'", 'KEY').replace('let R,key,', "let KEY='crypt',R,key,")
-open(Q + 'one.html', 'w').write(head + bar + body); print(round(os.path.getsize(Q + 'one.html') / 1e6, 1), 'MB', len(pics), 'pictures')
+    im = Image.open(path(n)); full[n] = im.width; w = 1600 if n == 'stage-moon' else 1100 if n.startswith('plate-') else min(im.width, size(n))
+    if n == 'stage-moon': im = im.convert('RGB')
+    if w < im.width: im = im.resize((round(w), round(im.height * w / im.width)), Image.LANCZOS)
+    b = io.BytesIO(); im.save(b, 'WEBP', quality=84, method=3); pics[n] = 'data:image/webp;base64,' + base64.b64encode(b.getvalue()).decode()
+title = lambda k: {'plain': 'Plain', 'combat-start': 'Combat Start', 'quest-complete': 'Quest Complete', 'quest-failed': 'Quest Failed', 'land-in-danger': 'Land in danger', 'land-s-good-week': 'Good week', 'enemy-on-the-rise': 'Enemy on the rise', 'bounty-on-an-enemy': 'Bounty', 'blood-moon': 'Blood Moon', 'dread-fog': 'Dread Fog'}.get(k) or k.split('/')[1].replace('-', ' ').capitalize()
+nav = ''.join(f'<section><h2>{g}</h2><div>' + ''.join(f'<button data-k="{k}">{title(k)}</button>' for k in ks) + '</div></section>' for g, ks in GROUPS)
+html = open(here + '/page.html').read().replace('{{NAV}}', nav).replace('{{DATA}}', 'const ROWS=' + json.dumps(R) + ',SAYS=' + json.dumps(SAYS) + ',PLATES=' + json.dumps(P) + ',FULL=' + json.dumps(full) + ',PICS=' + json.dumps(pics) + ';')
+open(Q + 'one.html', 'w').write(html); print(round(len(html) / 1e6, 1), 'MB', len(pics), 'pictures')
