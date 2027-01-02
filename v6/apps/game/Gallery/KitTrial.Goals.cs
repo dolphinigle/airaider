@@ -10,11 +10,11 @@ namespace Misfits.Game.Gallery;
 /// <summary>The goals that lead a new player.</summary>
 internal sealed partial class KitTrial
 {
-    /// <summary>The corner of the fort hides and shows a goal's step; its card leads to where the step is done; the menu puts goals on the list and takes them off.</summary>
+    /// <summary>The corner of the fort shows a goal's steps and opens its card; the card leads to where the step is done; the menu puts goals on the list and takes them off.</summary>
     private async Task Goals()
     {
         (Control ground, OpenGame game) = await Opened(SavedIn("goals", of: "young"));
-        game.TellsOfGoals = true;
+        game.SpeaksUp = true;
         FortPage fort = PageOn(ground);
         Must(fort.Goals.Visible && fort.Goals.Seals.Count == game.Reading!.GoalsView().Followed.Count, "a seal for every goal on the list", fort.Goals.Seals.Count);
         GoalView first = game.Reading!.GoalsView().Followed[0];
@@ -23,10 +23,9 @@ internal sealed partial class KitTrial
         await Settle();
         Must(fort.Goals.Lines.Count == first.Steps.Count + 1, "under the pointer all its steps", fort.Goals.Lines.Count);
         await Click(Middle(fort.Goals.Seals[0]));
-        await Point(new(on.GetViewport().GetVisibleRect().Size.X / 2, 400));
         await Settle();
-        Must(fort.Goals.Lines.Count == 0, "pressed it hides them", fort.Goals.Lines.Count);
-        await Click(Middle(fort.Goals.Seals[0]));
+        Must(Top<GoalBox>() is not null, "pressed it opens the goal's card");
+        await Key(Godot.Key.Escape);
         await Point(new(on.GetViewport().GetVisibleRect().Size.X / 2, 400));
         await Settle();
         await Click(Middle(fort.Goals.Lines[0]));

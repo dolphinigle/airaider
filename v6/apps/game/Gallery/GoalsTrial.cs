@@ -24,7 +24,7 @@ internal static class GoalsTrial
     {
         PlayedCompany company = new(kit, "full");
         while (company.Game.GoalsView() is { } goals && goals.Followed.Count < OnList) company.Does(goals.Others[0].Turns!);
-        GoalActions acts = new(_ => { }, command => company.Does(command));
+        GoalActions acts = new(_ => { }, command => company.Does(command), () => { });
         string[] parts = view.Split(':');
         Key<Goal> goal = new(parts.ElementAtOrDefault(1) ?? "the-first-upgrades");
         switch (parts[0])
