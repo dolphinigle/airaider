@@ -1,5 +1,6 @@
 using Misfits.Core;
 using Misfits.Game.People;
+using Misfits.Game.People.Relics;
 using Misfits.Game.People.Items;
 using Misfits.Views;
 
@@ -38,6 +39,8 @@ internal static class TopicSigns
     /// <summary>The icons of the needs have names of their own.</summary>
     public static string Of(Key<Misfits.Needs.Need> need) =>
         "needs/" + need.Name switch { "hygiene" => "baths", "clothing" => "clothes", "entertainment" => "fun", "quarters" => "room", "thrall-food" => "thralls-food", var name => name };
+
+    public static string Of(FactView fact) => fact.Sign is { } own ? Of(own) : fact.Changes is { } changes ? RelicSigns.Of(changes) : fact.Is is { } thing ? Of(thing) : "goods/" + fact.Good;
 
     public static string Of(FactSign sign) => sign switch
     {

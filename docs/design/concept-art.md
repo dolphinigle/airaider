@@ -737,6 +737,7 @@ Playable: [The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7)
 - **The rules are in [new-company.md](new-company.md):** steps, then a last page to confirm (2941). The story's text stands there too.
 - **Creating from scratch: the mock decides** (the page's tab "Create: click it"; E-0694 `mock/`), the painting shows only the idea (2954: "create from scratch is whatever").
 - **People stand on cards with their own background,** never cut out (2941). **The player's own merc wears the ribbon "Your avatar"** (2943).
+- **As built in v6** (`apps/game/Screens/Start`): each page is its painting without words (assets `v6/start`, E-0799: 1920 x 1080 shown whole, the same picture dark round it in other window shapes), live words and buttons in its blank places. The map of the Home page is the real one behind the painted window; it can be dragged, because the card covers a quarter of it. In the opening story there is one traveller (4403).
 - **The opening story's three travellers are seen from behind,** so they fit whoever was rolled *(Claude's)*.
 
 ### The general dialog: notes for the v6 implementor

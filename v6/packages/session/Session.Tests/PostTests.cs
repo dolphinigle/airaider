@@ -70,14 +70,14 @@ public sealed class PostTests : IDisposable
 
     public void Dispose() => Directory.Delete(_folder, recursive: true);
 
-    private SessionPlace Place => new(Path.Combine(_folder, "saves"), Path.Combine(_folder, "reports"), "0.6.0+test", "content-1", reading => reading.Of(WeekModule.Date).Week)
+    private SessionPlace Place => new(Path.Combine(_folder, "saves"), Path.Combine(_folder, "reports"), "0.6.0+test", "content-1", reading => new("The Mudlarks", reading.Of(WeekModule.Date).Week))
     {
         Clock = _clock,
         Ai = new(_server, Path.Combine(_folder, "outbox"), _ => _isOn),
     };
 
     private Profile Profile => Profile.Open(Path.Combine(_folder, "profile.json"));
-    private GameSession Begin() => new(_game.Rules, _game.State, "The Mudlarks", new(), Profile, Place);
+    private GameSession Begin() => new(_game.Rules, _game.State, new(), Profile, Place);
     private GameSession OpenAgain() => GameSession.Open(_game.Rules, new Saves(Place.SaveFolder).All().Single(save => save.About?.Kind == SaveKind.Now).Path, Profile, Place);
 
     private static void Until(GameSession session, Func<bool> isSo) => Assert.True(SpinWait.SpinUntil(() =>

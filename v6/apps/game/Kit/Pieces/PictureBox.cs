@@ -40,6 +40,9 @@ public partial class PictureBox : Control
     /// <summary>Where a picture that is seen whole lies if its place is higher: .5 in the middle, 1 on the ground.</summary>
     public float Down { get; init; } = .5f;
 
+    /// <summary>Something lies over its upper left corner, so its id begins further right.</summary>
+    public float IdFromLeft { get; init; }
+
     /// <summary>What it shows now. None: it isn't on the screen.</summary>
     protected Picture? Shown => _picture;
 
@@ -63,7 +66,7 @@ public partial class PictureBox : Control
         Rect2 from = new(_picture.Size * Part.Position + (whole - room) / 2, room);
         if (Fills) DrawTextureRectRegion(open, new(Vector2.Zero, Size), _picture.Piece(from));
         else DrawTextureRect(open, new((Size - whole * Scaling()) * new Vector2(.5f, Down), whole * Scaling()), false);
-        PictureId.Write(this, Key, Size);
+        PictureId.Write(this, Key, Size, IdFromLeft);
     }
 
     private void Take()

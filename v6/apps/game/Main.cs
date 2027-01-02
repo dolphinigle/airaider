@@ -49,7 +49,7 @@ public sealed partial class Main : Control
             OpenGame game = new(kit, open, toasts, ground, saves, ProjectSettings.GlobalizePath("user://"));
             AddChild(game);
             game.Sounds(sounds, media);
-            game.GoOn();
+            game.ToTitle();
         }
         // For release.sh: a finished build shows that it opens and has every picture it needs.
         while (asked.Contains("--once") && !pictures.IsComplete) await ToSignal(GetTree(), SceneTree.SignalName.ProcessFrame);

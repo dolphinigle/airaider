@@ -5,6 +5,7 @@ using Misfits.Core;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Layers;
 using Misfits.Game.Screens;
+using Misfits.NewGame;
 using Misfits.Quests;
 using Misfits.Views;
 using Misfits.Week;
@@ -16,7 +17,10 @@ namespace Misfits.Game.Paper;
 /// <param name="Says">Somebody is heard.</param>
 /// <param name="ToQuest">Closes the paper and shows the board with this one.</param>
 /// <param name="ToYear">Opens the page of a whole year over it.</param>
-internal sealed record PaperTools(Func<Reading?> Game, PaperWords Words, PeopleWords People, string Company, Action<RemarkView, SpokenLine> Says, Action<Id<Quest>> ToQuest, Action<int> ToYear);
+internal sealed record PaperTools(Func<Reading?> Game, PaperWords Words, PeopleWords People, Action<RemarkView, SpokenLine> Says, Action<Id<Quest>> ToQuest, Action<int> ToYear)
+{
+    public string Company => Game()?.CompanyName() ?? "";
+}
 
 /// <summary>The newspaper, this week's or an old one. It is printed when its words are found, unfurls, and then one of those in it is heard.</summary>
 internal sealed partial class NewspaperPage : Control, IOpenPage

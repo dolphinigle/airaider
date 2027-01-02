@@ -1,6 +1,5 @@
 using Godot;
 using Misfits.Game.Pictures;
-using Misfits.Views;
 
 namespace Misfits.Game.Fort;
 
@@ -26,13 +25,13 @@ internal sealed partial class LandPicture : Node2D
     private readonly GateLook _gate;
     private readonly float _gateAt;
 
+    /// <param name="landName">Its folder among the lands: "forest".</param>
     /// <param name="gateAt">The middle of the fort's Gate, where the road ends.</param>
-    public LandPicture(PictureLoader pictures, Tables tables, FortView view, float gateAt)
+    public LandPicture(PictureLoader pictures, Tables tables, string landName, string season, float gateAt)
     {
         _gateAt = gateAt;
-        string season = view.Season.Name;
         LandTable all = LandTable.Of(tables);
-        Land land = all.Lands[view.Land];
+        Land land = all.Lands[landName];
         _gate = all.GateView;
         LandFiles files = land.Seasons[season];
         if (files is { Ground: { } ground, Cutouts: { } cutouts })

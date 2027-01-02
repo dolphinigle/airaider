@@ -1,8 +1,9 @@
-using Misfits.Calendar;
 using Misfits.Content;
 using Misfits.Core;
 using Misfits.Game.Screens;
+using Misfits.Game.Screens.Start;
 using Misfits.Modules;
+using Misfits.NewGame;
 using Misfits.Session;
 using Misfits.Week;
 
@@ -16,7 +17,8 @@ internal static class SomeCompany
     {
         Rules rules = new(ContentFolder.Read(ContentHere.Folder), GameModules.All());
         Reading start = rules.Read(rules.Start(seed: 7));
-        return rules.Read(rules.Apply(start, new BeginCompany()).State);
+        Reading chosen = rules.Read(rules.Apply(start, new NewCompany(PlayedBefore.Nothing)).State);
+        return rules.Read(rules.Apply(chosen, new Begin()).State);
     }
 
     /// <param name="name">"full", "old" for one that is forty years old, or "quest" with a squad about to leave.</param>
@@ -57,7 +59,7 @@ internal static class SomeCompany
     {
         string folder = Written;
         ContentFiles files = ContentFolder.Read(ContentHere.Folder);
-        SessionPlace place = new(folder, Path.Combine(folder, "reports"), "", ContentFolder.Fingerprint(files), WeekOf: reading => reading.Week());
+        SessionPlace place = new(folder, Path.Combine(folder, "reports"), "", ContentFolder.Fingerprint(files), SaveNote.Of);
         Rules rules = new(files, GameModules.All());
         return (rules, GameSession.Open(rules, SaveOf(name), Profile.Open(Path.Combine(folder, "profile.json")), place));
     }

@@ -24,7 +24,7 @@ public sealed class FollowingTests
     public void ACompanyBeginsWithTheFirstQuestAndNothingDone()
     {
         TestGame game = new(GameModules.All());
-        Assert.DoesNotContain(game.Must(new BeginCompany()), fact => fact is StepDone);
+        Assert.DoesNotContain(game.Founds(), fact => fact is StepDone);
         Assert.Equal([Quest], game.Now.FollowedGoals());
         Assert.All(game.Now.Defs<Goal>(), goal => Assert.Empty(game.Now.StepsDone(goal.Key)));
         Assert.Contains(new StepDone(Relic, "give-a-relic-to-a-merc-or-thrall"), game.Do(change => change.Tell(new RelicGiven(new(1), From: null, new(2)))));

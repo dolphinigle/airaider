@@ -17,6 +17,7 @@ public sealed partial class Field : MarginContainer
         Line.AddThemeFontOverride("font", Type.Of(Weight.Bold));
         Line.AddThemeFontSizeOverride("font_size", (int)TextSize.Strong);
         foreach (string colour in new[] { "font_color", "caret_color", "font_selected_color" }) Line.AddThemeColorOverride(colour, Colours.Ink);
+        Line.AddThemeColorOverride("font_placeholder_color", Colours.Faint);
         Line.AddThemeColorOverride("selection_color", Colours.Sunk);
         foreach (string look in new[] { "normal", "focus", "read_only" }) Line.AddThemeStyleboxOverride(look, new StyleBoxEmpty());
         Line.TextChanged += now => changed?.Invoke(now);

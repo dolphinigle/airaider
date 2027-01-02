@@ -344,7 +344,7 @@ public static class TopicsShown
 
     // ---- one line each
 
-    private static FactView Bonus(Reading reading, BonusRow row, Line? small)
+    internal static FactView Bonus(Reading reading, BonusRow row, Line? small)
     {
         bool isMore = row.Plus > 0 || row.Share > Share.None;
         FactNumber number = row.Share != Share.None ? new FactNumber.ByShare(row.Share) : new FactNumber.Change(new(row.Plus));
@@ -355,6 +355,7 @@ public static class TopicsShown
             "UnitWork" => new(FactSign.Work, null, null, Line.Of("things/every-job"), small, number, FeelOf(isMore)),
             // Each of its points is a part of what the next level needs.
             "TraitMood" => new(FactSign.Morale, null, null, Line.Of("people/morale"), small, new FactNumber.ByShare(new Amount(row.Plus).AsShare() * reading.The<NeedNumbers>().TraitShare), FeelOf(isMore)),
+            "GoodsMade" when row.Whom is InBuilding at => Building(reading, at.Building, Line.Of("things/makes"), number) with { Feel = FeelOf(isMore), IsLocked = false },
             "Wage" => new(FactSign.Wage, null, null, Line.Of("things/wage"), small, number, FeelOf(!isMore)),
             "QuestGold" => new(FactSign.Gold, null, null, Line.Of("things/quest-gold"), small ?? Line.Of("things/whole-squad"), number, FeelOf(isMore)),
             "Damage" => new(FactSign.Damage, null, null, Line.Of("things/damage"), small, number, FeelOf(isMore)),

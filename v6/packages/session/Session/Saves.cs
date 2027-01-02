@@ -39,7 +39,7 @@ public sealed class Saves(string folder)
     internal string PathOf(AboutSave about) => Path.Combine(FolderOf(about), about.Kind switch
     {
         SaveKind.Now => Now,
-        SaveKind.WeekStart => $"{Week}{about.Week:0000}",
+        SaveKind.WeekStart => $"{Week}{about.Game.Week:0000}",
         _ => Own + NameFor(about.Title),
     } + Ending);
 
@@ -49,7 +49,12 @@ public sealed class Saves(string folder)
         foreach (FoundSave old in Directory.EnumerateFiles(FolderOf(of), $"{Week}*{Ending}").Select(Find).OrderByDescending(save => save.About?.SavedAt).ThenByDescending(save => save.Path, StringComparer.Ordinal).Skip(WeekStartsKept)) Delete(old);
     }
 
-    private string FolderOf(AboutSave about) => Path.Combine(folder, $"{NameFor(about.Company)}-{about.Number[..Math.Min(about.Number.Length, NumberInName)]}");
+    /// <summary>A company that was given another name keeps the folder it has.</summary>
+    private string FolderOf(AboutSave about)
+    {
+        string number = $"-{about.Number[..Math.Min(about.Number.Length, NumberInName)]}";
+        return (Directory.Exists(folder) ? Directory.EnumerateDirectories(folder, "*" + number).FirstOrDefault() : null) ?? Path.Combine(folder, NameFor(about.Game.Company) + number);
+    }
 
     /// <summary>The PC stopped between the two halves of a swap: only the one before is left, and the save is still there.</summary>
     private IEnumerable<string> HalfSwapped() =>

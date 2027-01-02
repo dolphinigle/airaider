@@ -14,7 +14,7 @@
 
 **A module's task is too big for one session** when its page has more than about thirty rules; those are cut below (Units, Fort, Work, Needs, Relations, Fight, Quests, Events, Records). *A module page has thirteen parts; the tests stand in part 10.*
 
-**What stands in for what isn't there yet.** Lower modules never need higher ones, so there is no stand-in inside the rules. For playing and for the full fort, one test script makes up what is missing until their task comes: **the start** (it founds a test company until 7.1), **Prestige** (it sets what is held, and gives the full fort the manpower that its people would have to earn), and **the front page of a week** (none until 6.6). It also makes the captives and recruits of step 4, since Finds comes in 5.4, and hands Retirement a person's memories until 6.7.
+**What stands in for what isn't there yet.** Lower modules never need higher ones, so there is no stand-in inside the rules. For playing and for the full fort, one test script makes up what is missing until their task comes: **the start** (it founds a test company until 7.1, now by NewGame), **Prestige** (it sets what is held, and gives the full fort the manpower that its people would have to earn), and **the front page of a week** (none until 6.6). It also makes the captives and recruits of step 4, since Finds comes in 5.4, and hands Retirement a person's memories until 6.7.
 
 ## 1a. 2.0, planning again: where each new thing went
 
@@ -154,7 +154,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 
 | | Task | Done when |
 |---|---|---|
-| 7.1 | **NewGame:** story, difficulty, your own merc rolled or made, companions, place, name and flag; changing every flavor text; the title | a new player gets from the title to the first week without help |
+| 7.1 | *Done 2 January; the text game has it, too.* **NewGame:** story, difficulty, your own merc rolled or made, companions, place, name and flag; changing every flavor text; the title | a new player gets from the title to the first week without help |
 | 7.2 | *In work, folder 3.* **Goals' screens** are core: before the designer's first week; **Journal and achievements** may be built now too, but nothing waits for them (4467) | every goal can be finished in the full fort's game or is marked as later |
 | 7.3 | **Options** (orientations, men or women in the pictures, the AI's switches, the rooms' shading: C27, C48), saves, credits, the help of an error report | an error made on purpose is played again from its report |
 | 7.4 | **Drawing and voices** (S5: part 7, D, E, F): Character whole, AI credit | a look drawn, kept, thrown away, saved; a voice too |
@@ -200,7 +200,6 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 
 Found while building; each goes when its task is done.
 
-- **NewGame (7.1):** call `BeginGoals` with the Profile's steps and bring its won decorations; the start's three with `AsksNothing`, `AskWords` at Begin; difficulty adds to Manpower (+0, +1, +2) and to Needs' `ByDifficulty`; `Rewrite` of the avatar's flavor isn't built; the player chooses the home.
 - **S4:** events told by the AI mark the avatar `"you": true` (4286).
 - **Comments (4333), with folder 4's new lines:** a random one of the squad shouts as they leave, not `squad[0]` (`Leaving.cs`, and `LeavingScene.cs`: the laughs and the near look follow whoever shouts); the shout goes by the kind of land (`out/shout/<land kind>`, without lines or land `out/shout` as now); clicks also take general lines without a skill, and the AI's two lines are mixed in with the written ones, while lines the player typed stay the only ones said. **Lines for each of the 360 locations (4338):** one file a location, `content/big/en/quests/shouts/<place>.json`, read as the squad leaves (keys `out/shout-at/<place>`, `out/answer-at/<place>`, one line each a voice; my converter makes them from folder 4's files). By dice the location's line or one of the five of its land; an answer: the location's or one of the ten general ones; without a line for the location as above. **Changed by 4339:** as they leave, one of the squad by dice says one line and nobody answers (no `out/answer-at`; the second remark and its answer go from the leaving scene; an envoy is still answered). The line is drawn from all that fit: the location's, one of the land's five, one of twenty general ones, or one of what is special about the quest. Coming from folder 4 with their keys: three lines for each of 54 quest mods, two for each of the 40 buildings with jobs (mixed with the skill's three when somebody is put to work), at a curio by skill five each before, worked and went wrong, and 3 to 10 for fights and bosses.
 - 2.9 is still to be measured on the designer's Windows PC (`-- --measure`); 2.13, the made-up module.

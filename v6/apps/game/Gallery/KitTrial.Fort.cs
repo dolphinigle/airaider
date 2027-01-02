@@ -124,6 +124,8 @@ internal sealed partial class KitTrial
         await Settle(20);
         Id<Unit> who = fort.Stage.Layout!.People[0].Who.Unit;
         (Vector2 feet, float centimetre) = fort.Stage.PlaceOf(who)!.Value;
+        // Their picture may still be on its way from the disk.
+        await Until(() => fort.Stage.PersonAt(feet - new Vector2(0, 80 * centimetre)) is not null);
         await Asked(feet - new Vector2(0, 80 * centimetre), who, "in their room");
 
         game.Go(Goes.People);

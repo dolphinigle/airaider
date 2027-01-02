@@ -14,6 +14,10 @@ internal static class TraitDeal
             return plain.Opposite is { } other && other.CompareTo(plain.Key) < 0 ? other : plain.Key;
         }));
 
+    /// <summary>The others about the same thing.</summary>
+    public static IEnumerable<Key<Trait>> RivalsOf(Reading reading, Key<Trait> trait) =>
+        reading.Get(Subjects) is var subjects ? subjects.Keys.Where(other => other != trait && subjects[other] == subjects[trait]) : [];
+
     public static Seq<Key<Trait>> Throw(Reading reading, Dice dice, Promises promised, Taste taste) =>
     [
         .. reading.The<UnitNumbers>().Traits.SelectMany(odds => OfGroups(reading, dice, odds, promised, taste)),
@@ -41,7 +45,7 @@ internal static class TraitDeal
     }
 
     /// <summary>Each share is multiplied by how common the player wants it, then they are weighed against each other.</summary>
-    private static Key<Trait> Orientation(Reading reading, Dice dice)
+    public static Key<Trait> Orientation(Reading reading, Dice dice)
     {
         ImmutableSortedDictionary<Key<Trait>, Key<Commonness>> wanted = reading.Of(UnitState.Settings.Part).Orientations;
         Commonness asItIs = reading.Defs<Commonness>().Single(one => one.IsDefault);

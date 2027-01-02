@@ -40,7 +40,7 @@ internal sealed partial class SaveRow : PanelContainer
         Phrasebook book = _kit.Book;
         _title.Text = save.About is { } about ? about.Title : book.Say(Line.Of("saves/broken"));
         _when.Text = save.About is { } then ? book.Say(SaveDate.Of(then.SavedAt, _clock)) : Path.GetFileName(save.Path);
-        _week.Text = save.About is { } week ? book.Say(Line.Of("saves/week", ("week", Amount.Of(week.Week)))) : "";
+        _week.Text = save.About is { } week ? book.Say(Line.Of("saves/week", ("week", Amount.Of(week.Game.Week)))) : "";
         _auto.Visible = save.About is { Kind: not SaveKind.Own };
         // An automatic one stays (E-0703); the row keeps its shape, so that the buttons stand under each other.
         _delete.Modulate = _auto.Visible ? Colors.Transparent : Colors.White;

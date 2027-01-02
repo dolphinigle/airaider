@@ -1,0 +1,78 @@
+using System.Text.Json;
+using Misfits.Content;
+using Misfits.Epithets;
+using Misfits.Fort;
+using Misfits.Game.Kit.Layers;
+using Misfits.Game.Screens.Start;
+using Misfits.NewGame;
+using Misfits.Records;
+using Misfits.Session;
+using Misfits.Views;
+
+namespace Misfits.Game.Screens;
+
+/// <summary>Before a game is open: the title, and the way from there to a game.</summary>
+internal sealed partial class OpenGame
+{
+    /// <summary>*Claude's*: what is played at the title.</summary>
+    private const string TitleSeason = "spring";
+    /// <summary>Who the player was, for the next company. It is no part of a game and no part of the profile, which only remembers what was done.</summary>
+    private string LastSelfAt => Path.Combine(_folder, "last-self.json");
+
+    /// <summary>The game that was open is saved and closed.</summary>
+    public async void ToTitle()
+    {
+        _open.CloseAll();
+        Close();
+        (_page.Visible, _title.Visible) = (false, true);
+        _fortSounds?.IsQuiet = true;
+        _music?.AtHome(TitleSeason);
+        // On an old hard disk the folder takes a while.
+        IReadOnlyList<FoundSave> all = await Task.Run(_saves.All);
+        if (IsInstanceValid(_title)) _title.Show(all.FirstOrDefault(save => save.About is not null));
+    }
+
+    /// <summary>A company's pages, from the story to "Begin".</summary>
+    private void NewCompany()
+    {
+        Founder founder = new(_rules, reading => Kept.Of(reading, _profile.All.Select(entry => entry.What), LastSelfWritten()));
+        StartPages pages = new(_kit, _open, _toasts, founder, _words, (voice, clip) => _sounds?.Say(voice, clip, cutsIn: true), _open.CloseTop, () => Begins(founder));
+        _open.Open(pages, Layer.Page, onEscape: pages.Back);
+    }
+
+    private void Begins(Founder founder)
+    {
+        LastSelf you = LastSelf.Of(founder.Reading);
+        if (founder.Do(new Begin()) is { } no)
+        {
+            _toasts.Say(_kit, no.Why, Tone.Bad);
+            return;
+        }
+        Keep(you);
+        _open.CloseAll();
+        Take(new(_rules, founder.State, new Desk(), _profile, Place()));
+        OpeningBox.Open(_kit, _open, _game!.Reading.OpeningStory());
+    }
+
+    private LastSelf? LastSelfWritten()
+    {
+        try { return JsonSerializer.Deserialize<LastSelf>(File.ReadAllBytes(LastSelfAt)); }
+        catch (Exception fault) when (fault is IOException or UnauthorizedAccessException or JsonException) { return null; }
+    }
+
+    private void Keep(LastSelf you)
+    {
+        try { File.WriteAllBytes(LastSelfAt, JsonSerializer.SerializeToUtf8Bytes(you)); }
+        catch (Exception fault) when (fault is IOException or UnauthorizedAccessException) { } // The next company only begins without them.
+    }
+
+    private SessionPlace Place() => new(_saves.Folder, Path.Combine(_folder, "reports"), BuildNumber.Full, ContentFolder.Fingerprint(_files), SaveNote.Of)
+    {
+        ProfileRules =
+        [
+            ProfileRule.On<StepDone>((_, done) => [Kept.NameOf(done)]),
+            ProfileRule.On<EpithetEarned>((_, earned) => [Kept.NameOf(earned)]),
+            ProfileRule.On<DecorationWon>((_, won) => [Kept.NameOf(won)]),
+        ],
+    };
+}

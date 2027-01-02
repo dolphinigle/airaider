@@ -26,20 +26,19 @@ public sealed class SaveBoxes(KitTools kit, OpenThings open, Saves saves, Action
         open.Open(box, Layer.Dialog);
     }
 
-    /// <param name="writes">Writes the game under this name.</param>
-    public void OpenSave(string company, Action<string> writes)
+    public void OpenSave(MenuOf game)
     {
         CarvedBox box = Dialog.Box(_kit, Line.Of("menu/save"), DialogSize.List, About.Saves, Mood.Everyday, open.CloseTop);
         void Write(string name)
         {
-            writes(name);
+            game.Save(name);
             open.CloseTop();
         }
-        Rows list = new(this, Line.Of("menu/save"), about => about.Kind == SaveKind.Own && about.Company == company, save => WriteOver(save.About!, Write));
+        Rows list = new(this, Line.Of("menu/save"), about => about.Kind == SaveKind.Own && about.Number == game.Number, save => WriteOver(save.About!, Write));
 
         HBoxContainer own = new();
         own.AddThemeConstantOverride("separation", 14);
-        string typed = company;
+        string typed = game.Company;
         async void WriteNew()
         {
             await list.Reading;
@@ -49,7 +48,7 @@ public sealed class SaveBoxes(KitTools kit, OpenThings open, Saves saves, Action
             if (list.All.FirstOrDefault(save => save.About!.Title == title) is { } same) WriteOver(same.About!, Write);
             else Write(title);
         }
-        Field name = new(company, LongestName, now => typed = now, WriteNew);
+        Field name = new(game.Company, LongestName, now => typed = now, WriteNew);
         own.AddChild(name);
         own.AddChild(new WordButton(_kit, Line.Of("menu/save"), WriteNew, Deed.Main));
         box.Inside.AddChild(own);
@@ -77,7 +76,7 @@ public sealed class SaveBoxes(KitTools kit, OpenThings open, Saves saves, Action
             () => { Saves.Delete(save); afterwards(); });
     }
 
-    private static Line Named(string key, AboutSave about) => new(key, [new Slot("title", about.Title), new Slot("week", Amount.Of(about.Week))]);
+    private static Line Named(string key, AboutSave about) => new(key, [new Slot("title", about.Title), new Slot("week", Amount.Of(about.Game.Week))]);
 
     /// <summary>The list in both boxes: they differ in what they show and in what a row's button does.</summary>
     private sealed class Rows
@@ -109,6 +108,6 @@ public sealed class SaveBoxes(KitTools kit, OpenThings open, Saves saves, Action
             List.Show(All.Count);
         }
 
-        private static readonly AboutSave Unknown = new("", "", "", "", "", 0, SaveKind.Now, default);
+        private static readonly AboutSave Unknown = new("", "", new("", 0), "", "", SaveKind.Now, default);
     }
 }
