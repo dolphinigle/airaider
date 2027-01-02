@@ -22,6 +22,9 @@ public sealed class Phrasebook(Teller teller, bool isStretched = false)
         return isStretched ? Stretch(said) : said;
     }
 
+    /// <summary>Words that were said before: a title, a name.</summary>
+    public string Said(Said said) => said is Phrase phrase ? Say(phrase.Line) : Say(Line.Of("kit/name", ("name", said)));
+
     internal static string Stretch(string text)
     {
         StringBuilder longer = new();

@@ -1,12 +1,15 @@
 using Godot;
+using Misfits.Content;
 using Misfits.Core;
 using Misfits.Fort;
 using Misfits.Game.Fort.Page;
 using Misfits.Game.Gallery;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Layers;
+using Misfits.Game.Paper.Retired;
 using Misfits.Game.People;
 using Misfits.Game.People.Captives;
+using Misfits.Game.People.Letters;
 using Misfits.Game.People.Teaching;
 using Misfits.Game.Screens;
 using Misfits.NewGame;
@@ -54,7 +57,7 @@ internal static class WarmUp
                     papers.AddChild(paper);
                     paper.Show(person, SortBy.Level, isPicked: true);
                 }
-            foreach (Control list in Lists(silent)) papers.AddChild(list);
+            foreach (Control list in Lists(silent).Concat(Letters(silent))) papers.AddChild(list);
             for (int frame = 0; frame < FramesEach || !kit.Turns.IsIdle; frame++) await main.ToSignal(main.GetTree(), SceneTree.SignalName.ProcessFrame);
             behind.CloseAll();
         }
@@ -84,6 +87,21 @@ internal static class WarmUp
         row.Show(captive, SortBy.Level, isPicked: true);
         sheet.Show(new(obeys, GoesFree: false, never, null, new(Units.Standing.Thrall, 4, null), new(Units.Standing.Merc, 4, null)));
         return [learns, teaches, lesson, row, sheet];
+    }
+
+    /// <summary>Somebody who retired: their letter closed, open, and in the paper.</summary>
+    private static IEnumerable<Control> Letters(KitTools kit)
+    {
+        PersonView who = Anybody().First() with { Standing = Units.Standing.Retired };
+        Line name = Line.Of("people/man");
+        NewLifeView life = new("homes/farm", new(who.Unit, who.Name, who.Look, Events.Pose.Idle), new Word("farmer"), name, name, new Word("Farmer"));
+        LetterView letter = new(who, life, 1, Comes: false, new Begin(), null, new Begin());
+        LetterText text = new("Hello", "I keep geese.", [], "Goodbye");
+        LetterCard closed = new(kit, _ => letter, _ => { }) { CustomMinimumSize = new(630, PersonCard.High) };
+        OpenedLetter opened = new(kit, new(_ => { }, _ => { }, _ => { })) { CustomMinimumSize = new(OpenedLetter.Wide, 1000) };
+        closed.Show(who, SortBy.Level, isPicked: true);
+        opened.Show(letter, text, mood: 1);
+        return [closed, opened, new Envelope(kit, life.Who, text.Greeting, () => { }) { CustomMinimumSize = new(Envelope.Widest, 400) }];
     }
 
     /// <summary>One of everything that stands on the fort's page.</summary>

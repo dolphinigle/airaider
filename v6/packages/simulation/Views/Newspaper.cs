@@ -23,8 +23,11 @@ public sealed record NewspaperView(int Week, Key<Season> Season, Seq<WeekTileVie
     /// <summary>It is a year's first: the year before stands in its middle, or is a band under what could not wait.</summary>
     public EditionView? Edition { get; init; }
 
+    /// <summary>Who retired, and who is back: with them the week has no event, but for what could not wait.</summary>
+    public Seq<RetirementStory> Retirement { get; init; } = [];
+
     /// <summary>All who say something in it. Of a band over the year before nobody does.</summary>
-    public IEnumerable<RemarkView> Speakers() => Front.Select(story => story.Says).Concat(News.Select(small => small.Says)).Append(Front.Count == 0 ? Edition?.Says : null).OfType<RemarkView>();
+    public IEnumerable<RemarkView> Speakers() => Front.Select(story => story.Says).Concat(Retirement.SelectMany(story => new[] { story.OwnWords, story.Says })).Concat(News.Select(small => small.Says)).Append(Front.Count == 0 ? Edition?.Says : null).OfType<RemarkView>();
 }
 
 /// <param name="OfSeason">From 1.</param>
@@ -87,6 +90,7 @@ public static class Newspapers
             reading.StillOn(week).Select(on => new GoingOnView(on.Story.Id, Did(reading, on.Story, on.Deed), on.Weeks)).ToSeq(), coming.Where(one => one.In <= WeeksAhead).ToSeq())
         {
             Edition = reading.EditionOf(week),
+            Retirement = reading.RetirementIn(week),
         };
     }
 

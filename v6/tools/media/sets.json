@@ -101,6 +101,13 @@
       { "folder": "repo/docs/img/concept-art/prestige/pieces", "files": "menu-gallery\\.webp", "key": "paper/gallery" },
       { "folder": "repo/docs/img/concept-art/prestige/papers", "files": "\\d\\d-(.+)\\.webp", "key": "paper/prestige/$1" }
     ] },
+    { "set": "homes", "group": "paper", "from": [
+      { "folder": "assets/homes", "files": "((?!wizards-tower).+)\\.webp", "key": "homes/$1" },
+      { "folder": "assets/homes", "files": "wizards-tower\\.webp", "key": "homes/wizard-s-tower" }
+    ] },
+    { "set": "letters", "group": "paper", "from": [
+      { "folder": "assets/letters", "files": "(.+)\\.webp", "key": "letters/$1" }
+    ] },
     { "set": "relics", "group": "relics", "from": [
       { "folder": "assets/relics", "files": "(.+)\\.webp", "key": "relics/$1", "small": true }
     ] },

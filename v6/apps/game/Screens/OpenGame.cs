@@ -31,7 +31,7 @@ namespace Misfits.Game.Screens;
 /// </summary>
 internal sealed partial class OpenGame : Node
 {
-    private const string Roster = "roster", Teaching = "teaching", Captives = "captives", MarketLeavesOut = "market-leaves-out";
+    private const string Roster = "roster", Teaching = "teaching", Captives = "captives", Letters = "letters", MarketLeavesOut = "market-leaves-out";
     /// <summary>So long the fort waits for names and words of people who have just come.</summary>
     private const double LongestWait = 4;
     private static readonly Key<Moment> PutToWork = new("skill/put-to-work");
@@ -89,7 +89,7 @@ internal sealed partial class OpenGame : Node
         _playback = new(kit, open, _words);
         _paintings = new(Path.Combine(folder, "paintings"), tier => _game?.Desk.Get(PaintingOf(tier), "") is { Length: > 0 } name ? name : null);
         _boxes = new(kit, open, saves, Load, TimeProvider.System);
-        _paper = new(() => _game?.Reading, new(ContentHere.Folder, "en", Teller.Of(ContentHere.Folder, "en")), _words, Hear, ToBoard, year => OpenPage(() => new ChroniclePage(_kit, _open, _paper!, _open.CloseTop, year)));
+        _paper = new(() => _game?.Reading, new(ContentHere.Folder, "en", Teller.Of(ContentHere.Folder, "en")), _words, Hear, ToBoard, year => OpenPage(() => new ChroniclePage(_kit, _open, _paper!, _open.CloseTop, year)), new(ContentHere.Folder, "en", Teller.Of(ContentHere.Folder, "en")), unit => OpenLetter(unit));
         _page = new(kit, Go);
         _page.SetAnchorsPreset(Control.LayoutPreset.FullRect);
         // While the week is being worked out nobody is moved: it goes on from the fort as it was.
@@ -133,6 +133,7 @@ internal sealed partial class OpenGame : Node
             ComeHome(game, delta);
             return;
         }
+        GreetWhoIsBack(game.Reading);
         if (game.Moment == _seen)
         {
             TellOfGoals(game, delta);

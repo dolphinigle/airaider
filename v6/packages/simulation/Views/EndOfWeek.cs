@@ -5,6 +5,7 @@ using Misfits.Events;
 using Misfits.Fort;
 using Misfits.Needs;
 using Misfits.Quests;
+using Misfits.Retirement;
 using Misfits.Stock;
 using Misfits.Trade;
 using Misfits.Training;
@@ -70,6 +71,9 @@ public abstract record SmallTrouble
 
     /// <summary>It was agreed, and can still be taken back on their own page.</summary>
     public sealed record SaysGoodbye(PersonView Who) : SmallTrouble;
+
+    /// <summary>They were called back from retirement, and can still be let stay, in the Mail Room.</summary>
+    public sealed record IsOnTheWay(PersonView Who) : SmallTrouble;
 
     /// <summary>Only news: it can't be done any more, or the player lets it go.</summary>
     /// <param name="Good">What they want, where it is a good.</param>
@@ -158,6 +162,7 @@ public static class EndOfWeekShown
     private static IEnumerable<SmallTrouble> Small(Reading reading, Forecast? coming)
     {
         foreach (Id<Unit> unit in reading.Company().Where(unit => reading.LeavesBy(unit) is not null)) yield return new SmallTrouble.SaysGoodbye(reading.PersonView(unit));
+        if (reading.WhoComesBack() is { } back) yield return new SmallTrouble.IsOnTheWay(reading.PersonView(back));
         if (reading.Control() is var control && reading.Defiance() is var defiance && control < defiance) yield return new SmallTrouble.ThrallsSlip(control, defiance);
         if (reading.Captives().Count - reading.AllPens() is var without and > 0) yield return new SmallTrouble.WithoutACell(without);
         foreach (BuildingKind kind in reading.Defs<BuildingKind>().Where(kind => kind.Can.OfType<Serves>().Any() && kind.Jobs.Any(job => job.IsWork)).OrderBy(kind => kind.Order))

@@ -7,6 +7,7 @@ using Misfits.Fort;
 using Misfits.Needs;
 using Misfits.Prestige;
 using Misfits.Quests;
+using Misfits.Retirement;
 using Misfits.Stock;
 using Misfits.Training;
 using Misfits.Units;
@@ -93,8 +94,7 @@ public static class FortPageShown
         .. ComesWith.Select(menu => With(reading, menu.To, menu.Building)),
         // Every Prestige building opens a chapter (FT-149).
         new(Goes.Journal, 0, reading.Buildings().Any(building => building.Kind != Gate && reading.Def(building.Kind).Group == BuildingGroup.Prestige) ? null : Line.Of("fort-page/opens/journal")),
-        // Nobody can retire yet (Retirement).
-        new(Goes.MailRoom, 0, Line.Of("fort-page/opens/mail-room")),
+        new(Goes.MailRoom, 0, reading.Retired().Count > 0 ? null : Line.Of("fort-page/opens/mail-room")),
     ]);
 
     /// <summary>All makers with what they can make, and whatever else there is or is needed, with whoever would make it.</summary>

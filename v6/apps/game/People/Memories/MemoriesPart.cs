@@ -41,6 +41,9 @@ internal sealed partial class MemoriesPart : Control
         Resized += Place;
     }
 
+    /// <summary>The sheet it is the last part of.</summary>
+    public LongSheet Around { init => _sheet.Around = value; }
+
     /// <summary>Of somebody else it opens on the year that runs; of the same it stays where it is.</summary>
     /// <param name="choice">Only the gallery asks for one.</param>
     public void Show(Id<Unit> unit, MemoryChoice? choice = null)
