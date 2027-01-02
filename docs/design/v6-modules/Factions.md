@@ -111,7 +111,7 @@ The favour an Embassy tile makes is Work's ordinary output (2 favour a WP), rais
 |---|---|---|
 | Factions, 9 rows | people, name, home, leader's title, envoy's title and way of speaking, colours, banner, loot lean, 1 to 3 skills, 2 traits, backgrounds, goods (by their buildings), its T5 building. *Its enemy kind and its country have its key, and its name is the country's, so none of them stands here again (Claude's)* | `factions/factions.json`; the leader's and envoy's titles, home and story in its words; how it speaks and writes only for the AI |
 | Envoys' greetings, 9,900 | faction, step (−10 to 1,000: eleven), about 100 lines each | E-0753 `lines.json` |
-| Envoys' voices, 18 | faction, man or woman, ten clips: five for favour under 10, five from 10 on; and 24 that open what they say as a quest starts | `factions/envoy-voices.json`; none recorded yet (B39) |
+| Envoys' voices, 18 | faction, man or woman, ten clips: five for favour under 10, five from 10 on; and 24 that open what they say as a quest starts; its voice among the clips (`envoy-bazaar-him`), which `VoiceOf(envoy)` gives: all 18 are recorded | `factions/envoy-voices.json` |
 | Envoys, 72 | faction, man or woman, sounds of its figure, how large and where it stands in its box | `factions/envoys.json` |
 | The step's woodcut, 9 | one a faction, in its colour | assets `v6/faction-woodcuts/` |
 | Steps | favour, what each starts | `P.factions.ladder`, `.value`, `.free` |

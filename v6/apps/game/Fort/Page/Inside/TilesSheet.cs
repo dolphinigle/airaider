@@ -1,5 +1,6 @@
 using Godot;
 using Misfits.Core;
+using Misfits.Fort;
 using Misfits.Game.Fort.Page.Held;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
@@ -10,105 +11,43 @@ using Misfits.Views;
 namespace Misfits.Game.Fort.Page.Inside;
 
 /// <summary>The sheet of a building that makes goods: how its work comes together, its toggles, the tiles, its goods as brushes, and what they are made of.</summary>
-internal sealed partial class TilesSheet : InsideSheet
+internal sealed partial class TilesSheet : PaintedSheet
 {
     private const int UsesInARow = 8, FewUses = 6, MostLarge = 12;
-    private readonly KitTools _kit;
-    private readonly Action<Command> _does;
     private readonly Action<Key<Good>> _opens;
-    private readonly TileGrid _grid;
     private readonly List<BrushRow> _brushes = [];
-    private readonly Control _sum = new() { MouseFilter = MouseFilterEnum.Ignore }, _toggles = new() { MouseFilter = MouseFilterEnum.Ignore }, _foot = new() { MouseFilter = MouseFilterEnum.Ignore };
-    private InsideView? _view;
-    private (Seq<ToggleView>? Toggles, Seq<GoodView>? Goods) _laid;
-    private TilesPlan? _plan;
-    private int? _brush;
-    private int _first;
+    private readonly Control _foot = new() { MouseFilter = MouseFilterEnum.Ignore };
 
-    public TilesSheet(KitTools kit, Playing playing)
+    public TilesSheet(KitTools kit, Playing playing) : base(kit, playing)
     {
-        (_kit, _does, _opens, MouseFilter) = (kit, does => playing.Does(does), playing.ShowsGood, MouseFilterEnum.Ignore);
-        _grid = new(kit, _does, Take);
-        foreach (Control part in new Control[] { _sum, _toggles, _grid, _foot }) AddChild(part);
-        Resized += () => { if (_view is { } view) { _laid = default; Show(view); } };
+        _opens = playing.ShowsGood;
+        AddChild(_foot);
     }
 
-    /// <summary>The good that is picked as the brush.</summary>
-    internal int? Brush => _brush;
-    internal TileGrid Grid => _grid;
+    protected override GridView TilesOf(InsideView view) => view.Tiles!.Grid;
+    protected override TilesPlan PlanOf(InsideView view) => TilesPlan.WithGoods(PlacesOf(view.Tiles!.Grid), view.Tiles.Brushes.Count, view.Toggles is not null, Size);
+    protected override Seq<TileFace> FacesOf(InsideView view) => view.Tiles!.Brushes.Select(brush => new TileFace(PictureOf(view.Building, brush), "goods/" + brush.Good.Good, brush.Good.Name)).ToSeq();
 
-    public override void Show(InsideView view)
+    protected override void LayBelow(InsideView view)
     {
-        InsideView? before = _view;
-        _view = view;
-        if (Size.X <= 0) return;
-        TilesView tiles = view.Tiles!;
-        if (before?.Building != view.Building) (_brush, _first) = (null, 0);
-        if (_brush >= tiles.Brushes.Count) _brush = null;
-        _plan = new(tiles.Tiles.Count + Math.Max(1, tiles.Ghosts), tiles.Brushes.Count, view.Toggles is not null, Size);
-        if (_first >= tiles.Tiles.Count + 1) _first = 0;
-        LaySum(view, tiles);
-        Lie(_grid, _plan.Tiles);
-        _grid.Brush = _brush;
-        _grid.Show(tiles, _plan, _first, view.Sum?.Skill is { } skill ? Signs.Of(skill.Key) : null);
-        _kit.Turns.Forget(this);
-        _kit.Turns.Take(this, () => LayToggles(view));
-        _kit.Turns.Take(this, () => LayBrushes(tiles));
-        _kit.Turns.Take(this, () => LayFoot(tiles));
+        Kit.Turns.Take(this, () => LayBrushes(view.Tiles!));
+        Kit.Turns.Take(this, () => LayFoot(view.Tiles!));
     }
 
-    public override bool StepBack()
+    /// <summary>What the building's tile of it looks like; each way to make a good has its own.</summary>
+    private static string PictureOf(Key<BuildingKind> building, BrushView brush) => brush switch
     {
-        if (_brush is null) return false;
-        Take(null);
-        return true;
-    }
-
-    internal void Take(int? brush)
-    {
-        _brush = brush == _brush ? null : brush;
-        Show(_view!);
-    }
-
-    private void LaySum(InsideView view, TilesView tiles)
-    {
-        Lie(_sum, new(0, 0, Size.X, TilesPlan.SumHigh));
-        foreach (Node old in _sum.GetChildren()) old.QueueFree();
-        if (view.Sum is { } sum)
-        {
-            SumLine line = new(_kit, sum);
-            _sum.AddChild(line);
-            Lie(line, new(0, 0, Size.X - 110, TilesPlan.SumHigh));
-        }
-        if (tiles.Tiles.Count < _plan!.OnAPage) return;
-        int pages = tiles.Tiles.Count / _plan.OnAPage + 1, page = _first / _plan.OnAPage;
-        SignButton back = new(_kit, "arrow", Line.Of("kit/before"), () => Turn((page + pages - 1) % pages), 40), on = new(_kit, "arrow", Line.Of("kit/next"), () => Turn((page + 1) % pages), 40) { IsMirrored = true };
-        _sum.AddChild(back);
-        _sum.AddChild(on);
-        Lie(back, new(Size.X - 94, 9, 40, 40));
-        Lie(on, new(Size.X - 46, 9, 40, 40));
-    }
-
-    private void Turn(int page)
-    {
-        _first = page * _plan!.OnAPage;
-        Show(_view!);
-    }
-
-    private void LayToggles(InsideView view)
-    {
-        Lie(_toggles, _plan!.Toggles);
-        if (_laid.Toggles == view.Toggles?.Toggles && _laid.Goods == view.ToggleGoods) return;
-        ToggleRow.Fill(_kit, _toggles, view, _does);
-        _laid = (view.Toggles?.Toggles, view.ToggleGoods);
-    }
+        { Good.Good.Name: "wands" or "fine-wands" or "winterwear" } => $"icons/second-recipe-tiles/{building}-{brush.Good.Good}",
+        { Way: > 1 } => $"icons/second-recipe-tiles/{building}-{brush.Good.Good}-{brush.Way}",
+        _ => $"icons/goods-tiles/{building}-{brush.Good.Good}",
+    };
 
     private void LayBrushes(TilesView tiles)
     {
         while (_brushes.Count < tiles.Brushes.Count)
         {
             int own = _brushes.Count;
-            BrushRow row = new(_kit, () => Take(own));
+            BrushRow row = new(Kit, () => Take(own));
             _brushes.Add(row);
             AddChild(row);
         }
@@ -117,28 +56,28 @@ internal sealed partial class TilesSheet : InsideSheet
             _brushes[at].Visible = at < tiles.Brushes.Count;
             if (at >= tiles.Brushes.Count) continue;
             BrushView brush = tiles.Brushes[at];
-            Lie(_brushes[at], _plan!.Good(at));
+            Lie(_brushes[at], Plan!.Good(at));
             _brushes[at].Show(brush, tiles.Brushes.Count(other => other.Good.Good == brush.Good.Good) > 1, tiles.Auto.IsOn);
-            _brushes[at].IsPicked = at == _brush;
+            _brushes[at].IsPicked = at == Brush;
         }
     }
 
     private void LayFoot(TilesView tiles)
     {
-        Lie(_foot, _plan!.Foot);
+        Lie(_foot, Plan!.Foot);
         foreach (Node old in _foot.GetChildren()) old.QueueFree();
         ColorRect line = new() { Color = Colours.Faint with { A = .5f }, Size = new(Size.X, 2), MouseFilter = MouseFilterEnum.Ignore };
         _foot.AddChild(line);
-        if (_brush is { } brush)
+        if (Brush is { } brush)
         {
-            _foot.AddChild(new Wishes(_kit, tiles, brush, new(Size.X, TilesPlan.FootHigh - 6), _does) { Position = new(0, 6) });
+            _foot.AddChild(new Wishes(Kit, tiles, brush, new(Size.X, TilesPlan.FootHigh - 6), Does) { Position = new(0, 6) });
             return;
         }
         int inARow = tiles.Uses.Count <= MostLarge ? FewUses : UsesInARow;
         float wide = Size.X / inARow, high = tiles.Uses.Count <= inARow ? 54 : 44;
         foreach ((int at, GoodView good) in tiles.Uses.Index())
         {
-            UseCell cell = new(_kit, good, tiles.Uses.Count > MostLarge, () => _opens(good.Good));
+            UseCell cell = new(Kit, good, tiles.Uses.Count > MostLarge, () => _opens(good.Good));
             _foot.AddChild(cell);
             Lie(cell, new(at % inARow * wide, 8 + at / inARow * (high + 2), wide, high));
         }

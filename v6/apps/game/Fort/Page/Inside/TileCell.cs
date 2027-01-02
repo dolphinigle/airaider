@@ -8,18 +8,24 @@ using Misfits.Views;
 
 namespace Misfits.Game.Fort.Page.Inside;
 
-/// <summary>A tile: the picture of what is made on it, its good's icon, how full its week is, and what stops it. The grid around it takes the presses.</summary>
+/// <summary>What a tile looks like that is painted with something.</summary>
+/// <param name="Picture">It fills the whole tile.</param>
+/// <param name="Sign">In its corner: the good, or whoever a wagon goes to.</param>
+internal sealed record TileFace(string Picture, string Sign, Line Name);
+
+/// <summary>A tile: the picture of what is made on it, its icon, how full its week is, and what stops it. The grid around it takes the presses.</summary>
 internal sealed partial class TileCell : Control
 {
     private const float Large = 120;
-    private static readonly Color Dimmed = new(.74f, .71f, .68f);
+    private static readonly Color Dimmed = new(.74f, .71f, .68f), Shaded = new(.5f, .47f, .45f);
     private readonly PictureBox _picture;
     private readonly Front _front;
     private readonly Icon _good, _stop;
     private readonly Words _says;
     private TileView? _view;
-    private BrushView? _brush;
+    private TileFace? _face;
     private bool _isUnder;
+    private Light _light;
 
     public TileCell(KitTools kit, Key<BuildingKind> building)
     {
@@ -37,14 +43,18 @@ internal sealed partial class TileCell : Control
 
     public bool IsUnder { set { if (_isUnder == value) return; _isUnder = value; _front.QueueRedraw(); } }
 
-    public void Show(TileView view, BrushView? brush, string? skill)
+    /// <summary>Whether it is one of those the page is about now.</summary>
+    public enum Light { AsUsual, Picked, InTheShade }
+
+    public void Show(TileView view, TileFace? face, string? skill, Light light)
     {
-        if (_view == view && _brush?.Good.Good == brush?.Good.Good && _brush?.Way == brush?.Way) return;
-        (_view, _brush) = (view, brush);
-        _picture.Key = brush is null ? EmptyOf(Building) : view.State == TileState.OutOfSeason ? $"icons/embassy-empty-and-winter-tiles/winter-{Building}" : PictureOf(Building, brush);
-        _picture.Modulate = view.State is TileState.Worked or TileState.Comes or TileState.Empty or TileState.OutOfSeason ? Colors.White : Dimmed;
-        _good.Visible = brush is not null;
-        if (brush is not null) _good.Key = "icons/goods/" + brush.Good.Good;
+        if (_view == view && _face == face && _light == light) return;
+        (_view, _face, _light) = (view, face, light);
+        _picture.Key = face is null ? EmptyOf(Building) : view.State == TileState.OutOfSeason ? $"icons/embassy-empty-and-winter-tiles/winter-{Building}" : face.Picture;
+        Color seen = view.State is TileState.Worked or TileState.Comes or TileState.Empty or TileState.OutOfSeason ? Colors.White : Dimmed;
+        _picture.Modulate = _good.Modulate = light == Light.InTheShade ? seen * Shaded : seen;
+        _good.Visible = face is not null;
+        if (face is not null) _good.Key = "icons/" + face.Sign;
         (string? stop, string says) = view.State switch
         {
             TileState.Short => ("goods/" + view.Missing[0].Key, ""),
@@ -61,10 +71,10 @@ internal sealed partial class TileCell : Control
     }
 
     /// <summary>What is made on it and how much; else why nothing is.</summary>
-    public Tip? TipNow()
+    public Tip? TipNow(Line ofEmpty)
     {
         if (_view is not { } view) return null;
-        if (_brush is not { } brush) return new(Line.Of("fort-page/inside/empty-tile"));
+        if (_face is not { } face) return new(ofEmpty);
         Line? why = view.State switch
         {
             TileState.Comes => Line.Of("fort-page/inside/comes"),
@@ -75,16 +85,8 @@ internal sealed partial class TileCell : Control
             TileState.Short => Line.Of("fort-page/inside/lacks", ("what", view.Missing.Select(good => good.Name).Aggregate((one, next) => Line.Of("stock/and-also", ("first", one), ("next", next))))),
             _ => null,
         };
-        return new(brush.Good.Name, why) { Rows = view.Makes > Amount.Zero ? [new(Line.Of("fort-page/inside/a-week"), view.Makes)] : [] };
+        return new(face.Name, why) { Rows = view.Makes > Amount.Zero ? [new(Line.Of("fort-page/inside/a-week"), view.Makes)] : [] };
     }
-
-    /// <summary>What the building's tile of it looks like; each way to make a good has its own.</summary>
-    private static string PictureOf(Key<BuildingKind> building, BrushView brush) => brush switch
-    {
-        { Good.Good.Name: "wands" or "fine-wands" or "winterwear" } => $"icons/second-recipe-tiles/{building}-{brush.Good.Good}",
-        { Way: > 1 } => $"icons/second-recipe-tiles/{building}-{brush.Good.Good}-{brush.Way}",
-        _ => $"icons/goods-tiles/{building}-{brush.Good.Good}",
-    };
 
     private static string EmptyOf(Key<BuildingKind> building) => $"icons/embassy-empty-and-winter-tiles/empty-{building}";
 
@@ -113,7 +115,7 @@ internal sealed partial class TileCell : Control
             if (tile._view is not { } view) return;
             Rect2 box = new(Vector2.Zero, Size);
             float full = (float)view.Filled.Parts / Share.Whole, bar = tile.Bar;
-            if (tile._brush is not null)
+            if (tile._face is not null)
             {
                 // What of the week isn't worked lies in the shade.
                 if (view.State == TileState.Worked && full < 1) DrawRect(new(Size.X * full, 0, Size.X * (1 - full), Size.Y - bar), Colours.Shade with { A = .5f });
@@ -126,7 +128,7 @@ internal sealed partial class TileCell : Control
                 Rect2 pill = new Rect2(tile._stop.Position, new(Size.X - 3 - tile._stop.Position.X, tile._stop.Size.Y)).Grow(2);
                 Framed.Nailed(this, pill, Colours.Card, view.IsStopped ? Colours.Bad : Colours.Ink);
             }
-            Framed.Card(this, box, Colors.Transparent, view.IsStopped ? Colours.Bad : Colours.Ink);
+            Framed.Card(this, box, Colors.Transparent, view.IsStopped ? Colours.Bad : tile._light == Light.Picked ? Colours.Picked : Colours.Ink);
             if (!tile._isUnder) return;
             DrawRect(box, Colors.White with { A = .16f });
             Framed.Card(this, box, Colors.Transparent, Colours.Picked);

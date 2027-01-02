@@ -1,5 +1,6 @@
 using Godot;
 using Misfits.Core;
+using Misfits.Factions;
 using Misfits.Fort;
 using Misfits.Game.Fort.Page.Jobs;
 using Misfits.Game.Kit;
@@ -21,6 +22,10 @@ public sealed record Playing(Func<Reading?> Game, Func<Command, bool> Does, Acti
     public Action<LessonAsked?> Teaches { get; init; } = _ => { };
     /// <summary>Opens the quest board with the drawer of this side quest.</summary>
     public Action<Id<SideQuest>> ToSide { get; init; } = _ => { };
+    /// <summary>What an envoy of this faction may greet us with today.</summary>
+    public Func<Key<Faction>, Seq<string>> Greetings { get; init; } = _ => [];
+    /// <summary>Somebody's voice is heard: who, and what kind of thing they say.</summary>
+    public Action<string, string> Speaks { get; init; } = (_, _) => { };
 }
 
 /// <summary>

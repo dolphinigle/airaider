@@ -43,6 +43,8 @@ public sealed record InsideView(Key<BuildingKind> Building, Line Name, Line Abou
     public ContractsView? Contracts { get; init; }
     /// <summary>The menu that holds what this building is there for; its own sheet has only the upgrades then.</summary>
     public Goes? Leads { get; init; }
+    /// <summary>None: no envoys come here.</summary>
+    public EmbassyView? Embassy { get; init; }
     /// <summary>None: nobody looks for people here.</summary>
     public SearchView? Search { get; init; }
 }
@@ -81,6 +83,7 @@ public static class InsideShown
             WarRoom = Has<OpensBoard>() ? reading.WarRoomView() : null,
             Arsenal = Has<OpensBattleItems>() ? reading.ArsenalView() : null,
             Contracts = Has<BringsSideQuests>() ? reading.ContractsView(building) : null,
+            Embassy = Has<Factions.MeetsFactions>() ? reading.EmbassyView(building, coming) : null,
             Search = reading.SearchView(building),
             Leads = Has<SellsGoods>() ? Goes.Market : null,
         };

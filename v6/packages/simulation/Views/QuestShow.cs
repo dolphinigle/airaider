@@ -45,7 +45,8 @@ public sealed record ModView(Key<FoeMod> Mod, Line Name, Line About, Star? Star 
 
 /// <param name="Drawn">Their sheet: "western-man2".</param>
 /// <param name="Cloth">The colour of their banner.</param>
-public sealed record EnvoyView(string Drawn, Line Of, string Cloth, string Voice)
+/// <param name="Voice">None: nobody has spoken for them yet.</param>
+public sealed record EnvoyView(string Drawn, Line Of, string Cloth, string? Voice)
 {
     public required Key<Factions.Faction> Faction { get; init; }
 }

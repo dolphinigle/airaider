@@ -51,15 +51,23 @@ public sealed record AutoGoodView(bool May, Amount? Until, Amount AtLeast, int P
 /// <param name="Does">Switches it. None: it isn't bought, and <paramref name="Buy"/> says what it costs.</param>
 public sealed record AutoView(int Level, bool IsOn, Command? Does, UpgradeView? Buy, int HighestPriority);
 
-/// <summary>The sheet of a building that makes goods.</summary>
+/// <summary>The tiles of a building, whatever is made on them.</summary>
 /// <param name="Ghosts">So many more tiles the work of its people would fill.</param>
 /// <param name="Price">Of one more tile.</param>
 /// <param name="Buys">None: there is too little gold.</param>
-/// <param name="Uses">What its goods are made of and it doesn't make itself.</param>
-public sealed record TilesView(Key<BuildingKind> Building, Seq<TileView> Tiles, int Ghosts, PriceView Price, Command? Buys, Seq<BrushView> Brushes, Seq<GoodView> Uses, AutoView Auto)
+/// <param name="Recipes">The brushes.</param>
+public sealed record GridView(Key<BuildingKind> Building, Seq<TileView> Tiles, int Ghosts, PriceView Price, Command? Buys, Seq<Key<Recipe>> Recipes)
 {
     /// <param name="brush">None: the tile is emptied.</param>
-    public Command Paint(int tile, int? brush) => new Paint(Building, tile, brush is { } with ? new(Brushes[with].Recipe) : null);
+    public Command Paint(int tile, int? brush) => new Paint(Building, tile, brush is { } with ? Recipes[with] : null);
+}
+
+/// <summary>The sheet of a building that makes goods.</summary>
+/// <param name="Uses">What its goods are made of and it doesn't make itself.</param>
+public sealed record TilesView(GridView Grid, Seq<BrushView> Brushes, Seq<GoodView> Uses, AutoView Auto)
+{
+    public Key<BuildingKind> Building => Grid.Building;
+    public Seq<TileView> Tiles => Grid.Tiles;
 
     public Command May(int brush, bool may) => new AutoMay(new(Brushes[brush].Recipe), may);
     public Command Until(int brush, Amount? until) => new MakeUntil(Building, WhatOf(brush), until);
@@ -74,19 +82,26 @@ public static class TilesShown
     /// <returns>None: no goods are made there.</returns>
     public static TilesView? TilesView(this Reading reading, Key<BuildingKind> building, UpgradesView upgrades, Forecast? coming)
     {
-        if (reading.PlanOf(building) is not { } plan) return null;
+        if (reading.PlanOf(building) is null) return null;
         Painting painting = reading.PaintingOf(building);
         Recipe[] recipes = [.. reading.Unlocked(building).Where(recipe => reading.GoodOf(recipe.Makes) is not null).GroupBy(recipe => recipe.Makes).SelectMany(ways => ways)];
         if (recipes.Length == 0) return null;
         Dictionary<Holding, Outlook> after = FortPageShown.After(coming);
-        HashSet<Holding>? starved = coming is null ? null : [.. coming.Told.OfType<TileStarved>().Where(told => told.Building == building).Select(told => told.What)];
         HashSet<Key<Good>> own = [.. recipes.Select(recipe => reading.GoodOf(recipe.Makes)!.Key)];
-        BuyTiles one = new([new(building, 1)]);
-        return new(building, plan.Tiles.Select(tile => TileOf(reading, tile, recipes, starved)).ToSeq(), reading.MissingTiles(building), BuildShown.Price(reading, reading.CostOf(one))[0], reading.Refuse(one) is null ? one : null,
+        return new(reading.GridView(building, recipes, coming),
             recipes.Select(recipe => BrushOf(reading, recipe, painting, after)).ToSeq(),
             recipes.SelectMany(recipe => recipe.From).Distinct().Where(good => !own.Contains(good)).Select(good => FortPageShown.Good(reading, good, after)).ToSeq(),
             new(reading.Standing(building)!.AutoLevel, painting.IsAuto, reading.Refuse(new SetAuto(building, !painting.IsAuto)) is null ? new SetAuto(building, !painting.IsAuto) : null,
                 upgrades.Tiers.SelectMany(tier => tier.Upgrades).FirstOrDefault(upgrade => upgrade.Sort == UpgradeSort.Auto && upgrade.State != UpgradeState.Bought), reading.The<WorkNumbers>().HighestPriority));
+    }
+
+    /// <param name="building">It has tiles.</param>
+    internal static GridView GridView(this Reading reading, Key<BuildingKind> building, Recipe[] recipes, Forecast? coming)
+    {
+        HashSet<Holding>? starved = coming is null ? null : [.. coming.Told.OfType<TileStarved>().Where(told => told.Building == building).Select(told => told.What)];
+        BuyTiles one = new([new(building, 1)]);
+        return new(building, reading.PlanOf(building)!.Tiles.Select(tile => TileOf(reading, tile, recipes, starved)).ToSeq(), reading.MissingTiles(building), BuildShown.Price(reading, reading.CostOf(one))[0], reading.Refuse(one) is null ? one : null,
+            recipes.Select(recipe => recipe.Key).ToSeq());
     }
 
     private static BrushView BrushOf(Reading reading, Recipe recipe, Painting painting, Dictionary<Holding, Outlook> after)

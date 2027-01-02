@@ -1,4 +1,5 @@
 using Godot;
+using Misfits.Content;
 using Misfits.Core;
 using Misfits.Fort;
 using Misfits.Game.Fort.Page;
@@ -10,6 +11,7 @@ using Misfits.Game.Gallery;
 using Misfits.Game.Kit;
 using Misfits.Game.People;
 using Misfits.Game.Kit.Layers;
+using Misfits.Game.Screens;
 using Misfits.Units;
 using Misfits.Views;
 using Misfits.Week;
@@ -94,7 +96,7 @@ internal static class FortTrial
         return page;
     }
 
-    /// <summary>A building from inside: "fort-inside-smithy", any building's key; "-upgrades" its other page, "-beds" the Dormitory's rooms, "-brush" with a good in hand, "-plate" with who gets the first good, "-who" with a place pressed, "-taught" with a lesson in every place, "-staffed" with somebody at its first job, "-swap" with somebody idle in hand over a guest.</summary>
+    /// <summary>A building from inside: "fort-inside-smithy", any building's key; "-upgrades" its other page, "-beds" the Dormitory's rooms, "-brush" with a good in hand, "-plate" with who gets the first good, "-who" with a place pressed, "-taught" with a lesson in every place, "-staffed" with somebody at its first job, "-swap" with somebody idle in hand over a guest; the Embassy with "-northern-jarldom", any faction's key, and its envoy.</summary>
     private static InsidePage Inside(KitTools kit, Reading game, FortPageView shown, string view, Action<Goes> goes)
     {
         Key<BuildingKind> building = game.Buildings().Select(one => one.Kind).Where(kind => view.Contains("-" + kind.Name)).OrderByDescending(kind => kind.Name.Length).First();
@@ -112,7 +114,7 @@ internal static class FortTrial
             game = rules.Read(rules.Apply(game, gives).State);
             (kit.Book.Game, shown) = (game, game.FortPageView(coming: null));
         }
-        InsidePage page = new(kit, new(new Control(), _ => { }), new(() => game, _ => false, (_, _, _) => { }, _ => { }, _ => { }), building, goes, _ => { }, () => { });
+        InsidePage page = new(kit, new(new Control(), _ => { }), new(() => game, _ => false, (_, _, _) => { }, _ => { }, _ => { }) { Greetings = faction => new EnvoyWords(ContentHere.Folder, "en").GreetingsOf(game, faction) }, building, goes, _ => { }, () => { });
         page.Ready += async () =>
         {
             for (int frame = 0; frame < 2; frame++) await page.ToSignal(page.GetTree(), SceneTree.SignalName.ProcessFrame);
@@ -123,6 +125,12 @@ internal static class FortTrial
             if (view.Contains("plate") && page.Sheet is NeedSheet need) need.Ask(page.View!.Need!.Plates[0]);
             if (view.Contains("brush") && page.Sheet is TilesSheet tiles) tiles.Take(0);
             if (view.Contains("swap")) await HoldOverAGuest(page);
+            if (page.View!.Embassy is { } embassy && embassy.Factions.FirstOrDefault(faction => view.Contains("-" + faction.Key.Name)) is { } open)
+            {
+                page.OpenFaction(open.Key);
+                while (page.Embassy!.Scene.Bubble is null) await page.ToSignal(page.GetTree(), SceneTree.SignalName.ProcessFrame);
+                page.Embassy.Scene.Finish();
+            }
             if (view.Contains("who")) page.Ask(page.View!.Seats.First());
         };
         return page;

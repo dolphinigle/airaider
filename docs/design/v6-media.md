@@ -69,6 +69,7 @@ Tiers 5 and 6 have outside pieces but no rooms (C1 of [v6-todo.md](../v6-todo.md
 | **Drawings on paper** of people | 810: 18 × 45 | 1254 × 1254 | WebP, 504 MB | `A/paper-drawings` | nothing | none: `<race>-<man or woman>/<skill or style>` |
 | **Newspaper:** adverts, fillers | 709 | 0.35 million | WebP, 102.5 MB | `A/newspaper` | nothing | `newspaper.json` |
 | **Woodcuts** of buildings, of factions | 110; 9 | 1536 × 1024; 2172 × 700 | WebP, 53 MB | `A/building-woodcuts`, `A/faction-woodcuts` | nothing | none; one JSON |
+| **The Embassy:** homes of the factions, pennants on their post and unfurled | 9; 10 | 1536 × 1024; 256 × 1432 and 984 × 168 | WebP | `A/faction-homes`, `A/pennants` | nothing (E-0673 `to_game.py`) | `pennants/places.json`: where each hangs, its seal and its tag; `envoys/mouths.json`: where the 72 envoys speak (E-0753 `mouths.py`) |
 | **Relics** | 2,112 | about 570 × 570 | WebP, 312.3 MB | `A/relics` | nothing | none: named by relic |
 | **Icons** | 1,066 names, 1,062 files | 384 × 384 | WebP, 51.3 MB | `X/E-0670-*/raw/cut` | a home; a sheet of small ones (part 3) | `where.json`: "Goods / Cheese" → `k-0-0` |
 | **World map** | 1 | 4000 × 2250 | WebP, 5.3 MB | `R/docs/img/concept-art/world` | a home | [world-map.json](world-map.json) |
@@ -173,6 +174,7 @@ From [Valve's page on uploading](https://partner.steamgames.com/doc/sdk/uploadin
 | `fort` | `fort/rooms/alchemy-lab-t1-below`, `fort/t3/crown-1` | building, tier, above or below; the piece |
 | `land` | `land/taiga/winter-front` | land, season, layer |
 | `icons`, `relics`, `paper`, `flag`, `covers`, `decorations`, `goals`, `chests`, `foyers`, `homes`, `lodgings`, `types`, `carvings`, `map` | `icons/goods/cheese`, `relics/<id>`, `paper/buildings/<id>` | the row's id |
+| `factions` | `factions/homes/orc-horde`, `factions/pennants/hung`, `factions/pennants/orc-horde-open` | the faction |
 | `music`, `sound`, `voices`, `tables` | `voices/grump-him/hello-2`; `tables/sounds`, the catalogue itself | the catalogue's id |
 | `small` | `small/<key>`: the small copy of a picture (below). Only the loader asks for it | |
 | `drawn` | `drawn/<number>/splash` | made in play |

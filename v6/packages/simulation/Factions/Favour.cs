@@ -36,6 +36,9 @@ public static class Favour
     /// <summary>Of the people of that country.</summary>
     public static Key<Faction> FactionOf(this Reading reading, Key<Country> country) => reading.Defs<Faction>().Single(faction => faction.Country == country).Key;
 
+    /// <summary>What the clips of an envoy are called. None: nobody has spoken for them yet.</summary>
+    public static string? VoiceOf(this Reading reading, Envoy envoy) => reading.Defs<EnvoyVoice>().FirstOrDefault(voice => voice.Faction == envoy.Faction && voice.Gender == envoy.Gender)?.Voice;
+
     /// <summary>They like us so little that they may come for what we owe.</summary>
     public static bool IsInDebtTo(this Reading reading, Key<Faction> faction) => reading.StepOf(faction).From is null;
 

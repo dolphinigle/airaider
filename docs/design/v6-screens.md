@@ -304,6 +304,8 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 
 **As built, Tiles:** painted by pressing or drawing over them, a press without a good in hand takes up the tile's; *Claude's:* a tile that can be bought stands last, with pale ones for what the workers could fill more; a good's limits take the materials' place while it is in hand.
 
+**As built, the Embassy** (`Fort/Page/Envoys`; `Views/Embassy`; `PaintedSheet` is what it shares with the buildings that make goods). Each tile is a wagon with the seal of whoever it goes to. The faction that is open is the brush: a wagon pressed goes to them; with none open a wagon is dragged onto a pennant, and pressed it opens its faction. *Claude's:* the nine pennants are one picture of the whole post; while none is open, the sheet shows who is at war or allied and what is on its way, with the weeks; while one is open, its wagons have a gold edge and the others lie in the shade, and the arrows to the other buildings are gone: *Back* or Escape leads into the room, then out of it. Which of the eight envoys stands there is drawn anew each time; the bubble is beside their mouth and makes way for the open pennant.
+
 **Moves on the Embassy:** a pennant unfurls; home, envoy, bubble come one after another, a click finishes; the greeting is heard (3872). [The Embassy, with the factions](concept-art.md#the-embassy-with-the-factions), [The envoys](concept-art.md#the-envoys-the-first-eight-of-72)
 
 **Full:** the smithy's sheet: 36 tiles eight in a row, three toggles, nine goods, six materials. More than 36 tiles: the tiles' part gets pages *(Claude's; there is no last tile)*. The Tailor has twelve goods.

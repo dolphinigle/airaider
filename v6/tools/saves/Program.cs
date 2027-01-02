@@ -8,7 +8,7 @@ using Misfits.TestCompany;
 using Misfits.Testing;
 using Misfits.Week;
 
-// Saves <folder> [name]: a company as big as the rules allow, the same forty years old, and the same with a squad about to leave, twice: for greenskins in a fort, and with battle items for the crypt of the concept pictures; and the big one some weeks later, with their newspapers; and early in its second year, when much is still to come; and a week of which its report has much to tell; and a new company in its second week, and the same with one of everything in Fortune. They are opened by the game's own rules once, so a save that no longer
+// Saves <folder> [name]: a company as big as the rules allow, the same forty years old, and the same with a squad about to leave, twice: for greenskins in a fort, and with battle items for the crypt of the concept pictures; and the big one some weeks later, with their newspapers; and early in its second year, when much is still to come; and a week of which its report has much to tell; and a new company in its second week, and the same with one of everything in Fortune; and one that the factions like in very different ways. They are opened by the game's own rules once, so a save that no longer
 // opens is found here and not in the lag test.
 if (args is not [var folder, ..])
 {
@@ -19,7 +19,7 @@ Rules rules = new(TestGame.Content, GameModules.All());
 foreach ((string name, Func<TestGame> make) in new (string, Func<TestGame>)[] { ("full", FullFort.New), ("old", FullFort.VeryOld), ("quest", () => FullFort.LeavingFor(new("the-captured-fort"), new("melee"), new("ranged"), new("magic"))),
     ("magic", () => FullFort.LeavingFor(new("the-captured-fort"), new("ranged"), new("magic"), new("spirit"))),
     ("crypt", () => FullFort.Packed(FullFort.Knowing(FullFort.LeavingFor(new("the-crypt"), new("melee"), new("ranged"), new("spirit"))))),
-    ("young", YoungCompany.New), ("fortune", FullOfFinds.New), ("papers", Papers), ("second-year", SecondYear), ("report", BusyWeek.New) })
+    ("young", YoungCompany.New), ("fortune", FullOfFinds.New), ("envoys", Neighbours.New), ("papers", Papers), ("second-year", SecondYear), ("report", BusyWeek.New) })
 {
     if (args is [_, var only] && only != name) continue;
     // Only what an earlier run of this wrote.

@@ -42,6 +42,10 @@
     { "set": "envoys", "group": "paper", "from": [
       { "folder": "assets/envoys", "files": "([^/]+)\\.webp", "key": "envoys/$1" }
     ] },
+    { "set": "factions", "group": "paper", "from": [
+      { "folder": "assets/faction-homes", "files": "(.+)\\.webp", "key": "factions/homes/$1" },
+      { "folder": "assets/pennants", "files": "(.+)\\.webp", "key": "factions/pennants/$1" }
+    ] },
     { "set": "lodgings", "group": "fort", "from": [
       { "folder": "assets/lodgings", "files": "((?:room|cell)/.+)\\.webp", "key": "lodgings/$1" }
     ] },
@@ -69,7 +73,10 @@
       { "folder": "assets/paper-screens/year", "files": "(frames)\\.json", "key": "places/paper/$1" },
       { "folder": "assets/flag", "files": "(flags)\\.json", "key": "places/$1" },
       { "folder": "assets/covers", "files": "(set|stuffs)\\.json", "key": "places/covers/$1" },
-      { "folder": "assets/land", "files": "(lands)\\.json", "key": "places/$1" }
+      { "folder": "assets/land", "files": "(lands)\\.json", "key": "places/$1" },
+      { "folder": "assets/envoys", "files": "(mouths)\\.json", "key": "places/factions/$1" },
+      { "folder": "assets/faction-woodcuts", "files": "(middle)\\.json", "key": "places/factions/$1" },
+      { "folder": "assets/pennants", "files": "places\\.json", "key": "places/factions/pennants" }
     ] },
     { "set": "land", "group": "land", "from": [
       { "folder": "assets/land", "files": "(.+)\\.webp", "key": "land/$1" }

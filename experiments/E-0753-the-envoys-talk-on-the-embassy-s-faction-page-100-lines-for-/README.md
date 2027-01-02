@@ -39,3 +39,5 @@ Point 3865: about 100 lines for each faction and step, one picked at random when
 ## Next
 
 A clip for each line, once the envoys have voices: [E-0754](../E-0754-where-every-voice-clip-of-v6-plays-and-whether-haiku-must-ch/README.md).
+
+**In the game (2 January 2027):** `v6/apps/game/Fort/Page/Envoys`. Where each of the 72 envoys' mouths is, for the bubble's tail: `python3 mouths.py` asks Haiku for those not yet in `assets/v6/envoys/mouths.json`; `python3 mouths.py sheet OUT.png` shows them all with their marks (two dragons were set by hand).

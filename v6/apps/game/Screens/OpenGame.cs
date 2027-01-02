@@ -50,6 +50,7 @@ internal sealed partial class OpenGame : Node
     private readonly Rules _rules;
     private readonly Profile _profile;
     private readonly PeopleWords _words = new(ContentHere.Folder, "en");
+    private readonly EnvoyWords _envoys = new(ContentHere.Folder, "en");
     private readonly EnemyWords _enemies = new(ContentHere.Folder, "en");
     private readonly PaperTools _paper;
     private readonly WeekPlayback _playback;
@@ -87,7 +88,13 @@ internal sealed partial class OpenGame : Node
         _page = new(kit, Go);
         _page.SetAnchorsPreset(Control.LayoutPreset.FullRect);
         // While the week is being worked out nobody is moved: it goes on from the fort as it was.
-        _playing = new(() => _game is { IsWeekPlaying: false } game ? game.Reading : null, Do, SaysToWork, Inside, ShowGood) { Teaches = OpenTeaching, ToSide = ToSide };
+        _playing = new(() => _game is { IsWeekPlaying: false } game ? game.Reading : null, Do, SaysToWork, Inside, ShowGood)
+        {
+            Teaches = OpenTeaching,
+            ToSide = ToSide,
+            Greetings = faction => _game is { } game ? _envoys.GreetingsOf(game.Reading, faction) : [],
+            Speaks = (voice, kind) => _sounds?.Say(voice, kind, cutsIn: true),
+        };
         (kit.Asks, kit.AsksFoe, kit.Meets) = (Ask, Meet, OpenPerson);
         _page.CanPlay(_playing);
         _page.Built += building => { if (_game is { } game) BuiltBox.Open(kit, open, game.Reading.Built(building), () => Inside(building)); };
