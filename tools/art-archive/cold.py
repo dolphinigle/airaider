@@ -10,7 +10,7 @@
 
 Only media (MEDIA below) goes; texts, tables and code stay where they are. Only `free --go` deletes anything local, and only a file
 whose bytes are the ones on Drive at that moment, and (--if-webp) that has its WebP from to_webp.py beside it.
-A list for --under names folders inside the root, one a line; a line that starts with "-" names a folder to leave out.
+A list for --under names folders or single files inside the root, one a line; a line that starts with "-" names a folder to leave out.
 A set's list (path, sha256, size) is in ~/airaider-data/art-archive/cold/sets and in Archives/airaider/_lists. An interrupted `store`
 carries on when run again. Sets that have not moved from Backblaze yet (move_b2.py) are restored from there.
 """
@@ -32,12 +32,13 @@ def digest(path):
 
 
 def media(root, under=None, ext=None):
-    """The media files of a folder; under: a text file naming the only folders inside it to take (and "-folder" to leave out)."""
+    """The media files of a folder; under: a text file naming the only folders and files inside it to take (and "-folder" to leave out)."""
     lines = [l.strip() for l in Path(under).read_text().splitlines() if l.strip()] if under else ['.']
     tops, out = [Path(root, l) for l in lines if l[0] != '-'], {Path(root, l[1:].strip()) for l in lines if l[0] == '-'}
-    if missing := [str(t) for t in [*tops, *out] if not t.is_dir()]: sys.exit(f'No such folder: {missing[:3]}')
+    if missing := [str(t) for t in [*tops, *out] if not t.exists()]: sys.exit(f'Not there: {missing[:3]}')
     kinds, seen = {'.' + e.strip('.').lower() for e in ext.split(',')} if ext else MEDIA, set()
-    for here, dirs, files in (w for t in tops for w in os.walk(t)):
+    single = ((t.parent, [], [t.name]) for t in tops if t.is_file())
+    for here, dirs, files in (*single, *(w for t in tops for w in os.walk(t))):
         dirs[:] = sorted(d for d in dirs if d != '.git' and Path(here, d) not in out)
         for f in sorted(files):
             p = Path(here, f)
