@@ -104,7 +104,7 @@ internal sealed partial class KitTrial
         game.Go(Goes.Quests);
         await Settle();
         Must(!open.IsGroundOnTop, "with one there is");
-        await Key(Godot.Key.Escape);
+        open.CloseAll();
     }
 
     /// <summary>The Jobs screen: somebody is dragged from the row onto a building's sign and back; then a building is told about, the list takes the page, and Escape undoes each.</summary>

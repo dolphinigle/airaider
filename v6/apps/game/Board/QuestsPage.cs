@@ -30,11 +30,11 @@ internal sealed partial class QuestsPage : Control, IOpenPage
     private readonly Playing _playing;
     private GoodsBarView? _goods;
 
-    public QuestsPage(KitTools kit, Playing playing, QuestAnswers answers, Action<Goes> goes, Action closes, Action toFort)
+    public QuestsPage(KitTools kit, Playing playing, QuestAnswers answers, Action<Goes> goes, Action helps, Action closes, Action toFort)
     {
         _playing = playing;
         _bar = new(kit, goes);
-        _board = new(kit, playing, answers, GoodOf, OpenSquad, closes);
+        _board = new(kit, playing, answers, GoodOf, OpenSquad, helps, closes);
         _squad = new(kit, playing, answers, toFort, () => ShowSquad(false)) { Visible = false };
     }
 
