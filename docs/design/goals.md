@@ -254,9 +254,10 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 1. Grow your company to 30 manpower
 1. Grow your company to 40 manpower
 
-**The first vacation**: from 143 Prestige; in order. Appears: when you reach 143 Prestige.
+**The first vacation**: from 271 Prestige (4701); in order. Appears: when you reach 271 Prestige.
 "Mercs without a job still use goods. On vacation they use almost none, but can’t level up."
 1. Build the Holiday Room. *Build the Hostel first.*
+1. Upgrade the Holiday Room to tier 2. *The first vacation place comes with tier 2.* (4699)
 1. Have a merc on vacation for a week
 
 **Old friends**: from 143 Prestige; in order. Appears: when you reach 143 Prestige.

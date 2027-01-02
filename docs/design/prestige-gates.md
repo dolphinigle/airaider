@@ -14,7 +14,8 @@
 | 51, tier 5 | 27 | Supply Room | 3★ recruit | Battle items (new, split from Well prepared) |
 | 77, tier 6 | 42 | Prison, Training Hall; behind the Prison all captives' and thralls' buildings, as before | 3.5★ relic | The first captive; Learning a skill (new, split from Looking for a skill) |
 | 102, tier 7 | 54 | Contracts Office, Envoy's Office | 3.5★ captive | The first contract; The first gift |
-| 143, tier 8 | 69 | Holiday Room, Mail Room | 4★ relic, a skill raised | The first vacation; Old friends |
+| 143, tier 8 | 69 | Mail Room | 4★ relic, a skill raised | Old friends |
+| 271, tier 10 | 102 | Holiday Room (moved from 143: D-1103 point 4701) | as before | The first vacation |
 
 - **Gone:** the chest at 11 Prestige, the potion at 22 (goods in its place, 4419), the chest at 25.
 - **What a building needs stays,** but for the Warehouse: it no longer needs the Relic Room. What opens hangs on a rung, not only on a tier.

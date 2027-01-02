@@ -7,8 +7,8 @@
 ## The rule
 
 - **Names:** final (4196), by tier: Holiday Room, Restful Holiday Room, Splendid Holiday Room, Suite, Royal Suite, Enchanted Suite. Upgrade: **Thralls Welcome.**
-- **Tiers 1 to 5 give one vacation slot each, so 5 at most** (4195). 4 at release, the fifth with tier 5 (FT-072).
-- **Tier 6 gives no slot: everybody idle who is not on vacation uses 25% less, mercs and thralls** (4195, 4230). *(Claude's:* for thralls too without Thralls Welcome, which is only about the places; of every need; a factor of its own like the 90%, and Morale as with it. *Test:* an idle merc on Normal: 1.00 × 0.75 × 0.75 = 0.56 of a good.)
+- **Tier 1 gives no vacation slot; every tier from the second gives one:** 0, 1, 2, 3, 4, 5 (4699; before that tiers 1 to 5 gave one each, 4195). 3 at release, with tiers 1 to 4; the others with tiers 5 and 6 (FT-072).
+- **Nothing makes everybody idle use less.** Tier 6's 25% for all idle people (4195, 4230) is gone (4699).
 - **A slot holds one merc or two thralls** (a thrall takes half, as with manpower).
 - **Only mercs at first.** *Thralls Welcome*, bought at tier 2, lets thralls in.
 - **On vacation:**
@@ -18,13 +18,13 @@
   - a thrall's Defiance doesn't count;
   - a merc still gets their wage.
 - **They still count as idle,** with a vacation icon on them wherever they are shown.
-- **Before tier 6 other idle people cost what they cost today,** and idle thralls keep their full Defiance. (A 50% cut for everybody idle from the start was in the first idea; the designer took it out.)
+- **Other idle people cost what they cost today,** and idle thralls keep their full Defiance. (A 50% cut for everybody idle from the start was in the first idea; the designer took it out.)
 - **More idle people than slots:** whoever has been idle longest goes first. In the room the player swaps who is on vacation.
 
 ## Where it is found
 
 - **Behind the Inn in the building tree,** beside the Training Hall and the [Mail Room](mail-room.md) (4161).
-- **Its goal, "The first vacation"** (4161): build the Holiday Room; have a merc on vacation for a week. It opens when 6 manpower is first **in use**, not when 6 is allowed ([goals.md](goals.md)).
+- **Its goal, "The first vacation"** (4161, 4699): build the Holiday Room; upgrade it to tier 2; have a merc on vacation for a week. It opens with the building, at 271 Prestige, tier 10 "Popular" (4701; [prestige-gates.md](prestige-gates.md)).
 - **Its screen:** [E-0776](../../experiments/E-0776-inside-the-holiday-room-and-the-mail-room-their-screens-as-a/README.md), a mock, **accepted** (4167); notes for the builder in [concept-art.md](concept-art.md). The vacation icon in it is the finished "Resting" one, a hammock *(Claude's)*.
 
 ## Details *(Claude's)*
@@ -42,8 +42,8 @@
 
 | Step | Gold | Goods | Prestige | What the player reads |
 |---|---|---|---|---|
-| Build | 15 | 4.21 wood | 0 | One merc without a job goes on vacation: 90% fewer goods, but no leveling up. |
-| Tier 2 | 23 | 2.89 clay, 2.89 hides | 0 | One more vacation place. |
+| Build | 15 | 4.21 wood | 0 | Nothing yet: the first vacation place comes with tier 2. |
+| Tier 2 | 23 | 2.89 clay, 2.89 hides | 0 | One merc without a job goes on vacation: 90% fewer goods, but no leveling up. |
 | *Thralls Welcome*, at tier 2 | 86 | 11.32 planks, 11.32 furniture | 0 | Thralls can go on vacation too. Two share one place. |
 | Tier 3 | 102 | 13.42 planks, 13.42 furniture | 0 | One more vacation place. |
 | Tier 4 | 246 | 32.37 rugs, 32.37 velvet | 0 | One more vacation place. |
@@ -52,7 +52,7 @@
 
 **Heard in it:** in E-0758 [`sounds/fort-rooms.json`](../../experiments/E-0758-the-sound-system-of-v6-every-kind-of-sound-the-content-needs/sounds/fort-rooms.json), `holiday-room-t1` to `-t4-below`: a creaking hammock, birds, leaves, a harp; two quiet ones have nothing; all from the finished list, no new recording. *(The words and the picks are Claude's; the picks from what the rooms' pictures will show.)*
 
-**What it is worth** *(Claude's sum, from the table's rows)*. The table counts 1, 3, 4 and 5 people without a job at levels 6, 11, 16 and 21, and what a merc uses of all needs there is worth 2.7, 4.4, 6.8 and 12.7 WP a week.
+**What it is worth** *(Claude's sum, from the table's rows; made before 4699, so each row now needs a room one tier higher, and the first place costs tiers 1 and 2 together: 38 gold and their goods)*. The table counts 1, 3, 4 and 5 people without a job at levels 6, 11, 16 and 21, and what a merc uses of all needs there is worth 2.7, 4.4, 6.8 and 12.7 WP a week.
 
 | Level | Places used | Saved a week | Of all the company makes | The last tier pays for itself in |
 |---|---|---|---|---|
