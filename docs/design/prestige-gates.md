@@ -5,11 +5,11 @@
 | Prestige | When | Opens | Reward | Goals that open |
 |---|---|---|---|---|
 | 0, tier 0 | week 1 | War Room (Gate and Dormitory stand) | the main character alone | The first quest |
-| 10, tier 1 | the end of week 1, by the Gate | Farm, Work Yard, the ten Prestige buildings | 2 recruits | Introduction to Fame, to Production, to Fortune |
+| 10, tier 1 | the end of week 1, by the Gate | Farm, Work Yard, the ten Prestige buildings | 2 recruits | Introduction to Fame, to Production |
 | 15, a step, no tier | the end of week 2, with one at work in a Prestige building | the Morale buildings | none | Introduction to Morale |
 | 22, tier 2 | about week 3 | Hostel; the workshops, Mine, Pasture, Hunter's Lodge | 10 wood, 10 water, 10 vegetables | The first recruit |
 | 25 | | Market | none | The Market |
-| 28, tier 3 | 9 | Warehouse | 5★ recruit | The first items |
+| 28, tier 3 | 9 | Warehouse | 5★ recruit | The first items; Introduction to Fortune (4719) |
 | 34, tier 4 | 15 | Relic Room | 3★ relic | The first relic; then Better relics |
 | 51, tier 5 | 27 | Supply Room | 3★ recruit | Battle items (new, split from Well prepared) |
 | 77, tier 6 | 42 | **The Gate's tier 2** (4702); Prison, Training Hall; behind the Prison all captives' and thralls' buildings, as before | 3.5★ relic | A better Gate; The first captive; Learning a skill (new, split from Looking for a skill) |

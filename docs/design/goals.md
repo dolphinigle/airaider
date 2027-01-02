@@ -293,9 +293,9 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 
 ## Fortune
 
-*What you win comes covered. It waits on Fortune until you open it.* **Unlocked:** when “The first recruit” is done.
+*What you win comes covered. It waits on Fortune until you open it.* **Unlocked:** when you reach 28 Prestige.
 
-**Introduction to Fortune**: after The first recruit; any order. Appears: when you win your first chest or relic.
+**Introduction to Fortune**: from 28 Prestige, after The first recruit; any order. Appears: when you reach 28 Prestige.
 "Chests and relics you win wait in Fortune, like recruits."
 - Open a treasure chest in Fortune
 - Reveal a relic in Fortune
