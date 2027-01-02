@@ -282,8 +282,13 @@ internal abstract partial class Scene : Control
     protected void Cheer(IEnumerable<int> whom)
     {
         const double Long = 3.6;
-        // Those who did it party, each as their own people, gender and skill or style (D-1103 points 4487, 4513), and the place's own treasures lie there.
-        Dictionary<string, string[]> own = new() { ["party"] = [.. Tools.Show.Squad.Select(goer => goer.Parties)], ["hoard"] = [.. new[] { 1, 2 }.Select(number => $"treasures/{Tools.Show.Quest.Place}-{number}")] };
+        // Those who did it party, each as their own people, gender and skill or style, with others by lot up to as many as there are places (D-1103 points
+        // 4451, 4487, 4513, 4720), and the place's own treasures lie there.
+        Dictionary<string, Filled> own = new()
+        {
+            ["party"] = new([.. Tools.Show.Squad.Select(goer => goer.Parties)], Tools.Show.AllParties),
+            ["hoard"] = new([.. new[] { 1, 2 }.Select(number => $"treasures/{Tools.Show.Quest.Place}-{number}")]),
+        };
         Title.Play(Tools, Time, Front, At, "quest-complete", Tools.Kit.Book.Say(Line.Of("playback/won")), stays: Long, own: own);
         Time.At(At, () =>
         {

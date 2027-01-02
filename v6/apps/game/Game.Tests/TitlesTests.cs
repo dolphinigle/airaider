@@ -73,6 +73,27 @@ public sealed class TitlesTests
         Assert.Equal([], new TestGame(GameModules.All()).Now.Defs<Look>().Select(GoerView.PartyOf).Distinct().Where(one => files.Find($"quest-ui/{one}") is null));
     }
 
+    /// <summary>However few went, as many party as there are places: those who did it, spread out, and others by lot (D-1103 point 4720).</summary>
+    [Theory]
+    [InlineData(1)]
+    [InlineData(2)]
+    [InlineData(3)]
+    [InlineData(6)]
+    public void ThePartyIsAlwaysFull(int went)
+    {
+        string[] everybody = [.. Enumerable.Range(0, 40).Select(number => $"{number}")], squad = everybody[5..(5 + went)];
+        for (int seed = 0; seed < 200; seed++)
+        {
+            string[] party = new Filled([.. squad, squad[0]], everybody).For(6, new(seed));
+            Assert.Equal(6, party.Distinct().Count());
+            Assert.Equal(6, party.Length);
+            int[] places = [.. squad.Select(one => Array.IndexOf(party, one))];
+            Assert.DoesNotContain(-1, places);
+            if (went is 2 or 3) Assert.All(places.Index(), one => Assert.Equal(one.Index, one.Item * went / 6));
+        }
+        Assert.Equal(["a"], new Filled(["a"]).For(2, new(1)));
+    }
+
     /// <summary>A title goes by its condition's key; one that is called otherwise would never be seen.</summary>
     [Fact]
     public void TheConditionsOfTheTitlesAreThere()
