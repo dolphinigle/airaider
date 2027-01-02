@@ -25,7 +25,7 @@ TABLE.update({
  'desert':{'ground':water('desert','the river')+sun(1620,490,260,50,'sun on the river')},
  'waterside':{'ground':water('waterside','the sea',strength=2)+sun(1160,540,760,70,'sun on the sea')},
  'marsh':{'ground':water('marsh','the still water',s=WARM)+[{'kind':'mist','gate':[960,345,1900,70],'color':'#dfe9f2','strength':1,'on':'haze over the far water'}]},
- 'tundra':{'ground':water('tundra','the cold lake',s=['summer','autumn'])+sun(1170,490,320,140,'sun on the lake',seasons=['summer']),'big45':fall(486,292,40,150,.183,'the waterfall on the left',['summer','autumn'])+fall(1800,207,30,190,.183,'the waterfall on the right',['summer','autumn'])},
+ 'tundra':{'ground':water('tundra','the cold lake',s=['summer','autumn'])+sun(1170,490,320,140,'sun on the lake',seasons=['summer']),'big45':fall(486,292,40,150,.183,'the waterfall on the left',WARM)+fall(1800,207,30,190,.183,'the waterfall on the right',WARM)},
  'volcanic':{'ground':[{'kind':'embers','gate':[1700,525,360,60],'color':'#ff8a2a','strength':1,'on':'the pool of lava'}],'big12':[{'kind':'lava','gate':[1895,470,26,90],'color':'#ff8a2a','strength':2,'top':1,'share':.055,'on':'the fall of lava'}]}})
 def go(n):
     import see; land,season=n.rsplit('-',1); f=D+n+'/out/near.json'; J=json.load(open(f)); P,sc=see.place(4000,-392,1.2)[:2]; k=0
