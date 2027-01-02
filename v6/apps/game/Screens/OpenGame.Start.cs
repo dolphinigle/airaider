@@ -1,12 +1,16 @@
 using System.Text.Json;
 using Misfits.Content;
+using Misfits.Core;
 using Misfits.Epithets;
+using Misfits.Events;
 using Misfits.Fort;
+using Misfits.Game.Journal;
 using Misfits.Game.Kit.Layers;
 using Misfits.Game.Screens.Start;
 using Misfits.NewGame;
 using Misfits.Records;
 using Misfits.Session;
+using Misfits.Units;
 using Misfits.Views;
 
 namespace Misfits.Game.Screens;
@@ -73,6 +77,18 @@ internal sealed partial class OpenGame
             ProfileRule.On<StepDone>((_, done) => [Kept.NameOf(done)]),
             ProfileRule.On<EpithetEarned>((_, earned) => [Kept.NameOf(earned)]),
             ProfileRule.On<DecorationWon>((_, won) => [Kept.NameOf(won)]),
+            .. Found.Facts.Select(fact => new ProfileRule(fact, Found.By) { With = NamesFor }),
         ],
     };
+
+    /// <summary>Whom a story was about, and who came with a face: in the Journal they keep their names, in every later game.</summary>
+    private IReadOnlyDictionary<string, string>? NamesFor(Reading reading, Fact fact) => fact switch
+    {
+        EventCame came when reading.NewsStory(came.Story) is { } story => _stories.NamesIn(reading, story),
+        UnitJoined joined => Named(reading, joined.Unit),
+        StandingChanged changed => Named(reading, changed.Unit),
+        _ => null,
+    };
+
+    private static Dictionary<string, string> Named(Reading reading, Id<Unit> unit) => new() { [JournalWords.Who] = reading.Unit(unit).Name.Given };
 }
