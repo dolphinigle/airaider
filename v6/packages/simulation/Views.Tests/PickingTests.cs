@@ -45,6 +45,18 @@ public sealed class PickingTests
         Assert.Equal([late, old], game.Now.CaptiveList().By(new([], new(SortKind.Newest))).Select(person => person.Unit));
     }
 
+    /// <summary>A captive joins when they become one of us, not when they are caught (D-1103 point 4777).</summary>
+    [Fact]
+    public void WhoeverJoinedFirstStandsFirst()
+    {
+        TestGame game = New();
+        Id<Unit> caught = game.JoinsPlain(Standing.Captive, "melee", 9), first = game.JoinsPlain(Standing.Merc, "melee", 1);
+        game.NextWeek();
+        game.Do(change => change.ChangeStanding(caught, Standing.Thrall));
+        Id<Unit> late = game.JoinsPlain(Standing.Merc, "melee", 20);
+        Assert.Equal([first, caught, late], game.Now.Roster().By(new([], new(SortKind.Joined))).Select(person => person.Unit));
+    }
+
     [Fact]
     public void WhoWorksTogetherStandsTogether()
     {

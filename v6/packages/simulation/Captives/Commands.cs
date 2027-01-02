@@ -16,5 +16,5 @@ public sealed record Convert(Id<Unit> Captive, Standing As, Id<Unit> Teacher) : 
     public Id<Lesson>? InsteadOf { get; init; }
 }
 
-/// <summary>A thrall is a captive again, at once.</summary>
+/// <summary>A thrall is a captive again when the week ends. Until then they work on, and can stay (D-1103 point 4788).</summary>
 public sealed record SendToPens(Id<Unit> Thrall) : Command;

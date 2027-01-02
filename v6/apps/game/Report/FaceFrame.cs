@@ -17,10 +17,11 @@ internal sealed partial class FaceFrame : Control
     private const float Lock = .4f;
 
     /// <param name="isHurt">They came home with a new wound.</param>
-    public FaceFrame(KitTools kit, FaceView who, float side, bool isHurt = false)
+    /// <param name="tip">None: who it is.</param>
+    public FaceFrame(KitTools kit, FaceView who, float side, bool isHurt = false, Tip? tip = null)
     {
         (Size, MouseFilter) = (new(side, side), MouseFilterEnum.Pass);
-        this.Tells(kit, new Tip(Line.Of("report/who", ("who", new Somebody(who.Unit)))));
+        this.Tells(kit, tip ?? new Tip(Line.Of("report/who", ("who", new Somebody(who.Unit)))));
         this.Meets(kit, who.Unit, onLeft: true);
         AddChild(new RarityFace(kit, who.Look.Name, who.Star, Size) { IsHurt = isHurt });
     }

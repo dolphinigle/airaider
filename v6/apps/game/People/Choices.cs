@@ -18,7 +18,7 @@ internal static class Choices
         List<SortBy> orders = people.Any(person => person.Learns is not null) ? [new(SortKind.Gain), SortBy.Level, new(SortKind.Place), new(SortKind.Spirits)]
             : people.Any(person => person.Standing == Units.Standing.Retired) ? [new(SortKind.Newest), SortBy.Level]
             : people.Any(person => person.Captive is not null) ? [new(SortKind.Newest), SortBy.Level, new(SortKind.Price), new(SortKind.Obedience)]
-            : [SortBy.Level, new(SortKind.Place), new(SortKind.Spirits)];
+            : [new(SortKind.Joined), SortBy.Level, new(SortKind.Place), new(SortKind.Spirits)];
         if (kit.Book.Game is not { } game) return orders;
         orders.AddRange(game.Defs<AttributeKind>().OrderBy(attribute => attribute.Order).Select(attribute => new SortBy(SortKind.Attribute, attribute.Key.Name)));
         orders.AddRange(game.Defs<Skill>().OrderBy(skill => skill.Group).ThenBy(skill => skill.Key).Select(skill => new SortBy(SortKind.Skill, skill.Key.Name)));
@@ -53,7 +53,7 @@ internal static class Choices
         SortKind.Place => Signs.Numbers + "work",
         SortKind.Price => Signs.Numbers + "gold",
         SortKind.Obedience => Signs.Numbers + "obedience",
-        SortKind.Newest => "time/calendar",
+        SortKind.Newest or SortKind.Joined => "time/calendar",
         SortKind.Gain => Signs.Is + "teaching",
         _ => Signs.Skills + order.Of,
     };
@@ -66,6 +66,7 @@ internal static class Choices
         SortKind.Price => Line.Of("people/price"),
         SortKind.Obedience => Line.Of("people/obedience"),
         SortKind.Newest => Line.Of("people/newest"),
+        SortKind.Joined => Line.Of("people/joined"),
         SortKind.Gain => Line.Of("people/most-to-gain"),
         SortKind.Attribute => Line.Of($"units/attributes/{order.Of}/name"),
         _ => Line.Of($"units/skills/{order.Of}/name"),

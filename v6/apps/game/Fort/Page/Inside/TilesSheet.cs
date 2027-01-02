@@ -119,11 +119,11 @@ internal sealed partial class SumLine : HBoxContainer
         MouseFilter = MouseFilterEnum.Ignore;
         AddThemeConstantOverride("separation", 9);
         AddChild(new Icon(kit, sum.Skill is { } skill ? Signs.Of(skill.Key) : Signs.Numbers + "manpower", sum.Skill?.Name) { CustomMinimumSize = new(44, 44) });
-        Add(Numbers.Exact(sum.Work), TextSize.Heading, Colours.Ink);
+        Add(Numbers.Fine(sum.Work), TextSize.Heading, Colours.Ink);
         Add(Numbers.Times(sum.Effectiveness), TextSize.Heading, Colours.Ink);
         Add("=", TextSize.Strong, Colours.Faint);
         AddChild(new Icon(kit, Signs.Numbers + "work", Line.Of("fort-page/inside/output")) { CustomMinimumSize = new(44, 44) });
-        Add(Numbers.Exact(sum.Output), TextSize.Title, Colours.Ink);
+        Add(Numbers.Fine(sum.Output), TextSize.Title, Colours.Ink);
 
         void Add(string says, TextSize size, Color ink) => AddChild(new Words(says, size, Weight.Heavy) { Ink = ink });
     }

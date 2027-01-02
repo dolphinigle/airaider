@@ -32,7 +32,7 @@ internal abstract partial class DarkCard : Control
     protected string Say(Line line) => _kit.Book.Say(line);
 
     /// <param name="key">"skills-and-attributes/melee".</param>
-    protected void Sign(string key, Rect2 where) => AddChild(new Icon(_kit, key, null) { CustomMinimumSize = Vector2.Zero, Position = where.Position, Size = where.Size });
+    protected void Sign(string key, Rect2 where, Topic? thing = null) => AddChild(new Icon(_kit, key, null) { Is = thing, CustomMinimumSize = Vector2.Zero, Position = where.Position, Size = where.Size });
 
     /// <summary>A well for one fact; the one that counts most is lit gold.</summary>
     protected void Hole(Rect2 where, bool isMain) => Ink.Frame(where, isMain ? MainGround : Well, isMain ? MainLine : Line, isMain ? 3 : 2, 10);
@@ -60,7 +60,7 @@ internal abstract partial class DarkCard : Control
                 foreach ((MarkView mark, float wide) in row)
                 {
                     Hole(new(x, y, wide, high), isMain: false);
-                    Sign(Signs.Of(mark, who.Gender), new(x + 4, y + 2, high - 4, high - 4));
+                    Sign(Signs.Of(mark, who.Gender), new(x + 4, y + 2, high - 4, high - 4), new Topic.OfMark(mark.Kind, mark.Key, who.Gender));
                     Ink.Text(Say(mark.Name), new(x + high + 3, y, wide - high - 6, high), size, Colours.OnDark, Weight.Bold);
                     x += wide + Gap;
                 }

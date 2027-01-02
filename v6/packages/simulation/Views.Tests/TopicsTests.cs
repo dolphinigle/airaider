@@ -31,6 +31,7 @@ public sealed class TopicsTests
             .. now.Defs<Need>().Select(need => new Topic.OfNeed(need.Key)),
             .. now.Defs<Misfits.Factions.Faction>().Select(faction => new Topic.OfFaction(faction.Key)),
             .. now.Defs<Misfits.Quests.QuestCondition>().Select(condition => new Topic.OfCondition(condition.Key)),
+            new Topic.OfOwnBonus(new("museum")),
             .. now.Defs<Misfits.Epithets.Epithet>().Select(epithet => new Topic.OfEpithet(epithet.Key)),
             .. now.Defs<UpgradeKind>().Select(upgrade => new Topic.OfUpgrade(upgrade.Key)),
             .. now.Defs<Misfits.Items.ItemKind>().Where(item => item.Stars.Count == 0 && item.NamesSkill == Misfits.Items.NamesSkill.Never).Select(item => new Topic.OfItem(new(item.Key))),

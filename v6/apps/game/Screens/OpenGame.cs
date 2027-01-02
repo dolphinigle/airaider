@@ -119,7 +119,7 @@ internal sealed partial class OpenGame : Node
             Greetings = faction => _game is { } game ? _envoys.GreetingsOf(game.Reading, faction) : [],
             Speaks = (voice, kind) => _sounds?.Say(voice, kind, cutsIn: true),
         };
-        (kit.Asks, kit.AsksFoe, kit.Meets) = (Ask, Meet, OpenPerson);
+        (kit.Asks, kit.Explains, kit.AsksFoe, kit.Meets) = (Ask, InShort, Meet, OpenPerson);
         _page.CanPlay(_playing);
         _page.Built += building => { if (_game is { } game) BuiltBox.Open(kit, open, game.Reading.Built(building), () => Inside(building)); };
         _title = new(kit, new(Load, NewCompany, () => _boxes.OpenLoad(isInGame: false), _options.Open, () => GetTree().Quit())) { Visible = false };

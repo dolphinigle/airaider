@@ -8,7 +8,8 @@ namespace Misfits.Captives;
 /// <summary>Where captives are kept, what they are worth, and who is on the list.</summary>
 public static class Pens
 {
-    public static int FreePens(this Reading reading) => Math.Max(0, reading.AllPens() - reading.Captives().Count);
+    /// <summary>Whoever goes back there this week has their place already.</summary>
+    public static int FreePens(this Reading reading) => Math.Max(0, reading.AllPens() - reading.Captives().Count - reading.Thralls().Count(thrall => reading.LeavesBy(thrall) == Departure.BackToPens));
 
     public static int AllPens(this Reading reading) => reading.Able<HoldsCaptives>().Sum(pens => pens.Ability.Each * reading.RoomsOf(pens.Building.Kind).Count);
 
@@ -34,16 +35,16 @@ public static class Pens
                 : reading.WhyOnTheRun(send.Thrall) is { } away ? away
                 : reading.WhyNotLeave(send.Thrall) is { } leaves ? leaves
                 : reading.FreePens() == 0 ? Refusal.Because("captives/no-pen") : null,
-            (change, send) =>
-            {
-                change.ChangeStanding(send.Thrall, Standing.Captive);
-                change.Tell(new SentToPens(send.Thrall));
-            });
-        to.Offer<Id<Unit>>((reading, unit) => reading.Unit(unit).Standing == Standing.Thrall ? [new SendToPens(unit)] : []);
+            (change, send) => change.SetLeaving(send.Thrall, Departure.BackToPens));
+        to.Offer<Id<Unit>>((reading, unit) => reading.Unit(unit).Standing == Standing.Thrall && reading.LeavesBy(unit) is null ? [new SendToPens(unit)] : []);
         to.Forbid<Demolish>((reading, demolish) => reading.BuildingAt(demolish.Room) is { } building
             && reading.Able<HoldsCaptives>().Any(pens => pens.Building.Kind == building && reading.FreePens() < pens.Ability.Each) ? Refusal.Because("captives/pens-in-use") : null);
         to.Hear<UnitJoined>((change, joined) => Begin(change, joined.Unit, joined.As));
-        to.Hear<StandingChanged>((change, changed) => Begin(change, changed.Unit, changed.To));
+        to.Hear<StandingChanged>((change, changed) =>
+        {
+            Begin(change, changed.Unit, changed.To);
+            if (changed is { From: Standing.Thrall, To: Standing.Captive }) change.Tell(new SentToPens(changed.Unit));
+        });
         to.Hear<UnitLeft>((change, left) =>
         {
             Forget(change, left.Unit);

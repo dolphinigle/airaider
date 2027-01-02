@@ -16,7 +16,8 @@ internal sealed partial class HomePicture : Control
     /// <summary>So much whoever steps out of it needs below its frame.</summary>
     public const float Under = 26;
     // How the homes were painted: twice as wide as high, and so large and so low a grown man stands in them (assets, v6/homes/homes.json).
-    private const float Shape = 2, Person = 190, PersonHigh = .74f, Feet = .96f;
+    public const float Shape = 2;
+    private const float Person = 190, PersonHigh = .74f, Feet = .96f;
     private const float Frame = 3, OverTheHead = 12, StepsOutHigh = .86f, MostSteppingOut = 390, Outline = 4, ShadowFlat = .2f, ShadowWide = .8f;
     private static readonly GradientTexture2D Soft = new()
     {

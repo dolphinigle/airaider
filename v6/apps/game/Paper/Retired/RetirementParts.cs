@@ -23,6 +23,7 @@ internal static class RetirementParts
         {
             Did = story.Mood is { } weeks ? [new(Signs.Numbers + "morale", kit.Book.Say(Line.Of("mail-room/low-morale")), weeks, Colours.Bad)] : [],
             Foot = foot,
+            Shape = HomePicture.Shape,
             IsFootSideBySide = size != StorySize.Half,
         };
     }

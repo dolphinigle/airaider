@@ -5,7 +5,6 @@
     "week": "Week {week}",
     "weeks": "{weeks} wk",
     "calendar": "Calendar",
-    "raid": "Weeks until the next raid",
     "tier": "Prestige tier",
     "gold": "Gold",
     "prestige": "Free Prestige, weeks of grace, way to the next reward",
@@ -131,7 +130,6 @@
     "needs": "Needs",
     "toggles": "Toggles",
     "taken-along": "Taken on a quest",
-    "made-into": "Made into",
     "building": "Building",
     "rooms-and-tiers": "New rooms and higher tiers",
     "not-built": "{building}, not built",
@@ -212,6 +210,7 @@
     "most-stars": "Most stars: level {level}"
   },
   "inside": {
+    "what-is-it": "?",
     "tiles": "Work",
     "room": "Inside",
     "buy-goods": "Buy goods",

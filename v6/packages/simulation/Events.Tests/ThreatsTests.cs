@@ -29,6 +29,7 @@ public sealed class ThreatsTests
         Assert.Equal((Origin.AtHome, _game.Now.Week() + 3, came.By), (card.Origin, card.LastWeek, _game.Now.EnemyOf(card)));
         Assert.Equal(new Raiders(came.By), _game.Now.ThreatOf(card.Id));
         Assert.Contains(came.By, _game.Now.The<EventNumbers>().Raids.By);
+        Assert.Equal(new(new MovesGold(Way.Down), Line.Of("events/would-take", ("amount", Raids.Takes(_game.Now, card)))), story.Did[0]);
     }
 
     [Fact]

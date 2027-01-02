@@ -16,11 +16,11 @@ namespace Misfits.Game.Fame;
 
 /// <summary>
 /// The Prestige menu (concept-art.md, "The Prestige screens"), a gallery of its own: at the left what there is of it, at the right every tier with its painting and
-/// what its steps give. It opens at the tier the company holds.
+/// what its steps give. It opens with the next tier lowest and the one the company holds above it (D-1103 point 4813).
 /// </summary>
 internal sealed partial class PrestigeMenu : Control, IOpenPage
 {
-    private const float Wide = 1920, High = 1080, WallLeft = 530, WallTop = 158, WallRight = 1866, RowGap = 4;
+    private const float Wide = 1920, High = 1080, WallLeft = 530, WallTop = 150, WallRight = 1866, RowGap = 4;
     // The carved panel is part of the painted wall.
     private static readonly Rect2 Panel = new(62, 118, 348, 808);
 
@@ -35,6 +35,7 @@ internal sealed partial class PrestigeMenu : Control, IOpenPage
     private readonly ScrollList _wall;
     private readonly WordButton _earlier;
     private readonly SignButton _toNow;
+    private readonly Control _back;
     private PaintingOpened? _opened;
     private PrestigePageView? _shown;
     private (Amount, Key<Season>)? _beside;
@@ -43,6 +44,7 @@ internal sealed partial class PrestigeMenu : Control, IOpenPage
     {
         (_kit, _playing, _paintings) = (kit, playing, paintings);
         _bar = new(kit, goes);
+        _back = WayBack.Of(kit, closes);
         _around = new(kit, "prestige/menu-gallery", fills: true) { Modulate = new(.3f, .27f, .27f) };
         // The top bar lies over the topmost of the painted beam.
         Lie(new PictureBox(kit, "prestige/menu-gallery"), new(0, TopBar.High / 2, Wide, High));
@@ -50,14 +52,14 @@ internal sealed partial class PrestigeMenu : Control, IOpenPage
         Lie(_wall = new(kit, TierRow.High, () => new TierRow(kit, paintings, LookAt), (row, at) => ((TierRow)row).Show(_shown!, at), Line.Of("prestige/nobody-knows-us")) { Gap = RowGap }, new(WallLeft, WallTop, WallRight - WallLeft, High - WallTop));
         Lie(_earlier = new(kit, Line.Of("prestige/earlier"), () => _wall.ScrollTo(_wall.Place - 2 * (TierRow.High + RowGap)), size: ButtonSize.Small), new((WallLeft + WallRight) / 2 - 90, 62, 180, 46));
         Lie(_toNow = SignButton.WithIcon(kit, Signs.Numbers + "prestige", Line.Of("prestige/to-now"), ToNow, 64), new(WallRight - 24, High - 96, 64, 64));
-        AddChild(WayBack.Of(kit, closes));
         _wall.Scrolled += ShowWays;
         _paintings.Came += ShowPaintings;
     }
 
     public override void _Ready()
     {
-        foreach (Control part in new Control[] { _around, _sheet, _bar }) AddChild(part);
+        // The way back last: whatever lies over it takes its clicks.
+        foreach (Control part in new Control[] { _around, _sheet, _bar, _back }) AddChild(part);
         Resized += Place;
         Place();
     }
@@ -81,13 +83,19 @@ internal sealed partial class PrestigeMenu : Control, IOpenPage
     }
 
     /// <summary>To the row of the tier that is held.</summary>
-    internal void ToNow() => _wall.ScrollTo((_shown?.Now ?? 0) * (TierRow.High + RowGap));
+    internal void ToNow() => _wall.ScrollTo(Above * (TierRow.High + RowGap));
+
+    /// <summary>Three rows are in sight, and the tier that is held is the middle one.</summary>
+    private int Above => Math.Max(0, (_shown?.Now ?? 0) - 1);
 
     internal void LookAt(TierOnWall tier)
     {
         StepBack();
-        AddChild(_opened = new(_kit, tier, _paintings.Of(tier.Key), () => StepBack()));
+        TierOnWall[] painted = [.. _shown!.Tiers.Where(one => one == tier || one.Week is not null && _paintings.Has(one.Key))];
+        _opened = new(_kit, _paintings, painted, Array.IndexOf(painted, tier), () => StepBack());
+        // Before it is in the tree: there it would keep the size it has, which is none (D-1103 point 4804).
         _opened.SetAnchorsPreset(LayoutPreset.FullRect);
+        AddChild(_opened);
     }
 
     private void Show(PrestigePageView view, Amount change, Key<Season> season)
@@ -111,7 +119,7 @@ internal sealed partial class PrestigeMenu : Control, IOpenPage
     private void ShowWays()
     {
         _earlier.Visible = _wall.First > 0;
-        _toNow.Visible = Math.Abs(_wall.First - (_shown?.Now ?? 0)) > 1;
+        _toNow.Visible = Math.Abs(_wall.First - Above) > 1;
     }
 
     private void Place()

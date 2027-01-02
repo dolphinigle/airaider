@@ -101,32 +101,3 @@ internal sealed partial class BuildsRow : UseCard
         foreach ((int at, int tier) in tiers.Index()) AddChild(new TierBanner(tier, 24) { Position = new(size.X - banners + at * 30, 8) });
     }
 }
-
-/// <summary>A good it is made into, with the sign of where.</summary>
-internal sealed partial class MadeTile : Pressable
-{
-    private readonly bool _isToCome;
-
-    public MadeTile(KitTools kit, UseView use, Vector2 size, Action opens) : base(kit, opens)
-    {
-        (_isToCome, CustomMinimumSize, Size) = (use.State == UseState.NotYet, size, size);
-        Tip = new(use.Name, use.WhereName);
-        Put(new Icon(kit, "goods/" + use.Into, null) { IsGrey = _isToCome }, new(26, 6, size.X - 36, size.X - 42));
-        Put(new Icon(kit, Signs.Of(use.Where), null) { IsGrey = _isToCome }, new(4, 42, 40, 40));
-        Put(new Words(kit, use.Name, TextSize.Small, Weight.Bold) { GivesWay = true, Align = HorizontalAlignment.Center, Ink = _isToCome ? Colours.Faint : Colours.Ink }, new(5, size.Y - 38, size.X - 10, 34));
-        if (_isToCome) UseRow.Lock(kit, this, use.Tier, new(4, 3));
-    }
-
-    public override void _Draw()
-    {
-        UseCard.Ground(this, Size, _isToCome, State is PressState.Under or PressState.Pressed);
-        DrawFocus(new Rect2(Vector2.Zero, Size).Grow(-4));
-    }
-
-    private void Put(Control part, Rect2 where)
-    {
-        (part.CustomMinimumSize, part.MouseFilter) = (Vector2.Zero, MouseFilterEnum.Ignore);
-        AddChild(part);
-        (part.Position, part.Size) = (where.Position, where.Size);
-    }
-}

@@ -11,7 +11,7 @@ namespace Misfits.Game.Paper.Year;
 internal sealed partial class EditionMiddle : Control
 {
     // Measured in the accepted picture, in shares of the middle.
-    private const float GreatestWide = .68f, GreatestHigh = .61f, SaysWide = .64f;
+    private const float GreatestWide = .68f, SaysWide = .64f;
     private const float Title = 74, Foot = 108, Gap = 14, Rule = 12, Face = 96;
     private const int InARow = 2;
 
@@ -19,7 +19,7 @@ internal sealed partial class EditionMiddle : Control
     {
         (Size, MouseFilter) = (size, MouseFilterEnum.Ignore);
         AddChild(new Words(kit.Book.Say(ToldWords.TitleOf(edition.Year)).ToUpperInvariant(), TextSize.Key, Weight.Heavy) { Align = HorizontalAlignment.Center, GivesWay = true, Size = new(size.X, Title) });
-        float top = Title + Rule, room = size.Y - top - Foot - 2 * Gap, left = MathF.Round(size.X * GreatestWide), high = MathF.Round(room * GreatestHigh);
+        float top = Title + Rule, room = size.Y - top - Foot - 2 * Gap, left = MathF.Round(size.X * GreatestWide), high = MathF.Round((left - 6) / StoryPicture.Shape);
         if (edition.Greatest is { } greatest && texts.Told.GetValueOrDefault(greatest.Story) is { } words)
             AddChild(new TitledPicture(kit, greatest.Story, words, greatest.Season, TextSize.Title) { Position = new(3, top), Size = new(left - 6, high) });
         People(new(left + Gap, top, size.X - left - Gap, high));

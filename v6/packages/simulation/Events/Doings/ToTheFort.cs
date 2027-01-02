@@ -19,14 +19,7 @@ internal static class ToTheFort
         if (find.People is { } people) wanted = wanted with { Leans = [new Units.PeopleLean(doing.Now.The<FindNumbers>().Sure, people)] };
         if (doing.GenderOf(find) is { } gender) wanted = wanted with { Leans = [.. wanted.Leans, new Units.GenderLean(doing.Now.The<FindNumbers>().Sure, gender)] };
         doing.Change.AddCovered(wanted, new(Doing.Why(doing.Now), WeWereThere: false));
-        (string, Said) stars = ("stars", Amount.Of(wanted.Star.Whole));
-        return new(find, find.Kind switch
-        {
-            FindKind.Relic => Line.Of("events/brings-relic", stars),
-            FindKind.Chest => Line.Of("events/brings-chest", stars),
-            FindKind.Captive => Line.Of("events/brings-captive", stars),
-            _ => Line.Of("events/brings-recruit", stars),
-        });
+        return new(find, Given.Says(find.Kind, wanted.Star));
     }
 
     public static Deed Bring(Doing doing, BringsItem item)

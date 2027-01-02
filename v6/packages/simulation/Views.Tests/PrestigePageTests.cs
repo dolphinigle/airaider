@@ -20,14 +20,29 @@ public sealed class PrestigePageTests
     [Fact]
     public void EveryStepStandsOnOneTierInItsOrder()
     {
-        PrestigePageView page = Company.New().Now.PrestigePage();
+        TestGame game = Company.New();
+        Reaches(game, game.Now.Tiers()[^1]);
+        PrestigePageView page = game.Now.PrestigePage();
         RungView[] steps = [.. page.Tiers.SelectMany(tier => tier.Rungs)];
-        Assert.Equal(Company.New().Now.Rungs().Count, steps.Length);
+        Assert.Equal(game.Now.Rungs().Count, steps.Length);
         Assert.Equal(steps.Select(step => step.At).Order(), steps.Select(step => step.At));
         Assert.Equal(page.Tiers.Select(tier => tier.Order).Order(), page.Tiers.Select(tier => tier.Order));
         Assert.All(page.Tiers, tier => Assert.NotEmpty(tier.Rungs));
         Assert.All(steps, step => Assert.True(step.Gives.Count + step.Opens.Count > 0 || step.Manpower > Amount.Zero, step.Key.Name));
     }
+
+    /// <summary>What comes after the next tier nobody is told (D-1103 point 4813).</summary>
+    [Fact]
+    public void TheWallEndsWithTheNextTier()
+    {
+        TestGame game = Company.New();
+        Assert.Equal([1, 2], game.Now.PrestigePage().Tiers.Select(tier => tier.Order));
+        Tier third = game.Now.Tiers().First(tier => tier.Order == 3);
+        Reaches(game, third);
+        Assert.Equal([1, 2, 3, 4], game.Now.PrestigePage().Tiers.Select(tier => tier.Order));
+    }
+
+    private static void Reaches(TestGame game, Tier tier) => game.Do(change => change.HasReached((int)(change.Now.Def(tier.From!.Value).At.Hundredths / 100)));
 
     /// <summary>In a fort with everything there are as many sums as in the top bar.</summary>
     [Fact]

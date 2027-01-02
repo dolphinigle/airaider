@@ -24,6 +24,8 @@ public sealed record PersonView(
     public Key<BuildingKind>? Place { get; init; }
     /// <summary>The room they are shown in: where they work, else the Common Room; a captive in the Prison.</summary>
     public required SceneView Scene { get; init; }
+    /// <summary>The week in which they became one of us: a captive, when they were won over or made a thrall. None: they aren't.</summary>
+    public int? Joined { get; init; }
     public bool IsPatient { get; init; }
     public bool IsIdle { get; init; }
     /// <summary>The hammock beside their name (4154).</summary>
@@ -66,7 +68,7 @@ public sealed record SkillView(Key<Skill> Skill, int Own, Amount Now, Star Star,
 }
 
 /// <summary>The red stamp over the face of somebody who isn't to be had (3713, 3715).</summary>
-public enum StampKind { OnQuest, OnLoan, Away, Busy, Sold, Leaves, Retires }
+public enum StampKind { OnQuest, OnLoan, Away, Busy, Sold, Leaves, Retires, ToPens }
 
 /// <param name="Weeks">Until they are back, with this one. None: nobody knows, or it is over with this week.</param>
 public sealed record StampView(StampKind Kind, Line Why, int? Weeks);
@@ -114,6 +116,7 @@ public static class PeopleShown
         {
             Place = place,
             Scene = Scene(reading, isCaptive || !isOurs && unit.MadeAs == Standing.Captive ? Prison : place ?? CommonRoom),
+            Joined = isHere ? unit.StandingSince ?? unit.Joined : null,
             IsPatient = reading.IsPatient(id),
             IsIdle = reading.IsIdle(id),
             IsOnVacation = reading.IsOnVacation(id),
@@ -146,7 +149,7 @@ public static class PeopleShown
 
     private static StampView? Stamp(Reading reading, Id<Unit> unit)
     {
-        if (reading.LeavesBy(unit) is { } leaves) return new(leaves switch { Departure.Sold => StampKind.Sold, Departure.Retired => StampKind.Retires, _ => StampKind.Leaves }, Line.Of("people/leaves-this-week"), Weeks: null);
+        if (reading.LeavesBy(unit) is { } leaves) return new(leaves switch { Departure.Sold => StampKind.Sold, Departure.Retired => StampKind.Retires, Departure.BackToPens => StampKind.ToPens, _ => StampKind.Leaves }, leaves == Departure.BackToPens ? Line.Of("people/to-pens-this-week") : Line.Of("people/leaves-this-week"), Weeks: null);
         if (reading.WaitingOf(unit) is { IsTurnedAway: true }) return new(StampKind.Leaves, Line.Of("people/leaves-this-week"), Weeks: null);
         if (reading.IsForSale(unit)) return new(StampKind.Sold, Line.Of("people/leaves-this-week"), Weeks: null);
         if (reading.DutyOf(unit) is not { IsAway: true } duty) return null;

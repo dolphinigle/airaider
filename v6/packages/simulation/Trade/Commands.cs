@@ -10,10 +10,6 @@ public sealed record BuyGoods(Seq<Price> Goods) : Command;
 /// <summary>What is missing for something, and then the thing itself.</summary>
 public sealed record BuyMissing(Command For) : Command;
 
-/// <summary>For the season in which the Market is shut, as far as the gold goes.</summary>
-/// <param name="AWeek">What the fort will lack in a week of it. The forecast knows; the most needed first.</param>
-public sealed record StockUp(Seq<Price> AWeek) : Command;
-
 /// <summary>The goods are put aside, and go at the end of the week.</summary>
 public sealed record Deliver(Id<SideQuest> For) : Command;
 

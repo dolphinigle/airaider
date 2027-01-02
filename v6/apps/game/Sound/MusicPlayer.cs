@@ -51,12 +51,13 @@ public sealed partial class MusicPlayer : Node
     /// <summary><see cref="Named"/> is another.</summary>
     public event Action? Changed;
 
-    public void AtHome(string season)
+    /// <param name="beginsAnew">With a piece drawn by lot, not with the one that was broken off.</param>
+    public void AtHome(string season, bool beginsAnew = false)
     {
         if (!Goes($"home/{season}"))
             return;
         _season = season;
-        if (_brokenOff is var (inSeason, piece, at) && inSeason == season)
+        if (!beginsAnew && _brokenOff is var (inSeason, piece, at) && inSeason == season)
             Play(piece, at, loop: false);
         else
             NextAtHome();

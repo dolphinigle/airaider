@@ -100,6 +100,11 @@ internal sealed partial class EndWeekPage : Control, IOpenPage
             _left.AddChild(row);
             y += BigRow.High;
         }
+        if (view.Goodbyes.Count > 0)
+        {
+            _left.AddChild(new GoodbyeRow(_kit, view.Goodbyes, _ways, LeftWide) { Position = new(0, y) });
+            y += GoodbyeRow.High;
+        }
         y += 14;
         bool isMore = view.Small.Count > MostSmall;
         SmallTrouble[] small = [.. view.Small.Take(isMore ? MostSmall - 1 : MostSmall)];
@@ -108,7 +113,7 @@ internal sealed partial class EndWeekPage : Control, IOpenPage
         if (isMore) Lie(_left, new Words(_kit, Line.Of("end-week/more", ("many", Amount.Of(view.Small.Count - small.Length))), TextSize.Strong, Weight.Bold) { Ink = Colours.Faint }, new(half + 30, y + 2 * (SmallRow.High + 8), half - 30, SmallRow.High));
         y += (small.Length + (isMore ? 2 : 1)) / 2 * (SmallRow.High + 8);
         // A short list has the woodcut under it; with nothing on it, it says so.
-        bool isWell = view.Big.Count == 0 && small.All(one => one is SmallTrouble.SideQuestEnds);
+        bool isWell = view.Big.Count == 0 && small.All(one => one.IsNews);
         if (isWell)
         {
             Lie(_left, new Words(_kit, view.Quest?.IsReady == true ? Line.Of("end-week/all-is-well") : Line.Of("end-week/nothing-else"), TextSize.Key, Weight.Heavy) { Ink = Colours.High, Align = HorizontalAlignment.Center }, new(0, y + 10, LeftWide, 80));

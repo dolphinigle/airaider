@@ -289,6 +289,14 @@ public sealed class ConvertingTests
         game.Must(new Convert(ann, Standing.Thrall, tor));
         game.Must(new EndWeek());
         game.Must(new SendToPens(ann));
+        // Until the week ends they work on, may stay after all, and have their place in the pens.
+        int free = game.Now.FreePens();
+        Assert.Equal((Standing.Thrall, Departure.BackToPens), (game.Now.Unit(ann).Standing, game.Now.LeavesBy(ann)));
+        game.Must(new Stay(ann));
+        Assert.Equal(free + 1, game.Now.FreePens());
+        game.Must(new SendToPens(ann));
+        game.Must(new EndWeek());
+        Assert.Equal(free, game.Now.FreePens());
         Assert.Equal((Standing.Captive, Amount.Zero, Mark.Train), (game.Now.Unit(ann).Standing, game.Now.ObedienceOf(ann), game.Now.MarkOf(ann)));
         Assert.Null(game.Now.RecoveryOf(ann));
         Assert.Equal(4, game.Now.FreeBeds(Standing.Thrall));

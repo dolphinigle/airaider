@@ -21,24 +21,24 @@ internal sealed partial class MadeRow : ReportPart
         bool isAll = all.Length <= Most;
         MadeThere[] shown = [.. report.Buildings.Take(isAll ? Most : Most - ButtonTakes)];
         float each = Wide / Most;
-        foreach ((int i, MadeThere one) in shown.Index()) Put(new MadeTile(kit, one, report.Season), i * each, (High - MadeTile.Whole.Y) / 2, MadeTile.Whole.X, MadeTile.Whole.Y);
+        foreach ((int i, MadeThere one) in shown.Index()) Put(new MadeTile(kit, one), i * each, (High - MadeTile.Whole.Y) / 2, MadeTile.Whole.X, MadeTile.Whole.Y);
         if (isAll) return;
-        MoreButton more = new(kit, all.Length - shown.Length, extra, () => [.. all.Select(one => new MadeTile(kit, one, report.Season))], 760);
+        MoreButton more = new(kit, all.Length - shown.Length, extra, () => [.. all.Select(one => new MadeTile(kit, one))], 760);
         Put(more, Wide - more.Size.X, (High - MoreButton.High) / 2, more.Size.X, MoreButton.High);
     }
 }
 
-/// <summary>A building's room with the good it made, and the good's net of the week.</summary>
+/// <summary>A building as it stands, of its own tier, with the good it made, and the good's net of the week (D-1103 point 4724).</summary>
 internal sealed partial class MadeTile : ReportPart
 {
     public static readonly Vector2 Whole = new(104, 112);
     private const float RoomHigh = 70, RoomWide = 92, Good = 46;
 
-    public MadeTile(KitTools kit, MadeThere made, Key<Season> season) : base(kit)
+    public MadeTile(KitTools kit, MadeThere made) : base(kit)
     {
         (Size, MouseFilter) = (Whole, MouseFilterEnum.Pass);
         this.Tells(kit, new Tip(made.Name) { Rows = made.Made is { } row ? [new(row.Name, row.Net)] : [] });
-        Put(new RoomTile(kit, made.Building, season), 3, 3, RoomWide, RoomHigh);
+        Put(new PictureBox(kit, $"fort/increase-tier/{made.Building.Kind}-t{made.Building.Tier}"), 3, 3, RoomWide, RoomHigh);
         if (made.Made is not { } good) return;
         Put(new Icon(kit, "goods/" + good.Good, null), Whole.X - Good, RoomHigh - Good * .62f, Good, Good);
         Write(Numbers.Change(good.Net), TextSize.Strong, new(0, RoomHigh + 6, RoomWide + 6, 34), HorizontalAlignment.Center, good.Net < Amount.Zero ? Colours.Bad : good.Net > Amount.Zero ? Colours.Good : Colours.Ink);

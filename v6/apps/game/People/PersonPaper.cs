@@ -81,13 +81,14 @@ internal abstract partial class PersonPaper : Pressable
 
     protected string Say(Line line) => Kit.Book.Say(line);
 
-    protected void Sign(string key, Line? name, Rect2 where)
+    /// <param name="thing">What it stands for, if the pointer is to be told what that does.</param>
+    protected void Sign(string key, Line? name, Rect2 where, Topic? thing = null)
     {
         bool isNew = _used == _icons.Count;
         if (isNew) _icons.Add(new(Kit, key, null));
         Icon icon = _icons[_used++];
         icon.Key = key.StartsWith("relics/", StringComparison.Ordinal) ? key : "icons/" + key;
-        (icon.Says, icon.Visible, icon.CustomMinimumSize, icon.Position, icon.Size) = (name, true, Vector2.Zero, where.Position, where.Size);
+        (icon.Says, icon.Is, icon.Visible, icon.CustomMinimumSize, icon.Position, icon.Size) = (name, thing, true, Vector2.Zero, where.Position, where.Size);
         // Only when it has its own picture: the loader would look for another first.
         if (isNew) _signs.AddChild(icon);
     }
@@ -96,7 +97,7 @@ internal abstract partial class PersonPaper : Pressable
     protected void Who(PersonView person, Rect2 where)
     {
         float high = where.Size.Y, end = where.End.X;
-        Sign(Signs.Of(person.People), Line.Of($"units/peoples/{person.People}/name"), new(where.Position, high, high));
+        Sign(Signs.Of(person.People), Line.Of($"units/peoples/{person.People}/name"), new(where.Position, high, high), new Topic.OfPeople(person.People));
         Sign(Signs.Of(person.Gender), person.Gender == Gender.Man ? Line.Of("people/man") : Line.Of("people/woman"), new(where.Position.X + high + 3, where.Position.Y, high, high));
         if (person.Recovers is { } weeks)
         {
@@ -144,7 +145,7 @@ internal abstract partial class PersonPaper : Pressable
         int rows = Math.Max(1, (int)(where.Size.Y / size)), most = Math.Max(columns, (person.Marks.Count + rows - 1) / rows);
         float step = Math.Min(size + 2, where.Size.X / most);
         for (int i = 0; i < person.Marks.Count; i++)
-            Sign(Signs.Of(person.Marks[i], person.Gender), person.Marks[i].Name, new(where.Position + new Vector2(i % most * step, i / most * (step + 1)), step - 2, step - 2));
+            Sign(Signs.Of(person.Marks[i], person.Gender), person.Marks[i].Name, new(where.Position + new Vector2(i % most * step, i / most * (step + 1)), step - 2, step - 2), new Topic.OfMark(person.Marks[i].Kind, person.Marks[i].Key, person.Gender));
     }
 
     /// <summary>Each trait with its word, as many beside each other as there is room for.</summary>
@@ -170,8 +171,9 @@ internal abstract partial class PersonPaper : Pressable
             {
                 Rect2 place = places[i];
                 on.Frame(place, Colours.Card, Colours.Ink.Lerp(Colours.Card, .45f), 1.5f, 8);
-                Stands(new Topic.OfMark(person.Marks[i].Kind, person.Marks[i].Key, person.Gender), place);
-                Sign(Signs.Of(person.Marks[i], person.Gender), null, new(place.Position + new Vector2(Inside - 3, 2), high - 4, high - 4));
+                Topic.OfMark thing = new(person.Marks[i].Kind, person.Marks[i].Key, person.Gender);
+                Stands(thing, place);
+                Sign(Signs.Of(person.Marks[i], person.Gender), null, new(place.Position + new Vector2(Inside - 3, 2), high - 4, high - 4), thing);
                 on.Text(Say(person.Marks[i].Name), new(place.Position.X + Inside + high, place.Position.Y, place.Size.X - high - Inside - 2, high), size, Colours.Ink, Weight.Bold);
             }
             return;
@@ -294,17 +296,7 @@ internal abstract partial class PersonPaper : Pressable
     {
         if (person.Stamp is not { } stamp) return;
         Between.Frame(picture, Colours.Card with { A = .5f }, Colors.Transparent, 0, 0);
-        string word = Say(stamp.Kind switch
-        {
-            StampKind.OnQuest => Line.Of("people/stamp/quest"),
-            StampKind.OnLoan => Line.Of("people/stamp/loan"),
-            StampKind.Busy => Line.Of("people/stamp/busy"),
-            StampKind.Sold => Line.Of("people/stamp/sold"),
-            StampKind.Leaves => Line.Of("people/stamp/leaves"),
-            StampKind.Retires => Line.Of("people/stamp/retires"),
-            _ => Line.Of("people/stamp/away"),
-        });
-        string? weeks = stamp.Weeks is { } many ? Say(Line.Of("people/stamp/weeks", ("weeks", Amount.Of(many)))) : null;
+        (string word, string? weeks) = Stamps.Of(Kit, stamp);
         if (corner is { } ends) Over.StampAt(word, weeks, ends);
         else Over.Stamp(word, weeks, picture);
     }

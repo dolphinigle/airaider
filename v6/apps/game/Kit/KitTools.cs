@@ -15,6 +15,9 @@ public sealed record KitTools(Phrasebook Book, PictureLoader Pictures, Tables Ta
     /// <summary>Opens the popup of a thing, wherever its sign stands. The open game says how; where there is none, nothing opens.</summary>
     public Action<Topic> Asks { get; set; } = _ => { };
 
+    /// <summary>The same thing in short, for the pointer. None: no game is open.</summary>
+    public Func<Topic, Tip?> Explains { get; set; } = _ => null;
+
     /// <summary>Opens the page of somebody of ours, wherever their face stands. It gives back what is open then; nothing: they have no page.</summary>
     public Func<Id<Unit>, Godot.Control?> Meets { get; set; } = _ => null;
 

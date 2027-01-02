@@ -76,6 +76,9 @@ public sealed class NewspaperTests
         Assert.Equal([second.Key], _game.Now.TiersWaiting());
         NewsStory story = Assert.Single(_game.NextPaper());
         Assert.Equal((new TierReached(second.Key), true), (story.Of, _game.Now.TiersWaiting().Count == 0));
+        // The paper says so, and names every gift (D-1103 point 4601).
+        Assert.Equal("events/tier-reached", story.Did[0].Says.Key);
+        Assert.Equal(_game.Now.GivesOf(_game.Now.Def(second.From!.Value)).Distinct().Count(), story.Did.Skip(1).Count(deed => deed.What is BringsFind or BringsItem or MovesGold or MovesGood));
     }
 
     [Fact]

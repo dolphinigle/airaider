@@ -21,8 +21,8 @@ internal static class NewsToCome
 
     private static readonly Ear[] Ears =
     [
-        For<RaidCame>(Rank.Must, (reading, came) => reading.Quest(came.Card) is not null),
-        For<CollectorsCame>(Rank.Must, (reading, came) => reading.Quest(came.Card) is not null),
+        For<RaidCame>(Rank.Must, (reading, came) => reading.Quest(came.Card) is not null, (change, came, _) => Brought.ByRaid(change, came.Card)),
+        For<CollectorsCame>(Rank.Must, (reading, came) => reading.Quest(came.Card) is not null, (change, came, _) => Brought.ByRaid(change, came.Card)),
         For<UnitRanAway>(Rank.Must, (reading, ran) => reading.Quest(ran.Card) is not null),
         For<FortFell>(Rank.Must, (_, _) => true, Raids.Plunder),
         For<BuildingBuilt>((reading, built) => Brought.IsEmbassy(reading, built.Building) ? Rank.EmbassyOpens : Rank.BuildingOpens, (reading, built) => reading.Standing(built.Building) is not null, (change, built, _) => Brought.ByOpening(change, built), OpensWithNews),

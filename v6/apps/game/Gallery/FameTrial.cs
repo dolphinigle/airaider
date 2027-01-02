@@ -38,7 +38,7 @@ internal static class FameTrial
             Seq<FaceView> who = company.Game.Roster().Select(one => new FaceView(one.Unit, one.Name, one.Look, one.Star)).ToSeq();
             IReadOnlyList<(Id<Unit>, Greeting)> says = [.. who.Take(3).Select(one => (one.Unit, new Greeting(kit.Book.Say(Line.Of("gallery/ask/title")), null, null)))];
             Paint();
-            NewTierPage hall = new(kit, new(held.Key, held.Name, held.Order - 1, held.Order, (Amount.Of(8), Amount.Of(9)), [held.Key], who), () => paintings.Of(held.Key), Task.FromResult(says), _ => { }, open.CloseTop);
+            NewTierPage hall = new(kit, new(held.Key, held.Name, held.Week ?? 1, held.Order - 1, held.Order, (Amount.Of(8), Amount.Of(9)), [held.Key], who), () => paintings.Of(held.Key), Task.FromResult(says), _ => { }, open.CloseTop);
             open.Open(hall, Layer.Page);
             return () => hall.IsUncovered;
         }

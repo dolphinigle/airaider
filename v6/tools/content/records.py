@@ -2,7 +2,7 @@
 """The goals and the awards (after fort.py, factions.py, items.py, epithets.py, prestige.py):
 
     content/records/goal-families.json   the 15 subjects, and when each opens
-    content/records/goals.json           63 goals with 192 steps: what each waits for, and where its button leads
+    content/records/goals.json           63 goals with 193 steps: what each waits for, and where its button leads
     content/records/awards.json          the eight of a year
     content/text/en/records/...          their words
 
@@ -171,10 +171,10 @@ STEPS = {
     'w3': [told('GoldLevelRaised'), efficiency(2.5)],
     'n1': [said('NeedsServed', whose='merc', atLeast=1), said('NeedsServed', whose='merc', atLeast=3), level('merc', 2)],
     'n6': [said('MadeGood', good=good, atLeast=hundredths(10)) for good in ('wood', 'vegetables', 'water')],
-    'n2': [[said('SeasonIs', season='autumn'), said('FoodLastsThrough', season='winter')], [told('SeasonTurned'), said('NobodyWentHungryIn', season='winter')]],
+    'n2': [said('FoodIsStored', atLeast=hundredths(30)), [told('SeasonTurned'), said('NobodyWentHungryIn', season='winter')]],
     'n3': [some_upgrades('need-toggle', **{'for': MORALE}), said('NeedsServed', whose='merc', atLeast=5), level('merc', 4)],
     'n5': [bought(*ROOM_FOR_A_MORALE_WORKER), somebody_works_in(MORALE)],
-    'n4': [level('merc', number) for number in (7, 10, 15, 20)],
+    'n4': [said('SomeGoodIsOff', whose='merc'), *(level('merc', number) for number in (7, 10, 15, 20))],
     'e1': [opened('recruit'), told('UnitHired')],
     'e7': [stands('inn'), stands('dormitory', rooms=2), manpower(6)],
     'e2': [somebody_works_in(['inn']), said('WishIsSet', about='skill')],
@@ -220,7 +220,7 @@ LEADS_TO = {
     'p1': ['build/prestige', 'build/prestige', 'jobs/prestige'], 'p2': ['prestige', 'build/prestige', 'prestige', UPGRADES_ARE_AT], 'p3': ['prestige'] * 4, 'p4': ['prestige'] * 5,
     'i1': ['build/gatherers', 'jobs/work-yard', 'week'], 'i4': [UPGRADES_ARE_AT] * 2, 'i3': ['build/workshops', 'goods'], 'i2': [UPGRADES_ARE_AT] * 3,
     'b2': [UPGRADES_ARE_AT, UPGRADES_ARE_AT, 'build/gatherers', UPGRADES_ARE_AT], 'b3': [UPGRADES_ARE_AT] * 3, 'w1': ['toggles'] * 3, 'w2': ['toggles'] * 2, 'w3': [UPGRADES_ARE_AT] * 2,
-    'n1': ['build/morale', 'build/morale', 'morale'], 'n2': ['goods'] * 2, 'n3': [UPGRADES_ARE_AT, 'build/morale', 'morale'], 'n4': ['morale'] * 4,
+    'n1': ['build/morale', 'build/morale', 'morale'], 'n2': ['goods'] * 2, 'n3': [UPGRADES_ARE_AT, 'build/morale', 'morale'], 'n4': ['morale'] * 5,
     'n5': [UPGRADES_ARE_AT, 'jobs/morale'], 'n6': ['building/work-yard', 'building/farm', 'building/work-yard'],
     'e1': ['fortune', 'recruits'], 'e7': ['build/inn', 'build/dormitory', 'fortune'], 'e2': ['jobs/inn', 'building/inn'], 'e6': ['build/training-ground', 'building/training-ground'], 'e3': ['fortune'] * 4,
     'e4': ['build/holiday-room', 'building/holiday-room', 'building/holiday-room'], 'e5': ['build/mail-room', 'people', 'building/mail-room'],
@@ -276,8 +276,8 @@ def goals():
         words[names[short]] = {'name': name, **({'about': about} if about else {}), 'step': {row['name']: text for row, (text, _) in zip(made, steps)}}
         if how := {row['name']: how for row, (_, how) in zip(made, steps) if how}:
             words[names[short]]['how'] = how
-    if steps_in_all != 192:
-        stop(f'{steps_in_all} steps, not 192')
+    if steps_in_all != 193:
+        stop(f'{steps_in_all} steps, not 193')
     write_rows('records/goals.json', rows, expect=63)
     write_words('records/goals.json', words)
 

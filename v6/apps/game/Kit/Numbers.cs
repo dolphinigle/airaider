@@ -8,7 +8,7 @@ public static class Numbers
 {
     private const long Whole = 100;
 
-    /// <summary>9.2 reads 9, and an amount that would round to 0 reads &lt;1 (point 3744). The details show the exact one.</summary>
+    /// <summary>9.2 reads 9, and an amount that would round to 0 reads &lt;1 (point 3744). The details show a tenth, too.</summary>
     public static string Rounded(Amount amount)
     {
         long whole = Rounding.Divide(amount.Hundredths, Whole);
@@ -16,9 +16,15 @@ public static class Numbers
         return amount > Amount.Zero ? "<1" : "−<1";
     }
 
-    /// <summary>With one place behind the point, where halves count: 9.2.</summary>
-    public static string Fine(Amount amount) => WithMinus(((decimal)amount.Hundredths / Whole).ToString("#,0.#", CultureInfo.InvariantCulture));
+    /// <summary>With one place behind the point, where parts count: 9.2. What would round to 0 reads &lt;0.1 (D-1103 point 4791).</summary>
+    public static string Fine(Amount amount)
+    {
+        decimal tenths = Math.Round((decimal)amount.Hundredths / Whole, 1, MidpointRounding.AwayFromZero);
+        if (tenths != 0 || amount == Amount.Zero) return WithMinus(tenths.ToString("#,0.#", CultureInfo.InvariantCulture));
+        return amount > Amount.Zero ? "<0.1" : "−<0.1";
+    }
 
+    /// <summary>With both places: only the price of one piece, which is gold and is multiplied.</summary>
     public static string Exact(Amount amount) => WithMinus(((decimal)amount.Hundredths / Whole).ToString("#,0.##", CultureInfo.InvariantCulture));
 
     /// <summary>For a place too small for five digits: from ten thousand on in thousands, never more than there is. 20,950 reads 20k.</summary>

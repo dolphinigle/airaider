@@ -35,6 +35,7 @@ internal static class TopicSigns
         Topic.OfChange change => FightSigns.Of(change.Mod),
         Topic.OfFoeMod mod => FightSigns.Of(mod.Mod),
         Topic.OfBattleItem item => "battle-items/" + item.Item,
+        Topic.OfOwnBonus => Signs.Numbers + "prestige",
         Topic.OfFaction faction => "faction-marks/" + faction.Faction,
         Topic.OfCondition condition => Signs.Of(condition.Condition),
         _ => throw new ArgumentOutOfRangeException(nameof(thing), thing, "It has no sign."),
@@ -84,7 +85,7 @@ internal static class TopicSigns
         Topic.OfEnemyType or Topic.OfFoeMod => CarvingOf.Popup("enemy"),
         Topic.OfFaction => CarvingOf.Popup("faction"),
         Topic.OfCondition => CarvingOf.Popup("omen"),
-        Topic.OfEpithet => new("carvings/dialogs/criers", (int)Mood.Everyday, 3),
+        Topic.OfEpithet or Topic.OfOwnBonus => new("carvings/dialogs/criers", (int)Mood.Everyday, 3),
         _ => CarvingOf.Building(building!.Value.ToString(), tier),
     };
 }

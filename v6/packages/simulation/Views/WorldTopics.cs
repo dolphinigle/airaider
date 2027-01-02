@@ -3,6 +3,7 @@ using Misfits.Core;
 using Misfits.Epithets;
 using Misfits.Factions;
 using Misfits.Fort;
+using Misfits.Prestige;
 using Misfits.Quests;
 
 namespace Misfits.Views;
@@ -54,6 +55,20 @@ internal static class WorldTopics
     public static TopicView OfEpithet(Reading reading, Topic.OfEpithet of) =>
         new(of, reading.NameOf(of.Epithet), Line.Of("things/epithet"), reading.WordOf(of.Epithet, "deed"), null, [], [],
             reading.Roster().Where(who => reading.EpithetsOf(who.Unit).Any(one => one.Epithet == of.Epithet)).OrderByDescending(who => who.Level).Select(who => new HolderView(who, null)).ToSeq());
+
+    /// <summary>That every building that earns Prestige counts something of its own, and what each of them counts, with how far it is: it helps to choose which to build (D-1103 point 4793).</summary>
+    public static TopicView OfOwnBonus(Reading reading, Topic.OfOwnBonus of)
+    {
+        FactView[] all =
+        [
+            .. from kind in reading.Defs<BuildingKind>()
+               let own = reading.OwnBonusOf(kind.Key)
+               where own is not null
+               select new FactView(null, new Topic.OfBuilding(kind.Key), null, reading.BuildingName(kind.Key), own.Says(), new FactNumber.ByShare(own.Share), own.Share == Share.None ? Feel.Plain : Feel.Good, IsLocked: reading.Standing(kind.Key) is null) { IsPicked = kind.Key == of.Building },
+        ];
+        int half = (all.Length + 1) / 2;
+        return new(of, Line.Of("things/own-bonus"), Line.Of("things/own-bonus-of"), new("things/own-bonus-says", [new("most", new Percentage(reading.The<PrestigeNumbers>().OwnBonus))]), null, all.Take(half).ToSeq(), all.Skip(half).ToSeq(), []);
+    }
 
     private static Line NameOf(Reading reading, Key<Faction> faction) => reading.NameOf(reading.Def(faction).Country);
 

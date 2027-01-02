@@ -21,7 +21,14 @@ namespace Misfits.Views;
 /// <param name="OnBoard">So many quests wait there.</param>
 /// <param name="Big">The worst first.</param>
 /// <param name="Ends">None: it waits until there are fewer at work than the manpower allows (1121).</param>
-public sealed record EndOfWeekView(int Week, QuestNotice? Quest, Seq<PersonView> Squad, int OnBoard, Seq<BigTrouble> Big, Seq<SmallTrouble> Small, SoonView? Next, EndWeek? Ends);
+public sealed record EndOfWeekView(int Week, QuestNotice? Quest, Seq<PersonView> Squad, int OnBoard, Seq<BigTrouble> Big, Seq<SmallTrouble> Small, SoonView? Next, EndWeek? Ends)
+{
+    /// <summary>Whoever leaves as it was agreed. Their own pages can still take it back (D-1103 point 4787).</summary>
+    public Seq<GoodbyeView> Goodbyes { get; init; } = [];
+}
+
+/// <param name="How">"Retires", "Set free".</param>
+public sealed record GoodbyeView(PersonView Who, Line How);
 
 public sealed record GoodLacking(Named<Good> Good, Amount Has, Amount Needs)
 {
@@ -50,6 +57,13 @@ public abstract record BigTrouble
     /// <param name="Mend">None: none of them can be bought.</param>
     public sealed record GoodsRunOut(Seq<GoodLacking> Goods, Amount Morale, MendView? Mend) : BigTrouble;
 
+    /// <summary>A hard season is near, and the food doesn't last through it.</summary>
+    public sealed record TooLittleStored(HardSeasonView Ahead) : BigTrouble;
+
+    /// <summary>The season stops what is made there, and nothing else is left to do (D-1103 point 4803).</summary>
+    /// <param name="Who">Who makes nothing at all. Nobody: some of everybody's work is lost.</param>
+    public sealed record OutOfSeason(Seq<PersonView> Who, Key<BuildingKind> Building, Line Name, Line Season) : BigTrouble;
+
     /// <summary>More work is done than there are tiles for.</summary>
     public sealed record WorkIsWasted(Seq<WastedThere> Where, MendView Mend) : BigTrouble;
 }
@@ -57,10 +71,10 @@ public abstract record BigTrouble
 /// <param name="Work">That makes nothing.</param>
 public sealed record WastedThere(Key<BuildingKind> Building, Line Name, Amount Work);
 
-/// <summary>A small line under the big ones. All but the side quest lead to where it is mended.</summary>
+/// <summary>A small line under the big ones. All that isn't only news leads to where it is mended.</summary>
 public abstract record SmallTrouble
 {
-    /// <summary>A building that gives Morale or Terror by its workers, and has none.</summary>
+    public bool IsNews => this is SideQuestEnds or IsStored;
 
     public sealed record LessonWaits(PersonView Pupil, Line Why) : SmallTrouble;
 
@@ -68,8 +82,8 @@ public abstract record SmallTrouble
 
     public sealed record WithoutACell(int HowMany) : SmallTrouble;
 
-    /// <summary>It was agreed, and can still be taken back on their own page.</summary>
-    public sealed record SaysGoodbye(PersonView Who) : SmallTrouble;
+    /// <summary>Only news: a hard season is near, and there is food enough.</summary>
+    public sealed record IsStored(HardSeasonView Ahead) : SmallTrouble;
 
     /// <summary>They were called back from retirement, and can still be let stay, in the Mail Room.</summary>
     public sealed record IsOnTheWay(PersonView Who) : SmallTrouble;
@@ -106,10 +120,25 @@ public static class EndOfWeekShown
         if (Leaving(reading, coming, lacking) is { } leaves) big.Add(leaves);
         if (reading.Mercs().Concat(reading.Thralls()).Where(reading.IsIdle).Select(unit => reading.PersonView(unit)).OrderByDescending(who => who.Level).ToSeq() is { Count: > 0 } idle) big.Add(new BigTrouble.WithoutAJob(idle));
         if (lacking.Length > 0) big.Add(new BigTrouble.GoodsRunOut(lacking.Select(one => one.Shown).ToSeq(), MoraleLost(reading, coming), Buys(reading, lacking)));
+        if (reading.HardSeasonAhead() is { IsEnough: false } hard) big.Add(new BigTrouble.TooLittleStored(hard));
+        big.AddRange(StoppedBySeason(reading));
         if (Wasted(reading) is { } wasted) big.Add(wasted);
         EndWeek ends = new();
-        return new(reading.Week(), quest, quest?.Squad.Select(unit => reading.PersonView(unit)).ToSeq() ?? [], board.Notices.Count, big.ToSeq(), Small(reading, coming).ToSeq(), Next(reading, board), reading.Refuse(ends) is null ? ends : null);
+        return new(reading.Week(), quest, quest?.Squad.Select(unit => reading.PersonView(unit)).ToSeq() ?? [], board.Notices.Count, big.ToSeq(), Small(reading, coming).ToSeq(), Next(reading, board), reading.Refuse(ends) is null ? ends : null) { Goodbyes = Goodbyes(reading) };
     }
+
+    private static Seq<GoodbyeView> Goodbyes(Reading reading) => (
+        from unit in reading.Company().Concat(reading.Captives())
+        let leaves = reading.LeavesBy(unit)
+        where leaves is not null
+        select new GoodbyeView(reading.PersonView(unit), leaves switch
+        {
+            Departure.Retired => Line.Of("end-week/going/retires"),
+            Departure.BackToPens => Line.Of("end-week/going/to-pens"),
+            Departure.LetGo => Line.Of("end-week/going/set-free"),
+            Departure.Sold => Line.Of("end-week/going/sold"),
+            _ => Line.Of("end-week/going/dismissed"),
+        })).ToSeq();
 
     private sealed record Lacking(Key<Good> Good, GoodLacking Shown);
 
@@ -149,12 +178,22 @@ public static class EndOfWeekShown
             .Aggregate(Amount.Zero, (sum, line) => sum + points * lost[line.Item.Good] * line.Getting) / Amount.Of(mercs);
     }
 
+    private static IEnumerable<BigTrouble.OutOfSeason> StoppedBySeason(Reading reading) =>
+        from kind in reading.Defs<BuildingKind>()
+        where IsStoppedBySeason(reading, kind.Key)
+        let busy = reading.PlanOf(kind.Key)!.Tiles.Where(tile => tile.Makes > Amount.Zero).SelectMany(tile => tile.By).ToHashSet()
+        select new BigTrouble.OutOfSeason(reading.Workers(kind.Key).Where(unit => !busy.Contains(unit)).Select(unit => reading.PersonView(unit)).ToSeq(), kind.Key, reading.BuildingName(kind.Key), reading.NameOf(reading.SeasonOf(reading.Week()).Key));
+
+    /// <summary>More tiles wouldn't help: those that are there can't be worked now.</summary>
+    private static bool IsStoppedBySeason(Reading reading, Key<BuildingKind> building) =>
+        reading.PlanOf(building) is { } plan && plan.Wasted > Amount.Zero && plan.Tiles.Any(tile => tile.Stop == TileStop.OutOfSeason);
+
     private static BigTrouble.WorkIsWasted? Wasted(Reading reading)
     {
         (Key<BuildingKind> Building, int Tiles, Amount Work)[] all =
         [
             .. reading.Defs<BuildingKind>().Select(kind => (kind.Key, Tiles: reading.MissingTiles(kind.Key), Work: reading.PlanOf(kind.Key)?.Wasted ?? Amount.Zero))
-                .Where(one => one.Tiles > 0).OrderByDescending(one => one.Work),
+                .Where(one => one.Tiles > 0 && !IsStoppedBySeason(reading, one.Key)).OrderByDescending(one => one.Work),
         ];
         if (all.Length == 0) return null;
         BuyTiles buys = new(all.Select(one => new TilesFor(one.Building, one.Tiles)).ToSeq());
@@ -164,7 +203,7 @@ public static class EndOfWeekShown
 
     private static IEnumerable<SmallTrouble> Small(Reading reading, Forecast? coming)
     {
-        foreach (Id<Unit> unit in reading.Company().Where(unit => reading.LeavesBy(unit) is not null)) yield return new SmallTrouble.SaysGoodbye(reading.PersonView(unit));
+        if (reading.HardSeasonAhead() is { IsEnough: true } hard) yield return new SmallTrouble.IsStored(hard);
         if (reading.WhoComesBack() is { } back) yield return new SmallTrouble.IsOnTheWay(reading.PersonView(back));
         if (reading.Control() is var control && reading.Defiance() is var defiance && control < defiance) yield return new SmallTrouble.ThrallsSlip(control, defiance);
         if (reading.Captives().Count - reading.AllPens() is var without and > 0) yield return new SmallTrouble.WithoutACell(without);

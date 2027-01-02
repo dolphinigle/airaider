@@ -1,5 +1,6 @@
 using Godot;
 using Misfits.Core;
+using Misfits.Fort;
 using Misfits.Game.Fort.Page.Held;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
@@ -46,7 +47,7 @@ internal sealed partial class FameSheet : InsideSheet
         sum.AddChild(new Words(Numbers.Change(fame.Gives), TextSize.Key, Weight.Heavy));
         Put(sum, TilesPlan.SumHigh);
         Put(new SumRows(_kit, fame.Parts, "prestige", view.Sum?.Skill is { } skill ? Signs.Of(skill.Key) : Signs.Numbers + "manpower", RowHigh), SumRows.HighOf(fame.Parts, RowHigh));
-        Put(new Counted(_kit, fame.Own, Signs.Of(view.Building)), Counted.High);
+        Put(new Counted(_kit, fame.Own, view.Building), Counted.High);
         if (y + AboutHigh <= Size.Y) Put(new Words(_kit, view.About, TextSize.Plain) { Wraps = true, Ink = Colours.Low }, AboutHigh);
 
         void Put(Control part, float high)
@@ -62,20 +63,21 @@ internal sealed partial class FameSheet : InsideSheet
     private sealed partial class Counted : Control
     {
         public const float High = 152;
-        private const float Edge = 16, Side = 54, Worth = 250, BarHigh = 34;
+        private const float Edge = 16, Side = 54, Worth = 250, BarHigh = 34, Help = 44;
 
-        public Counted(KitTools kit, OwnBonusView own, string sign)
+        public Counted(KitTools kit, OwnBonusView own, Key<BuildingKind> building)
         {
             MouseFilter = MouseFilterEnum.Ignore;
-            Icon of = new(kit, sign, null);
+            Icon of = new(kit, Signs.Of(building), null);
             Words says = new(kit, own.Says, TextSize.Strong, Weight.Bold) { Wraps = true };
             HBoxContainer worth = new() { MouseFilter = MouseFilterEnum.Ignore, Alignment = BoxContainer.AlignmentMode.End };
             worth.AddThemeConstantOverride("separation", 8);
             worth.AddChild(new Words(Numbers.Percent(own.Share), TextSize.Strong, Weight.Heavy) { Ink = Colours.High });
             worth.AddChild(new Icon(kit, Signs.Numbers + "prestige", null) { CustomMinimumSize = new(40, 40) });
             worth.AddChild(new Words(Numbers.Change(own.Gives), TextSize.Strong, Weight.Heavy));
+            WordButton help = new(kit, Line.Of("fort-page/inside/what-is-it"), () => kit.Asks(new Topic.OfOwnBonus(building)), size: ButtonSize.Small);
             Ruler bar = new(Colours.Good) { Full = own.Gone };
-            foreach (Control part in new Control[] { of, says, worth, bar })
+            foreach (Control part in new Control[] { of, says, worth, help, bar })
             {
                 part.CustomMinimumSize = Vector2.Zero;
                 AddChild(part);
@@ -83,8 +85,9 @@ internal sealed partial class FameSheet : InsideSheet
             Resized += () =>
             {
                 Lie(of, new(Edge, Edge, Side, Side));
-                Lie(says, new(Edge + Side + 14, 8, Size.X - 2 * Edge - Side - Worth - 20, 76));
-                Lie(worth, new(Size.X - Edge - Worth, 8, Worth, 76));
+                Lie(says, new(Edge + Side + 14, 8, Size.X - 2 * Edge - Side - Worth - Help - 34, 76));
+                Lie(worth, new(Size.X - Edge - Worth - Help - 14, 8, Worth, 76));
+                Lie(help, new(Size.X - Edge - Help, 24, Help, Help));
                 Lie(bar, new(Edge, High - Edge - BarHigh, Size.X - 2 * Edge, BarHigh));
             };
         }

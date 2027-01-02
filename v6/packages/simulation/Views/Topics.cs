@@ -44,6 +44,8 @@ public abstract record Topic
     /// <summary>What lies on the quests for some weeks: "Blood Moon".</summary>
     public sealed record OfCondition(Key<QuestCondition> Condition) : Topic;
     public sealed record OfEpithet(Key<Epithet> Epithet) : Topic;
+    /// <summary>What makes each building that earns Prestige better, asked of one of them.</summary>
+    public sealed record OfOwnBonus(Key<BuildingKind> Building) : Topic;
 }
 
 /// <summary>What a fact is about, where it isn't a thing of its own.</summary>
@@ -58,6 +60,8 @@ public enum Feel { Good, Bad, Plain }
 /// <param name="IsLocked">Not built or not bought yet.</param>
 public sealed record FactView(FactSign? Sign, Topic? Is, Key<Good>? Good, Line Name, Line? Small, FactNumber? Number, Feel Feel, bool IsLocked = false)
 {
+    /// <summary>It is the one that was asked from.</summary>
+    public bool IsPicked { get; init; }
     /// <summary>A number of its own that a relic changes, whose sign stands there.</summary>
     public NumberView? Changes { get; init; }
 }
@@ -132,6 +136,7 @@ public static class TopicsShown
         Topic.OfFaction faction => WorldTopics.OfFaction(reading, faction),
         Topic.OfCondition condition => WorldTopics.OfCondition(reading, condition),
         Topic.OfEpithet epithet => WorldTopics.OfEpithet(reading, epithet),
+        Topic.OfOwnBonus own => WorldTopics.OfOwnBonus(reading, own),
         _ => throw new ArgumentOutOfRangeException(nameof(thing), thing, "It has no popup."),
     };
 

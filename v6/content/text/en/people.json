@@ -4,6 +4,8 @@
   "in-lesson": "In a lesson",
   "escaped": "On the run",
   "leaves-this-week": "Leaves at the end of the week",
+  "to-pens-this-week": "Goes back to the pens at the end of the week",
+  "to-pens": "Back to the pens",
   "stamp": {
     "quest": "QUEST",
     "loan": "ON LOAN",
@@ -12,6 +14,7 @@
     "sold": "SOLD",
     "leaves": "LEAVES",
     "retires": "RETIRES",
+    "to-pens": "TO THE PENS",
     "weeks": "{weeks} wk"
   },
   "who": "{people}, {gender}",
@@ -34,6 +37,7 @@
   "obedience": "Obedience",
   "level": "Level",
   "workplace": "Workplace",
+  "joined": "Joined",
   "newest": "Newest",
   "count": "{shown} of {all}",
   "nobody": "Nobody fits these filters.",

@@ -41,6 +41,7 @@ internal static class DeedButtons
 
     private static (Line Says, string Sign, Deed Look) LookOf(PersonDeed deed, PersonView who) => deed.Kind switch
     {
+        DeedKind.GoesToPens => (Line.Of("people/to-pens"), "buttons/back-to-the-pens", Deed.Plain),
         DeedKind.Retires => (Line.Of("people/retire"), "buttons/let-go", Deed.Plain),
         DeedKind.Joins => (Line.Of("people/hire"), "buttons/hire", Deed.Main),
         DeedKind.IsCaptured => (Line.Of("people/capture"), "buttons/capture", Deed.Main),

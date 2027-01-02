@@ -26,6 +26,10 @@ internal enum StorySize
 internal sealed record StoryParts(Star Star, string Title, string Text, Control Picture, float Under)
 {
     public IEnumerable<PaperLine> Did { get; init; } = [];
+    /// <summary>Its picture's width by its height.</summary>
+    public float Shape { get; init; } = StoryPicture.Shape;
+    /// <summary>A press on the story opens it large. None: there is nothing more to see.</summary>
+    public Action? Opens { get; init; }
     /// <summary>Under it all: what can be pressed, and what somebody says of it.</summary>
     public IReadOnlyList<StoryFoot> Foot { get; init; } = [];
     /// <summary>Otherwise one lies under the other.</summary>
@@ -39,6 +43,7 @@ internal sealed record StoryParts(Star Star, string Title, string Text, Control 
         return new(story.Star, words.Title, words.Text, new StoryPicture(kit, story.Picture, story.Cast, story.IsBreaking), story.Cast.Count > 0 ? StoryPicture.Under : 0)
         {
             Did = story.Did.Select(deed => PaperLine.Of(kit, deed)),
+            Opens = () => does.OpensStory(story),
             Foot = foot,
         };
     }
@@ -62,10 +67,10 @@ internal sealed record StoryFoot(Control Part, Func<float, float> HighAt)
     }
 }
 
-/// <summary>A story on the front: headline, stars, picture, text, what it brought, and what is under it. The picture takes what room the rest leaves.</summary>
+/// <summary>A story on the front: headline, stars, picture, text, what it brought, and what is under it. The picture is seen whole; how wide that lets the story be, it says itself.</summary>
 internal sealed partial class StoryView : Control
 {
-    private const float StarSize = 28, BesideTitle = .7f, Rule = 7, Gap = 12, BandEdge = 14, Between = 30;
+    private const float StarSize = 28, BesideTitle = .7f, Rule = 7, Gap = 12, BandEdge = 14, Between = 30, Frame = 3, Narrower = 12;
     private readonly StoryParts _story;
     private readonly StorySize _size;
     private readonly TextSize _letters;
@@ -85,7 +90,16 @@ internal sealed partial class StoryView : Control
         PaperLine[] did = [.. story.Did];
         (_did, _hasDid) = (new(kit, did), did.Length > 0);
         foreach (Control part in new Control[] { _title, story.Picture, _text, _did }.Concat(story.Foot.Select(foot => foot.Part))) AddChild(part);
+        if (story.Opens is { } opens) this.Opens(kit, opens, onLeft: true);
         Resized += Place;
+    }
+
+    /// <summary>As wide as it can be while its picture, seen whole, still fills that width.</summary>
+    public float WidestAt(float high, float least, float most)
+    {
+        float wide = most;
+        while (wide > least && Lay(new(wide, high), moves: false) < PictureHigh(wide)) wide -= Narrower;
+        return Math.Max(least, wide);
     }
 
     /// <summary>Whoever is given a size before they are on the screen isn't told of it.</summary>
@@ -98,47 +112,62 @@ internal sealed partial class StoryView : Control
         PrintedRule.Double(this, 0, Size.X, _rule);
     }
 
+    private float PictureHigh(float wide) => (wide - 2 * Frame) / _story.Shape;
+
     private void Place()
     {
-        float wide = Size.X, band = _size == StorySize.Black ? BandEdge : 0, room = wide - 2 * band, letters = Words.WidthOf(_title.Text, _letters, Weight.Heavy), beside = (int)_letters * BesideTitle, top;
+        Lay(Size, moves: true);
+        QueueRedraw();
+    }
+
+    /// <param name="moves">Otherwise it is only reckoned.</param>
+    /// <returns>So high the picture could be.</returns>
+    private float Lay(Vector2 size, bool moves)
+    {
+        float wide = size.X, band = _size == StorySize.Black ? BandEdge : 0, room = wide - 2 * band, letters = Words.WidthOf(_title.Text, _letters, Weight.Heavy), beside = (int)_letters * BesideTitle;
         float stars = Stars.Wide(_story.Star, beside) + Gap;
         // A title of one line has its stars beside it, as in the pictures; a longer one below.
         bool isOneLine = letters + stars <= room;
-        float title = _title.HighAt(isOneLine ? letters + 2 : room), from = isOneLine ? (wide - letters - stars) / 2 : band;
-        (_title.Position, _title.Size) = (new(from, band), new(isOneLine ? letters + 2 : room, title));
-        _band = new(0, 0, wide, title + 2 * band);
-        top = _band.Size.Y;
-        _starSize = isOneLine ? beside : StarSize;
-        _stars = isOneLine ? new(from + letters + Gap, band + (title - beside) / 2) : new((wide - Stars.Wide(_story.Star, StarSize)) / 2, top + 4);
-        _rule = isOneLine ? top + 6 : _stars.Y + StarSize + 6;
-        float end = Size.Y;
-        if (_story is { IsFootSideBySide: true, Foot.Count: > 1 }) SideBySide();
-        else foreach (StoryFoot foot in _story.Foot.Reverse()) Above(foot.Part, foot.HighAt(WideOf(foot, wide)), (wide - WideOf(foot, wide)) / 2, WideOf(foot, wide));
-        if (_hasDid) Above(_did, _did.HighAt(wide), 0, wide);
-        Above(_text, _text.HighAt(wide), 0, wide);
-        float below = _rule + Rule + 6;
-        (_story.Picture.Position, _story.Picture.Size) = (new(3, below), new(wide - 6, Math.Max(0, end - below - _story.Under)));
-        QueueRedraw();
+        float titleWide = isOneLine ? letters + 2 : room, title = _title.HighAt(titleWide), top = title + 2 * band, rule = top + 6 + (isOneLine ? 0 : 4 + StarSize);
+        bool isSideBySide = _story is { IsFootSideBySide: true, Foot.Count: > 1 };
+        float each = isSideBySide ? (wide - Between * (_story.Foot.Count - 1)) / _story.Foot.Count : wide;
+        // From the foot up, with how high each of them is.
+        List<(Action<float, float> Puts, float High)> under = [];
+        if (isSideBySide) under.Add((SideBySide, _story.Foot.Max(foot => foot.HighAt(WideOf(foot)))));
+        else under.AddRange(_story.Foot.Reverse().Select(foot => (Puts(foot.Part, WideOf(foot)), foot.HighAt(WideOf(foot)))));
+        if (_hasDid) under.Add((Puts(_did, wide), _did.HighAt(wide)));
+        under.Add((Puts(_text, wide), _text.HighAt(wide)));
+        float below = rule + Rule + 6, free = Math.Max(0, size.Y - below - _story.Under - under.Sum(part => part.High + Gap)), high = Math.Min(free, PictureHigh(wide));
+        if (!moves) return free;
+
+        // What the picture can't use goes between the parts.
+        float apart = Gap + (free - high) / (under.Count + 1), end = size.Y;
+        (_title.Position, _title.Size) = (new(isOneLine ? (wide - letters - stars) / 2 : band, band), new(titleWide, title));
+        _band = new(0, 0, wide, top);
+        (_starSize, _rule) = (isOneLine ? beside : StarSize, rule);
+        _stars = isOneLine ? new(_title.Position.X + letters + Gap, band + (title - beside) / 2) : new((wide - Stars.Wide(_story.Star, StarSize)) / 2, top + 4);
+        foreach ((Action<float, float> puts, float partHigh) in under)
+        {
+            end -= partHigh;
+            puts(end, partHigh);
+            end -= apart;
+        }
+        float pictureWide = Math.Min(wide - 2 * Frame, high * _story.Shape);
+        (_story.Picture.Position, _story.Picture.Size) = (new((wide - pictureWide) / 2, below + apart - Gap), new(pictureWide, high));
+        return free;
+
+        float WideOf(StoryFoot foot) => Math.Min(each, foot.Wide ?? each);
+
+        Action<float, float> Puts(Control part, float partWide) => (at, partHigh) => (part.Position, part.Size) = (new((wide - partWide) / 2, at), new(partWide, partHigh));
 
         // They share the width and the height of the highest, each in the middle of its place.
-        void SideBySide()
+        void SideBySide(float at, float highest)
         {
-            float each = (wide - Between * (_story.Foot.Count - 1)) / _story.Foot.Count, high = _story.Foot.Max(foot => foot.HighAt(WideOf(foot, each)));
-            foreach ((int at, StoryFoot foot) in _story.Foot.Index())
+            foreach ((int number, StoryFoot foot) in _story.Foot.Index())
             {
-                float own = WideOf(foot, each), ownHigh = foot.HighAt(own);
-                (foot.Part.Position, foot.Part.Size) = (new(at * (each + Between) + (each - own) / 2, end - high + (high - ownHigh) / 2), new(own, ownHigh));
+                float own = WideOf(foot), ownHigh = foot.HighAt(own);
+                (foot.Part.Position, foot.Part.Size) = (new(number * (each + Between) + (each - own) / 2, at + (highest - ownHigh) / 2), new(own, ownHigh));
             }
-            end -= high + Gap;
-        }
-
-        static float WideOf(StoryFoot foot, float room) => Math.Min(room, foot.Wide ?? room);
-
-        void Above(Control part, float high, float left, float partWide)
-        {
-            end -= high;
-            (part.Position, part.Size) = (new(left, end), new(partWide, high));
-            end -= Gap;
         }
     }
 }

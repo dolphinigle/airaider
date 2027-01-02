@@ -19,8 +19,8 @@ public enum Standing
 /// <summary>How somebody came to be here.</summary>
 public enum Arrival { Start, Hired, Captured, BornHere, Retirement }
 
-/// <summary>How somebody ceased to be here.</summary>
-public enum Departure { Dismissed, LetGo, Retired, Sold, HandedOver, Escaped, Hungry, Thirsty, TurnedAway, TiredOfWaiting, ContactCut }
+/// <summary>How somebody ceased to be here. Back to the pens: a thrall leaves the company, and stays as a captive.</summary>
+public enum Departure { Dismissed, LetGo, Retired, Sold, HandedOver, Escaped, Hungry, Thirsty, TurnedAway, TiredOfWaiting, ContactCut, BackToPens }
 
 /// <summary>A bonus for one unit alone.</summary>
 public sealed record OneUnit(Id<Unit> Unit) : Whom;

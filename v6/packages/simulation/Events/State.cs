@@ -39,7 +39,7 @@ public sealed record StoryInWords(string Title, string Text);
 public sealed record StoryTitle(Id<NewsStory> Story) : Said;
 
 /// <summary>One thing that it did, for the player to read.</summary>
-/// <param name="What">As the event's row says it. None: the fact behind the event brought it.</param>
+/// <param name="What">As an event's row would say it. None: no row could, as for a wedding.</param>
 /// <param name="Weeks">So long it lasts, with this one. None: it is done.</param>
 public sealed record Deed(Outcome? What, Line Says, int? Weeks = null);
 

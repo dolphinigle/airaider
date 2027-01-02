@@ -4,6 +4,7 @@ using Misfits.Content;
 using Misfits.Core;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Layers;
+using Misfits.Game.Paper.Year;
 using Misfits.Game.Screens;
 using Misfits.NewGame;
 using Misfits.Quests;
@@ -89,20 +90,45 @@ internal sealed partial class NewspaperPage : Control, IOpenPage
         if (_view is null || _texts is null || Size.X <= 0) return;
         _sheet?.QueueFree();
         bool isNow = _week is null || _week == _tools.Game()?.Week();
-        _sheet = new(_kit, _view, _texts, _tools.Company, isNow, new(_closes, _tools.ToQuest, OpenNews, _tools.ToYear, _tools.ToLetter), Size);
+        _sheet = new(_kit, _view, _texts, _tools.Company, isNow, new(_closes, _tools.ToQuest, OpenNews, OpenStory, OpenList, _tools.ToYear, _tools.ToLetter), Size);
         _table.Size = Size;
         _table.AddChild(_sheet);
     }
 
-    private void OpenNews(int number)
-    {
-        int[] all = [.. Enumerable.Range(0, _view!.News.Count).Where(i => _texts!.News[i] is not null)];
-        StoryPopup.Open(_kit, _open, [.. all.Select(Opened)], Array.IndexOf(all, number), _tools.Says);
+    private void OpenStory(FrontStory story) => Open(Stories().IndexOf(story));
 
-        OpenedStory Opened(int i)
+    private void OpenNews(int number) => Open(Stories().Count + Told().IndexOf(number));
+
+    private void OpenList(int from) => NewsList.Open(_kit, _open, [.. Told().OrderBy(number => number < from).Select(number => (_view!.News[number], _texts!.News[number]!, (Action)(() => OpenNews(number))))]);
+
+    /// <summary>The week's stories one after the other, the front's first (D-1103 point 4692).</summary>
+    private void Open(int at) => StoryPopup.Open(_kit, _open, [.. Stories().Select(Opened), .. Told().Select(Opened)], at, _tools.Says);
+
+    private List<FrontStory> Stories() => [.. _view!.Front.Where(story => _texts!.Front.ContainsKey(story.Story.Id))];
+
+    /// <summary>The places of the small news that have words.</summary>
+    private List<int> Told() => [.. Enumerable.Range(0, _view!.News.Count).Where(number => _texts!.News[number] is not null)];
+
+    private OpenedStory Opened(FrontStory story)
+    {
+        StoryWords words = _texts!.Front[story.Story.Id];
+        return Opened(new(words.Title, null, words.Text), story.Star, story.Picture, story.Cast, story.Says) with
         {
-            (SmallNewsView news, SmallNewsWords words) = (_view.News[i], _texts!.News[i]!);
-            return new(new(words.Head, words.Title, words.Text), news.Star, () => new StoryPicture(_kit, news.Picture, news.Cast), news.Cast.Count > 0) { By = news.Says, Says = news.Says is { } by ? _texts.Said.GetValueOrDefault(by.Remark) : null };
-        }
+            Did = [.. story.Did.Select(deed => PaperLine.Of(_kit, deed))],
+            ToQuest = story.Quest is { } quest ? () => _tools.ToQuest(quest) : null,
+        };
     }
+
+    private OpenedStory Opened(int number)
+    {
+        (SmallNewsView news, SmallNewsWords words) = (_view!.News[number], _texts!.News[number]!);
+        return Opened(new(words.Head, words.Title, words.Text), news.Star, news.Picture, news.Cast, news.Says);
+    }
+
+    private OpenedStory Opened(ToldWords words, Star star, string picture, Seq<CastView> cast, RemarkView? by) => new(words, star, () => new StoryPicture(_kit, picture, cast), cast.Count > 0)
+    {
+        Whole = StoryPicture.OrStandIn(_kit, picture),
+        By = by,
+        Says = by is null ? null : _texts!.Said.GetValueOrDefault(by.Remark),
+    };
 }

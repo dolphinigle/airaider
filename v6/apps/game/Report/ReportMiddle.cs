@@ -1,6 +1,7 @@
 using Godot;
 using Misfits.Core;
 using Misfits.Game.Kit;
+using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.Paper;
 using Misfits.Game.People;
@@ -97,13 +98,18 @@ internal sealed partial class HeldBackCard : ReportPart
 
     public HeldBackCard(KitTools kit, HeldBackView held) : base(kit)
     {
-        Size = new(Wide, High);
-        FaceFrame face = Put(new FaceFrame(kit, held.Who, Face), 3, 8, Face, Face);
+        (Size, MouseFilter) = (new(Wide, High), MouseFilterEnum.Pass);
+        (string, Amount) has = ("has", held.Has), needs = ("needs", held.Lacks);
+        (string lacks, Line says, Line row) = held.As == Units.Standing.Merc ? ("morale", Line.Of("report/held-back/morale"), Line.Of("report/held-back/morale-row", has, needs))
+            : ("terror", Line.Of("report/held-back/terror"), Line.Of("report/held-back/terror-row", has, needs));
+        // Wherever the pointer is on the card (D-1103 point 4723).
+        Tip tip = new(says) { Rows = [new(row)] };
+        this.Tells(kit, tip);
+        FaceFrame face = Put(new FaceFrame(kit, held.Who, Face, tip: tip), 3, 8, Face, Face);
         face.Locks(kit);
         face.Wears(new(kit.Book.Say(Line.Of("report/level", ("level", Amount.Of(held.Level)))), Colours.Ink, Colours.OnDark), isAbove: false);
-        (string lacks, Line says) = held.As == Units.Standing.Merc ? ("morale", Line.Of("report/held-back/morale")) : ("terror", Line.Of("report/held-back/terror"));
         float left = Face + 16;
-        Put(new Icon(kit, Signs.Numbers + lacks, says), left + (Wide - left - Lacking) / 2, 8, Lacking, Lacking);
+        Put(new Icon(kit, Signs.Numbers + lacks, null), left + (Wide - left - Lacking) / 2, 8, Lacking, Lacking);
         OutOf(held.Has, held.Lacks, TextSize.Plain, TextSize.Small, left, 52, 34, Colours.Bad);
     }
 }

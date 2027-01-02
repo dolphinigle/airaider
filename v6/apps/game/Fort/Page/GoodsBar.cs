@@ -19,12 +19,16 @@ namespace Misfits.Game.Fort.Page;
 public sealed partial class GoodsBar(KitTools kit, Action<Key<Good>> showsGood) : Screen<GoodsBarView>
 {
     public const float Wide = 223;
-    private const float Highest = 36, Lowest = 27, Buttons = 24, Edge = 6, SignSide = 29;
+    private const float Highest = 36, Lowest = 27, Buttons = 24, Edge = 6, SignSide = 29, DarkBefore = 3, DarkWithin = 72;
     private readonly HashSet<Key<BuildingKind>> _open = [];
 
     public override void _Ready() => Resized += Fill;
 
-    public override void _Draw() => DrawRect(new(Vector2.Zero, Size), Colours.Veil);
+    public override void _Draw() => Darken(this, Size.X - Wide, Size);
+
+    /// <summary>The fort grows dark behind the numbers: from a little before the first column, and as dark as it gets before they begin (D-1103 point 4741).</summary>
+    /// <param name="from">Where the first column begins.</param>
+    internal static void Darken(CanvasItem on, float from, Vector2 size) => Dusk.FromLeft(on, new(from - DarkBefore, 0, size.X - from + DarkBefore, size.Y), DarkWithin);
 
     protected override void Lay(GoodsBarView? before) => Fill();
 

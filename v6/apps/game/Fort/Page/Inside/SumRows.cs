@@ -39,7 +39,7 @@ internal sealed partial class SumRows : Control
             string sign = part switch { { Building: { } building } => "buildings/" + building, { Work: not null } => skill, _ => Signs.Numbers + "effectiveness" };
             Put(new Icon(kit, sign, null), new(Inside, y + (high - Side) / 2, Side, Side));
             Put(new Words(kit, part.Name, TextSize.Strong, Weight.Bold) { GivesWay = true }, new(Inside + Side + 14, y, end - Gives - Number - Inside - Side - 24, high));
-            string? number = part switch { { Work: { } work } => Numbers.Exact(work), { Share: { } share } => Numbers.Percent(share), _ => null };
+            string? number = part switch { { Work: { } work } => Numbers.Fine(work), { Share: { } share } => Numbers.Percent(share), _ => null };
             if (number is not null) Put(new Words(number, TextSize.Strong, Weight.Bold) { Ink = Colours.High, Align = HorizontalAlignment.Right }, new(end - Gives - Number, y, Number - 12, high));
             Put(new Icon(kit, Signs.Numbers + of, null), new(end - Gives + 6, y + (high - 36) / 2, 36, 36));
             Put(new Words(Numbers.Change(part.Gives), TextSize.Strong, Weight.Heavy) { GivesWay = true }, new(end - Gives + 48, y, Gives - 48, high));

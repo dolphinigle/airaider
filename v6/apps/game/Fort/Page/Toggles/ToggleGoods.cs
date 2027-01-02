@@ -28,11 +28,7 @@ internal sealed partial class ToggleGoods(KitTools kit, Action<Key<Good>> lights
         Fill();
     }
 
-    public override void _Draw()
-    {
-        float wide = Columns * (Column + Edge) + Edge;
-        DrawRect(new(Size.X - wide, 0, wide, Size.Y), Colours.Veil);
-    }
+    public override void _Draw() => GoodsBar.Darken(this, Size.X - Columns * (Column + Edge) - Edge, Size);
 
     private int InColumn => Math.Max(1, (int)((Size.Y - 2 * Edge) / Lowest));
     private bool IsTooLong => _goods.Count > InColumn;

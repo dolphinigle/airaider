@@ -2,6 +2,7 @@ using Misfits.Core;
 using Misfits.Fort;
 using Misfits.NewGame;
 using Misfits.Records;
+using Misfits.Work;
 
 namespace Misfits.Views;
 
@@ -78,7 +79,7 @@ public static class GoalsShown
         bool isFollowed = reading.FollowedGoals().Contains(key);
         Command turns = isFollowed ? new DropGoal(key) : new FollowGoal(key);
         GoalView view = new(key, reading.NameOf(key), goal.HasAbout ? reading.WordOf(key, "about") : null, new(goal.Family, reading.NameOf(goal.Family)), goal.IsHard, goal.InOrder, isFollowed, reading.The<SelfPrices>().ForAGoal, reading.Refuse(turns) is null ? turns : null,
-            goal.Steps.Select(step => new GoalStepView(step.Name, reading.WordOf(key, $"step/{step.Name}"), step.IsExplained ? reading.WordOf(key, $"how/{step.Name}") : null, done.Contains(step.Name), WayOf(reading, step)) { Hint = reading.HintFor(goal, step) }).ToSeq())
+            goal.Steps.Select(step => new GoalStepView(step.Name, SaysOf(reading, key, step, done.Contains(step.Name)), step.IsExplained ? reading.WordOf(key, $"how/{step.Name}") : null, done.Contains(step.Name), WayOf(reading, step)) { Hint = reading.HintFor(goal, step) }).ToSeq())
         {
             Wins = goal.Wins is { } wins ? new(wins, reading.NameOf(wins)) : null,
         };
@@ -90,6 +91,20 @@ public static class GoalsShown
 
     public static GoalDoneView GoalDoneView(this Reading reading, Key<Goal> key) => new(reading.GoalView(key),
         reading.OpenGoals().Where(goal => goal.After.Contains(key)).Select(goal => reading.GoalView(goal.Key)).ToSeq());
+
+    /// <summary>What it asks, and while it asks for so much of something, how far that is: "Store 30 food (18 of 30)".</summary>
+    private static Line SaysOf(Reading reading, Key<Goal> goal, GoalStep step, bool isDone)
+    {
+        Line says = reading.WordOf(goal, $"step/{step.Name}");
+        (Amount Has, Amount Asks)? soFar = step.When switch
+        {
+            [Work.MadeGood { AtLeast: { } asks } made] => (reading.MadeInAll(made.Good), asks),
+            [FoodIsStored stored] => (reading.FoodStored(), stored.AtLeast),
+            _ => default((Amount, Amount)?),
+        };
+        // Rounded down: "30 of 30" is said of nothing that is still missing.
+        return isDone || soFar is not var (has, of) ? says : Line.Of("goals/so-far", ("step", says), ("has", Amount.Of(has.Hundredths / Amount.Of(1).Hundredths)), ("asks", of));
+    }
 
     /// <summary>"build/inn", "building/gate", "jobs/prestige", or a page by its name.</summary>
     internal static GoalWay WayOf(Reading reading, GoalStep step)

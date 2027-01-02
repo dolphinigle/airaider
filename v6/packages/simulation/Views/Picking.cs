@@ -6,7 +6,7 @@ namespace Misfits.Views;
 /// <summary>What the player may leave in a list of people. Those of one group add up, the groups narrow each other: a merc or a thrall, and hurt.</summary>
 public enum PersonFilter { Mercs, Thralls, Captives, Idle, Away, Hurt, Melee, Ranged, Magic, Spirit, Trained, Untrained }
 
-public enum SortKind { Level, Spirits, Place, Attribute, Skill, Price, Obedience, Newest, Gain }
+public enum SortKind { Level, Spirits, Place, Attribute, Skill, Price, Obedience, Newest, Joined, Gain }
 
 /// <param name="Of">Which attribute or skill.</param>
 public sealed record SortBy(SortKind Kind, string? Of = null)
@@ -48,7 +48,7 @@ public static class Picking
     /// <summary>In the order they are shown; the newest first is the order in which the list comes. Who lacks the skill they are sorted by comes last.</summary>
     public static Seq<PersonView> By(this Seq<PersonView> people, PickedBy by) => people
         .Where(person => by.Filters.GroupBy(GroupOf).All(group => group.Any(filter => Has(person, filter))) && (by.Only is not { } only || Is(person, only)))
-        .OrderByDescending(person => Worth(person, by.Sort)).ThenBy(person => by.Sort.Kind == SortKind.Place ? person.Place?.Name ?? "" : "").ThenByDescending(person => by.Sort.Kind == SortKind.Newest ? 0 : person.Level).ToSeq();
+        .OrderByDescending(person => Worth(person, by.Sort)).ThenBy(person => by.Sort.Kind == SortKind.Joined ? (person.Joined, person.Unit) : default).ThenBy(person => by.Sort.Kind == SortKind.Place ? person.Place?.Name ?? "" : "").ThenByDescending(person => by.Sort.Kind is SortKind.Newest ? 0 : person.Level).ToSeq();
 
     /// <summary>They have nothing of what the list is sorted by, so they are shown pale.</summary>
     public static bool Lacks(this PersonView person, SortBy sort) => sort.Kind == SortKind.Skill && !person.Skills.Any(skill => skill.Skill.Name == sort.Of);
@@ -91,7 +91,7 @@ public static class Picking
         SortKind.Skill => person.Skills.FirstOrDefault(skill => skill.Skill.Name == sort.Of)?.Now ?? Amount.Of(-1),
         SortKind.Price => person.Captive?.Price ?? Amount.Zero,
         SortKind.Obedience => new(person.Captive?.Obedience.Parts ?? 0),
-        SortKind.Place or SortKind.Newest => Amount.Zero,
+        SortKind.Place or SortKind.Newest or SortKind.Joined => Amount.Zero,
         _ => Amount.Of(person.Level * Star.Highest.Halves + person.Star.Halves),
     };
 }

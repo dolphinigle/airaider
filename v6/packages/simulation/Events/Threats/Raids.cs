@@ -64,7 +64,7 @@ internal static class Raids
         {
             Amount each = change.Now.WorthInGold(good), gone = change.TakeUpTo(Holdings.Of(good), (Unrounded.Of(fell.Takes).Times(1, first.Length) / Unrounded.Of(each)).ToWhole(), Doing.Why(change.Now));
             taken += (Unrounded.Of(gone) * Unrounded.Of(each)).ToWhole();
-            did.Add(new(null, Line.Of("events/good-less", ("good", change.Now.NameOf(good)), ("amount", gone))));
+            did.Add(new(new MovesGood(good, Way.Down), Line.Of("events/good-less", ("good", change.Now.NameOf(good)), ("amount", gone))));
         }
         Amount gold = change.TakeUpTo(Holdings.Gold, taken < fell.Takes ? fell.Takes - taken : Amount.Zero, Doing.Why(change.Now));
         taken += gold;
@@ -72,7 +72,7 @@ internal static class Raids
             : (Unrounded.Of(least) + Unrounded.Of(numbers.Raids.AllShort - least) * (Unrounded.Of(fell.Takes - taken) / Unrounded.Of(fell.Takes))).ToAmount();
         foreach (Id<Unit> unit in change.Now.Mercs()) change.GiveMood(unit, raided.Key, morale);
         change.Tell(new FortPlundered(fell.By, fell.Takes, taken, morale));
-        return [.. did, new(null, Line.Of("events/gold-less", ("amount", gold))), new(null, Line.Of("events/feels", ("whom", Line.Of("events/all-mercs")), ("mood", change.Now.NameOf(raided.Key))))];
+        return [.. did, new(new MovesGold(Way.Down), Line.Of("events/gold-less", ("amount", gold))), new(new MovesMorale(Affects.Mercs, Way.Down), Line.Of("events/feels", ("whom", Line.Of("events/all-mercs")), ("mood", change.Now.NameOf(raided.Key))))];
     }
 
     public static Amount Takes(Reading reading, Quest quest) => (Unrounded.Of(quest.Budget) * reading.The<EventNumbers>().Raids.Takes).ToWhole();

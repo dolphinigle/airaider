@@ -58,7 +58,7 @@ public sealed record SkillLine(SkillView Skill, Share ToNext, int? Cap);
 
 public sealed record WoundLine(Line Name, Star Star, Topic Is);
 
-public enum DeedKind { Leaves, GoesFree, Stays, Retires, Joins, IsCaptured, IsTurnedAway, IsAskedToWait, IsCourted, IsProposedTo, IsCourtedNoMore, TriesForAChild, TriesNoMore }
+public enum DeedKind { Leaves, GoesFree, GoesToPens, Stays, Retires, Joins, IsCaptured, IsTurnedAway, IsAskedToWait, IsCourted, IsProposedTo, IsCourtedNoMore, TriesForAChild, TriesNoMore }
 
 public sealed record PersonDeed(DeedKind Kind, Command Does, Line? WhyNot);
 
@@ -138,6 +138,7 @@ public static class PersonPageShown
         {
             Retire => new PersonDeed(DeedKind.Retires, choice.Command, choice.Refused?.Why),
             Dismiss => new PersonDeed(DeedKind.Leaves, choice.Command, choice.Refused?.Why),
+            SendToPens => new PersonDeed(DeedKind.GoesToPens, choice.Command, choice.Refused?.Why),
             LetGo => new PersonDeed(DeedKind.GoesFree, choice.Command, choice.Refused?.Why),
             Stay => new PersonDeed(DeedKind.Stays, choice.Command, choice.Refused?.Why),
             Hire => new PersonDeed(DeedKind.Joins, choice.Command, choice.Refused?.Why),

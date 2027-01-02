@@ -6,6 +6,11 @@ using Misfits.Work;
 
 namespace Misfits.Trade;
 
+/// <summary>What the fort does with a good before and in the season in which the Market is shut.</summary>
+/// <param name="AWeek">It lacks so much in a week of it. Below 0: it makes more than it uses.</param>
+/// <param name="UntilThen">It makes so much more than it uses in a week before. Below 0: it lives on its stock.</param>
+public sealed record WinterUse(Key<Good> Good, Amount AWeek, Amount UntilThen);
+
 /// <summary>The Market: goods for gold.</summary>
 public static class Stall
 {
@@ -53,20 +58,32 @@ public static class Stall
     public static Seq<Price> MissingFor(this Reading reading, Command command) =>
         reading.Lacks(reading.CostOf(command)).Where(lack => reading.GoodOf(lack.What) is not null).Select(lack => new Price(lack.What, lack.Needed - lack.Free)).ToSeq();
 
-    /// <summary>What there is to buy before the Market shuts: whole ones, one good after the other until the gold is spent.</summary>
-    public static Seq<Price> StoresFor(this Reading reading, Seq<Price> aWeek)
+    /// <summary>Whole ones of what the Market sells, that the fort lacks to last while it is shut. What is there, and what the fort makes until then, is counted.</summary>
+    /// <param name="uses">The most needed first.</param>
+    public static Seq<Price> LacksWhileShut(this Reading reading, IEnumerable<WinterUse> uses) => (
+        from one in uses
+        where reading.StallShutsIn() is not null && reading.WhyNotSold(one.Good) is null
+        let lacks = Rounding.Wholes(one.AWeek * Numbers(reading).StoresFor - one.UntilThen * reading.StallShutsIn()!.Value - reading.Free(Holdings.Of(one.Good)))
+        where lacks > 0
+        select new Price(Holdings.Of(one.Good), Amount.Of(lacks))).ToSeq();
+
+    /// <summary>These too, one good after the other until the gold is spent. What was in the basket stays and counts.</summary>
+    public static Seq<Price> AsFarAsTheGoldGoes(this Reading reading, Seq<Price> basket, Seq<Price> lacks)
     {
-        List<Price> basket = [];
-        Amount gold = reading.Free(Holdings.Gold);
-        foreach (Price one in aWeek.Where(one => reading.WhyNotSold(GoodOf(one)) is null))
+        List<Price> all = [.. basket];
+        Amount gold = reading.Free(Holdings.Gold) - reading.StallPrice(basket);
+        foreach (Price one in lacks)
         {
-            Amount missing = one.HowMuch * Numbers(reading).StoresFor - reading.Free(one.What);
-            long most = Math.Min(Rounding.Wholes(missing), AffordedBy(reading, GoodOf(one), gold));
-            if (most <= 0) continue;
-            basket.Add(one with { HowMuch = Amount.Of(most) });
-            gold -= reading.StallPrice(GoodOf(one), Amount.Of(most));
+            int at = all.FindIndex(own => own.What == one.What);
+            Amount had = at < 0 ? Amount.Zero : all[at].HowMuch, paid = reading.StallPrice(GoodOf(one), had);
+            Amount most = Amount.Of(AffordedBy(reading, GoodOf(one), gold + paid));
+            Amount many = one.HowMuch < most ? one.HowMuch : most;
+            if (many <= had) continue;
+            gold -= reading.StallPrice(GoodOf(one), many) - paid;
+            if (at < 0) all.Add(one with { HowMuch = many });
+            else all[at] = one with { HowMuch = many };
         }
-        return basket.ToSeq();
+        return all.ToSeq();
     }
 
     internal static void Add(Registry to)
@@ -78,8 +95,6 @@ public static class Stall
             change.Tell(new GoodsBought(buy.Goods, gold));
         });
         to.Together<BuyMissing>((reading, buy) => [new BuyGoods(reading.MissingFor(buy.For)), buy.For]);
-        to.Together<StockUp>((reading, buy) => [new BuyGoods(reading.StoresFor(buy.AWeek))]);
-        to.Forbid<StockUp>((reading, _) => reading.StallShutsIn() is null ? Refusal.Because("trade/too-early-to-stock-up") : null);
     }
 
     /// <summary>A new week: what the player should know of the season.</summary>

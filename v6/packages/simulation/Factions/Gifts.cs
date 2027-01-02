@@ -37,12 +37,14 @@ public static class Gifts
 
     public static Taste TasteOf(this Reading reading, Key<Faction> faction) => new(reading.Def(faction).Traits, reading.Def(faction).Backgrounds, reading.The<FactionNumbers>().Leaning);
 
-    internal static void GiveGift(this Change change, Key<Faction> faction, Reward gift, Dice dice, bool withEvent)
+    /// <returns>What it was.</returns>
+    internal static Seq<Loot> GiveGift(this Change change, Key<Faction> faction, Reward gift, Dice dice, bool withEvent)
     {
         GiftLike like = change.Now.Def(gift.Step).Gift!;
         Seq<Loot> loot = change.Now.Pull(dice, new(change.Now.The<StockNumbers>().GoldForWork * gift.Needs.AsShare(), like.Difficulty, like.Level) { Own = change.Now.LootOf(faction, isDeal: false), Leans = change.Now.LeansOf(faction), Taste = change.Now.TasteOf(faction) });
         change.GiveLoot(loot, From(change.Now, faction));
         change.Tell(new GiftCame(faction, loot, withEvent));
+        return loot;
     }
 
     internal static void GiveSomebody(this Change change, Key<Faction> faction, Reward somebody, bool isCaptive, Gender? gender, bool withEvent)

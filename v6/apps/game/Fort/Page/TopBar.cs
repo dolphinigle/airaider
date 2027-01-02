@@ -2,6 +2,7 @@ using Godot;
 using Misfits.Core;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
+using Misfits.Game.Paper;
 using Misfits.Views;
 
 namespace Misfits.Game.Fort.Page;
@@ -38,10 +39,10 @@ public sealed partial class TopBar(KitTools kit, Action<Goes> goes) : Screen<Top
         _groups.Clear();
         TopBarView bar = View;
         Group(Thing(Line.Of("fort-page/bar/calendar"), Goes.Calendar, (bar.Week, bar.Season), () => Week(bar)),
-            bar.RaidIn is { } raid ? Thing(Line.Of("fort-page/bar/raid"), Goes.Raid, raid, () => [new PrintedBox("swords", 34), new Words(kit, Line.Of("fort-page/bar/weeks", ("weeks", Amount.Of(raid))), TextSize.Plain, Weight.Heavy) { Ink = Colours.Bad }]) : null);
+            Thing(bar.Next.Says, bar.Next.IsThreat ? Goes.Raid : Goes.Calendar, bar.Next, () => Next(bar.Next)));
         Group(Thing(Line.Of("fort-page/bar/tier"), Goes.Prestige, bar.Tier, () => [new TierShield(bar.Tier)]), Thing(Line.Of("fort-page/bar/gold"), Goes.WeekReport, bar.Gold, () => [new PrintedBox("coin", 37), BarThing.Number(bar.Gold)]),
             Thing(Line.Of("fort-page/bar/prestige"), Goes.Prestige, bar.Prestige, () => [new PrintedBox("gem", 34), new PrestigePart(kit, bar.Prestige)]));
-        Group(Thing(Line.Of("fort-page/bar/manpower"), Goes.Jobs, (bar.Working, bar.Manpower), () => [new PrintedBox("pair", 40), BarThing.Number($"{Numbers.Exact(bar.Working)}/{Numbers.Rounded(bar.Manpower)}")]),
+        Group(Thing(Line.Of("fort-page/bar/manpower"), Goes.Jobs, (bar.Working, bar.Manpower), () => [new PrintedBox("pair", 40), BarThing.Number($"{Numbers.Fine(bar.Working)}/{Numbers.Rounded(bar.Manpower)}")]),
             bar.Morale is { } morale ? Thing(Line.Of("fort-page/bar/morale"), Goes.Morale, morale, () => [new PrintedBox("sun", 42), Both(morale)]) : null);
         Group(bar.Terror is { } terror ? Thing(Line.Of("fort-page/bar/terror"), Goes.Terror, terror, () => [new PrintedBox("chain", 36), Both(terror)]) : null,
             bar.Pens is { } pens ? Thing(Line.Of("fort-page/bar/captives"), Goes.Captives, pens, () => [new PrintedBox("cage", 37), BarThing.Number($"{pens.Captives}/{pens.Places}")]) : null,
@@ -71,6 +72,12 @@ public sealed partial class TopBar(KitTools kit, Action<Goes> goes) : Screen<Top
     [
         bar.Season.Name == "autumn" ? new PrintedBox("leaf", 40) : new Icon(kit, $"time/{bar.Season}", null) { CustomMinimumSize = new(40, 40) },
         new Words(kit, Line.Of("fort-page/bar/week", ("week", Amount.Of(bar.Week))), TextSize.Strong, Weight.Heavy),
+    ];
+
+    private Control[] Next(ComingView next) =>
+    [
+        next.IsThreat ? new PrintedBox("swords", 34) : new Icon(kit, PaperSigns.Of(next.What), null) { CustomMinimumSize = new(36, 36) },
+        new Words(kit, Line.Of("fort-page/bar/weeks", ("weeks", Amount.Of(next.In))), TextSize.Plain, Weight.Heavy) { Ink = next.IsThreat ? Colours.Bad : Colours.Ink },
     ];
 
     /// <summary>The number, and how it changes this week.</summary>

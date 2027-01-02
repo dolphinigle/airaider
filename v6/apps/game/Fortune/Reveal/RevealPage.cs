@@ -24,7 +24,7 @@ internal sealed partial class RevealPage : Control, IOpenPage
     private const int Rare = 4;
     private const float Wide = 1920, High = 1080, Floor = 838, Step = 367, PlateTop = 868, EndFloor = 505, EndStep = 373, EndTop = 530, AfterTop = 1010, AfterHigh = 58, AfterWide = 400;
     private const float EndPerson = .64f, EndRelic = .96f, EndChest = .66f, EndSays = 305;
-    private const double AtOnce = .42, EachStar = .2, Apart = .045, Settles = 1.35;
+    private const double JustBefore = .001, AtOnce = .42, EachStar = .2, Apart = .045, Settles = 1.35;
 
     private readonly KitTools _kit;
     private readonly CoverSounds _sounds;
@@ -71,11 +71,15 @@ internal sealed partial class RevealPage : Control, IOpenPage
 
     /// <summary>For trials: whether anything still moves that was begun.</summary>
     public bool IsAtRest => _time.IsOver;
-    /// <summary>For trials: on by so many seconds at once.</summary>
+    /// <summary>For trials: a large screen stands there until somebody presses.</summary>
+    public bool WaitsForAPress => _time.StepEnds is { } ends && _time.Now >= ends - JustBefore;
+    /// <summary>For trials: on by so many seconds at once, and no large screen waits for its press.</summary>
     public void Skip(double seconds) => _time.Pass(seconds);
 
     public override void _Ready() => Place();
-    public override void _Process(double delta) => _time.Pass(delta);
+
+    /// <summary>A large screen stays until somebody presses: the clock stands still just before its end, and only what lives by itself goes on (D-1103 point 4807).</summary>
+    public override void _Process(double delta) => _time.Pass(_time.StepEnds is { } ends ? Math.Clamp(ends - JustBefore - _time.Now, 0, delta) : delta);
 
     /// <summary>A press anywhere ends what is to be taken in now.</summary>
     public override void _GuiInput(InputEvent happened)
@@ -83,6 +87,11 @@ internal sealed partial class RevealPage : Control, IOpenPage
         if (happened is not InputEventMouseButton { Pressed: true, ButtonIndex: MouseButton.Left }) return;
         _time.EndStep();
         AcceptEvent();
+    }
+
+    public override void _UnhandledKeyInput(InputEvent happened)
+    {
+        if (happened is InputEventKey { Pressed: true, Echo: false, Keycode: Key.Space or Key.Enter } && _time.EndStep()) GetViewport().SetInputAsHandled();
     }
 
     // What is shown here was settled as it was opened; no change of the game touches it.

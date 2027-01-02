@@ -24,7 +24,7 @@ public sealed partial class Icon : PictureBox
         CustomMinimumSize = new((float)size, (float)size);
         SizeFlagsVertical = SizeFlags.ShrinkCenter;
         SizeFlagsHorizontal = SizeFlags.ShrinkCenter;
-        MouseEntered += () => { if (Says is { } says) kit.Tips.Show(kit, new Tip(says), this); };
+        MouseEntered += () => { if (TipNow(kit) is { } tip) kit.Tips.Show(kit, tip, this); };
         MouseExited += () => kit.Tips.Hide(this);
         TreeExiting += () => kit.Tips.Hide(this);
         Says = name;
@@ -44,10 +44,25 @@ public sealed partial class Icon : PictureBox
         set
         {
             field = value;
-            // It passes a press on to what it stands on.
-            MouseFilter = value is null ? MouseFilterEnum.Ignore : MouseFilterEnum.Pass;
+            Listens();
         }
     }
+
+    /// <summary>The thing it stands for: then the pointer is told what that does, too. None: only the name.</summary>
+    public Topic? Is
+    {
+        get;
+        set
+        {
+            field = value;
+            Listens();
+        }
+    }
+
+    private Tip? TipNow(KitTools kit) => Is is { } thing && kit.Explains(thing) is { } explained ? explained : Says is { } says ? new Tip(says) : null;
+
+    // It passes a press on to what it stands on.
+    private void Listens() => MouseFilter = Says is null && Is is null ? MouseFilterEnum.Ignore : MouseFilterEnum.Pass;
 
     /// <summary>What isn't built or can't be done yet.</summary>
     public bool IsGrey { get; set { field = value; Material = value ? Colours.Locked : null; } }

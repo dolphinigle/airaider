@@ -133,7 +133,7 @@ internal sealed partial class MemoriesPart : Control
     private Action? ActOf(MemoryView memory)
     {
         if (memory.Story is not { } story || !_stories.TryGetValue(story.Story.Id, out StoryWords? words)) return null;
-        return () => StoryPopup.Open(_kit, _open, [new OpenedStory(new ToldWords(words.Title, null, words.Text), story.Star, () => new StoryPicture(_kit, story.Picture, story.Cast), story.Cast.Count > 0)], 0);
+        return () => StoryPopup.Open(_kit, _open, [new OpenedStory(new ToldWords(words.Title, null, words.Text), story.Star, () => new StoryPicture(_kit, story.Picture, story.Cast), story.Cast.Count > 0) { Whole = StoryPicture.OrStandIn(_kit, story.Picture) }], 0);
     }
 }
 

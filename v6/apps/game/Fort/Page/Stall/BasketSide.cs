@@ -13,17 +13,17 @@ namespace Misfits.Game.Fort.Page.Stall;
 /// <summary>Beside the goods: the way into the building, what winter does, what is picked, and the button that pays it all.</summary>
 internal sealed partial class BasketSide : Control
 {
-    private const float HeadHigh = 62, NoticeHigh = 56, Gap = 8, BuyHigh = 84, AfterHigh = 44, LineHigh = 64, LeastLine = 46, TilesFrom = 15, EmptySide = 220, Pale = .22f;
+    private const float HeadHigh = 62, NoticeHigh = 56, StoresHigh = 50, Gap = 8, BuyHigh = 84, AfterHigh = 44, LineHigh = 64, LeastLine = 46, TilesFrom = 15, EmptySide = 220, Pale = .22f;
     private const int TilesInARow = 3;
     private readonly KitTools _kit;
     private readonly Picks _picks;
     private readonly Action _toBuilding, _buys;
-    private readonly Action<Command> _stocksUp;
+    private readonly Action<StocksUpView> _stocksUp;
     private readonly Control _all = new() { MouseFilter = MouseFilterEnum.Ignore };
     private Key<Good>? _open;
     private (MarketView View, Basket Basket, Amount Gold, Line? WhyNot)? _shown;
 
-    public BasketSide(KitTools kit, Picks picks, Action toBuilding, Action buys, Action<Command> stocksUp)
+    public BasketSide(KitTools kit, Picks picks, Action toBuilding, Action buys, Action<StocksUpView> stocksUp)
     {
         (_kit, _picks, _toBuilding, _buys, _stocksUp, MouseFilter) = (kit, picks, toBuilding, buys, stocksUp, MouseFilterEnum.Ignore);
         AddChild(_all);
@@ -38,7 +38,7 @@ internal sealed partial class BasketSide : Control
         if (Size.X <= 0) return;
         foreach (Node old in _all.GetChildren()) old.QueueFree();
         Put(new BuildingButton(_kit, view.Tier, _toBuilding), new(0, 0, 176, HeadHigh));
-        float y = LayNotice(view, HeadHigh + 2 * Gap), foot = Size.Y - BuyHigh - AfterHigh - Gap;
+        float y = LayNotice(view, basket, HeadHigh + 2 * Gap), foot = Size.Y - BuyHigh - AfterHigh - Gap;
         if (view.IsShut) return;
         if (basket.Goods.Count == 0)
         {
@@ -49,7 +49,7 @@ internal sealed partial class BasketSide : Control
         LayFoot(view, gold, whyNot, foot);
     }
 
-    private float LayNotice(MarketView view, float y)
+    private float LayNotice(MarketView view, Basket basket, float y)
     {
         Line? says = view.OpensIn is { } opens ? Line.Of("market/opens-in", ("time", RecoveryBlock.WeeksOf(opens))) : view.ShutsIn is { } shuts ? Line.Of("market/closes-in", ("time", RecoveryBlock.WeeksOf(shuts)))
             : view.TimesPrice > 1 ? Line.Of("market/winter-price", ("times", Amount.Of(view.TimesPrice))) : null;
@@ -58,10 +58,18 @@ internal sealed partial class BasketSide : Control
         Put(new Words(_kit, says, TextSize.Strong, Weight.Heavy) { GivesWay = true }, new(NoticeHigh + 2, y, Size.X - NoticeHigh - 2, NoticeHigh));
         y += NoticeHigh + Gap;
         if (view.StocksUp is not { } stores) return y;
-        DeedButton button = new(_kit, () => _stocksUp(stores.Does));
+        (string Name, Said Said) weeks = ("weeks", Amount.Of(stores.Weeks));
+        if (stores.Lacks.Count == 0)
+        {
+            Put(new Words(_kit, Line.Of("market/stores-are-full", weeks), TextSize.Plain, Weight.Bold) { Wraps = true, Ink = Colours.High }, new(0, y, Size.X, StoresHigh + Gap));
+            return y + StoresHigh + 3 * Gap;
+        }
+        DeedButton button = new(_kit, () => _stocksUp(stores));
         Put(button, new(0, y, Size.X, BuyHigh));
-        button.Show(new(Line.Of("market/stock-up", ("weeks", Amount.Of(stores.Weeks))), "menus-and-layers/goods", Signs.Numbers + "gold", Line.Of("people/gold", ("gold", stores.Gold)), Deed.Plain), null);
-        return y + BuyHigh + 2 * Gap;
+        button.Show(new(Line.Of("market/stock-up", ("weeks", Amount.Of(stores.Weeks))), "menus-and-layers/goods", Signs.Numbers + "gold", Line.Of("people/gold", ("gold", stores.Gold)), Deed.Plain), stores.Gold == Amount.Zero ? Line.Of("market/no-gold") : stores.Lacks.All(one => basket.Of(new(one.What.Name)) >= Rounding.Wholes(one.HowMuch)) ? Line.Of("market/all-added") : null);
+        y += BuyHigh + Gap;
+        Put(new Words(_kit, stores.IsTooDear ? Line.Of("market/stores-too-dear") : Line.Of("market/stores-are-for", weeks), TextSize.Small, Weight.Bold) { Wraps = true }, new(0, y, Size.X, StoresHigh));
+        return y + StoresHigh + Gap;
     }
 
     /// <summary>A line for each good; past so many small tiles, and the one that is pressed has its line above them.</summary>

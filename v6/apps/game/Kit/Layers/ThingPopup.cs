@@ -16,6 +16,8 @@ public sealed record PopupOf(CarvingOf Carving, Line Name, Line? Kind)
     /// <summary>At the right end of the head: how much there is of it.</summary>
     public Func<Control>? Beside { get; init; }
     public Line? Flavor { get; init; }
+    /// <summary>That line says what the thing is, so it is as easy to read as the rest.</summary>
+    public bool IsExplained { get; init; }
     public Func<Control>? Picture { get; init; }
     /// <summary>What is on it, card by card. Made when it opens, and again when somebody comes back to it.</summary>
     public Func<IEnumerable<Control>> Cards { get; init; } = () => [];
@@ -88,7 +90,7 @@ public sealed partial class ThingPopup(KitTools kit, OpenThings open) : VBoxCont
         says.AddThemeConstantOverride("separation", 4);
         says.AddChild(what.Tier is { } tier ? WithTier(what.Name, tier) : new Words(kit, what.Name, TextSize.Title, Weight.Heavy) { IsSign = true, GivesWay = true });
         if (what.Kind is { } kind) says.AddChild(new Words(kit, kind, TextSize.Plain, Weight.Bold) { GivesWay = true });
-        if (what.Flavor is { } flavor) says.AddChild(new Words(kit, flavor, what.Kind is null ? TextSize.Plain : TextSize.Small) { Wraps = true, IsSlanted = true, Ink = Colours.Faint });
+        if (what.Flavor is { } flavor) says.AddChild(new Words(kit, flavor, what.Kind is null || what.IsExplained ? TextSize.Plain : TextSize.Small) { Wraps = true, IsSlanted = !what.IsExplained, Ink = what.IsExplained ? Colours.Ink : Colours.Faint });
         head.AddChild(says);
         if (what.Beside?.Invoke() is { } beside) head.AddChild(beside);
         head.AddChild(new Control { CustomMinimumSize = new(50, 0) }); // room for the cross

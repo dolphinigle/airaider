@@ -68,14 +68,25 @@ internal sealed partial class KitTrial
     /// <summary>From Fortune into the hall with what lies on top, and back.</summary>
     private async Task Uncovers(OpenGame game)
     {
-        const double LongerThanAll = 600;
         int lie = game.Reading!.FortuneView().Finds.Count, atOnce = game.Reading!.FortuneView().AtOnce;
         await Click(Middle(In<FortunePage, OpenButton>()[0]));
         await Until(() => Top<RevealPage>() is not null);
         Must(game.Reading!.FortuneView().Finds.Count != lie && Top<RevealPage>() is not null, "Open goes to the hall, and it is settled already", game.Reading!.FortuneView().Finds.Count);
         if (In<RevealPage, OpenButton>() is [var all, ..]) await Click(Middle(all));
         RevealPage hall = Top<RevealPage>()!;
-        for (int part = 0; part < atOnce && !hall.IsAtRest; part++) hall.Skip(LongerThanAll);
+        int large = 0;
+        for (; large <= atOnce && !hall.IsAtRest; large++)
+        {
+            await Until(() => hall.IsAtRest || hall.WaitsForAPress);
+            if (!hall.WaitsForAPress) break;
+            await Settle(90);
+            Must(hall.WaitsForAPress, "A large screen stays until somebody presses");
+            if (large % 2 == 0) await Click(hall.Size / 2);
+            else await Key(Godot.Key.Space);
+            await Settle(2);
+            Must(!hall.WaitsForAPress, "and a press ends it");
+        }
+        Must(large > 0, "Something rare came alone");
         await Settle();
         Must(hall.IsAtRest && hall.FindChildren("*", owned: false).OfType<EndCard>().Any(), "Open all ends with a card for each");
         await Click(Middle(In<RevealPage, SignButton>()[0]));

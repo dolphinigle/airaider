@@ -52,6 +52,12 @@ internal sealed partial class KitTrial
         await Settle();
         Must(Mathf.IsEqualApprox(wall.Place, now), "and a press back to the one that is held", wall.Place);
 
+        // A painting is seen from near, in the middle of the screen; the trial has none, so the way there is taken by itself.
+        menu.LookAt(game.Reading!.PrestigePage().Tiers[0]);
+        await Settle();
+        Must(In<PrestigeMenu, PaintingOpened>() is [{ } opened] && opened.Size == menu.Size, "a painting opens over the whole page");
+        Must(menu.StepBack(), "and goes back on the wall");
+
         await Click(Middle(In<PrestigeSide, Pressable>()[0]));
         await Settle(60);
         Must(Top<InsidePage>() is not null, "a building that gives Prestige leads inside it");

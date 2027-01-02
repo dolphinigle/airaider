@@ -145,32 +145,38 @@ public sealed class StallTests
     [Fact]
     public void StockingUpLeavesNoGoldThatWouldBuyOneMore()
     {
-        _game.Do(change => change.StartAt(LastOfAutumn));
-        StockUp winter = new([new(Holdings.Of(Water), Amount.Of(10))]);
         for (int gold = 1; gold <= 60; gold++)
         {
             _game.Hold(("water", 0), ("gold", gold));
-            Amount buys = _game.Now.StoresFor(winter.AWeek).Sum(one => one.HowMuch.Hundredths) is var all ? new Amount(all) : default;
+            Amount buys = _game.Now.AsFarAsTheGoldGoes([], [new(Holdings.Of(Water), Amount.Of(40))]).SingleOrDefault()?.HowMuch ?? Amount.Zero;
             Assert.True(_game.Now.StallPrice(Water, buys) <= Amount.Of(gold));
             Assert.True(_game.Now.StallPrice(Water, buys + Amount.Of(1)) > Amount.Of(gold), $"{gold} gold buy more than {buys} water.");
         }
     }
 
     [Fact]
-    public void StockingUpBuysAWholeWinterAsFarAsTheGoldGoes()
+    public void WhatABasketHoldsStaysAndCountsAsItIsFilledForWinter()
     {
-        StockUp winter = new([new(Holdings.Of(Water), Amount.Of(10)), new(Holdings.Of(Bread), Amount.Of(10)), new(Holdings.Of(Wood), Company.Much(2.5))]);
-        _game.Do(change => change.StartAt(LastOfAutumn));
-        _game.Hold(("gold", 1_000), ("water", 4.5));
-        Assert.Equal([new(Holdings.Of(Water), Amount.Of(36)), new(Holdings.Of(Wood), Amount.Of(10))], _game.Now.StoresFor(winter.AWeek));
+        Seq<Price> lacks = [new(Holdings.Of(Water), Amount.Of(36)), new(Holdings.Of(Wood), Amount.Of(10))];
+        Gold(1_000);
+        Assert.Equal([new(Holdings.Of(Wood), Amount.Of(12)), new(Holdings.Of(Water), Amount.Of(36))], _game.Now.AsFarAsTheGoldGoes([new(Holdings.Of(Wood), Amount.Of(12)), new(Holdings.Of(Water), Amount.Of(3))], lacks));
         // 36 water for 136.8, and 3 wood for 11.4 of the 13 left.
         Gold(150);
-        _game.Must(winter);
-        Assert.Equal((Amount.Of(2), Amount.Of(3)), (_game.Held("gold"), _game.Held("wood")));
-        Assert.Equal("trade/nothing-to-buy", _game.Refused(winter));
+        Assert.Equal([new(Holdings.Of(Water), Amount.Of(36)), new(Holdings.Of(Wood), Amount.Of(3))], _game.Now.AsFarAsTheGoldGoes([], lacks));
+    }
 
+    /// <summary>A farm makes until the winter, a workshop in it, too; and both are counted (D-1103 point 4799).</summary>
+    [Fact]
+    public void WhatTheWinterLacksIsWithoutWhatTheFortMakesUntilThen()
+    {
+        WinterUse water = new(Water, Amount.Of(10), UntilThen: Amount.Of(2)), wood = new(Wood, Company.Much(2.5), UntilThen: Amount.Of(-1)), bread = new(Bread, Amount.Of(10), Amount.Zero);
+        _game.Hold(("water", 4.5), ("wood", 0));
+        _game.Do(change => change.StartAt(LastOfAutumn));
+        // 40 less 4.5 that are there and the 2 of this week; 10 and the one this week takes. Bread isn't sold.
+        Assert.Equal([new(Holdings.Of(Water), Amount.Of(34)), new(Holdings.Of(Wood), Amount.Of(11))], _game.Now.LacksWhileShut([water, bread, wood]));
+        _game.Do(change => change.StartAt(LastOfAutumn - 2));
+        Assert.Equal([new(Holdings.Of(Water), Amount.Of(30)), new(Holdings.Of(Wood), Amount.Of(13))], _game.Now.LacksWhileShut([water, bread, wood]));
         _game.Do(change => change.StartAt(LastOfAutumn - 4));
-        _game.Hold(("water", 0), ("gold", 150));
-        Assert.Equal("trade/too-early-to-stock-up", _game.Refused(winter));
+        Assert.Empty(_game.Now.LacksWhileShut([water, bread, wood]));
     }
 }

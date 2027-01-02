@@ -12,12 +12,12 @@ namespace Misfits.Game.Fort.Page;
 /// <param name="rows">How many rows of cards at first.</param>
 public sealed partial class UnitTray(KitTools kit, Action<PersonView> shows, int rows = 2) : Screen<Shown<PersonView>>
 {
-    private const float FiltersWide = 128, Between = 4, FilterSide = 40, FilterStep = 47, SortHigh = 34, MoreWide = 40;
+    private const float FiltersWide = 128, Between = 4, FilterSide = 40, FilterStep = 47, SortHigh = 34, MoreWide = 40, DarkAbove = 80;
     private static readonly PersonFilter[] All =
         [PersonFilter.Mercs, PersonFilter.Thralls, PersonFilter.Idle, PersonFilter.Hurt, PersonFilter.Melee, PersonFilter.Ranged, PersonFilter.Magic, PersonFilter.Spirit];
 
     private readonly List<Laid> _cards = [], _gone = [];
-    private PickedBy _by = PickedBy.Everybody;
+    private PickedBy _by = new([], new(SortKind.Joined));
     private Control? _menu, _filters;
     private (int Rows, PickedBy By) _filtersAre;
     private int _rows = rows, _first;
@@ -29,12 +29,13 @@ public sealed partial class UnitTray(KitTools kit, Action<PersonView> shows, int
     /// <summary>Only these, in this order, whatever else is picked. Null: everybody.</summary>
     public Seq<Id<Unit>>? Only { get; set { if (field != value) { (field, _first) = (value, 0); Fill(); } } }
 
-    /// <summary>Over the fort: a dark ground one sees through, as under the goods (D-1103 point 4361).</summary>
+    /// <summary>Over the fort: it grows dark above the cards and behind them, as behind the goods (D-1103 points 4361, 4741).</summary>
     public bool HasVeil { private get; init; }
 
     public override void _Draw()
     {
-        if (HasVeil) DrawRect(new(0, Size.Y - High, Size.X, High), Colours.Veil);
+        float cards = Size.Y - High + SortHigh + 4;
+        if (HasVeil) Dusk.FromAbove(this, new(0, cards - DarkAbove, Size.X, Size.Y - cards + DarkAbove), DarkAbove);
     }
 
     /// <summary>It is higher or lower now, or away.</summary>

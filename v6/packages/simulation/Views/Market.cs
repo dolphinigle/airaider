@@ -12,7 +12,7 @@ namespace Misfits.Views;
 /// <param name="ShutsIn">In so many weeks, once that is soon.</param>
 /// <param name="OpensIn">It is shut, and for so many weeks more.</param>
 /// <param name="TimesPrice">So many times as dear as usual: in winter, when it stays open all the same.</param>
-/// <param name="StocksUp">What would last while it is shut. None: it doesn't shut soon, or nothing is missing, or there is no gold.</param>
+/// <param name="StocksUp">What is missing to last while it is shut. None: it doesn't shut soon, or nobody knows yet.</param>
 public sealed record MarketView(int Tier, int? ShutsIn, int? OpensIn, int TimesPrice, Seq<ShelfView> Shelves, Amount Gold, StocksUpView? StocksUp)
 {
     public bool IsShut => OpensIn is not null;
@@ -35,7 +35,10 @@ public sealed record WareView(GoodView Good, int Tier, int Lacks, int AWeek, Amo
 }
 
 /// <param name="Weeks">It is enough for so many.</param>
-public sealed record StocksUpView(int Weeks, Seq<Price> Goods, Amount Gold, Command Does);
+/// <param name="Lacks">What runs out first stands first. Empty: there is enough of everything.</param>
+/// <param name="Gold">What the gold there is buys of it costs so much.</param>
+/// <param name="IsTooDear">The gold isn't enough for all of it.</param>
+public sealed record StocksUpView(int Weeks, Seq<Price> Lacks, Amount Gold, bool IsTooDear);
 
 /// <summary>What the player has picked and not paid yet: whole ones.</summary>
 public sealed record Basket(Seq<Price> Goods)
@@ -89,25 +92,27 @@ public static class MarketShown
     private static StocksUpView? StocksUp(Reading reading, Forecast? coming)
     {
         if (coming is null || reading.StallShutsIn() is null) return null;
-        StockUp buys = new(AWeekOfWinter(reading, coming));
-        Seq<Price> goods = reading.StoresFor(buys.AWeek);
-        return goods.Count == 0 ? null : new(reading.The<TradeNumbers>().Stall.StoresFor, goods, reading.StallPrice(goods), buys);
+        Seq<Price> lacks = reading.LacksWhileShut(UsesInWinter(reading, coming)), bought = reading.AsFarAsTheGoldGoes([], lacks);
+        return new(reading.The<TradeNumbers>().Stall.StoresFor, lacks, reading.StallPrice(bought), !bought.Equals(lacks));
     }
 
-    /// <summary>What a week takes from the stock once the season stops what it stops. Where the gold isn't enough for all, what lasts the shortest comes first.</summary>
-    private static Seq<Price> AWeekOfWinter(Reading reading, Forecast coming)
+    /// <summary>What is missing for the weeks in which the Market is shut goes into the basket, as far as the gold reaches (D-1103 point 4799).</summary>
+    public static Basket StockedUp(this Reading reading, Basket basket, StocksUpView stores) => new(reading.AsFarAsTheGoldGoes(basket.Goods, stores.Lacks));
+
+    /// <summary>What a week takes from the stock now, and once the season stops what it stops. What lasts the shortest comes first.</summary>
+    private static IEnumerable<WinterUse> UsesInWinter(Reading reading, Forecast coming)
     {
         Key<Season> winter = reading.The<TradeNumbers>().Stall.Shut;
         ILookup<Holding, Amount> stops = reading.Buildings().SelectMany(building => reading.PlanOf(building.Kind)?.Tiles ?? [])
             .Where(tile => tile.Recipe is { } recipe && reading.Def(recipe).NotIn.Contains(winter)).ToLookup(tile => reading.Def(tile.Recipe!.Value).Makes, tile => tile.Makes);
         return
-        [
-            .. from one in coming.Stock
-               where reading.GoodOf(one.What) is not null
-               let uses = stops[one.What].Aggregate(one.Page.Wanted - one.Page.Made, (sum, made) => sum + made)
-               where uses > Amount.Zero
-               orderby Unrounded.Of(reading.Held(one.What)) / Unrounded.Of(uses), one.What
-               select new Price(one.What, uses),
-        ];
+            from one in coming.Stock
+            let good = reading.GoodOf(one.What)
+            where good is not null
+            let makes = one.Page.Made - one.Page.Wanted
+            let uses = stops[one.What].Aggregate(Amount.Zero - makes, (sum, made) => sum + made)
+            where uses > Amount.Zero
+            orderby Unrounded.Of(reading.Held(one.What)) / Unrounded.Of(uses), one.What
+            select new WinterUse(good.Key, uses, makes);
     }
 }

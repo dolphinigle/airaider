@@ -1,4 +1,5 @@
 using Misfits.Core;
+using Misfits.Finds;
 using Misfits.Units;
 
 namespace Misfits.Factions;
@@ -12,7 +13,8 @@ public static class Firsts
 
     /// <summary>Its event has come, and this comes with it.</summary>
     /// <param name="gender">The event tells of a man or a woman.</param>
-    public static void GiveFirst(this Change change, Key<Faction> faction, FirstTime what, Gender? gender = null)
+    /// <returns>What came to the fort with it.</returns>
+    public static Seq<Loot> GiveFirst(this Change change, Key<Faction> faction, FirstTime what, Gender? gender = null)
     {
         First? waits = change.Now.BondWith(faction).Firsts.FirstOrDefault(first => first.What == what);
         change.SetBond(faction, bond => bond with { Firsts = [.. bond.Firsts.Where(first => first.What != what), new(what, null, IsTold: true)], MayRaid = bond.MayRaid || what.Kind == FirstKind.MayRaid });
@@ -24,10 +26,11 @@ public static class Firsts
             case FirstKind.BuildingBlueprint: change.GiveBlueprint(faction, Teaches.Building, withEvent: true); break;
             default:
                 Reward held = waits?.Held ?? throw new InvalidOperationException($"No {what.Kind} of {faction} waits for its event.");
-                if (what.Kind == FirstKind.Gift) change.GiveGift(faction, held, change.Dice($"first gift of {faction}", held.Needs.Hundredths), withEvent: true);
-                else change.GiveSomebody(faction, held, isCaptive: false, gender, withEvent: true);
-                break;
+                if (what.Kind == FirstKind.Gift) return change.GiveGift(faction, held, change.Dice($"first gift of {faction}", held.Needs.Hundredths), withEvent: true);
+                change.GiveSomebody(faction, held, isCaptive: false, gender, withEvent: true);
+                return [new CoveredLoot(new(FindKind.Recruit, held.Star!.Value), change.Now.RarityOf(FindKind.Recruit, held.Star.Value))];
         }
+        return [];
     }
 
     /// <summary>Whether it is the first time. Then its event will tell of it.</summary>

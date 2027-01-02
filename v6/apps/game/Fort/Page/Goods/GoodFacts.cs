@@ -8,12 +8,11 @@ using Misfits.Views;
 
 namespace Misfits.Game.Fort.Page.Goods;
 
-/// <summary>The middle of a good's popup: this week as one sum at the left, every use in two columns at the right, also those that are still to come.</summary>
+/// <summary>The middle of a good's popup: this week as one sum at the left, every use in two columns at the right, also those that are still to come. What it is made into, the chain under it says (D-1103 point 4786).</summary>
 internal sealed partial class GoodFacts : Control
 {
     private const float WeekWide = 460, UsesFrom = 504, Between = 22, Head = 42, KindHigh = 28, UseHigh = 60, Gap = 5, LeastLine = 32, MostLine = 50, LinesHigh = 340;
-    private const int TilesInARow = 4, MostLines = 9;
-    private static readonly Vector2 Tile = new(124, 124);
+    private const int MostLines = 9;
     private readonly KitTools _kit;
     private readonly Action<Key<Good>> _opens;
 
@@ -99,21 +98,21 @@ internal sealed partial class GoodFacts : Control
 
     private float LayUses(GoodPopupView view, float wide)
     {
-        HeadOf(Line.Of("fort-page/goods/what-it-does"), UsesFrom, wide);
         float column = (wide - Between) / 2;
         List<(Func<Control> Make, float High, bool IsHead)> all = [];
-        foreach (IGrouping<int, UseView> kind in view.Uses.GroupBy(use => use.Kind switch { UseKind.Morale or UseKind.Terror => 0, UseKind.Toggle => 1, UseKind.Quest => 2, _ => 3 }).OrderBy(kind => kind.Key))
+        foreach (IGrouping<int, UseView> kind in view.Uses.Where(use => use.Kind != UseKind.Made).GroupBy(use => use.Kind switch { UseKind.Morale or UseKind.Terror => 0, UseKind.Toggle => 1, _ => 2 }).OrderBy(kind => kind.Key))
         {
-            Line name = kind.Key switch { 0 => Line.Of("fort-page/goods/needs"), 1 => Line.Of("fort-page/goods/toggles"), 2 => Line.Of("fort-page/goods/taken-along"), _ => Line.Of("fort-page/goods/made-into") };
+            Line name = kind.Key switch { 0 => Line.Of("fort-page/goods/needs"), 1 => Line.Of("fort-page/goods/toggles"), _ => Line.Of("fort-page/goods/taken-along") };
             all.Add((() => Small(name), KindHigh, true));
-            if (kind.Key < 3) all.AddRange(kind.Select(use => ((Func<Control>)(() => new UseRow(_kit, use, new(column, UseHigh - Gap))), UseHigh, false)));
-            else all.AddRange(kind.Chunk(TilesInARow).Select(row => ((Func<Control>)(() => Row(row)), Tile.Y + Gap, false)));
+            all.AddRange(kind.Select(use => ((Func<Control>)(() => new UseRow(_kit, use, new(column, UseHigh - Gap))), UseHigh, false)));
         }
         if (view.BuildsTiers.Count > 0)
         {
             all.Add((() => Small(Line.Of("fort-page/goods/building")), KindHigh, true));
             all.Add((() => new BuildsRow(_kit, view.BuildsTiers, new(column, UseHigh - Gap)), UseHigh, false));
         }
+        if (all.Count == 0) return 0;
+        HeadOf(Line.Of("fort-page/goods/what-it-does"), UsesFrom, wide);
         float high = Lowest(all);
         (float x, float y) = (UsesFrom, Head);
         foreach ((int at, (Func<Control> make, float tall, bool isHead)) in all.Index())
@@ -125,12 +124,6 @@ internal sealed partial class GoodFacts : Control
         return Head + high;
 
         Words Small(Line says) => new(_kit, says, TextSize.Small, Weight.Bold) { Ink = Colours.Low };
-        Control Row(UseView[] uses)
-        {
-            Control row = new() { MouseFilter = MouseFilterEnum.Ignore };
-            foreach ((int at, UseView use) in uses.Index()) row.AddChild(new MadeTile(_kit, use, Tile, () => _opens(use.Into!.Value)) { Position = new(at * (Tile.X + 8), 0) });
-            return row;
-        }
     }
 
     /// <summary>The least height at which the second column is no longer than the first. A heading never stands alone at the end.</summary>

@@ -50,7 +50,7 @@ internal sealed partial class NewTierPage : Control, IOpenPage
         Lie(_painting = new(kit), new((Wide - PaintingWide) / 2, 14, PaintingWide, PaintingWide / FramedPainting.Ratio));
         LayFacts();
         _sheet.AddChild(_facts);
-        Lie(_name = new(kit.Book.Say(tier.Name)) { Modulate = Colors.Transparent }, new(0, NameTop, Wide, 190));
+        Lie(_name = new(kit.Book.Say(tier.Name), kit.Book.Say(Line.Of("prestige/in-week", ("week", Amount.Of(tier.Week))))) { Modulate = Colors.Transparent }, new(0, NameTop, Wide, 190));
         _on = Onward.Of(kit, Line.Of("prestige/onward"), goesOn);
         _on.Modulate = Colors.Transparent;
         Lie(_on, new(Onward.PlaceIn(new(Wide, High)), Onward.Whole));
@@ -206,16 +206,16 @@ internal sealed partial class NewTierPage : Control, IOpenPage
         public override void _Draw() => Drawn.Of("then").Stamp(this, new(Vector2.Zero, Size), Colours.Lit);
     }
 
-    /// <summary>The tier's name, large and golden, over the foot of the frame.</summary>
+    /// <summary>The tier's name, large and golden, over the foot of the frame, and under it the week of the painting (D-1103 point 4806).</summary>
     private sealed partial class GoldName : Control
     {
-        private const int Letters = 150, Rim = 26;
-        private readonly string _says;
+        private const int Letters = 150, Rim = 26, WeekLetters = 40, WeekRim = 12;
+        private readonly string _says, _week;
         private readonly int _size;
 
-        public GoldName(string says)
+        public GoldName(string says, string week)
         {
-            (_says, MouseFilter, PivotOffset) = (says, MouseFilterEnum.Ignore, new(Wide / 2, 95));
+            (_says, _week, MouseFilter, PivotOffset) = (says, week, MouseFilterEnum.Ignore, new(Wide / 2, 95));
             float wide = Kit.Type.Of(Weight.Heavy).GetStringSize(says, HorizontalAlignment.Left, -1, Letters).X;
             _size = (int)(Letters * Math.Min(1, 1400 / wide));
         }
@@ -227,6 +227,9 @@ internal sealed partial class NewTierPage : Control, IOpenPage
             DrawStringOutline(font, at + new Vector2(0, 8), _says, HorizontalAlignment.Center, Size.X, _size, Rim, Colours.Ink.Darkened(.4f));
             DrawStringOutline(font, at, _says, HorizontalAlignment.Center, Size.X, _size, Rim, Colours.Ink);
             DrawString(font, at, _says, HorizontalAlignment.Center, Size.X, _size, Colours.Lit.Lightened(.35f));
+            Vector2 under = new(0, Size.Y * .78f + 50);
+            DrawStringOutline(font, under, _week, HorizontalAlignment.Center, Size.X, WeekLetters, WeekRim, Colours.Ink);
+            DrawString(font, under, _week, HorizontalAlignment.Center, Size.X, WeekLetters, Colours.OnDark);
         }
     }
 }

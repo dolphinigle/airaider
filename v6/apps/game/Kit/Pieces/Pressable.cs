@@ -1,6 +1,7 @@
 using Godot;
 using Misfits.Core;
 using Misfits.Game.Kit.Layers;
+using Misfits.Views;
 
 namespace Misfits.Game.Kit.Pieces;
 
@@ -31,6 +32,9 @@ public abstract partial class Pressable : Control
 
     /// <summary>What the pointer is told: the name of an icon that stands alone, or where a number comes from.</summary>
     public Tip? Tip { get; set; }
+
+    /// <summary>The thing it opens: then the pointer is told what that is and does, worked out as it comes.</summary>
+    public Topic? Is { get; set; }
 
     /// <summary>Why it can't be pressed now. Empty: it can.</summary>
     public Seq<Line> WhyNot { get; set { field = value; Changed(); } } = [];
@@ -106,7 +110,7 @@ public abstract partial class Pressable : Control
 
     private Tip? TipNow()
     {
-        if (WhyNot.Count == 0) return Tip;
+        if (WhyNot.Count == 0) return Is is { } thing ? Kit.Explains(thing) ?? Tip : Tip;
         Seq<TipRow> reasons = WhyNot.Select(why => new TipRow(why)).ToSeq();
         // What it is and does first, if it says so: that is what they ask, also of what they can't have.
         return Tip is { } tip ? tip with { Rows = [.. tip.Rows, .. reasons] } : new(WhyNot[0]) { Rows = reasons.Skip(1).ToSeq() };

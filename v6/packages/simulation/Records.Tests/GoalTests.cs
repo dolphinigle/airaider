@@ -4,7 +4,6 @@ using Misfits.Core;
 using Misfits.Finds;
 using Misfits.Fort;
 using Misfits.Modules;
-using Misfits.Needs;
 using Misfits.Stock;
 using Misfits.TestCompany;
 using Misfits.Testing;
@@ -28,7 +27,21 @@ public sealed class GoalTests
     {
         TestGame game = Model.Value.Again();
         game.Founds();
-        Assert.Empty(game.Now.Defs<Goal>().SelectMany(goal => goal.Steps.Where(step => IsDone(game.Now, step, told: null)).Select(step => $"{goal.Key}: {step.Name}")));
+        Assert.Empty(game.Now.Defs<Goal>().Where(goal => !goal.HiddenUntilThen).SelectMany(goal => goal.Steps.Where(step => IsDone(game.Now, step, told: null)).Select(step => $"{goal.Key}: {step.Name}")));
+    }
+
+    /// <summary>A company begins with more food than that, and nobody has asked for it yet (point 4779).</summary>
+    [Fact]
+    public void WhatAHiddenGoalAsksCountsFromItsMomentOn()
+    {
+        TestGame game = Model.Value.Again();
+        game.Founds();
+        Key<Goal> winter = new("the-first-winter");
+        Assert.True(game.Now.FoodStored() >= Amount.Of(30));
+        Assert.Empty(game.Now.StepsDone(winter));
+        game.Hold(("bread", 30));
+        game.Do(change => change.StartAt(9));
+        Assert.Equal(["store-30-food"], game.Now.StepsDone(winter));
     }
 
     [Fact]
@@ -108,23 +121,15 @@ public sealed class GoalTests
         Assert.Equal(isDone, IsDone(game, "the-first-vacation", "have-a-merc-on-vacation-for-a-week", new WasOnVacation(game.JoinsPlain(standing, "melee", 5), 1)));
     }
 
-    [Theory]
-    [InlineData("autumn", 1.0, true)]
-    [InlineData("autumn", 0.99, false)]
-    [InlineData("summer", 1.0, false)] // nobody asks yet
-    public void EnoughFoodIsWhatAllEatInAsManyWeeksAsWinterHas(string season, double share, bool isDone)
+    /// <summary>Of all kinds together, and in any season: whoever is late can still do it in winter (point 4779).</summary>
+    [Fact]
+    public void FoodOfEveryKindCountsForTheWinter()
     {
         TestGame game = New(Kitchen);
-        foreach (int _ in Enumerable.Range(0, 5)) game.Joins(Standing.Merc, "melee");
-        while (game.Now.SeasonOf(game.Now.Week()).Key.Name != season) game.NextWeek();
-        Key<Good>[] food = [.. game.Now.Defs<Good>().Where(good => good.IsFood).Select(good => good.Key)];
-        game.Hold([.. food.Select(good => (good.Name, 0.0)), ("gruel", 1000)]);
-        Amount eaten = food.Aggregate(Amount.Zero, (sum, good) => sum + game.Now.DemandFor(good).Wanted);
-        Assert.True(eaten > Amount.Zero);
-        // What isn't cooked yet counts too.
-        double enough = eaten.Hundredths / 100.0 * game.Now.Def(new Key<Season>("winter")).Weeks * share;
-        game.Hold(("gruel", enough));
-        Assert.Equal(isDone, IsDone(game, "the-first-winter", "store-enough-food-before-winter"));
+        game.Hold([.. game.Now.Defs<Good>().Where(good => good.IsFood).Select(good => (good.Key.Name, 0.0)), ("vegetables", 20), ("gruel", 9.9)]);
+        Assert.False(IsDone(game, "the-first-winter", "store-30-food"));
+        game.Hold(("gruel", 10));
+        Assert.True(IsDone(game, "the-first-winter", "store-30-food"));
     }
 
     [Theory]

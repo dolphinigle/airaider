@@ -51,6 +51,17 @@ internal sealed partial class BigRow : Control
                 Row([.. goods.Goods.Take(Most).Select(Good)], goods.Goods.Count - Most);
                 Mends(goods.Mend, "end-week/buy", Line.Of("end-week/to-goods"), () => ways.Goes(Goes.Goods));
                 break;
+            case BigTrouble.TooLittleStored { Ahead: var hard }:
+                Says("time/" + hard.Season, SeasonIn(hard), new Words(kit, FoodFor(hard), TextSize.Strong, Weight.Heavy) { Ink = Colours.Bad, GivesWay = true });
+                Put(new Words(kit, hard.Stops, TextSize.Plain, Weight.Bold) { Wraps = true }, new(Things, 22, wide - ButtonWide - Things - 20, High - 44));
+                Leads(Line.Of("end-week/to-goods"), () => ways.Goes(Goes.Goods));
+                break;
+            case BigTrouble.OutOfSeason stopped:
+                Says(Signs.Of(stopped.Building), stopped.Who.Count > 0 ? Line.Of("end-week/make-nothing", ("many", Amount.Of(stopped.Who.Count))) : Line.Of("end-week/wasted"),
+                    new Words(kit, Line.Of("end-week/nothing-grows-there", ("building", stopped.Name), ("season", stopped.Season)), TextSize.Plain, Weight.Bold) { GivesWay = true });
+                Row([.. stopped.Who.Take(Most).Select(Person)], stopped.Who.Count - Most);
+                Leads(Line.Of("end-week/look"), () => ways.Playing.Inside(stopped.Building));
+                break;
             case BigTrouble.WorkIsWasted wasted:
                 Says("states-of-things-and-buildings/needs-attention", Line.Of("end-week/wasted"), new Words(kit, Line.Of("end-week/no-tiles"), TextSize.Plain, Weight.Bold) { GivesWay = true });
                 Row([.. wasted.Where.Take(Most).Select(There)], wasted.Where.Count - Most);
@@ -58,6 +69,14 @@ internal sealed partial class BigRow : Control
                 break;
         }
     }
+
+    /// <summary>"Winter in 3 weeks".</summary>
+    internal static Line SeasonIn(HardSeasonView hard) => hard.In == 1 ? Line.Of("end-week/hard/next-week", ("season", hard.Name)) : Line.Of("end-week/hard/in-weeks", ("season", hard.Name), ("weeks", Amount.Of(hard.In)));
+
+    /// <summary>"18 / 28 food", in whole numbers, and never so that too little looks like enough.</summary>
+    internal static Line FoodFor(HardSeasonView hard) => Line.Of("end-week/hard/food", ("has", Whole(hard.Has, up: false)), ("needs", Whole(hard.Needs, up: true)));
+
+    private static Amount Whole(Amount of, bool up) => Amount.Of((int)((of.Hundredths + (up ? 99 : 0)) / 100));
 
     public override void _Draw()
     {
@@ -168,16 +187,16 @@ internal sealed partial class WastedTile : Pressable
     }
 }
 
-/// <summary>A small trouble: the whole line is the button. A side quest that ends is only news, without one.</summary>
+/// <summary>A small trouble: the whole line is the button. What is only news has none.</summary>
 internal sealed partial class SmallRow : Pressable
 {
     public const float High = 76;
-    private readonly bool _isNews;
+    private readonly bool _isNews, _isDone;
 
     public SmallRow(KitTools kit, SmallTrouble what, EndWeekWays ways, float wide) : base(kit, LeadsTo(what, ways) ?? (() => { }))
     {
         (CustomMinimumSize, Size) = (new(wide, High), new(wide, High));
-        _isNews = what is SmallTrouble.SideQuestEnds;
+        (_isNews, _isDone) = (what.IsNews, what is SmallTrouble.IsStored);
         if (_isNews) (MouseFilter, FocusMode) = (MouseFilterEnum.Ignore, FocusModeEnum.None);
         (string sign, Line says) = what switch
         {
@@ -185,10 +204,16 @@ internal sealed partial class SmallRow : Pressable
             SmallTrouble.ThrallsSlip slip => ("company-numbers/control", Line.Of("end-week/slip", ("control", slip.Control), ("defiance", slip.Defiance))),
             SmallTrouble.WithoutACell cells => ("what-a-unit-is-or-does/captive", Line.Of("end-week/no-cell", ("many", Amount.Of(cells.HowMany)))),
             SmallTrouble.IsOnTheWay back => ("what-a-unit-is-or-does/on-vacation", Line.Of("mail-room/who-comes", ("who", new Somebody(back.Who.Unit)))),
-            SmallTrouble.SaysGoodbye bye => ("what-a-unit-is-or-does/leaves-this-week", Line.Of("end-week/goodbye", ("who", bye.Who.Name))),
+            SmallTrouble.IsStored { Ahead: var hard } => ("time/" + hard.Season, BigRow.SeasonIn(hard)),
             _ => ("what-a-unit-is-or-does/wanted-by-a-side-quest", Line.Of("end-week/side-quest")),
         };
         Put(new Icon(kit, sign, null), new(10, 10, 56, 56));
+        if (what is SmallTrouble.IsStored stored)
+        {
+            Put(new Words(kit, says, TextSize.Plain, Weight.Bold) { GivesWay = true }, new(76, 6, wide - 130, 32));
+            Put(new Words(kit, BigRow.FoodFor(stored.Ahead), TextSize.Strong, Weight.Heavy) { Ink = Colours.High, GivesWay = true }, new(76, 36, wide - 130, 34));
+            return;
+        }
         if (what is not SmallTrouble.SideQuestEnds ends)
         {
             Put(new Words(kit, says, TextSize.Plain, Weight.Bold) { GivesWay = true }, new(76, 6, wide - 126, High - 12));
@@ -217,6 +242,7 @@ internal sealed partial class SmallRow : Pressable
         if (_isNews)
         {
             Framed.Stitched(this, box, Colors.Transparent, Colours.Low);
+            if (_isDone) Drawn.Of("tick").Stamp(this, new(Size.X - 48, High / 2 - 17, 34, 34), Colours.Good);
             return;
         }
         Framed.Card(this, box, State is PressState.Under or PressState.Pressed ? Colours.PickedCard : Colours.Card, Colours.Low);
@@ -230,7 +256,6 @@ internal sealed partial class SmallRow : Pressable
         SmallTrouble.ThrallsSlip => () => ways.Goes(Goes.Terror),
         SmallTrouble.WithoutACell => () => ways.Goes(Goes.Captives),
         SmallTrouble.IsOnTheWay => () => ways.Goes(Goes.MailRoom),
-        SmallTrouble.SaysGoodbye bye => () => ways.Person(bye.Who.Unit),
         _ => null,
     };
 

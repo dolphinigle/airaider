@@ -1,7 +1,9 @@
 using Misfits.Core;
 using Misfits.Factions;
+using Misfits.Finds;
 using Misfits.Fort;
 using Misfits.Prestige;
+using Misfits.Quests;
 using Misfits.Relations;
 using Misfits.Units;
 
@@ -23,14 +25,16 @@ internal static class Brought
 
     public static IEnumerable<Deed> ByTier(Change change, TierReached reached)
     {
+        Rung begins = change.Now.Def(change.Now.Def(reached.Tier).From!.Value);
+        Seq<Loot> gives = change.Now.GivesOf(begins);
         change.GiveTierReward(reached.Tier);
-        return [new(null, Line.Of("events/tier-reached", ("tier", change.Now.NameOf(reached.Tier))))];
+        return [new(null, Line.Of("events/tier-reached", ("tier", change.Now.NameOf(reached.Tier)))), .. Given.Of(change.Now, gives)];
     }
 
     public static IEnumerable<Deed> ByFaction(Change change, FirstReady ready, Telling? telling)
     {
         // Who is seen in the picture is who comes.
-        change.GiveFirst(ready.Faction, ready.What, telling?.Story.Crowd switch { Crowd.Men => Gender.Man, Crowd.Women => Gender.Woman, _ => null });
+        Seq<Loot> came = change.GiveFirst(ready.Faction, ready.What, telling?.Story.Crowd switch { Crowd.Men => Gender.Man, Crowd.Women => Gender.Woman, _ => null });
         Line says = ready.What.Kind switch
         {
             FirstKind.Quest => Line.Of("events/first-quest", From()),
@@ -39,10 +43,14 @@ internal static class Brought
             FirstKind.Gift => Line.Of("events/first-gift", From()),
             _ => Line.Of("events/may-raid", From()),
         };
-        return [new(null, says)];
+        return [new(null, says), .. Given.Of(change.Now, came)];
 
         (string, Said) From() => ("faction", change.Now.NameOf(ready.Faction));
     }
+
+    /// <summary>What is at stake, should nobody beat them.</summary>
+    public static IEnumerable<Deed> ByRaid(Change change, Id<Quest> card) =>
+        [new(new MovesGold(Way.Down), Line.Of("events/would-take", ("amount", Raids.Takes(change.Now, change.Now.Quest(card)!))))];
 
     public static IEnumerable<Deed> ByBeginning(Change change, RelationDue due)
     {

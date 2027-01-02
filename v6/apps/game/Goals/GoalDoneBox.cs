@@ -121,10 +121,10 @@ internal sealed partial class GoalDoneBox : Control
         Words heading = Middle(Line.Of("goals/opens"), TextSize.Strong, Colours.Ink);
         (heading.Position, heading.Size) = (new(Left, 0), new(Room, 32));
         all.AddChild(heading);
-        // Three stand between the cheering people; four in two rows, each lower.
+        // Two in a row, each high enough for a name of two lines: no name is ever cut off (D-1103 point 4747).
         const float Gap = 12, Most = 940;
-        int many = done.Opens.Count, across = many <= 3 ? many : 2;
-        Vector2 card = new(Math.Min(400, (Most + Gap) / across - Gap), many <= 3 ? 76 : 60);
+        int many = done.Opens.Count, across = Math.Min(many, 2);
+        Vector2 card = new(Math.Min(400, (Most + Gap) / across - Gap), 76);
         float from = (Wide - across * (card.X + Gap) + Gap) / 2;
         foreach ((int at, GoalView goal) in done.Opens.AsEnumerable().Index())
             all.AddChild(new NewGoal(_kit, goal, () => views(goal.Key), card) { Position = new(from + at % across * (card.X + Gap), 36 + at / across * (card.Y + 8)) });

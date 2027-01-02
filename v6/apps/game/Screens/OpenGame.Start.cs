@@ -20,8 +20,8 @@ namespace Misfits.Game.Screens;
 /// <summary>Before a game is open: the title, and the way from there to a game.</summary>
 internal sealed partial class OpenGame
 {
-    /// <summary>*Claude's*: what is played at the title.</summary>
-    private const string TitleSeason = "spring";
+    /// <summary>What is played at the title, and while a company is made: any piece of these seasons, drawn anew each time (D-1103 point 4731).</summary>
+    private const string TitleSeason = "summer", NewCompanySeason = "autumn";
     /// <summary>Who the player was, for the next company. It is no part of a game and no part of the profile, which only remembers what was done.</summary>
     private string LastSelfAt => Path.Combine(_folder, "last-self.json");
 
@@ -32,7 +32,7 @@ internal sealed partial class OpenGame
         Close();
         (_page.Visible, _title.Visible) = (false, true);
         _fortSounds?.IsQuiet = true;
-        _music?.AtHome(TitleSeason);
+        _music?.AtHome(TitleSeason, beginsAnew: true);
         // On an old hard disk the folder takes a while.
         IReadOnlyList<FoundSave> all = await Task.Run(_saves.All);
         if (IsInstanceValid(_title)) _title.Show(all.FirstOrDefault(save => save.About is not null));
@@ -44,8 +44,15 @@ internal sealed partial class OpenGame
     private void NewCompany()
     {
         Founder founder = new(_rules, reading => Kept.Of(reading, _profile.All.Select(entry => entry.What), LastSelfWritten()));
-        StartPages pages = new(_kit, _open, _toasts, founder, _words, (voice, clip) => _sounds?.Say(voice, clip, cutsIn: true), IsFirstTimeMaking, _open.CloseTop, () => Begins(founder));
+        StartPages pages = new(_kit, _open, _toasts, founder, _words, (voice, clip) => _sounds?.Say(voice, clip, cutsIn: true), IsFirstTimeMaking, BackToTheTitle, () => Begins(founder));
         _open.Open(pages, Layer.Page, onEscape: pages.Back);
+        _music?.AtHome(NewCompanySeason, beginsAnew: true);
+
+        void BackToTheTitle()
+        {
+            _open.CloseTop();
+            _music?.AtHome(TitleSeason, beginsAnew: true);
+        }
     }
 
     private bool IsFirstTimeMaking()

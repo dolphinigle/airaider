@@ -1,6 +1,7 @@
 using Godot;
 using Misfits.Content;
 using Misfits.Core;
+using Misfits.Epithets;
 using Misfits.Game.Asked;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
@@ -75,7 +76,7 @@ internal sealed partial class OwnPaper : PersonPaper
         if (page.Spirits is { } spirits) Spirits(spirits, person);
     }
 
-    protected override void Stands(Topic what, Rect2 where) => _spots.AddChild(new Spot(Kit, () => _asks(what)) { Position = where.Position, Size = where.Size });
+    protected override void Stands(Topic what, Rect2 where) => _spots.AddChild(new Spot(Kit, () => _asks(what)) { Is = what, Position = where.Position, Size = where.Size });
 
     /// <summary>Over the foot of the splash: what they are called and are like.</summary>
     private void Called(PersonPageView page, PersonView person)
@@ -94,10 +95,10 @@ internal sealed partial class OwnPaper : PersonPaper
         if (_epithet is not null)
         {
             float says = Between.Text($"“{_epithet}”", new(words, from + 68, _plan.Splash - words - Edge, 34), 26, Colours.Picked, Weight.Bold);
-            if (PicksEpithet is { } picks) _spots.AddChild(new Spot(Kit, picks) { Position = new(words - 4, from + 66), Size = new(says + 8, 38) });
+            if (PicksEpithet is { } picks) _spots.AddChild(new Spot(Kit, picks) { Is = _page!.Epithet is OwnEpithet own ? new Topic.OfEpithet(own.Epithet) : null, Position = new(words - 4, from + 66), Size = new(says + 8, 38) });
         }
         float row = from + 108;
-        Sign(Signs.Of(person.People), Line.Of($"units/peoples/{person.People}/name"), new(Edge, row, 34, 34));
+        Sign(Signs.Of(person.People), Line.Of($"units/peoples/{person.People}/name"), new(Edge, row, 34, 34), new Topic.OfPeople(person.People));
         Stands(new Topic.OfPeople(person.People), new(Edge, row, 34, 34));
         Sign(Signs.Of(person.Gender), person.Gender == Units.Gender.Man ? Line.Of("people/man") : Line.Of("people/woman"), new(Edge + 38, row, 34, 34));
         float tall = Between.Text(Say(Line.Of("people/height", ("centimetres", Amount.Of(page.Height)), ("body", page.Body))), new(Edge + 82, row, 250, 34), 21, Colours.OnDark, Weight.Bold);

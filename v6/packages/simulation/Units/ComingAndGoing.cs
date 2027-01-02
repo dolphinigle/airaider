@@ -81,6 +81,12 @@ public static class ComingAndGoing
     {
         foreach ((Id<Unit> unit, Leaving leaving) in change.Now.Of(UnitState.Leaving.Table))
         {
+            if (leaving.By == Departure.BackToPens)
+            {
+                change.Drop(UnitState.Leaving, unit);
+                change.ChangeStanding(unit, Standing.Captive);
+                continue;
+            }
             Standing was = change.Now.Unit(unit).Standing;
             Go(change, unit, leaving.By == Departure.Retired ? Standing.Retired : Standing.Gone, leaving.By);
             change.Tell(new UnitLeft(unit, was, leaving.By));

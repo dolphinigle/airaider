@@ -30,6 +30,7 @@ internal sealed partial class WorkerCard : Pressable
         Put(new FaceBox(kit, who.Unit, who.Look), Portrait);
         if (at is { } works) Put(new Icon(kit, Signs.Of(works), null), new(Portrait.End - new Vector2(44, 44), new(44, 44)));
         AddChild(new LevelDisc(level is { } own ? (int)own.Hundredths / 100 : who.Level) { Position = new(2, 2), Scale = new(1.15f, 1.15f), UseParentMaterial = isAway });
+        if (who.Stamp is { } stamp) AddChild(Stamps.Over(kit, stamp, Portrait));
         if (isAway) Put(new Icon(kit, Signs.Is + "on-a-quest", null), new(Number.GetCenter() - new Vector2(21, 21), new(42, 42)));
         else if (number is not null)
         {

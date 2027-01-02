@@ -54,13 +54,20 @@ public sealed partial class Teller(Texts texts)
     private string SaysWith(Reading? reading, Said said) => said switch
     {
         Word word => word.Text,
-        Number number => InShort(number.Amount.Hundredths, 100),
+        Number number => InTenths(number.Amount),
         Percentage percentage => InShort(percentage.Share.Parts, Share.Whole / 100) + "%",
         Phrase phrase => TellWith(reading, phrase.Line),
         _ => _inBigFiles.GetValueOrDefault(said.GetType())?.Invoke(Needed(reading, said.GetType().Name), said) ?? SaysWith(reading, Needed(reading, said.GetType().Name).Plainly(said)),
     };
 
     private static Reading Needed(Reading? reading, string what) => reading ?? throw new InvalidOperationException($"'{what}' in a text needs an open game.");
+
+    /// <summary>1,234.5, as on the screens (D-1103 point 4791): what would round to 0 reads &lt;0.1.</summary>
+    private static string InTenths(Amount amount)
+    {
+        decimal tenths = Math.Round((decimal)amount.Hundredths / 100, 1, MidpointRounding.AwayFromZero);
+        return tenths != 0 || amount == Amount.Zero ? tenths.ToString("#,0.#", CultureInfo.InvariantCulture) : amount > Amount.Zero ? "<0.1" : "-<0.1";
+    }
 
     /// <summary>1,234.5: no empty places behind the point.</summary>
     private static string InShort(long parts, int whole) => ((decimal)parts / whole).ToString("#,0.###", CultureInfo.InvariantCulture);

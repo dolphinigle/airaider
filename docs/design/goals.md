@@ -214,8 +214,8 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 - Produce 10 water. *Unlock water in the Work Yard, then paint a tile with it.*
 
 **The first winter**: unlocked when your first autumn begins; in order. Appears: when your first autumn begins.
-"Winter comes after autumn and lasts four weeks. The Farm grows no food then, and the Market is closed. Food does not spoil, so fill your stores in autumn."
-1. Store enough food before winter
+"Winter comes after autumn and lasts four weeks. The Farm grows no food then, and the Market is closed. Fill your stores in autumn."
+1. Store 30 food
 1. Get through winter with nobody hungry
 
 **A better life**: after Goods for your needs; any order. Appears: when “Goods for your needs” is done.
@@ -230,6 +230,7 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 1. Assign a worker to a Morale building
 
 **Rising higher** (hard): after A better life; in order.
+1. Stop serving one good to your mercs. *Turn a good off to save it. You can turn it on again at any time.*
 1. Get a merc to level 7
 1. Get a merc to level 10
 1. Get a merc to level 15

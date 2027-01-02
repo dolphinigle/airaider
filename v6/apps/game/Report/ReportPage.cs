@@ -73,7 +73,7 @@ internal sealed partial class ReportPage : Control, IOpenPage
     {
         Control sheet = new() { Size = Laid, MouseFilter = MouseFilterEnum.Ignore };
         _extra = new() { Size = Laid };
-        foreach (float vine in new[] { FirstVine, SecondVine }) Put(new InkPiece("divider-down"), new(vine - VineWide / 2, VineTop, VineWide, VineHigh));
+        foreach (float vine in new[] { FirstVine, SecondVine }) Put(new InkPiece("divider-down") { Material = Colours.FullInk }, new(vine - VineWide / 2, VineTop, VineWide, VineHigh));
         Put(new ReportLeft(_kit, report), new(LeftAt, 0, ReportLeft.Wide, Laid.Y));
         Put(new ReportMiddle(_kit, report, words, _extra), new(MiddleAt, 0, ReportMiddle.Wide, Laid.Y));
         Put(new ReportRight(_kit, report, words, _extra), new(RightAt, RightTop, ReportRight.Wide, ReportRight.High));

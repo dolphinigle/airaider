@@ -46,7 +46,7 @@ internal sealed partial class MarketPage : Control, IOpenPage
         _bar = new(kit, goes);
         _back = WayBack.Of(kit, closes);
         _picks = new(good => _basket.Of(good), (good, many) => Pick(_basket.With(good, many)), (good, many) => _playing.Game()?.StallPrice(good, Amount.Of(many)) ?? Amount.Zero);
-        _side = new(kit, _picks, toBuilding, Buy, stores => _playing.Does(stores));
+        _side = new(kit, _picks, toBuilding, Buy, stores => { if (_playing.Game() is { } game) Pick(game.StockedUp(_basket, stores)); });
         _frieze = Engraving("paper/stores-frieze", fills: true);
         _under = Engraving("paper/storehouse", fills: true);
         _beside = Engraving("paper/storehouse", fills: true);

@@ -11,6 +11,8 @@ internal sealed partial class StoryPicture : Control
 {
     /// <summary>So much those before it need below its frame: their feet and their names.</summary>
     public const float Under = Feet + CastRow.Under;
+    /// <summary>Its width by its height. Where it is the main thing its place has this shape, so that nothing of it is cut off (D-1103 points 4686, 4772).</summary>
+    public const float Shape = 1.5f;
     /// <summary>So much of that is their feet.</summary>
     public const float Feet = 12;
     private const float Frame = 3, PersonHigh = .52f, Over = 14, StampWide = 330;

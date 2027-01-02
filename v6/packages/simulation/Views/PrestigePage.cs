@@ -1,8 +1,6 @@
-using Misfits.Captives;
+using Misfits.Calendar;
 using Misfits.Core;
-using Misfits.Finds;
 using Misfits.Fort;
-using Misfits.Items;
 using Misfits.Prestige;
 using Misfits.Records;
 using Misfits.Stock;
@@ -14,7 +12,7 @@ namespace Misfits.Views;
 /// <summary>How well known the company is, and the whole way there (concept-art.md, "The Prestige screens").</summary>
 /// <param name="Earned">Which buildings give it, the most first. As the last count found it.</param>
 /// <param name="Used">What it is set aside for, by building, the most first.</param>
-/// <param name="Tiers">All of them, the lowest first.</param>
+/// <param name="Tiers">All that were ever reached and the next one, the lowest first. What comes after that nobody is told (D-1103 point 4813).</param>
 /// <param name="Now">Which of them the company holds. None: nobody has heard of it yet.</param>
 public sealed record PrestigePageView(Amount Held, Amount InUse, Amount Free, Seq<PrestigeThere> Earned, Seq<PrestigeThere> Used, Seq<TierOnWall> Tiers, int? Now);
 
@@ -40,10 +38,11 @@ public sealed record StepsReached(SmallSteps? Small, NewTier? Tier);
 /// <param name="Manpower">None: they bring nobody.</param>
 public sealed record SmallSteps(Key<Tier> Of, Amount At, Seq<LootView> Gives, Seq<Named<BuildingKind>> Opens, (Amount From, Amount To)? Manpower);
 
+/// <param name="Week">In which it was reached, as on its painting.</param>
 /// <param name="Was">The level of the world until now. None: nobody had heard of the company.</param>
 /// <param name="Begun">All that were reached, the lowest first; this one is the last of them.</param>
 /// <param name="Who">Everybody who is at home, the mercs first.</param>
-public sealed record NewTier(Key<Tier> Key, Line Name, int? Was, int Level, (Amount From, Amount To)? Manpower, Seq<Key<Tier>> Begun, Seq<FaceView> Who);
+public sealed record NewTier(Key<Tier> Key, Line Name, int Week, int? Was, int Level, (Amount From, Amount To)? Manpower, Seq<Key<Tier>> Begun, Seq<FaceView> Who);
 
 public static class PrestigeShown
 {
@@ -57,7 +56,8 @@ public static class PrestigeShown
             .Select(building => new PrestigeThere(building.Kind, reading.BuildingName(building.Kind), building.Tier, much(building.Kind)))
             .Where(one => one.HowMuch > Amount.Zero).OrderByDescending(one => one.HowMuch).ToSeq();
 
-        Seq<TierOnWall> tiers = reading.Tiers().Where(tier => tier.From is not null).Select(tier => OnWall(reading, tier)).ToSeq();
+        int known = reading.BestTier().Order + 1;
+        Seq<TierOnWall> tiers = reading.Tiers().Where(tier => tier.From is not null && tier.Order <= known).Select(tier => OnWall(reading, tier)).ToSeq();
         return new(reading.Held(Holdings.Prestige), reading.InUse(Holdings.Prestige), reading.Free(Holdings.Prestige),
             Of(kind => reading.PrestigeOf(kind, reading.Output(kind))), Of(kind => reading.PrestigeHeldBy(kind)), tiers,
             reading.TierNow() is { From: not null } now ? tiers.Index().First(one => one.Item.Key == now.Key).Index : null);
@@ -76,7 +76,7 @@ public static class PrestigeShown
     }
 
     private static NewTier New(Reading reading, Seq<Tier> begun, (Amount, Amount)? manpower) =>
-        new(begun[^1].Key, reading.NameOf(begun[^1].Key), begun[0].Order > 1 ? begun[0].Order - 1 : null, begun[^1].Order, manpower, begun.Select(tier => tier.Key).ToSeq(),
+        new(begun[^1].Key, reading.NameOf(begun[^1].Key), reading.Paid(begun[^1].From!.Value)?.Week ?? reading.Week(), begun[0].Order > 1 ? begun[0].Order - 1 : null, begun[^1].Order, manpower, begun.Select(tier => tier.Key).ToSeq(),
             reading.Mercs().Concat(reading.Thralls()).Select(reading.Face).ToSeq());
 
     private static (Amount, Amount)? Moved(Amount from, Amount to) => to > from ? (from, to) : null;
@@ -96,16 +96,5 @@ public static class PrestigeShown
 
     private static Seq<Named<BuildingKind>> Opens(Reading reading, Rung rung) => rung.Opens.Select(kind => new Named<BuildingKind>(kind, reading.BuildingName(kind))).ToSeq();
 
-    private static Seq<LootView> Gives(Reading reading, Rung rung)
-    {
-        // As it is given: while nobody can be held, a captive comes as a recruit.
-        bool takesCaptives = reading.Able<HoldsCaptives>().Count > 0;
-        return rung.Gives.SelectMany(gift => gift switch
-        {
-            AddCovered find => [LootView.Of(reading, new CoveredLoot(new(find.Kind == FindKind.Captive && !takesCaptives ? FindKind.Recruit : find.Kind, find.Star), reading.RarityOf(find.Kind, find.Star)))],
-            GiveItem give when new Item(give.Item, give.Star, give.Skill) is var item => [LootView.Of(reading, new ItemLoot(item, reading.RarityOf(item)))],
-            Gain gain => gain.What.Select(price => LootView.Of(reading, new HoldingLoot(price.What, price.HowMuch, reading.Defs<Good>().FirstOrDefault(good => Holdings.Of(good.Key) == price.What) is { } good ? reading.RarityOf(good) : null))),
-            _ => Enumerable.Empty<LootView>(),
-        }).ToSeq();
-    }
+    private static Seq<LootView> Gives(Reading reading, Rung rung) => reading.GivesOf(rung).Select(loot => LootView.Of(reading, loot)).ToSeq();
 }

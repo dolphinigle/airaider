@@ -50,7 +50,7 @@ internal sealed partial class TierRow : Control
         painting.Cloth.Visible = !isPainted;
         if (isPainted) painting.Painted = _paintings.Of(tier.Key);
         AddChild(painting);
-        NamePlate plate = new(_kit, tier.Name, Line.Of("prestige/level", ("level", Amount.Of(tier.Order))), isReached);
+        NamePlate plate = new(_kit, tier.Name, tier.Week is { } week ? Line.Of("prestige/level-in-week", ("level", Amount.Of(tier.Order)), ("week", Amount.Of(week))) : Line.Of("prestige/level", ("level", Amount.Of(tier.Order))), isReached);
         plate.Position = new((PaintingWide - plate.Size.X) / 2, painting.Size.Y - 18);
         AddChild(plate);
         if (isPainted) AddChild(new LookAt(_kit, () => _looksAt(tier)) { Size = painting.Size });

@@ -51,8 +51,8 @@ internal sealed partial class FactRow : Pressable
     public override void _Draw()
     {
         Rect2 box = new(Vector2.Zero, Size);
-        if (_of.IsLocked) Framed.Stitched(this, box, State is PressState.Under or PressState.Pressed ? Colours.PickedCard : Colours.Card with { A = .4f }, Colours.Faint);
-        else Framed.Card(this, box, State is PressState.Under or PressState.Pressed ? Colours.PickedCard : Colours.Card, Colours.Low);
+        if (_of.IsLocked) Framed.Stitched(this, box, _of.IsPicked || State is PressState.Under or PressState.Pressed ? Colours.PickedCard : Colours.Card with { A = .4f }, Colours.Faint);
+        else Framed.Card(this, box, _of.IsPicked || State is PressState.Under or PressState.Pressed ? Colours.PickedCard : Colours.Card, Colours.Low);
         DrawFocus(box.Grow(-4));
     }
 

@@ -1,6 +1,7 @@
 using Misfits.Core;
 using Misfits.Game.Fort.Page.Stall;
 using Misfits.Game.Kit;
+using Misfits.Stock;
 using Misfits.Trade;
 using Misfits.Views;
 using Misfits.Week;
@@ -19,7 +20,7 @@ internal static class MarketTrial
             page.Show(game.FortPageView(coming), coming);
             MarketView now = WithEveryGood(game, game.MarketView(coming)!, coming);
             if (view.Contains("short") || view.Contains("few")) now = Troubled(game, now, view.Contains("few") ? 20 : 9);
-            if (view.Contains("closing")) now = now with { ShutsIn = 2, StocksUp = new(4, [], Amount.Of(1_240), new EndWeek()) };
+            if (view.Contains("closing")) now = now with { ShutsIn = 2, StocksUp = new(4, [new(Holdings.Of(new("water")), Amount.Of(36))], Amount.Of(1_240), IsTooDear: false) };
             if (view.Contains("closed")) now = now with { OpensIn = 2 };
             if (view.Contains("winter")) now = now with { TimesPrice = 2, Shelves = now.Shelves.Select(shelf => shelf with { Times = shelf.Times * 2, PriceOfOne = shelf.PriceOfOne + shelf.PriceOfOne }).ToSeq() };
             page.Show(now);

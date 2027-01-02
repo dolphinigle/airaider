@@ -53,9 +53,18 @@ public sealed class MarketTests
         _game.Hold(("gold", 1_000), ("water", 4), ("wood", 0));
         MarketView view = View(Week(Water, wants: 10), Week(Wood, wants: 1));
         Assert.Equal((1, 4), (view.ShutsIn, view.StocksUp!.Weeks));
-        Assert.Equal([new(Holdings.Of(Wood), Amount.Of(4)), new(Holdings.Of(Water), Amount.Of(36))], view.StocksUp.Goods);
-        _game.Must(view.StocksUp.Does);
-        Assert.Equal((Amount.Of(40), Amount.Of(1_000) - view.StocksUp.Gold), (_game.Held("water"), _game.Held("gold")));
+        // This week takes its part, too; what presses most stands first.
+        Assert.Equal([new(Holdings.Of(Wood), Amount.Of(5)), new(Holdings.Of(Water), Amount.Of(46))], view.StocksUp.Lacks);
+        Assert.False(view.StocksUp.IsTooDear);
+        // Nothing is bought before the basket is.
+        Basket basket = _game.Now.StockedUp(Basket.Empty.With(Stone, 2), view.StocksUp);
+        Assert.Equal((2, 5, 46), (basket.Of(Stone), basket.Of(Wood), basket.Of(Water)));
+        Assert.Equal(Amount.Of(1_000), _game.Held("gold"));
+        _game.Must(basket.Buys);
+        Assert.Empty(View(Week(Water, wants: 10), Week(Wood, wants: 1)).StocksUp!.Lacks);
+
+        _game.Hold(("gold", 10), ("water", 0));
+        Assert.True(View(Week(Water, wants: 10)).StocksUp!.IsTooDear);
     }
 
     [Fact]

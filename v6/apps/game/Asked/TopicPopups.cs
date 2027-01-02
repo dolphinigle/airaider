@@ -44,10 +44,11 @@ internal static partial class TopicPopups
                 Wide = one is Topic.OfBuilding ? WideBuilding : Wide,
                 Tier = view.Tier,
                 Flavor = view.Flavor,
+                IsExplained = one is Topic.OfOwnBonus,
                 Picture = () => PictureOf(one, view),
                 Beside = one switch
                 {
-                    Topic.OfBuilding or Topic.OfNeed or Topic.OfUpgrade or Topic.OfFoeMod or Topic.OfBattleItem or Topic.OfFaction or Topic.OfCondition => null,
+                    Topic.OfBuilding or Topic.OfNeed or Topic.OfUpgrade or Topic.OfFoeMod or Topic.OfBattleItem or Topic.OfFaction or Topic.OfCondition or Topic.OfOwnBonus => null,
                     Topic.OfRelic => () => new StarRow(view.Star!.Value) { CustomMinimumSize = new(180, 34), SizeFlagsVertical = Control.SizeFlags.ShrinkCenter, IsCentred = true },
                     _ => () => HowMany(kit, view.Have ?? view.Who.Count, view.Have is null ? "things/in-the-company" : "things/in-the-inventory"),
                 },

@@ -4,6 +4,7 @@ using Misfits.Core;
 using Misfits.Factions;
 using Misfits.Finds;
 using Misfits.Fort;
+using Misfits.Items;
 using Misfits.Stock;
 using Misfits.Units;
 using Misfits.Work;
@@ -57,6 +58,15 @@ public static class Ladder
     public static Refusal? WhyNotGrow(this Reading reading) =>
         reading.Rungs().FirstOrDefault(rung => rung.LetsTheFortGrow && reading.Paid(rung.Key) is null) is { } rung ? Refusal.Because("prestige/opens-at", ("at", rung.At)) : null;
 
+    /// <summary>What a step gives, as it is given now: while nobody can be held, a captive comes as a recruit.</summary>
+    public static Seq<Loot> GivesOf(this Reading reading, Rung rung) => rung.Gives.SelectMany(gift => gift switch
+    {
+        AddCovered find when KindNow(reading, find.Kind) is var kind => [new CoveredLoot(new(kind, find.Star), reading.RarityOf(find.Kind, find.Star))],
+        GiveItem give when new Item(give.Item, give.Star, give.Skill) is var item => [new ItemLoot(item, reading.RarityOf(item))],
+        Gain gain => gain.What.Select(price => new HoldingLoot(price.What, price.HowMuch, reading.GoodOf(price.What) is { } good ? reading.RarityOf(good) : null)),
+        _ => Enumerable.Empty<Loot>(),
+    }).ToSeq();
+
     /// <summary>With its event.</summary>
     public static void GiveTierReward(this Change change, Key<Tier> tier)
     {
@@ -94,11 +104,12 @@ public static class Ladder
 
     private static void Give(this Change change, Rung rung)
     {
-        bool takesCaptives = change.Now.Able<HoldsCaptives>().Count > 0;
         Seq<Lean> ours = rung.IsOfOurCountry && change.Now.FactionAtHome() is { } faction ? change.Now.LeansOf(faction) : [];
-        Seq<Effect> gives = rung.Gives.Select(gift => gift is AddCovered find ? find with { Kind = find.Kind == FindKind.Captive && !takesCaptives ? FindKind.Recruit : find.Kind, Leans = [.. find.Leans, .. ours] } : gift).ToSeq();
+        Seq<Effect> gives = rung.Gives.Select(gift => gift is AddCovered find ? find with { Kind = KindNow(change.Now, find.Kind), Leans = [.. find.Leans, .. ours] } : gift).ToSeq();
         change.Do(gives, Cast.Nobody, Line.Of("prestige/rung", ("at", rung.At)));
     }
+
+    private static FindKind KindNow(Reading reading, FindKind kind) => kind == FindKind.Captive && reading.Able<HoldsCaptives>().Count == 0 ? FindKind.Recruit : kind;
 
     private static Amount ManpowerOfRungs(this Reading reading, Func<Rung, bool> counts) =>
         reading.Rungs().Where(rung => reading.Paid(rung.Key) is not null && counts(rung)).Aggregate(Amount.Zero, (sum, rung) => sum + rung.Manpower);

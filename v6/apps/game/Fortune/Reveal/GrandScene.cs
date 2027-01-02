@@ -9,11 +9,11 @@ using Misfits.Views;
 
 namespace Misfits.Game.Fortune.Reveal;
 
-/// <summary>Somebody or something of four stars and more has the screen alone for a moment (pictures opening/reveal-3 to 5).</summary>
+/// <summary>Somebody or something of four stars and more has the screen alone until the player presses (pictures opening/reveal-3 to 5; D-1103 point 4807).</summary>
 internal sealed partial class GrandScene : Control
 {
-    /// <summary>So long it stays if nobody presses, and how long it takes to come and go.</summary>
-    private const double Lasts = 4.5, Fades = .28, Talks = 1;
+    /// <summary>By then it has come whole, unless somebody has more to say; and how long it takes to come and go.</summary>
+    private const double Lasts = 2.5, Fades = .28, Talks = 1;
     private const float Wide = 1920, High = 1080, Centimetres = 175, Tall = 345, SaysWide = 640;
     private static readonly Rect2 Splash = new(98, 62, 708, 944), Card = new(822, 524, 1062, 500), Relic = new(579, 690, 762, 320);
     private static readonly Vector2 Feet = new(1353, 504);
@@ -24,6 +24,7 @@ internal sealed partial class GrandScene : Control
     private readonly Halo _halo;
     private readonly Actor? _actor;
     private readonly SpeechBubble? _bubble;
+    private readonly Words _goesOn;
 
     public GrandScene(KitTools kit, RevealedView find, Greeting? greeting)
     {
@@ -56,12 +57,14 @@ internal sealed partial class GrandScene : Control
                 break;
             default: throw new ArgumentOutOfRangeException(nameof(find));
         }
+        AddChild(_goesOn = new(kit, Line.Of("kit/click-to-go-on"), TextSize.Plain) { Ink = Colours.Paper, Align = HorizontalAlignment.Center, Position = new(0, High - 40), Size = new(Wide, 32), Modulate = Colors.Transparent });
     }
 
+    /// <summary>It stands as one step of the clock: whoever lets the clock run holds it at the step's end until a press.</summary>
     /// <returns>When it is over.</returns>
     public double Plays(Timeline time, double at, CoverSounds sounds)
     {
-        double ends = at + Lasts;
+        double ends = at + Math.Max(Lasts, _greeting is null || _bubble is null ? 0 : Talks + SpeechBubble.Grows + SpeechBubble.WritesFor(_greeting.Says) + .6);
         time.At(at, () =>
         {
             Visible = true;
@@ -85,6 +88,7 @@ internal sealed partial class GrandScene : Control
             time.Over(at + Talks, written, share => bubble.Live(share * written));
             time.At(at + Talks + written + .3, () => _actor!.IsSpeaking = false);
         }
+        time.Over(ends - Fades, Fades, share => _goesOn.Modulate = new(1, 1, 1, share));
         time.Step(at, ends);
         time.Over(ends, Fades, share => Modulate = new(1, 1, 1, 1 - share));
         time.At(ends + Fades + .01, QueueFree);

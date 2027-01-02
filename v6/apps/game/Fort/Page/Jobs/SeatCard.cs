@@ -29,7 +29,8 @@ internal sealed partial class SeatCard : Control
         this.Meets(kit, who.Unit);
         Put(new FaceBox(kit, who.Unit, who.Look), new(Edge, Edge, Whole.X - 2 * Edge, Whole.Y - Edge - Strip));
         if (seat.IsAway) Put(new Icon(kit, Signs.Is + "on-a-quest", null), new(22, Whole.Y - Strip - 2, 32, 30));
-        else if (seat.Level is { } level) Put(new Words(Numbers.Rounded(level), TextSize.Plain, Weight.Heavy) { Align = HorizontalAlignment.Center }, new(Edge, Whole.Y - Strip, Whole.X - 2 * Edge, Strip - Edge));
+        if (who.Stamp is { } stamp) AddChild(Stamps.Over(kit, stamp, new(0, Edge, Whole.X, Whole.Y - Edge - Strip)));
+        if (!seat.IsAway && seat.Level is { } level) Put(new Words(Numbers.Rounded(level), TextSize.Plain, Weight.Heavy) { Align = HorizontalAlignment.Center }, new(Edge, Whole.Y - Strip, Whole.X - 2 * Edge, Strip - Edge));
     }
 
     public SeatView View { get; }

@@ -9,7 +9,7 @@ namespace Misfits.Game.Fort.Page;
 
 /// <summary>
 /// Somebody as a small square card in the look of their rarity (point 4330): the face with level and where they work, or that they are idle (4377), and over its lower edge, in one line, their name and the level of
-/// the skill the cards are sorted by. A name too long for that has the line to itself, and the number stands over it.
+/// the skill the cards are sorted by. A name too long for that has the line to itself, and the number stands over it. Sorted by level or by when they joined there is no number: the disc says the level (4777).
 /// </summary>
 internal sealed partial class UnitCard : Pressable
 {
@@ -30,20 +30,22 @@ internal sealed partial class UnitCard : Pressable
         this.Meets(kit, card.Unit);
 
         Rect2 face = new Rect2(Vector2.Zero, Size).Grow(-Edge), band = new(face.Position.X, face.End.Y - Line, face.Size.X, Line);
-        string number = card.Lacks(sort) ? "-" : Numbers.Rounded(NumberFor(card, sort));
-        float digits = Words.WidthOf(number, TextSize.Small, Weight.Heavy), stat = Picture + digits + 5, free = band.Size.X - stat - 7;
+        bool hasNumber = sort.Kind is not (SortKind.Level or SortKind.Joined);
+        string number = !hasNumber ? "" : card.Lacks(sort) ? "-" : Numbers.Rounded(NumberFor(card, sort));
+        float digits = Words.WidthOf(number, TextSize.Small, Weight.Heavy), stat = hasNumber ? Picture + digits + 5 : 0, free = band.Size.X - stat - 7;
         bool isOneLine = Words.WidthOf(card.Name, TextSize.Small, Weight.Heavy) * LeastOfName <= free;
         Rect2 over = isOneLine ? band : new(band.End.X - stat, band.Position.Y - Line, stat, Line);
 
         Put(new FaceBox(kit, card.Unit, card.Look), face);
         Put(new ColorRect { Color = Colours.Shade with { A = .8f } }, band);
-        if (!isOneLine) Put(new ColorRect { Color = Colours.Shade with { A = .8f } }, over);
+        if (!isOneLine && hasNumber) Put(new ColorRect { Color = Colours.Shade with { A = .8f } }, over);
         if ((card.Place is { } works ? Signs.Of(works) : card.IsIdle ? Signs.Is + "idle" : null) is { } duty) Put(new Icon(kit, duty, null), new(band.Position - new Vector2(1, Works - 1), new(Works, Works)));
         if (SignOf(card) is { } sign) Put(new Icon(kit, Signs.Is + sign, null), new(side - 34, 2, 30, 30));
         Put(new Words(card.Name, TextSize.Small, Weight.Heavy) { Ink = Colours.OnDark, Align = isOneLine ? HorizontalAlignment.Left : HorizontalAlignment.Center, GivesWay = true, Least = SmallestName }, new(band.Position.X + (isOneLine ? 4 : 2), band.Position.Y, isOneLine ? free : band.Size.X - 4, Line));
+        AddChild(new LevelDisc(card.Level) { UseParentMaterial = card.IsHurt });
+        if (!hasNumber) return;
         Put(new Icon(kit, sort.Kind == SortKind.Spirits && card.Standing == Units.Standing.Thrall ? Signs.Numbers + "terror" : Choices.SignOf(sort), null), new(band.End.X - stat + 1, over.Position.Y + (Line - Picture) / 2, Picture, Picture));
         Put(new Words(number, TextSize.Small, Weight.Heavy) { Ink = Colours.OnDark }, new(band.End.X - digits - 2, over.Position.Y, digits, Line));
-        AddChild(new LevelDisc(card.Level) { UseParentMaterial = card.IsHurt });
     }
 
     protected override void Changed()

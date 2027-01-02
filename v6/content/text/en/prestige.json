@@ -1,4 +1,6 @@
 {
+  "after": "The next painting",
+  "before": "The painting before",
   "counts/blueprints": "Blueprints from the factions: {have} of {all}",
   "counts/curios-met": "Curios met: {have} of {all}",
   "counts/enemies-beaten": "Kinds of enemies beaten: {have} of {all}",
@@ -16,6 +18,7 @@
   "in-week": "Week {week}",
   "ladder": "Prestige rewards",
   "level": "Lv {level}",
+  "level-in-week": "Lv {level}, week {week}",
   "level-of-world": "Level of quests, requests and raids",
   "manpower": "Manpower",
   "nobody-knows-us": "Nobody has heard of us yet",

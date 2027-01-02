@@ -30,6 +30,12 @@ public static class Colours
         DarkRest = new(Of(0x3b2719), Gilt, Card), DarkUnder = new(Of(0x553a25), Gilt, Card),
         Deed = new(Good, Of(0x163a26), Card), Loss = new(Bad, Of(0x541410), Card);
 
+    /// <summary>A print that is pale of itself in the full ink, where it must be seen (D-1103 point 4727).</summary>
+    public static readonly ShaderMaterial FullInk = new()
+    {
+        Shader = new() { Code = "shader_type canvas_item; void fragment() { COLOR = vec4(mix(COLOR.rgb, vec3(.204, .133, .086), .6), smoothstep(.05, .5, COLOR.a)); }" },
+    };
+
     /// <summary>A coloured picture as an old brown photograph: what could be built.</summary>
     public static readonly ShaderMaterial Brown = new()
     {
