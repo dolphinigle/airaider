@@ -205,7 +205,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 4558 to 4561, 4564, 4568 | a new company: nothing empty in Edit details, the whole map, "Part of: …", names in two parts; the first Goal as a popup after the opening story; a click beside closes a popup | done |
 | 4565 to 4567 | a person's own page and their popup as the accepted pictures; "No relic" | done ([popups.md](popups.md)); their splash has no curtain frame yet: with 4488's pieces |
 | 4578 | the carving of a building's popup was six tiers squeezed into one | done |
-| 4571, 4572, 4574, 4577 | **showing where to click:** the screen darkens but for a bright square, with an arrow and a line; locked menus are hidden and each is shown once when it opens; "Show me" on the first Goal; the mini tutorial of the first build; a control that an upgrade opens is hidden before, and shown once after | next, one component for all, also for the [?] of 4543, 4547 to 4551 |
+| 4571, 4572, 4574, 4577 | **showing where to click:** the screen darkens but for a bright square, with an arrow and a line; locked menus are hidden and each is shown once when it opens; "Show me" on the first Goal; the mini tutorial of the first build; a control that an upgrade opens is hidden before, and shown once after | done (`Kit/Layers/Spotlight`, v6-screens.md) but for the control of an upgrade (folder 3) and the [?] of 4543, 4547 to 4551 (folder 1) |
 | 4577 | what an upgrade opens is not there before it is bought: War Room, Recruit building, Captive Market, toggles of a higher tier, thralls in the Vacation Home; the building tree keeps its pale buildings | done; the newly bought thing lit once: with folder 3's component |
 | 4592, 4593, 4595, 4602 | Send leads back to the fort; a red ! on the Quests menu while nobody goes, with the reason; "nobody works there" is out of End week; faces beside comments on their rarity's card | done |
 | 4614 | the middle button pans the fort, the left one only picks | done |
@@ -216,11 +216,11 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 4613 | Introduction to Production in two goals | folder 1 |
 | 4594, 4598, 4608 | the quest board and squad page, "End the week?" and the week's report closer to their pictures; the newspaper unfolds (below) | folder 3: 4594; folder 5: 4598, 4608, after the goals |
 | 4603 to 4607, 4611, 4616 | "Goal complete!" as the accepted moving sample, the loot card in the Kit, the Goals page's tabs, View on a new goal | folder 5 |
-| 4596, 4597 | mercs comment as the quest starts; fights slower at 1x | folder 3 |
+| 4596, 4597 | mercs comment as the quest starts; fights slower at 1x | done |
 | 4587, 4620 | the building tree's ground: being painted anew; names bold, lines plain | waits for folder 4 |
 | 4573 | until a War Room stands, Build opens on Quests; a tab whose buildings are all locked is grey under a lock and says what opens its first building (`FamilyView.Opens`, `BuildView.First`) | done |
 | 4576 | a large Quests button on the War Room's page, Back leads to the room | done |
-| 4570, 4569 | no newspaper in the menu in week 1; a click on a Goal at the top right opens its popup | next |
+| 4570, 4569 | no newspaper in the menu in week 1; a click on a Goal at the top right opens its popup | done |
 | 4579, 4589 to 4591, 4619 | the new-company screens as accepted: `airaider-data/v6-new-company-pieces/ORDER.md` part 1; instant roll, difficulty only on "Ready to go", Hard 100 %, Normal 75 %, Easy 50 % | **in work, folder 1** |
 | 4575, 4582 | the building tree's woodcuts | waits for folder 4's ground and branches (the designer's yes); `TreePlan`'s places stay as they are |
 | 4584 | v5's small touches, 54 rows (`v5-small-touches.md`): a unit says its line when it is put into a squad, gets a relic, takes a seat | after the features; look first whether a ruling changed it on purpose |
