@@ -239,7 +239,7 @@ APPEARS = {
     'f1': [reached(102)], 'f2': [said('FactionsAreAtOdds')],
 }
 FROM_START = 'q1'
-WINS_NOTHING_YET = {'q9', 'q10', 'e6', 'e7', 'i3'}  # split off on 2 January 2027; folder 4 picks their decorations
+WINS_NOTHING_YET = set()
 
 # Title, what is added up, who it is for (events.md, "Eight awards").
 AWARDS = [('Best Fighter', 'damageDealt', None, 'idle', 'damage dealt'), ('Best Worker', 'workDone', 'merc', 'work', 'work done'), ('Best Thrall', 'workDone', 'thrall', 'idle', 'work done'), ('Toughest', 'damageTaken', None, 'angry', 'damage taken'), ('Quick Thinker', 'checksPassed', None, 'talk', 'skill checks passed'),
