@@ -31,7 +31,7 @@ Style: drawn in the paper's own engraving style, in black ink on plain white, sm
 
 No people. No words, letters or numbers anywhere.'''
 if __name__ == '__main__':
-    if sys.argv[1] == 'table': json.dump([dict(id=k, concept=T[k][0], artConcept=T[k][1]) for k in K], open('table.json', 'w'), indent=1); print(len(K), 'rows', {n: sum(kind(k) == n for k in K) for n in ('advert', 'news')})
+    if sys.argv[1] == 'table': json.dump([dict(id=k, concept=T[k][0], artConcept=T[k][1]) for k in K], open('table.json', 'w'), indent=1); print(len(K), 'rows', {n: sum(kind(k) == n for k in K) for n in ('advert', 'news', 'newyear')})
     for n, ks in SHEETS.items():
         if sys.argv[2:] and n not in sys.argv[2:]: continue # cut: only the sheets named, or all
         f = f'raw/pics/{n}.png'
@@ -48,5 +48,5 @@ if __name__ == '__main__':
                 if kind(k) == 'news': R, C = (c > 60).mean(1) > .1, (c > 60).mean(0) > .1; y, x = np.where(R)[0], np.where(C)[0]; g = -4 # a full scene: its own rectangle, cut a hair inside its edge
                 else: y, x = np.where(c > 60)
                 t, b, l, r = max(y.min() - g, 0), y.max() + g + 1, max(x.min() - g, 0), x.max() + g + 1
-                c = c[t:b, l:r]; p = 2 if kind(k) == 'advert' else 1.3; c = 255 * (1 - (1 - c / 255) ** p) # printed 190 px wide it is then about as dark as the accepted ones (mean 181 of 255; 203 without)
+                c = c[t:b, l:r]; p = 1.3 if kind(k) == 'news' else 2; c = 255 * (1 - (1 - c / 255) ** p) # printed 190 px wide it is then about as dark as the accepted ones (mean 181 of 255; 203 without)
                 Image.fromarray(np.dstack([np.full(c.shape + (3,), INK, 'u1'), c]).astype('u1'), 'RGBA').save(f'raw/ink/{k}.webp', quality=90); print('FAULT at the edge' if e else 'ok', k, c.shape[::-1], f'ink {(c > 127).mean():.0%}')
