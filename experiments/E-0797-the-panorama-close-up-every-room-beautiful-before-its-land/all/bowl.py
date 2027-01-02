@@ -148,4 +148,4 @@ def wood(f):   # the two side pictures in place of the old tall trees, on the sa
     if LAND!='forest':   # what was left of an old tall tree beyond the seam, a crown without a foot (the designer: "a ghost palm tree on the left")
         for x0,x1 in((1144,1420),(w-1420,w-1144)): o[:1120,x0:x1]=0
     o[...,:3]/=np.maximum(o[...,3:]/255,1/255); return Image.fromarray(o.clip(0,255).round().astype('uint8'),'RGBA')
-if __name__=='__main__': use(sys.argv[1]); cut() if sys.argv[2:]==['cut'] else print(go())
+if __name__=='__main__': use(sys.argv[1]); cut() if sys.argv[2:]==['cut'] else print(go(any(p['f']=='front-rest.webp' for l in json.load(open(O+'near.json'))['layers'] if l['name']=='front' for p in l['pieces'])))   # a front that join.py has made sharp stays
