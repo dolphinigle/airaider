@@ -150,7 +150,7 @@ Then the fort opens with the opening story over it.
 | Strong, Tough, Nimble, Clever, Good-looking | 8 each; their opposites give 3 |
 | Very good-looking / Very ugly | 20 / gives 5 |
 | Sanguine, Optimist, Pessimist, Depressive | 20, 8, gives 3, gives 5 |
-| a trait of character | 5 |
+| a trait of character | 8, every one the same (D-1103 point 4645) |
 
 ## 10. Rules and tests
 

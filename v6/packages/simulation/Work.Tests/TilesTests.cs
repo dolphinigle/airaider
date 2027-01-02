@@ -183,6 +183,8 @@ public sealed class TilesTests
         Assert.Equal(new GoodFirstMade(new("vegetables"), 1), Assert.Single(game.Run().OfType<GoodFirstMade>()));
         game.NextWeek();
         Assert.Empty(game.Run().OfType<GoodFirstMade>());
+        Assert.True(game.Now.Holds([new MadeGood(new("vegetables"))], Cast.Nobody));
+        Assert.False(game.Now.Holds([new MadeGood(new("wood"))], Cast.Nobody));
         Assert.True(game.Now.Holds([new MadeGoodOfTier(1)], Cast.Nobody));
         Assert.False(game.Now.Holds([new MadeGoodOfTier(2)], Cast.Nobody));
         Assert.False(game.Now.Holds([new MadeGoodOutOfAnother()], Cast.Nobody));

@@ -99,7 +99,7 @@ internal sealed partial class FortunePage : Control, IOpenPage
         Seq<Id<Find>> next = view.Finds.Take(view.AtOnce).Select(find => find.Id).ToSeq();
         if (view.Waiting > 0)
         {
-            WordButton stays = new(_kit, Line.Of("fortune/who-stays"), _whoStays, icon: "menus-and-layers/roster") { Tip = new(Line.Of("fortune/waiting", ("many", Amount.Of(view.Waiting)))) };
+            WordButton stays = new(_kit, Line.Of("fortune/waiting-list"), _whoStays, icon: "menus-and-layers/waiting-list") { Tip = new(Line.Of("fortune/waiting", ("many", Amount.Of(view.Waiting)))) };
             Put(stays, new(DeedLeft + (DeedWide - 300) / 2, 786, 300, 62));
             Put(new WaitingCount(view.Waiting), new(DeedLeft + (DeedWide + 300) / 2 - 20, 772, 40, 40));
         }

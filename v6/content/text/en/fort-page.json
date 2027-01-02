@@ -195,7 +195,10 @@
     "demolish-place": "Demolish this empty place?",
     "no": "No",
     "tree": "View building tree",
-    "nobody": "Nobody here has {skill} yet"
+    "nobody": "Nobody here has {skill} yet",
+    "best": "Best here: level {level}",
+    "highest": "Highest level: {level}",
+    "most-stars": "Most stars: level {level}"
   },
   "inside": {
     "tiles": "Work",

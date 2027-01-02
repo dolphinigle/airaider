@@ -12,6 +12,9 @@ using Misfits.Week;
 
 namespace Misfits.Game.Fortune.Reveal;
 
+/// <summary>Where one can go on to from what was uncovered.</summary>
+internal sealed record AfterReveal(Line Says, string Icon, Action Goes);
+
 /// <summary>
 /// Up to five finds are uncovered in the hall of the fort (concept-art.md, "To build it in v6 (FT-117)"). Everything below four stars bursts at the same moment; whatever is rarer comes alone
 /// after it, the lowest first. At the end all stand side by side over a card each. Nothing is decided here, and everything has long been settled: only what is seen waits.
@@ -19,8 +22,8 @@ namespace Misfits.Game.Fortune.Reveal;
 internal sealed partial class RevealPage : Control, IOpenPage
 {
     private const int Rare = 4;
-    private const float Wide = 1920, High = 1080, Floor = 838, Step = 367, PlateTop = 868, EndFloor = 560, EndStep = 373, EndTop = 590;
-    private const float EndPerson = .7f, EndRelic = 1.05f, EndChest = .72f, EndSays = 305;
+    private const float Wide = 1920, High = 1080, Floor = 838, Step = 367, PlateTop = 868, EndFloor = 505, EndStep = 373, EndTop = 530, AfterTop = 1010, AfterHigh = 58, AfterWide = 400;
+    private const float EndPerson = .64f, EndRelic = .96f, EndChest = .66f, EndSays = 305;
     private const double AtOnce = .42, EachStar = .2, Apart = .045, Settles = 1.35;
 
     private readonly KitTools _kit;
@@ -33,12 +36,14 @@ internal sealed partial class RevealPage : Control, IOpenPage
     private readonly List<Stand> _stands = [];
     private readonly Dictionary<Stand, GrandScene> _grand = [];
     private readonly OpenButton _all;
+    private readonly Seq<AfterReveal> _after;
     private bool _isBusy;
 
+    /// <param name="after">Shown once all are open (D-1103 point 4610).</param>
     /// <param name="heard">None: it is silent.</param>
-    public RevealPage(KitTools kit, RevealView view, IReadOnlyDictionary<Id<Unit>, Greeting> greetings, Heard? heard, Action closes)
+    public RevealPage(KitTools kit, RevealView view, IReadOnlyDictionary<Id<Unit>, Greeting> greetings, Seq<AfterReveal> after, Heard? heard, Action closes)
     {
-        (_kit, _sounds, _greetings, MouseFilter) = (kit, new(kit.Tables, heard), greetings, MouseFilterEnum.Stop);
+        (_kit, _sounds, _greetings, _after, MouseFilter) = (kit, new(kit.Tables, heard), greetings, after, MouseFilterEnum.Stop);
         AddChild(_hall = new(kit, view.Hall));
         AddChild(_stage);
         foreach ((int number, RevealedView find) in view.Finds.Index())
@@ -145,11 +150,15 @@ internal sealed partial class RevealPage : Control, IOpenPage
             double written = SpeechBubble.Grows + SpeechBubble.WritesFor(greeting.Says), at = _time.Now + .6 + number * .15;
             _time.At(at, () =>
             {
-                bubble.Stand(stand.Mouth!.Value + new Vector2(0, -4), new(x - EndStep / 2, 8, EndStep, EndFloor));
+                // Clear of the arrow back at the upper left.
+                float left = Math.Max(x - EndStep / 2, 84);
+                bubble.Stand(stand.Mouth!.Value + new Vector2(0, -4), new(left, 8, x + EndStep / 2 - left, EndFloor));
                 bubble.Visible = true;
             });
             _time.Over(at, written, share => bubble.Live(share * written));
         }
+        foreach ((int number, AfterReveal after) in _after.Index())
+            _stage.AddChild(new WordButton(_kit, after.Says, after.Goes, icon: after.Icon) { Position = new(Along(number, _after.Count, AfterWide + 24) - AfterWide / 2, AfterTop), Size = new(AfterWide, AfterHigh) });
     }
 
     /// <summary>What can be pressed while nothing is happening.</summary>

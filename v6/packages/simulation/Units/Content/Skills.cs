@@ -5,7 +5,7 @@ namespace Misfits.Units;
 /// <summary>Strength, Dexterity, Intelligence, Charisma, Constitution. What a point above or below ten is worth stands here, so no rule knows one by name.</summary>
 /// <param name="Order">Where it stands wherever all five are shown.</param>
 /// <param name="FightsAs">The class of whoever has no fighting skill and whose best skill hangs on this.</param>
-[Words("name", "flavor")]
+[Words("name", "short", "flavor")]
 public sealed record AttributeKind(Key<AttributeKind> Key, int Order, Key<Skill> FightsAs) : IRow<AttributeKind>
 {
     /// <summary>What each point above ten gives whoever has it, and each below takes.</summary>

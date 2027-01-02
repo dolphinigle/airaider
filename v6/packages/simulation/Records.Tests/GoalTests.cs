@@ -64,7 +64,7 @@ public sealed class GoalTests
         Assert.True(IsDone(game, "introduction-to-building", "build-something-in-a-new-spot", new BuildingBuilt(Farm, new(0, -1))));
         Assert.False(IsDone(game, "introduction-to-building", "build-something-in-a-new-spot", new BuildingBuilt(Farm, new(0, 0))));
         Assert.True(IsDone(game, "the-first-gift", "choose-a-faction-to-send-gifts-to", new TilePainted(new("embassy"), 0, game.Now.Defs<Recipe>().First(recipe => recipe.Building == new Key<BuildingKind>("embassy")).Key)));
-        Assert.False(IsDone(game, "introduction-to-production", "swap-a-production-tile-with-another", new TilePainted(new("embassy"), 0, game.Now.Defs<Recipe>()[0].Key)));
+        Assert.False(IsDone(game, "production-tiles", "swap-a-production-tile-with-another", new TilePainted(new("embassy"), 0, game.Now.Defs<Recipe>()[0].Key)));
     }
 
     /// <summary>A step that asks about a fact and is written without it would wait for ever: nothing calls it.</summary>

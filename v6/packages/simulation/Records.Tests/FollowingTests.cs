@@ -126,8 +126,8 @@ public sealed class FollowingTests
         Assert.Empty(CardsOf(change => change.Tell(new TierRaised(WorkYard, 2))));
         FinishesAll(Recruit);
         FinishesAll(Fame);
-        // That a fighter goes along is due as well, and comes after it.
-        Assert.Contains(Efficiency, CardsOf(change => FinishAll(change, Production)).Concat(NextWeek()));
+        // A fighter who goes along and the tiles are due as well; they come first, one each week.
+        Assert.Contains(Efficiency, CardsOf(change => FinishAll(change, Production)).Concat(NextWeek()).Concat(NextWeek()));
     }
 
     /// <summary>A second company knows what the first did, and still nothing comes up before its building can be built.</summary>

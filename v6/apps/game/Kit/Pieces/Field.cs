@@ -43,7 +43,8 @@ public sealed partial class Field : MarginContainer
     internal static void Frame(Control field, bool hasFocus)
     {
         Rect2 box = new(Vector2.Zero, field.Size);
-        Drawn.Of("field").Print(field, box, hasFocus ? Colours.Under with { Line = Colours.Ink } : Colours.Rest);
+        // A high field has the same edges as one of a single line.
+        Drawn.Of("field").Print(field, box, hasFocus ? Colours.Under with { Line = Colours.Ink } : Colours.Rest, Math.Min(box.Size.Y, High));
         if (hasFocus) field.DrawRect(box.Grow(4), Colours.Focus, false, 3, true);
     }
 }

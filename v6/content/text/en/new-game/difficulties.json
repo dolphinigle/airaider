@@ -1,5 +1,5 @@
 {
-  "easy": {"name": "Easy"},
-  "hard": {"name": "Hard"},
-  "normal": {"name": "Normal"}
+  "easy": {"name": "Easy", "for": "For newcomers to management games", "recommended": "Recommended for newcomers to management games."},
+  "hard": {"name": "Hard", "for": "For veterans of management games", "recommended": "Recommended for veterans of management games."},
+  "normal": {"name": "Normal", "for": "For most players", "recommended": "Recommended for most players."}
 }

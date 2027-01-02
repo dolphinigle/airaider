@@ -3,6 +3,7 @@ using Misfits.Core;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.People;
+using Misfits.Game.Report;
 using Misfits.Stock;
 using Misfits.Views;
 
@@ -21,11 +22,12 @@ internal sealed partial class BuildPanel : SidePanel
         (Color ink, Color bad) = (Colours.OnDark, Colours.BadOnDark);
         Rows.AddChild(new Words(kit, view.Sign.Name, TextSize.Heading, Weight.Heavy) { IsSign = true, Ink = ink, GivesWay = true });
         Rows.AddChild(new Words(kit, view.About, TextSize.Small, Weight.Plain) { Ink = ink, Wraps = true });
-        foreach (Named<Units.Skill> skill in view.Skills)
+        foreach (BestWithView best in view.Best)
         {
-            bool isMissing = view.Missing?.Key == skill.Key;
-            Line says = isMissing ? Line.Of("fort-page/build/nobody", ("skill", skill.Name)) : skill.Name;
-            Rows.AddChild(Row(new Icon(kit, Signs.Of(skill.Key), null), new Words(kit, says, TextSize.Small, Weight.Bold) { Ink = isMissing ? bad : ink, GivesWay = true, SizeFlagsHorizontal = SizeFlags.ExpandFill }));
+            Line says = best.Highest is null ? Line.Of("fort-page/build/nobody", ("skill", best.Skill.Name)) : best.Skill.Name;
+            Rows.AddChild(Row(new Icon(kit, Signs.Of(best.Skill.Key), null), new Words(kit, says, TextSize.Small, Weight.Bold) { Ink = view.Missing?.Key == best.Skill.Key ? bad : ink, GivesWay = true, SizeFlagsHorizontal = SizeFlags.ExpandFill }));
+            if (best.Highest is { } highest) Rows.AddChild(new BestRow(kit, highest, best.MostStars is null ? Line.Of("fort-page/build/best", LevelOf(highest)) : Line.Of("fort-page/build/highest", LevelOf(highest))));
+            if (best.MostStars is { } stars) Rows.AddChild(new BestRow(kit, stars, Line.Of("fort-page/build/most-stars", LevelOf(stars))));
         }
         foreach (TierGoods tier in view.Goods) Rows.AddChild(Row(new TierBanner(tier.Tier, 30), GoodsOf(kit, tier)));
         Rows.AddChild(Room());
@@ -33,6 +35,8 @@ internal sealed partial class BuildPanel : SidePanel
         if (view.Buys is { } gold) Rows.AddChild(BuysToo(kit, gold, ink));
         Rows.AddChild(Next(kit, view, first, onPressedPlace, does));
     }
+
+    private static (string, Said) LevelOf(WorkerThere who) => ("level", Amount.Of(who.Skill!.Own));
 
     private static Control Next(KitTools kit, BuildingToBuildView view, Line? first, bool onPressedPlace, Action does) => view.Sign.State switch
     {
@@ -58,6 +62,28 @@ internal sealed partial class BuildPanel : SidePanel
         goods.AddThemeConstantOverride("v_separation", 2);
         foreach (Named<Good> good in tier.Goods) goods.AddChild(new Icon(kit, "goods/" + good.Key, good.Name) { CustomMinimumSize = new(Good, Good) });
         return goods;
+    }
+
+    /// <summary>One of the company who is the best at it: the face, the name, and what they are best in, with their level and stars. A click opens their page.</summary>
+    private sealed partial class BestRow : Control
+    {
+        private const float Face = 54, Stars = 20;
+
+        public BestRow(KitTools kit, WorkerThere who, Line says)
+        {
+            (CustomMinimumSize, MouseFilter) = (new(0, Face), MouseFilterEnum.Ignore);
+            AddChild(new FaceFrame(kit, new(who.Who.Unit, who.Who.Name, who.Who.Look, who.Who.Star), Face));
+            Words name = new(who.Who.Name, TextSize.Plain, Weight.Bold) { Ink = Colours.OnDark, GivesWay = true, Position = new(Face + 10, 0) };
+            Words best = new(kit, says, TextSize.Small, Weight.Plain) { Ink = Colours.OnDark, GivesWay = true, Position = new(Face + 10, 28) };
+            StarRow stars = new(who.Skill!.Star);
+            foreach (Control part in new Control[] { name, best, stars }) AddChild(part);
+            this.LaysOut(() =>
+            {
+                float wide = Size.X - Face - 10;
+                (name.Size, best.Size) = (new(wide, 28), new(wide - Stars * 5 - 8, 24));
+                (stars.Position, stars.Size) = (new(Size.X - Stars * 5, 30), new(Stars * 5, Stars));
+            });
+        }
     }
 
     /// <summary>No button: the place itself is pressed.</summary>

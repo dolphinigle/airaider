@@ -80,6 +80,22 @@ public sealed class BuildTests
     }
 
     [Fact]
+    public void TheBestOfTheCompanyAreNamed()
+    {
+        TestGame game = Rich();
+        Assert.Null(Cooks().Highest);
+        Id<Unit> ann = game.Joins(Standing.Merc, "cooking"), bob = game.Joins(Standing.Merc, "cooking");
+        game.HasOnly(ann, ("cooking", 5, 1));
+        game.HasOnly(bob, ("cooking", 3, 6));
+        Assert.Equal((bob, ann), (Cooks().Highest!.Who.Unit, Cooks().MostStars!.Who.Unit));
+        game.HasOnly(ann, ("cooking", 5, 7));
+        Assert.Equal(ann, Cooks().Highest!.Who.Unit);
+        Assert.Null(Cooks().MostStars);
+
+        BestWithView Cooks() => Assert.Single(game.Now.ToBuild(Kitchen).Best);
+    }
+
+    [Fact]
     public void ALiftedRoomChangesPlacesAndOnlySomeCanGo()
     {
         TestGame game = Rich();

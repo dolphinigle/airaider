@@ -51,7 +51,7 @@ The popups stay as accepted ([concept-art.md](concept-art.md): "Smithy built!", 
 
 | Popup | What moves |
 |---|---|
-| **Smithy built!** | The popup drops open. The builders left and right strike the last two hammer blows, and at the second the building jumps up between them like a stage piece in a puff of dust. Then they throw their hats and keep partying gently. Sound: two blows, a cheer |
+| **Smithy built!** (accepted, 4642; sample https://claude.ai/artifact/1v1g3KSHvTCWfWd982fP6s) | The popup drops open. Two builders strike three blows, left, right, both; with each the building comes a step up out of the ground, at the third it jumps into place in a cloud of dust and the title springs in. They throw their hats, four of the company come up behind them, clear at first, and all cheer. **Everybody faces the building: who stands on the right is mirrored.** The two builders by lot from 18, one for each people and gender. Sound: three blows, a thump, a cheer, a tune |
 | **A goal is done** | The garland falls open from the middle, paper rains. The people hop in and party, the seal is stamped, the star flies in and its points count up. The goals it opens slide out below, one after another |
 
 - **The button works from the first moment.** A press during the movement takes it; nobody waits for a picture.
@@ -60,6 +60,8 @@ The popups stay as accepted ([concept-art.md](concept-art.md): "Smithy built!", 
 - **The people:** those of Quest Complete (E-0802, one for each race, gender and style), by lot, the player's own squad and workers first, so it isn't always the same four.
 
 ## The banner for a new Prestige tier
+
+**Accepted (4641); sample: https://claude.ai/artifact/ADV7i6gJaZCGt7xXafJUpe.** The plate over the foot of the painting, 740 wide of 1600, a trumpeter at each end blowing outwards, rays behind them, petals. **What the tier brings lies on loot cards left and right of the painting** (the designer, 4641): the quests' level (8 → 9), manpower, and whatever else is shown, such as new buildings. **They are the game's own `LootCard`, never a copy for this page** (the designer, 4644).
 
 By [banners.md](banners.md). It comes over the gallery as the cloth falls off the fort's painting, with the tier's name. *Claude's:* the plate grows with the twenty tiers, in the manner of the twenty papers of the small steps (grey twigs at Unknown to gold phoenixes at Legendary); the people of the company are the figures.
 

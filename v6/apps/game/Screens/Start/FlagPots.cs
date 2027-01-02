@@ -10,71 +10,103 @@ namespace Misfits.Game.Screens.Start;
 /// <summary>What of the flag is dyed.</summary>
 internal enum FlagPot { Cloth, Pattern, Emblem }
 
-/// <summary>Three pots of dye for cloth, pattern and emblem; beside them the sixteen colours for the one that is open.</summary>
+/// <summary>Three pots of dye for cloth, pattern and emblem. Pressed, one opens the sixteen colours above it; pressed again, it closes them.</summary>
 internal sealed partial class FlagPots : Control
 {
-    private const float PotWide = 78, Gap = 5;
     private const int Columns = 8;
+    private const float Each = 120, Pot = 106;
     private readonly Seq<FlagDye> _dyes;
-    private readonly Dye[] _pots;
+    private readonly DyePot[] _pots;
     private readonly Dye[] _colours;
-    private FlagPot _open;
+    private readonly PaintedSheet _sheet;
+    private FlagPot? _open;
     private Flag? _flag;
 
-    public FlagPots(KitTools kit, Seq<FlagDye> dyes, Vector2 size, Action<FlagPot, Key<FlagColour>> dips)
+    public FlagPots(KitTools kit, Seq<FlagDye> dyes, Action<FlagPot, Key<FlagColour>> dips)
     {
-        (_dyes, Size, MouseFilter) = (dyes, size, MouseFilterEnum.Ignore);
-        _pots = [.. new[] { Line.Of("start/cloth"), Line.Of("start/pattern"), Line.Of("start/emblem") }.Select((name, at) => new Dye(kit, name, hasName: true, () => Open((FlagPot)at)) { Position = new(at * (PotWide + Gap), 0), Size = new(PotWide, size.Y) })];
-        float from = 3 * (PotWide + Gap) + 8, side = (size.X - from - (Columns - 1) * Gap) / Columns, top = (size.Y - 2 * side - Gap) / 2;
-        _colours = [.. dyes.Select((dye, at) => new Dye(kit, dye.Name, hasName: false, () => dips(_open, dye.Key)) { Position = new(from + at % Columns * (side + Gap), top + at / Columns * (side + Gap)), Size = new(side, side), Colour = new(dye.Code) })];
-        foreach (Dye each in _pots.Concat(_colours)) AddChild(each);
+        (_dyes, MouseFilter) = (dyes, MouseFilterEnum.Ignore);
+        _pots = [.. new[] { Line.Of("start/cloth"), Line.Of("start/pattern"), Line.Of("start/emblem") }.Select((name, at) => new DyePot(kit, name, () => Open((FlagPot)at)))];
+        foreach ((int at, DyePot pot) in _pots.Index())
+        {
+            Rect2 place = PaintedPage.At(6 + at * Each, 0, Pot, Pot);
+            (pot.Position, pot.Size) = (place.Position, place.Size);
+            AddChild(pot);
+        }
+        // It takes the presses beside its colours, so that none goes to what lies under it.
+        AddChild(_sheet = PaintedSheet.Plain());
+        _sheet.Visible = false;
+        _colours = [.. dyes.Select((dye, at) => _sheet.Put(new Dye(kit, dye, () => dips(_open!.Value, dye.Key)), PaintedPage.At(at % Columns * 58 + 3, at / Columns * 42 - 3, 50, 38)))];
     }
 
     public void Show(Flag flag)
     {
         _flag = flag;
         Key<FlagColour>[] now = [flag.Cloth, flag.Second, flag.EmblemColour];
-        for (int i = 0; i < _pots.Length; i++) (_pots[i].Colour, _pots[i].IsOn) = (new(_dyes.Single(dye => dye.Key == now[i]).Code), i == (int)_open);
-        for (int i = 0; i < _colours.Length; i++) _colours[i].IsOn = _dyes[i].Key == now[(int)_open];
+        foreach ((int at, DyePot pot) in _pots.Index()) pot.Show(new(_dyes.Single(dye => dye.Key == now[at]).Code), _open == (FlagPot)at);
+        _sheet.Visible = _open is not null;
+        if (_open is not { } open) return;
+        Rect2 place = PaintedPage.At(-40 + (int)open * 60, -134, 516, 130);
+        (_sheet.Position, _sheet.Size) = (place.Position, place.Size);
+        foreach (Dye colour in _colours) colour.IsOn = colour.Of == now[(int)open];
     }
 
     private void Open(FlagPot pot)
     {
-        _open = pot;
+        _open = _open == pot ? null : pot;
         Show(_flag!);
     }
 
-    /// <summary>A round of colour, with its name below if it has one.</summary>
-    private sealed partial class Dye : Pressable
+    private sealed partial class DyePot : Pressable
     {
-        private const float NameHigh = 26;
-        private readonly Words? _name;
+        /// <summary>Where the dye is in the pot, in shares of it.</summary>
+        private static readonly Rect2 DyeIn = new(.123f, .04f, .754f, .5f);
+        private readonly Words _name;
+        private Color _dye;
+        private bool _isOpen;
 
-        public Dye(KitTools kit, Line name, bool hasName, Action does) : base(kit, does)
+        public DyePot(KitTools kit, Line name, Action does) : base(kit, does)
         {
-            if (hasName) AddChild(_name = new(kit, name, TextSize.Small, Weight.Bold) { Align = HorizontalAlignment.Center, GivesWay = true });
-            else Tip = new(name);
+            TextureFilter = TextureFilterEnum.LinearWithMipmaps;
+            AddChild(_name = new(kit, name, TextSize.Plain, Weight.Heavy) { IsSign = true, Align = HorizontalAlignment.Center, GivesWay = true, Ink = Colours.OnDark, Glow = Colours.Dark });
+            this.LaysOut(() => (_name.Position, _name.Size) = (new(-4, Size.Y * .5f), new(Size.X + 8, 30)));
         }
-
-        public Color Colour { get; set { field = value; QueueRedraw(); } }
-        public bool IsOn { get; set { field = value; QueueRedraw(); } }
 
         protected override string PressSound => "toggle";
 
-        public override void _Ready()
+        public void Show(Color dye, bool isOpen)
         {
-            if (_name is not null) (_name.Position, _name.Size) = (new(0, Size.Y - NameHigh - 4), new(Size.X, NameHigh));
+            (_dye, _isOpen) = (dye, isOpen);
+            QueueRedraw();
         }
 
         public override void _Draw()
         {
+            Color light = _isOpen ? PaintedSign.LightOf(PressState.Under) : PaintedSign.LightOf(State);
+            if (_isOpen) DrawStyleBox(PaintedPlate.Light(.55f), new Rect2(Vector2.Zero, Size).Grow(-8));
+            DrawTextureRect(Printed.Of("company/pot"), new(Vector2.Zero, Size), false, light);
+            // The dye is painted white, with its light and its ripples.
+            DrawTextureRect(Printed.Of("company/pot-dye"), new(DyeIn.Position * Size, DyeIn.Size * Size), false, _dye * light);
+            DrawFocus(new(Vector2.Zero, Size));
+        }
+    }
+
+    private sealed partial class Dye(KitTools kit, FlagDye dye, Action does) : Pressable(kit, does)
+    {
+        private readonly Color _colour = new(dye.Code);
+
+        public Key<FlagColour> Of => dye.Key;
+        public bool IsOn { get; set { field = value; QueueRedraw(); } }
+
+        protected override string PressSound => "toggle";
+
+        public override void _Ready() => Tip = new(dye.Name);
+
+        public override void _Draw()
+        {
             Rect2 box = new(Vector2.Zero, Size);
-            if (IsOn && _name is not null) Framed.Card(this, box, Colours.PickedCard, Colours.Picked);
-            float high = Size.Y - (_name is null ? 0 : NameHigh), radius = Math.Min(Size.X, high) / 2 - 5;
-            Vector2 middle = new(Size.X / 2, high / 2);
-            if (_name is null && IsOn) DrawCircle(middle, radius + 5, Colours.Picked, antialiased: true);
-            DrawCircle(middle, radius, Colours.Ink, antialiased: true);
-            DrawCircle(middle, radius - 2.5f, State is PressState.Under or PressState.Pressed ? Colour.Lightened(.15f) : Colour, antialiased: true);
+            if (IsOn) DrawRect(box.Grow(4), Colours.Picked);
+            DrawRect(box, Colours.Ink);
+            DrawRect(box.Grow(-3), State is PressState.Under or PressState.Pressed ? _colour.Lightened(.15f) : _colour);
             DrawFocus(box);
         }
     }

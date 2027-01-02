@@ -8,5 +8,5 @@ until [ $ok -ge 2 ]; do
   [ $ok -lt 2 ] && sleep 30
 done
 echo "START $(date +%H:%M)" >> raw/wait.log
-./effects.sh > raw/effects.log 2>&1 && grep -q "ALL DONE" raw/effects.log && ONE=orc-man/athletics-6 RUN=1 ./effects.sh > raw/effects-one.log 2>&1
+./effects.sh > raw/effects.log 2>&1 && grep -q "ALL DONE" raw/effects.log && WHO=orc-man/athletics-6 RUN=1 ./effects.sh > raw/effects-one.log 2>&1
 echo "ENDED $(date +%H:%M)" >> raw/wait.log

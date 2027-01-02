@@ -6,6 +6,7 @@ using Misfits.Events;
 using Misfits.Fort;
 using Misfits.Game.Goals;
 using Misfits.Game.Journal;
+using Misfits.Game.Kit;
 using Misfits.Game.Kit.Layers;
 using Misfits.Game.Screens.Start;
 using Misfits.NewGame;
@@ -35,14 +36,23 @@ internal sealed partial class OpenGame
         // On an old hard disk the folder takes a while.
         IReadOnlyList<FoundSave> all = await Task.Run(_saves.All);
         if (IsInstanceValid(_title)) _title.Show(all.FirstOrDefault(save => save.About is not null));
+        // While they look at the title.
+        await Printed.ReadNewCompany();
     }
 
-    /// <summary>A company's pages, from the story to "Begin".</summary>
+    /// <summary>A company's pages, from the player's own person to the difficulty.</summary>
     private void NewCompany()
     {
         Founder founder = new(_rules, reading => Kept.Of(reading, _profile.All.Select(entry => entry.What), LastSelfWritten()));
-        StartPages pages = new(_kit, _open, _toasts, founder, _words, (voice, clip) => _sounds?.Say(voice, clip, cutsIn: true), _open.CloseTop, () => Begins(founder));
+        StartPages pages = new(_kit, _open, _toasts, founder, _words, (voice, clip) => _sounds?.Say(voice, clip, cutsIn: true), IsFirstTimeMaking, _open.CloseTop, () => Begins(founder));
         _open.Open(pages, Layer.Page, onEscape: pages.Back);
+    }
+
+    private bool IsFirstTimeMaking()
+    {
+        if (_kept.Now.HasMadeSomebody) return false;
+        _kept.Set(_kept.Now with { HasMadeSomebody = true });
+        return true;
     }
 
     private void Begins(Founder founder)
@@ -55,6 +65,7 @@ internal sealed partial class OpenGame
         }
         Keep(you);
         _open.CloseAll();
+        Printed.ForgetNewCompany();
         Take(new(_rules, founder.State, new Desk(), _profile, Place()));
         // What is there to do first stands in the middle once the story is closed (D-1103 point 4564).
         if (_game!.Reading.FollowedGoals().FirstOrDefault() is { } first) _ofGoals.Enqueue(new GoalOpened(first));
