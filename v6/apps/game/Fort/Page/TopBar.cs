@@ -20,6 +20,8 @@ public sealed partial class TopBar(KitTools kit, Action<Goes> goes) : Screen<Top
         CustomMinimumSize = new(0, High);
         TextureFilter = TextureFilterEnum.LinearWithMipmaps;
         Resized += Place;
+        // It may have had its size and its view before it was part of a page.
+        Place();
     }
 
     public override void _Draw()

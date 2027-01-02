@@ -20,6 +20,15 @@ internal static class Credits
         .Concat(music.OrderBy(piece => piece.Artist, StringComparer.OrdinalIgnoreCase).ThenBy(piece => piece.Title, StringComparer.OrdinalIgnoreCase).Select(piece => new Credit(Music, piece.Title, piece.Artist, piece.Licence, piece.Source)))
         .GroupBy(credit => credit.Part).ToSeq();
 
+    public static Line NameOf(string part) => part switch
+    {
+        "made-with" => Line.Of("options/credit-parts/made-with"),
+        "fonts" => Line.Of("options/credit-parts/fonts"),
+        "sounds" => Line.Of("options/credit-parts/sounds"),
+        Music => Line.Of("options/credit-parts/music"),
+        _ => throw new ArgumentOutOfRangeException(nameof(part), part, "credits.json names a part that has no name."),
+    };
+
     /// <summary>The whole licence, a paragraph at a time.</summary>
     public static IEnumerable<string> LicenceOf(Credit credit) =>
         (credit.Text == Engine ? OfEngine() : Godot.FileAccess.GetFileAsString(credit.Text)).ReplaceLineEndings("\n").Split("\n\n", StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries);

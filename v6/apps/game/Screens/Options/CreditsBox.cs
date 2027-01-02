@@ -48,7 +48,7 @@ internal sealed partial class CreditsBox(KitTools kit, OpenThings open, Func<IRe
     /// <summary>The name of a part, or something in it: what, by whom, under which licence, and its buttons.</summary>
     private sealed partial class CreditRow : Control
     {
-        private const float ButtonWide = 130, Gap = 10;
+        private const float ButtonWide = 156, Gap = 10, FromRail = 14;
         private readonly KitTools _kit;
         private readonly Words _part = new("", TextSize.Heading, Weight.Heavy) { IsSign = true }, _name = new("", TextSize.Plain, Weight.Bold) { GivesWay = true }, _by = new("", TextSize.Small) { Ink = Colours.Faint, GivesWay = true };
         private readonly WordButton _reads, _leads;
@@ -66,7 +66,7 @@ internal sealed partial class CreditsBox(KitTools kit, OpenThings open, Func<IRe
         public void Show(string part, Credit? credit)
         {
             _credit = credit;
-            _part.Text = credit is null ? _kit.Book.Say(Line.Of($"options/credit-parts/{part}")) : "";
+            _part.Text = credit is null ? _kit.Book.Say(Credits.NameOf(part)) : "";
             (_name.Text, _by.Text) = (credit?.Name ?? "", credit is null ? "" : string.Join(" · ", new[] { credit.By, credit.Licence }.Where(says => says != "")));
             (_reads.Visible, _leads.Visible) = (credit?.Text is not null, credit is not null);
             QueueRedraw();
@@ -76,7 +76,7 @@ internal sealed partial class CreditsBox(KitTools kit, OpenThings open, Func<IRe
 
         private void Lay()
         {
-            float words = Size.X - 2 * (ButtonWide + Gap), top = (Size.Y - (int)ButtonSize.Small) / 2;
+            float words = Size.X - FromRail - 2 * (ButtonWide + Gap), top = (Size.Y - (int)ButtonSize.Small) / 2;
             (_part.Position, _part.Size) = (new(0, 12), new(Size.X, 44));
             (_name.Position, _name.Size) = (new(0, 4), new(words, 30));
             (_by.Position, _by.Size) = (new(0, 33), new(words, 24));

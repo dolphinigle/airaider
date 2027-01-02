@@ -34,6 +34,7 @@ internal sealed partial class KitTrial
         await Press(Line.Of("options/people"), sets: true);
         await Settle();
         Must(All<Stepper>().Any(), "who comes from now on can be set");
+        await Look("people");
         open.CloseTop();
         await Settle();
         await Press(Line.Of("options/credits"), sets: true);
@@ -41,6 +42,7 @@ internal sealed partial class KitTrial
         await Press(Line.Of("options/licence"));
         await Settle();
         Must(All<LongSheet>().Last().Whole > 1000, "a licence can be read whole", All<LongSheet>().Last().Whole);
+        await Look("licence");
         open.CloseAll();
         await Settle();
         game.Leave();
