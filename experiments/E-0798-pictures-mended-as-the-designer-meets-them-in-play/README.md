@@ -37,3 +37,9 @@ Open: one picture so far.
 Six people with wrong arms. Haiku saw no fault in any of them, so both arms of each were drawn anew from the shoulder in a pose the words name, on five details (a fifth of the painting each, enlarged; `prompts/title-<detail>.txt`, `draw.sh`), and laid back by `title_merge.py`: shifted, toned, only what changed inside the figure's box. Haiku after it: nobody with a third arm, a stump or a floating tool. In the assets: `v6/start/title.webp`.
 
 Three ideas for the last game beside "Continue": `prompts/continue-a..c.txt`. The lettering: `airaider-data/title-fonts` (`page.py`, `page.html`). Both: https://claude.ai/artifact/Chj8BoXCtThcbfd7bK3YzT
+
+## The title painting from scratch (points 4471, 2 January 2027)
+
+Eighteen of the game's own people, a man and a woman of each of the nine peoples, each once: `prompts/title-new.txt` (`-2` is the same words, a second take), references `title-mended.png` (layout, sign, boards) and `title-cast.png` (the eighteen splashes, numbered). A drawing takes two to four minutes: no short time limit round `draw.sh`.
+
+Haiku, whole and in nine enlarged details: take 1 has an extra grey man at the hoist; take 2 has exactly the eighteen. No faulty arm found in either, but it missed the three-armed elf of the old painting, so the designer looks, too. In both the dragonkin cook reads as a human or an elf: to mend with scales and a tail. Both takes wait for the designer; Claude proposes take 2. Not in the assets yet.
