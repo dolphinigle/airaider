@@ -7,7 +7,7 @@ LANDS={'forest':{'SET':{'back':(150,145,1.45,.04,0),'bowl':(0,262,1.5,.09,0),'r3
 'MIST':{'back':(330,150,.5),'bowl':(420,170,.4),'r3':(480,120,.35),'r2':(560,110,.3),'r1':(640,100,.3),'woods':(760,90,.3)},'SMALL':.58},
 'jungle':{'SET':{'back':(.25,238,1.0,.04,1),'far':(.23,292,1.1,.07,1),'zig':(.38,324,1.1,.11,1),'river':(.39,362,1.05,.17,1),'ridge-b':(.46,404,.9,.25,1),'ridge':(.45,452,.62,.35,1),'near':(.56,505,.75,.5,1)},   # from the original concept picture (the designer: "original concept art is best"; the third layer "split to multiple layers"); the first number is a height in the picture
 'MIST':{'back':(330,150,.35),'far':(380,110,.3),'zig':(430,110,.25),'river':(480,100,.2),'ridge-b':(560,90,.2),'ridge':(620,80,.2),'near':(740,80,.2)},'ASIDE':{'zig':-150,'river':-120,'back':-60},'SMALL':.45},   # ASIDE: a layer moved along, so that the ziggurat stands in the Gate view
-'riverlands':{'SET':{'back':(0,203,1.4,.02,0),'ground':(.31,235,1.4,.02,0),'slope':(.68,572,.65,.45,1)},   # the delta seen from our hill (riverlands-concept h3): one water country from the horizon to our slope
+'riverlands':{'SET':{'back':(.325,240,.95,.02,1),'ground':(.31,235,1.4,.02,0),'slope':(.68,572,.65,.45,1)},   # the delta seen from our hill (riverlands-concept h3): one water country from the horizon to our slope
 'MIST':{'back':(300,90,.35),'ground':(330,90,.25),'slope':(720,70,.2)},
 'SHORE':(.69,520,.38,.13,.20,.60),   # the clear shallows at our bank lie IN that ground and stretch with it (the designer: "probably stretch like plains"): the water's edge in the picture, its height on the screen at the Gate, size across and down, see-through at the one height of the picture and whole at the other
 'COUNTRY':('ground',235,1.4,1.1,.02,((690,.5),(777,.6))),   # its layer, the horizon's height on the screen at the Gate, its size across and down (a plain may lie flatter than painted; what stands on it keeps its shape), the horizon's factor, page rows and their factors
@@ -22,7 +22,7 @@ def rim(c,a,z=1.):   # the painter's light edge goes. Two points off, then every
     t=c[m].mean(0); q=np.clip(np.ceil(d/z),0,13).astype(int); n=np.bincount(q.ravel(),minlength=14); g=np.ones((14,3),np.float32)
     for i in range(3): v=np.bincount(q.ravel(),c[...,i].ravel(),minlength=14)/np.maximum(n,1); g[:13,i]=np.minimum(1,t[i]/np.maximum(v[:13],.01))
     g[0]=g[1]; return c*g[q],a
-TONE={('jungle','far'):(1.42,1.0,.58,2.1,.81,.8),('jungle','ridge'):(1.0,1.04,.80,1.1,1.02),('jungle','river'):(1.18,1.0,.85,1.0,1.02)}   # red, green, blue of the leaves, contrast, light: every layer richer than the one behind it (the designer: the layer before the mountains was "more subdued than the hills itself")
+TONE={('jungle','zig'):(.74,1.02,.4,1.1,.94)}   # red, green, blue of the leaves, contrast, light: every layer richer than the one behind it (the designer: the layer before the mountains was "more subdued than the hills itself")
 GREEN={'bowl':np.array([1.3,1,.74],np.float32)}   # it was painted too blue; the air is the game's
 def tone(c,a,t):
     from scipy import ndimage as N
