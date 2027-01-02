@@ -206,7 +206,7 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 *Morale decides how far your people can level up. It comes from their needs: the better you serve them, the higher it gets.* **Unlocked:** when “Introduction to Building” is done.
 
 **Introduction to Morale**: after Introduction to Building; any order. Appears: when “Introduction to Building” is done.
-"Morale is needed to level up. Serving needs increases it. People who go three weeks without food or drink leave."
+"Morale is needed to level up. Serving needs increases it."
 - Serve any need of your mercs. *Build the Mess Hall, Taproom or Wash House.*
 - Serve three needs of your mercs
 - Get a merc to level 4
