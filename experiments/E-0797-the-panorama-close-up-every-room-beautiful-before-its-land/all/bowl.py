@@ -7,10 +7,10 @@ LANDS={'forest':{'SET':{'back':(150,145,1.45,.04,0),'bowl':(0,262,1.5,.09,0),'r3
 'MIST':{'back':(330,150,.5),'bowl':(420,170,.4),'r3':(480,120,.35),'r2':(560,110,.3),'r1':(640,100,.3),'woods':(760,90,.3)},'SMALL':.58},
 'jungle':{'SET':{'back':(.25,238,1.0,.04,1),'far':(.23,292,1.1,.07,1),'zig':(.38,324,1.1,.11,1),'river':(.39,362,1.05,.17,1),'ridge-b':(.46,404,.9,.25,1),'ridge':(.45,452,.62,.35,1),'near':(.56,505,.75,.5,1)},   # from the original concept picture (the designer: "original concept art is best"; the third layer "split to multiple layers"); the first number is a height in the picture
 'MIST':{'back':(330,150,.35),'far':(380,110,.3),'zig':(430,110,.25),'river':(480,100,.2),'ridge-b':(560,90,.2),'ridge':(620,80,.2),'near':(740,80,.2)},'ASIDE':{'zig':-150,'river':-120,'back':-60},'SMALL':.45},   # ASIDE: a layer moved along, so that the ziggurat stands in the Gate view
-'riverlands':{'SET':{'back':(.091,6,.84,.004,1),'falls':(.39,267,.96,.01,1),'ground':(.31,262,1.45,.01,0),'slope':(.68,572,.65,.45,1)},   # the delta seen from our hill (riverlands-concept h3): one water country from the horizon to our slope
-'MIST':{'back':(230,90,.35),'falls':(385,45,.25),'ground':(330,90,.25),'slope':(720,70,.2)},
+'riverlands':{'SET':{'back':(.105,66,.95,.006,1),'falls':(.43,372,.81,.016,1),'ground':(.33,366,1.45,.016,0),'slope':(.68,572,.65,.45,1)},   # one leap into the river (riverlands-concept t1, chosen 2 January; the delta before it: raw/old/delta, its numbers in git)
+'MIST':{'back':(230,90,.35),'falls':(400,40,.2),'ground':(330,90,.25),'slope':(720,70,.2)},
 'SHORE':(.69,520,.38,.13,.20,.60),   # the clear shallows at our bank lie IN that ground and stretch with it (the designer: "probably stretch like plains"): the water's edge in the picture, its height on the screen at the Gate, size across and down, see-through at the one height of the picture and whole at the other
-'COUNTRY':('ground',262,1.45,1.1,.01,((690,.5),(777,.6))),   # its layer, the horizon's height on the screen at the Gate, its size across and down (a plain may lie flatter than painted; what stands on it keeps its shape), the horizon's factor, page rows and their factors
+'COUNTRY':('ground',366,1.45,1.0,.016,((690,.5),(777,.6))),   # its layer, the horizon's height on the screen at the Gate, its size across and down (a plain may lie flatter than painted; what stands on it keeps its shape), the horizon's factor, page rows and their factors
 'SMALL':.45}}
 AIR=[[0,.26],[.04,.20],[.09,.13],[.16,.10],[.25,.07],[.36,.05],[.5,.03],[.62,.02]]   # lighter than elsewhere: the far forest must not go faint (the designer)
 def use(l):
@@ -99,7 +99,7 @@ def country(L):   # a layer that has no end, the Plains way (the designer: "the 
     from scipy import ndimage as N
     k,px,b,bd,f0,more=LANDS[LAND]['COUNTRY']; g=load('ground'); t=top(g); h0=float(np.median(t)); H,W=g.shape[:2]; jx=b*1672/W; j=bd*1672/W; y=(px-P(0,0,f0)[1])/sc(f0)-h0*j; x=836-W*jx/2
     print('ground horizon row',round(h0),'level within',int(np.percentile(t,95)-np.percentile(t,5)),'page row',round(y+47+h0*j)); rows={'sea':[round(y+47+h0*j,1),more[-1][0]],'bend':[[round(y+47+h0*j,1),f0],*map(list,more)]}; Image.fromarray(g,'RGBA').resize((3548,round(3548*H/W)),Image.LANCZOS).save(O+'country.webp',quality=92,method=4)
-    c,a=join.split(B+'stand.png',W,H); M,n=N.label(N.binary_dilation(a>.35,np.ones((3,3)))); S=[]; A=np.dstack([c,a]); gc=g[...,:3].astype(int); wet=(gc[...,2]>gc[...,0]+18)&(gc[...,2]>gc[...,1]-6)
+    c,a=join.split(B+'stand.png',W,H) if os.path.exists(B+'stand.png') else (g[...,:3]/255.,np.zeros((H,W),np.float32)); M,n=N.label(N.binary_dilation(a>.35,np.ones((3,3)))); S=[]; A=np.dstack([c,a]); gc=g[...,:3].astype(int); wet=(gc[...,2]>gc[...,0]+18)&(gc[...,2]>gc[...,1]-6)
     for i,sl in enumerate(N.find_objects(M),1):
         q=A[sl].copy(); q[...,3]*=M[sl]==i; m=q[...,3]>.3
         if m.sum()<40: continue
