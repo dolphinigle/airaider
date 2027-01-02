@@ -76,9 +76,11 @@ The designer: "like the people is best. but thats an idiotic looking decoration"
 
 **The newsboard** (point 4117: "put a newsboard"), for Already Friends in place of the carousel. Sheet `all18`, one text nine times: nine different looks came back (roof and crest differ), outline 3 to 4 px, no readable writing (Haiku). `pick18.py [number]` takes one, number 1 now; then `finish.py points newsboard`, `export.py`, E-0744 `export.py deco`, `doctable.py`. The papers don't sway: the soft bend would bend the board behind them. **Accepted** (point 4119).
 
+**Six for the goals of point 4421** (2 January 2027, point 4627: "decorations: sure", "the decorations look fine"): Lion Shield, Fire Arrows, Spinning Wheel, Flower Ladder, Mug Tree, Old Book Stand. Sheets `all21`, `all22`, three takes each, shown with `page21.py` (https://claude.ai/artifact/5mvhmfLoKTUAqEUFeWYBSS). `wheel21.py` makes the Spinning Wheel's turning spokes out of the drawing itself. The flames of the shield's torches are measured by their colour, Haiku had them too far to the middle. `into21.py` brings all into the game.
+
 ## Verdict
 
-Drawn like the people with a slimmer outline (3 to 4 px at the size seen), nine a sheet, each with a moving effect. All, 161 since 31 December, are in the assets repo `v6/decorations`; everything the implementor needs is in [decorations.md](../../docs/design/decorations.md).
+Drawn like the people with a slimmer outline (3 to 4 px at the size seen), nine a sheet, each with a moving effect. All, 161 since 31 December and 169 with the two of point 4302 and the six of 4627, are in the assets repo `v6/decorations`; everything the implementor needs is in [decorations.md](../../docs/design/decorations.md).
 
 ## Next
 

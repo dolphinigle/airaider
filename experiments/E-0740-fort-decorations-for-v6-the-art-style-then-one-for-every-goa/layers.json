@@ -46,5 +46,17 @@
 "part": "wheel-of-fortune--part",
 "still": "wheel-of-fortune--still",
 "front": "wheel-of-fortune--front"
+},
+"spinning-wheel": {
+"kind": "turn",
+"amount": 360,
+"seconds": 14,
+"x": 0.6223,
+"y": 0.305,
+"w": 0.6289,
+"h": 0.5263,
+"part": "spinning-wheel--part",
+"still": "spinning-wheel--still",
+"front": "spinning-wheel--front"
 }
 }

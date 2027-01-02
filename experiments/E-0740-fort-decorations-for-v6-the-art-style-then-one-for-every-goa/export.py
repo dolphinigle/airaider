@@ -1,6 +1,6 @@
 """The game's files.  python3 export.py -> assets v6/decorations: <id>.webp, decorations.json (one line a decoration)"""
 import json, os, shutil, sys, tabs, epic, table as A, fx, effects5 as F, list_check as LC; from PIL import Image
-OUT='/mnt/work/airaider/assets/v6/decorations/'; ROOM={'Smithing':['Smithy','Armory'],'Cooking':['Kitchen','Mess Hall'],'Lore':['Library','Scriptorium'],'Nature':['Garden','Farm']}
+OUT=os.environ.get('OUT','/mnt/work/airaider/assets/v6/decorations/'); ROOM={'Smithing':['Smithy','Armory'],'Cooking':['Kitchen','Mess Hall'],'Lore':['Library','Scriptorium'],'Nature':['Garden','Farm']}
 W,H=420,505; WALL=250
 # a beam of light: from x, y (share of the picture), angle in degrees (0 = right, -90 = up), length (share of the picture's height), width at the lens and at the end (shares of the length)
 BEAM={'spotlight':{'x':.6,'y':.232,'angle':-20,'length':1.2,'from':.19,'to':.6,'color':'#fff0c0'}}
@@ -28,7 +28,7 @@ def main():
         for k in('part','still','front'):
             if k in m: shutil.copy(f'raw/all/{m[k]}.webp',f'{OUT}{m[k]}.webp'); lay.append(m[k])
     b=BEAM['spotlight']; o['spotlight']['beam']=b
-    assert len(o)==163,len(o); extra=[f for f in os.listdir(OUT) if f.endswith('.webp') and f[:-5] not in o and f[:-5] not in lay]
+    assert len(o)==169,len(o); extra=[f for f in os.listdir(OUT) if f.endswith('.webp') and f[:-5] not in o and f[:-5] not in lay]
     for f in extra: print('gone from the list, removed',f); os.remove(OUT+f)
     open(OUT+'decorations.json','w').write('{\n'+',\n'.join(json.dumps(k)+': '+json.dumps(v,ensure_ascii=False,separators=(',',':')) for k,v in o.items())+'\n}\n')
     import collections; print(len(o),collections.Counter((d['from']['kind'],d['copies']) for d in o.values()),'wall',sum('wall' in d['places'] for d in o.values()),'moving part',sum(bool(d['motion']) for d in o.values()),'no effect',[k for k,d in o.items() if not d['effects']],round(sum(os.path.getsize(f'{OUT}{k}.webp') for k in o)/1e6,1),'MB')
