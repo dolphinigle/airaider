@@ -1,0 +1,1 @@
+../E-0791-the-quest-s-big-banners-as-one-set-combat-start-the-boss-que/draw.sh
