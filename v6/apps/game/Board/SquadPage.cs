@@ -20,7 +20,6 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
     private readonly KitTools _kit;
     private readonly Playing _playing;
     private readonly QuestAnswers _answers;
-    private readonly Action _people;
     private readonly PictureBox _wood;
     private readonly Ornament _bar, _frame;
     private readonly SignButton _close;
@@ -38,9 +37,9 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
     private SquadStage? _stage;
     private RouteRow? _route;
 
-    public SquadPage(KitTools kit, Playing playing, QuestAnswers answers, Action people, Action back)
+    public SquadPage(KitTools kit, Playing playing, QuestAnswers answers, Action back)
     {
-        (_kit, _playing, _answers, _people) = (kit, playing, answers, people);
+        (_kit, _playing, _answers) = (kit, playing, answers);
         _wood = new(kit, BoardPage.Wood, fills: true);
         (_bar, _frame) = (new(kit, "seat-bar"), new(kit, "map-frame") { ZIndex = 1 });
         _close = new(kit, "cross", Line.Of("kit/close"), back);
@@ -97,7 +96,6 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
         if (place is { } seat) _items.For(seat);
     }
 
-    internal void GoToPeople() => _people();
     internal bool IsInSquad(Id<Unit> unit) => HasView && View.Notice.Squad.Contains(unit);
     /// <param name="at">On the screen.</param>
     internal SeatColumn? SeatAt(Vector2 at) => _seats.Find(seat => seat.GetGlobalRect().HasPoint(at));

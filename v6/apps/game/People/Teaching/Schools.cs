@@ -102,10 +102,10 @@ internal sealed partial class PlaceCard : Pressable
             return;
         }
         if (lesson.WhyWaits is { } waits) Tip = new(waits);
-        Picture($"people/{lesson.Pupil.Look}/face-1", fills: true);
-        Picture($"people/{lesson.Teacher.Look}/face-1", fills: true);
-        Picture("icons/" + (lesson.For switch { LessonFor.ALevel level => Signs.Of(level.Skill.Key), LessonFor.Becoming { As: Units.Standing.Merc } => "buttons/win-over", _ => "buttons/make-a-thrall" }), fills: false);
-        Picture("icons/time/weeks-left", fills: false);
+        Put(new FaceBox(kit, lesson.Pupil.Unit, lesson.Pupil.Look));
+        Put(new FaceBox(kit, lesson.Teacher.Unit, lesson.Teacher.Look));
+        Put(new PictureBox(kit, "icons/" + (lesson.For switch { LessonFor.ALevel level => Signs.Of(level.Skill.Key), LessonFor.Becoming { As: Units.Standing.Merc } => "buttons/win-over", _ => "buttons/make-a-thrall" })));
+        Put(new PictureBox(kit, "icons/time/weeks-left"));
         AddChild(_print);
         Resized += Lay;
     }
@@ -164,9 +164,8 @@ internal sealed partial class PlaceCard : Pressable
 
     private void Lie(int picture, Rect2 place) => (_pictures[picture].Position, _pictures[picture].Size) = (place.Position, place.Size);
 
-    private void Picture(string key, bool fills)
+    private void Put(PictureBox picture)
     {
-        PictureBox picture = new(Kit, key, fills);
         _pictures.Add(picture);
         AddChild(picture);
     }

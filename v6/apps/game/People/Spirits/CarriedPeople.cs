@@ -20,7 +20,7 @@ internal sealed partial class HeldRow : Pressable
     {
         if (_isLaid) return;
         _isLaid = true;
-        AddChild(new PictureBox(Kit, $"people/{_of.Who.Look}/face-1", fills: true) { Position = new(4, 4), Size = new(Side, Side) });
+        AddChild(new FaceBox(Kit, _of.Who.Unit, _of.Who.Look) { Position = new(4, 4), Size = new(Side, Side) });
         Printing print = new();
         AddChild(print);
         float left = Side + 16, wide = Size.X - left - 12;
@@ -60,7 +60,7 @@ internal sealed partial class FaceLine(KitTools kit, CarriedView[] people, Actio
         {
             (_of, CustomMinimumSize, Size) = (of, new(Side, High - 6), new(Side, High - 6));
             Tip = new(Line.Of("kit/name", ("name", of.Who.Name)));
-            AddChild(new PictureBox(kit, $"people/{of.Who.Look}/face-1", fills: true) { Position = new(3, 3), Size = new(Side - 6, Side - 6) });
+            AddChild(new FaceBox(kit, of.Who.Unit, of.Who.Look) { Position = new(3, 3), Size = new(Side - 6, Side - 6) });
         }
 
         public override void _Ready()

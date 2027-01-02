@@ -145,7 +145,8 @@ internal sealed partial class IdleCard : Control
         Line name = Line.Of("kit/name", ("name", of.Who.Name));
         this.Tells(kit, of.WhyNot is { } why ? new(name, why) : new(name));
         if (_mayNot) Material = Colours.Locked;
-        Put(new PictureBox(kit, $"people/{of.Who.Look}/face-1", fills: true), Portrait);
+        this.Meets(kit, of.Who.Unit);
+        Put(new FaceBox(kit, of.Who.Unit, of.Who.Look), Portrait);
         AddChild(new LevelDisc(of.Who.Level) { Position = new(2, 2), Scale = new(1.15f, 1.15f), UseParentMaterial = _mayNot });
         if (_mayNot) Put(new Icon(kit, "states-of-things-and-buildings/locked", null), Corner());
         else if (of.Who.Standing == Units.Standing.Thrall) Put(new Icon(kit, Signs.Is + "thrall", null), Corner());

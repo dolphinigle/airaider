@@ -630,7 +630,7 @@ Every piece that two or more screens use. It takes a part of a view and draws it
 |---|---|
 | Press | picks, opens, or lifts a person where people can be put; the next press puts them down (3286) |
 | Drag | the same in one move. **Everything that can be dragged can also be done with presses** |
-| Right-click on a person, anywhere | their popup, over any screen (4369). While something is held: puts it back |
+| Right-click on a person, anywhere | their popup, over any screen (4369); on that popup it shows somebody else, it never lies on itself. While something is held: puts it back. *For who builds a screen:* a face is a `FaceBox`; a card or row about one person says `this.Meets(kit, unit)` |
 | Wheel | the fort: near and far; a list: scrolls |
 | Escape | puts back what is held; else closes the top thing; else the menu |
 | Enter | the page's main step: End Week on "End the week?", the harmless button in a dialog |

@@ -123,8 +123,6 @@ internal sealed class FortMoves(KitTools kit, FortPage page, FortStage stage, Un
     }
 
     public void Ask(PersonView who, Key<Skill> skill, Action<string> says) => moving.Says(who.Unit, skill, says);
-    public void Open(PersonView who) => page.GoTo(Goes.People);
-
     private void Tell()
     {
         if (_offers.HasNews()) layer.Say(_offers.Known);

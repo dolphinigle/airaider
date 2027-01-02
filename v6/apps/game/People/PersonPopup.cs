@@ -67,7 +67,8 @@ internal sealed partial class PersonPopup : Control
         Turn(next);
     }
 
-    private void Turn(Id<Unit> who)
+    /// <summary>To somebody else.</summary>
+    internal void Turn(Id<Unit> who)
     {
         if (_who == who) return;
         _who = who;

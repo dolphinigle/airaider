@@ -86,8 +86,6 @@ internal sealed class JobsMoves(KitTools kit, JobsPage page, UnitTray tray, Play
     }
 
     public void Ask(PersonView who, Key<Skill> skill, Action<string> says) => moving.Says(who.Unit, skill, says);
-    public void Open(PersonView who) => page.GoTo(Goes.People);
-
     private void Tell()
     {
         if (_offers.HasNews()) page.Say(_offers.Known);

@@ -89,8 +89,9 @@ internal sealed partial class WhoGets : Control
             (_one, _paper, TextureFilter) = (one, UnitCard.PaperOf(one.Who.Star), TextureFilterEnum.LinearWithMipmaps);
             Line name = Line.Of("kit/name", ("name", one.Who.Name));
             Tip = new(name, one.Wish?.Name);
+            this.Meets(kit, one.Who.Unit);
             if (one.IsKept) WhyNot = [Line.Of("fort-page/inside/last-of-it")];
-            PictureBox face = new(kit, $"people/{one.Who.Look}/face-1", fills: true) { Position = new(7, 6), Size = new(Face.X - 14, Face.Y - 36), Material = one.Gets ? null : Colours.Locked };
+            FaceBox face = new(kit, one.Who.Unit, one.Who.Look) { Position = new(7, 6), Size = new(Face.X - 14, Face.Y - 36), Material = one.Gets ? null : Colours.Locked };
             AddChild(face);
             AddChild(new Words(one.Who.Name, TextSize.Small, Weight.Bold) { Align = HorizontalAlignment.Center, GivesWay = true, Ink = one.Gets ? Colours.Ink : Colours.Faint, Position = new(5, Face.Y - 30), Size = new(Face.X - 10, 24) });
             if (one.Wish is { } wish) AddChild(new Icon(kit, "goods/" + wish.Key, null) { CustomMinimumSize = Vector2.Zero, Position = new(Face.X - 46, Face.Y - 72), Size = new(42, 42), IsGrey = one.IsOut });

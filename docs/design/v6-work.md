@@ -182,7 +182,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 4363 | the splash on a sheet whole, 3:4, smaller where there is less height; captives and teaching too | |
 | 4366, 4370 | the new building's animation, then its popup with the tier picture | built, folder 3 |
 | 4368 | the order in which a room's places fill | folder 4 (`rooms.json`) |
-| 4369 | a right-click on anybody, everywhere, opens their page over what one was doing | with 3.18 |
+| 4369 | a right-click on anybody, everywhere, opens their page over what one was doing | done: `FaceBox`, `.Meets(kit, unit)`; left: our squad in a watched quest (folder 3) |
 | 4371, 4372 | some buildings open at a Prestige tier | the table from folder 4 |
 | 4376 | a switch says what it is when one hovers it; no padlock on a locked one | |
 | 4377 | the idle sign on a small card, where the workplace's is | |

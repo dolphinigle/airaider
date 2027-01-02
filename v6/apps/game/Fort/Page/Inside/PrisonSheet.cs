@@ -58,8 +58,9 @@ internal sealed partial class PenCard : Pressable
 
     public PenCard(KitTools kit, ObeyingView of, Action does) : base(kit, does)
     {
+        this.Meets(kit, of.Who.Unit);
         (_paper, TextureFilter) = (UnitCard.PaperOf(of.Who.Star), TextureFilterEnum.LinearWithMipmaps);
-        PictureBox face = new(kit, $"people/{of.Who.Look}/face-1", fills: true);
+        FaceBox face = new(kit, of.Who.Unit, of.Who.Look);
         ColorRect foot = new() { Color = Colours.Card };
         StarRow stars = new(of.Who.Star) { IsCentred = true };
         Words name = new(of.Who.Name, TextSize.Small, Weight.Heavy) { Align = HorizontalAlignment.Center, GivesWay = true, Least = 10 };

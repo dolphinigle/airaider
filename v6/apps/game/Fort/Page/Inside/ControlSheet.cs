@@ -144,7 +144,7 @@ internal sealed partial class ControlSheet : InsideSheet
         {
             MouseFilter = MouseFilterEnum.Ignore;
             const float Face = LodgerCard.Wide;
-            AddChild(new PictureBox(kit, $"people/{of.Who.Look}/face-1", fills: true) { Position = new(3, 3), Size = new(Face - 6, Face - 6) });
+            AddChild(new FaceBox(kit, of.Who.Unit, of.Who.Look) { Position = new(3, 3), Size = new(Face - 6, Face - 6) });
             Printing print = new();
             AddChild(print);
             print.Frame(new(1, 1, Face - 2, Face - 2), Colors.Transparent, Colours.Ink, 2, 4);

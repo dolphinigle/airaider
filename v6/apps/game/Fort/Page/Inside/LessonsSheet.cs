@@ -108,10 +108,10 @@ internal sealed partial class LessonPlace : Pressable
             return;
         }
         float face = Size.Y - 3 * Edge - BarHigh, left = face + 2 * Edge, wide = Size.X - left - Edge, row = face / 3;
-        Put(new PictureBox(Kit, $"people/{lesson.Pupil.Look}/face-1", fills: true), new(Edge, Edge, face, face));
+        Put(new FaceBox(Kit, lesson.Pupil.Unit, lesson.Pupil.Look), new(Edge, Edge, face, face));
         Put(new Words(lesson.Pupil.Name, TextSize.Heading, Weight.Heavy) { GivesWay = true }, new(left, Edge, wide, row));
         LayFor(lesson.For, new(left, Edge + row, wide, row));
-        Put(new PictureBox(Kit, $"people/{lesson.Teacher.Look}/face-1", fills: true), new(left, Edge + 2 * row + (row - Small) / 2, Small, Small));
+        Put(new FaceBox(Kit, lesson.Teacher.Unit, lesson.Teacher.Look), new(left, Edge + 2 * row + (row - Small) / 2, Small, Small));
         Put(new Words(Kit, Line.Of("fort-page/inside/taught-by", ("who", new Somebody(lesson.Teacher.Unit))), TextSize.Strong, Weight.Bold) { GivesWay = true }, new(left + Small + 12, Edge + 2 * row, wide - Small - 12, row));
 
         float foot = Size.Y - Edge - BarHigh, bar = Size.X - 2 * Edge - WeeksWide - 14;
@@ -144,7 +144,8 @@ internal sealed partial class LessonPlace : Pressable
 
     private void Put(Control part, Rect2 where)
     {
-        (part.CustomMinimumSize, part.MouseFilter) = (Vector2.Zero, MouseFilterEnum.Ignore);
+        part.CustomMinimumSize = Vector2.Zero;
+        if (part is not FaceBox) part.MouseFilter = MouseFilterEnum.Ignore;
         AddChild(part);
         (part.Position, part.Size) = (where.Position, where.Size);
     }

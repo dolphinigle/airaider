@@ -32,7 +32,7 @@ internal sealed partial class QuestsPage : Control, IOpenPage
         _playing = playing;
         _bar = new(kit, goes);
         _board = new(kit, playing, answers, GoodOf, OpenSquad, closes);
-        _squad = new(kit, playing, answers, () => goes(Goes.People), () => ShowSquad(false)) { Visible = false };
+        _squad = new(kit, playing, answers, () => ShowSquad(false)) { Visible = false };
     }
 
     public override void _Ready()

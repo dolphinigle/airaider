@@ -52,6 +52,14 @@ internal sealed partial class KitTrial
     /// <summary>What can be seen in it.</summary>
     private List<TPart> In<TWhole, TPart>() where TWhole : Node where TPart : Control => [.. Top<TWhole>()!.FindChildren("*", owned: false).OfType<TPart>().Where(part => part.IsVisibleInTree() && !part.IsQueuedForDeletion())];
 
+    private async Task RightClick(Vector2 at)
+    {
+        await Point(at);
+        await Push(new InputEventMouseButton { Position = at, GlobalPosition = at, ButtonIndex = MouseButton.Right, Pressed = true, ButtonMask = MouseButtonMask.Right });
+        await Push(new InputEventMouseButton { Position = at, GlobalPosition = at, ButtonIndex = MouseButton.Right, Pressed = false });
+        await Settle();
+    }
+
     private async Task Hold(Vector2 at, bool isDown) => await Push(new InputEventMouseButton { Position = at, GlobalPosition = at, ButtonIndex = MouseButton.Left, Pressed = isDown, ButtonMask = isDown ? MouseButtonMask.Left : 0 });
 
     private async Task Wheel(Vector2 at, int turns)

@@ -88,6 +88,7 @@ internal sealed partial class KitTrial(Node on, KitTools kit, OpenThings open)
         FortPage page = PageOn(ground);
         foreach (Func<FortPage, OpenGame, Task> part in new[] { MovingPeople, Building, AllJobs, Inside }) await part(page, game);
         await Asking(game);
+        await MeetingPeople(page, game);
         await PressingAnUpgrade(game);
         game.Leave();
         ground.QueueFree();

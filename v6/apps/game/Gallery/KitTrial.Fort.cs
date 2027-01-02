@@ -8,6 +8,7 @@ using Misfits.Game.Fort.Page.Goods;
 using Misfits.Game.Fort.Page.Inside;
 using Misfits.Game.Fort.Page.Build;
 using Misfits.Game.People;
+using Misfits.Game.People.Spirits;
 using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.Screens;
@@ -114,6 +115,40 @@ internal sealed partial class KitTrial
         Must(!open.IsGroundOnTop, "Escape makes the wide list narrow");
         await Key(Godot.Key.Escape);
         Must(open.IsGroundOnTop, "and then closes the page");
+    }
+
+    /// <summary>The right mouse button on somebody, wherever they are (4369).</summary>
+    private async Task MeetingPeople(FortPage fort, OpenGame game)
+    {
+        open.CloseAll();
+        await Settle(20);
+        Id<Unit> who = fort.Stage.Layout!.People[0].Who.Unit;
+        (Vector2 feet, float centimetre) = fort.Stage.PlaceOf(who)!.Value;
+        await Asked(feet - new Vector2(0, 80 * centimetre), who, "in their room");
+
+        game.Go(Goes.People);
+        await Settle(30);
+        PersonPaper paper = All<PersonPaper>().First(one => one.Person is not null);
+        await Asked(Middle(paper), paper.Person!.Unit, "on a card of the Roster");
+
+        game.Go(Goes.Morale);
+        await Settle(30);
+        FaceBox face = In<SpiritsPage, FaceBox>()[0];
+        await Asked(Middle(face), null, "on a face");
+        open.CloseAll();
+
+        async Task Asked(Vector2 at, Id<Unit>? unit, string where)
+        {
+            bool isPlain = open.IsGroundOnTop;
+            await RightClick(at);
+            await Settle(20);
+            Must(Top<PersonPopup>() is { Page: { } shown } && (unit is null || shown.Who.Unit == unit), $"a right-click {where} opens their page");
+            if (Top<PersonPopup>() is null) return;
+            await RightClick(Middle(Top<PersonPopup>()!));
+            Must(open.FindChildren("*", owned: false).OfType<PersonPopup>().Count() == 1, "and it never lies on itself");
+            await Key(Godot.Key.Escape);
+            Must(Top<PersonPopup>() is null && open.IsGroundOnTop == isPlain, "closed, everything is as it was");
+        }
     }
 
     /// <summary>A room is pressed on the plain fort: its building from inside. Somebody gets a free place, a tile is painted by pressing, the next building comes, and Escape goes back.</summary>

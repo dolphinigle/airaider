@@ -15,8 +15,8 @@ public sealed record KitTools(Phrasebook Book, PictureLoader Pictures, Tables Ta
     /// <summary>Opens the popup of a thing, wherever its sign stands. The open game says how; where there is none, nothing opens.</summary>
     public Action<Topic> Asks { get; set; } = _ => { };
 
-    /// <summary>Opens the page of somebody of ours, wherever their face stands.</summary>
-    public Action<Id<Unit>> Meets { get; set; } = _ => { };
+    /// <summary>Opens the page of somebody of ours, wherever their face stands. It gives back what is open then; nothing: they have no page.</summary>
+    public Func<Id<Unit>, Godot.Control?> Meets { get; set; } = _ => null;
 
     /// <summary>The same for an enemy. It gives back what it has opened.</summary>
     public Func<EnemyPageView, Godot.Control?> AsksFoe { get; set; } = _ => null;

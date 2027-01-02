@@ -106,7 +106,7 @@ internal sealed partial class MemoryBar : Control
 
     public void OpenPeople() => Open(People());
 
-    private PictureBox FaceOf(CastView who) => new(_kit, $"people/{who.Look}/face-1", fills: true);
+    private FaceBox FaceOf(CastView who) => new(_kit, who.Unit, who.Look);
 
     private static ColorRect ColourOf(MemoryRarity rarity) => new() { Color = MemoryFrame.ColourOf(rarity), MouseFilter = MouseFilterEnum.Ignore };
 

@@ -26,7 +26,8 @@ internal sealed partial class SeatCard : Control
         }
         _rim = Colours.Rarity(Math.Clamp((who.Star.Halves + 1) / 2, 1, 5));
         if (seat.IsAway) Material = Colours.Locked;
-        Put(new PictureBox(kit, $"people/{who.Look}/face-1", fills: true), new(Edge, Edge, Whole.X - 2 * Edge, Whole.Y - Edge - Strip));
+        this.Meets(kit, who.Unit);
+        Put(new FaceBox(kit, who.Unit, who.Look), new(Edge, Edge, Whole.X - 2 * Edge, Whole.Y - Edge - Strip));
         if (seat.IsAway) Put(new Icon(kit, Signs.Is + "on-a-quest", null), new(22, Whole.Y - Strip - 2, 32, 30));
         else if (seat.Level is { } level) Put(new Words(Numbers.Rounded(level), TextSize.Plain, Weight.Heavy) { Align = HorizontalAlignment.Center }, new(Edge, Whole.Y - Strip, Whole.X - 2 * Edge, Strip - Edge));
     }

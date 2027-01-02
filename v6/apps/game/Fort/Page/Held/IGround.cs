@@ -54,7 +54,4 @@ public interface IGround
 
     /// <summary>What they say to their new work, if they have a line.</summary>
     void Ask(PersonView who, Key<Skill> skill, Action<string> says);
-
-    /// <summary>Their page.</summary>
-    void Open(PersonView who);
 }

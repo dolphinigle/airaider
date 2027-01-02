@@ -32,6 +32,9 @@ public sealed partial class OpenThings : Control
 
     public bool IsGroundOnTop => _all.Count == 0;
 
+    /// <summary>It is open, and nothing lies over it.</summary>
+    public bool IsOnTop(Control what) => _all is [.., var top] && IsInstanceValid(what) && top.Room.IsAncestorOf(what);
+
     /// <param name="keysOn">What the keys stand on at first.</param>
     /// <param name="onEscape">What Escape does instead of closing it.</param>
     public void Open(Control what, Layer layer, Control? keysOn = null, Action? onEscape = null)

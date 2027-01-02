@@ -138,7 +138,8 @@ internal sealed partial class ItemSeat : Pressable
     {
         (_isPicked, Place) = (isPicked, seat.Place);
         SquadMember who = seat.Who!;
-        AddChild(new PictureBox(kit, $"people/{who.Look}/face-1", fills: true) { Position = new(7, 7), Size = new(78, 78) });
+        this.Meets(kit, who.Unit);
+        AddChild(new FaceBox(kit, who.Unit, who.Look) { Position = new(7, 7), Size = new(78, 78) });
         AddChild(new SeatNumber(kit, seat.Place, 34) { Position = new(0, 0) });
         if (seat.Items.FirstOrDefault(item => item.Item == who.Item) is not { } carried) return;
         Tip = new(carried.Name);

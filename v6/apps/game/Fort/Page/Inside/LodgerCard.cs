@@ -27,6 +27,7 @@ internal sealed partial class LodgerCard : Control
     {
         (_kit, _of, _isHomeless, _paper, MouseFilter, TextureFilter) = (kit, of, isHomeless, UnitCard.PaperOf(of.Who.Star), MouseFilterEnum.Ignore, TextureFilterEnum.LinearWithMipmaps);
         Size = new(Wide, high);
+        this.Meets(kit, of.Who.Unit);
         kit.Turns.Take(this, Fill);
     }
 

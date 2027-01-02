@@ -54,7 +54,7 @@ internal static class BuiltBox
                 level.AddChild(new Words(Numbers.Rounded(one.Level), TextSize.Strong, Weight.Heavy));
                 says.AddChild(level);
                 HBoxContainer person = Row(10);
-                person.AddChild(new PictureBox(kit, $"people/{one.Look}/face-1", fills: true) { CustomMinimumSize = new(Face, Face) });
+                person.AddChild(new FaceBox(kit, one.Unit, one.Look) { CustomMinimumSize = new(Face, Face) });
                 person.AddChild(says);
                 who.AddChild(person);
             }

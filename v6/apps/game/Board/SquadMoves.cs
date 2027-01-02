@@ -60,7 +60,5 @@ internal sealed class SquadMoves(SquadPage page, SquadPicker picker, Playing pla
 
     public void Landed(PersonView who, bool isGlad) => _who = null;
     public void Ask(PersonView who, Key<Skill> skill, Action<string> says) { }
-    public void Open(PersonView who) => page.GoToPeople();
-
     private Vector2 OnScreen(Vector2 at) => page.GetGlobalTransform() * at;
 }
