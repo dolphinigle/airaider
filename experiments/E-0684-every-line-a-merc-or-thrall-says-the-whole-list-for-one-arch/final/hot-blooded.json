@@ -289,7 +289,7 @@
 "Then shout it with me! Never give up!"
 ]
 },
-"out/The leader's shout | The front one, as they march": {
+"out/The shout as they leave | Anybody of the squad": {
 "man": [
 "Onward! With all the breath you've got!",
 "Squad! March like you've made a vow!",
@@ -3057,12 +3057,26 @@
 "man": [
 "I've left my old self behind! Don't slow down now!",
 "You believed in me! See what it did!",
-"Higher! I'm going higher still!"
+"Higher! I'm going higher still!",
+"My legs want to run to the sea and back!",
+"Everyone who laughed at me, I forgive you all!",
+"Is this really my own arm? It's incredible!",
+"Don't praise me yet! I've only just begun!",
+"Train with me tomorrow! We'll both climb!",
+"I jumped, and I touched the beam! I've never touched the beam!",
+"I owe this to the days I wanted to stay in bed!"
 ],
 "woman": [
 "I swore I'd get here! I swore it aloud!",
 "Is this my limit? Never!",
-"All those mornings I trained alone! They counted!"
+"All those mornings I trained alone! They counted!",
+"I'm crying! I'm stronger and I'm crying!",
+"Tomorrow I start again from the bottom! Gladly!",
+"I can hear my blood singing!",
+"Somebody spar with me! Please! Anybody!",
+"I used to lose to everyone! Everyone!",
+"Now I can protect more of you! That's what matters!",
+"Stronger already? Then what could I be by next year?"
 ]
 },
 "week/I could, but my heart isn't in it | Morale too low to level": {
@@ -3093,12 +3107,26 @@
 "man": [
 "All those failures, and today my hands obeyed!",
 "Finally! I nearly wept over this!",
-"Who's the best at this? I'm coming for you!"
+"Who's the best at this? I'm coming for you!",
+"It worked! Did anyone see? It worked!",
+"Clumsy, they called me! Clumsy no more!",
+"Again! Let me do it again before I forget!",
+"I talked to myself the whole time! It helped!",
+"Why did nobody tell me getting better feels like this?",
+"Small steps! Even I can take small steps!",
+"I'd like to thank each mistake by name!"
 ],
 "woman": [
 "Yes! I finally do it properly!",
 "They said I was only loud. I'm skilled, too!",
-"I've improved! Now I'll practise twice as much!"
+"I've improved! Now I'll practise twice as much!",
+"Something clicked! I yelled so loud!",
+"Don't call it talent! I bled for this!",
+"Yesterday I couldn't! Now I can!",
+"Watch me do it! No, closer! Watch!",
+"It took me ages! I don't care! I've got it!",
+"Can I get better still? I need to know tonight!",
+"I'll be sore tomorrow, and better again the day after!"
 ]
 },
 "week/My training is done": {
@@ -3117,12 +3145,26 @@
 "man": [
 "I'll repay my teacher in sweat! That's a vow!",
 "Sitting still for lessons takes all my courage!",
-"I won't quit these lessons, however slow I am!"
+"I won't quit these lessons, however slow I am!",
+"I ask too many questions! My teacher hasn't quit yet!",
+"My head hurts! It's a wonderful hurt!",
+"One day I'll surpass my teacher! They'll be proud!",
+"I said thank you so loudly my teacher jumped!",
+"Slow, am I? I'll just start earlier in the morning!",
+"I practise the lesson in my sleep! I wake myself up!",
+"Being corrected stings! I want more of it!"
 ],
 "woman": [
 "More lessons! I can stay up all night!",
 "I begged my teacher to be stricter with me!",
-"I got it wrong all week! I'm going back!"
+"I got it wrong all week! I'm going back!",
+"My teacher believes in me! I can't let them down!",
+"Why didn't I learn this years ago? I'm furious!",
+"I finally understood one thing! I banged the table!",
+"Is my teacher tired of me? I'd be tired of me!",
+"I want to teach somebody this fiercely myself!",
+"I hate not knowing! So I'm learning!",
+"Next week, harder lessons! I asked for them!"
 ]
 },
 "week/I taught somebody": {
@@ -3141,60 +3183,130 @@
 "man": [
 "I earned these blisters, and I'm proud of them!",
 "This fort is worth my sweat!",
-"Did my work help? Please say it helped!"
+"Did my work help? Please say it helped!",
+"I gave this week all I had! Ask anyone!",
+"Work beside me next week! We'll fly through it!",
+"My back aches! What a good, honest ache!",
+"Was it enough? I could've done more! I know it!",
+"Don't thank me! Just let me do it again!",
+"I'm proud of this week's work! There, I'm blushing!",
+"Work like that makes bread taste glorious!"
 ],
 "woman": [
 "I worked like the whole fort depended on it!",
 "Is there more work? I've still got breath!",
-"No work's too dull for all my strength!"
+"No work's too dull for all my strength!",
+"Who says fort work isn't heroic? Say it to me!",
+"My arms are shaking! That means I did it properly!",
+"I raced myself all week! I won!",
+"The others go out and risk everything! I can't slack here!",
+"I talked to my tools all week! We're comrades now!",
+"Tell me where I fell short! I'll fix it!",
+"Sunset always comes too soon when I'm working!"
 ]
 },
 "week/A week without a job": {
 "man": [
 "I sat here safe and idle. I'm ashamed of it!",
 "What did I do wrong? Why was there no work?",
-"How can I eat supper I haven't earned?"
+"How can I eat supper I haven't earned?",
+"I did press ups all week! It wasn't enough!",
+"Let me scrub something! Anything! I'm begging you!",
+"Resting is torture! Who invented it?",
+"I paced so much I've worn a path!",
+"Look at these hands! Clean! It's a disgrace!",
+"Next week, pick me first! Promise me!",
+"Am I not strong enough? Then tell me so!"
 ],
 "woman": [
 "I'm burning up with nothing to burn for!",
 "A whole week wasted! I could weep!",
-"Don't save me for later. Use me now!"
+"Don't save me for later. Use me now!",
+"Nothing to do! I punched my pillow flat!",
+"Do you know how long a day is? I do now!",
+"I'm rusting! Can't you hear it?",
+"Wake me at any hour! Just wake me for something!",
+"I trained alone all week for a call that never came!",
+"I was jealous of a bucket this week! A bucket!",
+"Don't tell me to enjoy the rest! I can't!"
 ]
 },
 "week/A week in bed": {
 "man": [
 "I kept getting up, and they kept putting me back!",
 "Don't pity me! Just save me a place!",
-"Lying there, I vowed to come back stronger!"
+"Lying there, I vowed to come back stronger!",
+"I did my exercises under the blanket! Don't tell!",
+"Somebody else carried my load! I'll make it up to them!",
+"Soup, sleep, soup, sleep! Let me out!",
+"My body gave in! My spirit never did!",
+"I heard you all working out there! It was agony!",
+"I'll rest if I must! But I'll rest fiercely!",
+"The first morning I'm up, I'm running round the walls!"
 ],
 "woman": [
 "No sickbed can hold me! I vow it!",
 "Who took my place while I lay in bed?",
-"Healing is a battle too. I won't lose it!"
+"Healing is a battle too. I won't lose it!",
+"I'm sick of that pillow! Sick of it!",
+"I was scared in there! I can admit it!",
+"Thank you for putting up with my yelling from bed!",
+"Each day I sat up a bit longer! I counted!",
+"Anyone else stuck in bed, hold on! We'll get up!",
+"I dreamt of charging! I woke up kicking!",
+"Hurry up and mend, body! We've got things to do!"
 ]
 },
 "week/Came home hurt": {
 "man": [
 "I'm wounded, but I came home, as I promised!",
 "Wounded, yes! But I never took a step back!",
-"I'm hurt, and it's lying still that's killing me!"
+"I'm hurt, and it's lying still that's killing me!",
+"Don't blame anyone for this wound! I chose to be there!",
+"I didn't cry out! Well, I did! But like a warrior!",
+"It throbs like a war drum! I'll march to it!",
+"I should've moved faster! I'll learn from this!",
+"Tell me when the next job leaves! I'll be ready!",
+"Did I do well out there? I need to know!",
+"It's a wound, not a farewell! Dry your eyes!"
 ],
 "woman": [
 "I'd take this wound again for any of you!",
 "It hurts! Good! I was where I should be!",
-"Bandage it tight. I'm not finished!"
+"Bandage it tight. I'm not finished!",
+"Nobody carry me! I'll get to my bed alone!",
+"Whoever did this to me, I want to meet them again!",
+"Look! I bled for something I believe in!",
+"I'll yell when it's cleaned! Don't you mind me!",
+"One wound, and I'm supposed to be careful now? How?",
+"It'll close! I've decided it'll close!",
+"Did I worry you? I'm sorry! I'd still do it again!"
 ]
 },
 "week/Healed": {
 "man": [
 "Hit me where the wound was! Go on!",
 "You all nursed me back! I won't forget it!",
-"Mended! Does anything need carrying?"
+"Mended! Does anything need carrying?",
+"Patience won this one! I never knew I had any!",
+"Not even a twinge! Let me at tomorrow!",
+"I owe somebody a week of chores! Who was it?",
+"If it leaves a scar, I'll wear it gladly!",
+"Now I'll train double to catch up!",
+"I did a handstand to make sure it's healed! It is!",
+"I lay awake waiting for this day! No more bandages!"
 ],
 "woman": [
 "Healed! Put me back at the front!",
 "I'm whole again! Who needs me?",
-"I told that wound it wouldn't beat me!"
+"I told that wound it wouldn't beat me!",
+"I cried when the pain stopped! Is that strange?",
+"I begged my body not to give up! It listened!",
+"Anyone else hurting? Hold on! It does get better!",
+"I'll never grumble about being tired again! I swear!",
+"Come on, race me! I've been waiting so long!",
+"I'd forgotten what strong felt like!",
+"The next one who wounds me had better work harder!"
 ]
 },
 "week/Back from working for a client": {
@@ -3237,12 +3349,26 @@
 "man": [
 "I burn through food! This wasn't nearly enough!",
 "Be honest with me! Are we running out of food?",
-"My knees shook from hunger. I kept going!"
+"My knees shook from hunger. I kept going!",
+"Hungry? Yes! Beaten? No!",
+"I can't train on crumbs! I tried!",
+"Give me a field! I'll grow the food myself!",
+"I got dizzy on the stairs! Me! I'm ashamed!",
+"Fill my plate and I'll move mountains for you!",
+"My arms went weak halfway up the ladder! I need bread!",
+"I looked in the pot twice! I was hoping for a miracle!"
 ],
 "woman": [
 "Feed the weakest before me! I can bear it!",
 "I can't roar on so little food!",
-"I'm starving! Where can I go and find food?"
+"I'm starving! Where can I go and find food?",
+"Hunger makes me cry at nothing! Ignore me!",
+"I've got the will! I just haven't got the bread!",
+"Whoever cooks, I don't blame you! I'm just so hungry!",
+"I got angry over a potato! I'm sorry!",
+"How can I protect anyone when I'm this weak?",
+"We have to fix this! Hungry people lose hope!",
+"I'd trade my best boots for a bowl of stew!"
 ]
 },
 "week/Nothing to drink": {
@@ -3429,24 +3555,52 @@
 "man": [
 "How can I sit still while that runs low?",
 "There's still some left! We're not done yet!",
-"Who's getting us more? I'll carry it for them!"
+"Who's getting us more? I'll carry it for them!",
+"That's how good forts fall! We have to act!",
+"Don't whisper about shortages! Tell us all! We can take it!",
+"I hate watching it shrink! I want to do something!",
+"Did I use too much? I always use too much!",
+"Who's in charge of that? I'll work under you!",
+"Not one scrap gets wasted from now on! Swear it!",
+"Empty shelves won't break us!"
 ],
 "woman": [
 "Skip my share! Make it last!",
 "We won't run out! Not while I've got legs!",
-"I've seen people quit over less. Never us!"
+"I've seen people quit over less. Never us!",
+"It's almost gone! Why isn't everyone shouting?",
+"We need more of it! Who'll help me? Hands up!",
+"We only notice it now? I'm angry with myself!",
+"Scrape the bottom! We're not beaten!",
+"If I have to make it with my bare hands, I will!",
+"It worries me sick! So let's get moving!",
+"Tell me the moment it's gone! Wake me!"
 ]
 },
 "week/A new building": {
 "man": [
 "Let me be first through that door! Please!",
 "I'll defend that new roof with my life!",
-"What do we do in there? Let's start now!"
+"What do we do in there? Let's start now!",
+"Bigger fort, bigger dreams! I'm on fire!",
+"I patted the wall! It's solid! It's ours!",
+"Let's fill it with noise! Tonight!",
+"Will I be worthy of working in there?",
+"What'll we build next? Don't make me wait!",
+"No storm's knocking that down! I've warned the sky!",
+"I want to sweep its floor before anyone else does!"
 ],
 "woman": [
 "We built that! Us! I'm bursting!",
 "I used to sleep in ditches! Now look at us!",
-"Put me in there! I'll make you proud!"
+"Put me in there! I'll make you proud!",
+"A new roof! I could kiss the doorpost!",
+"I'll remember the day it opened when I'm ninety!",
+"I gave a speech to it this morning! It listened!",
+"Somebody dreamed that up, and now it's real! I'm shaking!",
+"We're really staying here, aren't we? All of us?",
+"It deserves our best! No slacking inside it!",
+"Can I sleep in it? Just the first night?"
 ]
 },
 "week/A building got better": {
@@ -3465,12 +3619,26 @@
 "man": [
 "It fought me all the way, and I won!",
 "I wanted to quit. I didn't, and here it is!",
-"The next one will be better! I swear it!"
+"The next one will be better! I swear it!",
+"It exists! Because of these two hands!",
+"Hold it up! Let everyone see!",
+"I kissed it when it was done! I'm not sorry!",
+"Nobody here had made one! Somebody had to be brave!",
+"Is it crooked? I love it anyway!",
+"I forgot to eat! I forgot everything but this!",
+"Now I'll teach anyone who asks! No secrets!"
 ],
 "woman": [
 "I ruined so many before this one! Never give up!",
 "Is it any good? Tell me straight! I can bear it!",
-"I couldn't sleep for wanting to make this!"
+"I couldn't sleep for wanting to make this!",
+"Use it! Don't you put it on a shelf!",
+"I yelled at it, I begged it, and it came out!",
+"They told me to make something easier! I refused!",
+"Tomorrow I'll make another! My fingers are itching!",
+"That's a piece of my soul! Be nice to it!",
+"I jumped up and down! Alone! At midnight!",
+"So that's what was in my head all this time!"
 ]
 },
 "week/We finished somebody's order": {
@@ -6065,6 +6233,1278 @@
 "Knots! Nothing but knots! I could bite this thread!",
 "One torn seam won't make me drop my needle!",
 "I stitched in a hurry, and it came apart! I'm ashamed!"
+]
+},
+"leave/mod/blood-moon": {
+"man": [
+"Red moon! The same colour as my heart!",
+"Hey, moon! Glare all you like! We're going!",
+"I swear by that red moon, nobody gets left behind!"
+],
+"woman": [
+"I've been shouting at that red moon every night!",
+"The blood moon pays more? Then I owe more sweat!",
+"I made a wish on that red moon! A big one!"
+]
+},
+"leave/mod/bounty-on-an-enemy": {
+"man": [
+"Whoever put up that bounty, I won't let you down!",
+"So much bounty gold! Am I giving enough for it?",
+"I read that bounty aloud this morning! Twice!"
+],
+"woman": [
+"A bounty that big takes guts to earn!",
+"Somebody paid that bounty with shaking hands! I feel it!",
+"My bounty share's going on a louder drum!"
+]
+},
+"leave/mod/dread-fog": {
+"man": [
+"Fog, take my strength! You can't have my guts!",
+"Half my strength left? I'll fight with all of that half!",
+"If your legs go in the fog, grab my arm!"
+],
+"woman": [
+"Sing in the fog! Loud! Let it choke on us!",
+"I'm scared of that fog! I'm going in anyway!",
+"Dread fog! Eat me first, I'm burning hot!"
+]
+},
+"leave/mod/enemy-on-the-rise": {
+"man": [
+"Every week there's more of them! My blood's boiling!",
+"More of them, and stronger! Why is my heart singing?",
+"They're growing fast! It stops with us!"
+],
+"woman": [
+"They've worked hard to get this strong! I respect that!",
+"Let them rise! I'll meet them at the top!",
+"So many more of them! I won't skip a single one!"
+]
+},
+"leave/mod/faction-s-region": {
+"man": [
+"What's their word for guts over there? I'll shout it!",
+"Will their flag be flying? I want to salute it!",
+"We're the first of us they'll meet! Chests out!"
+],
+"woman": [
+"It's their homeland! I'll defend it like my own!",
+"I'll sweat for their country till they call us friends!",
+"I want their children to play at being us!"
+]
+},
+"leave/mod/land-in-danger": {
+"man": [
+"How can we walk? That whole countryside's in danger!",
+"People are scared there! I can't breathe until we've helped!",
+"Somebody's barring their door tonight out there! Faster! Faster!"
+],
+"woman": [
+"If they've lost hope there, I'll lend them mine!",
+"Nobody came when my village was in trouble! We're coming!",
+"Don't give up on that land! I never will!"
+]
+},
+"leave/mod/land-s-good-week": {
+"man": [
+"They're paying us plenty! I'll earn every last coin!",
+"They're so happy there! I'll guard that with my life!",
+"Good harvests, good trade! They must have worked like demons!"
+],
+"woman": [
+"People over there are doing well! I could cry!",
+"If they're feasting there, I'll dance till I drop! After!",
+"I want to see a town where nobody's worried!"
+]
+},
+"leave/mod/ambush": {
+"man": [
+"If they fall on us, stand back to back with me!",
+"I can't whisper! If they're lying in wait, they'll hear me!",
+"When they spring out, I'll already be running at them!"
+],
+"woman": [
+"Hiding in ambush! Where's their guts?",
+"They want us scared of every shadow! I refuse!",
+"Whoever they jump first, I'm coming for you! Promise!"
+]
+},
+"leave/mod/ethereal": {
+"man": [
+"Can mist feel a burning heart? Let's find out!",
+"My blow goes halfway through? Then I'll push harder!",
+"I used to fight the morning mist for practice! Finally!"
+],
+"woman": [
+"Half mist, half enemy! I'll take both halves!",
+"Don't lose heart when your blow sinks through them!",
+"I'll yell so loudly the mist blows off them!"
+]
+},
+"leave/mod/fast": {
+"man": [
+"One blow to their two? Put your whole heart in it!",
+"I can't follow anything that quick! I'll charge anyway!",
+"No warming up when we arrive! Those quick ones won't wait!"
+],
+"woman": [
+"However quick they are, don't you dare stand still!",
+"Nobody's too fast for me! I'll wear them out!",
+"Two blows before I've landed one? I'll take that trade!"
+]
+},
+"leave/mod/fire-touched": {
+"man": [
+"Fire in them? There's a bigger one in me!",
+"They'll burn us! Grit your teeth and keep swinging!",
+"Save the burn salve for the others! I mean it!"
+],
+"woman": [
+"Burning enemies! At last, somebody like me!",
+"I'm afraid of burns! There, I said it! Onward!",
+"Every burn they give me, I'll wear with pride!"
+]
+},
+"leave/mod/frenzied": {
+"man": [
+"A frenzy isn't courage! I'll show them courage!",
+"They call me a madman! Have you heard about these?",
+"Wild swings, mad eyes! Somebody has to meet that head on!"
+],
+"woman": [
+"What are they so furious about? I want to know!",
+"Mad with rage, and twice as fast! Hold your ground!",
+"I raved like them once! I vowed never again!"
+]
+},
+"leave/mod/frost-touched": {
+"man": [
+"Stamp your feet! Nobody's freezing on my watch!",
+"I jumped in an icy river every morning! Frost? Ha!",
+"Talk to me if the frost gets you! Don't go quiet!"
+],
+"woman": [
+"I can't stand being cold! Those frosty ones will pay!",
+"Chattering teeth can still yell a battle cry!",
+"If I go stiff with frost, slap me awake!"
+]
+},
+"leave/mod/herculean": {
+"man": [
+"Each blow's worth two? I'll get up twice, then!",
+"All my life I've wanted to wrestle someone that strong!",
+"Strong as monsters, they say! My hands won't stop shaking!"
+],
+"woman": [
+"Strong as two? There's a whole squad of us!",
+"Nobody back home could outlift me! These brutes might!",
+"Muscle like that still needs guts behind it!"
+]
+},
+"leave/mod/hex-skinned": {
+"man": [
+"That hex can swallow my blows until it bursts!",
+"A dark hex? I'll shout it right off them!",
+"Keep hitting! No hex holds out for ever!"
+],
+"woman": [
+"Hexes frighten me more than blades! I'm still going!",
+"Who hides behind a hex? Fight in your own skin!",
+"When that hex cracks, everybody shout with me!"
+]
+},
+"leave/mod/iron-skinned": {
+"man": [
+"I headbutted an anvil once! Iron skin doesn't scare me!",
+"Let my knuckles split! That iron skin splits first!",
+"Hard as iron? So is my promise! We'll crack them!"
+],
+"woman": [
+"Iron goes soft when it's hot! Burn with me!",
+"The hundredth blow will break that iron! Don't stop at ninety!",
+"My arms will be numb from that iron skin! Gladly!"
+]
+},
+"leave/mod/ironclad": {
+"man": [
+"Armour head to foot? I'll ring them like a bell!",
+"Under all that armour, is anybody's heart beating?",
+"Beat on that armour till your arms drop off!"
+],
+"woman": [
+"I want them to see my face through that visor!",
+"Every dent in that armour counts! Keep going!",
+"They must be roasting in that armour! I'd burst!"
+]
+},
+"leave/mod/mirrored": {
+"man": [
+"Casting at those mirrors takes guts! I salute you!",
+"Don't lose faith if your prayer comes back!",
+"I won't ask our casters to hold back! Trust yourselves!"
+],
+"woman": [
+"Even my prayers get thrown back? I'll pray louder!",
+"Sending back a prayer! Have they no heart at all?",
+"Casters, don't you hang your heads if it bounces!"
+]
+},
+"leave/mod/poisonous": {
+"man": [
+"Will somebody tell me if I turn green? Honestly!",
+"That venom wants us to despair! We won't!",
+"Does venom make you shake? Then I'll shake and swing!"
+],
+"woman": [
+"One scratch of venom, and I'll be twice as angry!",
+"If their venom numbs my arm, I've got another!",
+"Bite on a strap when the venom stings! It helps!"
+]
+},
+"leave/mod/radiant-skinned": {
+"man": [
+"Holy light on them? There's light in us too!",
+"I prayed this morning! Now I'm off to hit something holy!",
+"Shine all you want! Our cause is good too!"
+],
+"woman": [
+"I cried at a temple light once! Now I fight one!",
+"Heaven's light on the enemy? Then I'll prove myself to heaven!",
+"What if heaven's watching us? Then let's be magnificent!"
+]
+},
+"leave/mod/regenerating": {
+"man": [
+"Their wounds keep closing! Don't you dare lose hope!",
+"So nothing we do to them lasts? I won't accept it!",
+"I want to land the one wound that won't close!"
+],
+"woman": [
+"If their cuts close, we open them again! Together!",
+"I'd never want wounds that vanish! I earned mine!",
+"I'll hit the same wound again before it shuts!"
+]
+},
+"leave/mod/resistant": {
+"man": [
+"Shrug at me, will they? I'll make them feel it!",
+"I put my soul in a blow, and they shrug?",
+"Nobody shrugs when I'm finished! That's a vow!"
+],
+"woman": [
+"I've been shrugged off all my life! I'm still here!",
+"Half of everything gets through! That's plenty! Go!",
+"Don't hold back! They only feel half of it!"
+]
+},
+"leave/mod/storm-touched": {
+"man": [
+"Lightning in their fists? My heart needs a good jolt!",
+"I stood on a roof and shouted at lightning once!",
+"If a shock drops me, shout my name! I'll rise!"
+],
+"woman": [
+"Thunder's the only thing louder than me! Let's meet it!",
+"I won't let go, even if they shock me!",
+"Lightning! I've wanted to fight a storm since I was small!"
+]
+},
+"leave/mod/strong": {
+"man": [
+"Harder hits than I've ever taken? I have to know!",
+"I want to know what the hardest punch in the land's like!",
+"Clench your jaw before they swing! Trust me on that!"
+],
+"woman": [
+"I've bitten my lip already, thinking of those heavy blows!",
+"If I go flying, I'll come running back!",
+"Plant your feet! They'll hit like falling trees!"
+]
+},
+"leave/mod/thorns": {
+"man": [
+"Thorns all over them? I'll hug one if I must!",
+"Hitting those thorns hurts? Then let it hurt! Don't stop!",
+"I'll count the thorns in me afterwards! Not before!"
+],
+"woman": [
+"I'd rather bleed on thorns than stand and watch!",
+"Every thorn will sting! Will you still swing with me?",
+"A rose hedge scarred me as a girl! Bring on thorns!"
+]
+},
+"leave/mod/tough": {
+"man": [
+"Twice as long to beat? My fire burns for days!",
+"When those tough ones wear you down, listen for my voice!",
+"Tough to the bone? I've been hoping for somebody like that!"
+],
+"woman": [
+"A long fight ahead, and I can't pace myself! I won't!",
+"They take for ever to fall! Keep believing!",
+"Tough, are they? I fought one tree stump for three days!"
+]
+},
+"leave/mod/undying": {
+"man": [
+"They get up after dying? That's real guts!",
+"Nobody cheer until they've fallen twice!",
+"When they rise again, they'll find me still burning!"
+],
+"woman": [
+"Death didn't stop them? It won't stop me either!",
+"Save a battle cry for when they get back up!",
+"Killing them once won't do! Again, with all your heart!"
+]
+},
+"leave/mod/vampiric": {
+"man": [
+"Drink my blood? You'll choke on it!",
+"Bleeding only feeds them! So nobody bleed! Swear it!",
+"My life's already promised to this company! They can't have it!"
+],
+"woman": [
+"They live by stealing life! That makes me so angry!",
+"If they drain me white, I'll still be swinging!",
+"Pull me off them if they start drinking! Pull hard!"
+]
+},
+"leave/odd/alchemy": {
+"man": [
+"Is there a potion for courage? Don't give me any!",
+"Somebody mixed a thousand powders to find one that works! Heroic!",
+"How does anyone measure a pinch? My pinch is a fistful!"
+],
+"woman": [
+"I'll hold the bubbling bottle steady! I won't even breathe!",
+"Singed eyebrows grow back! Be bold with that powder!",
+"One wrong powder and it's ruined! I'm sweating already!"
+]
+},
+"leave/odd/animal-handling": {
+"man": [
+"I'll whisper! For the animals, I swear I'll whisper!",
+"A bull dragged me across a field! I never let go!",
+"Handlers, teach me patience! The beasts deserve it!"
+],
+"woman": [
+"Look the beast in the eye and mean it!",
+"Do animals know when somebody's giving their all?",
+"Kicked, bitten, thrown off! Get back up, handlers!"
+]
+},
+"leave/odd/artistry": {
+"man": [
+"Sing until the roof shakes, singers!",
+"Actors, make me weep! I'm not ashamed of it!",
+"Painters, use the red! Use all of it!"
+],
+"woman": [
+"Dance till your shoes fall apart, dancers!",
+"One song got me out of bed when nothing could!",
+"Stage fright? Walk out there and roar, performers!"
+]
+},
+"leave/odd/athletics": {
+"man": [
+"Arms shaking? That's where the real lifting begins!",
+"If the load's too heavy, yell at it! That works!",
+"Did you all stretch? I stretched at midnight! And at dawn!"
+],
+"woman": [
+"I used to race the carts to market! Barefoot!",
+"Whatever needs pushing, we push till it moves!",
+"Runners, empty your lungs today! Leave nothing in them!"
+]
+},
+"leave/odd/cooking": {
+"man": [
+"Cooks! Make them a meal worth crying over!",
+"Let the pan spit at you, cooks! Never flinch!",
+"More pepper, cooks! Food should make you sweat!"
+],
+"woman": [
+"A whole pot burnt black? Scrub it and start over!",
+"Onions won't beat me! I'll chop them with open eyes!",
+"A bowl of soup saved my life! Cook like that!"
+]
+},
+"leave/odd/crafting": {
+"man": [
+"Hammer till the sun goes down, builders!",
+"My raft sank, so I built another! Build like that!",
+"Bent nail? Pull it out! Go again!"
+],
+"woman": [
+"Build it to outlive us, carpenters!",
+"Give me the heaviest beam! I'll carry it alone!",
+"Mending something broken! No job makes me prouder!"
+]
+},
+"leave/odd/doctor": {
+"man": [
+"Do the sick need cheering on? I'll cheer all night!",
+"Does the sick person have someone beside them? I'll sit there!",
+"I get angry when someone's ill! Who do I punch?"
+],
+"woman": [
+"Is it bad form to cheer when a wound closes?",
+"If the medicine's bitter, I'll drink a spoonful with them!",
+"Imagine somebody throwing their crutches away! I'd cry for a week!"
+]
+},
+"leave/odd/intimidation": {
+"man": [
+"I'll glare until my eyes water! I won't blink!",
+"Scare them honestly! Mean it, or don't growl at all!",
+"Does my voice frighten people? I only want to encourage!"
+],
+"woman": [
+"If we scare them off, nobody gets hurt! Roar!",
+"Step up close and let them see your fire!",
+"A bully taught me how to glare! I glared back!"
+]
+},
+"leave/odd/leadership": {
+"man": [
+"Whoever leads today, I'd follow you into the sea!",
+"Speak up when you command! Make my blood jump!",
+"Leaders, never ask me for less than everything!"
+],
+"woman": [
+"Pick a leader who'd cry for us!",
+"Calm orders? How does anyone stay calm? Show me!",
+"If your voice cracks giving orders, give them anyway!"
+]
+},
+"leave/odd/lore": {
+"man": [
+"The heroes in old legends never gave up! Read that!",
+"Old writing won't beat us! Stare till it makes sense!",
+"Tell me how the legend ends! I can't bear waiting!"
+],
+"woman": [
+"Who was the bravest person in all history? Tell me!",
+"History makes me furious! Why did nobody help them?",
+"May I bang the table when the history gets exciting?"
+]
+},
+"leave/odd/mining": {
+"man": [
+"Dig until your palms are raw, miners!",
+"Does the rock ever win? Not today!",
+"Swing those picks in time! I'll call the beat!"
+],
+"woman": [
+"If a tunnel falls on you, I'll dig with my nails!",
+"Deep down in the dark, sing while you dig! Promise!",
+"Hit the stone where it hurts, diggers!"
+]
+},
+"leave/odd/nature": {
+"man": [
+"Grow, you little seedlings! Grow! That's how I'd do it!",
+"A weed never gives up! I admire that in a plant!",
+"Planting takes months! How do farmers bear the wait?"
+],
+"woman": [
+"I watered a dead tree all summer! It lived!",
+"Get down in the mud, plant people! Both knees!",
+"Which plant grows through stone? I want to meet it!"
+]
+},
+"leave/odd/negotiation": {
+"man": [
+"Haggle like it's your last coin!",
+"Tell them what we're worth, and don't you dare mumble!",
+"How do you bargain without banging the table?"
+],
+"woman": [
+"Bargain hard, then shake hands like you mean it!",
+"They refuse our price? Ask again! And again!",
+"I'd bargain on my knees if it helped our side!"
+]
+},
+"leave/odd/roguery": {
+"man": [
+"Creeping about makes me want to yell!",
+"Thieves, lie to their faces if you must! Never to us!",
+"A stubborn lock? Stay on it, thieves! It'll give!"
+],
+"woman": [
+"Why not knock and ask? Must we pick the lock?",
+"It takes nerve to steal under somebody's nose! I admit it!",
+"Lying turns me red! I'll lie with all my might!"
+]
+},
+"leave/odd/smithing": {
+"man": [
+"Hit it while it glows, smiths! Don't you dare wait!",
+"The forge! Finally, a place as hot as I am!",
+"Bend, metal, bend! I could yell that all day!"
+],
+"woman": [
+"My arms ache for a hammer! Hurry, smiths!",
+"If the metal snaps, melt it down and begin again!",
+"Smiths, sweat on it! Good metal deserves sweat!"
+]
+},
+"leave/odd/survival": {
+"man": [
+"Rain put the campfire out? Light another!",
+"The wild doesn't scare me! I slept in a snowdrift!",
+"Trackers, I'd follow a trail to the world's edge!"
+],
+"woman": [
+"No beds, no roof, no walls! I could sing!",
+"Eat bark if we must! We're not turning back!",
+"I'll rub sticks together till we have fire or blisters!"
+]
+},
+"leave/odd/tailoring": {
+"man": [
+"A needle's small, but I'll grip it like a sword!",
+"Tailors! Sew it so tight a bear couldn't rip it!",
+"Thread snapped? Breathe! Thread it again! Don't give in!"
+],
+"woman": [
+"I tear my sleeves cheering! Tailors, I owe you!",
+"Unpick the whole seam if it's wrong! No mercy!",
+"Let it be a banner they want sewn! Please!"
+]
+},
+"leave/odd/catfolk": {
+"man": [
+"Catfolk! Show the client what quick really means!",
+"Catfolk, pounce on this job! Don't just circle it!",
+"The catfolk market was so loud! I loved it there!"
+],
+"woman": [
+"No creeping today, catfolk! Ears up, tails up, march!",
+"Who says catfolk are lazy? I'll argue with them all day!",
+"Catfolk, show me one trick! I'll practise it all week!"
+]
+},
+"leave/odd/dragonkin": {
+"man": [
+"Pride like a dragonkin's has to be earned! Earn it today!",
+"They called for dragonkin! The ground should tremble when we arrive!",
+"Thunder down from your mountain, dragonkin! The client asked for you!"
+],
+"woman": [
+"Who climbs to the dragonkin vaults? I want to! Barehanded!",
+"I love how dragonkin never bow their heads! Never do!",
+"Scales, horns, pride! I get shivers when dragonkin walk in!"
+]
+},
+"leave/odd/easterner": {
+"man": [
+"Easterners rise before dawn to practise! So do I!",
+"Easterners, drill me till I drop! I want that discipline!",
+"The old Empire's lessons, Easterners! Use them all today!"
+],
+"woman": [
+"Easterners, what do you do when calm won't come?",
+"How many years to master one thing, Easterners? I'd stay!",
+"Easterners practise one stroke a thousand times! I could weep!"
+]
+},
+"leave/odd/elf": {
+"man": [
+"Elves! Give this one day all your centuries!",
+"How does an elf say hurry? Say it now!",
+"Elves, were you this calm at twenty? Tell me the truth!"
+],
+"woman": [
+"Three hundred years, and never a day wasted! Right, elves?",
+"Do elves ever yell? Just one yell, elves! Please!",
+"Elves saw the old heroes alive! Tell me everything!"
+]
+},
+"leave/odd/northerner": {
+"man": [
+"Northerners, give the client a proper longship roar!",
+"I'd run barefoot in snow beside any Northerner!",
+"Nobody asks Northerners for an easy job! I'm thrilled!"
+],
+"woman": [
+"Does a Northerner ever say it's too hard? Never!",
+"A Northerner taught me to laugh at a blizzard!",
+"Northerners, tell me about the worst storm you rowed out of!"
+]
+},
+"leave/odd/orc": {
+"man": [
+"Orcs! Louder than me today! I dare you!",
+"The client wants the Horde's thunder! Bring it, orcs!",
+"Orcs cheer when you fall and when you rise! Wonderful!"
+],
+"woman": [
+"Somebody asked for loud people! Finally! Go on, orcs!",
+"Teach the whole squad a Horde war cry, orcs!",
+"When orcs march, my feet go faster by themselves!"
+]
+},
+"leave/odd/southerner": {
+"man": [
+"A storm at sea, and Southerners sing! I love that!",
+"Southerners, take us in under full sail!",
+"I'd row all the way to the Isles for you, Southerners!"
+],
+"woman": [
+"What do Southerners yell when a mast breaks? Teach me!",
+"Somebody needs warm people! Go warm them, Southerners!",
+"Southerners, wake that client up! Hug first, talk after!"
+]
+},
+"leave/odd/westerner": {
+"man": [
+"Western knights swear oaths! I'd swear one right now!",
+"Ranks don't sweat, people do! Show them, Westerners!",
+"Is the client a lord? Westerners, teach me to kneel bravely!"
+],
+"woman": [
+"Castle gates, open up! The Westerners are coming!",
+"I'd have been the loudest squire in the West!",
+"Blow the trumpets! Somebody asked for real Westerners!"
+]
+},
+"leave/odd/wolfkin": {
+"man": [
+"Howl for us, wolfkin! Let the client hear it coming!",
+"Wolfkin, bite into this job and don't let go!",
+"Pack! When wolfkin say that word, I get goosebumps!"
+],
+"woman": [
+"Somebody out there believes in wolfkin! Don't let them down!",
+"Wolfkin, set the pace! I'll run till I'm sick!",
+"Wolfkin, if I fall behind, bark at me!"
+]
+},
+"leave/land/desert": {
+"man": [
+"Desert sun, do your worst! I was born blazing!",
+"My water's yours if you drop! That's a vow!",
+"Why walk round a dune? Straight over the top!",
+"How does a cactus manage without water? What spirit!",
+"Where there's an oasis, I'm jumping in with my boots on!"
+],
+"woman": [
+"I'll sprint up the tallest dune before breakfast!",
+"Parched? Crawl! Crawling still counts as crossing a desert!",
+"I'm frightened of thirst! Promise we'll share the last drop!",
+"Nobody faints in that desert sun without my permission!",
+"Cold desert nights? We'll do press ups under the stars!"
+]
+},
+"leave/land/forest": {
+"man": [
+"I want to wrestle the biggest oak in that forest!",
+"Giant trees, all from little acorns! That's determination!",
+"Too much shade in a forest! I need the sun!",
+"If we're lost in the trees, I'll climb up and yell!",
+"Roots can trip me all day! I'll get up!"
+],
+"woman": [
+"Forests are so quiet! I'll burst before noon!",
+"Birds, wake up! We're coming into your woods!",
+"Under an oak, at fifteen, I swore never to quit!",
+"Trees grow towards the light! So do we! March!",
+"No lying about on soft moss! We've got work!"
+]
+},
+"leave/land/hills": {
+"man": [
+"Another hill? Good! And another? Better!",
+"Sheep! Look lively! We're coming over your hill!",
+"I trained on a hill with a boulder on my back!",
+"From the hilltop, I'll yell our company's name across the valley!",
+"I'll carry a tired sheep over the top! Two, even!"
+],
+"woman": [
+"When the hills set your legs on fire, smile!",
+"The top of a hill always makes me want more!",
+"Don't you sit down halfway up that slope! I'm watching!",
+"Green hills make me want to charge at something!",
+"Green slopes all day! My calves will be magnificent!"
+]
+},
+"leave/land/jungle": {
+"man": [
+"Hack, step, hack, step! That jungle will let us in!",
+"Something roars in the jungle? I'll roar back!",
+"Jungle rain can soak me! My fire won't go out!",
+"I want to swing from a creeper! I've trained for it!",
+"How thick can a jungle be? We'll come out the other side!"
+],
+"woman": [
+"The jungle never rests! Neither do I!",
+"What if I'm not the loudest thing in that jungle?",
+"Green and steaming and screaming! I already love that jungle!",
+"Jungle noises scare me! I'll march straight at them!",
+"Insects as big as my fist? Let them try me!"
+]
+},
+"leave/land/marsh": {
+"man": [
+"Mud up to my chest? Then I'll swim in it!",
+"Black water doesn't frighten me! Leeches do! Onward!",
+"Frogs croak all night long! Now that's dedication!",
+"If the bog takes one of us, I'm diving in!",
+"I vow to come out of that marsh grinning!"
+],
+"woman": [
+"How do you charge in a marsh? Slowly? I refuse!",
+"Wet feet, midges, mud! Throw in some hail!",
+"I lost a boot in a bog! I marched home hopping!",
+"Midges, listen! I'm not slapping, I'm not scratching, I'm marching!",
+"Stuck in the mud? Yell, and I'll haul you out!"
+]
+},
+"leave/land/mountains": {
+"man": [
+"From the summit, I'll punch a cloud!",
+"If you slip off that mountain, I'll catch you! I swear!",
+"Thin air? I'll breathe with all my might!",
+"Which peak is the highest? That one's ours!",
+"Heights turn my stomach! I'm climbing that mountain anyway!"
+],
+"woman": [
+"My mountain echo had better yell back with spirit!",
+"Up! Up! Nobody gets to a summit by sighing!",
+"As a girl I swore I'd stand above the clouds!",
+"Fingers bleeding on the rock? Reach for the next ledge!",
+"Don't tell me how far the drop is! Just climb!"
+]
+},
+"leave/land/plains": {
+"man": [
+"All that flat grass! I'll chase the horizon down!",
+"Not one hill on the plains! What'll my legs do?",
+"Only grass to hide behind? Who was going to hide?",
+"A straight road and no excuses! I love the plains!",
+"We could walk all day and still see the fort! Madness!"
+],
+"woman": [
+"Race the wind with me! The grass never ends!",
+"So much sky over the plains! I'll yell at it!",
+"The long walk's the test! Heads up across that grass!",
+"Nowhere to hide from the wind! I'll walk in front!",
+"No corners, no shortcuts! Just grass and willpower!"
+]
+},
+"leave/land/riverlands": {
+"man": [
+"Bridge out? We swim! Bridge there? I might swim anyway!",
+"Rivers never turn back! Remember that, all of you!",
+"I'll wade in and hold the ford for you!",
+"A salmon leaping upriver always makes me cry!",
+"Mill wheels turn all day and never complain! Like us!"
+],
+"woman": [
+"I nearly drowned in a river! I learned to swim after!",
+"Cold river, deep river, wide river! I'm crossing them all!",
+"Link arms at the fords! No river breaks us!",
+"Upstream! Let's go upstream! Downstream is for driftwood!",
+"Let me pull the ferry rope! I'll have us across in moments!"
+]
+},
+"leave/land/savanna": {
+"man": [
+"A lion roars for miles! I'm going to practise!",
+"I want to run with the herd! Right in the middle!",
+"Do lions respect courage? I'm about to find out!",
+"That one lonely tree never gave in to the drought!",
+"Dry grass and my fiery spirit? I'll be careful!"
+],
+"woman": [
+"Savanna heat cooks you slowly! I'd rather be cooked running!",
+"Watch the lionesses! They never wait to be asked!",
+"A stampede must sound like my chest before a battle!",
+"No shade for miles? Then walk in my shadow!",
+"I hope the lions are awake! I want to hear one!"
+]
+},
+"leave/land/taiga": {
+"man": [
+"Pines to the end of the world! Let's reach it!",
+"Wolves, hear me! We're not afraid of your woods!",
+"Wading through snow between the pines! My legs can't wait!",
+"Half a year of snow, and pines stay green! Respect!",
+"I'll chop firewood all night under the pines! Sleep warm!"
+],
+"woman": [
+"Silence in the pines! It makes me want to confess something!",
+"A wolf followed me home through snow! I walked, never ran!",
+"Dark pines, deep snow! Light your own fire inside!",
+"If I go quiet among the pines, shake me!",
+"Those wolves howl all winter and don't lose their voices! How?"
+]
+},
+"leave/land/tundra": {
+"man": [
+"I'll break the snow in front! Step in my tracks!",
+"Ground frozen like stone? I'll still hammer in our tents!",
+"My eyelashes will freeze! I'll see with my spirit!",
+"Why does one tiny bush grow out there? Pure stubbornness!",
+"No trees, no walls, just ice! We'll be each other's shelter!"
+],
+"woman": [
+"Nobody sits down in that snow! Nobody! Swear it!",
+"White to the horizon! I want my footprints on it!",
+"My tears will freeze out there! I'll cry anyway!",
+"If the snow blinds us, follow my yelling!",
+"When my lips freeze, I'll cheer you on with my arms!"
+]
+},
+"leave/land/volcanic": {
+"man": [
+"Hot ground? We'll just have to run faster!",
+"Lava melts rock! Imagine having that much passion!",
+"Ash on my face! I'll wear it like war paint!",
+"If that volcano goes up, I'm carrying two of you!",
+"The ground shakes there! I want to shake it back!"
+],
+"woman": [
+"A mountain with fire inside! I understand it completely!",
+"I want to yell into a crater! Just me and it!",
+"Volcano smoke? Tie on a wet cloth and march!",
+"Lava frightens me! It never backs down either!",
+"I'll throw my worst fear into that lava! Watch me!"
+]
+},
+"leave/land/wasteland": {
+"man": [
+"They fell there and nobody thanked them! I will! Loudly!",
+"One green shoot in that dead ground, and I'll weep!",
+"Broken walls! Somebody held them to the last!",
+"I'll salute the old battlefield! Salute with me!",
+"Grey dust, dead ground! I'm too alive for that place!"
+],
+"woman": [
+"I'm going to cry on that old battlefield! Let me!",
+"All the brave ones on that battlefield! Did they win?",
+"We'll march across dead ground as loudly as we can!",
+"I want to build up one broken wall! Just one!",
+"Say something kind when we cross the old battlefield! Aloud!"
+]
+},
+"leave/land/waterside": {
+"man": [
+"Waves! Come at me! All of you, one by one!",
+"The tide's never missed a day! Neither have I!",
+"I'll run along the wet sand! It's better training!",
+"Sea wind! Fill my lungs! I've got yelling to do!",
+"Hauling boats up the beach! Somebody let me help!"
+],
+"woman": [
+"The waves get knocked flat and come straight back! Love them!",
+"Salt in a cut stings! Into the sea anyway!",
+"I made a vow to the sea! It's time I reported back!",
+"How do you wait on shore for a boat? I'd swim out!",
+"Gulls! You call that screaming? Listen to me!"
+]
+},
+"building/alchemy-lab": {
+"man": [
+"Acid, bombs, smoke! My blood's up already!",
+"If the lab explodes, I'll be back at my bench by noon!"
+],
+"woman": [
+"An elixir won't work? I'll brew it a hundred times!",
+"Soap takes passion too! You'll see, I'll stir like mad!"
+]
+},
+"building/apothecary": {
+"man": [
+"Bitter medicine, but strong! Nobody's staying ill on my shift!",
+"I'll grind herbs with both arms! All night if needed!"
+],
+"woman": [
+"Should medicine taste of courage? I'll make it burn a little!",
+"I'll roll bandages all night! Fast ones! Tight ones!"
+]
+},
+"building/armory": {
+"man": [
+"Will you let me sharpen the great axe first? Please!",
+"I'll march the newcomers past our finest arms! They'll walk taller!"
+],
+"woman": [
+"Rust is the enemy? Then I declare war on rust!",
+"Me, trusted with our finest arms? My knees are shaking!"
+]
+},
+"building/atelier": {
+"man": [
+"Can a little clay figure look brave? Mine will!",
+"Who should I carve first? Somebody who never backed down!"
+],
+"woman": [
+"Weaving a rug takes months? I'll love each knot of it!",
+"I'll stay at the potter's wheel long after supper!"
+]
+},
+"building/bathhouse": {
+"man": [
+"Scalding water, clean towels, no mercy for dirt!",
+"I'll scrub those tubs as if a hero's getting in!"
+],
+"woman": [
+"I'll haul hot bathwater up and down all day! Gladly!",
+"I'll have hot water ready before you're through the gate!"
+]
+},
+"building/brewery": {
+"man": [
+"Beer has to wait for weeks? I'll wait beside it!",
+"I want to brew the beer we'll drink after our greatest win!"
+],
+"woman": [
+"My grog will put fire in your belly! I swear it!",
+"Bubble, mead! Work as fiercely as I do!"
+]
+},
+"building/broker-s-hall": {
+"man": [
+"I wanted to lift people up! Now they'll fear me?",
+"If a captive glares back at me, I'll respect that!"
+],
+"woman": [
+"Teach them to obey? I never learned it myself!",
+"You want captives to tremble? My own hands are trembling!"
+]
+},
+"building/captive-market": {
+"man": [
+"Sell captives? I hate it! I'll do it with clenched teeth!",
+"How do I look a captive in the face and name prices?"
+],
+"woman": [
+"My voice was made for cheering, not for selling people!",
+"Selling someone! It makes my blood boil! Must it be me?"
+]
+},
+"building/colosseum": {
+"man": [
+"The arena! Pinch me! I've dreamed of this since boyhood!",
+"Knock me down ten times! The crowd will see me rise!"
+],
+"woman": [
+"I'll leave it all on the arena sand!",
+"Will you be in the crowd? I'll win it for you!"
+]
+},
+"building/common-room": {
+"man": [
+"Nobody slouches in the common room when I'm playing!",
+"Tired folk after work? I'll light them up again!"
+],
+"woman": [
+"Work's over, music's on! I'll play my fingers raw!",
+"I'll drag the shy ones up to dance! Gently! Mostly!"
+]
+},
+"building/dormitory": {
+"man": [
+"I'll scrub the dormitory floor like it insulted me!",
+"A proper bed makes a warrior! I'll pull the sheets tight!"
+],
+"woman": [
+"Forty beds or four, I'll make them all at a run!",
+"They give their all by day! They deserve clean sheets!"
+]
+},
+"building/embassy": {
+"man": [
+"I'll tell the kings about us! From the chest!",
+"You want me to speak for all of us? I'm shaking!"
+],
+"woman": [
+"Does a royal court let you bang your fist for friendship?",
+"Put our name on the letter! I'll carry it over mountains!"
+]
+},
+"building/farm": {
+"man": [
+"I'll plough that field if I have to pull it myself!",
+"I'll be out with the crops when the frost comes! Awake!"
+],
+"woman": [
+"Potatoes feed the whole company! I won't fail one potato!",
+"Blisters from a hoe! I'll show you them with pride!"
+]
+},
+"building/garden": {
+"man": [
+"I want visitors to gasp! Out loud! At a rose!",
+"I'll trim that hedge into a charging horse!"
+],
+"woman": [
+"I saw a rose open in the snow! I'll grow that!",
+"If a visitor picks my tulips, I'll chase them down!"
+]
+},
+"building/guild-hall": {
+"man": [
+"When we all meet, that hall should shake!",
+"Steward? You'd trust me with the room we all share?"
+],
+"woman": [
+"Long tables, loud voices, one company! I'll run it proudly!",
+"Nobody stands alone in my great hall! I won't have it!"
+]
+},
+"building/hunter-s-lodge": {
+"man": [
+"I'll track a stag for three days if I must!",
+"Hunting means staying silent? All day? What a trial! Yes!"
+],
+"woman": [
+"I'll come back with game or not at all!",
+"The boar gets a fair fight from me! Always!"
+]
+},
+"building/infirmary": {
+"man": [
+"Nobody dies in my sickbeds! Do you hear? Nobody!",
+"The wounded must rest? How do I cheer them on quietly?"
+],
+"woman": [
+"I'll hold on to each patient with both hands!",
+"I'll learn to stitch wounds without my fingers shaking! I vow it!"
+]
+},
+"building/inn": {
+"man": [
+"I'll jump on an inn table and call for the brave!",
+"Anyone can sign! I'm looking for fire in their eyes!"
+],
+"woman": [
+"I'll find you someone who's been told no all their life!",
+"I'll tell strangers at the inn why I signed! They'll weep!"
+]
+},
+"building/kitchen": {
+"man": [
+"I'll cook as if it's the last meal on earth!",
+"Flames high, pots boiling! I belong in that kitchen!"
+],
+"woman": [
+"I'll knead that bread like I'm wrestling it!",
+"Nobody goes out to battle on thin soup! Not now!"
+]
+},
+"building/laundry": {
+"man": [
+"Blood, mud, grass! No stain's too tough for me!",
+"I'll beat your trousers on the washboard like a drum!"
+],
+"woman": [
+"Scrubbing's a battle! The washboard will know my name!",
+"Sheets on the line, like flags! I love it already!"
+]
+},
+"building/library": {
+"man": [
+"Which book is the thickest? I'm reading that one first!",
+"If somebody discovers something, may I cheer? In a library?"
+],
+"woman": [
+"Whoever's studying late, I'll bring them books and courage!",
+"I'll read through the night and tell you what I found!"
+]
+},
+"building/mage-tower": {
+"man": [
+"I'll put my own spirit into each wand!",
+"A spell fizzles? I'll write that scroll again! Bigger!"
+],
+"woman": [
+"Me, in the mages' tower? I'll run up the stairs!",
+"Does magic answer to sheer willpower? Let it answer to mine!"
+]
+},
+"building/mess-hall": {
+"man": [
+"Nobody leaves my tables hungry! I vow it!",
+"Nobody eats alone in that hall! I'll pull up a chair!"
+],
+"woman": [
+"Eat up, fight on! That's what I'll tell each table!",
+"Carrying plates is serving comrades! I'm honoured!"
+]
+},
+"building/mine": {
+"man": [
+"Coal! I'll bring up enough to warm us all winter!",
+"Salt, ore, stone! Tell me what we need most!"
+],
+"woman": [
+"That rock's been sitting there for ages! Time to move it!",
+"Nobody works alone down there! I'll call out to them!"
+]
+},
+"building/museum": {
+"man": [
+"These old bones lived bravely! I'll tell each visitor so!",
+"Visitors will leave my museum wanting to do something great!"
+],
+"woman": [
+"I'll show visitors our old finds as if they're alive!",
+"I'll tell the visitors about those old heroes! With gestures!"
+]
+},
+"building/pasture": {
+"man": [
+"I'll chase a lost lamb over three hills!",
+"I'll be there when the calf comes! Whatever the hour!"
+],
+"woman": [
+"Does a ram charge at you? I'll charge right back!",
+"Wolves near my flock? They'll hear from me first!"
+]
+},
+"building/pillory-hall": {
+"man": [
+"Shame them in front of everyone? That turns my stomach!",
+"At the pillory, I'll tell them they can start again!"
+],
+"woman": [
+"Anyone who throws something at the pillory answers to me!",
+"Punish rule breakers? I'd rather talk them round! All night!"
+]
+},
+"building/port": {
+"man": [
+"I'll build you a ship that laughs at storms!",
+"I want to hear our crew cheer when she floats!"
+],
+"woman": [
+"When our ship launches, I'll be crying and waving both arms!",
+"I'll hang off the mast to drive in the last nail!"
+]
+},
+"building/salon": {
+"man": [
+"When a noble guest sighs, I'll ask them what's wrong! Loudly!",
+"How do you sip wine? I've only known gulping!"
+],
+"woman": [
+"Perfume, cards, curtsies! I'd rather face a cavalry charge!",
+"Must I lose at cards politely? I hate losing!"
+]
+},
+"building/scriptorium": {
+"man": [
+"I'll press so firmly the quill will snap! Bring spares!",
+"I want to write down all our deeds! In capitals!"
+],
+"woman": [
+"Hand cramp? A scribe writes on! So will I!",
+"A whole book, copied by hand! What devotion! I'm in!"
+]
+},
+"building/shrine": {
+"man": [
+"I'll pray for us so loudly the candles flicker!",
+"Kneeling still at the shrine all day? That's true endurance!"
+],
+"woman": [
+"No candle goes out in my shrine! I'll guard the flames!",
+"Whoever comes to pray in despair leaves with hope! I swear!"
+]
+},
+"building/smithy": {
+"man": [
+"Steel gets tougher when it's beaten! I understand steel!",
+"I've wanted to hit an anvil since I was a boy!"
+],
+"woman": [
+"I'll test the armour on myself before you wear it!",
+"Our tools, our helmets, our steel! You trust me with all that?"
+]
+},
+"building/tailor": {
+"man": [
+"Boots that march a thousand miles! That's what I'll make!",
+"Pricking my thumb won't slow me! On with the shirt!"
+],
+"woman": [
+"Leather fights back when you cut it! I like that!",
+"Boots first! Nobody should go to battle with wet toes!"
+]
+},
+"building/tavern": {
+"man": [
+"Raise your mugs! I'll lead the toast myself! Nightly!",
+"Somebody crying in their beer? I'll cry along with them!"
+],
+"woman": [
+"Who'd waste a good drink on sulking? Not in my tavern!",
+"I'll remember what they drink and what they dream of!"
+]
+},
+"building/torture-chamber": {
+"man": [
+"Frightening thralls in a dark room? Where's the honour in that?",
+"I give people courage! You want me to take it away?"
+],
+"woman": [
+"I'll take the torture chamber, but I won't raise a hand!",
+"They'll hear me pacing in the dark! Let that be enough!"
+]
+},
+"building/tournament-grounds": {
+"man": [
+"Straight at the bullseye! With my whole soul behind it!",
+"Miss in front of a crowd? I'll just shoot again!"
+],
+"woman": [
+"Watch the arrow, not me! No, watch me too!",
+"Will the crowd hear me yell when I let go?"
+]
+},
+"building/watchtower": {
+"man": [
+"I'll cheer the thralls on from up there! Is that allowed?",
+"I'm no good at looking down on anyone! Must I?"
+],
+"woman": [
+"Who's watching over them? Me! I'll take that seriously!",
+"I'll call the rest breaks from up there! Long ones!"
+]
+},
+"building/work-yard": {
+"man": [
+"Logs on both shoulders! Is that all you've got for me?",
+"Honest sweat, heavy bricks! Thank you! Truly!"
+],
+"woman": [
+"I'll split wood from sunrise to starlight!",
+"A mountain of sand? One shovel at a time! Hah!"
+]
+},
+"building/workshop": {
+"man": [
+"I'll build a table you could dance on in boots!",
+"Blowing glass takes big lungs? You've picked the right one!"
+],
+"woman": [
+"My rope will never snap! Hang your life on it!",
+"Measure, saw, sand! I'll even love the sanding!"
+]
+},
+"building/zoo": {
+"man": [
+"I'll look after the strangest beast like a brother in arms!",
+"If a beast bites me, I'll be back in its pen tomorrow!"
+],
+"woman": [
+"A wild thing in a cage! I'll be its friend!",
+"Visitors who tease the beasts will hear from me! Loudly!"
 ]
 }
 },

@@ -289,7 +289,7 @@
 "Is that so? Walk with me, moneybags."
 ]
 },
-"out/The leader's shout | The front one, as they march": {
+"out/The shout as they leave | Anybody of the squad": {
 "man": [
 "Come along, my precious ones! There's money up ahead!",
 "Forward! I want us home with full pockets!",
@@ -3057,12 +3057,26 @@
 "man": [
 "I'm so much better now! Buy me a ring?",
 "Let the merchants' sons try and outshine me now.",
-"I'm stronger! I'll carry your treasure home."
+"I'm stronger! I'll carry your treasure home.",
+"I walk like a man with savings now.",
+"Stand next to me, sweet. I make you look well guarded.",
+"Some baron will try to hire me away. Hold on tight!",
+"I got this good without a single wealthy patron.",
+"Admire me, please. It's free today.",
+"I caught myself swaggering today. I rather liked it.",
+"I've outgrown my old rival. Somebody write and tell them!"
 ],
 "woman": [
 "I'm worth more now. Shall we discuss it over supper?",
 "Look at me! I've gone up in price.",
-"You backed me early, clever thing. Kiss my hand."
+"You backed me early, clever thing. Kiss my hand.",
+"I could wrestle a banker for the vault keys now!",
+"Nobody will ever push me out of a fine shop again.",
+"I feel like freshly polished silver.",
+"I want my portrait done while I'm this magnificent.",
+"First I got stronger. Next I get a pearl.",
+"Don't you dare swap me for two cheaper fighters.",
+"Tell everyone I'm yours, sweet. Say it proudly."
 ]
 },
 "week/I could, but my heart isn't in it | Morale too low to level": {
@@ -3093,12 +3107,26 @@
 "man": [
 "Other suitors bring flowers. I bring a proper skill!",
 "I practised to impress you. Are you impressed, sweet?",
-"I'm getting good at this. Would a duke hire me?"
+"I'm getting good at this. Would a duke hire me?",
+"I'll show you again! Bring wealthy friends!",
+"I'm so proud I nearly forgot to ask for a raise.",
+"Did you see how well I did it? Say you saw!",
+"I was cheap and clumsy at this before. Poor you.",
+"A little better each time. Like interest on a loan.",
+"One day I'll have my own shop sign for this.",
+"Masters of a trade dine with mayors. I'm getting closer!"
 ],
 "woman": [
 "People pay extra for hands like these.",
 "I've improved! Tell me so, then tell whoever does the wages.",
-"I got better, love. You've made a very good investment."
+"I got better, love. You've made a very good investment.",
+"I'm finally as good as I told everyone I was.",
+"Oh, that went smoothly! Like silk off the roll.",
+"There's a prize for this sort of improvement, surely?",
+"Don't lend me out, sweet. I'm a rare talent now.",
+"I want applause, then a small velvet box.",
+"I could earn my own living at this. I'd still prefer yours.",
+"It felt lovely, getting it right. Almost like being paid."
 ]
 },
 "week/My training is done": {
@@ -3117,12 +3145,26 @@
 "man": [
 "I'm learning so you'll never want to be rid of me.",
 "More lessons? Only if you'll sit beside me, sweet.",
-"Do clever pupils get a prize?"
+"Do clever pupils get a prize?",
+"A teacher, just for me! I feel so costly.",
+"I flattered my teacher for top marks. It didn't work.",
+"Ask me what I learnt! Do it in front of important guests.",
+"How soon does studying pay off? Days, or weeks?",
+"I yawned until my teacher mentioned wages. Then I listened.",
+"I'll teach you what I learnt, for a kiss.",
+"I tried my new long words on the mirror. Very distinguished."
 ],
 "woman": [
 "My teacher knows so much. Why aren't they wealthy?",
 "I studied as hard as I study jewellers' windows.",
-"A week of lessons. You're spending on me, how romantic!"
+"A week of lessons. You're spending on me, how romantic!",
+"I was teacher's pet. I always am.",
+"My lessons never covered choosing a diamond. What a pity.",
+"Nobody bothered to teach me when I was small. I cried a bit.",
+"Be generous to my teacher, sweet. They put up with me.",
+"All through my lessons I worked out what I'd charge afterwards.",
+"Studying gives me a headache. A necklace might cure it.",
+"I'll get so clever that you'll show me off at dinners."
 ]
 },
 "week/I taught somebody": {
@@ -3141,60 +3183,130 @@
 "man": [
 "I worked hard, sweet. Count the coins into my palm.",
 "I earned every coin. Let me buy you supper.",
-"A whole week's work! Feel how heavy my purse is."
+"A whole week's work! Feel how heavy my purse is.",
+"I'm tired right down to my wallet.",
+"Did you see me working? I sighed very prettily.",
+"I didn't skip one day. My old landlords wouldn't believe it.",
+"My back aches, sweet. Rub it and I'll share my wages.",
+"I do like honest work. I like the wages better.",
+"I've put half my pay aside. One day, a vineyard for us.",
+"I missed you all week while I was working. Did you notice?"
 ],
 "woman": [
 "All week at work, and now my favourite part. Pay me!",
 "Work's done. I'm buying myself something that sparkles.",
-"I worked all week. These hands have earned a bracelet."
+"I worked all week. These hands have earned a bracelet.",
+"Somebody run me a bath. I've been useful all week!",
+"I could be some banker's sweetheart. Instead I worked all week!",
+"Was I worth my wages this week? Say yes, with feeling.",
+"I never knew wages could feel this deserved.",
+"I've earned slippers this week. Fur-lined, please.",
+"You work hard too, sweet. Let me treat you, modestly.",
+"Kiss my poor hands, sweet. They've been busy all week."
 ]
 },
 "week/A week without a job": {
 "man": [
 "Nothing to do! Are you still paying me, sweet?",
 "I've earned nothing lately. I can't buy you a present.",
-"I'm a kept man, and I haven't had one present!"
+"I'm a kept man, and I haven't had one present!",
+"I've been lying about like a prince without a palace.",
+"I counted my savings every day. They didn't grow.",
+"Give me anything to do that pays!",
+"I wrote you a poem. That's how bored I was.",
+"I offered to sell kisses. Nobody had change.",
+"Please don't strike me off the wage list.",
+"Another idle week and I'll have to sell my good buttons."
 ],
 "woman": [
 "So this is how a duchess lives. It's dull!",
 "No job all week, and I still adore you. Odd!",
-"My poor purse feels so light. Hold me?"
+"My poor purse feels so light. Hold me?",
+"I've been decorative all week. Is there a fee for that?",
+"Hire me for something! I can't yawn any more.",
+"I tidied my jewel box every single day. Help.",
+"Lend me to a wealthy neighbour, then. Somebody must need me.",
+"No work, no wages, no new gloves. I'm wilting.",
+"I don't like owing you for a week's meals.",
+"I always dreamt of never working. It needs more servants."
 ]
 },
 "week/A week in bed": {
 "man": [
 "Did you replace me while I was in bed?",
 "I kept my coins under my sickbed pillow. They were company.",
-"Who settled my healer's bill? I'd like to kiss them."
+"Who settled my healer's bill? I'd like to kiss them.",
+"I was pale and interesting all week. Nobody painted me.",
+"I lay there adding up everything I hadn't earned.",
+"Silk pillows next time I'm ill, please. Sickbeds scratch.",
+"Next time I'm ill, sweet, bring marzipan.",
+"I dreamt I was a wealthy lord. Then I woke up bandaged.",
+"I'm up! Have prices changed while I was in bed?",
+"Being ill is so dear. I've missed a whole week's work!"
 ],
 "woman": [
 "I lay there all week, missing you and payday.",
 "Duchesses take to their beds for fun. How?",
-"Did my pay keep coming while I lay in bed?"
+"Did my pay keep coming while I lay in bed?",
+"I wrote my will in that sickbed. You're in it.",
+"I still want breakfast in bed. Just without the illness.",
+"I'm out of bed! Put me back on the wage list!",
+"It's hard to look wealthy in a sickbed.",
+"I need a week of compliments to make up for that bed.",
+"If you visited while I slept, did you leave me something?",
+"I was frightened in that bed, sweet. I even forgot about money."
 ]
 },
 "week/Came home hurt": {
 "man": [
 "I thought of you when it hurt. Then of my savings.",
 "If this wound gets worse, you inherit my coins. Only you.",
-"Ow! Comfort me generously."
+"Ow! Comfort me generously.",
+"Don't send me out so cheaply again. It hurts!",
+"I was brave for ages, sweet. Then I cried.",
+"Do I still get my full share, hurt like this?",
+"It stings! Read me my wages, they soothe me.",
+"They've gone and damaged a very valuable man.",
+"I was bleeding, and I still didn't drop my pay!",
+"Blow on it gently and promise me something pretty."
 ],
 "woman": [
 "I came home hurt. Fuss over me, spare no expense.",
 "Get me the good bandages. The expensive kind.",
-"That job didn't pay enough for this wound."
+"That job didn't pay enough for this wound.",
+"You may kiss it better. I won't charge you.",
+"I came back to you, sweet. A bit damaged.",
+"Damaged goods get sold off cheap. Don't you dare!",
+"I need a doctor, a sofa and somebody adoring.",
+"Ow! It hurts more than paying full price.",
+"Tell me I'm worth patching up. Out loud, please.",
+"They got some of my blood. They never got my earrings!"
 ]
 },
 "week/Healed": {
 "man": [
 "My wound's closed! What did all that healing cost you?",
 "Will it leave a scar? Some heiress might like one.",
-"No more wound! I'll miss the presents."
+"No more wound! I'll miss the presents.",
+"The wound's mended! Somebody fetch me a big mirror.",
+"I'd got used to being fussed over. Could we carry on?",
+"No pain, no bandage, no more doctor's bills!",
+"I'm ready to earn again! Send me somewhere generous.",
+"I promised heaven a candle if I healed. A small candle.",
+"Did you worry about me? Even a silver piece's worth?",
+"I was so afraid you'd have to write me off."
 ],
 "woman": [
 "All healed! Let's celebrate somewhere expensive.",
 "The wound's gone. You may admire me again.",
-"Good as new. Full price again!"
+"Good as new. Full price again!",
+"You put up with all my moaning, sweet. I'll remember that.",
+"There, you see? I was a sound purchase.",
+"I told that wound I couldn't afford it. It left.",
+"Now I'm mended, where were we? You were about to spoil me.",
+"No more groaning. I'll go back to asking nicely.",
+"I'm mended, and I'd like to be seen. Who's giving a party?",
+"If it had never healed, would you still want me?"
 ]
 },
 "week/Back from working for a client": {
@@ -3237,12 +3349,26 @@
 "man": [
 "I'm starving, sweet. Take my supper out of my pay.",
 "I've coins in my pocket and nothing in my stomach.",
-"I'd run off with a baker for one warm loaf."
+"I'd run off with a baker for one warm loaf.",
+"I can't flirt when I'm this hungry.",
+"I licked the spoon. Then I licked everybody's spoon.",
+"Lords leave crusts on their plates. I dream about crusts.",
+"I'd kneel for a pork pie.",
+"Spend it on bread this time. I won't ask for rings.",
+"Somebody describe a banquet to me. Start with the butter.",
+"I've been picking my teeth so they'll think I've dined."
 ],
 "woman": [
 "I'd swap a ruby for a full plate.",
 "Feed me properly and I'm yours for life.",
-"Is there no money for food? Be honest with me."
+"Is there no money for food? Be honest with me.",
+"My bracelets will slide right off me. Feed me!",
+"I looked at a pearl and wondered if I could eat it.",
+"Hungry! Still gorgeous, but hungry!",
+"Who do we know with a full larder? I'll be charming.",
+"I smelled butter in a dream and woke up crying.",
+"I've begged for crusts before. Please, not again.",
+"One hot meal, and I'll say the sweetest words you've heard."
 ]
 },
 "week/Nothing to drink": {
@@ -3429,24 +3555,52 @@
 "man": [
 "Buy more now, dearest, while the price is kind.",
 "Are we short of funds, or only forgetful?",
-"I could sell the last bit dearly. I won't."
+"I could sell the last bit dearly. I won't.",
+"Should I hide a little for the two of us?",
+"Running out is for poor houses. We're not one, are we?",
+"Who's using so much of it? I want names!",
+"Order a wagonload, sweet! Live a little!",
+"I've seen cupboards go bare. I didn't like it.",
+"Let's use half as much for now. I'll suffer nobly.",
+"I hate scraping the bottom. It makes such a poor sound."
 ],
 "woman": [
 "Stock up, my jewel. Soon!",
 "Let me do the shopping. Merchants always give me extra.",
-"Don't let it run out, my dear. I've been poor."
+"Don't let it run out, my dear. I've been poor.",
+"Empty shelves make me want to cry on somebody wealthy.",
+"How little is left? Don't round it up for me.",
+"I won't go back to borrowing from neighbours.",
+"Was it my smile that distracted you, sweet? Check the stores!",
+"I'd give up my next bracelet to see it topped up.",
+"We need more? Ooh, are we going shopping?",
+"A whole week without it? I'd wither!"
 ]
 },
 "week/A new building": {
 "man": [
 "Another roof to your name. You look wonderful.",
 "I've always wanted somebody with property.",
-"I hauled stone for landlords once. This one's ours."
+"I hauled stone for landlords once. This one's ours.",
+"What's our new building worth? Just roughly. Just to thrill me.",
+"Now the neighbours will think we're somebody.",
+"I stroked the new door. I'm not ashamed.",
+"You build, I brag. We're made for each other.",
+"Put my name on one brick. A good one.",
+"You own even more now! My heart's going like mad.",
+"It needs better curtains than the mayor's."
 ],
 "woman": [
 "Look what we own!",
 "Gossips said I only wanted a big house. Well, look!",
-"Is it all paid off? Then I can enjoy it properly."
+"Is it all paid off? Then I can enjoy it properly.",
+"A whole new building! Is it for me?",
+"I've lived in one rented room. Now look at all that!",
+"Has it got a balcony? I wave so nicely.",
+"Say the word estate to me, sweet.",
+"I want to be there when visitors see it and gasp.",
+"For the next building, could we use marble?",
+"Lock it at night, sweet. It must have cost plenty."
 ]
 },
 "week/A building got better": {
@@ -3465,12 +3619,26 @@
 "man": [
 "I made it! What would you give me for it?",
 "Nobody else has one. Imagine what we could charge.",
-"The first one's for you, dearest. No charge."
+"The first one's for you, dearest. No charge.",
+"It's the fort's very first, and I made it. Hold me!",
+"Do inventors get statues? I'd like a silver one.",
+"I stroked it for an hour when it was finished.",
+"Every fine shop will fight over this.",
+"I was afraid mine would look cheap. It doesn't!",
+"Somebody royal should own one. Who do we know?",
+"Say it's beautiful, sweet. Then say I am."
 ],
 "woman": [
 "I made that! Am I worth more to you now?",
 "Feel how well it's made. I'd buy it myself.",
-"A first for the fort! May I sign it in gold?"
+"A first for the fort! May I sign it in gold?",
+"They thought I'd never make anything but trouble. Ha!",
+"Put it on a cushion. A velvet one!",
+"Will it make our fortune? I've got such a feeling.",
+"Clean hands only, sweet. What I've made is a treasure.",
+"I made it wondering what you'd say. So?",
+"Now I need a shop with my name over the door.",
+"I always bought nice things. I've never made one before!"
 ]
 },
 "week/We finished somebody's order": {
@@ -6065,6 +6233,1278 @@
 "Crooked stitches everywhere. Even a scarecrow would want a discount.",
 "My knot pulled through. I was rushing to be praised.",
 "The stitches are showing. I may as well show my debts."
+]
+},
+"leave/mod/blood-moon": {
+"man": [
+"Better pay under a red moon? Darling, how romantic!",
+"Red as a ruby, that moon. I want one.",
+"Stay alive, all of you! Moon money's no fun alone."
+],
+"woman": [
+"I could kiss that red moon. It's raised our pay!",
+"They're harder to kill this week. Then I'm dearer, too.",
+"Stay red, moon, until I've bought the earrings!"
+]
+},
+"leave/mod/bounty-on-an-enemy": {
+"man": [
+"Gold on their heads? I'm in love already.",
+"Who's paying this bounty? Are they single?",
+"Don't let one get away, darlings! There's a bounty on them!"
+],
+"woman": [
+"Somebody hates them enough to spend a fortune. How thrilling!",
+"With that bounty I'm buying back my pawned earrings.",
+"Whoever posted that bounty, I'm sending them a scented thank you letter."
+]
+},
+"leave/mod/dread-fog": {
+"man": [
+"I'm fading in this fog. Somebody whisper the reward to me.",
+"This fog can have my strength. It's not having my purse.",
+"I'm getting fainter in this fog. Do I still look costly?"
+],
+"woman": [
+"I'm wilting in this fog! Who's rich enough to carry me?",
+"This horrid fog eats people. Does it eat coins? Tell me!",
+"Twice the gold, darlings! Keep walking, fog or no fog!"
+]
+},
+"leave/mod/enemy-on-the-rise": {
+"man": [
+"What are they offering, to get so many to join?",
+"They grew stronger, our fee grew fatter. I'm nervous and delighted.",
+"Nobody told me they'd multiply! I only dressed for a few."
+],
+"woman": [
+"Everyone's scared of that lot now. Scared people pay beautifully.",
+"Beat them now, before they can afford better weapons!",
+"That nasty lot are thriving, and I'm still renting my pearls!"
+]
+},
+"leave/mod/faction-s-region": {
+"man": [
+"Be nice over there! A grateful land sends presents.",
+"Do they give out titles there? I'd suit a title.",
+"Which of us looks most like an ambassador? Me, surely?"
+],
+"woman": [
+"I might meet somebody titled over there! Do I sound expensive?",
+"I've practised my curtsey for their nobles, darling.",
+"What are their coins like? I want one of each."
+]
+},
+"leave/mod/land-in-danger": {
+"man": [
+"Hurry! That land's in danger, and so is our reward!",
+"It's so dangerous there that our fee went up. Hold my hand!",
+"I'd be hopeless in danger like theirs. Let's save them quickly."
+],
+"woman": [
+"People in danger promise me the loveliest things. Let's go!",
+"Losing everything is horrid. We're not letting it happen to that land.",
+"I hate danger, but I do like what it does to fees."
+]
+},
+"leave/mod/land-s-good-week": {
+"man": [
+"Is my collar straight? That whole country can afford me this week.",
+"Their shops must be bursting this week! I can hardly breathe.",
+"First I envied that lucky country. Now I want to marry into it."
+],
+"woman": [
+"They might be poor again next week! Come on, darlings!",
+"With all that money about, I'll need a bigger purse.",
+"A good week over there? Somebody's bound to be giving a ball."
+]
+},
+"leave/mod/ambush": {
+"man": [
+"Ambush ahead, darlings! Hide anything that jingles!",
+"I can't be pounced on, I bruise! Somebody go ahead and look.",
+"If they spring out at us, scream something impressive!"
+],
+"woman": [
+"Whoever spots them lurking first can borrow my best earrings.",
+"Crouching in a ditch all day to rob us? Find a patron!",
+"Admirers used to hide in my hedge. They brought sweets, not knives."
+]
+},
+"leave/mod/ethereal": {
+"man": [
+"Half of them's mist! I like things solid, darling. Gold, mostly.",
+"Steam and vapour! I was hoping for somebody with pockets.",
+"How do you grab mist by the collar? It's so unfair."
+],
+"woman": [
+"You can't hang a necklace on mist. Poor things!",
+"Will that mist make silver go dull? I'm asking seriously.",
+"Half mist, half nasty. I want the nasty half dealt with first."
+]
+},
+"leave/mod/fast": {
+"man": [
+"I'm only quick on payday. These fast ones frighten me.",
+"They'd be first at every sale, that fast. Hateful!",
+"Quick as that, they'd have my buttons off before I said hello."
+],
+"woman": [
+"I can count a purse faster than they can hit. Watch me!",
+"Quick ones, are they? They'd never stop to buy me anything.",
+"Even my wages don't vanish as fast as they move!"
+]
+},
+"leave/mod/fire-touched": {
+"man": [
+"Fire in every blow? Gold melts, darlings! Hide it!",
+"If they burn me, somebody owes me a very nice present.",
+"Fiery ones! I do love a warm glow, but on gold."
+],
+"woman": [
+"They burn whatever they hit? Keep them off the reward!",
+"I've brought the expensive burn salve. For you, darling, it's free.",
+"Only rubies are allowed to be that fiery."
+]
+},
+"leave/mod/frenzied": {
+"man": [
+"All that frenzy frightens me, darling. Let me stand behind you.",
+"All that frothing, and they don't even want our valuables. Frightening!",
+"So much passion, and they waste it on fighting!"
+],
+"woman": [
+"What's made them so mad? Did somebody not pay them?",
+"You can't flatter anybody in a frenzy. I feel quite helpless.",
+"Mad, quick and grabbing! Hide whatever tears easily."
+]
+},
+"leave/mod/frost-touched": {
+"man": [
+"One icy blow and I'll want furs, darling. Real ones.",
+"Frost kills orange trees. Do you know what one orange sells for?",
+"I once took ice for diamonds. I've hated frost ever since."
+],
+"woman": [
+"Everything they hit freezes? Keep my purse warm, somebody!",
+"If they chill me, I'll expect a hot bath with oils.",
+"Frost ruins roses and complexions. I can't stand that lot already."
+]
+},
+"leave/mod/herculean": {
+"man": [
+"They hit for two! Not the face, it gets me presents!",
+"Who's the strongest of us? Darling, I've always liked you best.",
+"One punch from them and I'm in two pieces. Both lovely."
+],
+"woman": [
+"Monstrously strong? I liked that in a suitor until he was broke.",
+"Anybody who hits me that hard had better be sorry and rich.",
+"They could snap a bracelet with two fingers. I feel ill."
+]
+},
+"leave/mod/hex-skinned": {
+"man": [
+"That hex swallows blows? I hope it doesn't swallow coins.",
+"It's a cheap trick, wearing a curse instead of armour.",
+"A curse all over my skin? I'd wear long sleeves and say nothing."
+],
+"woman": [
+"What did that hex cost them? I'd want my money back.",
+"I don't like hexes, darling. Stay where I can see you.",
+"A hex that eats our hard work! It's worse than taxes."
+]
+},
+"leave/mod/iron-skinned": {
+"man": [
+"Iron skin? They couldn't stretch to silver?",
+"What would a whole skin of iron fetch at market?",
+"I wanted to meet someone with a bit of metal. Not iron skin!"
+],
+"woman": [
+"Iron all over! I'd never marry iron. Gold, perhaps.",
+"Who pays if we blunt everything on their iron skins?",
+"Under all that iron there's somebody soft. There usually is."
+]
+},
+"leave/mod/ironclad": {
+"man": [
+"Where do you keep a purse under all that armour?",
+"Who polishes all that armour? They must have servants!",
+"They're wearing a whole house's worth of steel. I feel underdressed."
+],
+"woman": [
+"So much armour, and I bet it isn't even paid for.",
+"Buy me armour like theirs, darling, and I'll never leave you.",
+"They can't even scratch their noses in that armour. Poor wealthy things."
+]
+},
+"leave/mod/mirrored": {
+"man": [
+"Mages, don't cast at them. Sit down and admire me instead!",
+"A prayer thrown back in your face! I'd ask heaven for a refund.",
+"Mages, throw nothing you'd mind getting in the teeth. Teeth are dear!"
+],
+"woman": [
+"They return magic? How rude. I've never returned a gift.",
+"Duck after you cast, please! I couldn't replace you cheaply.",
+"They refuse magic, they refuse prayers... Would they refuse a bribe?"
+]
+},
+"leave/mod/poisonous": {
+"man": [
+"Antidotes cost a fortune! Nobody get scratched!",
+"One scratch hurts for hours? Somebody would have to sing to me.",
+"Whose gloves are thickest? You take the poisonous ones!"
+],
+"woman": [
+"I don't want to go green! Only emeralds should be green.",
+"Poison! I was promised gold, not a rash!",
+"Whoever sucks the venom out gets half my wages. A third."
+]
+},
+"leave/mod/radiant-skinned": {
+"man": [
+"Holy or not, anything that shiny ought to be mine.",
+"They get holy light, and I get candle smoke. It's unfair!",
+"I'm jealous of anyone who outshines me. Let's put them out."
+],
+"woman": [
+"They're their own chandeliers! I'm so envious.",
+"I look lovely in holy light. I'll stand near them, briefly.",
+"Holy light shows up every patch in my sleeve. Put it out!"
+]
+},
+"leave/mod/regenerating": {
+"man": [
+"Their wounds close for nothing? Bandages cost me a fortune!",
+"If my purse filled up like their wounds do, I'd sing!",
+"Bruises gone in a blink! They never get breakfast in bed."
+],
+"woman": [
+"Not one scar or wrinkle, I suppose. I hate them already.",
+"Good as new every minute? They'd never lose their price.",
+"One scratch earns me a week of treats. Poor quick healers!"
+]
+},
+"leave/mod/resistant": {
+"man": [
+"They'd shrug at a diamond, that lot. I don't trust them.",
+"Half my effort, wasted! I don't have effort to spare.",
+"They shrug, we try again. That's how I court dukes."
+],
+"woman": [
+"I shrug like that at cheap presents. It hurts people terribly.",
+"I hate getting half of what I came for. Fight harder!",
+"That lot would shrug at a proposal from a king!"
+]
+},
+"leave/mod/storm-touched": {
+"man": [
+"Lightning runs through coins, doesn't it? Oh, darling, my purse!",
+"The only shock I like is a big payday.",
+"Must I take my rings off for the lightning? All of them?"
+],
+"woman": [
+"One shock and I'll drop my money everywhere! Help me look!",
+"Imagine owning a bit of their lightning! I'd keep it in a locket.",
+"Lightning picks the shiniest person. Oh no. That's me!"
+]
+},
+"leave/mod/strong": {
+"man": [
+"I don't mind wearing purple, but not as bruises from that lot.",
+"They hit like an angry heiress slams a door. I remember it.",
+"They hit terribly hard. Somebody brave, be my friend today."
+],
+"woman": [
+"Stand in front when they swing, and I'll call you my hero.",
+"If they flatten me, scrape me up with something silver.",
+"I'd sooner be hit with a bill than by one of them."
+]
+},
+"leave/mod/thorns": {
+"man": [
+"Thorns all over, and not one rose for me?",
+"So hitting them costs us? I hate paying.",
+"I'll bleed on those thorns for gold, darling. Nothing less."
+],
+"woman": [
+"Their thorns will snag every good thread I own!",
+"All spikes and no blossom. I wouldn't have one in my vase.",
+"Thimbles! We should've brought silver thimbles for the thorns."
+]
+},
+"leave/mod/tough": {
+"man": [
+"Why won't they just faint? I would.",
+"I wanted to be back for my bath. They'll take forever!",
+"Tough as old mutton, and I only like tender cuts."
+],
+"woman": [
+"I waited years for one rich man. I can outlast these.",
+"Why are they so tough? Don't they know I've shopping planned?",
+"Has somebody packed cushions? Tough ones like that take all day."
+]
+},
+"leave/mod/undying": {
+"man": [
+"If they're getting up again, what was all my effort for?",
+"They'll be furious when they get up. I hate being unpopular.",
+"I cried at a banker's funeral once. Imagine if he'd sat up!"
+],
+"woman": [
+"Check their pockets quickly, before they get up again!",
+"I say a nice goodbye, and then they get up again?",
+"I've had old flames come back like that. I hid my jewellery."
+]
+},
+"leave/mod/vampiric": {
+"man": [
+"Pull those bloodsuckers off me quickly, sweetheart. I do faint.",
+"They nibble necks? Mine's reserved for pearls.",
+"Somebody else look delicious today, please. I always do."
+],
+"woman": [
+"They drink your life and never pay the bill. I'm outraged!",
+"They live off others? So do I, but I say thank you!",
+"Nobody drinks from my neck without a proper introduction!"
+]
+},
+"leave/odd/alchemy": {
+"man": [
+"Careful with that powder! Some of it costs more than me.",
+"Purple's the royal colour. Make the smoke purple, alchemists!",
+"Fool's gold fooled me for a month. Test mine for me, alchemists!"
+],
+"woman": [
+"I want to smell expensive by tonight. Who can mix that?",
+"I jump at every pop. Hold my rings while you mix.",
+"Could you dye a grey pearl pink, alchemists? It's for a friend."
+]
+},
+"leave/odd/animal-handling": {
+"man": [
+"I want a falcon on my wrist. It makes one look landed.",
+"I sold a borrowed pony once. I still miss it. And the money.",
+"Hens lay every day and ask for nothing. I couldn't live like that."
+],
+"woman": [
+"Show me the animal with the best pedigree. We'll get along.",
+"Magpies adore shiny things. Somebody teach me to call one!",
+"My cat left me for a fishmonger. I quite understood."
+]
+},
+"leave/odd/artistry": {
+"man": [
+"Sing to the front row, my loves! That's where the money sits.",
+"Somebody paint me looking rich, please.",
+"I cry at every play where the poor girl marries a duke."
+],
+"woman": [
+"Will there be a box seat? I listen better from those.",
+"I could act a queen all evening. Somebody else do the peasants.",
+"Play me something a countess would cry to, musicians!"
+]
+},
+"leave/odd/athletics": {
+"man": [
+"Strong arms are lovely. Could they carry me and my shopping?",
+"Carry me piggyback! It trains you, and I feel adored.",
+"All this climbing and sweating, and no footman with lemon water!"
+],
+"woman": [
+"Is there a prize for the fastest? I'll adore the winner.",
+"Lift with your knees, my treasures! You're worth a lot to me.",
+"I climbed a balcony for a bracelet once. My legs shook!"
+]
+},
+"leave/odd/cooking": {
+"man": [
+"Use the saffron, cooks! Use all of it!",
+"Feed me lobster and I'll say I love you. I'll mean it.",
+"I can smell real butter two streets away. Cook with that!"
+],
+"woman": [
+"Do rich houses let the cook take the leftovers home?",
+"Whoever makes the best sauce today, I'm sitting next to you.",
+"Sugar roses on top, cooks! I melt for sugar roses."
+]
+},
+"leave/odd/crafting": {
+"man": [
+"Careful with that saw! You've got hands worth holding.",
+"Build it so it looks expensive, carpenters!",
+"Could you make me a jewel box with the leftover planks?"
+],
+"woman": [
+"One day somebody will build me a house. With two balconies!",
+"Is it oak or cheap pine? I can tell by the knock.",
+"Builders, I love you all. Charge them for every nail!"
+]
+},
+"leave/odd/doctor": {
+"man": [
+"Do we send the bill before the fever breaks, or after?",
+"Doctors, find out who's in the will, then send them all outside.",
+"Medicine goes down better off a silver spoon. I've brought mine."
+],
+"woman": [
+"Sickbeds make me sad, rich or poor. Do hurry, doctors.",
+"No dying before the bill's settled, doctors. I'd be heartbroken twice.",
+"I nursed a miser once. He recovered when I mentioned the fee."
+]
+},
+"leave/odd/intimidation": {
+"man": [
+"Frighten them politely! They might be rich, and I might visit.",
+"Ooh, do that threatening voice again. You sounded like a landlord.",
+"Scowl like a butler who's seen my shoes!"
+],
+"woman": [
+"Glare at them as if they'd brought you a fake pearl.",
+"I get shaky around threats. Somebody frightening, take my arm.",
+"One raised eyebrow, like a dowager. Try it on them!"
+]
+},
+"leave/odd/leadership": {
+"man": [
+"Do generals get a bigger share? I could shout a bit.",
+"Somebody in charge, a nice firm voice... I'm weak at the knees.",
+"I follow orders best when I'm told I'm the favourite."
+],
+"woman": [
+"I'll follow anyone with a calm voice and a good salary.",
+"Don't bark orders at me. Ask, and say I'm indispensable.",
+"Who's in charge today? I want to be their favourite by noon."
+]
+},
+"leave/odd/lore": {
+"man": [
+"Which old king gave the best presents? Look it up for me!",
+"Was there ever a king who left it all to his valet?",
+"If you find an old will, sweethearts, check it for my name!"
+],
+"woman": [
+"I like legends where the queen gets the dragon's hoard.",
+"Does history mention anyone marrying for money and being happy?",
+"Look for a lost princess in the old books. She might be me."
+]
+},
+"leave/odd/mining": {
+"man": [
+"I'd look so pale and noble underground. For an hour, perhaps.",
+"Save me one pebble that sparkles, miners.",
+"I'm scared of tunnels, and I'd still crawl in for a sapphire."
+],
+"woman": [
+"Is there a basket with a cushion, or must I climb down?",
+"Shake out your boots after digging! I want the gold dust.",
+"I'm so jealous of the rock. It's been holding gold for ages."
+]
+},
+"leave/odd/nature": {
+"man": [
+"Mud on my knees, for a root? It had better be charming.",
+"Is there a root that holds an admirer's interest past spring?",
+"Moss, mud, worms... Gardeners, tell me there's a rose at the end."
+],
+"woman": [
+"One tulip bulb once bought a house! Plant me some!",
+"I was sent a bouquet of roadside weeds once. I've not recovered.",
+"Buttercups make me cross. All that gold, and it's only petals."
+]
+},
+"leave/odd/negotiation": {
+"man": [
+"Ask for double, then look hurt. I'll do the hurt part.",
+"Flatter their ring first, then talk money.",
+"Say there's another buyer waiting. I'll go outside and cough."
+],
+"woman": [
+"When the bargaining starts, sit me beside the richest.",
+"Walk away slowly, hagglers. They always run after you.",
+"Bargaining gives me butterflies. Squeeze my hand when they give in!"
+]
+},
+"leave/odd/roguery": {
+"man": [
+"If you crack open a jewel case, describe everything to me!",
+"I've told some sweet lies. I never took the silverware, though.",
+"I want to be a false count today. Back me up, rogues!"
+],
+"woman": [
+"What does a really good lock hide? I can't stop wondering.",
+"Lock pickers, could you undo a stubborn necklace clasp?",
+"If the lie needs a long-lost heiress, I'm ready!"
+]
+},
+"leave/odd/smithing": {
+"man": [
+"Smiths, could you make a ring from the scraps?",
+"Hammer it smooth and polish it! Shiny sells for more.",
+"I love the clink of an anvil. It sounds like payday."
+],
+"woman": [
+"Don't waste those strong hands on horseshoes. Make me a bracelet!",
+"A smith once made me a tin crown. I wore it everywhere.",
+"Smiths, can you mend a bracelet? Mine's held together with thread."
+]
+},
+"leave/odd/survival": {
+"man": [
+"There isn't a single shop in the wild. I'm frightened.",
+"Set your snares for something with expensive fur!",
+"Which wild berries would a lord eat? Pick us some, foragers."
+],
+"woman": [
+"Do foxes share a den with somebody who's brought luggage?",
+"One night under the stars is romantic. Two is just being poor.",
+"Foragers, teach me to eat acorns, in case my admirers dry up."
+]
+},
+"leave/odd/tailoring": {
+"man": [
+"Real silk, tailors? May I stroke it? I'll wash my hands.",
+"Save me the velvet scraps! I want a cushion.",
+"Take my waist in, tailors, and let my pockets out!"
+],
+"woman": [
+"I cried when moths got my one good velvet.",
+"Who'll sew me a gown fit for a countess? I'd adore you.",
+"Put a train on the gown, tailors! Somebody can carry it."
+]
+},
+"leave/odd/catfolk": {
+"man": [
+"Catfolk, which stall in your market gives credit?",
+"I lost my heart in the desert market. And a week's wages.",
+"Flatter me, catfolk! Nobody sells a compliment like you."
+],
+"woman": [
+"Do catfolk wear rings on their tails? They should!",
+"Catfolk, if the client offers silk, say yes for me!",
+"I'd scratch a catfolk's ears all day for good market gossip."
+]
+},
+"leave/odd/dragonkin": {
+"man": [
+"Dragonkin, has your vault room for one more treasure? Me!",
+"I'd polish a dragonkin's horns all day for one little ruby.",
+"Dragonkin walk like they own the mountain. I swoon every time."
+],
+"woman": [
+"Would a dragonkin lend me a crown? Just for an evening!",
+"Do scales shine more with oil? I've some lovely oil, dragonkin.",
+"Gilded horn tips, dragonkin! Think how you'd gleam at a party!"
+]
+},
+"leave/odd/easterner": {
+"man": [
+"Old Empire, old money. Easterners, sit by me tonight!",
+"Which present is polite in the East? I'd like to receive it.",
+"Easterners, write my name in your letters. Does it look noble?"
+],
+"woman": [
+"Did the old Emperor have a treasurer? I'd have married the treasurer.",
+"Easterners are so sensible. I need one beside me at market.",
+"I'd study for years to catch an Imperial minister. Well, months."
+]
+},
+"leave/odd/elf": {
+"man": [
+"Elves, think what you've saved up in all those centuries!",
+"Would an elf wait fifty years while I get rich?",
+"Elves, do you get bored of somebody after only a century?"
+],
+"woman": [
+"Elves, is there any jewellery hidden in those great trees?",
+"Elves should be given diamonds. Flowers don't last you long enough.",
+"I'd need several fortunes to live as long as an elf."
+]
+},
+"leave/odd/northerner": {
+"man": [
+"Northerners, what's in the longship when it comes home?",
+"White furs, amber, silver arm rings! Northerners, I adore you!",
+"Do Northerners bury the treasure with the chief? All of it?"
+],
+"woman": [
+"I'd marry a Northerner for the furs. I'd stay for the hugs.",
+"Has any longship got a heated cabin? I'd pay extra, Northerners.",
+"Bring me amber, Northerners, and I'll love snow forever."
+]
+},
+"leave/odd/orc": {
+"man": [
+"An orc gave me a bone necklace. I wore it, out of love.",
+"Orcs say what they want and grab it. I do admire that.",
+"An orc hug would crush my good buttons. I'd risk it."
+],
+"woman": [
+"Orcs, carry me past the cheap shops! You're so strong.",
+"What does an orc bring to a wedding? Something heavy, I hope.",
+"Nobody underpays an orc. Stand beside me on payday!"
+]
+},
+"leave/odd/southerner": {
+"man": [
+"Southerners, do your oysters really have pearls? Open me one!",
+"Sailors always promise me treasure. Southerners, I believed every word!",
+"I'd kiss a Southerner with a cargo of spice."
+],
+"woman": [
+"A warm island, a warm Southerner, a chest of rubies... I'm melting.",
+"I want a parrot, a hammock and a Southern captain.",
+"Southern sailors wear gold earrings, don't they? May I bite one?"
+]
+},
+"leave/odd/westerner": {
+"man": [
+"I'd polish a knight's boots to hear somebody call me sir.",
+"Westerners, teach me to look down my nose!",
+"Westerners, I'd sleep in a moat for my own coat of arms."
+],
+"woman": [
+"Castles are freezing, I hear. I'd suffer it for the title.",
+"Westerners, introduce me properly. Make my name sound longer.",
+"A tower, a ladder, a knight with a good income... Oh, Westerners!"
+]
+},
+"leave/odd/wolfkin": {
+"man": [
+"Do wolfkin share everything with the pack? Even on payday?",
+"Pick me for your pack, wolfkin! I bring presents.",
+"Who's head of the pack, wolfkin? I like to start at the top."
+],
+"woman": [
+"Nobody in a wolfkin pack gets left with nothing. I like that.",
+"Wolfkin are so loyal! I'm loyal too, darling, when I'm paid.",
+"Do wolfkin let you nap in the middle, where it's warmest?"
+]
+},
+"leave/land/desert": {
+"man": [
+"Deserts have tombs, don't they? With princes in them?",
+"Silver ring for your last sip of water! Any takers?",
+"Who owns all that sand? They could sell it to glassmakers.",
+"Sand in my teeth, sand in my wallet. Somebody pity me!",
+"Cuddle me when the desert night gets cold. I'm worth it."
+],
+"woman": [
+"Water costs more than wine out there. Who's selling?",
+"That desert sun will ruin me, and face cream isn't cheap!",
+"I dreamt of an oasis with a jeweller in it.",
+"Carry my water, sweetheart, and I'll adore you to the last dune.",
+"I want to cross the dunes in a litter with curtains."
+]
+},
+"leave/land/forest": {
+"man": [
+"Somewhere in that forest my four-poster bed is still growing.",
+"Robbers hide their loot in hollow trees. Check every trunk!",
+"Moss is only velvet for the poor. I'll still lie on it.",
+"Some lord must own all that forest. I'd like to meet them.",
+"Forest birds sing all day for nothing. I couldn't."
+],
+"woman": [
+"There's nobody to admire me in a forest. Only squirrels!",
+"Timber sells beautifully. Why did nobody leave me a forest?",
+"Find me a jay's feather! I'd wear it like a sapphire.",
+"Hug me, not the trees! I hug back.",
+"I broke a silver heel on a tree root. I'm still grieving."
+]
+},
+"leave/land/hills": {
+"man": [
+"Fine wool comes from hill sheep. Be charming to them!",
+"I want a manor on a green hill. You may all visit.",
+"Up and down all day for one day's wages? That's robbery!",
+"Halfway up the hill I'll need smelling salts and praise.",
+"Hills full of sheep in white, and nobody's asked me to dance."
+],
+"woman": [
+"How many sheep make a person wealthy? I'd like that many.",
+"Give me your arm on the slopes, handsome. Any of you.",
+"Lovely wide views up there. How much of it's for sale?",
+"My legs will be gorgeous after all those hills.",
+"One more green slope and I'm marrying the next cart that passes."
+]
+},
+"leave/land/jungle": {
+"man": [
+"Jungles hide lost temples! I want the idol with ruby eyes.",
+"Parrot feathers sell by the handful! Pick them all up!",
+"My perfume won't last an hour in that wet heat. I could cry.",
+"If a rare insect bites me, catch it. Collectors pay!",
+"Jungle heat wilts a good collar in minutes. I'm in despair."
+],
+"woman": [
+"Emerald green for miles, and I can't wear any of it.",
+"Cocoa grows in jungles! I'd fight a snake for cocoa.",
+"Monkeys steal earrings. I do understand them, but watch out!",
+"I'm too pampered for creepers. Somebody go first and hold them back.",
+"Vanilla, pepper, cinnamon! That jungle's a wealthy cook's cupboard."
+]
+},
+"leave/land/marsh": {
+"man": [
+"Mud baths cost a fortune in town. I'm getting mine free!",
+"I'd never propose in a marsh. You'd lose the ring.",
+"If a boot sinks in that mud, dig! Boots cost silver!",
+"I've slept under a leaky reed roof. Never again, marsh!",
+"Carry me over the mud, sweetheart. I'll praise your shoulders."
+],
+"woman": [
+"I'll kiss any frog that can prove it's a prince.",
+"Midges bite the sweetest first. Oh, poor me!",
+"Wet feet all day! Our client owes me new stockings.",
+"Old bogs swallow treasure, don't they? Poke about with a pole!",
+"I can bear the smell of a marsh for a nice fee."
+]
+},
+"leave/land/mountains": {
+"man": [
+"There's silver in mountains! Scratch at anything that glitters!",
+"Thin air makes me giddy. Say something flattering, quickly.",
+"If I'm stuck on a cliff, offer me silver. I'll climb.",
+"Mountain hermits own one bowl. One! I feel quite sick.",
+"Steep paths, long drops... Has anyone asked for danger money?"
+],
+"woman": [
+"A row of peaks looks just like a tiara. I want it.",
+"I'll shout my name up there and hear it admired twice.",
+"Hold my hand on the ledges. I'll never haggle with you again.",
+"Do eagles line their nests with anything valuable? Let's look.",
+"I fell for a mountain guide. His hut had no door."
+]
+},
+"leave/land/plains": {
+"man": [
+"That wind had better not blow my wages out of my hand.",
+"Wild horses! Catch me a white one and I'm yours!",
+"I'd build a racecourse on that flat grass and sell the seats.",
+"Talk to me about jewels, somebody. It's a long straight walk.",
+"You can't dodge a moneylender on a plain. I don't like it."
+],
+"woman": [
+"Grass, grass, grass. I'm bored already!",
+"If a nobleman's coach crosses that plain, wave! We'll have hours.",
+"Who owns a plain that big? I'd like to be adopted.",
+"I look wonderful in the wind. What a waste on grass!",
+"Flat as a ballroom, that plain. Who'll waltz with me?"
+]
+},
+"leave/land/riverlands": {
+"man": [
+"Somebody sieve the streams for me! I only want the glitter.",
+"Who collects the tolls on all the bridges? I want that job.",
+"Never throw a penny in a river for luck. It hurts me!",
+"Row me downriver, sweetheart, and wave at the merchants.",
+"Stop on every bridge, please. I look poetic on a bridge."
+],
+"woman": [
+"Green banks, clear water. I want a summer house right there.",
+"Somebody proposed to me on a bridge. I asked about the dowry.",
+"Kingfishers wear better blue than any duchess. I'm jealous.",
+"Any inn will buy fresh trout. Who's got a net?",
+"Buy me a watermill, somebody. Just a small one, with ducks."
+]
+},
+"leave/land/savanna": {
+"man": [
+"King of beasts, and the lion hasn't got one jewel. Shocking!",
+"Don't let a lion eat me before I've been paid!",
+"Ostrich feathers! Do you know what hats with them cost?",
+"Whose are all the herds? They must be terribly important.",
+"I'd make a dreadful meal for a lion. I'm mostly perfume."
+],
+"woman": [
+"Some lions lie about while the others hunt. I'm so envious.",
+"Leopards wear their best coat every day. So would I.",
+"In savanna heat I need a parasol, and somebody to hold it.",
+"Dry grass scratches, and there's not a masseur for miles!",
+"Imagine how long a giraffe's necklace would be. I often do."
+]
+},
+"leave/land/taiga": {
+"man": [
+"Wolves, I taste cheap! Try somebody with better wages!",
+"Fine perfume has pine resin in it. Scrape me some, sweetheart.",
+"Dark pines scare me. Tell me what you'd buy me.",
+"Wolf fur's only nice when the wolf's not in it.",
+"Read me a menu by the fire, or the dark pines will finish me."
+],
+"woman": [
+"Ship masts come from tall pines. Somebody's making a fortune!",
+"Snow for half the year! Where do they hold the balls?",
+"I'd put a hundred candles on every gloomy pine.",
+"Nobody to gossip with but pines? I'll wither.",
+"Pine needles down my neck! I was meant for drawing rooms."
+]
+},
+"leave/land/tundra": {
+"man": [
+"Hug me on the tundra and I'll split my wages. A bit.",
+"I want to see the sky glow up there. Even for free.",
+"Not one inn in all that snow! I'm offended.",
+"Look for old tusks in the frozen ground! Ivory sells!",
+"I want a hot stone in each pocket, next to my savings."
+],
+"woman": [
+"Who'd want to own miles of frozen nothing? Not even me!",
+"I want a sledge with bells and a handsome driver.",
+"Chilblains! Do you know what my hand cream costs?",
+"If I freeze solid out there, put me in a palace garden.",
+"Snow in every direction, and nobody to notice my entrance."
+]
+},
+"leave/land/volcanic": {
+"man": [
+"Hold my sleeve near the lava. It glows like melted treasure.",
+"Let's boil eggs on the hot rock and sell them to travellers!",
+"Ash dulls silver! I'll be polishing all week!",
+"I won't die in lava. There'd be nothing left to bury nicely.",
+"Covered in ash, I'll look like some old miser. Nobody stare!"
+],
+"woman": [
+"Black rock, black smoke. Somebody wear something sparkly for me!",
+"I'm bringing my unpaid bills. That lava can have them.",
+"Hot ground melts cheap soles. Mine are cheap. Don't tell anyone!",
+"Red glow, black rock... It's like a ruby brooch that burns.",
+"Lava once swallowed a whole town's jewellery. I think about it nightly."
+]
+},
+"leave/land/wasteland": {
+"man": [
+"Generals fell on old battlefields. So did their medals. Look down!",
+"Grey, grey, grey. Somebody describe a jeweller's window to me.",
+"Not a flower, not a shop, nobody titled. Hold me.",
+"Would a ghost mind if I admired its sword hilt?",
+"Somebody gave banquets behind those broken walls. I could cry."
+],
+"woman": [
+"Old broken walls mean old cellars. Somebody bring a shovel!",
+"Leave the dead soldiers their rings. Even I'd feel wicked.",
+"What's land worth when nothing grows? I'd offer tuppence.",
+"Take me somewhere with curtains after that grey place. Promise me!",
+"All the fallen soldiers who never got their wages... I can't bear it."
+]
+},
+"leave/land/waterside": {
+"man": [
+"Walk the tideline with me! The sea gives away lovely stuff.",
+"Which boat belongs to somebody important? I'll wave at that one.",
+"Doctors charge for sea air! Breathe in, we're getting it free!",
+"A gull stole my cream pastry. I want compensation!",
+"I'd like a mermaid's comb, please, if anybody swims."
+],
+"woman": [
+"Pink shells! I'll string them and sell them as coral.",
+"Smugglers use beaches, don't they? I'd adore to meet one.",
+"Wave at every ship! There might be a lonely admiral.",
+"Bottles wash up with maps in them. Bring me any about treasure!",
+"Salt air turns silver black! Wrap yours up, everybody!"
+]
+},
+"building/alchemy-lab": {
+"man": [
+"Soap, dyes, elixirs... I'll price the bottles and kiss the profits.",
+"If I ever brew liquid gold, you'll be second to know."
+],
+"woman": [
+"Perfumed soap, darling! Fine ladies never have enough of it.",
+"Bombs sell well, but can't I start with bath oil?"
+]
+},
+"building/apothecary": {
+"man": [
+"I'd make your medicine for nothing. Everyone else pays.",
+"I'll taste the rose syrup first. Somebody delicate has to."
+],
+"woman": [
+"Rare herbs in the medicine drawers? I'll guard them with my life.",
+"Medicine smells so gloomy. Let me do the scented tea, sweet."
+]
+},
+"building/armory": {
+"man": [
+"Looking after treasures I can't spend? You're testing my love.",
+"I'll polish each blade and whisper what it's worth."
+],
+"woman": [
+"You'd leave me alone with all that gleaming steel? You trust me!",
+"I'll count the daggers every night before I can sleep."
+]
+},
+"building/atelier": {
+"man": [
+"Do artists get paid before they're dead? Promise me.",
+"Every artist needs a muse. Sit still and look generous, sweet."
+],
+"woman": [
+"May I wear each necklace for a day before it's sold?",
+"I'd put a real garnet in every figurine's eye."
+]
+},
+"building/bathhouse": {
+"man": [
+"Hot water, soft towels, and bathers who tip? I'm yours!",
+"They take their rings off to wash. I'll guard them tenderly."
+],
+"woman": [
+"I'll learn who uses soap. I only fall for the clean.",
+"Hot water makes them chatty. I'll learn who's been left money."
+]
+},
+"building/brewery": {
+"man": [
+"Old wine gets dearer every year. So should I.",
+"I'll save you the best liqueur, darling. Don't ask the price."
+],
+"woman": [
+"Can we put a fancy label on the grog?",
+"Let me make a wine that dukes fight over."
+]
+},
+"building/broker-s-hall": {
+"man": [
+"Couldn't I win the captives over with cake?",
+"I'd rather teach captives to fold napkins and say good evening."
+],
+"woman": [
+"Scaring captives all day? No wage makes that pretty.",
+"Your captives will hate me. I can't bear not being liked."
+]
+},
+"building/captive-market": {
+"man": [
+"I'd wink at a bidder over a vase. Not over a captive.",
+"Money for captives? That's the first money I've ever not wanted."
+],
+"woman": [
+"If a captive cries at the sale, I'm no use to you.",
+"I want every captive bought by somebody kind. Can I insist?"
+]
+},
+"building/colosseum": {
+"man": [
+"Does the crowd throw flowers or coins? Say coins!",
+"Put somebody rich in the front row and I'll fight beautifully."
+],
+"woman": [
+"I want a gladiator name with a jewel in it.",
+"The crowd bets on my fights, darling? Then I want a share."
+]
+},
+"building/common-room": {
+"man": [
+"I want a stool, a lute and somebody gazing at me.",
+"I'll teach them the dances from balls I wasn't invited to."
+],
+"woman": [
+"Can I have a velvet sofa to play my music on?",
+"I'll do my impression of a miserly duchess for them every night."
+]
+},
+"building/dormitory": {
+"man": [
+"Your sheets get lavender, darling. Theirs get a shake.",
+"Goose down for your bed, and straw for anyone who snores."
+],
+"woman": [
+"Making beds? I always dreamt of having servants for that.",
+"Since I'm tidying, can my own bed go by the window?"
+]
+},
+"building/embassy": {
+"man": [
+"Get me one good coat and I'll win you a kingdom's friendship.",
+"I can ask the price in four languages. That's an envoy, surely?"
+],
+"woman": [
+"An envoy can't look poor, darling. I'll need an allowance.",
+"An envoy gets her chair pulled out for her. I accept!"
+]
+},
+"building/farm": {
+"man": [
+"Me, with a hoe? You'd better come and watch, sweet.",
+"Flax turns into fine linen, I hear. Show me the flax, then."
+],
+"woman": [
+"Soil under my nails... Promise me the harvest pays well.",
+"I'll flatter the pumpkins like wealthy old aunts."
+]
+},
+"building/garden": {
+"man": [
+"A peacock, sweet! No garden's respectable without a peacock.",
+"Ivy's a darling. It clings to whoever has the biggest wall."
+],
+"woman": [
+"Your garden needs a fountain. Everyone throws coins in fountains!",
+"I'll need a wide straw hat and a bench to be discovered on."
+]
+},
+"building/guild-hall": {
+"man": [
+"Steward! That's nearly a title, isn't it? Say it again.",
+"Steward, me? I'll need a staff to bang on the floor!"
+],
+"woman": [
+"Do I get the hall keys, the candles and the silver?",
+"Running a great hall is what a duchess does. I'm ready."
+]
+},
+"building/hunter-s-lodge": {
+"man": [
+"Fish smells, game smells... I hope the pay smells sweeter.",
+"The softest hide I bring in is yours, darling. For gloves."
+],
+"woman": [
+"I'll catch a fox and have to hand over the fur?",
+"I'll find you the mushrooms that nobles squabble over."
+]
+},
+"building/infirmary": {
+"man": [
+"I'll save them first and send the bill after. Isn't that kind?",
+"Doctors are respected and paid, darling. You chose so well!"
+],
+"woman": [
+"Wounded heroes get so grateful. I'll be a lovely doctor.",
+"Blood makes me dizzy. Pay me while I'm sitting down."
+]
+},
+"building/inn": {
+"man": [
+"New faces at the inn every night, and I'll still pick you.",
+"I'll read palms at the inn. Everyone's getting rich with you, sweet."
+],
+"woman": [
+"Sign new faces? I'll flutter my lashes and mention the wages.",
+"I'll find you somebody good, darling. Not better than me."
+]
+},
+"building/kitchen": {
+"man": [
+"I'll bake you a cake with real butter and real feelings.",
+"Who does the spice shopping? I'd like to carry that purse."
+],
+"woman": [
+"I'll cook you a feast fit for a banker!",
+"Peel onions? For you, darling, and for a raise."
+]
+},
+"building/laundry": {
+"man": [
+"Coins left in dirty trousers belong to the launderer. It's tradition.",
+"I'll wash silk by hand. Scratchy wool can look after itself."
+],
+"woman": [
+"Your washing shows me who owns silk, darling. I'll remember.",
+"I'll be good to your lace. Lace has been good to me."
+]
+},
+"building/library": {
+"man": [
+"I'll be up the ladder looking clever. Do come and see.",
+"I'll shelve the romances low, so nobody has to ask."
+],
+"woman": [
+"If your scholars discover anything profitable, I want to hear first.",
+"Readers leave such odd bookmarks. I'm hoping for a love letter."
+]
+},
+"building/mage-tower": {
+"man": [
+"Is there a scroll that doubles your coins? Let me write that!",
+"Runestones glow like jewels. I may hug one."
+],
+"woman": [
+"I'll make a wand that points at money.",
+"Do mages' robes come in anything less gloomy?"
+]
+},
+"building/mess-hall": {
+"man": [
+"Any silver spoon left on a table, I'll take as a compliment.",
+"I'm to serve dinner without tips? Darling, you're cruel."
+],
+"woman": [
+"Folded napkins, please, even for the rowdy table. I have standards.",
+"I'll put a candle on your table. The others can squint."
+]
+},
+"building/mine": {
+"man": [
+"Gems! Why didn't you say gems first?",
+"When I climb out of the mine, have a towel and praise ready."
+],
+"woman": [
+"A whole day of coal for one tiny sapphire? I'd do it.",
+"Coal dust all over me! Promise you'll still flirt with me."
+]
+},
+"building/museum": {
+"man": [
+"I'll whisper to the old vases. They've known such grand company.",
+"I'll tell visitors which queen wept over which necklace. Roughly."
+],
+"woman": [
+"Priceless old finds? That word makes me nervous.",
+"I hope my earrings end up in a museum one day."
+]
+},
+"building/pasture": {
+"man": [
+"Milk, eggs, wool... The animals earn more than I do!",
+"Save the softest fleece for my pillow. Agreed, sweet?"
+],
+"woman": [
+"Which goose lays the golden eggs? I'll wait beside every one.",
+"Manure, darling? You'd better send me flowers."
+]
+},
+"building/pillory-hall": {
+"man": [
+"Couldn't they pay a fine instead of standing in the pillory?",
+"I'd die if everyone pointed at me like that. Poor thralls."
+],
+"woman": [
+"Nobody flirts with a punisher, darling. Have you thought of that?",
+"I'll take the punisher's wage. I won't boast about it."
+]
+},
+"building/port": {
+"man": [
+"May I build a yacht before the boring ships?",
+"Your captain's cabin will have a proper bed. I'll test it."
+],
+"woman": [
+"Ships bring spices, silks and sailors. I'll build you a dozen!",
+"Name a ship after me and I'll hammer twice as hard."
+]
+},
+"building/salon": {
+"man": [
+"If a marquis tries to steal me, will you fight for me?",
+"I can hold a wine glass so it looks inherited."
+],
+"woman": [
+"If a countess gives me her bracelet, must I share it?",
+"I'll make old duchesses feel young. They're so grateful for it."
+]
+},
+"building/scriptorium": {
+"man": [
+"Ink on my fingers, sweet! They'll think I sign treaties.",
+"My handwriting looks prettiest on a bill."
+],
+"woman": [
+"Gold ink for the capitals, please. I insist.",
+"Do scribes get paid by the word? I can be very wordy."
+]
+},
+"building/shrine": {
+"man": [
+"I'll pray for you first, darling, and for payday second.",
+"I'll hear my own confession first. It might take until evening."
+],
+"woman": [
+"I'd look so holy by candlelight. They'd all leave offerings!",
+"Don't priests have to give everything away? I'm worried."
+]
+},
+"building/smithy": {
+"man": [
+"Steel's nice enough. Do we ever melt down gold?",
+"You can't spend a horseshoe, sweet. I'll make them for you anyway."
+],
+"woman": [
+"I'll put your initials on every blade. Very small, very elegant.",
+"Iron first, then silver, then gold. That's how you'll win me."
+]
+},
+"building/tailor": {
+"man": [
+"Linen today, velvet tomorrow. Say yes, darling.",
+"I'll stitch the plain boots. But may I do one cape?"
+],
+"woman": [
+"I get to dress you? Turn round. You need silver buttons.",
+"Squeaky boots sound cheap. I won't let mine squeak."
+]
+},
+"building/tavern": {
+"man": [
+"First drink's on me, darling. I mean, on the house.",
+"I'll remember everyone's drink and everyone's secrets. You'll hear both."
+],
+"woman": [
+"I smile, and they order another round. What a lovely job!",
+"The cheap ale goes at the back. I'll introduce them to wine."
+]
+},
+"building/torture-chamber": {
+"man": [
+"That dark room gives me shivers. Couldn't you buy me a lamp?",
+"Nobody gets hurt in that chamber, darling. I'd faint."
+],
+"woman": [
+"Torturer? It hardly suits me. Do I at least get a cloak?",
+"I'd only sit in there and jump at my own shadow."
+]
+},
+"building/tournament-grounds": {
+"man": [
+"What does the winning marksman get? I aim better when I know.",
+"If I win the shooting, darling, I'll spend half on you."
+],
+"woman": [
+"They're coming to watch me shoot? Charge them more!",
+"Take bets on my shooting, sweet, and we'll split the winnings."
+]
+},
+"building/watchtower": {
+"man": [
+"I watch others work and get paid for it? I adore you!",
+"I'd rather be looked at than look down on thralls."
+],
+"woman": [
+"If the thralls look hungry from up there, I'm telling you.",
+"Watching thralls is lonely work. Climb up and say you've missed me."
+]
+},
+"building/work-yard": {
+"man": [
+"Sand, clay, bricks... Have you mixed me up with somebody sturdy?",
+"I'll be emptying sand out of my shoes for you all year."
+],
+"woman": [
+"Fine vases start out as mud, don't they? I'll dig your clay.",
+"If I find one gold nugget in that sand, I'm retiring."
+]
+},
+"building/workshop": {
+"man": [
+"Glass! I'll make you a mirror, and we'll both look in it.",
+"I'll build you a treasure chest, darling, and hold the spare key."
+],
+"woman": [
+"Planks are dull. May I make a dresser with ten drawers?",
+"I'll blow you a wine glass so thin it sings."
+]
+},
+"building/zoo": {
+"man": [
+"Visitors pay just to look at beasts? Let me sell the tickets!",
+"A snarling beast won't scare me. I've courted worse for a necklace."
+],
+"woman": [
+"I'll tie a bow on the ugliest beast and charge double.",
+"Do your beasts snatch at sparkly things? I'm hiding my earrings."
 ]
 }
 },

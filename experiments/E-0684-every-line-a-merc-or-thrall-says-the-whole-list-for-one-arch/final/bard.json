@@ -289,7 +289,7 @@
 "Careful, I remember everything. I just improve it a bit."
 ]
 },
-"out/The leader's shout | The front one, as they march": {
+"out/The shout as they leave | Anybody of the squad": {
 "man": [
 "March, starch, arch... Oh, just walk!",
 "Follow me! I've always wanted to say that!",
@@ -3057,12 +3057,26 @@
 "man": [
 "Did you see that? I'm turning into one of my own heroes!",
 "My father said I'd never amount to much. Somebody fetch him!",
-"I'll need a grander entrance now."
+"I'll need a grander entrance now.",
+"People used to talk over me. They've stopped. Did you notice?",
+"I must change my own verse. It still says promising. Promising!",
+"Stronger, bolder, and still modest! Mostly stronger and bolder.",
+"I always give the big moments away. May I keep this one?",
+"Do heroes still feel like themselves inside? I do. It's odd.",
+"Better, and better still... I'm running out of words for better!",
+"What rhymes with formidable? I never needed to know before."
 ],
 "woman": [
 "Somebody measure me! I'm sure I've grown a foot.",
 "Mighty, flighty, nightie... no, let's stop at mighty.",
-"I used to hold the hero's cloak. Now who'll hold mine?"
+"I used to hold the hero's cloak. Now who'll hold mine?",
+"I'd written myself in as the friend. I need a bigger part!",
+"Say something grand about me! I've done it for you often enough.",
+"My knees used to knock in time. They've gone quiet!",
+"I want a title. The Something. Help me with the something!",
+"I've surprised myself, and I usually see the twist coming.",
+"There's a bard in my old town who'd be sick with envy.",
+"I'm really strong! Why does that make me want to cry?"
 ]
 },
 "week/I could, but my heart isn't in it | Morale too low to level": {
@@ -3093,12 +3107,26 @@
 "man": [
 "There's a rhythm to it! Why did nobody mention the rhythm?",
 "Now I've got the knack, and nobody's having it back!",
-"My big brother could never do that. Ha!"
+"My big brother could never do that. Ha!",
+"My hands knew the next bit before I did!",
+"I used to count under my breath. I don't need to now.",
+"Hear that? That's nobody complaining about my work!",
+"I practised in secret. I wanted it to look like a gift.",
+"Would you watch me do it? You needn't clap. You may.",
+"It used to take me ten tries and a sulk. No sulking now!",
+"There's a moment when it goes right, and it hums. Hums!"
 ],
 "woman": [
 "Ooh, that came out neat! Did I do that?",
 "Go on, find a mistake. I'll hum while you look.",
-"Nimble! That's the word for me. Nimble."
+"Nimble! That's the word for me. Nimble.",
+"Flick, trick, slick! Look at me go!",
+"I stopped talking while I did it. That was the whole trouble!",
+"Encore, I said to myself, and I did it again!",
+"I even dreamt about doing it. I was good there, too.",
+"There's a tiny flourish at the end now. That's all mine.",
+"I'd like a word with whoever laughed at my first try.",
+"Please, nobody be better at it than me until tomorrow."
 ]
 },
 "week/My training is done": {
@@ -3117,12 +3145,26 @@
 "man": [
 "I learned plenty, and I only interrupted forty times.",
 "I nodded a lot. Did it look clever?",
-"Ask me about my lessons! I've made them much more exciting."
+"Ask me about my lessons! I've made them much more exciting.",
+"My teacher scolds in a wonderful voice. I learned that, too!",
+"I asked for the exciting part. Apparently that comes later.",
+"Learn, yearn, burn... No, nothing burnt! It went quite well!",
+"Wait, I wrote it all down! Can anyone read my writing?",
+"I had it right in my head. It came out improvised.",
+"I was told to stop embellishing. Embellishing's the best part!",
+"Is it rude to improve a teacher's wording? I did it nicely."
 ],
 "woman": [
 "I've put half my lessons to a tune already.",
 "I was top of the class. There was only me.",
-"Mother paid for embroidery lessons. These are far better!"
+"Mother paid for embroidery lessons. These are far better!",
+"I wanted to be brilliant by the second day. I wasn't.",
+"So many rules! I like knowing which to break.",
+"I cried a bit on the hard day. Then I got it!",
+"I fell asleep repeating it all, like lines before a show.",
+"My teacher had wonderful stories! We hardly got to the lesson.",
+"I drew little crowns all down my notes. They're good notes, otherwise.",
+"Lessons are lovely. Somebody has to pay attention to you all day!"
 ]
 },
 "week/I taught somebody": {
@@ -3141,60 +3183,130 @@
 "man": [
 "One week's work, and I'll make it sound like a siege.",
 "Toil, soil, boil... no, that makes it sound horrid.",
-"My uncles swore I'd never do honest work. Look at me!"
+"My uncles swore I'd never do honest work. Look at me!",
+"My back's composing a lament of its own.",
+"Day one was a comedy. By day six, it was an epic.",
+"Nobody warned me that work is mostly middle!",
+"I've got a callus! A real callus! I'm showing everybody.",
+"I thought of four good lines at work, and forgot three.",
+"Was I humming all week? Nobody threw anything, so thank you.",
+"Sit me down and find me an audience. I've got work stories!"
 ],
 "woman": [
 "I kept time with my foot all week. Now it aches.",
 "Will anybody remember who did all that? I'll make sure.",
-"Done! Where's my cheering crowd?"
+"Done! Where's my cheering crowd?",
+"Work, lurk, shirk... I did not shirk! Write that down!",
+"I talked to myself all week. I was excellent company.",
+"Who knew I could get this tired without dancing?",
+"I'd like a trumpet at the end of a working day. Just one!",
+"I pretended a queen was waiting for it. I worked much faster.",
+"Will you say I was tireless? I wasn't, but will you?",
+"I put a flourish on the last bit of work. Did it show?"
 ]
 },
 "week/A week without a job": {
 "man": [
 "I've named the spider in my corner. She's a duchess.",
 "I'm all caught up on gossip, at least.",
-"Even my daydreams are getting dull."
+"Even my daydreams are getting dull.",
+"I had nothing to do, so I feuded with a pigeon. I lost.",
+"Bored, ignored, floored... Even my rhymes are sulking!",
+"I started three epics this week. They all begin with waiting.",
+"Did I miss something? Please say somebody fell out with somebody!",
+"Give me something to do before I start on my life story!",
+"A bard with nothing to report! It's indecent.",
+"I watched you all being busy. You do it beautifully."
 ],
 "woman": [
 "I've tuned everything in this fort that has a string.",
 "Go and do something daring, so I can sing about it!",
-"What did I do? I sighed, mostly. In several keys."
+"What did I do? I sighed, mostly. In several keys.",
+"Nothing happened to me all week. How do I make that rhyme?",
+"I went back over an argument from years ago. I won this time.",
+"A whole empty week, and my poem still isn't finished. Hm.",
+"I followed people about and asked what they were feeling.",
+"I learned to whistle breathing in. It sounds awful.",
+"Am I being forgotten? This is how it starts, being forgotten.",
+"I know the doors by their creaks now. That's my week."
 ]
 },
 "week/A week in bed": {
 "man": [
 "I know that ceiling by heart now.",
 "Did anyone weep for me? Even a sniffle would do.",
-"I did some lovely groaning in there. Very moving."
+"I did some lovely groaning in there. Very moving.",
+"Nobody laughs at a sickbed. I had my best material!",
+"I wrote my last words. I'm saving them, they're very good.",
+"I could hear you all laughing without me. What was it about?",
+"I asked the healer for a dramatic recovery. I got broth.",
+"Pillow, willow, billow... I had seven days of that!",
+"I was too ill to talk! Me! Were you worried?",
+"I tapped on the bedpost until somebody took my spoon away."
 ],
 "woman": [
 "Bed, head, dead... no, not dead! I'm much better!",
 "Who's been sitting in my place by the fire?",
-"I made up lives for everyone who walked past my door."
+"I made up lives for everyone who walked past my door.",
+"In that sickbed I dreamt wonderful lines. Nonsense by morning!",
+"I can do all the healers' footsteps now. Want to hear?",
+"Don't make me lie down again! I've so much to say!",
+"Healing's so slow! I'd have cut it to one line.",
+"I was frightened in there. I made jokes so nobody noticed.",
+"My voice has gone rusty. Talk to me until it warms up!",
+"Soup, sleep, soup, sleep. It's got a beat, but no story."
 ]
 },
 "week/Came home hurt": {
 "man": [
 "Ow. Where was I? Oh yes, ow.",
 "By spring, a dragon will have done this.",
-"Don't make me laugh! That's my job, anyway."
+"Don't make me laugh! That's my job, anyway.",
+"Being wounded sounds so graceful when I sing it. It isn't.",
+"I fell like a hero, I think. Did anybody see?",
+"The short version? It hurts too much for a short version!",
+"I was about to say something very clever when it happened.",
+"Don't fuss! Well, fuss a little. I'll say when.",
+"I always rhymed wounded with swooned. I nearly did swoon!",
+"I keep hearing the moment it happened. Sit with me a bit?"
 ],
 "woman": [
 "You should see the other one! I'll describe them bigger.",
 "Was I brave? I remember it as brave.",
-"I did shriek. We'll call it a war cry."
+"I did shriek. We'll call it a war cry.",
+"Sore, gore, no more! I'm leaving that line out.",
+"I've sent so many heroes home bleeding. I'd like to apologise.",
+"Is it bad? Use a gentle word, please.",
+"Coming home wounded isn't romantic at all! Who started that?",
+"I'm not crying. I'm trying out a sad face.",
+"Bandages, then a nap, then I'll act out the whole fight.",
+"Nobody write to my brother. He'd come and fetch me."
 ]
 },
 "week/Healed": {
 "man": [
 "Good as new! Now I'll have to limp from memory.",
 "All mended, and feeling splendid!",
-"I feel a very long high note coming on."
+"I feel a very long high note coming on.",
+"Quick, let me boast about the wound before it's forgotten!",
+"I've got my bow back! Look how low I can go!",
+"It's gone, and I still flinch. Give me a day or two.",
+"No more gentle voices, please. You can heckle me again!",
+"The sad part's over! I never know what to write after that.",
+"Pain, rain, again... No! Not again! It's mended!",
+"What shall I complain about now? I'd got good at it."
 ],
 "woman": [
 "I'm mended! Somebody dance with me, quickly!",
 "It's hardly even a mark. How do I boast about that?",
-"I'd forgotten how nice it is, not hurting."
+"I'd forgotten how nice it is, not hurting.",
+"I woke up humming! That's how I knew it had healed.",
+"I promised the gods a hymn if I healed. I'd better start!",
+"I can jump again! I'll do the exciting parts properly!",
+"Healed! And just when I'd perfected the brave smile.",
+"Touch wood, it's over. I'm superstitious about happy endings.",
+"Clear some floor! I've been sitting still for far too long!",
+"It's healed more neatly than any of my endings."
 ]
 },
 "week/Back from working for a client": {
@@ -3237,12 +3349,26 @@
 "man": [
 "Bread, instead, fed... see? I can't think past bread!",
 "Starving poets are only romantic in stories!",
-"Who do I flatter to get a second helping?"
+"Who do I flatter to get a second helping?",
+"My stomach's rumbling off the beat. It's very distracting.",
+"Try holding a long note on an empty belly. I nearly fainted!",
+"I had a hunger scene written. I've torn it up. Too real!",
+"Hunger's a dull villain. It never says anything clever.",
+"Somebody distract me! Talk about anything but dinner.",
+"I've sung for my supper before. I'll do it again. Where?",
+"I can't keep us all cheerful on that little bread!"
 ],
 "woman": [
 "I sang to the cooking pot. It echoed.",
 "Ladies should pick at their food, Gran said. Pick at what?",
-"I'll put the cook in a legend for one more potato!"
+"I'll put the cook in a legend for one more potato!",
+"I forget my words when I'm hungry. It scares me.",
+"I wrote roast goose in the margin and stared at it.",
+"Did everyone go short, or was it only my plate?",
+"My high notes need feeding! They've gone all thin.",
+"I was gracious about it on the first day. I'm done.",
+"I licked the spoon slowly, with feeling. It didn't help.",
+"I made one slice last three verses. Never again, please."
 ]
 },
 "week/Nothing to drink": {
@@ -3429,24 +3555,52 @@
 "man": [
 "Slow, low, oh no... that one's not cheering anybody up.",
 "I'm saving mine for a special day. Tomorrow, probably.",
-"In the song, we've still got heaps."
+"In the song, we've still got heaps.",
+"I can't make an epic out of doing without. Please buy more!",
+"Nearly out, and I'd only just found a rhyme for it!",
+"Somebody's been taking extra. I'm naming nobody. I'm just humming.",
+"This is how sieges go in stories! Let's not have a siege.",
+"Send me to market! I'll charm the price right down.",
+"Scarce! It's a beautiful word. I don't want any more of it.",
+"Should I be noble and go without? I'd like it noticed."
 ],
 "woman": [
 "Is that all there is? I thought you were joking.",
 "People start whispering when things get low. Have you noticed?",
-"Buy more, and I'll call you the Bountiful!"
+"Buy more, and I'll call you the Bountiful!",
+"Count it again! I'd like a twist where there's plenty.",
+"Less, guess, mess... Oh, do buy some before it's a mess!",
+"Do we whisper about it, or panic? I can lead either.",
+"The last of it deserves a farewell. A short farewell, then shopping!",
+"I gave some away to be charming. Was that wrong?",
+"I could play in the market square until we can afford more.",
+"In my version, a kind merchant turns up. Any minute now!"
 ]
 },
 "week/A new building": {
 "man": [
 "I tried my lowest note in there. The door hummed!",
 "I carried one plank. In the song, I carried the roof.",
-"Stand in front of it. Chin up! Oh, that's grand."
+"Stand in front of it. Chin up! Oh, that's grand.",
+"The fort's grown, so my verse about it must grow too!",
+"What'll happen in there? Somebody's first kiss, I hope.",
+"Who put in the last nail? They should've had a fanfare!",
+"It's got no stories in it yet. Let's hurry!",
+"Seen from the gate, we look like a proper legend now!",
+"I had a speech ready for the opening. I still do!",
+"Will it outlast us? I hope they'll wonder who we were."
 ],
 "woman": [
 "Hello! Hello! Oh, listen to my voice in there!",
 "Who's going to name it? I've got eleven ideas.",
-"Wall, tall, hall... it's practically finished itself!"
+"Wall, tall, hall... it's practically finished itself!",
+"It hasn't even got a ghost yet. I feel bad for it.",
+"First to dance in there! That was me, and I'll swear to it.",
+"I watched it go up, and I got sentimental about a beam.",
+"New buildings mutter at night. Did you know? I stood and heard it.",
+"I walked in slowly, as if there were trumpets. Try it!",
+"One day we'll brag that we remember the fort without it.",
+"Doesn't it make the rest of the fort seem shy?"
 ]
 },
 "week/A building got better": {
@@ -3465,12 +3619,26 @@
 "man": [
 "Go on, have a good look! I'll wait.",
 "Father always asked what I'd made of myself. Well, I made that!",
-"It's a bit crooked. In the song, it's perfect."
+"It's a bit crooked. In the song, it's perfect.",
+"It was only in my head, and now you can touch it!",
+"Nobody could give me the next line. I had to make it up!",
+"The first in the whole fort! Say first again. Slowly.",
+"I'm too excited to be modest. Give me until tomorrow.",
+"I had no pattern to follow, so I hummed and hoped.",
+"New, true, and... Ooh! Who knew? Me! I knew!",
+"They'll copy it, of course. I'll be gracious about it."
 ],
 "woman": [
 "They told me to stick to ballads. Well, look!",
 "Nobody here's ever made one before. I checked. Twice.",
-"Do I look different? I feel terribly clever."
+"Do I look different? I feel terribly clever.",
+"What do we call it? It's never needed a name before!",
+"Be honest about it. No, be kind first, then honest.",
+"My verses float away. This thing stayed! It's wonderful.",
+"I was sure it'd go wrong. I'd even written the sad version.",
+"How will people know I made it? Shall I stand beside it?",
+"Touch it! Turn it round! Then say something I can repeat!",
+"I said nobody could make that here. I do like being wrong!"
 ]
 },
 "week/We finished somebody's order": {
@@ -6065,6 +6233,1278 @@
 "My hem's gone up and down like a scale.",
 "Don't let the tailors see that seam. They come to my performances.",
 "I unpicked it for a neater line, and now there's nothing left."
+]
+},
+"leave/mod/blood-moon": {
+"man": [
+"Every ballad wants a blood moon. We've actually got one!",
+"They die harder under this moon. Longer verses, then!",
+"What do we call it? The Red Moon March? I like that!"
+],
+"woman": [
+"I'm singing to that red moon tonight. Somebody ought to.",
+"Blood moon! Nobody die, I've no sad tune ready.",
+"Old songs always blame the red moon. What did it do?"
+]
+},
+"leave/mod/bounty-on-an-enemy": {
+"man": [
+"A bounty! Who hated them that much? I need the story!",
+"I'd like that bounty read aloud, slowly, with feeling.",
+"That bounty buys new strings. Possibly a whole lute!"
+],
+"woman": [
+"Bounty, county, mounty... That's not even a word!",
+"Does the bounty come in a chest? Please say a chest.",
+"A bounty! Somewhere there's a furious person with a full purse."
+]
+},
+"leave/mod/dread-fog": {
+"man": [
+"Sing with me! This fog hates a chorus.",
+"Half my strength, fine. Leave me my voice, fog!",
+"Twice the pay for walking through dread? I'll call us fearless."
+],
+"woman": [
+"This fog swallows my high notes. How dare it!",
+"I'm scared of this fog. That's going in, too.",
+"Fog, bog, dog... Nothing grand rhymes with this misery!"
+]
+},
+"leave/mod/enemy-on-the-rise": {
+"man": [
+"More of them than ever? Finally, I needn't exaggerate!",
+"They used to be worth one verse. Now look!",
+"I can't call them a handful now. What's bigger than a swarm?"
+],
+"woman": [
+"Grown bolder, have they? Good. I was tired of timid villains.",
+"Those enemies were beaten for good, in my version. I feel so silly!",
+"Children's skipping rhymes mention them now! That's how you know it's serious."
+]
+},
+"leave/mod/faction-s-region": {
+"man": [
+"I'll put their land in the chorus. They'll love us!",
+"What do they call heroes in that land? I'd like us called it.",
+"That land must have its own jokes. I'm bringing one back!"
+],
+"woman": [
+"Somebody's granny there must know that land's old songs. I'm asking.",
+"Don't laugh at their country's songs. Not even the awful ones.",
+"Do their heroes win in the end over there, or die nobly?"
+]
+},
+"leave/mod/land-in-danger": {
+"man": [
+"That land's in danger! Long strides, everyone, heroic ones!",
+"Whoever we rescue there, I want to hear their side of it.",
+"Alarm bells must be ringing all over that land. Hurry, I hate bells!"
+],
+"woman": [
+"I won't sing a lament for that land. Faster!",
+"Are they still singing over there, with all that danger?",
+"Danger all over that land? We arrive just in time. I insist."
+]
+},
+"leave/mod/land-s-good-week": {
+"man": [
+"People that well off might finally pay for a long poem.",
+"Somebody there will want their good fortune written down. I'm available!",
+"Over there, new money wants old legends. I'll invent their grandfathers!"
+],
+"woman": [
+"Honey, money, sunny... That place writes itself this week!",
+"All that gold over there, and have they one decent singer?",
+"Tell them I sing at weddings. They can afford me now!"
+]
+},
+"leave/mod/ambush": {
+"man": [
+"We know about their ambush. In the song, I guessed it.",
+"I hate being part of somebody else's surprise. Ambushers, honestly!",
+"Walk on as if we suspect nothing. Act, everyone! Act!"
+],
+"woman": [
+"When the birds stop singing, that's the ambush. Listen for it.",
+"Hush, hush, something in the brush... Ooh, that's good!",
+"An ambush! Such a good opening, and it's theirs."
+]
+},
+"leave/mod/ethereal": {
+"man": [
+"How do I describe somebody who's half not there?",
+"Mist, fist, missed! Oh, they're a gift, these ones!",
+"I've rhymed about phantoms for years. I never meant to meet any."
+],
+"woman": [
+"Half made of mist, and I'll be called the liar!",
+"Do mist people drift, or do they stride? It matters for the mood.",
+"Your arm, inside a ghost! Somebody find me a word for that!"
+]
+},
+"leave/mod/fast": {
+"man": [
+"Two blows before I've finished a word? How dreadfully rude!",
+"Hurry, scurry, flurry! Oh, that's how they fight, isn't it?",
+"I'll have to leave out all the commas for those quick devils!"
+],
+"woman": [
+"I talk fast. Let's see if they can fight faster.",
+"You'll be quicker than them in my version. I promise.",
+"My old teacher rapped knuckles that quickly. I'm flinching already!"
+]
+},
+"leave/mod/fire-touched": {
+"man": [
+"Blaze, or inferno? I can't decide what to call their punches.",
+"I'll rhyme ember with remember. That's if we don't go up in flames!",
+"Scorch marks make you look legendary. Small scorch marks, please!"
+],
+"woman": [
+"Do they crackle when they burn you? I do hope they crackle.",
+"Fire, pyre... No! No pyre! Start again!",
+"One burn and I'll hit notes nobody's ever heard."
+]
+},
+"leave/mod/frenzied": {
+"man": [
+"What drove them mad? There's a sad song in that.",
+"I'll hum something soothing. Does that work on a frenzy?",
+"They've lost their wits to a frenzy. I'd miss mine terribly."
+],
+"woman": [
+"Don't catch their frenzy! I need you heroic, not foaming.",
+"Somebody in that frenzy used to be gentle. I keep thinking of it.",
+"They'll foam, they'll howl, they'll swing twice! I'm nervous, does it show?"
+]
+},
+"leave/mod/frost-touched": {
+"man": [
+"I've only summer songs ready, and they're full of frost!",
+"My teeth will chatter if they hit me. Castanets, I'll say!",
+"You thaw them with one look, in my telling. Look fierce!"
+],
+"woman": [
+"Frost on their knuckles! Why do horrid things sound so pretty?",
+"If my tongue freezes, you'll all have to make conversation. Poor things!",
+"I've written pages about winter, and it never punched anybody before!"
+]
+},
+"leave/mod/herculean": {
+"man": [
+"If they throw you, I'll write that you flew.",
+"Monstrously strong, and nobody's written about it? Well, somebody must!",
+"Walloped! That's the word for it. They'll hit, and you'll be walloped!"
+],
+"woman": [
+"Strong as titans! I've been saving that word for years.",
+"I've called you unstoppable. They're monstrously strong. Don't make me a liar!",
+"I've called weaklings mighty for a free dinner. These really are mighty!"
+]
+},
+"leave/mod/hex-skinned": {
+"man": [
+"Who hexed them? A scorned lover, I bet. Always is.",
+"Hexes always have a condition. A ring, a name, midnight... What's theirs?",
+"Does a dark hex itch? I'd feel sorrier for them."
+],
+"woman": [
+"That hex swallows blows. Can it swallow a high note?",
+"A dark hex on their skin! I've goose bumps! Lovely ones!",
+"There might be a prince under that hex. Hit carefully!"
+]
+},
+"leave/mod/iron-skinned": {
+"man": [
+"Bang on that iron skin in time, and I've got drums!",
+"Iron skin! The first verse is just us hitting it.",
+"Somebody soft is under that iron skin, I bet. Poor things."
+],
+"woman": [
+"Nobody can blush with iron skin. I'd miss blushing.",
+"Clang goes your best blow! Don't lose heart, give them another clang.",
+"I've called heroes iron before. I never meant their actual skin!"
+]
+},
+"leave/mod/ironclad": {
+"man": [
+"All that armour! They'll rattle like a kitchen falling downstairs.",
+"Are there knights in that armour? Say knights. I love knights.",
+"Armour! Clatter, batter, shatter! Yes, that's the chorus!"
+],
+"woman": [
+"Your blows count half on that armour. I'll count them double.",
+"Armour from head to foot! They've dressed for my ballad.",
+"Imagine an itch inside all that armour! I can't stop imagining it."
+]
+},
+"leave/mod/mirrored": {
+"man": [
+"They throw magic back! Like an echo. A horrible echo.",
+"Please, no prayers about thunderbolts today. They'd hand it straight back!",
+"Send back my prayer? I rewrote that one four times!"
+],
+"woman": [
+"Magic in, magic out! It's like quarrelling with my old landlady.",
+"Prayers that come back to you! The temple poets never mention those.",
+"Keep your spells in today! I'll say you were being merciful."
+]
+},
+"leave/mod/poisonous": {
+"man": [
+"A scratch that stings for days! I've had hecklers like that.",
+"I once praised a poisoner's cooking. In rhyme! I'm still embarrassed.",
+"Nothing good rhymes with venom. Don't get any on you."
+],
+"woman": [
+"Poisonous, every one! Are they nasty about each other, too?",
+"Enemies are quite enough. Poisonous enemies is overdoing it!",
+"Did anybody pack an antidote? Heroes never do, and look at them!"
+]
+},
+"leave/mod/radiant-skinned": {
+"man": [
+"Who gave them a holy light? I have questions!",
+"Radiant's my word for you! I'm not wasting it on them.",
+"My rhyme for halo was hello. Hello, halo! Goodbye, halo!"
+],
+"woman": [
+"They'll look like angels, and we'll look like brutes. Smile, then!",
+"I played a holy candle in a temple play. They're better lit.",
+"Anyone would look wonderful in that light. So unfair, they're horrid!"
+]
+},
+"leave/mod/regenerating": {
+"man": [
+"Their wounds knit, split, knit! Somebody spoil the rhyme!",
+"Their wounds close faster than a tavern when I start reciting.",
+"I rhymed scar with star, and those things won't even scar!"
+],
+"woman": [
+"How do I describe a wound that won't stay put?",
+"I'll count the blows you landed, not the wounds they kept!",
+"Their cuts keep closing. This song could go on for days!"
+]
+},
+"leave/mod/resistant": {
+"man": [
+"They shrug things off? They've not heard my sad one yet.",
+"I can't stand a shrug. Boo me, but don't shrug!",
+"I've had crowds shrug at me. You keep going, that's all."
+],
+"woman": [
+"Shrug, mug, smug! I dislike them already.",
+"I won over a whole room of shruggers once. It took hours!",
+"One of them will feel it and say ow. I'm determined!"
+]
+},
+"leave/mod/storm-touched": {
+"man": [
+"If a shock lifts your hair, I'm putting it in.",
+"Crackle, tingle, zap! I'm enjoying the words more than the idea.",
+"If I get a shock, I may say something unrhymed. Forgive me."
+],
+"woman": [
+"I squeal at sparks, always have. Leave that out, everyone!",
+"Lightning blows... Shocking? No, too easy. Give me a minute!",
+"Do lightning people smell of rain? I've always liked that smell."
+]
+},
+"leave/mod/strong": {
+"man": [
+"I'll flatter them, and perhaps they'll hit softer. It's worth trying!",
+"I've been thumped in the middle of a rhyme before. These hit harder.",
+"If a big punch drops you, fall beautifully."
+],
+"woman": [
+"Pow, now, ow! It's a short poem, being hit by them.",
+"I've only ever been slapped on stage. These people really hit!",
+"I bruise if you frown at me, and they hit hard!"
+]
+},
+"leave/mod/thorns": {
+"man": [
+"Thorns all over! Every love song warned me about this.",
+"Scorn, torn, thorn! Finally, a foe that rhymes!",
+"Pluck me one of their thorns! I'll use it as a pen."
+],
+"woman": [
+"All those thorns, there must be a rose somewhere. Surely!",
+"Who hurt them, that they grew thorns? I want to know.",
+"Thorns belong round a sleeping castle! Not on people!"
+]
+},
+"leave/mod/tough": {
+"man": [
+"Let's have an interval halfway. They won't go down fast.",
+"Tough, are they? I'll start quietly, then. Leave myself somewhere to go.",
+"They last and last. Pace yourselves like it's a wedding dance!"
+],
+"woman": [
+"They go down that slowly? So many last words to write!",
+"My longest ballad's shorter than felling one of those!",
+"It'll take so long, I'll get to know all their names."
+]
+},
+"leave/mod/undying": {
+"man": [
+"Killed, and then up again! Nobody respects a good exit any more.",
+"When they get up again, will they be cross? I'd be livid.",
+"Kill them once for me, and once for the people at the back!"
+],
+"woman": [
+"I hate a false ending. Kill them again, quickly!",
+"I wish my heroes got up again like that. Stay alive!",
+"Nobody sigh over the bodies yet! They come back!"
+]
+},
+"leave/mod/vampiric": {
+"man": [
+"I'll tell this one in a whisper. They drink people!",
+"They'd drink my life? I'm only up to the good part!",
+"They sip, they heal, they smile. Ugh, I've given myself the shivers."
+],
+"woman": [
+"Do they bow before they bite? The polite monsters frighten me most.",
+"If I wake up wanting to drink you, please be kind about it.",
+"Every romance makes blood drinkers handsome. I'm keeping my head!"
+]
+},
+"leave/odd/alchemy": {
+"man": [
+"Alchemists pour with such drama! I could watch that all day.",
+"If the mixture turns gold, gasp. If it turns green, also gasp.",
+"Newt's eye, bat's wing... I thought poets made those recipes up!"
+],
+"woman": [
+"No hero's ever stirred gently in a ballad. Today, somebody does!",
+"One drop too many, and there's my plot! But do be careful.",
+"Alchemists, could you bottle the smell of rain? I've tried in words."
+]
+},
+"leave/odd/animal-handling": {
+"man": [
+"A donkey once brayed through my best verse. Keep them friendly!",
+"Whoever can calm a bull could calm a tavern. Teach me!",
+"I can cluck! It isn't much, but somebody might need a cluck."
+],
+"woman": [
+"Goat, oat, stoat... Which animal is it? I'm getting ahead!",
+"Is a mule's sigh a real sigh? It sounds so heartfelt.",
+"Who'll hold the reins while I look like a queen on horseback?"
+]
+},
+"leave/odd/artistry": {
+"man": [
+"We're marching out to perform! Not to fight! To perform!",
+"Who goes on first? It matters! It matters enormously!",
+"Nobody whistle behind the curtain, it's terrible luck. I'm quite serious."
+],
+"woman": [
+"Singing, dancing, and they pay us for it! Somebody pinch me!",
+"What if they don't clap? I'd never get over it.",
+"Did we bring a spare string, a spare shoe, a spare nerve?"
+]
+},
+"leave/odd/athletics": {
+"man": [
+"Somebody climb something high! I've a grand line about heights.",
+"Push, and shout something splendid while you push!",
+"Strong legs today, everyone! Mine mostly carry me on stage."
+],
+"woman": [
+"You lift the weight, and I'll add a few stone later.",
+"If you wobble up there, wobble gracefully. I'm telling people!",
+"Would somebody leap over something today? I've waited ages for a leap."
+]
+},
+"leave/odd/cooking": {
+"man": [
+"Describe every taste to me, cooks! Salty isn't enough.",
+"Butter, splutter, mutter! Ah, cooking makes such good noises!",
+"Has the dish got a name yet? Let me name it!"
+],
+"woman": [
+"Make it a feast! I can't tell people we made porridge.",
+"Nobody fry anything without calling me! I want to hear the sizzle.",
+"Cook something I can praise honestly. I've lied about so many stews!"
+]
+},
+"leave/odd/crafting": {
+"man": [
+"Measure, cut, then stand back and admire. Don't skip the admiring!",
+"Somebody build a door worth bursting through! I'll do the bursting.",
+"A stage collapsed under my best line once. Use plenty of nails!"
+],
+"woman": [
+"Nail it up, and by tomorrow I'll have made it a palace.",
+"I'd carve a little bird into the beam. Who'd mind a bird?",
+"May I be the person who shouts timber? Please? I've practised!"
+]
+},
+"leave/odd/doctor": {
+"man": [
+"People with fevers say such poetic things. Somebody listen to them!",
+"I only know how heroes die of wounds. Show me the mending!",
+"I'll hold the lamp, and keep my poems about blood to myself."
+],
+"woman": [
+"Stitches, itches, twitches... Oh, I'll feel ill writing this!",
+"I've killed off so many heroes with a cough. Today we're curing somebody!",
+"Roll, pull, tuck! Bandaging's just a dance for two hands!"
+]
+},
+"leave/odd/intimidation": {
+"man": [
+"Which is more frightening, a whisper or a roar? I say whisper.",
+"Frighten them without a single joke? Can I manage that? Hm.",
+"Laugh low, just once, before you threaten them. Ooh, I'd run!"
+],
+"woman": [
+"Tell them what you did to the last lot. I'll embellish.",
+"I chatter when I'm nervous. Somebody nudge me during the glaring.",
+"No rhyming threats! I tried it, and they clapped."
+]
+},
+"leave/odd/leadership": {
+"man": [
+"I'd follow anybody with a good speech. Has anybody got one?",
+"Say each order twice. Once for them, once for my notes.",
+"I can pass your orders on. Louder, and with gestures!"
+],
+"woman": [
+"Don't mumble your commands! Great captains never mumble in my verses.",
+"Learn their names before you order them about! It's what people remember.",
+"Heroes get the credit when captains plan well. I'll fix that today."
+]
+},
+"leave/odd/lore": {
+"man": [
+"If some old book has a lost ballad in it, call me!",
+"Those old legends never rhyme properly. Bring me a pen!",
+"Find me the history the losers wrote! It's bound to be livelier."
+],
+"woman": [
+"I changed one legend a little. Don't look that up!",
+"If two legends disagree, take the prettier!",
+"Some poor scribe copied all that by candlelight. I'd like their name."
+]
+},
+"leave/odd/mining": {
+"man": [
+"Does rock groan before it falls? Teach me that note!",
+"All heroes go underground sooner or later. Pass me a lamp!",
+"Crack, black, back! Get back! That's my shout when the rock goes!"
+],
+"woman": [
+"I'm calling it a treasure hunt. Nobody cheers for digging.",
+"Stone's so old! It's seen the whole story and won't say.",
+"Hold the lamp under my chin! Mines are perfect for ghost faces."
+]
+},
+"leave/odd/nature": {
+"man": [
+"Root, shoot, fruit! The whole plant rhymes! Did you know?",
+"Leave me the thistle, plant people! Nobody ever courts a thistle.",
+"What does a sad plant do? Droop? I knew it, drooping!"
+],
+"woman": [
+"I wrote three verses about heather. What does heather look like?",
+"Tell me how good soil smells, plant people. In your own words!",
+"My lost heroes always eat berries. Plant people, have I poisoned them?"
+]
+},
+"leave/odd/negotiation": {
+"man": [
+"Every bargain wants a tearful bit. Who can cry?",
+"I rhymed for a baker and got yesterday's bread. Bargain for me!",
+"Watch their eyebrows when you say a number! Eyebrows can't act."
+],
+"woman": [
+"Don't shake hands on it too soon! I like some suspense.",
+"Did they win, or did we? I'll write the bargain both ways!",
+"If they say they're robbing themselves, clap. It's a wonderful performance!"
+]
+},
+"leave/odd/roguery": {
+"man": [
+"We sneak in, we sneak out, and I can't tell anyone? Torture!",
+"Give me a false name, somebody! Something with a ring to it!",
+"I'll do the owl call if someone's coming. It's nearly an owl!"
+],
+"woman": [
+"Click, quick, slick! That's a lock opening. Listen for it!",
+"Which of us looks most innocent? Let them do the lying!",
+"I whisper so the back row hears. Is that bad for sneaking?"
+]
+},
+"leave/odd/smithing": {
+"man": [
+"Which anvil has the best ring to it? Let me choose!",
+"Hiss, clang, tap! Smiths, you've been making music all along!",
+"Smiths, bend me a triangle sometime! Three sides, and it goes ting!"
+],
+"woman": [
+"Smiths, could you draw a wire thin enough for my lute?",
+"Metal lasts, and my verses don't. Smiths, I do envy you.",
+"Everyone praises the hero's sword. Who made it? I'm asking, smiths!"
+]
+},
+"leave/odd/survival": {
+"man": [
+"The wild's so quiet at night. I don't like quiet.",
+"I'm told you can eat bark. I'd want it well introduced.",
+"How do you light a fire with wet wood? Without cursing, I mean."
+],
+"woman": [
+"Teach me one real knot. I've only tied them in verses.",
+"I'll swap you a warm story for a dry blanket out there!",
+"Let me complain prettily when I've slept on a tree root!"
+]
+},
+"leave/odd/tailoring": {
+"man": [
+"Sew me a stage curtain sometime, tailors! I'd love to step through one.",
+"Velvet! Even saying it feels expensive. Please let there be velvet.",
+"Snip, rip, slip... Rip's a bad word here, isn't it, tailors?"
+],
+"woman": [
+"I'd love a tapestry of us! Can anybody sew a battle?",
+"One loose thread, a lost cloak, a princess... Sorry! Sew, sew!",
+"Do you hum while you sew, tailors? What do you hum?"
+]
+},
+"leave/odd/catfolk": {
+"man": [
+"Catfolk, tell me some market gossip! The scandalous kind!",
+"They pay storytellers in the desert, don't they, catfolk? Say they do!",
+"Catfolk can slip out of a room unseen. I've only practised entrances."
+],
+"woman": [
+"If a catfolk ear flicks, have I hit a wrong note?",
+"Show me your quickest trick, catfolk. Then slower, so I can describe it!",
+"Catfolk, and a client who trusts them? Oh, what a beginning!"
+]
+},
+"leave/odd/dragonkin": {
+"man": [
+"Dragonkin, how do you like your praise? Long? I do long.",
+"Would the dragonkin let me play in their vaults? Just once?",
+"Horns, scales, mountains! Dragonkin need no exaggerating from me."
+],
+"woman": [
+"Walk in front, dragonkin! You make such a good first line.",
+"Dragonkin, when you're moved, do you weep or rumble?",
+"Does a dragonkin's treasure include poems? It should! I write lots!"
+]
+},
+"leave/odd/easterner": {
+"man": [
+"Easterners count every syllable, I've heard. Count mine! Be gentle.",
+"The old Empire kept poets at court! Easterners, were they well paid?",
+"Easterners, did your Empire ever exile a poet? What had they said?"
+],
+"woman": [
+"Nobody tell the Easterners how seldom I practise.",
+"Wise, rise, revise! I do revise, Easterners! Sometimes!",
+"I poured tea wrongly for an Easterner once. That silence! I still shiver."
+]
+},
+"leave/odd/elf": {
+"man": [
+"Elves, did you ever meet somebody from a legend? Were they nice?",
+"Leaf, brief, grief... Oh, elves, I've made myself sad.",
+"Elves, am I talking too quickly for you? I can dawdle."
+],
+"woman": [
+"An elf frowned at my lute once. I've practised ever since.",
+"Elves like silence, and I keep filling it. Forgive me!",
+"When an elf nearly smiles, does that count as applause?"
+]
+},
+"leave/odd/northerner": {
+"man": [
+"Northerners listen to sagas all winter. All winter! What an audience!",
+"Who dies in your sagas, Northerners? Everybody? Truly everybody?",
+"Northerners, do you really burn a hero's ship? I'm crying already."
+],
+"woman": [
+"Does a lute stay in tune up in the snow, Northerners?",
+"Northerners, give me your gloomiest word for snow!",
+"They've asked for Northerners! I'm starting with the longship."
+]
+},
+"leave/odd/orc": {
+"man": [
+"Who plays the drums in the Horde? I need to meet them!",
+"Orcs, I want you all on the chorus. Hold nothing back!",
+"An orc can drown out my whole lute. I'm a little jealous."
+],
+"woman": [
+"Do orcs have love poems? They must. Somebody recite one!",
+"Horde, roared, adored! Orcs, you'll like this verse!",
+"If an orc boos me, I'll feel it in my ribs."
+]
+},
+"leave/odd/southerner": {
+"man": [
+"You haul ropes to a tune, Southerners! Teach me the rude version!",
+"Every Isles story has a storm in it. Southerners, tell me yours!",
+"I've drowned so many sailors in my ballads. Southerners, I'm sorry!"
+],
+"woman": [
+"Southerners clap along without being asked! I could cry.",
+"I'd swap every castle in my verses for one Southern harbour.",
+"Southerners wave with their whole arms! I thought only I did."
+]
+},
+"leave/odd/westerner": {
+"man": [
+"I'll need everyone's full title, Westerners. In the right order!",
+"What's your family motto, Westerners? I bet I can improve it.",
+"Westerners get trumpets for walking into a room! Imagine that!"
+],
+"woman": [
+"Westerners, who polishes the hero while the hero looks noble?",
+"Westerners, when a knight says my lady, do they mean it?",
+"Westerners, may I be let down from a tower in a basket?"
+]
+},
+"leave/odd/wolfkin": {
+"man": [
+"Do wolfkin wag at a good ending? Please wag.",
+"Who gets the warmest spot in a wolfkin pack? The funniest?",
+"Nothing rhymes with wolfkin! Wolfkin, what do your own poets do?"
+],
+"woman": [
+"Every tale makes the wolf wicked. Wolfkin, I'm rewriting them all!",
+"Who tells the stories in a wolfkin pack? Is there room?",
+"Wolfkin, when you're lonely, who hears it first?"
+]
+},
+"leave/land/desert": {
+"man": [
+"Sand, grand, and... There's my opening, and we've barely left!",
+"My throat will be sandpaper by noon. Goodbye, high notes!",
+"I'll say we crossed the desert without water. Drink up anyway!",
+"Do dunes really hum? Somebody swore to me they do.",
+"If I see a palace out on the sand, don't spoil it."
+],
+"woman": [
+"All those dunes, and I've only three words for sand. Help!",
+"Cold desert nights, big stars... I'm going to get sentimental.",
+"Sand in my strings! I can hear the crunch already.",
+"If the desert sun gets you, swoon sideways. It looks better.",
+"I want a mirage! A small pretty one, with a fountain."
+]
+},
+"leave/land/forest": {
+"man": [
+"Which forest bird has the best voice? I'm feeling competitive.",
+"A woodpecker keeps better time than I do. It's humiliating.",
+"Lost in the woods for years! Well, that's how I'll put it.",
+"Carve nothing on those trees until I've checked the spelling.",
+"I always put a witch in the woods. Sorry, forest."
+],
+"woman": [
+"Walk through that forest as if you're in a legend. Chins up!",
+"What do leaves do? Rustle, whisper... I need a third word!",
+"Oak, croak, cloak! There's a whole mystery in those trees!",
+"Two sweethearts always meet in a wood. Anybody? No?",
+"Crooked trees make the best villains. I'm watching that forest closely."
+]
+},
+"leave/land/hills": {
+"man": [
+"Up, down, up, down... The hills have written the tune already!",
+"Did any hero get sore calves? Mine will, after those hills.",
+"On top of a hill, I always want to make a speech.",
+"Sheep all start at once, and nobody keeps time. The hills are chaos!",
+"What's over the next hill? Don't say another hill. Lie to me!"
+],
+"woman": [
+"Sheep are a dreadful audience. They chew all through the sad part.",
+"Call them mountains when we're back! Who'll know they were hills?",
+"I can't rhyme and climb. Oh! Yes, I can!",
+"Stop at the top, everyone! I want that view for my ending.",
+"Green hills make me homesick, and I don't know for where."
+]
+},
+"leave/land/jungle": {
+"man": [
+"Something in the jungle screams all night. I want that note.",
+"Creeper, deeper, sleeper! Ooh, the jungle's giving me chills!",
+"My strings go flat in wet heat. So do I.",
+"There's always a lost temple in a jungle. I insist on it.",
+"Vines! Somebody swing on one! I'd do it if I were braver."
+],
+"woman": [
+"How many greens are there? I'll run out of words in that jungle!",
+"Nobody swat the jungle crickets! They're keeping the rhythm.",
+"Wet paper, running ink... The jungle eats poets, I swear.",
+"I want a snake on a creeper. In the story, not near me!",
+"Find a jungle flower with no name. I've got plenty!"
+]
+},
+"leave/land/marsh": {
+"man": [
+"Frogs! Finally, somebody to sing bass for me!",
+"Who writes odes to marshes? Nobody! That place is mine!",
+"I'll say the marsh came up to our necks. Ankles won't impress.",
+"Cut me a good marsh reed! I'll make a whistle of it.",
+"Squelch is the only honest word for it. Squelch, squelch, squelch!"
+],
+"woman": [
+"My voice goes croaky in the damp. The frogs will answer me!",
+"There's a drowned bride in that marsh. There has to be!",
+"Nobody looks heroic in mud. I'll be working hard tonight.",
+"Midges always fly in on my high notes. Swat them!",
+"Reeds, weeds, misdeeds! A murder in the marsh! Yes!"
+]
+},
+"leave/land/mountains": {
+"man": [
+"Peak, bleak, shriek... No, nobody's falling! Take out the shriek!",
+"Thin air! How will I hold a long note up there?",
+"If you dangle off a ledge, dangle until I've seen it.",
+"Who climbed that mountain first? Somebody must've boasted about it.",
+"Mountains make me feel unimportant. I'm not used to it."
+],
+"woman": [
+"Steep drops make my voice wobble. I'll pretend it's a trill.",
+"Mountains need slow, deep tunes. Mine are all quick!",
+"Plant a flag up on the peak! It's a perfect last page.",
+"Don't look down from the path! Look noble!",
+"I've rhymed about eagles for years. Let me meet one, mountains!"
+]
+},
+"leave/land/plains": {
+"man": [
+"Flat grass, then flat grass. I'll have to invent a dragon.",
+"Somebody quarrel with somebody! It's a long flat walk.",
+"You can't make a surprise entrance on a plain. I'm heartbroken.",
+"Wind over all that grass! Carry my voice, don't steal it!",
+"Left, right, left, right... A straight road makes a good drum."
+],
+"woman": [
+"All that sky over the grass! I feel very small and quotable.",
+"The plains have the best sunsets. I want us walking into one.",
+"Wide, stride, ride! Oh, the plains want a galloping tune!",
+"Long grass whispers in the wind. What's it saying about us?",
+"We'll look so tiny on all that grass. Wave your arms about!"
+]
+},
+"leave/land/riverlands": {
+"man": [
+"Slow river, slow tune. I'll play you down to the ford.",
+"Bridges need trolls. I'm putting one under the first we cross.",
+"Stamp in step on the bridge! I want it to boom.",
+"Babbling brooks! They never stop talking. I feel understood.",
+"Drop a coin in at the ford, and wish for something that rhymes!"
+],
+"woman": [
+"If I slip at the ford, I dived. Agreed?",
+"River boatmen know all the gossip. Let me ask them!",
+"Has that little stream got a name? We could give it ours!",
+"Rivers always end at the sea. I wish my endings were easy.",
+"Willows, lanterns, a little boat... The riverlands will have me swooning!"
+]
+},
+"leave/land/savanna": {
+"man": [
+"Roar, more, encore! Lions, I'm ready for you!",
+"A herd on the run sounds like applause, I've heard.",
+"Keep quiet near lions? I can manage about a minute.",
+"Vultures circling is far too obvious. I'd have cut the vultures.",
+"Grass up to our chins! I'll only be a voice out there."
+],
+"woman": [
+"I've always made lions kindly in my stories. Nobody test that!",
+"Tall dry grass, something moving... Oh, I've frightened myself!",
+"Golden grass, golden lions... I need another word for golden!",
+"Wrestle a lion, somebody! A little one. I'll add the mane.",
+"Gazelles leap just like the good part of a tune. I can't wait!"
+]
+},
+"leave/land/taiga": {
+"man": [
+"Miles of silent pines, waiting for a voice! I volunteer.",
+"Pine, pine, pine, pine. Those trees aren't helping my rhymes!",
+"Good fiddles come from cold forests. Be polite to those pines!",
+"I'd like wolves in the distance. The far distance.",
+"Fir, spruce, larch... The taiga only wants short, serious words."
+],
+"woman": [
+"Snow on dark pines... Hush, I think I've got a lullaby.",
+"My best whisper's wasted in town. Those snowy pines deserve it.",
+"Snow falls off a pine branch, and I scream. You've been warned.",
+"Pine resin's good for a fiddle bow! Scrape me some up there!",
+"Snow, pines, snow, pines. Somebody wear a red hat, for the picture!"
+]
+},
+"leave/land/tundra": {
+"man": [
+"Freeze, sneeze, knees! The tundra's funnier than I expected!",
+"My ink's going to freeze out there. Somebody keep the bottle warm!",
+"Do words freeze in that cold? I've got so many!",
+"Hardly a bush! Where do the villains hide in this story?",
+"I had a joke about the tundra. It needs a warmer crowd."
+],
+"woman": [
+"That frozen wind only knows one note. I'll teach it another.",
+"Out in that snow, my lips won't whistle. What'll I do?",
+"Clap for me out on the ice! It'll warm your hands.",
+"Nobody to hear us but the snow! I'll play anyway.",
+"One fox on all that ice would do me. A brave little fox!"
+]
+},
+"leave/land/volcanic": {
+"man": [
+"There's a giant asleep under that lava. Don't correct me!",
+"Glowing rock, black smoke... If only I could paint!",
+"I rhymed lava with palaver. I regret nothing.",
+"That ground's too hot to stand and recite. I'll hop.",
+"Molten! Oh, that's a good mouthful. Molten, molten, molten."
+],
+"woman": [
+"Ash, flash, crash! That mountain plays its own drums!",
+"I want to see lava glow at night. I'd be speechless. Imagine!",
+"Nobody drop my pages in the lava! That's three years' work!",
+"Hot ground, quick feet! It'll make dancers of us.",
+"I'll stamp on that hot ground and pretend I made it rumble."
+]
+},
+"leave/land/wasteland": {
+"man": [
+"Who fought on that field? Did somebody write down the names?",
+"I can't be clever about that dead place. I did try.",
+"Show me one broken wall, and I'll give you the whole castle.",
+"I only play slow tunes for old battlefields. Bear with me.",
+"Nothing grows out there? I'll put a poppy in. Just one."
+],
+"woman": [
+"Forgotten in all that grey dust! Promise you'll remember me.",
+"That dead land had a name. Doesn't anyone know it?",
+"I made that old battle sound like fun. Oh dear.",
+"I'd like to leave something pretty on that grey ground. A ribbon?",
+"Crows, dust, a gate with no wall... I'll keep my voice down."
+]
+},
+"leave/land/waterside": {
+"man": [
+"Breathe with the waves, then sing. That's how I was taught!",
+"Gulls are terrible hecklers. I've played harbours before.",
+"I'm going to stand on a rock and address the sea!",
+"Salt, tar, wet rope! Even the smells have a story by the sea.",
+"Find me the biggest liar in the harbour! We'll get along."
+],
+"woman": [
+"A big shell plays like a horn! Bring me the biggest!",
+"Somebody's always waiting on the shore in my stories. Poor thing!",
+"What rhymes with sea? Me! Oh, that's perfect!",
+"Salt air makes my voice lovely and rough. Like a pirate's!",
+"I want to find a shipwreck. An old one, nobody hurt."
+]
+},
+"building/alchemy-lab": {
+"man": [
+"Elixir! What a word! I'd take the job just to say it.",
+"If a bomb goes off early, make my end sound deliberate."
+],
+"woman": [
+"Potion, lotion, commotion! Oh, I'll be happy among the bubbles!",
+"Can I name the dyes? Nobody should have to wear plain blue."
+]
+},
+"building/apothecary": {
+"man": [
+"I'll put the doses in rhyme. Nobody forgets a medicine that rhymes.",
+"I'll tie the bandages in bows. The wounded like a flourish."
+],
+"woman": [
+"Honey tea, for throats! I'll look after the singers first.",
+"A spoonful of something foul needs a good introduction. That's me!"
+]
+},
+"building/armory": {
+"man": [
+"I've compared so many eyes to polished steel. Now I'll polish steel!",
+"I'll tap the shields as I clean them. Just to hear!"
+],
+"woman": [
+"Heroes get the glory, and I get the polish. I'll mention that.",
+"I'll present each blade to your guests. By its full title!"
+]
+},
+"building/atelier": {
+"man": [
+"I'll paint you on a horse. You don't mind a horse?",
+"Clay, paint, beads! Something I make will finally stay put!"
+],
+"woman": [
+"I'll weave our whole story into a rug. Who's the villain?",
+"May I paint what it felt like, instead of what happened?"
+]
+},
+"building/bathhouse": {
+"man": [
+"Voices sound glorious in a bathhouse! Did you know that? You knew!",
+"No peeking, no splashing, no flat notes! Those are my bathhouse rules!"
+],
+"woman": [
+"Nobody keeps a secret in hot water. I'll hear everything!",
+"Do I knock before I bring the towels, or do I cough musically?"
+]
+},
+"building/brewery": {
+"man": [
+"I've sung for my beer for years. Now I'm making it!",
+"I'm naming a beer after you. Dark or golden?"
+],
+"woman": [
+"What if my wine turns out sour? They'll sing about me!",
+"I'll leave the wine to sulk in the dark. It comes out deeper."
+]
+},
+"building/broker-s-hall": {
+"man": [
+"My cruel voice is only acting. What if the captives notice?",
+"I can make a crowd cheer. Making captives flinch feels like cheating."
+],
+"woman": [
+"They're to learn to fear my voice? I'd hoped for better.",
+"Obey, obey, obey... It's an ugly refrain. I'll teach it, then."
+]
+},
+"building/captive-market": {
+"man": [
+"What do I say to a captive who asks me for a story?",
+"I've played in markets all my life. Never near the captives."
+],
+"woman": [
+"A market for people. I can't find a kind word for it.",
+"Captives get sold, and I never learn how it ends for them."
+]
+},
+"building/colosseum": {
+"man": [
+"Who writes the crowd's chants? I'll fight, and I'll fix those!",
+"Me, a gladiator? I usually stand beside the hero!"
+],
+"woman": [
+"I'll fall beautifully in that arena. And get up even better!",
+"Clash, slash, crash! The crowd can shout it while I fight!"
+]
+},
+"building/common-room": {
+"man": [
+"A warm room and an audience? I could kiss you!",
+"Pipes, slippers, and a bad joke from me. That's an evening!"
+],
+"woman": [
+"What if they talk while I play? I'd never show it. Much.",
+"Let them smoke and grumble. I'll play quietly underneath it all."
+]
+},
+"building/dormitory": {
+"man": [
+"I'll wake them with a tune, then make the beds. Fair?",
+"I'll keep the floor clear. Heroes shouldn't die tripping over boots."
+],
+"woman": [
+"I'll smooth the sheets like a fresh page. They'll crumple them. Fine.",
+"I'll flap the sheets like a ghost first. Then I'll make beds!"
+]
+},
+"building/embassy": {
+"man": [
+"Must an envoy stick to the facts? All of them?",
+"If a duke insults you, may I answer in rhyme?"
+],
+"woman": [
+"Letters sealed with wax! Do I carry those? May I gallop?",
+"Do I get to say, I come in peace? I've practised it!"
+]
+},
+"building/farm": {
+"man": [
+"I know dozens of harvest songs. The barley's in for a treat!",
+"Ripe grain sounds like the sea. I'll stand there and be useless!"
+],
+"woman": [
+"Will the crops mind if I talk all day? Flax seems patient.",
+"There's no manure in any of my poems. That's about to change!"
+]
+},
+"building/garden": {
+"man": [
+"Snails! Slow, solemn, terribly well dressed. I can't throw them out!",
+"Visitors need something to sigh at. I'll plant a weeping willow."
+],
+"woman": [
+"Bees hum all day, and nobody hushes them! I'll be happy gardening.",
+"If visitors fall in love by your flowerbeds, I want some credit!"
+]
+},
+"building/guild-hall": {
+"man": [
+"High roof, long tables... Sagas belong in a hall like that!",
+"Steward! So I decide who has to speak after me. Poor them."
+],
+"woman": [
+"Who isn't speaking to whom? A steward needs to know, surely!",
+"Before the company meets in the hall, let me polish your speech."
+]
+},
+"building/hunter-s-lodge": {
+"man": [
+"Hunters tell the tallest tales of all. I'll fit right in!",
+"Mushrooms come up overnight, like my best ideas. I'll pick carefully."
+],
+"woman": [
+"I always side with the hare. Can I bring in mushrooms?",
+"Do hunters get a horn? Please say there's a horn."
+]
+},
+"building/infirmary": {
+"man": [
+"I'll ask how they got the wound. That part cheers them up.",
+"I'll be funny until the needle's out. Then quick, then funny again."
+],
+"woman": [
+"Groan, bone, moan... Sorry! I'll be gentle with the wounded.",
+"I'll stop the story halfway, so the wounded have to get better."
+]
+},
+"building/inn": {
+"man": [
+"I'll ask them what they ran away from. Then I'll sign them!",
+"Heroes never admit they're looking for work. I'll spot the sighing!"
+],
+"woman": [
+"Do I mention the snoring before they sign, or after?",
+"I'll find you somebody who sings bass. And fights, of course!"
+]
+},
+"building/kitchen": {
+"man": [
+"Salt, pepper, pause... Good soup needs a pause. Trust me.",
+"I'll bring in the roast with a fanfare! After I've cooked it."
+],
+"woman": [
+"One slow tune per loaf. That's how I'll time the baking.",
+"They'll praise the dinner. Will they praise the cook? Make them!"
+]
+},
+"building/laundry": {
+"man": [
+"If I find silk drawers in the wash, I'll never say whose.",
+"Everyone's clothes, all in one place? I could play everybody!"
+],
+"woman": [
+"I'll mend any hole, if they say how it got there.",
+"Soapsuds up to the shoulders, like a heroine in the first act!"
+]
+},
+"building/library": {
+"man": [
+"I'll guard the last pages. No peeking at endings in my library!",
+"I'll put the love poems next to the war histories. They'll talk!"
+],
+"woman": [
+"I'll shelve the sad endings up high. For people's own good.",
+"I've been hushed in libraries all my life. Now I do the hushing!"
+]
+},
+"building/mage-tower": {
+"man": [
+"What does a wand do if I wave it to music?",
+"Will the essences glow in their bottles? I'd work for the glow."
+],
+"woman": [
+"Runes, tunes, ruin! No, not ruin! Scratch that off the stone!",
+"One wrong word in a scroll, and boom? Oh, the pressure!"
+]
+},
+"building/mess-hall": {
+"man": [
+"I'll remember who likes the crust. Small parts matter, you know.",
+"Dumplings deserve a drum roll. May I bang the tray?"
+],
+"woman": [
+"I'll hand over the last slice of pie like a crown!",
+"Beans again? I'll say beans, at last! It's all in the voice."
+]
+},
+"building/mine": {
+"man": [
+"I'll sing loudly down the mine, so you'll know I'm alive.",
+"Salt I dug myself, on my own dinner! What a twist!"
+],
+"woman": [
+"If I strike a gem, I'm fainting first and shouting after.",
+"Do miners whistle? Somebody said it's unlucky. I whistle constantly!"
+]
+},
+"building/museum": {
+"man": [
+"Somebody drank from those old cups and sang. What did they sing?",
+"Old crowns look lonely in a case. I'll say who wore them."
+],
+"woman": [
+"I'll clean the old finds slowly. I like guessing who lost them.",
+"May I whisper to the visitors? Old treasures sound older that way."
+]
+},
+"building/pasture": {
+"man": [
+"All my life I've been scolded for wool gathering. Now it's work!",
+"A crook! I've put one in countless poems. Now I get mine!"
+],
+"woman": [
+"Poets make a herder's life all sighing. Who shovels? Me, now!",
+"I'll milk and recite. If it curdles, we'll know about the poem."
+]
+},
+"building/pillory-hall": {
+"man": [
+"I wanted an audience. Not that kind, with a pillory in it.",
+"The pillory isn't a show. I'll keep the crowd moving."
+],
+"woman": [
+"I've been pelted on a stage. The pillory must be far worse.",
+"If I have to read out a thrall's crime, I'll read it quietly."
+]
+},
+"building/port": {
+"man": [
+"A ship in a cave! I'll build it, and we'll pretend we're smugglers!",
+"Can I carve a figurehead that looks as if she's singing?"
+],
+"woman": [
+"Somebody will wave goodbye to the ships I build. I'm tearful already.",
+"Sails are just big curtains, aren't they? Let me build you a ship!"
+]
+},
+"building/salon": {
+"man": [
+"Dukes pretend to know poetry. I'll be very kind about it.",
+"If a lord drops a scented letter, I saw nothing. Nothing!"
+],
+"woman": [
+"Perfume first, flattery second, and wine the whole way through!",
+"May I let a noble think they wrote my best line?"
+]
+},
+"building/scriptorium": {
+"man": [
+"Ink! Parchment! And I'm allowed to use it? All of it?",
+"I'll bind a book so handsome that nobody dares be bored."
+],
+"woman": [
+"I'll be making empty books. Somebody will fill them! Maybe me!",
+"Ink, think, blink, and there's a blot! Sorry, parchment!"
+]
+},
+"building/shrine": {
+"man": [
+"Honey from the shrine, for my throat! Heaven looks after poets!",
+"Who rings the shrine bell? May it be me? I'd ring it so sadly!"
+],
+"woman": [
+"Candles, incense, hush... I'll speak softly, and I'll mean it.",
+"Charms need the right words tucked inside. Let me choose them!"
+]
+},
+"building/smithy": {
+"man": [
+"I'll scratch a short poem inside each helmet. Somewhere private.",
+"Give me soot on my nose, and I'll play the blacksmith beautifully!"
+],
+"woman": [
+"Steel goes from sulky to glowing so quickly! I know the feeling.",
+"A dagger should go shing when you draw it. I'll make sure!"
+]
+},
+"building/tailor": {
+"man": [
+"I'll make sleeves you can gesture in! Nobody thinks of gestures!",
+"Stand still, arms out, and let me flatter you with a tape."
+],
+"woman": [
+"Could I make boots that tap nicely? I'd dance you a sample.",
+"I talk with my hands. Stand well back from the needle!"
+]
+},
+"building/tavern": {
+"man": [
+"I've begged so many barkeeps for a stage. Now I'm the barkeep!",
+"First drink's for whoever has the best lie. House rule!"
+],
+"woman": [
+"Somebody will propose in your tavern. I'm keeping a good bottle back.",
+"If somebody climbs on a table to make a speech, I'll allow it!"
+]
+},
+"building/torture-chamber": {
+"man": [
+"A drip, a creak, a silence. That's all the dark room needs.",
+"I'll give the thralls a ghost story. Nobody touches anybody."
+],
+"woman": [
+"Thralls will hush when I walk by. I never wanted that hush.",
+"Don't let the thralls hear me humming. A torturer shouldn't hum."
+]
+},
+"building/tournament-grounds": {
+"man": [
+"Let the crowd hold its breath. Then I'll shoot. Not before!",
+"If I miss the target, somebody play something loud!"
+],
+"woman": [
+"I hope somebody gasps. I shoot better for a gasp.",
+"Should I miss once, early? Crowds adore a comeback!"
+]
+},
+"building/watchtower": {
+"man": [
+"Watch the thralls all day and say nothing? That's not my nature.",
+"I'll see which thralls are friends, from up there. I won't tell."
+],
+"woman": [
+"The thralls will look up and see a villain. Won't they?",
+"Do overseers talk to thralls? I'd ask what they hum down there."
+]
+},
+"building/work-yard": {
+"man": [
+"Who carried the bricks for the castle? Stories never say. I will!",
+"I'll be the first labourer to faint artistically on a woodpile."
+],
+"woman": [
+"By evening I'll say I moved a mountain. It'll be sand.",
+"Clay up to my elbows! Poets never mention the elbows."
+]
+},
+"building/workshop": {
+"man": [
+"Can I build a stool that doesn't creak in the quiet bits?",
+"Glass rings if you flick it! I'll make you a whole scale."
+],
+"woman": [
+"Planks, rope, glue... I could make you a fiddle out of that!",
+"I'll put a secret drawer in each desk. Desks ought to have secrets."
+]
+},
+"building/zoo": {
+"man": [
+"Visitors pay to be scared. I'll tell them who the beast ate.",
+"Is there a beast nobody's put in a story yet? Introduce me!"
+],
+"woman": [
+"Poor monsters, stared at all day. At least I chose the stage.",
+"Do the beasts like being called fearsome? I'd ask, through the bars."
 ]
 }
 },

@@ -169,7 +169,7 @@
 "Careful. I might agree with you."
 ]
 },
-"out/The leader's shout | The front one, as they march": {
+"out/The shout as they leave | Anybody of the squad": {
 "man": [
 "Move it, you lovely criminals!",
 "Come on, trouble! March!",
@@ -1718,7 +1718,14 @@
 "man": [
 "Careful. I'm better at everything now.",
 "They should've stopped me while they could.",
-"Go on, warn them again. Louder this time."
+"Go on, warn them again. Louder this time.",
+"I was always trouble. Now I'm good at it.",
+"Who wants to test me? Be gentle.",
+"You're staring. So you've noticed it too?",
+"The guards I used to run from? Let them try now.",
+"Somebody tell my old street. They bet against me.",
+"Don't you dare say you're proud of me.",
+"Now everyone's going to expect things. Ugh."
 ]
 },
 "week/I could, but my heart isn't in it | Morale too low to level": {
@@ -1739,7 +1746,14 @@
 "man": [
 "See that? My way works.",
 "Who said I could be this good?",
-"I practised at night. Tell anyone and you're dead."
+"I practised at night. Tell anyone and you're dead.",
+"I didn't even cheat this time. Feels odd.",
+"Wait... was that really me?",
+"Stop looking so surprised. I can learn.",
+"Tomorrow I'm trying it with my eyes shut.",
+"Somebody called me useless at this once.",
+"One compliment. I'm waiting.",
+"It used to beat me. Not any more, sweetheart."
 ]
 },
 "week/My training is done": {
@@ -1753,7 +1767,14 @@
 "man": [
 "Lessons all week, and I turned up. On time.",
 "My teacher's got nerve. I like that.",
-"I argued all week. I learned it anyway."
+"I argued all week. I learned it anyway.",
+"Ask me what I learnt. I was actually listening.",
+"How do you thank a teacher? I've never done it.",
+"I got told off twice. I missed that.",
+"More lessons and I'll turn respectable. Help.",
+"I winked at my teacher. I got extra work.",
+"I asked why all week. Nobody threw me out.",
+"My teacher caught me trying hard. Humiliating."
 ]
 },
 "week/I taught somebody": {
@@ -1767,35 +1788,70 @@
 "man": [
 "I skipped the rules, not the work.",
 "Honest work, all week. What've you done to me?",
-"I've earned a late night. Don't wait up."
+"I've earned a late night. Don't wait up.",
+"Seven mornings, and I got up for every one.",
+"Search my pockets. I only took what I earned.",
+"Pay me or thank me. Actually, do both.",
+"My old gang would weep if they saw me working.",
+"Is this how good lads feel? This tired?",
+"Work's done. Now lead me astray, somebody.",
+"I behaved all week. It's starting to itch."
 ]
 },
 "week/A week without a job": {
 "man": [
 "Leave me idle and I'll find trouble.",
 "I got so bored I read the rules.",
-"Me, nothing to do all week? Weren't you worried?"
+"Me, nothing to do all week? Weren't you worried?",
+"I've carved my name somewhere. You'll never find it.",
+"Give me something to do. I'm nearly begging.",
+"I know which stairs creak now. All of them.",
+"A whole week of flirting, and no pay for it.",
+"Even my bad ideas ran out.",
+"I was so bored I apologised to someone.",
+"Nothing to do, so I was nearly good. Horrible."
 ]
 },
 "week/A week in bed": {
 "man": [
 "I nearly went out the sickroom window.",
 "Stay in bed, they said. I actually did.",
-"Next time I'm laid up, smuggle me something in."
+"Next time I'm laid up, smuggle me something in.",
+"Whoever tucked me in, I was awake.",
+"I said please for a cup of water. Tell no one.",
+"I hated needing help. Thanks, though.",
+"Did anyone miss me? Lie if you have to.",
+"Whatever I said in my sleep, forget it.",
+"Broth and scolding all week. I liked the scolding.",
+"Lying still, I remember too much. Let me up."
 ]
 },
 "week/Came home hurt": {
 "man": [
 "Patch me up. I'm going out tonight.",
 "I got cocky out there. Don't make that face.",
-"Wound or not, I'd do it my way again."
+"Wound or not, I'd do it my way again.",
+"Scold me later. I'm sore now.",
+"Hold my hand while they clean it. Look away.",
+"I swore at whoever did this. Beautifully.",
+"Don't send for anyone. There's no one to send for.",
+"Somebody swear at me. You're all being too gentle.",
+"I can still wink. See? Nothing serious.",
+"Ow. Ow. Tell me I was magnificent."
 ]
 },
 "week/Healed": {
 "man": [
 "All healed. Where's the trouble?",
 "Shame. I was enjoying the sympathy.",
-"I'm mended. Let me out of the gate."
+"I'm mended. Let me out of the gate.",
+"No more wincing for attention. Pity.",
+"I owe the healer some flowers. I'll even pay for them.",
+"That one frightened me. I can say it now.",
+"Burn the bandages. I'm going dancing!",
+"You can stop being nice to me now.",
+"See? I'm very hard to get rid of.",
+"Good as new. Well, as good as I ever was."
 ]
 },
 "week/Back from working for a client": {
@@ -1823,7 +1879,14 @@
 "man": [
 "Feed me, or I'm robbing the larder.",
 "Feed the others first. And keep quiet about it.",
-"I make bad decisions when I'm this hungry."
+"I make bad decisions when I'm this hungry.",
+"Who's got bread? I'll owe you a favour.",
+"I've been hungry before. I swore never again.",
+"Don't flirt with me. I'm too hungry to answer.",
+"Guard your supper tonight. That's a fair warning.",
+"Starve me and the charm goes. All of it.",
+"Who do I have to kiss for a hot meal?",
+"Find us some food. I'm asking you properly."
 ]
 },
 "week/Nothing to drink": {
@@ -1935,14 +1998,28 @@
 "man": [
 "I put mine back. Don't spread that about.",
 "I can get more. No questions, though.",
-"See? I'm only taking my share. It hurts."
+"See? I'm only taking my share. It hurts.",
+"For once, it isn't my fault.",
+"Save some for the shy ones. They won't ask.",
+"Who's been greedy? I'm almost impressed.",
+"I grew up running out of things. Sort it out.",
+"Buy more before I get creative.",
+"Lock up what's left. Especially from me.",
+"Watch how wicked everyone gets when it's gone."
 ]
 },
 "week/A new building": {
 "man": [
 "I've climbed it already. Lovely view.",
 "Who gets the key? Not me, I suppose.",
-"A whole new place to get thrown out of."
+"A whole new place to get thrown out of.",
+"No bad memories in there yet. Give me a week.",
+"Somebody meet me behind it at midnight.",
+"It's so new. I feel I should apologise to it.",
+"You built all that and never asked me? Rude.",
+"I like it. Don't tell the builders.",
+"What are we forbidden to do in it?",
+"Keep building and I might actually stay. Awful thought."
 ]
 },
 "week/A building got better": {
@@ -1956,7 +2033,14 @@
 "man": [
 "Yes, me. Stop laughing.",
 "My old master swore I'd never make anything.",
-"I ignored every instruction, and look at it!"
+"I ignored every instruction, and look at it!",
+"Nobody told me I could. So I did.",
+"I wanted to smash something. This happened instead.",
+"Go on, say it's good. I can take it.",
+"Admit it. You thought I'd stolen it.",
+"It's mine, honestly mine. That's new for me.",
+"What would a crooked merchant pay for one?",
+"I can't stop looking at it. Leave us alone."
 ]
 },
 "week/We finished somebody's order": {
@@ -3437,6 +3521,750 @@
 "The thread snapped. So did I, a little.",
 "Take the scissors off me. I've done enough.",
 "My stitches all came out. I was trying, too."
+]
+},
+"leave/mod/blood-moon": {
+"man": [
+"Blame the moon for whatever I do tonight.",
+"That moon makes them nasty. Stay near me, trouble.",
+"Swear at that red moon with me. Loudly."
+]
+},
+"leave/mod/bounty-on-an-enemy": {
+"man": [
+"Finally, a bounty that isn't on me.",
+"How much are they worth? I was worth more.",
+"I want that bounty in my hand, not promised."
+]
+},
+"leave/mod/dread-fog": {
+"man": [
+"Somebody argue with me. This fog's too quiet.",
+"Fog's getting to me. Don't look so pleased.",
+"If this fog makes me weepy, somebody slap me."
+]
+},
+"leave/mod/enemy-on-the-rise": {
+"man": [
+"Who let them get this strong?",
+"More of them than ever? Fine, I'll actually try.",
+"That many of them now? Save me the rudest."
+]
+},
+"leave/mod/faction-s-region": {
+"man": [
+"Somebody tell me their laws. All of them.",
+"I'll behave in their country. Till supper.",
+"You charm their elders. I'll charm everybody else."
+]
+},
+"leave/mod/land-in-danger": {
+"man": [
+"Nobody came to save my street. We're saving theirs.",
+"They're in real danger. Stop smiling at me and march.",
+"Whoever's scaring those folk, I want them to myself."
+]
+},
+"leave/mod/land-s-good-week": {
+"man": [
+"Lock up your purses, lucky people!",
+"Somebody with new money is buying me dinner.",
+"Nobody there's locking up their silver this week. Torture."
+]
+},
+"leave/mod/ambush": {
+"man": [
+"I've hidden from enough guards. I'll spot them.",
+"Stop flirting and watch the ditches. Yes, me too.",
+"I've got a rude gesture ready for whoever leaps out."
+]
+},
+"leave/mod/ethereal": {
+"man": [
+"Half mist? I've kissed people like that.",
+"Goes right through them? That gives me the creeps.",
+"I want to hit something that stays hit. Not mist."
+]
+},
+"leave/mod/fast": {
+"man": [
+"Anyone that quick has run from the guards.",
+"Keep those fast hands off my face!",
+"Two hits before my first? Cheats. I like them."
+]
+},
+"leave/mod/fire-touched": {
+"man": [
+"I only ever burned down one shed. They're worse.",
+"Nobody touch the hot ones. That means me.",
+"Burning fists? Get behind me, sweetheart."
+]
+},
+"leave/mod/frenzied": {
+"man": [
+"I've made people that angry before. Stand well back.",
+"You can't talk a frenzy down. I've tried.",
+"Whatever made them that angry, I didn't do it."
+]
+},
+"leave/mod/frost-touched": {
+"man": [
+"Fists like ice? I've had colder goodbyes.",
+"Ice gets into old scars. Keep them off me.",
+"If one of them freezes you, I'll be furious."
+]
+},
+"leave/mod/herculean": {
+"man": [
+"Strong as two? Then I'm fighting dirty.",
+"Don't be a hero with those monsters. I mean it.",
+"Anyone that strong never had to learn running. I did."
+]
+},
+"leave/mod/hex-skinned": {
+"man": [
+"Dark hex, bad name... I feel for them.",
+"Curses scare me. You heard nothing.",
+"Who put that hex on them? I want names."
+]
+},
+"leave/mod/iron-skinned": {
+"man": [
+"I've got out through iron bars. Skin's easier.",
+"Nothing gets through that iron? Lucky sods.",
+"Stop me punching iron skin when I lose my temper."
+]
+},
+"leave/mod/ironclad": {
+"man": [
+"Armour has buckles. I'm very good with buckles.",
+"Covered head to foot? Shy, are they?",
+"Somebody that covered up has a love letter in there."
+]
+},
+"leave/mod/mirrored": {
+"man": [
+"Careful with the prayers. I'm standing next to you.",
+"Heaven's thrown my prayers back before. Now they do it?",
+"Casters, no showing off. It'll hit your pretty face."
+]
+},
+"leave/mod/poisonous": {
+"man": [
+"If they scratch you, tell me. No acting tough.",
+"I'm not dying of a scratch. How embarrassing.",
+"One scratch aches for days? I'd rather be slapped."
+]
+},
+"leave/mod/radiant-skinned": {
+"man": [
+"Holy light? It'll know what I did.",
+"A temple threw me out once. Now I'm hitting saints.",
+"Holy skin, my foot. I've known choirboys who bite."
+]
+},
+"leave/mod/regenerating": {
+"man": [
+"Wounds that close by themselves? Must be nice.",
+"Their wounds shut quicker than my mouth does. Hate them.",
+"My last black eye took weeks. Theirs takes a blink?"
+]
+},
+"leave/mod/resistant": {
+"man": [
+"Nobody shrugs at me and walks off.",
+"Shaking off our best hits? Now it's personal.",
+"Half of what I do gets ignored anyway. Carry on."
+]
+},
+"leave/mod/storm-touched": {
+"man": [
+"I've danced on rooftops in lightning. Bring it on.",
+"If a shock drops you, I'm catching you. No complaints.",
+"One shock and I'll say something I can't take back."
+]
+},
+"leave/mod/strong": {
+"man": [
+"People I loved hit harder. Forget I said that.",
+"If they flatten me, tell everyone I slipped.",
+"I've talked my way past big fists before. Not today."
+]
+},
+"leave/mod/thorns": {
+"man": [
+"All those thorns. Who hurt them, I wonder?",
+"Dare me to hug a thorny one. Go on.",
+"Who hits a thornbush on purpose? Us, apparently."
+]
+},
+"leave/mod/tough": {
+"man": [
+"Stubborn ones. I've worn down worse with a smile.",
+"They won't go down? I can be a nuisance all day.",
+"Tough ones bore me. I start taking stupid risks."
+]
+},
+"leave/mod/undying": {
+"man": [
+"Stay down the first time! Is that so hard?",
+"They come back good as new? Nobody I lost did.",
+"If they get up again, I'm blaming whoever cheered."
+]
+},
+"leave/mod/vampiric": {
+"man": [
+"They want a taste of me? Get in line.",
+"Don't let them drink from you. I'd get jealous.",
+"One sip of you and I'm breaking their teeth."
+]
+},
+"leave/odd/alchemy": {
+"man": [
+"Which bottle is the forbidden one? Just curious.",
+"Mix me something that puts guards to sleep.",
+"I sniffed the wrong bottle once. Sang for two days."
+]
+},
+"leave/odd/animal-handling": {
+"man": [
+"Bad dogs like me best. Always have.",
+"If the stable's empty later, the horses begged me.",
+"Nobody whips an animal near me. I'd forget my manners."
+]
+},
+"leave/odd/artistry": {
+"man": [
+"Paint my bad side. It's my best one.",
+"Actors, teach me how to look sorry.",
+"Put me in the play as the villain. Please."
+]
+},
+"leave/odd/athletics": {
+"man": [
+"Climb like somebody's father just came home!",
+"Run like you stole it!",
+"Carry me a bit, lifters. I want to feel precious."
+]
+},
+"leave/odd/cooking": {
+"man": [
+"Leave a pie on the windowsill, cooks. I dare you.",
+"Too much salt? Say I did it. Everyone will.",
+"Slap my hand from the pot, cooks. I'll be back."
+]
+},
+"leave/odd/crafting": {
+"man": [
+"Build it strong. I'm going to lean on it.",
+"Somebody teach me to mend things. I've only practised breaking.",
+"Leave one board loose, builders. For me."
+]
+},
+"leave/odd/doctor": {
+"man": [
+"Bitter medicine? Make them drink it. I'll pull faces.",
+"Somebody sat up with my fever once. Be like them.",
+"Be gentle with the ones who joke, healers."
+]
+},
+"leave/odd/intimidation": {
+"man": [
+"Glare at me like that again. I liked it.",
+"Somebody scarier than me on this job? I'm sulking.",
+"Who taught you that terrifying look? I want lessons."
+]
+},
+"leave/odd/leadership": {
+"man": [
+"Order me about. I might even listen.",
+"Don't put me in charge. They'd all copy me.",
+"Shout at me in that captain's voice again."
+]
+},
+"leave/odd/lore": {
+"man": [
+"Did the villain in that legend ever get home?",
+"Skip the kings. Which legend has the best kiss?",
+"They threw me out before the history lesson. What happened?"
+]
+},
+"leave/odd/mining": {
+"man": [
+"If my lamp goes out down there, I'm grabbing someone.",
+"Shout my name down the mineshaft. I want the echo.",
+"A mine's too much like a cell. Keep talking."
+]
+},
+"leave/odd/nature": {
+"man": [
+"I only know flowers from gardens I wasn't allowed in.",
+"Name a weed after me, plant folk.",
+"Nettles and I understand each other. Leave them be."
+]
+},
+"leave/odd/negotiation": {
+"man": [
+"Ask for double, then bat your eyelashes.",
+"Never tell them what you really want. I don't.",
+"Tell them I'm the nice one. They'll pay up."
+]
+},
+"leave/odd/roguery": {
+"man": [
+"Nobody robs the poor ones. That's my only rule.",
+"Who's lifting the keys? Go for the belt, left side.",
+"A pickpocket got my purse once. I nearly proposed."
+]
+},
+"leave/odd/smithing": {
+"man": [
+"How long does filing through shackles take, smiths?",
+"Who broke your heart, smiths? You hit that iron beautifully.",
+"File me a key, smiths. Don't ask which door."
+]
+},
+"leave/odd/survival": {
+"man": [
+"Only one blanket out in the wild? What a shame.",
+"Tie that snare tighter. I slip out of everything.",
+"Rain, mud, no roof? I've been thrown out into worse."
+]
+},
+"leave/odd/tailoring": {
+"man": [
+"Tailors, I need a sleeve that hides a card.",
+"Pins out of your mouth before you kiss me, tailors.",
+"Someone sewed my name in a collar once. Kept it."
+]
+},
+"leave/odd/catfolk": {
+"man": [
+"Knock something off a shelf for me, catfolk!",
+"They call you sly, catfolk? Wear it. I do.",
+"One stall in the desert market banned me. Sorry, catfolk."
+]
+},
+"leave/odd/dragonkin": {
+"man": [
+"I only want to look inside the vault, dragonkin.",
+"Too proud to ask for help, dragonkin? Just wink.",
+"Dragonkin, what does it take to melt you?"
+]
+},
+"leave/odd/easterner": {
+"man": [
+"Break one rule today, Easterners. A tiny one.",
+"What's the punishment for laughing in an Eastern school?",
+"Easterners, give me a rule I'd actually enjoy."
+]
+},
+"leave/odd/elf": {
+"man": [
+"How long does an elf stay cross? I'm worried.",
+"Elves, does a broken heart take centuries too?",
+"Elves, who was the troublemaker before I was born?"
+]
+},
+"leave/odd/northerner": {
+"man": [
+"Northerners, whose longship is easiest to borrow?",
+"Start a snowball fight with me, Northerners. Please.",
+"Snow's terrible for sneaking out. How do Northerners manage?"
+]
+},
+"leave/odd/orc": {
+"man": [
+"Teach me your worst swear word, orcs!",
+"I'll start the brawl, orcs. You finish it.",
+"Anyone calls you orcs brutes, point them out to me."
+]
+},
+"leave/odd/southerner": {
+"man": [
+"Southerners, is it true about sailors and every harbour?",
+"Sail me off somewhere, Southerners. Don't say when we're back.",
+"An Isles sailor out-cheated me at dice. I'm still smitten."
+]
+},
+"leave/odd/westerner": {
+"man": [
+"I don't kneel, Westerners. Not even for pretty knights.",
+"Somebody call me sir, Westerners. Just once.",
+"Which castle has the nicest dungeon, Westerners?"
+]
+},
+"leave/odd/wolfkin": {
+"man": [
+"Does a pack take strays, wolfkin? Just asking.",
+"Growl at me again, wolfkin. Slower.",
+"Wolfkin, do you ever forgive one who ran off?"
+]
+},
+"leave/land/desert": {
+"man": [
+"Desert nights get cold. My arms are free.",
+"Hide your water. I'm not to be trusted.",
+"What am I meant to climb in a desert?",
+"If your water runs out, take mine. Don't make a fuss.",
+"Bury my good name under a dune somewhere."
+]
+},
+"leave/land/forest": {
+"man": [
+"Get lost among the trees with me, somebody.",
+"Every good outlaw ends up in a forest. My turn.",
+"Whose deer are they, in that forest? Just wondering.",
+"Birdsong all day. It'll make me feel innocent.",
+"Dare me to climb the tallest tree!"
+]
+},
+"leave/land/hills": {
+"man": [
+"Don't tell the shepherds my name.",
+"Green hills make me want to settle down. Horrible.",
+"One sheep's coming back with me. Don't argue.",
+"Nothing to hide behind but sheep. I've managed before.",
+"Every hill has another hill behind it. I feel teased."
+]
+},
+"leave/land/jungle": {
+"man": [
+"First creeper I see, I'm swinging on it.",
+"Which jungle fruit aren't we allowed to eat?",
+"Strange noises in the jungle tonight? Wake me. Seriously.",
+"All that steamy heat. Behave yourselves, you lot.",
+"Something in that jungle's going to bite me. Jealous?"
+]
+},
+"leave/land/marsh": {
+"man": [
+"Nobody can swagger in mud. It's cruel.",
+"Stuck in the bog, gorgeous? Say please.",
+"Smugglers love a marsh. I can see why.",
+"If the mud grabs you, I'm coming in. Grumbling.",
+"Somebody dare me to kiss a frog."
+]
+},
+"leave/land/mountains": {
+"man": [
+"Take my hand on the ledge. Nobody has to know.",
+"Heights don't frighten me. You slipping does.",
+"Let me shout something filthy off a mountain.",
+"Narrow path, long drop... I'm going to dance on it.",
+"Who put a mountain there? I take that as a dare."
+]
+},
+"leave/land/plains": {
+"man": [
+"Flat grass everywhere! How's anyone meant to sneak off?",
+"Tell me a scandal. It's a long straight road.",
+"Who's wasting an afternoon in the long grass with me?",
+"All that open sky. Nobody's ever locked that up.",
+"Not one corner to lean on in all that grass."
+]
+},
+"leave/land/riverlands": {
+"man": [
+"We're swimming in that river. Look away, or don't.",
+"Push me off the bridge and you're coming too.",
+"If a miller chases me, you don't know me.",
+"There's a toll on the bridge? Not for me.",
+"One little boat, one lazy river... don't tempt me."
+]
+},
+"leave/land/savanna": {
+"man": [
+"Let me pull a lion's tail. Just once.",
+"If a lion picks you, I'll be very rude to it.",
+"Too hot out there to behave. That's my excuse.",
+"That tall grass hides teeth. Walk where I can see you.",
+"Steal a lion's dinner with me. Who's stupid enough?"
+]
+},
+"leave/land/taiga": {
+"man": [
+"Somebody's getting snow down their neck. Guess who from.",
+"Howl back at the wolves with me. Loudly!",
+"All those dark pines. Perfect for disappearing, if you'd miss me.",
+"Half a year of snow? They must kiss constantly.",
+"Nobody walks off alone in those pines. Not even me."
+]
+},
+"leave/land/tundra": {
+"man": [
+"Cold hands on the tundra? Use my pockets.",
+"Rude words in fresh snow. That's my whole plan.",
+"If that wind knocks me flat, nobody laughs.",
+"I've had frozen looks. Never a whole frozen country.",
+"Snuggle up or freeze, you lot. Doctor's orders. Mine."
+]
+},
+"leave/land/volcanic": {
+"man": [
+"Lava! Tell me not to touch it. Go on.",
+"Only I get to be stupid near the lava.",
+"Ash in my teeth. There goes the smile.",
+"That ground could open under us. I hate that.",
+"Smoke, ash, fire... and for once nobody's blaming me."
+]
+},
+"leave/land/wasteland": {
+"man": [
+"Dead ground, old battles. No jokes from me today.",
+"Lads my age are buried out there. Go quietly.",
+"Somebody flirt with me. That grey place gets in.",
+"Every wall there's already broken. What's left for me?",
+"Let me scratch something rude on those ruins. They need it."
+]
+},
+"leave/land/waterside": {
+"man": [
+"Gulls steal in broad daylight. I respect that.",
+"Which boats aren't tied up properly? No reason.",
+"Don't make me wave at boats. Someone left on one.",
+"Sea's freezing, I bet. You first, gorgeous.",
+"Let the waves chase you. Then run to me."
+]
+},
+"building/alchemy-lab": {
+"man": [
+"Acid eats locks, doesn't it? You've made a mistake.",
+"I'm dyeing something of yours pink. Be warned."
+]
+},
+"building/apothecary": {
+"man": [
+"Me, making medicine? Somebody's grandmother just fainted.",
+"Hangover cures go within my reach. That's not a request."
+]
+},
+"building/armory": {
+"man": [
+"The finest sword's going missing one night. Only borrowed.",
+"Polish blades nobody gets to swing? What a waste."
+]
+},
+"building/atelier": {
+"man": [
+"Sit for me. Hold still and stop scowling.",
+"Jewellery? I'm used to removing it, not making it."
+]
+},
+"building/bathhouse": {
+"man": [
+"They want a towel? They can ask me nicely.",
+"Nobody peeks in my bathhouse. Not even me."
+]
+},
+"building/brewery": {
+"man": [
+"You put me next to the wine? Bless your innocence.",
+"I'm naming the strongest grog after you. Be flattered."
+]
+},
+"building/broker-s-hall": {
+"man": [
+"They used to beat me for answering back. I won't.",
+"Captives who spit at me? I'd like them best."
+]
+},
+"building/captive-market": {
+"man": [
+"I've done bad things. This one's actually bad.",
+"Put a price on a captive? I'd sooner be hanged."
+]
+},
+"building/colosseum": {
+"man": [
+"Whoever boos me loudest gets a kiss blown at them.",
+"Bet against me in the arena. Go on."
+]
+},
+"building/common-room": {
+"man": [
+"Smoke, dice and a bad example. There's your entertainer.",
+"Three chords and a wicked smile. That's the whole show."
+]
+},
+"building/dormitory": {
+"man": [
+"Anyone creeping back to bed at dawn has my silence.",
+"I've left a lot of beds unmade. Serves me right."
+]
+},
+"building/embassy": {
+"man": [
+"Some prince is going to fall for your envoy.",
+"If they lock up your envoy, come and fetch me."
+]
+},
+"building/farm": {
+"man": [
+"I used to steal apples. Now I'm growing them?",
+"I've only sown wild oats. Now you want barley?"
+]
+},
+"building/garden": {
+"man": [
+"Grandmothers get a free rose. Handsome strangers pay.",
+"One flower goes missing every morning. Check your pillow."
+]
+},
+"building/guild-hall": {
+"man": [
+"Boots on the long table. First rule of my hall.",
+"Me, steward? They'll all think it's a prank."
+]
+},
+"building/hunter-s-lodge": {
+"man": [
+"Poaching with permission? That takes the fun out.",
+"Out all night in the woods, and it's allowed?"
+]
+},
+"building/infirmary": {
+"man": [
+"The ones who joke hurt worst. I'll see them first.",
+"Squeeze my hand and swear at me. That's my doctoring."
+]
+},
+"building/inn": {
+"man": [
+"Let me sign the ones nobody else would have.",
+"One smile across the inn and they'll sign. Watch."
+]
+},
+"building/kitchen": {
+"man": [
+"If you're stealing from my kitchen, be good at it.",
+"Don't tell anyone I like baking bread. I mean it."
+]
+},
+"building/laundry": {
+"man": [
+"Love letters left in pockets get read aloud.",
+"Somebody's kisses on your collar? I'll wash it. Silently."
+]
+},
+"building/library": {
+"man": [
+"You want me to shush them? I'm always the shushed.",
+"Nobody would ever look for me behind a bookshelf. Perfect."
+]
+},
+"building/mage-tower": {
+"man": [
+"A wand, in my hand? Who agreed to that?",
+"First, a scroll that opens any window."
+]
+},
+"building/mess-hall": {
+"man": [
+"Whoever flirts with me gets the biggest potato.",
+"Throw bread at my head and I'm throwing it back."
+]
+},
+"building/mine": {
+"man": [
+"Bad lads always get threatened with the mine. Well played.",
+"I hate being shut in. Fine, hand me the pick."
+]
+},
+"building/museum": {
+"man": [
+"Which of these old things is cursed? I'll start there.",
+"Who broke that statue? I'll always say the ancients."
+]
+},
+"building/pasture": {
+"man": [
+"Any ram that butts you gets extra hay from me.",
+"Geese are just guards with feathers. I'll win them over."
+]
+},
+"building/pillory-hall": {
+"man": [
+"I've stood in a pillory. Find somebody else.",
+"Anyone throws things at the pillory, they answer to me."
+]
+},
+"building/port": {
+"man": [
+"Build a ship and not run off with it? Cruel.",
+"I want a scandalous figurehead on our next ship."
+]
+},
+"building/salon": {
+"man": [
+"Some countess's husband is going to hate me.",
+"Noble guests, good wine, and no chaperone? You're mad."
+]
+},
+"building/scriptorium": {
+"man": [
+"Need a signature faked? Ask your new scribe.",
+"Check the margins. I'm drawing something rude in there."
+]
+},
+"building/shrine": {
+"man": [
+"Come and confess to me. Leave nothing out.",
+"If lightning hits the shrine tonight, that's on you."
+]
+},
+"building/smithy": {
+"man": [
+"Hot, loud, and I get to hit things? Marry me.",
+"Smiths only ever cut the irons off me before."
+]
+},
+"building/tailor": {
+"man": [
+"Boots that don't creak on stairs. I'm making those first.",
+"I'm cutting you something scandalous. Wear it once."
+]
+},
+"building/tavern": {
+"man": [
+"I'm the barkeep? Then I'm throwing out the bullies.",
+"Drinks are on whoever lies best tonight."
+]
+},
+"building/torture-chamber": {
+"man": [
+"Scaring thralls is for cowards. Give me something else.",
+"Somebody shut me in a dark room once. No."
+]
+},
+"building/tournament-grounds": {
+"man": [
+"Who do I wink at before I shoot?",
+"Tell the crowd to heckle. I shoot better angry."
+]
+},
+"building/watchtower": {
+"man": [
+"Me, watching for slackers? I'd climb down and join them.",
+"Have thralls watched all day? I know how that feels."
+]
+},
+"building/work-yard": {
+"man": [
+"Chopping wood goes best angry. Insult me a little.",
+"I've thrown bricks before. Never carried them back."
+]
+},
+"building/workshop": {
+"man": [
+"Planks and rope? I'm building a ladder to your window.",
+"Every desk I make gets a secret drawer."
+]
+},
+"building/zoo": {
+"man": [
+"Visitors who poke the beasts get poked back. By me.",
+"One night I'll open a cage. You know I will."
 ]
 }
 },

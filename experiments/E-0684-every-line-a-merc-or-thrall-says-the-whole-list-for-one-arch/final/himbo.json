@@ -169,7 +169,7 @@
 "Want a piggyback while you tell me more?"
 ]
 },
-"out/The leader's shout | The front one, as they march": {
+"out/The shout as they leave | Anybody of the squad": {
 "man": [
 "Come on, you gorgeous lot! Use your legs!",
 "March! Anyone tired gets carried!",
@@ -1718,7 +1718,14 @@
 "man": [
 "Whoa, I'm even more of me now!",
 "I got stronger! Was it all the carrying?",
-"Who wants lifting? I can go higher now!"
+"Who wants lifting? I can go higher now!",
+"Feel this muscle! It's new this week!",
+"I bet I could lift a horse now! A big one!",
+"Can I still hug you? I'm stronger, so say if I squash!",
+"I keep snapping my spoon! How strong did I get?",
+"Thank you for training with me, everybody! It worked!",
+"Stronger! Who needs protecting?",
+"Now I'm better, do I have to think more?"
 ]
 },
 "week/I could, but my heart isn't in it | Morale too low to level": {
@@ -1739,7 +1746,14 @@
 "man": [
 "It used to be hard. Where did the hard bit go?",
 "Did you see? I'm really good at it now!",
-"Need a hand with it? I actually know how now!"
+"Need a hand with it? I actually know how now!",
+"My hands just know how to do it! I let them!",
+"I practised, and it worked! Did you all know about practising?",
+"You could do it too! Come on, I'll show you!",
+"Am I the clever one now?",
+"I want to do it again! It's fun when it works!",
+"It took me ages, but look! No mistakes!",
+"I hope I still know how to do it tomorrow."
 ]
 },
 "week/My training is done": {
@@ -1753,7 +1767,14 @@
 "man": [
 "I nodded a lot. Then I understood a bit!",
 "My teacher's so clever. I kept saying so, all week.",
-"Can you learn too hard? My forehead's sore."
+"Can you learn too hard? My forehead's sore.",
+"I know a new thing! Ask me! Ask me!",
+"I sat still for a week of lessons! I didn't know I could!",
+"I'm baking my teacher a cake! A huge one!",
+"If I forget it all, will my teacher still like me?",
+"Lessons make me so hungry! Is that the thinking?",
+"My teacher drew me a picture, and then I got it!",
+"I brought my teacher a nice stone for every lesson!"
 ]
 },
 "week/I taught somebody": {
@@ -1767,35 +1788,70 @@
 "man": [
 "Is there more? I've still got both arms!",
 "If you find a shirt where I was working, it's mine.",
-"I worked all week! Was it the right job?"
+"I worked all week! Was it the right job?",
+"I'm sweaty all over and I feel wonderful!",
+"Good week! I only broke two things!",
+"Pat me on the back! I worked so hard!",
+"What day is it? I've been busy working!",
+"I love working here! You're all so nice to me!",
+"Somebody walk on my back! It aches from all that work!",
+"Working's the best! You get tired, and then there's dinner!"
 ]
 },
 "week/A week without a job": {
 "man": [
 "I stood about all week, ready. Did you see me?",
 "Does anything need lifting? I could lift you!",
-"A whole week with no job. Did I do something wrong?"
+"A whole week with no job. Did I do something wrong?",
+"My muscles got bored. I had to talk to them.",
+"I did nothing all week! I think I did it well!",
+"Can I follow somebody about next week? I'll be useful!",
+"You still like me when I'm not working, don't you?",
+"No work, so I did press-ups till I ran out of numbers!",
+"I sat waiting all week. Nobody came to get me.",
+"I know everybody's footsteps now! I had time to listen!"
 ]
 },
 "week/A week in bed": {
 "man": [
 "Can I get up now? I've been so good.",
 "I waved at anyone who came past my sickbed.",
-"I tried to help the healer. They said lie down."
+"I tried to help the healer. They said lie down.",
+"Lying down all week is so hard! How do sleepy folk do it?",
+"Did you miss me? I missed all of you!",
+"Whoever brought my soup in bed, I love you!",
+"Who did the lifting while I was in bed?",
+"I flexed under the blanket all week, so I wouldn't shrink!",
+"Next time you're poorly, I'm sitting by your bed all day!",
+"A week of pillows! I want to go and hug a rock!"
 ]
 },
 "week/Came home hurt": {
 "man": [
 "It's only a bit of me. There's loads left!",
 "Ow. It still hurts when I poke it.",
-"Is anyone else hurt? I can still carry them."
+"Is anyone else hurt? I can still carry them.",
+"I thought it was mud! It's me!",
+"Don't be sad! It's only me that's hurt!",
+"I brought nearly all of me home!",
+"I said ow, and they still didn't stop! So rude!",
+"I'm glad they got me and not you.",
+"How long does a wound take? I've got things to lift!",
+"Is it meant to throb? It's got its own little drum!"
 ]
 },
 "week/Healed": {
 "man": [
 "It's all better! Go on, poke it!",
 "Where did it go? It was right here!",
-"Good job, body! Thank you!"
+"Good job, body! Thank you!",
+"No more ouch! Who wants a proper hug?",
+"I can bend again! Watch me bend!",
+"Healers are magic! Even the ones who can't do magic!",
+"Skin's so clever! It grew back, and I never even asked!",
+"I'm good as new! Throw me something big!",
+"Am I still handsome where the wound was? Be honest!",
+"I can sleep on both sides again! I'm going to use both!"
 ]
 },
 "week/Back from working for a client": {
@@ -1823,7 +1879,14 @@
 "man": [
 "My muscles are hungry. All of them.",
 "Where does supper come from? I'll go and carry more back.",
-"Is there any more? I'll eat the burnt bits!"
+"Is there any more? I'll eat the burnt bits!",
+"My tummy growled at me, and I said sorry to it.",
+"Don't give me yours! You need to eat too!",
+"Did everyone else get enough? I can wait a bit longer.",
+"If I don't eat soon, my muscles will leave me!",
+"I dreamt about a ham. It was so kind to me.",
+"Was that all of dinner, or just the start?",
+"Somebody find me a pie! Any pie! I'm not fussy!"
 ]
 },
 "week/Nothing to drink": {
@@ -1935,14 +1998,28 @@
 "man": [
 "There's only a bit left! You have mine.",
 "Does it grow? Should I be watering it?",
-"I'll use less. Is a handful less?"
+"I'll use less. Is a handful less?",
+"Who's got a cart? I'll go and fetch a mountain of it!",
+"Somebody out there must have some! I'll go and knock on doors!",
+"Everybody stop using it! No, wait, not you, you need it!",
+"I'd swap my bed for some more of it. Would that do?",
+"But there was such a lot of it! I saw it!",
+"I said goodbye to what's left of it. Just in case.",
+"If there's only enough for one, don't give it to me!"
 ]
 },
 "week/A new building": {
 "man": [
 "Look! That wasn't there before!",
 "What's it for? I love it already!",
-"Can I go in first? I'll wipe my feet!"
+"Can I go in first? I'll wipe my feet!",
+"It's so big! Well done, walls!",
+"Is there a room for hugging in there?",
+"Our fort's growing up! I'm getting a bit weepy!",
+"Does it need anything big shoved inside? I'm free!",
+"I hope the doors are tall enough for shoulder rides!",
+"I walked straight into it! I forgot it was new!",
+"Let's all stand round the new place and give it a cheer!"
 ]
 },
 "week/A building got better": {
@@ -1956,7 +2033,14 @@
 "man": [
 "I don't know how I did it, but ta-da!",
 "Do you like it? I made it. Do you?",
-"Wait till my brother hears I made a new one!"
+"Wait till my brother hears I made a new one!",
+"It hasn't got a name yet. Can it have yours?",
+"Nobody ever made one before me? Are you sure?",
+"Careful with it! I'm a little bit in love!",
+"I'm making everybody one! Get in a line!",
+"I want to sleep next to it tonight!",
+"You should have seen my face when it worked!",
+"Can I show it to the horses? They've never seen one either!"
 ]
 },
 "week/We finished somebody's order": {
@@ -3437,6 +3521,750 @@
 "The holes are bigger than before I sewed them.",
 "I forgot the knot at the end. The thread slid out.",
 "I sewed the front to the back. Nothing can get in now."
+]
+},
+"leave/mod/blood-moon": {
+"man": [
+"Haha, the moon's gone all red! Did somebody upset it?",
+"Anyone scared of the red moon can hold my arm!",
+"Who painted the moon?"
+]
+},
+"leave/mod/bounty-on-an-enemy": {
+"man": [
+"Somebody's paying extra for these ones? That's so generous!",
+"What's a bounty? Is it heavy? I'll carry it!",
+"Pies for everyone when we get that bounty!"
+]
+},
+"leave/mod/dread-fog": {
+"man": [
+"The fog eats people? But it hasn't got a mouth!",
+"Bad fog! You leave my friends alone!",
+"Fog can have half my strength. I've got loads! Haha!"
+]
+},
+"leave/mod/enemy-on-the-rise": {
+"man": [
+"More of them, and stronger? What are they eating?",
+"Haha, they're doing so well lately! Oh. That's bad, isn't it?",
+"There's more of them now? I'll need more arms!"
+]
+},
+"leave/mod/faction-s-region": {
+"man": [
+"If their country needs anything lifted, tell them about me!",
+"Do they like hugs in that country?",
+"What's their word for hello? I'll shout it at everyone!"
+]
+},
+"leave/mod/land-in-danger": {
+"man": [
+"That whole place needs help! I'll do whatever it is!",
+"Scaring a whole countryside? That's just mean!",
+"Once it's safe there, I'm staying to mend their fences!"
+]
+},
+"leave/mod/land-s-good-week": {
+"man": [
+"Do they need help carrying all that money?",
+"I'm shaking every hand there! What a good week they're having!",
+"They're paying us extra because they're happy? I love happy!"
+]
+},
+"leave/mod/ambush": {
+"man": [
+"Hiding and waiting for us? Aw, maybe they're shy!",
+"Haha! I always lose at hiding games!",
+"I'll walk in the middle and look nice and easy to ambush!"
+]
+},
+"leave/mod/ethereal": {
+"man": [
+"Half mist? So which half do I say hello to?",
+"I wrestled some mist once. I think it was a draw.",
+"Please don't laugh if my fist goes straight through one!"
+]
+},
+"leave/mod/fast": {
+"man": [
+"Somebody shout when the quick ones hit me! I might miss it!",
+"That fast? Haha, they must have lovely legs!",
+"Two hits before I've even finished swinging? That's so impressive!"
+]
+},
+"leave/mod/fire-touched": {
+"man": [
+"If they burn you, I'll blow on it! I'm good at blowing!",
+"Fire inside them? Did they swallow a candle?",
+"Nobody hug the burning ones! I'm mostly telling me!"
+]
+},
+"leave/mod/frenzied": {
+"man": [
+"Why are they so angry? Did somebody forget to feed them?",
+"I'm going to wave at the raving ones. It might help!",
+"Poor mad things! They need a nap!"
+]
+},
+"leave/mod/frost-touched": {
+"man": [
+"My tongue got stuck to ice once. Don't lick these ones!",
+"Everybody huddle up when the freezing starts! I'll be the middle!",
+"Ice in their fists? It must hurt them to clap!"
+]
+},
+"leave/mod/herculean": {
+"man": [
+"Somebody stronger than me? Haha, I've always wanted to meet one!",
+"Their punches count double? Hide behind both my arms!",
+"One punch worth two? I want to shake that hand!"
+]
+},
+"leave/mod/hex-skinned": {
+"man": [
+"There's a hex on their skin? Would a good scrub help?",
+"I don't understand hexes! I'll just hit it till it's gone!",
+"The hex eats my punches? Then I'll feed it until it's full!"
+]
+},
+"leave/mod/iron-skinned": {
+"man": [
+"Iron skin? Wow! Can I knock on one?",
+"Everyone says my arms are like iron. Theirs really are! Haha!",
+"I'll crack the iron, you do the clever bit!"
+]
+},
+"leave/mod/ironclad": {
+"man": [
+"I can't keep hold of one shirt! How do they manage armour?",
+"Maybe they're stuck in all that armour. I could help pull!",
+"Heavy armour all day? Haha, what strong backs they've got!"
+]
+},
+"leave/mod/mirrored": {
+"man": [
+"Your magic comes back to you? Haha, it must really like you!",
+"Cast something nice at them! Then something nice comes back!",
+"Does it bounce back if I blow them a kiss?"
+]
+},
+"leave/mod/poisonous": {
+"man": [
+"Poisonous? I won't bite any of them, I promise!",
+"Poisonous all over? Then who gives them a cuddle?",
+"A bad berry made me dance all night! Is venom like that?"
+]
+},
+"leave/mod/radiant-skinned": {
+"man": [
+"Holy light all over them? I bet they look gorgeous!",
+"Somebody holy must love them very much! Shame we're fighting!",
+"They're that bright? Then we can keep fighting past bedtime!"
+]
+},
+"leave/mod/regenerating": {
+"man": [
+"Their cuts just close up? Haha, clever skin!",
+"Did I hit this one already? They'll all look mended!",
+"I'll be covered in bruises, and theirs just vanish? No fair!"
+]
+},
+"leave/mod/resistant": {
+"man": [
+"I'm no good at halves. I'll just hit them whole!",
+"They shrug when you hit them? I always say ow!",
+"My best punch, and they only feel half? I'm a bit sad now!"
+]
+},
+"leave/mod/storm-touched": {
+"man": [
+"Lightning hit a tree near me once. I hugged it better.",
+"If they shock me silly, somebody tell me my name!",
+"Do they rumble first, like proper thunder?"
+]
+},
+"leave/mod/strong": {
+"man": [
+"Worried about those big punches? You can hold my hand!",
+"If they knock me flying, just roll me back to you!",
+"They hit harder than anybody? I had two breakfasts for this!"
+]
+},
+"leave/mod/thorns": {
+"man": [
+"So I punch the thorny one, and I go ow?",
+"No cuddling the prickly ones! Got it!",
+"Thorns all over? Are there roses too? I'll pick you one!"
+]
+},
+"leave/mod/tough": {
+"man": [
+"When these tough ones tire your arms out, borrow mine!",
+"Twice as long to beat? Haha, more time with you lot!",
+"They just won't fall over? Somebody fed them properly!"
+]
+},
+"leave/mod/undying": {
+"man": [
+"They get up again after? Should I give them a hand?",
+"So we win, they get up, and we win again? Haha, brilliant!",
+"If mine gets back up, did I do it wrong?"
+]
+},
+"leave/mod/vampiric": {
+"man": [
+"Drinking people? Has nobody shown them where the well is?",
+"I had a huge breakfast, so they can drink me first!",
+"Leave my friends' blood in my friends!"
+]
+},
+"leave/odd/alchemy": {
+"man": [
+"What happens if you pour all the bottles together?",
+"Could you mix me a bottle that smells like all my friends?",
+"If it's going to go bang, I'll stand in front of you!"
+]
+},
+"leave/odd/animal-handling": {
+"man": [
+"I hope there's a cow! I love cows!",
+"Animal people, please tell the beasts I'm nice!",
+"Can you ask a horse if it likes me?"
+]
+},
+"leave/odd/artistry": {
+"man": [
+"I know a dance! It's mostly jumping!",
+"Painters, if you need somebody to stand still, I'm brilliant at it!",
+"Singers, please do a song with a duck in it!"
+]
+},
+"leave/odd/athletics": {
+"man": [
+"Is it a heavy thing? Please let it be a heavy thing!",
+"Somebody sit on my shoulders! I'm warming up for the lifting!",
+"Pushing, climbing, lifting! I understood the whole job!"
+]
+},
+"leave/odd/cooking": {
+"man": [
+"Cooks, how do you know when water's finished?",
+"I stirred a pot so hard the bottom came off! Sorry, cooks!",
+"You cooks make people happy with a spoon! I love that!"
+]
+},
+"leave/odd/crafting": {
+"man": [
+"Builders, I'll be the wall till the wall's ready!",
+"My chair broke when I sat down. Builders, can you mend it?",
+"I'll be your hammer, builders! Just point me at the nail!"
+]
+},
+"leave/odd/doctor": {
+"man": [
+"Should we pick some flowers for the patients?",
+"Would the patients like to see a handstand?",
+"Fevers are hot, aren't they? I'll flap a blanket all night!"
+]
+},
+"leave/odd/intimidation": {
+"man": [
+"I tried my scary face on a baby. It giggled!",
+"You're all so good at scary! I know you're sweet really!",
+"After we frighten them, can we say sorry?"
+]
+},
+"leave/odd/leadership": {
+"man": [
+"Tell me where to stand, leader, and I'll stand there till Tuesday!",
+"They let me lead a march! We ended up in a pond!",
+"Ready for orders! Do I salute with this hand or that one?"
+]
+},
+"leave/odd/lore": {
+"man": [
+"Book people, you know so much! Doesn't your head get heavy?",
+"Are there pictures in these old books?",
+"I'll hold the big book open! I won't even breathe on it!"
+]
+},
+"leave/odd/mining": {
+"man": [
+"Rocks! Finally, something I understand!",
+"Diggers, if the roof gets tired, I'll hold it up!",
+"Where does the hole go when we've finished digging?"
+]
+},
+"leave/odd/nature": {
+"man": [
+"I water my plant every hour. Why's it gone soft, plant people?",
+"Somebody tell me which leaves I shouldn't eat!",
+"Let's say thank you to every plant we pick!"
+]
+},
+"leave/odd/negotiation": {
+"man": [
+"Don't let me do the bargaining! I'd give them everything!",
+"What if we just ask for the money nicely?",
+"Good talkers, tell them how lovely we are! That's worth lots!"
+]
+},
+"leave/odd/roguery": {
+"man": [
+"I'm going to sneak so loudly! I mean quietly!",
+"Don't tell me the secret plan, sneaks! I'd tell everyone!",
+"Locks look hard. Has anybody tried knocking?"
+]
+},
+"leave/odd/smithing": {
+"man": [
+"Smiths, if it bends the wrong way, I'll bend it back!",
+"I can squash a horseshoe flat! Is that smithing?",
+"Hot metal's so pretty! Please stop me touching it, smiths!"
+]
+},
+"leave/odd/survival": {
+"man": [
+"If it's cold out in the wild tonight, everybody lean on me!",
+"Trackers, I followed some footprints for hours! They were mine!",
+"How do you make a tent stay up? Mine always lies down!"
+]
+},
+"leave/odd/tailoring": {
+"man": [
+"Tailors, could you sew me a shirt that doesn't wander off?",
+"Needles are so tiny! What if I drop it?",
+"I sewed my sleeve to my trousers! I hopped about all day!"
+]
+},
+"leave/odd/catfolk": {
+"man": [
+"Catfolk, if you're stuck up high, just jump! I'll catch you!",
+"They want catfolk? Good choice! Catfolk are so quick and lovely!",
+"Should we bring some fish for the catfolk?"
+]
+},
+"leave/odd/dragonkin": {
+"man": [
+"I want to carry something huge with the dragonkin! Together!",
+"Who shines all those dragonkin horns? They do a beautiful job!",
+"Dragonkin, you look amazing! I bet that's why they asked!"
+]
+},
+"leave/odd/easterner": {
+"man": [
+"Easterners, explain the job to me slowly! I love listening to you!",
+"Can I walk next to the Easterners? I might get cleverer!",
+"How old is the old Empire? Older than the cook?"
+]
+},
+"leave/odd/elf": {
+"man": [
+"Elves, will you still be my friend in three hundred years?",
+"Imagine the size of an elf's birthday cake!",
+"Would the elves mind if I hugged their biggest tree?"
+]
+},
+"leave/odd/northerner": {
+"man": [
+"Northerners, can I carry the longship? The whole thing?",
+"Snowball fight with the Northerners after! I'm on everybody's side!",
+"Somebody wants our Northerners! Of course they do! You're wonderful!"
+]
+},
+"leave/odd/orc": {
+"man": [
+"An orc job! Finally, everybody's going to talk nice and loud!",
+"Who wants to bump chests before we start? Orcs? Anybody?",
+"The client picked orcs! I'd pick orcs every time!"
+]
+},
+"leave/odd/southerner": {
+"man": [
+"Southerners, is the sea salty because of the fish?",
+"Point me at a rope, sailors of the Isles, and I'll pull!",
+"I waved at a ship till dark! Southerners, was that you?"
+]
+},
+"leave/odd/westerner": {
+"man": [
+"Westerners, can I be a knight if I carry the horse?",
+"Why are there so many forks in a castle, Westerners?",
+"Westerners, what's a baron for?"
+]
+},
+"leave/odd/wolfkin": {
+"man": [
+"Can I be in the pack today, wolfkin? I'm very loyal!",
+"Wolfkin, howl if you get lost! I'll come running!",
+"Who wants to chase me there, wolfkin? I love being chased!"
+]
+},
+"leave/land/desert": {
+"man": [
+"So much sand! Who's building a castle with me?",
+"Drink my water if yours runs out! I don't mind!",
+"Where does the desert keep its sea?",
+"Boiling all day and freezing all night? Poor desert!",
+"I'm going to kiss a camel! Right on the nose!"
+]
+},
+"leave/land/forest": {
+"man": [
+"If your hat gets stuck in a tree, I'll shake it down!",
+"What do trees do when nobody's in the forest?",
+"Moss is so soft! I'm lying down in it, all right?",
+"Look out, little birds! Big feet coming through the woods!",
+"Somebody remember which tree we started at!"
+]
+},
+"leave/land/hills": {
+"man": [
+"Sheep! I'm going to say hello to all of them!",
+"Legs tired on the hills? Jump on my back!",
+"Is it up first, or down first?",
+"Don't let me count the sheep! I'll fall asleep walking!",
+"Who piled up all those hills? They did it so nicely!"
+]
+},
+"leave/land/jungle": {
+"man": [
+"Hot and wet? So the jungle's just a big bath!",
+"I want a jungle leaf big enough to sleep under!",
+"If a jungle beetle lands on me, it can stay!",
+"Something growls in that jungle? I'll growl back, but friendly!",
+"Monkeys! I hope they let me join their gang!"
+]
+},
+"leave/land/marsh": {
+"man": [
+"Stuck in the mud? I'll pull you out like a carrot!",
+"I hope the frogs jump on me!",
+"Why's the marsh water black? Did somebody spill something?",
+"Bite me, midges! Leave my friends alone! There's plenty of me!",
+"Mud up to our knees? This is the best job ever!"
+]
+},
+"leave/land/mountains": {
+"man": [
+"How did they get a mountain up that high?",
+"Shout hello up there, and the mountain says it back! So friendly!",
+"Scared of the drop? Look at me instead! I'll be smiling!",
+"If a boulder's blocking the mountain path, leave it to me!",
+"Not much air up there? I'll take little breaths, so you get some!"
+]
+},
+"leave/land/plains": {
+"man": [
+"Where does all that grass stop? I want to see the end!",
+"Straight on, all the way? Even I can't get lost!",
+"Cartwheels! All that flat grass is just for cartwheels!",
+"Windy out on the plains? Walk behind me, I'll block it!",
+"That's a lot of sky for just us!"
+]
+},
+"leave/land/riverlands": {
+"man": [
+"If the bridge is broken, I'll lie across and you walk over!",
+"Where's the river going in such a hurry?",
+"Biggest splash wins! Who's jumping in the river with me?",
+"Millers lift sacks all day! I bet we'd be best friends!",
+"Somebody throw me in the river! I want to see if I float!"
+]
+},
+"leave/land/savanna": {
+"man": [
+"Lions are just big cats, right? I'm great at tummy rubs!",
+"That poor tree, all alone in the grass! Let's visit it!",
+"I'm going to race a zebra! It doesn't know yet!",
+"Can a lion roar louder than me?",
+"If the grass is too tall for you, sit on my shoulders!"
+]
+},
+"leave/land/taiga": {
+"man": [
+"Maybe the wolves howl because they're cold. Did we pack spare blankets?",
+"Snow for half the year? Those pines must be freezing!",
+"Too quiet in the pine woods! I'll do some humming!",
+"Pine trees smell so good! I'm rubbing my back on one!",
+"I hope I meet a bear! We could measure back to back!"
+]
+},
+"leave/land/tundra": {
+"man": [
+"I'm building a snowman as big as me! No, bigger!",
+"Frozen fingers? Stick them under my armpits!",
+"Hardly any bushes? Then where do the snow bunnies sit?",
+"If that icy wind knocks you over, I'll stand you back up!",
+"Falling over in snow is lovely! Who wants to try it?"
+]
+},
+"leave/land/volcanic": {
+"man": [
+"Could we cook sausages on the lava?",
+"No paddling in the lava! I asked, and it's a no!",
+"If the ground's too hot, stand on my feet!",
+"Is the volcano poorly? It keeps being sick!",
+"Rock that glows! I bet it's gorgeous at night!"
+]
+},
+"leave/land/wasteland": {
+"man": [
+"Nothing grows out there? Has anybody tried watering it?",
+"Broken walls! Give me an afternoon, I'll stack them back up!",
+"Those old soldiers must be lonely. I'm going to say hello!",
+"That dead grey place makes my tummy sad. Walk next to me?",
+"Who won that old battle? I hope it was both!"
+]
+},
+"leave/land/waterside": {
+"man": [
+"The sea's waving! I'm waving back!",
+"Bury me in the sand after the job! Just leave my head!",
+"If a boat's stuck on the shore, I'm pushing!",
+"Can the gulls have my bread? They always sound so upset!",
+"I'm finding you all a shell! A really shiny one!"
+]
+},
+"building/alchemy-lab": {
+"man": [
+"It smells funny and it bubbles! Haha, I like it already!",
+"Which elixir makes you strong? I want to brew everybody some!"
+]
+},
+"building/apothecary": {
+"man": [
+"Does medicine have to taste horrid? I could put jam in!",
+"I'll wrap everybody in bandages! Even if they're fine!"
+]
+},
+"building/armory": {
+"man": [
+"All those lovely axes, and nobody cuddles them? I will!",
+"Can I flex next to the biggest axe? We'd look great together!"
+]
+},
+"building/atelier": {
+"man": [
+"If my clay pot comes out wobbly, will you still keep it?",
+"Somebody has to pose for the statues! Is that the job?"
+]
+},
+"building/bathhouse": {
+"man": [
+"I'll scrub all the backs nobody can reach!",
+"Who wants their hair washed? I do the singing too!"
+]
+},
+"building/brewery": {
+"man": [
+"How does the beer know when it's beer?",
+"Stirring the beer? Give me the biggest paddle you've got!"
+]
+},
+"building/broker-s-hall": {
+"man": [
+"Make the captives scared of me? But I want them to like me!",
+"What if I just ask the captives nicely to obey? Really nicely?"
+]
+},
+"building/captive-market": {
+"man": [
+"Sell them? But... they're people. You know that, right?",
+"Can't the captives just go home? I'd walk them there myself!"
+]
+},
+"building/colosseum": {
+"man": [
+"A cheering crowd! Haha, I'm going to flex at every row!",
+"When the fight's over, I'm hugging the other gladiator!"
+]
+},
+"building/common-room": {
+"man": [
+"Rides on my shoulders for everybody after work! That's entertaining, right?",
+"Songs, games and all my friends in one room? That's work?"
+]
+},
+"building/dormitory": {
+"man": [
+"I'll lift up the beds and sweep! You can stay in yours!",
+"Who snores the loudest? I'll fluff their pillow twice!"
+]
+},
+"building/embassy": {
+"man": [
+"Envoy? Do I shake hands with everybody there, or just the king?",
+"I'm going to tell all those kings you're my best friend!"
+]
+},
+"building/farm": {
+"man": [
+"If the plough gets stuck, just tie it to me!",
+"Pulling turnips! It's tug of war, and you can eat the loser!"
+]
+},
+"building/garden": {
+"man": [
+"Garden bees can have a rest on me! I won't move!",
+"If I stand very still, will the visitors think I'm a statue?"
+]
+},
+"building/guild-hall": {
+"man": [
+"Run the great hall? Haha, easy! How many laps?",
+"Anybody who comes into the hall sad gets a hug from the steward!"
+]
+},
+"building/hunter-s-lodge": {
+"man": [
+"Fish? You just jump in and grab them, don't you?",
+"Mushrooms don't run away? Then I'm already good at hunting!"
+]
+},
+"building/infirmary": {
+"man": [
+"Me, a doctor? I'll kiss it better first, then ask somebody!",
+"I'll move the wounded into the sun! Bed and all!"
+]
+},
+"building/inn": {
+"man": [
+"Making new friends at the inn, and you call it work? Haha!",
+"How do I choose who signs? Everybody at the inn seems so nice!"
+]
+},
+"building/kitchen": {
+"man": [
+"Bread dough! I'm going to punch it, but lovingly!",
+"I'll cook you a soup so thick you can stand on it!"
+]
+},
+"building/laundry": {
+"man": [
+"Stand back when I wring out the sheets! It's going to rain!",
+"Wet sheets weigh loads! You've given me the best job in the fort!"
+]
+},
+"building/library": {
+"man": [
+"Want a book off the top shelf? I'll just lift you up!",
+"I'll put the big books with the big books! Sorted!"
+]
+},
+"building/mage-tower": {
+"man": [
+"A real wand! Which end do I wave?",
+"Me, a mage? Haha, wait till my muscles hear about this!"
+]
+},
+"building/mess-hall": {
+"man": [
+"Big plates for everyone, and the biggest for you!",
+"Anybody eating alone gets me sitting next to them!"
+]
+},
+"building/mine": {
+"man": [
+"I hit the rock, and there's presents inside? Haha, amazing!",
+"If a mine cart falls over, I'll just stand it up again!"
+]
+},
+"building/museum": {
+"man": [
+"When a visitor asks how old it is, I'll say very!",
+"Can I try on the old helmets when there aren't any visitors?"
+]
+},
+"building/pasture": {
+"man": [
+"Who gets to name the chickens? Is it me? Please be me!",
+"The bull and I are going to push each other! For fun!"
+]
+},
+"building/pillory-hall": {
+"man": [
+"Can I scratch their noses for them while they're stuck in there?",
+"I don't like the pillory. Everybody in it looks so sad."
+]
+},
+"building/port": {
+"man": [
+"You want somebody to push a ship into the sea? I've dreamt of this!",
+"Why don't big ships sink? I always sink!"
+]
+},
+"building/salon": {
+"man": [
+"All that perfume! Can I wear every bottle together?",
+"Am I allowed on the salon chairs? They've got such thin little legs!"
+]
+},
+"building/scriptorium": {
+"man": [
+"Which letter's your favourite? I'll write lots of it!",
+"Such a tiny pen! I'll use just two fingers, I promise!"
+]
+},
+"building/shrine": {
+"man": [
+"I'll pray really loudly, so the gods don't have to lean down!",
+"Does holy water know it's holy? Somebody should say!"
+]
+},
+"building/smithy": {
+"man": [
+"I hit the iron, and it turns into a spoon? Haha, I'm in!",
+"Hot in the smithy? Good! I've lost my shirt anyway!"
+]
+},
+"building/tailor": {
+"man": [
+"Can I leave the sleeves off? Arms like to breathe!",
+"I'm making you boots! Is it one for each foot?"
+]
+},
+"building/tavern": {
+"man": [
+"Anybody too drunk to walk, I'll carry them up to bed!",
+"Beer for you, beer for you, beer for everyone! Haha, I'm a natural!"
+]
+},
+"building/torture-chamber": {
+"man": [
+"Torturer? I've only ever tickled anyone. Would that do?",
+"That dark room needs a window! Shall I punch you one?"
+]
+},
+"building/tournament-grounds": {
+"man": [
+"Am I allowed to cheer for the other marksmen while I shoot?",
+"I'll pull that bow so far back, it'll say ow!"
+]
+},
+"building/watchtower": {
+"man": [
+"Just watch them work? I'd sooner climb down and lift something!",
+"If a thrall looks tired, can I climb down and swap with them?"
+]
+},
+"building/work-yard": {
+"man": [
+"Logs! You really know how to make a man happy!",
+"You need water from the well? Haha, I'll bring you the well!"
+]
+},
+"building/workshop": {
+"man": [
+"I'm building you a bench for two! I'll be the other person!",
+"Must I use the saw, or can I snap the planks?"
+]
+},
+"building/zoo": {
+"man": [
+"Which beast bites? I'm making friends with that one first!",
+"Who says they're strange beasts? I think they're beautiful!"
 ]
 }
 },

@@ -289,7 +289,7 @@
 "Is that so? Come and stroll beside me."
 ]
 },
-"out/The leader's shout | The front one, as they march": {
+"out/The shout as they leave | Anybody of the squad": {
 "man": [
 "This way! Or near enough!",
 "Out, out! We've had enough of walls!",
@@ -3057,12 +3057,26 @@
 "man": [
 "I could cross a whole mountain range on these legs.",
 "Huh. I never even planned on this.",
-"Race me to the far trees? I'm quicker now."
+"Race me to the far trees? I'm quicker now.",
+"Stronger, me? Who'd have guessed?",
+"I might try the steep side of everything now.",
+"Nobody pushed me to it. That's why it worked.",
+"I got strong like a river does, just by going.",
+"I could go all night now and still whistle.",
+"Does stronger mean more orders? I'd rather not.",
+"I was happy before, too. But this is nice."
 ],
 "woman": [
 "Carters always offered to carry my pack. Not any more!",
 "I feel like the morning after a storm.",
-"They warned me I'd come to harm out there. Hah!"
+"They warned me I'd come to harm out there. Hah!",
+"I jumped the ditch without a run-up!",
+"Something's come loose in me. I like it.",
+"Look how I've come on! I wasn't even trying.",
+"There's farther I can go now. I can feel it.",
+"I'm braver than last week. Where can I use it?",
+"Want to see how far I can throw a stone now?",
+"My brother always beat me at running. He wouldn't now."
 ]
 },
 "week/I could, but my heart isn't in it | Morale too low to level": {
@@ -3093,12 +3107,26 @@
 "man": [
 "See? I learn best when nobody stands over me.",
 "That came easy as floating downstream.",
-"Good. I can use this wherever I end up."
+"Good. I can use this wherever I end up.",
+"My hands just went and did it.",
+"Don't make me teach it. I'd only confuse people.",
+"I used to give up right about there.",
+"It was a chore. Now it's a stroll.",
+"I did it my own way round, and it worked!",
+"Maybe I'll get better still. Maybe I'll get bored.",
+"Nobody's ever called me skilled. Say it again?"
 ],
 "woman": [
 "I quit fretting over it, and now it works!",
 "Look how lightly I do it now!",
-"This would earn me a bed in any village."
+"This would earn me a bed in any village.",
+"It feels like dancing now.",
+"Watch, I can do it humming!",
+"I thought I'd be sick of it by now. I'm not.",
+"There's always a bit further to go with it. Good.",
+"No, I didn't practise. I played at it.",
+"I surprised myself. That's my favourite kind of week.",
+"Don't measure it. Just be glad with me!"
 ]
 },
 "week/My training is done": {
@@ -3117,12 +3145,26 @@
 "man": [
 "Could we have the next lesson up a tree?",
 "Sitting still for lessons makes my feet itch.",
-"I like learning. Just don't make me promise to finish."
+"I like learning. Just don't make me promise to finish.",
+"I learned more on the way home from lessons.",
+"I ran from my last teacher. This one I like.",
+"I've learned plenty, and I feel no heavier.",
+"Tests? Nobody said anything about tests.",
+"I listened all week. Well, most of each lesson.",
+"I turned up late, and they taught me anyway.",
+"Some of it stuck. We'll see which bits."
 ],
 "woman": [
 "More lessons tomorrow? Perhaps. If it's raining.",
 "My teacher says begin at the beginning. Must I?",
-"Open a window, and I'll learn anything."
+"Open a window, and I'll learn anything.",
+"I liked the bits my teacher hadn't planned.",
+"So many rules! Which can I bend?",
+"My teacher said wait. I'm not good at waiting.",
+"I want to try it out there, not in a lesson.",
+"Nobody rapped my knuckles. Lessons have changed.",
+"I nodded all week. I understood about Thursday.",
+"I learn like a goat eats. A bit from everywhere."
 ]
 },
 "week/I taught somebody": {
@@ -3141,60 +3183,130 @@
 "man": [
 "A whole week in one place! Did you see that?",
 "Good week's work. Now I want wind in my face.",
-"They wanted a steady man at home. Look, a steady week!"
+"They wanted a steady man at home. Look, a steady week!",
+"My hands are tired and my feet aren't. Odd feeling.",
+"I only stared out at the road twice.",
+"I like the fort after work. Everybody breathes out.",
+"Anyone fancy a stroll? I've worked all week.",
+"So that's how a working week goes. I'd forgotten.",
+"I didn't mind the work. Don't tell anybody.",
+"Pay me in a free afternoon, would you?"
 ],
 "woman": [
 "Do I look settled? I've only been working.",
 "I'm going to lie in the clover. I've earned it.",
-"Work's all right when I can see out."
+"Work's all right when I can see out.",
+"Swap me to something different next week? Anything!",
+"I kept thinking I'd slip off. Then I didn't.",
+"I've got a favourite corner here now. Oh dear.",
+"Work's over! Come and watch the sun go down.",
+"I sang all through my work. Did it bother anyone?",
+"I worked right through the good weather. Did you see those clouds?",
+"My hands know the job now. My head's been miles off."
 ]
 },
 "week/A week without a job": {
 "man": [
 "Nothing to do all week. I know every cloud by now.",
 "Even I can have too much idling.",
-"Got a message that needs carrying? I'm free."
+"Got a message that needs carrying? I'm free.",
+"No work all week. I whittled, I whistled, I'm done.",
+"Being free's no fun when everybody else is busy.",
+"I'd even take a job indoors. That's how bad it is.",
+"I like being idle when I choose it. I didn't.",
+"Did you forget me, or was it a kindness?",
+"I've napped in all the shade we've got.",
+"Somebody must have a ditch that needs looking at."
 ],
 "woman": [
 "With no work, I start looking at maps.",
 "Send me somewhere! I don't even mind where.",
-"Any errand will do. The farther, the better."
+"Any errand will do. The farther, the better.",
+"I followed a beetle all afternoon. That was my week.",
+"I was free all week, and it felt like waiting.",
+"I said I liked doing nothing. I was wrong.",
+"Who's got too much to do? I'll take some.",
+"I lay about so much, I got grass in my ears.",
+"Idling on the road is lovely. Here it's dull.",
+"I don't want orders. I want something to do."
 ]
 },
 "week/A week in bed": {
 "man": [
 "Next time, put my sickbed out in the grass.",
 "My boots have gone stiff from waiting for me.",
-"Are my legs still good? Walk to the gate with me."
+"Are my legs still good? Walk to the gate with me.",
+"A whole week flat. I've never held still that long.",
+"What was the weather like? Tell me all of it.",
+"Somebody trapped me in blankets. I forgive you.",
+"I lay listening to your footsteps. I was so jealous.",
+"I'm up! Don't tell me to lie down again.",
+"A bird came to my window. I talked its ear off.",
+"I'm no good at being ill. Sorry about the grumbling."
 ],
 "woman": [
 "That ceiling and I are finished.",
 "I've always healed alone before. This was kinder.",
-"I travelled miles in that bed with my eyes shut."
+"I travelled miles in that bed with my eyes shut.",
+"Tucked in so tight, I dreamt of ropes.",
+"I nearly climbed out on the third day.",
+"I wanted rain on my face, that's all. All week.",
+"My legs have forgotten how to skip. I'll remind them.",
+"I said I'd rest. I didn't say I'd like it.",
+"Lying there, I planned nothing at all. It passed the time.",
+"My visitors all smelled of outdoors. I sniffed them."
 ]
 },
 "week/Came home hurt": {
 "man": [
 "I've come back from farther off in worse shape.",
 "Will this slow me down? Tell me it won't.",
-"Patch me up, but don't shut me in."
+"Patch me up, but don't shut me in.",
+"It's staying in I mind, not the hurt.",
+"It felt much farther coming back than going.",
+"Anybody got a good stick I can lean on?",
+"I should've gone round. I always go round.",
+"I'm not made for being careful. Ow.",
+"Let the wound get some sun. That's what I do.",
+"Talk about somewhere nice. It takes my mind off this."
 ],
 "woman": [
 "Ouch. I was daydreaming, wasn't I?",
 "It hurts. Put me somewhere with a breeze.",
-"Don't say I shouldn't roam. I'd go again tomorrow."
+"Don't say I shouldn't roam. I'd go again tomorrow.",
+"This wound wasn't in my plans. Well, nothing is.",
+"I watched the sky all the way home. It helped.",
+"Don't fuss. Just sit outside with me a bit.",
+"No, I won't lie still. I've tried it.",
+"I thought I was quick enough. I wasn't.",
+"I've got a wound and a good story. Want the story?",
+"Carry my pack for a bit, would you? I'm hurting."
 ]
 },
 "week/Healed": {
 "man": [
 "All mended! I'm off to find a puddle to jump.",
 "Good as new. Which way's the wind blowing?",
-"Healed! Now I can climb trees again."
+"Healed! Now I can climb trees again.",
+"I didn't count the days. It just went.",
+"Was it the salve or the sunshine? Who knows?",
+"Nothing pulls when I stretch. Lovely.",
+"I'm going out, and I'm not saying when I'm back.",
+"Over the wall and back, and not one twinge.",
+"Whoever nursed me, I owe you a ramble.",
+"Ask me to do something silly. I'm healed!"
 ],
 "woman": [
 "The wound's gone! Let me out, let me out!",
 "Don't you dare say take it easy. I'm healed.",
-"I'd forgotten how light I feel without a wound."
+"I'd forgotten how light I feel without a wound.",
+"I can run down the stairs again! Listen out!",
+"I poked about for the sore spot. It's gone!",
+"Swimming! Now I can go swimming!",
+"It took as long as it liked, that wound.",
+"I did a cartwheel. Nothing fell off.",
+"Back out in the rain for me!",
+"No more bandages! I'm letting the air at me."
 ]
 },
 "week/Back from working for a client": {
@@ -3237,12 +3349,26 @@
 "man": [
 "Let me go foraging. I know which mushrooms are safe.",
 "I've slept in ditches and eaten better than this.",
-"I chewed a grass stalk and called it dinner."
+"I chewed a grass stalk and called it dinner.",
+"I've been hungry on the road. I didn't expect it here.",
+"I'll go fishing. I can't sit here listening to my belly.",
+"My stomach says move on. I'm arguing with it.",
+"Anyone know an orchard with a low wall?",
+"Free, I like. Hungry, I don't.",
+"One proper loaf, and I'd stop complaining.",
+"I ate nettles this week. They didn't go far."
 ],
 "woman": [
 "I'm too hungry even to daydream.",
 "Are any berries out yet? I'm starving.",
-"Hungry like this, I'd usually knock at a farmhouse."
+"Hungry like this, I'd usually knock at a farmhouse.",
+"I can't run on nothing. I tried.",
+"I came in off the road for the suppers, you know.",
+"Share an apple with me? I'm so hungry.",
+"I'd swap the sunset for a bowl of soup.",
+"I'm cross, and I'm never cross. Feed me!",
+"I keep chewing mint leaves. They're not fooling my belly.",
+"I gave my crust to a bird. I'm sorry about that now."
 ]
 },
 "week/Nothing to drink": {
@@ -3429,24 +3555,52 @@
 "man": [
 "Let the others have my share. I'm used to little.",
 "Getting low, like a stream in August.",
-"Lend me a cart. I'll bring some back, probably today."
+"Lend me a cart. I'll bring some back, probably today.",
+"I've run out of everything, one time or another.",
+"We'll manage without. I have, for years.",
+"I never did learn to store things up.",
+"I'll go and ask around. People like being asked.",
+"Use it up and see what happens! Why not?",
+"Don't look so worried. More always turns up. Usually.",
+"I'd trade my good knife for some more of it."
 ],
 "woman": [
 "Is a pedlar due? I'll watch from the wall.",
 "Shall I ask at the next village? I'd like to.",
-"Nearly out! That's usually when I pack my bag."
+"Nearly out! That's usually when I pack my bag.",
+"I'll fetch more, if nobody minds which way I go.",
+"On my own, I'd shrug. But there's all of you.",
+"We could do without it for a bit. Try it!",
+"Somebody over the hill must have plenty.",
+"Running out makes everybody whisper. I don't like it.",
+"You won't start locking cupboards, will you? Please don't.",
+"Can we share what's left and not fight about it?"
 ]
 },
 "week/A new building": {
 "man": [
 "I've never stayed long enough to see one finished.",
 "I'll sleep on its roof first, then look inside.",
-"Which way do the windows face? West, I hope."
+"Which way do the windows face? West, I hope.",
+"Who's taking the first chair in? I'll help.",
+"It smells new. Give it a month of people.",
+"It's handsome. I won't promise to stay in it.",
+"Birds will move in before we do. Let them.",
+"We've grown again. Is this a town yet?",
+"Can I carve a little bird by the door?",
+"I thought I'd mind another building. I don't."
 ],
 "woman": [
 "There used to be sky there. I'll miss it.",
 "Please say nobody's going to lock it at night.",
-"Has it got a back way out? I always check."
+"Has it got a back way out? I always check.",
+"Which door do we prop open? All of them!",
+"Somebody should dance in there before it fills up.",
+"I ran my hand along the whole wall. All new!",
+"Plant something that climbs up it. Soon!",
+"It makes the fort look settled. Am I?",
+"New walls make me nervous. Show me the windows.",
+"I got lost on my way past it. Wonderful!"
 ]
 },
 "week/A building got better": {
@@ -3465,12 +3619,26 @@
 "man": [
 "First one ever! I just followed my nose.",
 "I made it by an open window. That helped.",
-"I'd like it to see a bit of the world."
+"I'd like it to see a bit of the world.",
+"I was going to make something else, I think.",
+"Look what turned up in my hands!",
+"It hasn't got a name. There's no hurry.",
+"Nobody said I couldn't, so I did.",
+"I've never left anything behind me before. This might do.",
+"Is it useful? Who knows? I like it.",
+"I stopped when it looked happy."
 ],
 "woman": [
 "I sat still and made that. Me!",
 "I saw something like it on the coast, so I tried.",
-"You have it. I made it, but I lose things."
+"You have it. I made it, but I lose things.",
+"I didn't follow any pattern. There wasn't one!",
+"I woke up wanting to make it, so I did.",
+"Somebody will do it better. I don't mind a bit!",
+"Turn it upside down. It's good that way too.",
+"Give it to a traveller. I'd like that.",
+"What shall I make next? Something odder.",
+"I'm not selling it. Well... who knows?"
 ]
 },
 "week/We finished somebody's order": {
@@ -6065,6 +6233,1278 @@
 "It's puckered all over. I wanted it to hang loose.",
 "The cloth frayed while I was gazing about.",
 "Somebody patient should've sewn this. I'm not them."
+]
+},
+"leave/mod/blood-moon": {
+"man": [
+"I'd still sleep out under that red moon. Who's with me?",
+"Nobody tells that moon what colour to be. Lovely.",
+"Red moon! I want to see it in a puddle."
+],
+"woman": [
+"I've followed white moons for miles. Why not a red one?",
+"Moon's made them tougher? Let's take the long way.",
+"Go on, moon, be red!"
+]
+},
+"leave/mod/bounty-on-an-enemy": {
+"man": [
+"Bounty gold's heavy. I'll have to spend it on the way.",
+"A price on them, and nowhere left to wander. Poor devils.",
+"I've dodged a toll or two. Would that get me a bounty?"
+],
+"woman": [
+"Extra for these ones? Why not?",
+"Who pins up bounties? I only read about fairs.",
+"Wanted posters never get the nose right. Check before you grab anyone!"
+]
+},
+"leave/mod/dread-fog": {
+"man": [
+"I can't see the next hill. I hate this fog.",
+"This fog's got into my legs. They never tire!",
+"Get lost in the fog with me. Why not?"
+],
+"woman": [
+"Blow away, fog! You've stayed long enough!",
+"Double pay, but this fog's like walking indoors.",
+"Half my strength gone, and I only wanted a walk."
+]
+},
+"leave/mod/enemy-on-the-rise": {
+"man": [
+"I used to walk for days without meeting one of them.",
+"They're spreading everywhere. Even I don't get about that much.",
+"More of them? Who let them all out?"
+],
+"woman": [
+"So many of them now! Leave us some road!",
+"If they keep growing, I can't sleep in the open.",
+"Stronger every week? Then why not go today?"
+]
+},
+"leave/mod/faction-s-region": {
+"man": [
+"If that country likes us, we can wander in any time.",
+"Is there a border? I never notice them.",
+"I'd like their country to forget my name and remember my whistling."
+],
+"woman": [
+"I want to hear what they sing on their roads.",
+"Be nice in their country. I might stay a year.",
+"Teach me a rude word from their country, somebody!"
+]
+},
+"leave/mod/land-in-danger": {
+"man": [
+"Nobody should be scared of their own road. Come on!",
+"I hope somebody there let the horses loose in time.",
+"Folk there daren't open their doors. I can't bear that."
+],
+"woman": [
+"I'd have run from there. They stayed. I want to meet them.",
+"Once that land's safe, I'm walking all of it.",
+"Trouble all over there? I'm still going."
+]
+},
+"leave/mod/land-s-good-week": {
+"man": [
+"So much money, and they'll stay home counting it.",
+"With that much gold about, somebody's surely hired a fiddler.",
+"Lucky people over there! I hope they buy themselves some idle days."
+],
+"woman": [
+"With their money, I'd buy a boat.",
+"I'd never carry a purse that full. Good for them, though.",
+"Money everywhere over there! Will anybody still pick blackberries?"
+]
+},
+"leave/mod/ambush": {
+"man": [
+"They're waiting on the road? Then let's not use it.",
+"They can't guess where I'll walk. I don't know myself.",
+"Crouching all day, just for us? Poor things."
+],
+"woman": [
+"I hate being expected. Let's turn up somewhere else.",
+"Who fancies strolling round behind them?",
+"When the birds go quiet, they're near. I've slept out enough."
+]
+},
+"leave/mod/ethereal": {
+"man": [
+"Half mist! Nobody could ever lock them in.",
+"What's it like, drifting about like that? I'd love a go.",
+"Misty enemies! Do they vanish when the sun's out?"
+],
+"woman": [
+"Come on, wind! Blow these misty ones away!",
+"Hit the bit that isn't mist, whichever that is.",
+"My arm's going to come out damp, isn't it? Misty things!"
+]
+},
+"leave/mod/fast": {
+"man": [
+"What's their hurry?",
+"Two blows to my one? I don't rush for anybody.",
+"Spread out! They can't be quick in every direction."
+],
+"woman": [
+"Imagine how far you'd get, being that quick!",
+"Quick ones! Don't stand still, drift about a bit.",
+"Two blows before I've blinked? Somebody teach them to dawdle!"
+]
+},
+"leave/mod/fire-touched": {
+"man": [
+"I sleep beside fires. I've never had one hit me.",
+"Burning ones? Let's find a river to fight in. Why not?",
+"Keep them off dry grass! Fire outruns everybody."
+],
+"woman": [
+"With fire like that inside, I'd sleep out every night.",
+"Burn my arms if you must, not my feet!",
+"Burning fists! I'm going in with wet hair."
+]
+},
+"leave/mod/frenzied": {
+"man": [
+"Did somebody keep them shut up? I'd go mad too.",
+"Give the mad ones room. They might rush right past.",
+"All that raging. Has anyone shown them a nice view?"
+],
+"woman": [
+"Mad as bulls, are they? I'm good at climbing trees.",
+"I've danced like that at harvest fairs. Nobody got hurt, though.",
+"Mad with rage, and who wound them up? I'd blame them."
+]
+},
+"leave/mod/frost-touched": {
+"man": [
+"Not my toes, frosty ones! I need them!",
+"Stamp and sing, everybody, or those icy fists will stiffen us!",
+"Icy hands on them? I'm a summer creature. I protest!"
+],
+"woman": [
+"I've woken up with frost on me. This sounds worse.",
+"After these icy ones, who's coming south with me?",
+"Frosty fists! I'm stuffing dry grass down my boots."
+]
+},
+"leave/mod/herculean": {
+"man": [
+"With strength like that, I'd pull down every gate.",
+"One of those brutes could throw me over the next hill.",
+"Blows worth two? I'll be somewhere else."
+],
+"woman": [
+"Those brutes hit double. Nobody has to stand there!",
+"That strong, and somebody still orders them about, I bet.",
+"I'm light on my feet. Is that enough for such brutes?"
+]
+},
+"leave/mod/hex-skinned": {
+"man": [
+"A curse they can't take off? That's worse than a collar.",
+"I've slept in cursed barns. Cursed skin's new.",
+"Who put that hex on them? I'd have some questions."
+],
+"woman": [
+"I don't want their hex. I travel light.",
+"Crack that hex, and they might even thank us. Who knows?",
+"Did they ask for that hex? I wouldn't wear it for anyone."
+]
+},
+"leave/mod/iron-skinned": {
+"man": [
+"Iron all over? They'll never feel a breeze.",
+"Iron skin! I'd sink in the first river.",
+"Rain on iron skin! What a racket. I'd enjoy that."
+],
+"woman": [
+"I don't fancy iron skin today. Could we do it tomorrow?",
+"I'll drum on that iron skin until it splits. Any tune you like!",
+"Skin like a locked door. I take that personally."
+]
+},
+"leave/mod/ironclad": {
+"man": [
+"Somebody buckles them in every morning. I'd run away.",
+"Plate eats half my blows. I may wander off.",
+"Armour to the eyebrows! How do they scratch?"
+],
+"woman": [
+"Shut up in armour, head to foot? No, thank you!",
+"Let's see them climb a stile in all that plate!",
+"There's always a gap in armour. I'll wander round till I find it."
+]
+},
+"leave/mod/mirrored": {
+"man": [
+"Casters, have a day off! Magic only bounces back.",
+"Cast sideways, would you? I'd like my eyebrows kept.",
+"Casters, throw flowers! I'd like to see flowers come flying back."
+],
+"woman": [
+"Even prayers get turned away? That's not very welcoming.",
+"Sing at them instead! A song can bounce all it likes.",
+"Magic goes out and comes back. I only ever manage the going."
+]
+},
+"leave/mod/poisonous": {
+"man": [
+"One scratch, and it'll ache for miles.",
+"One scratch could spoil a whole week of idling. Careful, everybody!",
+"No licking your fingers after, you lot! I always do."
+],
+"woman": [
+"Snakes let you go past. Why can't these poisonous ones?",
+"I want clean stream water for any scratch. Listen out for one!",
+"Bees sting, but you get honey. What does this poisonous lot give?"
+]
+},
+"leave/mod/radiant-skinned": {
+"man": [
+"Holy light? I should've sat through one sermon.",
+"Heaven gave them that light? It gave me good feet.",
+"Shining skin! They'd never manage to sneak out at night."
+],
+"woman": [
+"Shining like a chapel window! Somebody has to throw the stone.",
+"All that kneeling, just to get a shine like that? Not me.",
+"Squint and swing! That holy shine can't last."
+]
+},
+"leave/mod/regenerating": {
+"man": [
+"Cut a willow, it sprouts. They're the same, by the sound of it.",
+"Puddles close up like that when you pull your foot out.",
+"I had a tent like that. No, I wished I had."
+],
+"woman": [
+"Their cuts close up? I don't like anything that shuts.",
+"Nobody stroll off for a breather. They'll mend!",
+"No scars at all? How do they remember where they've been?"
+]
+},
+"leave/mod/resistant": {
+"man": [
+"Only half my blows count? I wasn't counting anyway.",
+"They'll shrug at us. Throw whatever you like! Why not?",
+"I shrug at rain. They shrug at swords. I'm impressed."
+],
+"woman": [
+"Nothing bothers them much. I'd like them, any other day.",
+"I'd better mean it today. They'll only feel half.",
+"What do they mind, if they don't mind being hurt?"
+]
+},
+"leave/mod/storm-touched": {
+"man": [
+"Lightning, shut up in somebody's fists? Let it loose!",
+"I've watched storms from every hill. Never fought one.",
+"Lightning people! Will the air smell of rain near them?"
+],
+"woman": [
+"A storm moves on by morning. Will these shocking ones?",
+"If they shock me, I'll dance. Why not join in?",
+"Lightning once hit a barn I slept in. I still tingle."
+]
+},
+"leave/mod/strong": {
+"man": [
+"I'd hate being stuck in bed. Don't let them thump me.",
+"Stay loose when those heavy blows come. Bend a little.",
+"They thump like barn doors in a gale. I've met those doors."
+],
+"woman": [
+"Big heavy blows! Be a feather, everybody. Float!",
+"I ride with the wind in a gale. I'll try that with them.",
+"Somebody that strong should be rolling boulders for fun."
+]
+},
+"leave/mod/thorns": {
+"man": [
+"I know brambles. Go slowly and don't pull.",
+"All those thorns, and do they get berries? Who knows?",
+"I've slept in a hedge. Thorns and I get along."
+],
+"woman": [
+"Thorns all over! Where do they lie down?",
+"Pricked every time I hit one? I'm not promising many.",
+"Thorns never kept me out of a field. Come on!"
+]
+},
+"leave/mod/tough": {
+"man": [
+"Twice as long? I wouldn't know, I've no clock.",
+"Tough as old roots, these. Let's start digging.",
+"Will they take until supper? Until Tuesday? I can't picture it."
+],
+"woman": [
+"Long fight coming. Let's pick a spot with a view.",
+"Who'll sing while we wear these tough ones down?",
+"If they're still standing at sunset, I'm having a nap."
+]
+},
+"leave/mod/undying": {
+"man": [
+"Even death couldn't keep them in. I quite admire that.",
+"Do they get up hungry? I always do.",
+"They get a second go at a morning. I'm a bit jealous."
+],
+"woman": [
+"If they rise again and just leave, let them go.",
+"Dandelions do that. You pull them up, and there they are again!",
+"Maybe they'd forgotten something. Is that why they get up again?"
+]
+},
+"leave/mod/vampiric": {
+"man": [
+"Living off other people's lives? Go and get your own!",
+"Blood drinkers! I thought pond leeches were bad enough.",
+"Drinking from a stream's free. Why would they want me?"
+],
+"woman": [
+"My life's mine. Nobody gets a sip of it.",
+"What would my blood taste of? Rain and blackberries, I hope.",
+"Midges take a sip and go. Why can't they?"
+]
+},
+"leave/odd/alchemy": {
+"man": [
+"Mix it outdoors, would you? Bottled smells make me restless.",
+"Can anybody brew a potion for tired feet?",
+"A powder that smells of rain! Somebody make me that."
+],
+"woman": [
+"Pinch of this, pinch of that. Who knows what we'll brew?",
+"I want to see a powder turn blue. Only that.",
+"Who first drank from a bubbling bottle? I like them already."
+]
+},
+"leave/odd/animal-handling": {
+"man": [
+"Take the halter off and see if it follows you.",
+"Nobody ask me to shut a cage today.",
+"A donkey won't budge until it wants to. I respect that."
+],
+"woman": [
+"Ask the horse where it wants to go. Why not?",
+"Animals don't care what day it is. I'll like this job.",
+"Can we take the animals out for a run after?"
+]
+},
+"leave/odd/artistry": {
+"man": [
+"Play something with no ending. We'll stop when we're hungry.",
+"A ferryman taught me a tune. I only kept the middle.",
+"Sing it differently each time! Who'd know?"
+],
+"woman": [
+"Dance in the street, not on a stage!",
+"Somebody paint me a road going over a hill.",
+"Being somebody else till teatime? I could fancy acting."
+]
+},
+"leave/odd/athletics": {
+"man": [
+"Climbers, tell me what you can see from the top!",
+"Running with nobody chasing you! That's the best sort.",
+"Must we lift rocks? They look happy where they are."
+],
+"woman": [
+"First wall we come to, I'm climbing it. Why not?",
+"I balanced on all the fences between home and the sea.",
+"Run because it feels nice, not because somebody's counting!"
+]
+},
+"leave/odd/cooking": {
+"man": [
+"No recipe! Smell it, then throw something in.",
+"Best soup I ever had came from a stranger's pot.",
+"Cook it on an open fire, not in some stuffy kitchen!"
+],
+"woman": [
+"I'll pick whatever's growing by the road. Cooks, you decide.",
+"Why does lunch have to be at noon, cooks?",
+"Salt it till I can taste the sea!"
+]
+},
+"leave/odd/crafting": {
+"man": [
+"Build something with wheels on, carpenters!",
+"Forget the door, builders. Just leave a gap.",
+"I'd build a bridge before I'd build a house."
+],
+"woman": [
+"A raft! Tell me somebody wants a raft built.",
+"Leave it a bit crooked, carpenters. It's friendlier.",
+"Hammering in one spot all day? I'll go and fetch nails."
+]
+},
+"leave/odd/doctor": {
+"man": [
+"I'll tell the sick about the roads I've seen.",
+"Would a splint float? I'd want to go swimming with mine.",
+"Crutches! I'll cut some from a good ash tree."
+],
+"woman": [
+"Don't tell the patients how many days in bed. Please.",
+"I'll bring the sick something green to look at.",
+"Lavender, honey, a good yawn. That's the medicine I like."
+]
+},
+"leave/odd/intimidation": {
+"man": [
+"I've been glared at in most towns. It never took.",
+"Frighten people for a living? Only today, then.",
+"Shouting never made me stay anywhere. Maybe it'll work on them."
+],
+"woman": [
+"My brother did a scary face. I laughed each time.",
+"Look fierce first, then we'll all go paddling.",
+"Who frightens best? I want to see it from behind a tree."
+]
+},
+"leave/odd/leadership": {
+"man": [
+"Give me an order and we'll see. Who knows?",
+"Geese take turns at the front. Why don't leaders?",
+"A leader? I thought we were just all heading the same way."
+],
+"woman": [
+"Take charge if you like. I'll be somewhere about.",
+"Starlings turn all together, and nobody shouts. Couldn't we?",
+"Shout if you must, captains. I answer better to a whistle."
+]
+},
+"leave/odd/lore": {
+"man": [
+"Old maps! Tell me there'll be old maps.",
+"Find me a legend where nobody wants the crown.",
+"Read it under a tree, scholars! Books need air too."
+],
+"woman": [
+"I argue with signposts. I'll argue with books too.",
+"Start at the last page, scholars. Why not?",
+"Do old books say what the roads used to be called?"
+]
+},
+"leave/odd/mining": {
+"man": [
+"How do miners know it's evening? I'd hate to miss it.",
+"Ask the miners if moles ever get bored.",
+"I want a hat with a candle on it. That's my whole reason."
+],
+"woman": [
+"Bring me a pebble from the very bottom, diggers.",
+"Somebody shout down the shaft what the clouds are doing!",
+"I'll sing down the shaft first and see what sings back."
+]
+},
+"leave/odd/nature": {
+"man": [
+"Which root can you chew on the road? Show me.",
+"I drop seeds wherever I go. Never see what comes up.",
+"Smell the soil before you plant. It changes with the weather."
+],
+"woman": [
+"No straight rows, gardeners! Plants hate it.",
+"Moss between my toes! I'm going to like this job.",
+"Roots hold you in one place. How do plants stand it?"
+]
+},
+"leave/odd/negotiation": {
+"man": [
+"Bargain for a ride on their cart as well!",
+"I swapped a good knife for a pear once. Best bargain.",
+"Talk prices while you walk. Tables make people mean."
+],
+"woman": [
+"Don't sign anything for me, bargainers! Not even a week!",
+"Coins are heavy. Haggle for peaches, would you?",
+"Stroll off while they're still haggling! I hear it works."
+]
+},
+"leave/odd/roguery": {
+"man": [
+"Pick the lock, then leave it open for somebody.",
+"I left by the window for years. Nobody heard me sneak.",
+"Need a lie? Say I'm a shepherd. I usually do."
+],
+"woman": [
+"Somebody locked up in there? Steal them first!",
+"Show me how locks work. I never want to be shut in.",
+"Go barefoot, sneaks! You'll feel which boards creak."
+]
+},
+"leave/odd/smithing": {
+"man": [
+"No chains, smiths. I won't carry chains.",
+"Could you hammer me a little bell for my walking stick?",
+"Hot iron goes wherever it's pushed. Poor stuff."
+],
+"woman": [
+"Make hinges, smiths, and never mind the bolts!",
+"A forge sounds best from across a field.",
+"Bend the iron into something nobody ordered! Why not?"
+]
+},
+"leave/odd/survival": {
+"man": [
+"No roof, no walls! Why can't all jobs be like that?",
+"Follow any track you like. Something had a reason to go.",
+"Undo the snares before we leave, would you?"
+],
+"woman": [
+"Who can smell rain coming? I love that smell.",
+"Living wild was my plan, back when I had one.",
+"Dew on a leaf, that's breakfast to a snail. Maybe to us!"
+]
+},
+"leave/odd/tailoring": {
+"man": [
+"Stitch me a sail, tailors! I'll find the boat.",
+"Loose seams, please. I like to swing my arms.",
+"Must we sit to sew? Couldn't we stitch and stroll?"
+],
+"woman": [
+"Sew a tent, something that folds up small!",
+"Don't hide the patches! I like seeing where things tore.",
+"Cut the cloth without measuring. Who knows what you'll get?"
+]
+},
+"leave/odd/catfolk": {
+"man": [
+"Catfolk, which way's the desert market? I might go tomorrow.",
+"Nobody calls catfolk to heel. I do admire that.",
+"Do catfolk really nap whenever they fancy? Sensible people."
+],
+"woman": [
+"A tail for balance! Catfolk could cross any roof.",
+"Catfolk, do you choose a road by smell or by whim?",
+"The client wants catfolk by a certain hour? Good luck!"
+]
+},
+"leave/odd/dragonkin": {
+"man": [
+"Do dragonkin ever leave a vault open? Just for a bit?",
+"So much gold to guard. When do dragonkin go out?",
+"Dragonkin, do horns whistle in a high wind?"
+],
+"woman": [
+"Somebody should hang flowers on dragonkin horns. Why not?",
+"Do dragonkin scales warm up like stones? Who knows?",
+"Too proud to get lost, dragonkin? I'll show you how."
+]
+},
+"leave/odd/easterner": {
+"man": [
+"Easterners plan the whole year? I can't plan breakfast.",
+"Did the old Empire leave any roads unfinished, Easterners?",
+"Easterners, what happens when you turn up late?"
+],
+"woman": [
+"An Easterner made me tea once. It took all afternoon. Lovely.",
+"Take one day off from discipline, Easterners. Why not?",
+"I'd like an Easterner to show me how they sit so still."
+]
+},
+"leave/odd/elf": {
+"man": [
+"Centuries beside one tree? Elves, go and see the sea!",
+"Elves, what was here before the roads?",
+"No hurrying an elf. I could get used to that."
+],
+"woman": [
+"Do elves mind people climbing the great trees? I'd ask first.",
+"With an elf's years, you could see everywhere twice!",
+"I'll hush too, elves. I like hearing leaves."
+]
+},
+"leave/odd/northerner": {
+"man": [
+"Any room in a longship for somebody going nowhere special?",
+"Northerners just point the boat and go. I like that.",
+"Snow hides the road up there. How do Northerners choose?"
+],
+"woman": [
+"Northerners, what's past the last of the snow?",
+"Northerners get fresh snow to walk on. Nothing's better.",
+"Whole winters indoors, Northerners? I'd climb out of the chimney."
+]
+},
+"leave/odd/orc": {
+"man": [
+"Orcs, does the Horde ever stop anywhere for good?",
+"Nobody tells an orc to lower their voice. Good!",
+"I shared a road with some orcs once. Great singing."
+],
+"woman": [
+"Could an orc lift me up to see over the trees?",
+"Yell across the valley, orcs! I want the echo.",
+"When the Horde moves, can an orc stay behind?"
+]
+},
+"leave/odd/southerner": {
+"man": [
+"Southerners, which island has nobody on it?",
+"No fences at sea! Southerners have the right idea.",
+"I'd swap my boots for a boat any day, Southerners."
+],
+"woman": [
+"Southerners, who picks the harbour, you or the wind?",
+"Some Southerner's taking me sailing. I haven't asked yet.",
+"Does dry ground feel dull after a deck, Southerners?"
+]
+},
+"leave/odd/westerner": {
+"man": [
+"Westerners, what's the rank for somebody just passing by?",
+"Leave the drawbridge down, Westerners, and we'll be friends.",
+"Can a knight just stop being one, Westerners?"
+],
+"woman": [
+"May I sit on a castle roof, Westerners?",
+"Born a lord, and you have to stay one? Poor Westerners!",
+"Westerners, do your banquets have dancing, or only speeches?"
+]
+},
+"leave/odd/wolfkin": {
+"man": [
+"Does a pack mind if somebody strays, wolfkin?",
+"Wolfkin always notice who's missing. I'd never have got out.",
+"Run ahead, wolfkin! I'll catch you up, or I won't."
+],
+"woman": [
+"Who picks the road in a pack, wolfkin? Take turns!",
+"Howl from the next hill, wolfkin! I'll find you.",
+"Snow or mud, which is better to roll in, wolfkin?"
+]
+},
+"leave/land/desert": {
+"man": [
+"No signposts in the desert! Pick a dune and go.",
+"The wind wipes our footprints off the sand. Perfect.",
+"Water's the one thing I'll plan for. Fill up!",
+"Has anybody counted the dunes? I hope not.",
+"Roasting by day, freezing by night. Make up your mind, desert!"
+],
+"woman": [
+"I want to sit on the tallest dune and do nothing.",
+"Nobody owns a desert. Who'd put a fence round sand?",
+"Hot sand between my toes!",
+"Wells, camels, strangers sharing shade. I could live like that.",
+"Follow the camel caravans with me afterwards! Why not?"
+]
+},
+"leave/land/forest": {
+"man": [
+"Ask the forest birds the way. You'll get ten answers.",
+"I lived on woodland berries until I got bored.",
+"Trees, trees, trees. I'll miss the sky a little.",
+"Take the mossy path! It's kinder.",
+"Call me back if I drift off after a deer."
+],
+"woman": [
+"I'm going up the tallest tree to look out.",
+"Boots off for the moss!",
+"Woods never look the same on the way back. Good.",
+"Which bird sounds like laughing? I've chased it through woods for years.",
+"Anybody want to get lost in the trees with me?"
+]
+},
+"leave/land/hills": {
+"man": [
+"Green slopes, and always another behind. I'll never stop!",
+"Sheep have the right life. Up, down, chew, look about.",
+"Over the top, not round! I want the view.",
+"I whistle better going downhill. You'll hear.",
+"Hill shepherds give you cheese and ask you nothing."
+],
+"woman": [
+"Up on the tops, lie back and watch clouds with me.",
+"I can never choose which slope to run down.",
+"Hilltop wind! Let it mess everything up!",
+"From a hilltop, I pick a village and just go.",
+"Race a sheep with me! They're quicker uphill than you'd think."
+]
+},
+"leave/land/jungle": {
+"man": [
+"Jungle paths grow over behind you. Nobody could fetch me back.",
+"Don't chop more creepers than you must. They were there before us.",
+"Something will hoot all night. I'll hoot back.",
+"Jungle fruit I can't name! Who'll try it with me?",
+"Jungle rain's warm. Stand in it, why not?"
+],
+"woman": [
+"Creepers grab my ankles. I don't like being held.",
+"Follow a butterfly! It's as good as a jungle path.",
+"Are jungle leaves big enough to live under? I'd move in.",
+"Too hot to hurry in the jungle. Suits me.",
+"Monkeys do as they please all day. I'm going to watch."
+]
+},
+"leave/land/marsh": {
+"man": [
+"Ground that can't make up its mind! I like marshes.",
+"Poke it with a stick! Mud doesn't let go.",
+"Midges follow me everywhere. They're the only company I mind.",
+"Could we borrow a flat boat? I'd drift through those reeds.",
+"The frogs sing for nobody, and they don't stop. I'll join in."
+],
+"woman": [
+"Mud up to our knees! Roll everything up!",
+"Anything that sucks at my feet scares me. Bogs, mostly.",
+"Jump from tussock to tussock with me!",
+"Herons stand in one puddle all morning. How do they bear it?",
+"Don't follow the little lights over the marsh. I nearly did."
+]
+},
+"leave/land/mountains": {
+"man": [
+"There's always a way over a mountain. Goats showed me.",
+"Clouds below us! I've dreamt of that.",
+"Hug the rock on the narrow bits. View later!",
+"Water straight off the mountain. Best drink there is.",
+"Who made a path up there? Somebody restless, I bet."
+],
+"woman": [
+"Steep paths make me giddy, and I go up anyway.",
+"Eagles get the whole mountain and pay nobody.",
+"Don't rope me up! Well... maybe over the drops.",
+"Is there a pass through the peaks? I want the other side.",
+"Thin air makes me giggle. Just push me along."
+]
+},
+"leave/land/plains": {
+"man": [
+"Sky right down to the grass! I can breathe already.",
+"Straight on for miles? I'll zigzag.",
+"Wild horses live on plains like that. I'd join them.",
+"All that grass, and not one wall. Beautiful.",
+"Which way across the plains? Any way! That's the joy."
+],
+"woman": [
+"Flat grass all round! I'm going to run till I drop.",
+"Wind at our backs, please! I'll go where it blows.",
+"Somebody bring a kite! It's flat and windy out there.",
+"On the plains, you see rain coming hours before. Lovely.",
+"Cloud shadows race over all that grass. I'm chasing one!"
+]
+},
+"leave/land/riverlands": {
+"man": [
+"Race sticks under the bridges with me!",
+"I followed a river to the sea. Took me all summer.",
+"Rivers never ask where they're going. Good company.",
+"Tickle a trout, anyone? I'll show you how.",
+"Does a ferryman need a hand? I'd do it for a week."
+],
+"woman": [
+"So many rivers! I'm swimming in the second.",
+"I want to float downstream on my back. Nobody steer me.",
+"Which bank's better? I'll just cross back and forth.",
+"Feet in a stream, bread in my hand. That's all I want.",
+"Mill wheels turn and turn, and never get anywhere. Poor things."
+]
+},
+"leave/land/savanna": {
+"man": [
+"Herds just get up and go. That's how to live.",
+"Lions don't scare me much. Fences do.",
+"I want to see giraffes with my own eyes.",
+"One lone tree, and all the animals share it. I like that.",
+"Dry grass hisses all day long there. It sends me into daydreams."
+],
+"woman": [
+"Run with the zebras! Who'd stop us?",
+"Dry grass and lions. I'll stop humming, then.",
+"Swallows spend winter there, among the lions. Brave little things.",
+"Too hot? Flop down like a lion. Why not?",
+"I hope the elephants are on the move. I'd tag along."
+]
+},
+"leave/land/taiga": {
+"man": [
+"Pines and pines and no end to them. Wonderful.",
+"One wolf, out on its own. That's who I'd like to meet.",
+"It's so quiet in the pines, I can hear myself think.",
+"Trappers don't bolt their huts in the snow woods. Good people.",
+"Lost me among the pines? Whistle. I might whistle back."
+],
+"woman": [
+"Snow under the pines till summer? I left home for less!",
+"A sledge! Who'll pull and who'll ride?",
+"I want my hair to smell of pines for a week.",
+"Pines all look alike. I won't know where we've been.",
+"Wolves, I'm only passing through your pines!"
+]
+},
+"leave/land/tundra": {
+"man": [
+"No path, no tree, no fence. Only snow. I'm happy.",
+"Where does that icy wind start? I'd go and look.",
+"Reindeer never settle anywhere. I understand them.",
+"Too much snow in your face? Go sideways!",
+"Snow that nobody's shovelled! I like the tundra already."
+],
+"woman": [
+"Not even a bush out there! I miss flowers already.",
+"Green lights dance over the frozen north. I'm sitting up!",
+"White ground, white sky. Which way's up? Who cares?",
+"Geese choose to nest in that frost. I'd love to ask why.",
+"My toes want to go south. I'm not listening."
+]
+},
+"leave/land/volcanic": {
+"man": [
+"Even the ground runs off there! I like lava.",
+"Warm rock to lie on! My back's been asking.",
+"I move on when a mountain smokes. Nobody has to tell me.",
+"Lava goes where it wants. Get out of its way!",
+"Who settles down beside a volcano? I have to ask them."
+],
+"woman": [
+"Hop, don't stand! That ground cooks your soles.",
+"Hot springs! There must be hot springs!",
+"I like grass. All that black rock makes me sad.",
+"Glowing lava! I'll look till my eyes water.",
+"Cold lava's brand new land. Who wants to step on it with me?"
+]
+},
+"leave/land/wasteland": {
+"man": [
+"All those soldiers, ordered to die in a field. It's horrid.",
+"Broken walls! At least the wind gets through now.",
+"I don't dawdle on dead ground. You'll see me hurry.",
+"Somebody farmed that grey land. I wonder where they went.",
+"One green weed in that dead ground, and I'll cheer."
+],
+"woman": [
+"Why fight over a field till nothing grows there?",
+"Old walls, all fallen down! Nobody's kept in any more.",
+"No birds, no grass... I might hold somebody's hand there.",
+"Can we camp past the battlefields? I don't mind going on.",
+"I'd carry a flower through all that grey. Pick me one!"
+]
+},
+"leave/land/waterside": {
+"man": [
+"The sea! Nobody can tell me where that ends.",
+"Boats, and maybe nobody minding them... I'm only saying.",
+"Salt air makes me want to go. Don't wait up.",
+"Skim stones on the sea with me till our arms drop off!",
+"Sit on a rock until the tide says shift. That's my plan."
+],
+"woman": [
+"Gulls just hang on the wind all day. Teach me!",
+"I want a bottle washed up with no name in it.",
+"The tide goes out, and nobody tells it off.",
+"Watch me near the boats. I've sailed off before.",
+"I'm going to chase the foam and let it chase me!"
+]
+},
+"building/alchemy-lab": {
+"man": [
+"I'll brew what I feel like. You might get soap.",
+"Who thought of boiling ash for soap? I'd like to try."
+],
+"woman": [
+"I'll mix elixirs, but none that cures itchy feet.",
+"Powders in all colours? I'll mix two and see who coughs."
+]
+},
+"building/apothecary": {
+"man": [
+"Good medicine grows in ditches. I'll go and pick some.",
+"A spoonful of medicine, and go outside. That's my advice to everyone."
+],
+"woman": [
+"Tea I can do. Peppermint, nettle, whatever I pass.",
+"Bandages by the yard? I'd get tangled. Well, why not?"
+]
+},
+"building/armory": {
+"man": [
+"Polish swords that never go out? They want an outing.",
+"Must the shields hang in rows? I'd mix them up."
+],
+"woman": [
+"Me, quartermaster? I've never owned more than one knife.",
+"I'll polish the axes until I get bored. Fair?"
+]
+},
+"building/atelier": {
+"man": [
+"Clay! I never know what it'll be till it's done.",
+"I carve little figures. They usually come out as birds."
+],
+"woman": [
+"No portraits, please. People have to hold still for them.",
+"I'll weave you a rug with no pattern. Why not?"
+]
+},
+"building/bathhouse": {
+"man": [
+"I wash in the rain, mostly. Hot water, you say?",
+"Folk can soak as late as they like. I'm not ringing bells."
+],
+"woman": [
+"Warm water, and nobody in a hurry. I'm yours till Friday.",
+"Bathers talk about where they've been. I'll bring towels and listen."
+]
+},
+"building/brewery": {
+"man": [
+"Will I still be here when the wine's ready? Who knows?",
+"Beer bubbles along by itself, doesn't it? My sort of work."
+],
+"woman": [
+"I'll put elderflowers in the mead, or whatever's out.",
+"Juice is ready the same day. Can I start with juice?"
+]
+},
+"building/broker-s-hall": {
+"man": [
+"Teach captives to obey? I never learnt it myself.",
+"I ran from people who talked like a handler. Now it's me?"
+],
+"woman": [
+"I can't even tell a dog to sit. Captives?",
+"I say please to doors. How would I teach obedience?"
+]
+},
+"building/captive-market": {
+"man": [
+"Selling people... I need some air. Then we'll talk.",
+"You'd trust me with captives' keys? I might lose them."
+],
+"woman": [
+"What does a person cost? I don't want to learn.",
+"I'll ask each captive where they'd go, before they're sold."
+]
+},
+"building/colosseum": {
+"man": [
+"I'll be your gladiator, if the arena gate's off the latch.",
+"The crowd can yell. I pick when I've finished fighting."
+],
+"woman": [
+"Gladiator? For a bit. I'd like to hear that roar.",
+"Is there sky over the arena? Then I'll fight."
+]
+},
+"building/common-room": {
+"man": [
+"Pipes, cards, a tune after work. You call that a job?",
+"I'll play the slow tune if it's raining. Otherwise, who knows?"
+],
+"woman": [
+"Anybody can join in when I play. I don't do concerts.",
+"I'll play until people drift off to bed. No clock!"
+]
+},
+"building/dormitory": {
+"man": [
+"I'm hardly ever in my bed. I'll tidy theirs, though.",
+"I'll tuck the sheets in loosely. Feet want out."
+],
+"woman": [
+"Mattresses out in the sun! That's how I'd do it.",
+"I'll sweep under the beds when it wants sweeping. Trust me?"
+]
+},
+"building/embassy": {
+"man": [
+"You'd pay me to go abroad? Say it again.",
+"Courts have rules about forks. I eat with my knife."
+],
+"woman": [
+"I'll talk to queens like I talk to ferrymen. Why not?",
+"I'd win them over by staying for breakfast. It usually works."
+]
+},
+"building/farm": {
+"man": [
+"Sow in spring, pick in autumn? You're asking for a whole year.",
+"Beans climb where they like. I'll get on with beans."
+],
+"woman": [
+"I never saw a harvest through. I'd like to, once.",
+"Flax has such blue flowers. Yes, I'll farm."
+]
+},
+"building/garden": {
+"man": [
+"I'll make the garden paths bend. Visitors should wonder what's next.",
+"I'll plant what the wind brings. Visitors might like a surprise."
+],
+"woman": [
+"May I let one corner of the garden run wild?",
+"Visitors can lie on the grass. I won't shoo anyone."
+]
+},
+"building/guild-hall": {
+"man": [
+"Steward? I've never told anybody where to sit.",
+"You want the great hall run by me? You are brave."
+],
+"woman": [
+"I'll prop the hall doors wide and see who blows in.",
+"We'd meet when people feel like meeting. Would that do, for a steward?"
+]
+},
+"building/hunter-s-lodge": {
+"man": [
+"Out before anybody's up, back with mushrooms. Perfect.",
+"I'll bring what the woods can spare. No promises."
+],
+"woman": [
+"Hunter! You mean I'm paid to be outside?",
+"I know a stream with fat fish in it. I'll share, hunters' honour."
+]
+},
+"building/infirmary": {
+"man": [
+"The wounded get so restless. I know that feeling.",
+"Could I carry the sickbeds outdoors when it's mild?"
+],
+"woman": [
+"I'd go mad lying there. I'll get your wounded up quickly.",
+"I've never been needed at a set hour. The wounded will need me."
+]
+},
+"building/inn": {
+"man": [
+"Whoever's looking out of the inn window, I'll talk to them.",
+"Somebody at the inn always has a fiddle. I'll hire them."
+],
+"woman": [
+"Inns are full of people going somewhere. I'll ask where.",
+"I'll tell them about the sunsets here. Wages are your bit."
+]
+},
+"building/kitchen": {
+"man": [
+"My soup's never the same twice. Fair warning.",
+"Bread rises when it's ready. I like that about it."
+],
+"woman": [
+"Cheese takes months? Somebody else may have to meet it.",
+"No menus! I'll cook what smells right that morning."
+]
+},
+"building/laundry": {
+"man": [
+"Washing on a line in the wind! I'll enjoy that.",
+"Soap, river, sunshine. Washing clothes needn't be gloomy."
+],
+"woman": [
+"I'd sooner beat wet sheets than fold dry ones.",
+"I like mending. A torn sleeve's been somewhere."
+]
+},
+"building/library": {
+"man": [
+"I'll take the travel books up on the roof.",
+"Late books are fine by me. They've been out."
+],
+"woman": [
+"Can I shelve the books by colour? I'd remember that.",
+"People discover things by sitting in a library? I never thought to."
+]
+},
+"building/mage-tower": {
+"man": [
+"Do runestones work if I carve them how I feel?",
+"Essence of wind? I'd only pull the cork."
+],
+"woman": [
+"I'd make a wand that points somewhere nice.",
+"I bet scrolls have fewer rules than mages say."
+]
+},
+"building/mess-hall": {
+"man": [
+"Does it matter who gets which bowl? They're all hungry.",
+"I'll take the plates outside if the evening's fine. They can follow."
+],
+"woman": [
+"Up and down with plates all day? At least I'm moving.",
+"I'll sit down with whoever I'm serving. Why not?"
+]
+},
+"building/mine": {
+"man": [
+"Down there, with all that rock on top? I'll try.",
+"Let me out of the mine at midday, just to look up."
+],
+"woman": [
+"Coal used to be trees, somebody said. I'll think of that.",
+"I'll sing to the bats. They must like company down there."
+]
+},
+"building/museum": {
+"man": [
+"Old finds sit on shelves now. They've stopped travelling, poor things.",
+"Some old potter left a thumbprint, I bet. I'll look for it."
+],
+"woman": [
+"Old coins! Somebody dropped each one on the way somewhere.",
+"For the visitors, can I make up what nobody remembers?"
+]
+},
+"building/pasture": {
+"man": [
+"Must I latch the gate? Yes... with goats, I suppose.",
+"Goats don't listen either. We'll be friends."
+],
+"woman": [
+"I'll plait the ponies' tails, if you've got ponies.",
+"Your goats will learn bad habits from me. Or I'll learn theirs."
+]
+},
+"building/pillory-hall": {
+"man": [
+"Not the pillory. Couldn't I just talk to the thrall?",
+"Put someone in the pillory on a fine day? That's cruel."
+],
+"woman": [
+"I can't bear the sound when that wood clamps down.",
+"Do I say when they're let out of the pillory? Good. Soon."
+]
+},
+"building/port": {
+"man": [
+"Build a ship and only wave it off? You're cruel.",
+"Ships in a cave! They must smell the sea all day."
+],
+"woman": [
+"I'll put a little window in your ship, low down, for the waves.",
+"I've always loved the smell of tar. It smells like going."
+]
+},
+"building/salon": {
+"man": [
+"I'll pour the wine and tell them about the time I got lost.",
+"I'll teach a baron to whistle through his fingers. Or a baroness."
+],
+"woman": [
+"A duchess might fancy a paddle. I'd ask her.",
+"Do fine ladies and lords ever get to yawn? They can here."
+]
+},
+"building/scriptorium": {
+"man": [
+"Books travel further than I do. Hand me the ink.",
+"Straight lines? My writing tends to roam."
+],
+"woman": [
+"I'll draw birds down the margins. You don't mind?",
+"May I use green ink? Black looks so stern."
+]
+},
+"building/shrine": {
+"man": [
+"I'll see to the bees. They come and go as they like.",
+"Holy water's only rain that got lucky, isn't it?"
+],
+"woman": [
+"People will kneel and ask me things. I'll say, who knows?",
+"I thank the sun most mornings. Is that enough for a priest?"
+]
+},
+"building/smithy": {
+"man": [
+"I'd make a weathercock before any sword. Would you let me?",
+"All that clanging! I'll need a quiet field afterwards."
+],
+"woman": [
+"Give me an anvil near the door, would you?",
+"I like how iron glows orange. I might just stare at it."
+]
+},
+"building/tailor": {
+"man": [
+"Boots! I'll make boots. They get people places.",
+"Measure you twice? I'll look at you and guess."
+],
+"woman": [
+"I'll use whichever thread's nearest. Who needs matching seams?",
+"Collars choke me. I'm not putting any on your shirts."
+]
+},
+"building/tavern": {
+"man": [
+"No last orders with me. Drinkers go when they go.",
+"Everyone's from somewhere else after two beers. I'll like this."
+],
+"woman": [
+"Can I roll a beer barrel out under the stars?",
+"First drink's free if they'll dance. Is that bad business?"
+]
+},
+"building/torture-chamber": {
+"man": [
+"That dark room? I can't breathe just thinking of it.",
+"The thralls fear that room already. What's left for me?"
+],
+"woman": [
+"I was locked in a cellar once. Now I'd be the torturer?",
+"I'd want to let the sun into that room, and you'd say no."
+]
+},
+"building/tournament-grounds": {
+"man": [
+"I just like watching an arrow fly. Who needs prizes?",
+"I'll shoot, then lie back and watch the others. Good job, this."
+],
+"woman": [
+"I'll shoot when the wind's right, not when they shout.",
+"An arrow gets one lovely flight. Can I shoot slowly?"
+]
+},
+"building/watchtower": {
+"man": [
+"What a view, and you want me looking at thralls?",
+"I'd be a poor overseer. I watch clouds."
+],
+"woman": [
+"If a thrall runs, I can't swear I'll shout.",
+"Me up there like a gull, watching people who can't go. Ugh."
+]
+},
+"building/work-yard": {
+"man": [
+"Fetch sand, fetch water, out and about. I'll like this.",
+"I'll bring the logs back the pretty way round."
+],
+"woman": [
+"Bricks all look the same. Could I make a few round?",
+"Sand between my fingers all day? You do know me."
+]
+},
+"building/workshop": {
+"man": [
+"I'd sooner make rope than be tied with it.",
+"Glass is only sand that got hot? I have to see that."
+],
+"woman": [
+"I like a plank that still looks like the tree.",
+"I'll make a swing first. You've got planks and rope, after all."
+]
+},
+"building/zoo": {
+"man": [
+"That beast came all this way to sit in a pen?",
+"Don't give me the key to the beasts. I mean it."
+],
+"woman": [
+"I'll tell the beasts what it's like outside today.",
+"I'd stare back at the visitors, if I were that beast."
 ]
 }
 },

@@ -277,7 +277,7 @@
 "Softly, please. Let master think."
 ]
 },
-"out/The leader's shout | The front one, as they march": {
+"out/The shout as they leave | Anybody of the squad": {
 "man": [
 "Come along, all! Let's make master proud!",
 "Step where I step, master! I'll find the stones!",
@@ -2937,24 +2937,52 @@
 "man": [
 "I'm stronger now. Lean on me, master.",
 "Next time, I'll carry your pack too.",
-"Stronger! And all for you."
+"Stronger! And all for you.",
+"You saw this in me before I did.",
+"Ask more of me now. I'm ready.",
+"All this strength, and I still go shy near you.",
+"Somebody said I've changed. Not towards you.",
+"Does it show? I hoped you'd notice.",
+"I trained before dawn. I wanted you proud.",
+"You're safer with me now. That's what pleases me."
 ],
 "woman": [
 "They said loving you would make me soft.",
 "Nobody will get past me to you now.",
-"I've grown, master. Are you pleased?"
+"I've grown, master. Are you pleased?",
+"Now I could carry you out, if it came to that.",
+"Was that a smile? Then the hard work's forgotten.",
+"Don't think I'll need you less now.",
+"You needn't worry when I'm out of sight any more.",
+"I still want to fetch your things. I'm just stronger.",
+"You had me here when I was no good. Remember?",
+"I've got so much better. Would you say it aloud?"
 ]
 },
 "week/I got better at my skill": {
 "man": [
 "My hands have learnt it, master. Use them.",
 "I practised until it was good enough for you.",
-"I've improved. Does it suit you?"
+"I've improved. Does it suit you?",
+"You won't have to show me twice any more.",
+"Give me the difficult one this time. I'd like to.",
+"My mistakes used to cost you. Not so many now.",
+"You said it'd come to me. It has!",
+"Not one mistake, and you weren't there to see!",
+"It goes quicker now. I'll have more time for you.",
+"I could teach the others, if that helps you."
 ],
 "woman": [
 "Come and see, master. I've got the knack!",
 "I used to fumble this. You were so patient.",
-"Shall I do it for you my new way?"
+"Shall I do it for you my new way?",
+"I kept at it all evening, thinking of you.",
+"No more spoiling things and hiding them from you.",
+"I'm not scared to do it in front of you now.",
+"You'll never need to send for anybody else.",
+"It's a small thing, master. I wanted you to know.",
+"What should I get good at next, for you?",
+"Somebody praised me. I said it was your doing."
 ]
 },
 "week/My training is done": {
@@ -2973,12 +3001,26 @@
 "man": [
 "What else would you like me to learn?",
 "My teacher caught me saying your name.",
-"Those lessons are for you, really."
+"Those lessons are for you, really.",
+"You spent a teacher on me. I'll be worth it.",
+"I'm slow, but I don't forget what's for you.",
+"I wanted to be a credit to you, master.",
+"Was it you who chose my teacher? Thank you.",
+"I missed you during lessons. I did listen, though.",
+"Soon you won't have to explain things to me.",
+"Is there a lesson in making you happy? I'd go."
 ],
 "woman": [
 "Come and watch a lesson, master. I'd sit straighter.",
 "I got one wrong and thought of your face.",
-"I whisper my lessons at night, for you."
+"I whisper my lessons at night, for you.",
+"I'll use it for you before I forget it.",
+"May I show you what I learnt? It won't take long.",
+"I was so nervous you'd hear I'd done badly.",
+"Would you have liked that lesson? I kept wondering.",
+"I got praised once. I wished you'd been there.",
+"You know so much. I'm trying to catch up.",
+"Lessons all week, when you could've had me working. Thank you."
 ]
 },
 "week/I taught somebody": {
@@ -2997,60 +3039,130 @@
 "man": [
 "Did my work make your week easier?",
 "A good week. I was useful to you.",
-"Give me the same work again, master."
+"Give me the same work again, master.",
+"Did anyone mention how careful I was with your things?",
+"My back aches a bit. I'm glad it's for you.",
+"I even started on next week's, so you needn't ask.",
+"Nobody had to chase me. I like working for you.",
+"Was I too noisy for you? I did try.",
+"I go to bed thinking what you'll need tomorrow.",
+"If you looked in and I missed it, I'm sorry."
 ],
 "woman": [
 "Did you rest while I was busy, master?",
 "Whenever the door opened, I hoped for you.",
-"Is there anything I left undone?"
+"Is there anything I left undone?",
+"Another week in your fort. I count them, happily.",
+"It's all done the way you like it.",
+"Look at my hands! They've been busy for you.",
+"I'm worn out, and I'd do it again tomorrow.",
+"The others grumbled. I couldn't, not about your work.",
+"My week went by quickly. I had you to think of.",
+"Which bit did you like best? I'd do more of it."
 ]
 },
 "week/A week without a job": {
 "man": [
 "My hands miss working for you.",
 "Idle all week. Let me fetch you something.",
-"A whole week, and you needed nothing from me?"
+"A whole week, and you needed nothing from me?",
+"I walked up and down, in case you needed me.",
+"I had time to think up surprises for you.",
+"Doing nothing is the hardest thing you've asked of me.",
+"All that rest. It should've been yours, master.",
+"I asked around for work. None of it was yours.",
+"I'd carry stones in circles, if it pleased you.",
+"Is there a heavy job you've been putting off?"
 ],
 "woman": [
 "Even a small errand. Anything of yours.",
 "I sat all week, hoping you'd call.",
-"Who's been helping you all week? I wish I had."
+"Who's been helping you all week? I wish I had.",
+"I tidied my corner four times, in case you came.",
+"My hands idle, and you so busy. It isn't right.",
+"You meant it kindly, I think. I'd rather be useful.",
+"I kept getting up, then remembering I wasn't needed.",
+"Wake me early tomorrow. Give me anything.",
+"I practised what I'd say if you sent for me.",
+"Everybody hurried about for you. I envied them."
 ]
 },
 "week/A week in bed": {
 "man": [
 "I listened for your step from my sickbed.",
 "Forgive me for lying here so long, master.",
-"Who carried things for you all week?"
+"Who carried things for you all week?",
+"They said sleep. I asked how you were instead.",
+"You gave me a bed and a healer. I'm so grateful.",
+"I'd mend faster with some small job for you.",
+"I got up once to find you. They fetched me back.",
+"Lying there, I went over each kind thing you've said.",
+"It was so dull without your voice in the room.",
+"I whispered goodnight to you from my sickbed."
 ],
 "woman": [
 "I'd have got up if you'd called.",
 "You let me lie and heal. Thank you, master.",
-"They made me lie still. I fretted about you."
+"They made me lie still. I fretted about you.",
+"Somebody you need more could've had my bed.",
+"I saved up things to say to you. They've all gone.",
+"I thought I heard your voice. It helped.",
+"It should be me sitting by your bed, master.",
+"I'm a poor patient. I miss you too much.",
+"I took all my medicine. You'd have wanted me to.",
+"I practised walking, so I could come to you."
 ]
 },
 "week/Came home hurt": {
 "man": [
 "It hurts less now I can see you.",
 "Don't look so worried, master. I'll mend.",
-"Will you still take me next time?"
+"Will you still take me next time?",
+"I tried not to bleed on your floor.",
+"You've enough to do. I'll bandage it myself.",
+"I should be more careful with what belongs to you.",
+"I was afraid you'd have no use for me, hurt.",
+"All I wanted was to get back to your gate.",
+"Will it upset you to see it? I'll cover it.",
+"I'd go out again tomorrow, if you said so."
 ],
 "woman": [
 "I was brave, master. I didn't cry out.",
 "When it hurt, I thought of coming home to you.",
-"I'm glad it was me and not you."
+"I'm glad it was me and not you.",
+"Are you quiet because of me? Don't be.",
+"It throbs at night. I think of you, and sleep.",
+"Don't blame yourself for sending me. I wanted to go.",
+"I'll still get up when you call. Only slower.",
+"I may wince. It doesn't mean I'm unhappy here.",
+"Your name was all I said on the way back.",
+"Will you lose sleep over this? You mustn't."
 ]
 },
 "week/Healed": {
 "man": [
 "It's closed up. Take me with you again.",
 "No more pain. I can bow properly again.",
-"All healed. Did you worry? I hope you didn't."
+"All healed. Did you worry? I hope you didn't.",
+"What needs carrying? I've waited so long to ask.",
+"If there's a scar, I don't mind. It was for you.",
+"Good as before, master. Put me back to work.",
+"I missed running when you call.",
+"I woke up well, and wanted you to hear first.",
+"You were gentle with me while it hurt. I noticed.",
+"Don't save the light jobs for me any more."
 ],
 "woman": [
 "I'm mended. May I walk beside you again?",
 "You waited for me to heal. I won't forget.",
-"All healed! What did you miss me doing?"
+"All healed! What did you miss me doing?",
+"Would you like to look? It's closed so neatly.",
+"I'll almost miss you asking how it was.",
+"I'm whole again, and still yours.",
+"The bandage is off. Now I'll fuss over you.",
+"I slept right through and dreamt you were laughing.",
+"If it aches one day, I'll remember you were kind.",
+"It doesn't ache when I laugh now. Make me laugh."
 ]
 },
 "week/A better mood | A thrall's fear went down": {
@@ -3081,12 +3193,26 @@
 "man": [
 "I'm hungry, but I can still serve you.",
 "If food's short, feed yourself first.",
-"My stomach growled at you. Forgive me."
+"My stomach growled at you. Forgive me.",
+"You have so many to feed. I know it's hard.",
+"I'm not cross about the food. Not with you.",
+"Did you eat? Truly? Then I feel better.",
+"If I drop something, it's only hunger. Forgive me.",
+"Even hungry, I'd sooner be here with you.",
+"I dreamt you and I shared a whole roast.",
+"I'm slower for you on so little food. I'm ashamed."
 ],
 "woman": [
 "Is there food for you, at least?",
 "I'm a little dizzy, master. It's only hunger.",
-"Even a crust, if you can spare it."
+"Even a crust, if you can spare it.",
+"My portion was small. I hoped yours wasn't.",
+"I don't like asking, master. I'm so hungry, though.",
+"I woke up hungry and didn't want to trouble you.",
+"Send me for food. I'll bring you back plenty.",
+"Are you upset about the food? It isn't your fault.",
+"I'd never steal from your larder. I did think about it.",
+"Is there a bowl I could scrape? Just this once."
 ]
 },
 "week/Nothing for their wellbeing | The goods ran out": {
@@ -3165,24 +3291,52 @@
 "man": [
 "Don't go without because of us.",
 "I should've warned you sooner. Forgive me.",
-"Let me fetch more. I'll carry it all."
+"Let me fetch more. I'll carry it all.",
+"I saw how little was left and thought of you.",
+"Is it worrying you? You needn't carry it alone.",
+"I'd walk all night to the market for it.",
+"What if we run out and they blame you?",
+"You'll think of something. You always look after us.",
+"Don't lie awake over it, master. I'll do that.",
+"Should I have used less? I'm so sorry."
 ],
 "woman": [
 "I've put a little by, just for you.",
 "I'll go without, so it lasts you longer.",
-"We're nearly out. Which of it do you need most?"
+"We're nearly out. Which of it do you need most?",
+"I didn't want you to find it empty one morning.",
+"It's getting low, and you've so much on your mind.",
+"You won't be the one who runs short. I promise.",
+"I hate bringing you worries. This is a small one.",
+"I gave mine back. You hadn't asked, I know.",
+"There isn't much left. Have you had yours?",
+"I never minded having little. I mind it for you."
 ]
 },
 "week/A new building": {
 "man": [
 "You built all this. I just stare.",
 "Will it be warm enough for you in there?",
-"May I carry your things over, master?"
+"May I carry your things over, master?",
+"Did it turn out how you pictured it?",
+"You must be tired, after all that building.",
+"I'll learn my way round, so I can find you.",
+"Our fort's growing, master. You did that.",
+"Is there anything to move in? Point, and I'll lift.",
+"I'd sleep on the step to guard it for you.",
+"I want to hear you say you're proud of it."
 ],
 "woman": [
 "Walk me through it, master. I'll listen to everything.",
 "I loved your face when it was finished.",
-"Which corner will you like best?"
+"Which corner will you like best?",
+"I peeped inside already. Forgive me, master.",
+"People will see it and know how clever you are.",
+"It's a big fort now. Don't get too far from me.",
+"You wished for it, and there it is!",
+"I said goodnight to the new walls. They're yours too.",
+"Would you like flowers by the new door?",
+"I walked past it twice, just to be proud of you."
 ]
 },
 "week/A building got better": {
@@ -3201,12 +3355,26 @@
 "man": [
 "I thought of you with every bit.",
 "Does it please you? Be honest, master.",
-"My hands shook. I wanted it right for you."
+"My hands shook. I wanted it right for you.",
+"I spoilt a few first. I hid them from you.",
+"Nobody here had made one. I wanted to, for you.",
+"You gave me the chance. I won't forget that.",
+"I couldn't sleep until you'd seen it.",
+"You should be the one to name it, master.",
+"Say the word and I'll make you a hundred.",
+"I made it slowly. You deserve slowly."
 ],
 "woman": [
 "The very first one, and it's yours, master.",
 "I'd been longing to surprise you with this.",
-"Tell people it was made in your fort."
+"Tell people it was made in your fort.",
+"I made that! Are you surprised?",
+"I thought, what haven't you got yet? So I tried.",
+"I nearly let the secret out to you so often.",
+"The next one will be better. You deserve better.",
+"I held my breath when you saw it.",
+"I just pictured you pleased, and my hands went on.",
+"Do you want it changed at all? I'll do it tonight."
 ]
 },
 "week/We finished somebody's order": {
@@ -5729,6 +5897,1218 @@
 "Such crooked stitches. Do I sew this badly for you?",
 "It came unstitched, master. Give me more practice.",
 "I lost the needle in it. Mind your fingers, master."
+]
+},
+"leave/mod/blood-moon": {
+"man": [
+"I'd follow you under a redder moon than this.",
+"Red moon. Please let me stand in front.",
+"That red moon got into my dream. You were in it."
+],
+"woman": [
+"Don't mind that red moon. You've got us.",
+"Would you look at the red moon with me, after?",
+"Even red, that moon's pretty with you under it."
+]
+},
+"leave/mod/bounty-on-an-enemy": {
+"man": [
+"Will the bounty ease your worries, master?",
+"I want to put that bounty in your hands.",
+"I hope the bounty has you humming all evening."
+],
+"woman": [
+"Buy yourself something lovely with that bounty.",
+"What will you do with the bounty? I like hearing plans.",
+"No bounty needed for me. You only had to ask."
+]
+},
+"leave/mod/dread-fog": {
+"man": [
+"Are you tired already? It's this fog.",
+"The fog can't have the half that's yours.",
+"I've practised walking to you blindfold. Let the fog come."
+],
+"woman": [
+"Keep talking! I'll find you in any fog.",
+"I'll be half as quick in this fog. Forgive me, master.",
+"Does the fog make you sad too? Talk to me."
+]
+},
+"leave/mod/enemy-on-the-rise": {
+"man": [
+"Stronger now, and more of them. I'm still not leaving you.",
+"So many now. I do hope we're enough for you.",
+"Give me two to deal with. There are so many now."
+],
+"woman": [
+"So many now! Who's watching master's back?",
+"However many there are now, I'll stand with you.",
+"When there were fewer of them, you laughed more."
+]
+},
+"leave/mod/faction-s-region": {
+"man": [
+"Best manners over there. We carry master's good name.",
+"If their land honours you, I'll cry. I'm warning you.",
+"I want their great folk to envy me my place."
+],
+"woman": [
+"If their lords ask, I'm proud to be yours.",
+"Is it a land you've always wanted to see?",
+"Would you like their country to be fond of you?"
+]
+},
+"leave/mod/land-in-danger": {
+"man": [
+"Somebody over there is praying for you to come.",
+"If they've lost everything, give them my blanket.",
+"You never could ignore people in danger. I'm glad."
+],
+"woman": [
+"If that land's so dangerous, should you be going?",
+"My stomach's in knots for that land, master. And yours?",
+"Couldn't they all live with us? It's safer near you."
+]
+},
+"leave/mod/land-s-good-week": {
+"man": [
+"Plenty of gold there. You've earned it, master.",
+"With all their money, I hope they give you cake.",
+"Good luck's catching. Shake all their hands, master."
+],
+"woman": [
+"Everyone's doing so well there. Will you smile too?",
+"If they pay you well, will you sleep easier?",
+"Such lucky people. I'm lucky too, I shan't envy them."
+]
+},
+"leave/mod/ambush": {
+"man": [
+"If they leap out, I'm already beside you.",
+"I wait quietly for you all day. I'll spot them.",
+"An ambush? If we're scattered, I'll find you first."
+],
+"woman": [
+"Nobody springs out at my master!",
+"Sudden frights aren't good for you. I hate this ambush.",
+"They want you unready? I've been ready since dawn."
+]
+},
+"leave/mod/ethereal": {
+"man": [
+"Can mist still hurt you? I have to know.",
+"Breathing mist gives people coughs. Cover your mouth, won't you?",
+"Fighting mist is like catching your sleeve when you're hurrying."
+],
+"woman": [
+"Don't let that mist slip past us to master!",
+"Arrows go through them. Watch where you're standing, master!",
+"At least mist won't stain your clothes."
+]
+},
+"leave/mod/fast": {
+"man": [
+"Two blows at once? I'll take both for you.",
+"Two blows before I've said your name. Horrible.",
+"I hate quick things near you. I daren't look away."
+],
+"woman": [
+"Two blows for every one! Are you frightened?",
+"You walk so calmly. They'd better not rush you.",
+"So quick! Do they never stop to look at anybody?"
+]
+},
+"leave/mod/fire-touched": {
+"man": [
+"I've put salve by for your burns, master.",
+"Let them burn me, so long as you're unhurt.",
+"Singed sleeves I'll mend. I can't mend you, master."
+],
+"woman": [
+"I don't want any fire near you I haven't lit.",
+"If I'm scorched all over, will you still know me?",
+"Fire scares me more, now I've got you to lose."
+]
+},
+"leave/mod/frenzied": {
+"man": [
+"Me, face a frenzy? I'd sooner be scolded by you.",
+"Frantic people break things. I've hidden your good cup.",
+"They rush at everything. You taught me to take my time."
+],
+"woman": [
+"Frenzied? I'm like that when master's late home.",
+"They'll tire of raging. I don't tire of you.",
+"Me, in a frenzy? Only when I've mislaid something of yours."
+]
+},
+"leave/mod/frost-touched": {
+"man": [
+"You'll get something hot from me after all that frost.",
+"If I go blue, don't be alarmed. I'm still happy.",
+"Better my fingers freeze than yours."
+],
+"woman": [
+"You complain so little. Say if the frost hurts you.",
+"Frost in their blood! And I fuss about your open window.",
+"I'll bring you back an icicle, if one drops off."
+]
+},
+"leave/mod/herculean": {
+"man": [
+"Can I shield you from anyone that strong?",
+"Monstrously strong? I'm strong too, for master.",
+"If those brutes knock me flat, I'll crawl to you."
+],
+"woman": [
+"Somebody that strong could be so gentle. You are.",
+"I went quite cold, hearing how strong they are. Did you?",
+"If one blow's worth two, I'll need two kind words."
+]
+},
+"leave/mod/hex-skinned": {
+"man": [
+"Could their hex get on you? Tell me truly.",
+"That hex swallows blows? It can have all of mine.",
+"Who hexed them, and why? You'd want to know."
+],
+"woman": [
+"I'd wear that hex for you, if you asked.",
+"A curse that dark mustn't come near you.",
+"Does a hex fade if somebody's kind to them?"
+]
+},
+"leave/mod/iron-skinned": {
+"man": [
+"Iron skin? Nobody can ever stroke their cheek.",
+"If I blunt your good blade on iron, I'll cry.",
+"Iron doesn't frighten me. Disappointing you does."
+],
+"woman": [
+"Soft, they call me. I'll be stubborn with iron skin.",
+"Iron rings when it's hit. I'll think you're calling me.",
+"Iron rusts if nobody looks after it. Poor things."
+]
+},
+"leave/mod/ironclad": {
+"man": [
+"I wish all that armour were on you, master.",
+"Half my blows won't count? Count the other half, master.",
+"I'd get lost in so much armour. You'd never find me."
+],
+"woman": [
+"They need all that armour. I only need you.",
+"So much steel! I'll hit till you say stop.",
+"Inside all that armour, nobody can pat their shoulder."
+]
+},
+"leave/mod/mirrored": {
+"man": [
+"I always bless you aloud. Today I'll whisper it.",
+"They turn prayers round. You choose the words for me, master.",
+"Casters, please! Nothing must bounce back at master."
+],
+"woman": [
+"Don't cast for me if it'll come back on you.",
+"I gave the gods your name. They mustn't give it back.",
+"No prayers near them? Then I'll just think of you."
+]
+},
+"leave/mod/poisonous": {
+"man": [
+"I learnt which leaves help with venom, because of you.",
+"One scratch of that venom and I'd babble. About you, probably.",
+"Venom! And I worry when your milk's a day old."
+],
+"woman": [
+"Do they mind being poisonous? I'd never dare touch you.",
+"Does venom make you feverish? I'll bring cool cloths.",
+"I'd be no good if venom got you. I'd cry."
+]
+},
+"leave/mod/radiant-skinned": {
+"man": [
+"A holy light? I've only ever knelt to you.",
+"Holy, are they? I pray too. It's mostly about you.",
+"Holy people! Am I tidy enough, master?"
+],
+"woman": [
+"Somebody prayed hard for them. I know how that's done.",
+"I'll hum a hymn as we go. You like hymns.",
+"I always lower my eyes for holy things. Say when, master."
+]
+},
+"leave/mod/regenerating": {
+"man": [
+"They need nobody to bandage them. How lonely.",
+"Each blow undone! You'll have to be patient with me.",
+"They undo my work. I like finishing things for you."
+],
+"woman": [
+"My scratches take a week. You're always so patient.",
+"If I healed like that, I'd take every blow.",
+"Could I learn their healing, for you?"
+]
+},
+"leave/mod/resistant": {
+"man": [
+"They can shrug at me. Never at master!",
+"Don't judge me by these ones. They shrug at everyone.",
+"Half of it lands. I hope that's enough for you."
+],
+"woman": [
+"I could never shrug at anything you did.",
+"Let me keep trying, even if they shrug it off.",
+"If they shrug at you, I'll take it very personally."
+]
+},
+"leave/mod/storm-touched": {
+"man": [
+"I'd hold on to you through any shock, master.",
+"Shocked senseless, I'd still wake asking for you.",
+"I used to hide from lightning. I'd rather be beside you."
+],
+"woman": [
+"Mind those sparks, all of you! Master needs you.",
+"Will you still let me near if I'm sparking?",
+"Shocks make me stammer. I'll still get your name out."
+]
+},
+"leave/mod/strong": {
+"man": [
+"One clout and I may forget things. Not you, though.",
+"I hope they hit me on the side you don't sit.",
+"If they break my nose, will you still pick me out?"
+],
+"woman": [
+"If they split my lip, I'll smile at you sideways.",
+"They hit hard, so I've put bandages by for you.",
+"If one knocks me down, look away. I'm getting up."
+]
+},
+"leave/mod/thorns": {
+"man": [
+"Better the thorns in me than in you.",
+"Nobody hug me after. I'll be full of thorns.",
+"I've picked roses bare-handed. You were worth it."
+],
+"woman": [
+"I'd reach through thorns for you. Truly.",
+"Prickly all over! I'm so glad you're gentle.",
+"Who'd grow thorns? I'd want you to come near."
+]
+},
+"leave/mod/tough": {
+"man": [
+"If it takes till dark, I'll still be cheerful for you.",
+"They'll take hours. You'll be sick of me fussing.",
+"Stubborn ones! I'm like that when you say go to bed."
+],
+"woman": [
+"Tough, are they? I don't give up on master's wishes.",
+"Must they take so long? You'll be worn out.",
+"If they take all day, save me one smile for evening."
+]
+},
+"leave/mod/undying": {
+"man": [
+"I'll watch the bodies for you. They get up again.",
+"Wait for me before you cheer. They get up again.",
+"Up again so soon! Like you after two hours' sleep."
+],
+"woman": [
+"Killing them once isn't enough! Not with master nearby.",
+"Killed, and up again... don't you try it, master.",
+"They only get up once more. Hang on to that."
+]
+},
+"leave/mod/vampiric": {
+"man": [
+"Nobody drinks from you while I'm standing.",
+"You only give. They only take. I don't like them.",
+"I slap gnats off you. I'll do the same to these."
+],
+"woman": [
+"It makes me ill, thinking of them drinking from you.",
+"Drinking people... what a horrid way to need somebody.",
+"They get well by hurting you? I can't bear it."
+]
+},
+"leave/odd/alchemy": {
+"man": [
+"Could somebody mix a draught to help you sleep?",
+"One wrong powder... check it with me before you pour.",
+"Drop by drop. That's how I learnt to pour for you."
+],
+"woman": [
+"Please don't breathe those fumes in too long.",
+"If the bottle's hot, use my sleeve.",
+"If a bottle fizzes, I'll squeak. Just so you know, master."
+]
+},
+"leave/odd/animal-handling": {
+"man": [
+"Animals know who's kind. They'll come to you.",
+"Animals like a soft voice. Mine's had practice on you.",
+"I hope a foal takes to you. You'd be so pleased."
+],
+"woman": [
+"They call me your lapdog. Will that help today?",
+"Shall I feed the animals first, if you're busy?",
+"Mind your fingers near those teeth, please!"
+]
+},
+"leave/odd/artistry": {
+"man": [
+"I'd clap for you if you only hummed.",
+"If I sang, would you stay till the end?",
+"If there's dancing, may I hold your cloak and watch?"
+],
+"woman": [
+"Sing, somebody! I love watching you listen.",
+"Me, act? My face shows who I love.",
+"Play something slow. You need to rest."
+]
+},
+"leave/odd/athletics": {
+"man": [
+"Let me lift it. You've carried enough for us.",
+"Don't climb too high. I couldn't catch you.",
+"Will you call my name while I'm lifting? It helps."
+],
+"woman": [
+"Strong backs wanted? Put me wherever I'm useful to you.",
+"Balance on a beam? I'll do it looking at you.",
+"I'd lift more if I knew you were counting on me."
+]
+},
+"leave/odd/cooking": {
+"man": [
+"I know exactly how much salt you like.",
+"Cooks, may I keep one good bite for master?",
+"Teach me that dish. I know who'd love it."
+],
+"woman": [
+"Cooks, make it gentle on a worried stomach.",
+"Cooks, share your secrets. I've one person to spoil.",
+"Whatever they cook there, I'll wish you had the biggest bowl."
+]
+},
+"leave/odd/crafting": {
+"man": [
+"Point to where you want the nail.",
+"Any splinters, come to me. I'm gentle.",
+"I'd like to build you something that lasts."
+],
+"woman": [
+"Need the wood held still? I can stand for hours.",
+"I'd carve a little notch for each day with you.",
+"I'll hand you nails all day. I like how you ask."
+]
+},
+"leave/odd/doctor": {
+"man": [
+"If you were ill, I'd never leave your bedside.",
+"If they're ill, they'll want your voice. I would.",
+"You always look away from needles. Hold my arm."
+],
+"woman": [
+"I can roll bandages all night. Put me to use.",
+"Don't catch their fever, please. I couldn't bear it.",
+"Boiled water, clean cloths. See, I listened when you explained."
+]
+},
+"leave/odd/intimidation": {
+"man": [
+"I'll stand behind you and try to look frightening.",
+"If they make you angry, I'll fetch you some water.",
+"To look fierce, I think of you leaving."
+],
+"woman": [
+"Be as fierce as you like. I know you.",
+"I'm no good at threats. I'd apologise straight after.",
+"Step nearer, look cross... and then may I smile at you?"
+]
+},
+"leave/odd/leadership": {
+"man": [
+"It's your voice they should listen to. I always do.",
+"Say an order once and I've already started.",
+"I'd know what you want before you shouted it."
+],
+"woman": [
+"If they don't listen to you, I'll be so cross.",
+"Look at me if you lose your words. I'll nod.",
+"You clear your throat before an order. I sit up."
+]
+},
+"leave/odd/lore": {
+"man": [
+"Are you in the history books yet? You should be.",
+"Legends always have a loyal servant. I liked those best.",
+"Was anyone in history as kind as you?"
+],
+"woman": [
+"I'd learn every old word, if you'd teach me.",
+"I'll turn the pages for you. Nod when you're ready.",
+"History? I only know one date, the day we met."
+]
+},
+"leave/odd/mining": {
+"man": [
+"Let me go down first. The roof might fall.",
+"I don't like you out of the daylight, master.",
+"Rock dust makes you cough. I'll damp it down first."
+],
+"woman": [
+"Knock twice on the rock, and I'll know it's you.",
+"You'll come up all dusty. I'll have water waiting.",
+"Stone's so cold and silent. I'd chatter to you throughout."
+]
+},
+"leave/odd/nature": {
+"man": [
+"One day I'll plant you a garden. Roses or beans?",
+"I talk to seedlings the way I talk to you.",
+"Some plants need a stick to lean on. I understand."
+],
+"woman": [
+"No tasting strange berries, please. I'd be beside myself.",
+"Ivy holds on so tightly. Nobody scolds the ivy.",
+"Do worms get a thank you? You'd thank them."
+]
+},
+"leave/odd/negotiation": {
+"man": [
+"I could tell them what you're worth. It'd take hours.",
+"Would you trade me for anything? No, don't answer.",
+"I'll watch their faces while you bargain, master."
+],
+"woman": [
+"Bargain hard, everyone! It's for the kindest person alive.",
+"I hope they want nothing you'd miss.",
+"Don't sell yourself short. You do that, you know."
+]
+},
+"leave/odd/roguery": {
+"man": [
+"Must I lie? I will, if it's for you.",
+"If they catch us, I never saw you there.",
+"I can creep about. I never wake you, do I?"
+],
+"woman": [
+"A charming lie? I blush the moment you look.",
+"They'll never suspect me. I look far too happy.",
+"Who do I have to fool? Not you, I hope."
+]
+},
+"leave/odd/smithing": {
+"man": [
+"Could I make you a ring? Just a plain one.",
+"Show me how you hold the hammer. I'll copy you.",
+"If I make one good nail, may I show you?"
+],
+"woman": [
+"Smiths, I'll bring water. Just call me.",
+"When it's forged, may I polish it for you?",
+"Anvils are so loud. Will I hear you call?"
+]
+},
+"leave/odd/survival": {
+"man": [
+"I'd know your tracks from anybody's.",
+"Lost in the wild with you? I'd still be content.",
+"You snore louder outdoors. I find it a comfort."
+],
+"woman": [
+"Wild places make you quiet. I like sitting in it.",
+"I'll boil the stream water twice. You've a delicate stomach.",
+"No doors in the wild. I'll still knock, master."
+]
+},
+"leave/odd/tailoring": {
+"man": [
+"Which cloth is softest? You should have it.",
+"Let me thread your needles. I'll be quiet.",
+"I'd sew a good wish into the lining for you."
+],
+"woman": [
+"I've kept a button of yours. Is that silly?",
+"Pin the cloth on me. I'll stand however you want.",
+"I sew best when I'm sitting near you."
+]
+},
+"leave/odd/catfolk": {
+"man": [
+"Catfolk, don't bother spying. Everyone knows who I love.",
+"I'd love to find you a present at that desert market.",
+"Catfolk, how do you wait so quietly? I always fidget."
+],
+"woman": [
+"Don't tease me, catfolk. I know I dote.",
+"You're quick, catfolk. Fetch me if my master's hurt.",
+"Catfolk, do you ever settle on just one person?"
+]
+},
+"leave/odd/dragonkin": {
+"man": [
+"Dragonkin, do scales get cold? I'll fetch you blankets.",
+"Be proud, dragonkin! I'm proud too, of my master.",
+"Would you like to see those mountain vaults one day?"
+],
+"woman": [
+"Do you sleep beside your treasure, dragonkin? I would.",
+"Dragonkin, please be polite to the one I serve.",
+"Dragonkin, do you bow to anyone? It's nice, you know."
+]
+},
+"leave/odd/easterner": {
+"man": [
+"Easterners, how does one serve somebody properly over there?",
+"Has the old Empire any poems about devotion?",
+"If the Empire gave ranks for patience, you'd get one."
+],
+"woman": [
+"Easterners study for years. I've been studying what you like.",
+"Could an Easterner write master's name for me?",
+"Easterners, were your lords kind? Mine is."
+]
+},
+"leave/odd/elf": {
+"man": [
+"Elves, did you ever belong to somebody?",
+"I can be quiet too, elves. I'm listening for someone.",
+"Elves must lose so many people. How do they manage?"
+],
+"woman": [
+"Those great trees! I'd like you to nap under one.",
+"Do elves blush, I wonder? I can't stop, around you.",
+"Would an elf teach me to walk without waking you?"
+]
+},
+"leave/odd/northerner": {
+"man": [
+"Northerners, how do you keep someone warm all winter?",
+"On a longship, I'd want the bench behind yours.",
+"Do tough Northerners let anybody fuss over them?"
+],
+"woman": [
+"Would the North be too cold for you?",
+"I'd dig the snow from your door every morning.",
+"Northerners, is it true you toast whoever you follow?"
+]
+},
+"leave/odd/orc": {
+"man": [
+"Is the Horde kind to whoever serves there?",
+"Orcs, how do you say thank you? I need more ways.",
+"March in front, orcs. You'll block the wind for somebody."
+],
+"woman": [
+"Not so loud, orcs! Somebody dear to me needs rest.",
+"Would orcs laugh at me for doting on you?",
+"You're strong, orcs. Will you help me protect someone?"
+]
+},
+"leave/odd/southerner": {
+"man": [
+"Southerners, teach me a song for someone I adore.",
+"Do you get seasick? I'd hold the bucket.",
+"Southerners, teach me a sailor's knot that never slips."
+],
+"woman": [
+"The Isles sound warm. You'd rest so well there.",
+"Laugh loudly, Southerners! It cheers up somebody I know.",
+"I'd bring you sand from the Isles, in a jar."
+]
+},
+"leave/odd/westerner": {
+"man": [
+"Knights swear an oath. I've sworn mine already.",
+"Who carries a knight's things, Westerners? I'd like that.",
+"Should you have a crest, like Westerners do? A lark, perhaps."
+],
+"woman": [
+"I'd wear your colours, like a knight would.",
+"If you were a knight, I'd be unbearable about it.",
+"Westerners, does anyone thank your servants? Mine thanks me."
+]
+},
+"leave/odd/wolfkin": {
+"man": [
+"I know my master's step too, wolfkin. Every time.",
+"Who does a wolfkin follow? I follow you.",
+"Wolfkin, do you whimper when someone leaves? I nearly do."
+],
+"woman": [
+"Keep my master in the middle of the pack, wolfkin.",
+"Wolfkin, is there room beside your leader? I only wondered.",
+"A pack looks back for the last one. So do you."
+]
+},
+"leave/land/desert": {
+"man": [
+"Walk in my shadow, out of that sun.",
+"Cold nights, in the desert... may I sleep near you?",
+"Desert sun's cruel. Tell me if you feel faint.",
+"Sand in your boots tonight? I'll empty them.",
+"If I see a mirage, I hope it's you."
+],
+"woman": [
+"Any shade we find out there goes to you first.",
+"There's a spare flask of water, just for you.",
+"Dunes all look alike. I'll only watch you.",
+"Does the heat make you cross? I shan't mind.",
+"No wells for miles! Did you drink before we left?"
+]
+},
+"leave/land/forest": {
+"man": [
+"I'll gather moss for your pillow tonight.",
+"So many trees! Call out if you lose me.",
+"Your name carved in an oak... may I?",
+"Listen to the birds, won't you? You never have time.",
+"Roots everywhere! Take my arm."
+],
+"woman": [
+"Forest shade will do you good, you know.",
+"Which bird is your favourite? I'll learn its call.",
+"Would you like an acorn, master? They're lucky.",
+"I'd like a hut in the trees, with you visiting.",
+"If there are berries, you get the ripe ones."
+]
+},
+"leave/land/hills": {
+"man": [
+"Out of breath? Lean on me up the next hill.",
+"Big views up there. Will you sit with me a minute?",
+"Hand me your pack before the climb.",
+"Sheep follow whoever they trust. Quite right too.",
+"I hope the green hills make you smile."
+],
+"woman": [
+"Up and down all day? I'll rub your feet after.",
+"Hill wool! I'll knit you winter socks.",
+"Slow down on the slopes! You'll wear yourself out.",
+"A whole day of hills behind you. Lucky me.",
+"One more hill, you'll say. And I'll believe you."
+]
+},
+"leave/land/jungle": {
+"man": [
+"No insect bites you while I'm awake.",
+"Strange noises at night? Wake me, I'll sit with you.",
+"You'll drip, I'll drip. I still won't complain, master.",
+"Don't lift any big leaf before I've looked under it.",
+"It's so green in there. I'm glad we'll share it."
+],
+"woman": [
+"Creepers trip people. I'll clear them out of your way.",
+"I picture you among huge jungle flowers. It's nice.",
+"You'll be soaked in there. I packed you dry things.",
+"If something shrieks in the jungle, I'm running to you.",
+"Jungle noises make me talk too much. Do you mind?"
+]
+},
+"leave/land/marsh": {
+"man": [
+"Climb on my back. Your feet needn't get wet.",
+"Your socks will be soaked. Have mine.",
+"I'd lie down in the mud for you to cross.",
+"Will the frogs spoil your sleep? I'll shoo them.",
+"Reeds make a nice whistle. I'll cut you one."
+],
+"woman": [
+"Marsh damp gets in the chest. Wrap up for me.",
+"Mud to my knees, and glad you brought me.",
+"Bitten by midges? I won't let you scratch.",
+"I'll test the boggy ground. You come after.",
+"Muddy or not, you'll be my favourite sight."
+]
+},
+"leave/land/mountains": {
+"man": [
+"Long drops! I feel sick when you're near an edge.",
+"Thin air up there. Breathe slowly, for my sake.",
+"Too steep for you? Say so, and I'll carry you.",
+"I trust your feet more than mine on that path.",
+"You go quiet on high peaks. What do you think of?"
+],
+"woman": [
+"Don't look down, dear. Look at me.",
+"You're climbing that? Then so am I.",
+"If I slip, don't you dare reach after me.",
+"High paths make me dizzy. You steady me.",
+"So near the stars! I'll make a wish for you."
+]
+},
+"leave/land/plains": {
+"man": [
+"Flat as a table! I'll see you from anywhere.",
+"Will the wind give you earache? I do worry.",
+"What a long straight walk, and you to talk to.",
+"Tell me about yourself while we cross that grass.",
+"Grass to the edge of the sky. You couldn't lose me."
+],
+"woman": [
+"Plain grass makes a pretty crown. I'll plait you one.",
+"Are your feet sore yet? It's a long way flat.",
+"If the wind drowns you out, just wave. I'm watching.",
+"Flat all the way, master. I'm glad for your knees.",
+"The wind will take your words. Say the nice ones twice."
+]
+},
+"leave/land/riverlands": {
+"man": [
+"I'll carry you over the ford, if you'll allow it.",
+"Is the bridge sound? I'm crossing it before you do.",
+"Fresh flour at the mills! I'll bake you something.",
+"Did anybody teach you to swim? I need to know.",
+"Sit by the river with me, after. Only a little while."
+],
+"woman": [
+"River water's so clear. I'll fill your flask there.",
+"You could fish all day, and I'd just watch.",
+"Dip your feet in the stream, master. You deserve it.",
+"A little mill for two... sorry, I was daydreaming.",
+"You sleep better by running water, I think."
+]
+},
+"leave/land/savanna": {
+"man": [
+"Lions go through me to get to you.",
+"The grass is tall. Whistle, and I'll find you.",
+"Dry heat hurts the throat. Sip often, for me.",
+"Herds walk for weeks. I'd do that, behind you.",
+"Will you show me a giraffe? I'd ask you everything."
+],
+"woman": [
+"Do lions take the one at the back? Come forward!",
+"Dry grass scratches so. I've packed you some ointment.",
+"I'd hold a sunshade over you, all across that grass.",
+"Lone trees look so sad. I'd hate to be one.",
+"Lions sleep all day, master. You could learn from them."
+]
+},
+"leave/land/taiga": {
+"man": [
+"I'll chop pine for your fire before you ask.",
+"Snow on the pines... are you dressed warmly?",
+"I'll bring you pine cones. You may laugh at me.",
+"Do wolves sit up waiting for each other, I wonder?",
+"In a quiet like that, you might hear me think."
+],
+"woman": [
+"Endless pines! Don't wander off without telling me.",
+"Did you hear about the wolves? You're not going alone.",
+"I wouldn't mind being snowed in with you.",
+"Wolves pair for life, I heard. How sensible.",
+"I'll brew you pine tea the moment we stop."
+]
+},
+"leave/land/tundra": {
+"man": [
+"Not a bush to burn! I'm bringing firewood for you.",
+"Show me your fingers often. Frost is sneaky.",
+"I'd walk that ice until you said turn back.",
+"Frozen ground's a hard bed. Put your head on me.",
+"Nobody on that ice but us. I don't mind at all."
+],
+"woman": [
+"Stamp your feet, master! I worry about your toes.",
+"I'll heat a stone for your pocket.",
+"If you shiver, I'll know. I always know.",
+"Cold like that makes people sleepy. Talk to me!",
+"Snow on your eyelashes! I'll want to brush it off."
+]
+},
+"leave/land/volcanic": {
+"man": [
+"Hot ground! Are your soles thick enough? Swap with me.",
+"Ash in your eyes? I'll wash them gently.",
+"That lava's not having you. I'd pull you back.",
+"Black rock, smoke... and I'm still happy to come.",
+"Ash on everything! I'll brush your shoulders all day."
+],
+"woman": [
+"I'm scared of lava. I'm coming anyway, for you.",
+"Warm ground! You could sleep without shivering.",
+"Smoke makes me cry. Don't think I'm unhappy.",
+"Too near the lava and I'll scold you. I will.",
+"If that mountain wakes, take my hand and run."
+]
+},
+"leave/land/wasteland": {
+"man": [
+"So many fell there. Who looked after them?",
+"Don't let that grey place make you sad.",
+"Bad memories of battlefields, master? You may tell me.",
+"I'm glad you weren't in that old battle.",
+"Nothing grows there. I'll bring you something green."
+],
+"woman": [
+"Broken walls fall on people. Walk away from them.",
+"Grey, dead, horrid... and still you go. You're brave.",
+"I'd have crossed that whole battlefield to find you.",
+"Do the ghosts there miss anybody? I would.",
+"I'd find one unbroken thing there, and bring it to you."
+]
+},
+"leave/land/waterside": {
+"man": [
+"I'll look for a shell for you. A whole one.",
+"Don't wade in past your knees. I'd panic.",
+"No boat's taking you away without me!",
+"Waves all night. You'll sleep so well there.",
+"Gulls steal food. I'll guard your bread."
+],
+"woman": [
+"Salt wind dries the skin. I've cream for your hands.",
+"Would you like to build a sandcastle? I'd fetch water.",
+"The sea sounds soft, like you when you're tired.",
+"If you stare out to sea too long, I get nervous.",
+"Crabs may nip my toes. Never yours."
+]
+},
+"building/alchemy-lab": {
+"man": [
+"The acid's my job now. Don't you come near it.",
+"I'll smell of lamp oil. Will you mind me near?"
+],
+"woman": [
+"Tell me your favourite colour and I'll find the dye.",
+"You'd drink an elixir I made? I'm so touched."
+]
+},
+"building/apothecary": {
+"man": [
+"Somebody has to make you take your medicine. Me?",
+"I'll write big labels. You come in half asleep, master."
+],
+"woman": [
+"Medicine you don't mind swallowing. That's what I'll make.",
+"You'll come to me with your headaches now? Promise?"
+]
+},
+"building/armory": {
+"man": [
+"I'll learn each weapon's name, so you needn't point.",
+"Which sword is your favourite? I'll polish it twice."
+],
+"woman": [
+"Come and look often. I'll have the steel gleaming.",
+"All this steel is to bring you home. I'll remember."
+]
+},
+"building/atelier": {
+"man": [
+"I'd like to make a cup that fits your hand.",
+"May I paint you, master? You needn't sit still."
+],
+"woman": [
+"I'd like to make earrings. Do you ever wear them?",
+"I'll string you some beads. Then I'll hear you coming."
+]
+},
+"building/bathhouse": {
+"man": [
+"It all goes to your shoulders, master. Soak longer.",
+"You always forget behind your ears. I'll remind you."
+],
+"woman": [
+"Stay in till your fingers wrinkle. I'll heat more water.",
+"If the soap stings your eyes, I'll never forgive myself."
+]
+},
+"building/brewery": {
+"man": [
+"Which wine cheers you up? We'll never run out.",
+"If my wine makes you pull a face, I'll start again."
+],
+"woman": [
+"Mead takes months. I'm glad I'll be here.",
+"Is it apple juice you like, or pear?"
+]
+},
+"building/colosseum": {
+"man": [
+"Will you come when I fight? Then I'm ready.",
+"If I lose in that arena, will you still have me?"
+],
+"woman": [
+"The whole crowd can cheer. I'll listen for you.",
+"Don't watch me fight if it upsets you, master."
+]
+},
+"building/common-room": {
+"man": [
+"Hum me your favourite, master. I'll learn to play it.",
+"I'll save you the seat nearest the music."
+],
+"woman": [
+"Is there a game you like? I'll happily lose.",
+"I'll play until I see your foot tapping."
+]
+},
+"building/dormitory": {
+"man": [
+"Your people need their sleep. I'll make the beds soft.",
+"Will they mind me by their beds? I'll be gentle."
+],
+"woman": [
+"If they sleep well, they're kinder to you. Fresh sheets!",
+"I'll make each bed as if it were yours."
+]
+},
+"building/embassy": {
+"man": [
+"An envoy? Then we'll have to practise saying goodbye.",
+"Abroad, without you? I'll write each evening."
+],
+"woman": [
+"I'm to praise you before strangers? They'll never stop me.",
+"They'll offer me fine rooms. I'll miss my corner near you."
+]
+},
+"building/farm": {
+"man": [
+"The first strawberries are for you, master.",
+"Seeds come up if you're patient. I had that from you."
+],
+"woman": [
+"If it hails on your wheat, I'll go and fret there.",
+"I want you to try a pea straight from the pod."
+]
+},
+"building/garden": {
+"man": [
+"Come barefoot on the grass, master. I'll clear the thorns.",
+"Sit on the lawn, master. I don't mind flattened grass."
+],
+"woman": [
+"Something will always be in bloom for you, master.",
+"When guests praise the garden, I'll tell them it's yours."
+]
+},
+"building/guild-hall": {
+"man": [
+"You'd have me run your hall? I'm... so happy.",
+"I know how you like a room. Fire first."
+],
+"woman": [
+"I'll have them all quiet before you speak, master.",
+"All your people in one hall. I'll learn each name."
+]
+},
+"building/hunter-s-lodge": {
+"man": [
+"Herbs in one pocket, something nice for you in the other.",
+"If I come back covered in burrs, will you help me?"
+],
+"woman": [
+"Which mushrooms do you like? I'll search till dark.",
+"Out all night with my snares? I'll still say goodnight."
+]
+},
+"building/infirmary": {
+"man": [
+"Your wounded are safe with me, master.",
+"I hope I never see you in a sickbed."
+],
+"woman": [
+"Doctor? Then if you're hurt, I'll be right there.",
+"I'll be firm with the wounded. You're too soft on them."
+]
+},
+"building/kitchen": {
+"man": [
+"Tell me which soup you miss most, master.",
+"Hot bread at dawn, and the first slice is yours."
+],
+"woman": [
+"Cook for you? I've dreamed of this!",
+"If my stew comes back half eaten, I'll worry."
+]
+},
+"building/laundry": {
+"man": [
+"Your washing always shows when you've had a hard week.",
+"I'll know your shirts by touch, master."
+],
+"woman": [
+"On cold mornings, I'll warm your clothes by the fire.",
+"Everybody's washing? Of course. Yours gets done first."
+]
+},
+"building/library": {
+"man": [
+"Should your own notes go on a shelf? I'd be careful.",
+"All that small print... Do your eyes ever ache?"
+],
+"woman": [
+"No creaky chairs in my library. You jump at them.",
+"Whisper what you're looking for. I'll hear you."
+]
+},
+"building/mage-tower": {
+"man": [
+"Is there a rune that keeps you from harm?",
+"My first wand should be for you, master."
+],
+"woman": [
+"So many tower stairs! I'll still run down when you call.",
+"Is there an essence of good moods? I'd bottle yours."
+]
+},
+"building/mess-hall": {
+"man": [
+"Who likes their crusts cut off? I only know about you.",
+"Your plate comes out first, while it's hot."
+],
+"woman": [
+"Feed them all, and see you daily? How lovely.",
+"You push your greens aside. I do see it, master."
+]
+},
+"building/mine": {
+"man": [
+"Even down the mine, I'm digging for you.",
+"Does the ore help you, master? Then I'm glad."
+],
+"woman": [
+"If I find a gem, I'm running straight up to you.",
+"It's deep, the mine. Will you call down to me?"
+]
+},
+"building/museum": {
+"man": [
+"Old things need gentle hands. You thought of mine?",
+"Will you come and guess what the old bits are?"
+],
+"woman": [
+"Do they ever dig up old love letters?",
+"I'll tell the museum visitors it's all thanks to you."
+]
+},
+"building/pasture": {
+"man": [
+"Fresh eggs for you each morning, still warm.",
+"The calves will trail after me, like I do you."
+],
+"woman": [
+"The softest wool goes to you, master. I insist.",
+"I'll milk early, so I'm back when you wake."
+]
+},
+"building/port": {
+"man": [
+"I'll put your bunk where the ship rocks least.",
+"Will you stand by me when my first ship floats?"
+],
+"woman": [
+"Will you name a ship, master? I'd paint it on.",
+"If I build your ships, will you take me sailing?"
+]
+},
+"building/salon": {
+"man": [
+"I'll charm your guests, master, so they think well of you.",
+"Perfume everywhere. I'd still know when you came in."
+],
+"woman": [
+"Tell me what your noble guests enjoy. I'll remember.",
+"They may be grand with me. I only blush for you."
+]
+},
+"building/scriptorium": {
+"man": [
+"My hand may ache, master. Your book will get finished.",
+"Say it slowly, master. I want to catch each word."
+],
+"woman": [
+"I'll rule the lines straight. You like things straight.",
+"I'll read it back to you, master, before the ink's dry."
+]
+},
+"building/shrine": {
+"man": [
+"I'll do your praying on the days you're too busy.",
+"I'll ring the shrine bell softly. You might be asleep."
+],
+"woman": [
+"Holy honey for your throat, when you've talked all day.",
+"May a priest have a favourite? I'll be discreet."
+]
+},
+"building/smithy": {
+"man": [
+"The armour you go out in will be my work?",
+"New hinges for your door, so it won't wake you."
+],
+"woman": [
+"I'll be sooty by noon. Will you still smile at me?",
+"My first horseshoe goes over your door, for luck."
+]
+},
+"building/tailor": {
+"man": [
+"Do your boots pinch, master? I'll make better ones.",
+"No itchy linen for you. I'll wash it soft first."
+],
+"woman": [
+"What do you feel nicest in? I'll make you two.",
+"Worn through at the elbows? I'll make you pretty patches."
+]
+},
+"building/tavern": {
+"man": [
+"If you've had enough ale, I'll say so gently, master.",
+"Anyone who grumbles about you gets the wobbly stool."
+],
+"woman": [
+"You may be sad in my tavern. I won't let on.",
+"No ale on an empty stomach, master. I'm strict."
+]
+},
+"building/tournament-grounds": {
+"man": [
+"I'd shoot an apple off anything but your head.",
+"Out of all your marksmen, you thought of me?"
+],
+"woman": [
+"If I shoot well, they'll ask whose I am.",
+"Bring a shawl to the shooting, master. Crowds forget the wind."
+]
+},
+"building/work-yard": {
+"man": [
+"What's all this sand for? I like knowing your plans.",
+"My hands will go rough from the bricks. Will you mind?"
+],
+"woman": [
+"I'll be clay up to my elbows! You may laugh.",
+"I'll shake the sand off before I come near you."
+]
+},
+"building/workshop": {
+"man": [
+"I'll sand your planks smooth as anything. Feel them after.",
+"Show me with your hands how big your desk should be."
+],
+"woman": [
+"I've wanted to build you a shelf. Now I can!",
+"Good clear glass, so you've light to work by."
+]
+},
+"building/zoo": {
+"man": [
+"Strange beasts must get lonely. I'll be kind to them.",
+"Do the beasts know your voice yet? I'll teach them."
+],
+"woman": [
+"Somebody should be glad to see the fierce beasts too.",
+"If a beast bites me, I won't trouble you with it."
 ]
 }
 },

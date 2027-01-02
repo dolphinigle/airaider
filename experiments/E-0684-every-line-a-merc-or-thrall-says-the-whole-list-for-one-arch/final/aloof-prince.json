@@ -169,7 +169,7 @@
 "You'll find me poor conversation on the road, I'm afraid."
 ]
 },
-"out/The leader's shout | The front one, as they march": {
+"out/The shout as they leave | Anybody of the squad": {
 "man": [
 "Forward, if you would. I shan't call twice.",
 "March. A respectable distance behind me will do.",
@@ -1718,7 +1718,14 @@
 "man": [
 "I have improved. You needn't make a speech.",
 "It seems I am stronger. How convenient.",
-"Kindly expect more of me from today."
+"Kindly expect more of me from today.",
+"Stronger, yes. Thank you for noticing.",
+"I earned this. It wasn't handed to me.",
+"Does getting stronger always feel this quiet?",
+"My old tutors said I'd reached my limit. I'll write to them.",
+"So this is what effort does. Nobody mentioned it.",
+"You may stop going easy on me in practice.",
+"I'd rather you didn't drink to my progress. One glass, perhaps."
 ]
 },
 "week/I could, but my heart isn't in it | Morale too low to level": {
@@ -1739,7 +1746,14 @@
 "man": [
 "A small improvement. I noticed it on Tuesday.",
 "That went rather better than it used to.",
-"I practised alone. It appears to have helped."
+"I practised alone. It appears to have helped.",
+"I corrected a bad habit. That is all.",
+"There's still a flaw in it. I'll see to that tonight.",
+"Was it visible? I thought only I could see the difference.",
+"I enjoyed getting that right. More than I expected to.",
+"They praised me for it as a boy. Now it's actually good.",
+"Someone said well done. I said good evening. Was that wrong?",
+"I'd like to show someone. It can wait."
 ]
 },
 "week/My training is done": {
@@ -1753,7 +1767,14 @@
 "man": [
 "My teacher was correct. So was I, eventually.",
 "A week of lessons. I sat up straight throughout.",
-"I have pages to copy out tonight. Good evening."
+"I have pages to copy out tonight. Good evening.",
+"My teacher didn't flatter me. I'd like to continue.",
+"I was told I was wrong nine times. How refreshing.",
+"I thanked my teacher and left too quickly. I regret that.",
+"Would it be improper to invite one's teacher to tea?",
+"They called me by my name all week. No title.",
+"I still don't understand the last part. I'll ask tomorrow.",
+"I did extra exercises. Nobody set them."
 ]
 },
 "week/I taught somebody": {
@@ -1767,35 +1788,70 @@
 "man": [
 "The week's work is done. You may inspect it.",
 "I worked. It was quiet. I have no complaints.",
-"At home I wasn't permitted to work. I prefer this."
+"At home I wasn't permitted to work. I prefer this.",
+"I was on time every morning. I trust that was recorded.",
+"Somebody nodded to me at work. I nodded back.",
+"Is one thanked at the end of a week, or just paid?",
+"My hands are rougher now. I find I don't mind.",
+"I made two mistakes this week. Both have been put right.",
+"They've stopped bowing and started handing me things. Good.",
+"I'm tired in an honest way. Good night."
 ]
 },
 "week/A week without a job": {
 "man": [
 "I had no duties this week. An oversight, I'm sure.",
 "A whole week free. I read the same book twice.",
-"Kindly find me some work. Anything respectable."
+"Kindly find me some work. Anything respectable.",
+"I was ready by seven each morning. Nobody came.",
+"Have I given offence? I was given nothing to do.",
+"I wrote eleven letters this week. I sent none.",
+"Put my name on the list next week. Anywhere.",
+"Idleness was expected of me for years. I've lost the taste.",
+"Guests do nothing all week. I hoped I wasn't a guest.",
+"I could hear you all working. It sounded rather far away."
 ]
 },
 "week/A week in bed": {
 "man": [
 "Someone fixed my pillow while I slept. I noticed.",
 "I should like to be upright again. Soon.",
-"Seven days in a sickbed. I kept my collar straight."
+"Seven days in a sickbed. I kept my collar straight.",
+"I know that ceiling extremely well now.",
+"I said thank you for every spoonful. It took all week.",
+"Did I talk in my sleep? Forget whatever I said.",
+"They left my door open at night. I was glad of it.",
+"I was a poor patient, I think. My apologies to the doctor.",
+"Strangers washed my face. They were very decent about it.",
+"Visitors may come in now, if any are waiting."
 ]
 },
 "week/Came home hurt": {
 "man": [
 "I am wounded. There is no need to gather round.",
 "It hurts. I would prefer that went no further.",
-"A chair, if one is free. Nothing more."
+"A chair, if one is free. Nothing more.",
+"Don't stop talking just because I came in wounded.",
+"I got myself back. I'd like that known.",
+"Don't call me brave. I was simply too slow.",
+"I cried out when it happened. I regret that.",
+"Is it deep? Be exact. I can bear it.",
+"Lend me your arm as far as the stairs.",
+"I had meant to come back in better order."
 ]
 },
 "week/Healed": {
 "man": [
 "The wound has closed. We needn't discuss it again.",
 "I am well again. I slept on that side.",
-"Healed. I had begun to like being asked."
+"Healed. I had begun to like being asked.",
+"Am I still allowed the seat by the fire, now I'm well?",
+"The doctor did excellent work. I've told them so, in writing.",
+"There may be a scar. I rather hope so.",
+"I forgot about it this morning. That's how I knew.",
+"Well again. Return me to my duties.",
+"Somebody carried my tray for days. I'd like to carry theirs.",
+"I've returned the doctor's bandages, washed. We're even, I think."
 ]
 },
 "week/Back from working for a client": {
@@ -1823,7 +1879,14 @@
 "man": [
 "The meals were small this week. I did notice.",
 "I am hungry. I dislike having to mention it.",
-"We require more food. Kindly see to it."
+"We require more food. Kindly see to it.",
+"Bread would do. I'm not particular.",
+"My stomach made a noise in company. I apologised.",
+"I left the last piece for someone else. I think of it still.",
+"I used to send plates back half full. I'm ashamed of that.",
+"It's hard to be civil on so little food.",
+"Say if there isn't enough. Don't let me find out at table.",
+"Is there any cheese left? I'd take the rind."
 ]
 },
 "week/Nothing to drink": {
@@ -1935,14 +1998,28 @@
 "man": [
 "How much is left? An exact figure, if possible.",
 "We're nearly out. I thought you'd prefer to know.",
-"Don't set any aside for me. I'd notice."
+"Don't set any aside for me. I'd notice.",
+"Who keeps the list? I'd like a word with them.",
+"It always simply appeared. I never thought of it ending.",
+"Order more before someone has to beg for it.",
+"I could write to a merchant. My name still opens doors.",
+"No quarrelling over the last of it, if you would.",
+"I can manage with half. I'll start tomorrow.",
+"This worries me more than I'd like."
 ]
 },
 "week/A new building": {
 "man": [
 "Must I cut a ribbon? I usually do.",
 "Buildings I've opened, yes. I'd never watched one go up.",
-"I'll look inside tonight, once the crowd has gone."
+"I'll look inside tonight, once the crowd has gone.",
+"It has no history at all. I find that restful.",
+"May anyone walk in, or must one be invited?",
+"Let us not hang portraits in there.",
+"I grew up in old rooms. I'd like to see a new one.",
+"It has good proportions. I don't say that often.",
+"I had a wing to myself as a boy. This is better shared.",
+"Somebody ought to thank the builders properly. I'll do it tonight."
 ]
 },
 "week/A building got better": {
@@ -1956,7 +2033,14 @@
 "man": [
 "I made that. With my own hands, in fact.",
 "You needn't applaud. Though it did turn out well.",
-"The first one ever made here, and it's mine."
+"The first one ever made here, and it's mine.",
+"Use it. I didn't make it to be admired.",
+"Everything I owned was made by others. Not this.",
+"I stayed up with it. I couldn't leave it alone.",
+"I'd like to keep the first. Is that permitted?",
+"Be careful with it. I find I'm attached.",
+"My tutors would call it a hobby. I call it work.",
+"I've been called many things. Maker is new."
 ]
 },
 "week/We finished somebody's order": {
@@ -3437,6 +3521,750 @@
 "It's all in knots. I hurried the thread, and I'm sorry.",
 "The needle went through, and then the cloth tore. How mortifying.",
 "That's good cloth ruined. The cost is mine, naturally."
+]
+},
+"leave/mod/blood-moon": {
+"man": [
+"One cannot read by a red moon. I have tried.",
+"At home they closed the shutters against a moon like this.",
+"Harder work under this moon. Very well, they are paying properly."
+]
+},
+"leave/mod/bounty-on-an-enemy": {
+"man": [
+"I have signed bounties before. I never wondered who collected them.",
+"Who offered this bounty? I should like to thank them in writing.",
+"Please don't quarrel over the bounty."
+]
+},
+"leave/mod/dread-fog": {
+"man": [
+"Nobody can see me in this fog. How restful.",
+"Should this fog weaken you, you may take my arm.",
+"If I arrive half asleep, kindly blame the fog."
+]
+},
+"leave/mod/enemy-on-the-rise": {
+"man": [
+"So many more of them lately. I do dislike a crowd.",
+"Their numbers are growing. Someone ought to have written to us sooner.",
+"Stronger every week, I hear. I remain unimpressed."
+]
+},
+"leave/mod/faction-s-region": {
+"man": [
+"I was taught their court bow. Kindly watch and copy me.",
+"I once sat beside their envoy. We discussed the soup.",
+"Be courteous in their country, please."
+]
+},
+"leave/mod/land-in-danger": {
+"man": [
+"People in danger should not have to wait. Walk faster, please.",
+"Frightened people take one's hand. I suppose I shall allow it.",
+"They needn't thank me there. I only want them safe."
+]
+},
+"leave/mod/land-s-good-week": {
+"man": [
+"With all that money about, there will be banquets. I decline.",
+"They have had a splendid week. Do congratulate them for me.",
+"So much new money there. Please don't gape."
+]
+},
+"leave/mod/ambush": {
+"man": [
+"They are lying in wait for us. Lower your voices, please.",
+"I've spent whole evenings avoiding company. This ambush will be difficult.",
+"If they spring out, I won't scream. I'd like that remembered."
+]
+},
+"leave/mod/ethereal": {
+"man": [
+"How does one face an opponent who is half mist?",
+"Please don't let the misty ones drift through me.",
+"Your blow may pass through them. Don't apologise, strike again."
+]
+},
+"leave/mod/fast": {
+"man": [
+"My dancing master was quick too. I kept up with him.",
+"Such quick enemies. I refuse to be hurried.",
+"Skip the courtesies today. These ones strike too quickly."
+]
+},
+"leave/mod/fire-touched": {
+"man": [
+"Their blows burn, I hear. Has anyone packed the salve?",
+"If one of them burns me, please don't make a fuss.",
+"Burning fists. Keep them at a proper distance."
+]
+},
+"leave/mod/frenzied": {
+"man": [
+"Such frenzy. I was never once allowed to shout.",
+"No one is to provoke them. They are frantic enough already.",
+"They are quite beside themselves. We shall not join in."
+]
+},
+"leave/mod/frost-touched": {
+"man": [
+"Our great hall was always freezing. I can bear a frosty fist.",
+"Frost on every fist. I had begun to thaw, too.",
+"I don't shiver in company. Their frost will have to work hard."
+]
+},
+"leave/mod/herculean": {
+"man": [
+"One blow of theirs is worth two. Please don't be gallant.",
+"Monstrously strong, are they? Then I shan't offer my hand.",
+"Twice anyone's strength, and I suppose nobody dares dance with them."
+]
+},
+"leave/mod/hex-skinned": {
+"man": [
+"A hex on their skin. I wonder who did that to them.",
+"I would rather not touch that hex. But very well.",
+"That hex will stain, I expect. I'd like hot water afterwards."
+]
+},
+"leave/mod/iron-skinned": {
+"man": [
+"Iron skin. Nobody can have held their hand in years.",
+"Strike that iron skin together, please. I shall count for you.",
+"How does one sleep in iron skin? I sleep badly in silk."
+]
+},
+"leave/mod/ironclad": {
+"man": [
+"Is there a crest on their armour? I may know the house.",
+"I stood in full armour for a portrait once. I pity them.",
+"All that plate, and not one face to greet."
+]
+},
+"leave/mod/mirrored": {
+"man": [
+"Whatever you cast at them returns. Choose something you could bear.",
+"I would rather we used no magic today. They only return it.",
+"Our ballroom was all mirrors. Enemies who reflect magic don't impress me."
+]
+},
+"leave/mod/poisonous": {
+"man": [
+"Show me any scratch, however small. They are poisonous.",
+"Who carries the antidote? I'd like to walk beside you.",
+"One scratch, and it hurts for days. Rather like court gossip."
+]
+},
+"leave/mod/radiant-skinned": {
+"man": [
+"Forgive me, but I shall have to break that holy light.",
+"Who gave them holy light? I'd have expected better judgement.",
+"I was painted with a halo as a boy. It wasn't holy."
+]
+},
+"leave/mod/regenerating": {
+"man": [
+"Their wounds close unattended. I had three physicians for a cough.",
+"Don't pause to admire your work. Their wounds close.",
+"Their wounds heal by themselves. I was taught to pretend mine did."
+]
+},
+"leave/mod/resistant": {
+"man": [
+"They shrug at our best blows? I find that rude.",
+"Half your effort will be wasted on them. Make it anyway, please.",
+"Hardly anything hurts them, I gather. I'd like to know their secret."
+]
+},
+"leave/mod/storm-touched": {
+"man": [
+"I always watched storms from the library. These ones will hit back.",
+"Every blow of theirs is a shock. Do try to remain composed.",
+"Lightning in them? I should like a moment to prepare."
+]
+},
+"leave/mod/strong": {
+"man": [
+"Nobody hit me properly until I left home. These ones will.",
+"Heavy blows ahead. You may stand behind me, if you wish.",
+"Heavy hitters? At court nobody struck harder than a fan."
+]
+},
+"leave/mod/thorns": {
+"man": [
+"Covered in thorns. They must want to be left alone.",
+"At home a gardener dealt with anything that had thorns.",
+"Does everyone have bandages? Those thorns will prick whoever strikes."
+]
+},
+"leave/mod/tough": {
+"man": [
+"I have sat through coronations. I can outlast tough enemies.",
+"If this long fight tires you, say so. I shan't.",
+"I can be civil for hours. Let's see how long they last."
+]
+},
+"leave/mod/undying": {
+"man": [
+"They rise again once. Kindly don't congratulate me before the second time.",
+"Killed, and up again as good as new. I find that unsettling.",
+"Killed, and back again within the minute. Some guests are like that."
+]
+},
+"leave/mod/vampiric": {
+"man": [
+"They would drink my life? I don't even share a cup.",
+"It mends them to drain us. Give them nothing, not a drop.",
+"Our life makes them whole? They might have asked first."
+]
+},
+"leave/odd/alchemy": {
+"man": [
+"Does anyone here mix a sleeping draught? I would pay well.",
+"Tell me what each powder does. At home I wasn't to ask.",
+"Could you mix an ink that fades, alchemists? I write foolish letters."
+]
+},
+"leave/odd/animal-handling": {
+"man": [
+"Animals won't care whose son I am. I look forward to it.",
+"Let the animal come to you, handlers. I prefer that too.",
+"They brought my horse ready saddled. I never fed him myself."
+]
+},
+"leave/odd/artistry": {
+"man": [
+"I had a box at the theatre. The other seats stayed empty.",
+"No portraits of me, painters. I have sat for enough.",
+"Sing properly, and I will applaud. I don't do so lightly."
+]
+},
+"leave/odd/athletics": {
+"man": [
+"Lifting, climbing, running. There used to be people for that.",
+"Climbing was forbidden me as a boy. I watched from the window.",
+"Don't strain your back to impress me, lifters."
+]
+},
+"leave/odd/cooking": {
+"man": [
+"At home I wasn't allowed in the kitchens. They smelled wonderful.",
+"Cooks, tell me honestly what goes into it. Nobody ever did.",
+"Cook something plain. I have had enough swans."
+]
+},
+"leave/odd/crafting": {
+"man": [
+"Build it plain and straight. I have lived among enough gilding.",
+"I have laid foundation stones. Someone else always did the rest.",
+"Which end of the plank do I take? I won't make conversation."
+]
+},
+"leave/odd/doctor": {
+"man": [
+"When I had fevers, they sent a nurse and shut the door.",
+"I can carry bandages. Kindly don't ask me for comforting words.",
+"Let me read to the sick. It spares us both talking."
+]
+},
+"leave/odd/intimidation": {
+"man": [
+"People step back from me already. I never asked them to.",
+"No shouting. A long silence frightens people far better.",
+"I only have to stop smiling. It has emptied rooms."
+]
+},
+"leave/odd/leadership": {
+"man": [
+"If they make me lead, don't cheer. Just come along.",
+"I have given orders from balconies. Nobody could answer from there.",
+"Leading means dining alone, as a rule. Think before you volunteer."
+]
+},
+"leave/odd/lore": {
+"man": [
+"Read the footnotes, scholars. That is where they admit things.",
+"Which king in those legends had a friend? I never found one.",
+"I always read at table. Today, scholars, it counts as work."
+]
+},
+"leave/odd/mining": {
+"man": [
+"Our house had silver mines. I never met a single miner.",
+"It must be quiet down a mine. I might stay a while.",
+"Dust is of no importance. Falling rock is. Look up, miners."
+]
+},
+"leave/odd/nature": {
+"man": [
+"Does any plant thrive on being ignored? I'd like one.",
+"I knew our gardens only from the balcony. Show me the roots.",
+"Take your time with the soil. I won't hover."
+]
+},
+"leave/odd/negotiation": {
+"man": [
+"Mentioning money was forbidden at our table. Someone else must begin.",
+"Never tell them what you want, bargainers. I never do.",
+"Bargain as long as you like. I will look bored for you."
+]
+},
+"leave/odd/roguery": {
+"man": [
+"I would prefer not to know whose lock it is.",
+"Return what you don't need, thieves. Folded, if possible.",
+"If you must lie, do it politely. People rarely check."
+]
+},
+"leave/odd/smithing": {
+"man": [
+"My name is on many silver cups. The smith's never was.",
+"Don't hurry the metal on my account, smiths.",
+"All that hammering. I'll wait where one can hear oneself think."
+]
+},
+"leave/odd/survival": {
+"man": [
+"Who puts up the tents? I used to find mine ready.",
+"If we make camp, I'd like my fire a little apart.",
+"Snares seem underhand to me. But we must eat, I suppose."
+]
+},
+"leave/odd/tailoring": {
+"man": [
+"Tailors used to measure me without a word. You may talk.",
+"Hide the knots on the inside. It's how I was brought up.",
+"A good seam goes unmentioned. I will mention it, tailors."
+]
+},
+"leave/odd/catfolk": {
+"man": [
+"Catfolk leave a room without excuses. I envy them that.",
+"They asked for catfolk. I trust they know better than to pat.",
+"Catfolk, what does the desert market pay for a title?"
+]
+},
+"leave/odd/dragonkin": {
+"man": [
+"Dragonkin are proud, and nobody calls them cold for it.",
+"The client wants dragonkin. Stand tall, then, and let them look.",
+"Dragonkin vaults have such thick doors. No callers at all, I imagine."
+]
+},
+"leave/odd/easterner": {
+"man": [
+"The client wants Easterners. Finally, somebody who values good manners.",
+"Which of the Empire's poets should I read first, Easterners?",
+"Easterners bow and keep their distance. I've always found that considerate."
+]
+},
+"leave/odd/elf": {
+"man": [
+"Centuries of dinners with the same people. My sympathies, elves.",
+"The client asked for elves. Don't press them for conversation.",
+"Elves, does loneliness wear off after the first century?"
+]
+},
+"leave/odd/northerner": {
+"man": [
+"On a longship everyone rows, I hear. Even the prince, Northerners?",
+"It's Northerners they want. My fine manners can rest today.",
+"Do Northerners truly all sleep in one hall? With others?"
+]
+},
+"leave/odd/orc": {
+"man": [
+"Orcs say exactly what they feel. However do they bear it?",
+"Orcs, is there a quiet corner anywhere in the Horde?",
+"No orc has ever waited to be introduced. It saves time."
+]
+},
+"leave/odd/southerner": {
+"man": [
+"Southerners greet strangers like cousins. I never know where to look.",
+"Do people in the Isles ever dine alone, Southerners?",
+"Let the Southerners do the talking. They enjoy it, I believe."
+]
+},
+"leave/odd/westerner": {
+"man": [
+"Westerners, kindly leave my rank out of it today.",
+"They asked for Westerners. I know which fork, at least.",
+"Castles are never warm. Any Westerner will tell you."
+]
+},
+"leave/odd/wolfkin": {
+"man": [
+"Wolfkin lean on each other without asking. I have seen it.",
+"The client wants wolfkin. I'll walk beside the pack, not in it.",
+"Does a wolfkin pack ever leave a person be?"
+]
+},
+"leave/land/desert": {
+"man": [
+"Sand gets into everything. I had hoped to keep one book clean.",
+"If I stop answering, it is thirst, not displeasure.",
+"A whole desert, and no one to greet. Satisfactory.",
+"Share the water equally. I don't want the first cup.",
+"How cold do desert nights get? I sleep poorly as it is."
+]
+},
+"leave/land/forest": {
+"man": [
+"Trees don't make conversation. I am quite looking forward to this.",
+"Does anyone know birdsong? I could only name the caged kind.",
+"Moss is softer than any carpet I was given.",
+"Our forest was for hunting parties. I only wanted to walk.",
+"If I sit under an oak with a book, walk on."
+]
+},
+"leave/land/hills": {
+"man": [
+"Sheep stare so. I never know what they expect.",
+"I will carry your pack uphill. There's no need to discuss it.",
+"A wide view, and nobody pointing it out to me. Good.",
+"Do shepherds mind it, all those hours alone on a hill?",
+"Uphill again by noon, no doubt. Very well."
+]
+},
+"leave/land/jungle": {
+"man": [
+"Jungle orchids! We kept a single one, under glass.",
+"Insects have no sense of distance. I dread that jungle.",
+"I'm told the jungle is never silent. How will I read?",
+"Those great leaves drip down one's neck. I won't mention it again.",
+"My letters will rot in that jungle damp. Just as well."
+]
+},
+"leave/land/marsh": {
+"man": [
+"Offer me a hand over the mud. I may even take it.",
+"Midges are the only company I can't dismiss.",
+"Should the marsh take my boot, walk on. I'll manage.",
+"Frogs sing for nobody in particular. I rather admire it.",
+"Mud to the knee, I expect. I will keep my back straight."
+]
+},
+"leave/land/mountains": {
+"man": [
+"Thin air suits me. Nobody chats in it.",
+"Must we be tied together on the cliffs? Very well.",
+"A mountain hut, one chair, no visitors. I could be content.",
+"Don't look at me on the steep path. Look at your feet.",
+"I was shown mountains through a telescope. They looked more polite."
+]
+},
+"leave/land/plains": {
+"man": [
+"Nothing but grass and sky. One could finally think.",
+"On flat grass they'll see us for hours. Walk well.",
+"So long a straight walk. Someone will want to talk.",
+"That wind has no manners at all, out on the plains.",
+"I crossed the plains with the carriage blinds down. What a waste."
+]
+},
+"leave/land/riverlands": {
+"man": [
+"I'd like to stand on a bridge and not be joined.",
+"How deep is a ford, usually? My carriage always knew.",
+"I was rowed down rivers. I never got my feet wet.",
+"Running water helps me sleep. Camp by the river, if you would.",
+"Would a miller mind if I sat and watched the wheel?"
+]
+},
+"leave/land/savanna": {
+"man": [
+"One tree, standing by itself for miles. I understand it.",
+"We had lions carved on the gate. I'd like to meet one.",
+"How do herds bear it, always shoulder to shoulder?",
+"Nobody is to hunt the herds for my amusement.",
+"Somebody used to fan me in summer. The savanna will be new."
+]
+},
+"leave/land/taiga": {
+"man": [
+"Dark pines and no neighbours. I could winter there.",
+"Let the wolves howl. They needn't expect an answer from me.",
+"Half a year of snow. Nobody could pay a call.",
+"I'd read to the wolves, if the pines let in any light.",
+"Six months of snow, and one's own thoughts. Bring a long book."
+]
+},
+"leave/land/tundra": {
+"man": [
+"Not one bush out there. Where does one go for privacy?",
+"I don't huddle. In a tundra wind, I might consider it.",
+"My face goes stiff in the snow. Few will notice.",
+"Frozen ground for a bed. Very well, I have agreed to it.",
+"Leave that snow as we found it. One line of footprints."
+]
+},
+"leave/land/volcanic": {
+"man": [
+"Hot ground underfoot. I refuse to hop.",
+"I envy a volcano. It isn't expected to be composed.",
+"Is lava loud? I always imagined it was silent.",
+"A prince does not perspire, they said. They'd never met lava.",
+"Ash falls on princes too, I gather. Very well."
+]
+},
+"leave/land/wasteland": {
+"man": [
+"My house sent soldiers to those old battlefields. I never went.",
+"Grey, silent, nobody about. I thought I would like it more.",
+"Who lived behind those broken walls? Somebody should have written it down.",
+"Let us not sing there. It's a graveyard.",
+"I'll say a few correct words over that old battlefield."
+]
+},
+"leave/land/waterside": {
+"man": [
+"Sea wind ruins a composed face.",
+"Do boats take passengers without names? I have wondered.",
+"My tutors drew me the sea. They left out the smell.",
+"Gulls would take bread from a king's hand. Guard yours.",
+"Every boat on that shore is leaving somewhere. I like that."
+]
+},
+"building/alchemy-lab": {
+"man": [
+"Those fumes will discourage visitors. I accept the laboratory.",
+"Bombs, then. I was told princes only order them."
+]
+},
+"building/apothecary": {
+"man": [
+"I will leave your medicine at the door and knock.",
+"Bitter medicine, honestly described. You may rely on that."
+]
+},
+"building/armory": {
+"man": [
+"Every blade returned to me by evening, and wiped. Thank you.",
+"I'll learn who carried each blade. Somebody ought to remember them."
+]
+},
+"building/atelier": {
+"man": [
+"I've sat for forty painters. Now somebody else can keep still.",
+"I'll carve chess pieces. The king gets a friend this time."
+]
+},
+"building/bathhouse": {
+"man": [
+"I am to hand others the towel? How novel.",
+"I will look at the wall while they bathe. Always."
+]
+},
+"building/brewery": {
+"man": [
+"Wine always arrived in my glass. So this is where it begins.",
+"Beer takes weeks and wants no conversation. Very well."
+]
+},
+"building/broker-s-hall": {
+"man": [
+"Captives will fear me? I had hoped to be done with that.",
+"I won't raise my voice to a captive. You have my word."
+]
+},
+"building/captive-market": {
+"man": [
+"Every captive will be addressed as sir or madam. I insist.",
+"I'll look each captive in the eye. I owe them that."
+]
+},
+"building/colosseum": {
+"man": [
+"Must I bow to the crowd, or may I simply leave?",
+"Let the arena cheer. I will fight, and then I'll go."
+]
+},
+"building/common-room": {
+"man": [
+"Music after work, then. I'll play with my back to them.",
+"They'll want me to join in the chorus, I suppose."
+]
+},
+"building/dormitory": {
+"man": [
+"Somebody always made my bed. I never said thank you.",
+"I'll make the beds while everyone is out. It's less awkward."
+]
+},
+"building/embassy": {
+"man": [
+"Which court first? Some of them still expect an apology from me.",
+"I know how long an ambassador can say nothing. Pack my trunk."
+]
+},
+"building/farm": {
+"man": [
+"Do I give the turnips orders, or simply wait?",
+"I owe some field a great many dinners. I'll begin there."
+]
+},
+"building/garden": {
+"man": [
+"Could the garden have one bench, for one person?",
+"Gardens were for being seen in. I'd rather kneel and dig."
+]
+},
+"building/guild-hall": {
+"man": [
+"Seating plans. I was raised for precisely this.",
+"I'll run your hall, but who sits beside me?"
+]
+},
+"building/hunter-s-lodge": {
+"man": [
+"No trumpets, no hounds, no party. I might enjoy this hunt.",
+"Mushrooms, herbs, fish. I'll be back when the basket is full."
+]
+},
+"building/infirmary": {
+"man": [
+"I'll say where it will hurt, before it does. That's only fair.",
+"The wounded will get clean sheets, a screen and some privacy."
+]
+},
+"building/inn": {
+"man": [
+"You want me to be inviting? At an inn? Very well.",
+"I'll read them the whole contract aloud. Nobody signs in a hurry."
+]
+},
+"building/kitchen": {
+"man": [
+"If the soup is poor, say so. I was always flattered.",
+"No bell from upstairs. I'll simply cook when it's time."
+]
+},
+"building/laundry": {
+"man": [
+"Who loses so many buttons? I'll sew them on without comment.",
+"I'll starch the collars. Nobody has to like it."
+]
+},
+"building/library": {
+"man": [
+"I'll find them their book. They needn't say why they want it.",
+"Books, a lamp, and no callers before noon. Agreed."
+]
+},
+"building/mage-tower": {
+"man": [
+"Is there a rune for peace and quiet? I'd carve it first.",
+"Scrolls, wands, and a great many stairs between me and visitors. Perfect."
+]
+},
+"building/mess-hall": {
+"man": [
+"They'll thank me for each plate, I suppose. What does one answer?",
+"I've dined at long tables for years. I never saw the servers."
+]
+},
+"building/mine": {
+"man": [
+"Down a shaft, with nobody to face. You're very considerate.",
+"I wore gems before I knew they were dug up. Show me."
+]
+},
+"building/museum": {
+"man": [
+"Old things behind glass, looked at all day. I sympathise.",
+"I'll clean the relics. Someone else may chat with the visitors."
+]
+},
+"building/pasture": {
+"man": [
+"Herding means walking behind. I've always been put in front.",
+"Fresh milk, still warm? I only knew it from a silver jug."
+]
+},
+"building/pillory-hall": {
+"man": [
+"The pillory? I know what it is to be put on show.",
+"I'll turn the crowd away from the pillory. That much is decent."
+]
+},
+"building/port": {
+"man": [
+"A ship is mostly closed doors and distance. I'll build one.",
+"I used to launch ships with a speech. I'd rather build them."
+]
+},
+"building/salon": {
+"man": [
+"So I'm to be charming to dukes again. How long for?",
+"I'll remember every guest's title. Don't ask me to flirt."
+]
+},
+"building/scriptorium": {
+"man": [
+"Somebody always wrote my letters. I only signed them.",
+"Ink doesn't interrupt. I'll take the desk by the wall."
+]
+},
+"building/shrine": {
+"man": [
+"They'll bring me their troubles? I can light the candles.",
+"I'll pray for everyone by name. They needn't know."
+]
+},
+"building/smithy": {
+"man": [
+"I'll make the steel plain. No crests.",
+"Anvils are loud enough to end any conversation. I accept."
+]
+},
+"building/tailor": {
+"man": [
+"Stand still, arms out, no talking. I know how fittings go.",
+"I'll cut the cloth. Someone warmer can say it suits them."
+]
+},
+"building/tavern": {
+"man": [
+"I'll serve the drinks. Someone else must slap backs.",
+"I'll remember what each of them drinks. They'll think it's courtesy."
+]
+},
+"building/torture-chamber": {
+"man": [
+"Must I stand in that dark room and be dreaded?",
+"I was shut in dark rooms as a boy. This troubles me."
+]
+},
+"building/tournament-grounds": {
+"man": [
+"Applause between every shot, I suppose. I'll bear it.",
+"No flowers from the crowd, I hope. One has to pick them up."
+]
+},
+"building/watchtower": {
+"man": [
+"Looking down on others from a height. I had hoped to stop.",
+"I'll learn the thralls' names from up there. Send me a list."
+]
+},
+"building/work-yard": {
+"man": [
+"My hands will blister on those bricks. Good.",
+"Logs and buckets. Nobody will announce me there, I trust."
+]
+},
+"building/workshop": {
+"man": [
+"Planks and sawdust. I'd like to make something that gets used.",
+"Could I build a bookcase first? The fort can have the second."
+]
+},
+"building/zoo": {
+"man": [
+"Visitors pay to stare? Give the beasts somewhere to hide.",
+"I'll feed the beasts before I dine. It's only correct."
 ]
 }
 },
