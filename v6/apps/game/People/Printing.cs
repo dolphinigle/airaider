@@ -16,6 +16,9 @@ internal sealed partial class Printing : Control
     private static readonly Dictionary<Box, StyleBoxFlat> Boxes = [];
     private readonly List<Action> _all = [];
 
+    /// <summary>What lies behind the words, soft, so that they are read over a drawing (D-1103 point 2683). None: they lie on plain paper.</summary>
+    public Color? Glow { get; set; }
+
     public Printing()
     {
         (MouseFilter, TextureFilter) = (MouseFilterEnum.Ignore, TextureFilterEnum.LinearWithMipmaps);
@@ -47,6 +50,12 @@ internal sealed partial class Printing : Control
         if (wide > where.Size.X && text.Contains(' ')) return InTwo(text, where, size, ink, weight, align);
         Vector2 at = where.Position + new Vector2(align switch { HorizontalAlignment.Center => (where.Size.X - wide) / 2, HorizontalAlignment.Right => where.Size.X - wide, _ => 0 },
             (where.Size.Y - font.GetHeight(size)) / 2 + font.GetAscent(size));
+        if (Glow is { } glow)
+        {
+            // Two, one over the other: the edge is soft.
+            _all.Add(() => DrawStringOutline(font, at, text, fontSize: size, size: 16, modulate: glow with { A = glow.A * .45f }));
+            _all.Add(() => DrawStringOutline(font, at, text, fontSize: size, size: 8, modulate: glow));
+        }
         _all.Add(() => DrawString(font, at, text, fontSize: size, modulate: ink));
         return wide;
 
@@ -95,6 +104,13 @@ internal sealed partial class Printing : Control
             float left = Math.Max(from, 0), right = Math.Min(from + high, where.Size.X);
             DrawLine(where.Position + new Vector2(left, high - (left - from)), where.Position + new Vector2(right, high - (right - from)), ink, 2, true);
         }
+    });
+
+    /// <summary>A shade that grows from nothing at its upper edge.</summary>
+    public void Fade(Rect2 where, Color foot) => _all.Add(() =>
+    {
+        Color none = foot with { A = 0 };
+        DrawPolygon([where.Position, new(where.End.X, where.Position.Y), where.End, new(where.Position.X, where.End.Y)], [none, none, foot, foot]);
     });
 
     /// <summary>In the middle of a place, and smaller if they would not fit.</summary>
@@ -148,4 +164,10 @@ internal sealed partial class Printing : Control
 
     /// <summary>How far along something is, with what comes this week in a lighter colour.</summary>
     public void Ruler(Rect2 where, Share full, Color ink, Share? more = null) => _all.Add(() => People.Ruler.Paint(this, where, full, ink, more));
+
+    /// <summary>The same where there is room for a carved one.</summary>
+    public void Carved(Rect2 where, Share full, Color ink) => _all.Add(() => People.Ruler.Carve(this, where, full, ink));
+
+    /// <summary>A piece of the Kit in this ink, its ground left out.</summary>
+    public void Lines(string piece, Rect2 where, Color ink) => _all.Add(() => Drawn.Of(piece).Print(this, where, new(Colors.Transparent, ink, default)));
 }

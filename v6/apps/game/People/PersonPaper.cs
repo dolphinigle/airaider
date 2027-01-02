@@ -281,7 +281,11 @@ internal abstract partial class PersonPaper : Pressable
             Sign("relics/" + relic.Thing, Line.Of("people/relic"), where.Grow(-5));
             Stands(new Topic.OfRelic(relic.Relic, relic.Thing), where);
         }
-        else if (hasEmpty) on.Frame(where, Colours.Card with { A = .4f }, Colours.Low with { A = .5f }, 2);
+        else if (hasEmpty)
+        {
+            on.Frame(where, Colours.Card with { A = .4f }, Colours.Low with { A = .5f }, 2);
+            on.Text(Say(Line.Of("people/no-relic")), where.Grow(-4), (int)(where.Size.X * .2f), Colours.Faint, Weight.Bold, HorizontalAlignment.Center);
+        }
     }
 
     /// <summary>Whoever isn't to be had is pale under a red stamp.</summary>

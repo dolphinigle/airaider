@@ -21,7 +21,6 @@ namespace Misfits.Game.Fort.Page.Inside;
 internal sealed partial class InsidePage : Control, IOpenPage
 {
     private const float RoomShare = .602f, Strip = 56, Edge = 18, Head = 62;
-    private const int TierColumns = 6;
     /// <summary>The parts of the sheet.</summary>
     internal enum Part { Main, Beds, Upgrades }
 
@@ -226,7 +225,7 @@ internal sealed partial class InsidePage : Control, IOpenPage
     {
         foreach (Node? old in new Node?[] { _carving, _before, _next }) old?.QueueFree();
         foreach (Node old in _name.GetChildren()) old.QueueFree();
-        AddChild(_carving = new(_kit, new($"carvings/buildings/{view.Building}", view.Tier - 1, TierColumns), Strip, isMirrored: false));
+        AddChild(_carving = new(_kit, CarvingOf.Building(view.Building.ToString(), view.Tier), Strip, isMirrored: false));
         AddChild(_before = new(_kit, "arrow", Line.Of("fort-page/inside/before", ("building", game.BuildingName(view.Before))), () => GoTo(view.Before)));
         AddChild(_next = new(_kit, "arrow", Line.Of("fort-page/inside/next", ("building", game.BuildingName(view.Next))), () => GoTo(view.Next)) { IsMirrored = true });
         NamePlate plate = new(_kit, view.Name, view.Tier);

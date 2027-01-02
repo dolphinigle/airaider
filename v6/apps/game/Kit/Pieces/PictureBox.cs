@@ -63,9 +63,9 @@ public partial class PictureBox : Control
             return;
         }
         Vector2 whole = _picture.Size * Part.Size, room = Size / Scaling();
-        Rect2 from = new(_picture.Size * Part.Position + (whole - room) / 2, room);
-        if (Fills) DrawTextureRectRegion(open, new(Vector2.Zero, Size), _picture.Piece(from));
-        else DrawTextureRect(open, new((Size - whole * Scaling()) * new Vector2(.5f, Down), whole * Scaling()), false);
+        Vector2 corner = _picture.Size * Part.Position;
+        if (Fills) DrawTextureRectRegion(open, new(Vector2.Zero, Size), _picture.Piece(new(corner + (whole - room) / 2, room)));
+        else DrawTextureRectRegion(open, new((Size - whole * Scaling()) * new Vector2(.5f, Down), whole * Scaling()), _picture.Piece(new(corner, whole)));
         PictureId.Write(this, Key, Size, IdFromLeft);
     }
 

@@ -41,8 +41,8 @@ internal sealed partial class GoodFacts : Control
         GoodView good = view.Card.Good;
         if (view.Card.IsLocked || view.Week.Count == 0)
         {
-            Sign(Signs.Of(view.Maker), new(0, y), 44, !view.MakerStands);
-            Put(() => new Words(_kit, view.MakerName, TextSize.Plain, Weight.Bold) { GivesWay = true, Ink = view.MakerStands ? Colours.Ink : Colours.Faint }, new(56, y, WeekWide - 56, 44));
+            Sign(Signs.Of(view.Maker), new(0, y), 44, view.MakerTier is null);
+            Put(() => new Words(_kit, view.MakerName, TextSize.Plain, Weight.Bold) { GivesWay = true, Ink = view.MakerTier is not null ? Colours.Ink : Colours.Faint }, new(56, y, WeekWide - 56, 44));
             y += 50;
         }
         foreach (WeekLineView line in Shown(view.Week))

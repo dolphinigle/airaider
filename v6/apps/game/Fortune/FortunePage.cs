@@ -21,7 +21,7 @@ internal sealed partial class FortunePage : Control, IOpenPage
     private const int MostBelow = 5;
 
     /// <summary>The brown one of the accepted picture.</summary>
-    private static readonly CarvingOf Carved = new("carvings/buildings/mage-tower", 4, 6);
+    private static readonly CarvingOf Carved = CarvingOf.Building("mage-tower", 5);
 
     private readonly KitTools _kit;
     private readonly Playing _playing;

@@ -15,7 +15,7 @@ internal static class BuiltBox
 
     public static void Open(KitTools kit, OpenThings open, BuiltView built, Action looksInside)
     {
-        CarvedBox box = new(kit, Wide, new($"carvings/buildings/{built.Building}", built.Tier - 1, 6), 26, 30);
+        CarvedBox box = new(kit, Wide, CarvingOf.Building(built.Building.ToString(), built.Tier), 26, 30);
         box.Inside.AddThemeConstantOverride("separation", 16);
         box.Inside.AddChild(new Words(kit, Line.Of("fort-page/built/title", ("building", built.Name)), TextSize.Title, Weight.Heavy) { IsSign = true, Align = HorizontalAlignment.Center, GivesWay = true });
 

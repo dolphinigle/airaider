@@ -12,17 +12,25 @@ internal sealed partial class FactionPart : Control
 {
     /// <summary>So high it wants to be.</summary>
     public const float High = 506;
-    private const float FactsHigh = 92, WaysHigh = 72, StepsHigh = 118, Gap = 8, PictureShape = 700f / 2172, Later = .42f;
+    private const float FactsHigh = 92, WaysHigh = 72, StepsHigh = 118, Gap = 8, Button = 44, PictureShape = 700f / 2172, Later = .42f;
     private sealed record Middle(float Left, float Right, float Height, string Ink);
 
     private readonly KitTools _kit;
-    private readonly Action<Command> _does;
+    // They stay while the rest is laid anew: the forecast comes whenever it is ready, and a button that went under the pointer would swallow the press.
+    private readonly SignButton _fewer, _more;
+    private FactionView? _faction;
 
-    public FactionPart(KitTools kit, Action<Command> does) => (_kit, _does, MouseFilter) = (kit, does, MouseFilterEnum.Ignore);
+    public FactionPart(KitTools kit, Action<Command> does)
+    {
+        (_kit, MouseFilter) = (kit, MouseFilterEnum.Ignore);
+        AddChild(_fewer = new(kit, "minus", Line.Of("embassy/fewer"), () => { if (_faction?.Less is { } less) does(less); }, Button));
+        AddChild(_more = new(kit, "plus", Line.Of("embassy/more"), () => { if (_faction?.More is { } more) does(more); }, Button));
+    }
 
     public void Show(FactionView faction)
     {
-        foreach (Node old in GetChildren()) old.QueueFree();
+        _faction = faction;
+        foreach (Node old in GetChildren().Where(old => old != _fewer && old != _more)) old.QueueFree();
         float y = LayName(faction, Math.Min(Size.X * PictureShape, Size.Y - FactsHigh - WaysHigh - StepsHigh - 3 * Gap)) + Gap;
         LayFacts(faction, y);
         LayWays(faction, y + FactsHigh);
@@ -49,9 +57,11 @@ internal sealed partial class FactionPart : Control
         Row(Line.Of("embassy/fades"), -faction.Fades, y + 46);
         Icon wagon = Icon.OfPicture(_kit, FactionArt.Wagon(faction.Key), Line.Of("embassy/wagons"), new(Size.X - 232, y + 10, 72, 72));
         AddChild(wagon);
-        Put(new SignButton(_kit, "minus", Line.Of("embassy/fewer"), () => { if (faction.Less is { } less) _does(less); }, 44) { WhyNot = faction.Less is null ? [Line.Of("embassy/none-goes")] : [] }, new(Size.X - 148, y + 24, 44, 44));
+        Lie(_fewer, new(Size.X - 148, y + 24, Button, Button));
+        _fewer.WhyNot = faction.Less is null ? [Line.Of("embassy/none-goes")] : [];
         Put(new Words($"{faction.Wagons}", TextSize.Heading, Weight.Heavy) { Align = HorizontalAlignment.Center, GivesWay = true }, new(Size.X - 102, y + 24, 54, 44));
-        Put(new SignButton(_kit, "plus", Line.Of("embassy/more"), () => { if (faction.More is { } more) _does(more); }, 44) { WhyNot = faction.More is null ? [Line.Of("embassy/all-go")] : [] }, new(Size.X - 46, y + 24, 44, 44));
+        Lie(_more, new(Size.X - 46, y + 24, Button, Button));
+        _more.WhyNot = faction.More is null ? [Line.Of("embassy/all-go")] : [];
 
         void Row(Line says, Amount by, float at)
         {
@@ -83,8 +93,10 @@ internal sealed partial class FactionPart : Control
     private void Put(Control part, Rect2 where)
     {
         AddChild(part);
-        (part.Position, part.Size) = (where.Position, where.Size);
+        Lie(part, where);
     }
+
+    private static void Lie(Control part, Rect2 where) => (part.Position, part.Size) = (where.Position, where.Size);
 
     /// <summary>One of the steps: what it gives and how much favour it takes.</summary>
     private sealed partial class Step : Control

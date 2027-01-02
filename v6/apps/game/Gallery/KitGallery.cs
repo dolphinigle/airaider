@@ -106,7 +106,7 @@ internal static class KitGallery
         }
     }
 
-    private static PopupOf Trait(KitTools kit, Line name) => new("popups/trait", name, Line.Of("gallery/popup/kind"))
+    private static PopupOf Trait(KitTools kit, Line name) => new(CarvingOf.Popup("trait"), name, Line.Of("gallery/popup/kind"))
     {
         Flavor = Line.Of("gallery/words/flavor"),
         Cards = () => [Card(kit, Line.Of("gallery/popup/gives"), 5), Card(kit, Line.Of("gallery/popup/helps"), 12)],

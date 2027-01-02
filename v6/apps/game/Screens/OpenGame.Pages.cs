@@ -73,7 +73,7 @@ internal sealed partial class OpenGame
             case Goes.Menu: Menu(); break;
             case Goes.Jobs: OpenPage(() => new JobsPage(_kit, _playing, Go, _open.CloseTop)); break;
             case Goes.Goods: OpenPage(() => new GoodsPage(_kit, _playing, Go, _open.CloseTop)); break;
-            case Goes.People: OpenPage(() => new RosterPage(_kit, _playing, game.Desk.Get(Roster, KeptList.From(PeopleListState.AtFirst)).State, left => game.Desk.Set(Roster, KeptList.From(left)), Meet, Go, _open.CloseTop)); break;
+            case Goes.People: OpenPage(() => new RosterPage(_kit, _playing, game.Desk.Get(Roster, KeptList.From(PeopleListState.AtFirst)).State, left => game.Desk.Set(Roster, KeptList.From(left)), OpenPersonPage, Go, _open.CloseTop)); break;
             case Goes.Teaching: OpenTeaching(null); break;
             case Goes.Relics: OpenPage(() => new RelicsPage(_kit, _open, _playing, (item, relic) => OpenPage(() => new InventoryPage(_kit, _open, _playing, Go, _open.CloseTop, (item, relic))), Go, _open.CloseTop)); break;
             case Goes.Inventory: OpenPage(() => new InventoryPage(_kit, _open, _playing, Go, _open.CloseTop)); break;
@@ -144,7 +144,7 @@ internal sealed partial class OpenGame
             _pages.Remove(last);
             _open.CloseTop();
         }
-        OpenPage(() => new SpiritsPage(_kit, _playing, whose, Meet, Go, _open.CloseTop));
+        OpenPage(() => new SpiritsPage(_kit, _playing, whose, OpenPersonPage, Go, _open.CloseTop));
     }
 
     private void OpenTeaching(LessonAsked? asked)
@@ -167,7 +167,15 @@ internal sealed partial class OpenGame
         else _toasts.Say(_kit, Line.Of("report/none-yet"), Tone.Plain);
     }
 
-    /// <summary>Somebody's own page over whatever is open (4128, 4369); closed, everything is as it was. A right-click on any face, card, row or figure comes here.</summary>
+    /// <summary>Somebody's own page, from a list of people (popups.md, "Popup or page").</summary>
+    private void OpenPersonPage(Id<Unit> unit)
+    {
+        if (_game is not { } game || !game.Reading.HasPage(unit)) return;
+        if (_pages is [.., PersonPage last] && IsInstanceValid(last) && last.IsInsideTree()) last.Turn(unit);
+        else OpenPage(() => new PersonPage(_kit, _open, _playing, _words, unit));
+    }
+
+    /// <summary>Somebody over whatever is open (4128, 4369); closed, everything is as it was. A right-click on any face, card, row or figure comes here.</summary>
     internal Control? OpenPerson(Id<Unit> unit)
     {
         if (_game is not { } game) return null;
@@ -179,7 +187,12 @@ internal sealed partial class OpenGame
             open.Turn(unit);
             return open;
         }
-        _person = new(_kit, _open, _playing, _words, unit);
+        // While a quest is watched the week isn't done yet, and nothing else can be opened.
+        _person = new(_kit, _open, _playing, _words, unit, _playback.IsOpen ? null : who =>
+        {
+            _open.CloseTop();
+            OpenPersonPage(who);
+        });
         _open.Open(_person, Layer.Popup);
         return _person;
     }

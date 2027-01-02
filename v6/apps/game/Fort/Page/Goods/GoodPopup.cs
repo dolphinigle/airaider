@@ -25,7 +25,7 @@ internal static partial class GoodPopup
         {
             GoodPopupView view = asks(one);
             GoodView shown = view.Card.Good;
-            return new("buildings/" + view.Maker, shown.Name, null)
+            return new(CarvingOf.Building(view.Maker.ToString(), view.MakerTier), shown.Name, null)
             {
                 Wide = Wide,
                 Tier = view.Card.Tier,

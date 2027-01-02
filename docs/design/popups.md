@@ -20,6 +20,10 @@
 
 **As built** (v6 `apps/game/Asked/`, its facts `packages/simulation/Views/Topics.cs`): one popup for all kinds, a list of facts at the left, who has it at the right, at most twenty faces and then "+12". Every number comes from the same rows the rules use, so a popup can't say anything else than the game does. Beyond the mock, *Claude's*: a mood without an icon of its own has the good or the bad mood's; a fact about a building that doesn't stand has the dashed card with the lock. Not yet in it: "improvised" and all of fighting (5.12), a faction, a decoration. **An upgrade** shows its price but no Buy button, and leads to its building *(Claude's: it is opened from a good or a need, where nothing is bought)*; **a relic** has its stars where others have a count.
 
+**A person has both** (4565, 4566): their **page** (`People/PersonPage.cs`: the whole screen, a figure that greets, what one can do as round buttons, reasons of their Morale, everybody like them along the foot, arrow keys) and the **popup** (`People/PersonPopup.cs`: the same paper at 94%, nothing to do on it, one button "Open page"). Both lay the same paper (`OwnPaper`) by a plan of places (`OwnPlan`), with the woodcut of their kind and skill behind it in the colours of their clothes (`PaperDrawing`, `PaperInks`). Dismiss, Retire and Let go ask once more *(Claude's)*. While a quest is watched the popup has no button.
+
+**A click beside a popup closes it** (4568); a dialog, which asks something, stays.
+
 ## Popup or page
 
 **Asked for by the designer** (point 4137: "make sure the game chooses wisely whether each should open the popup or the page. having to open popup then click open cookhouse for the important places (eg clicking from fort menu) is going to be really annoying"). The test and the table are *Claude's*.

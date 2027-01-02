@@ -65,7 +65,7 @@ public sealed record ChainView(Key<Good> Of, Seq<ChainLink> From, Seq<ChainLink>
 /// <param name="Ways">What it is made of; each way to make it has its own.</param>
 /// <param name="Price">What the Market asks for one.</param>
 /// <param name="BuildsTiers">The tiers of buildings that cost it.</param>
-public sealed record GoodPopupView(GoodCardView Card, Line Flavor, Key<BuildingKind> Maker, Line MakerName, bool MakerStands, Seq<Seq<Named<Good>>> Ways, Seq<WeekLineView> Week, Amount Price, Seq<UseView> Uses, Seq<int> BuildsTiers, ChainView Chain);
+public sealed record GoodPopupView(GoodCardView Card, Line Flavor, Key<BuildingKind> Maker, Line MakerName, int? MakerTier, Seq<Seq<Named<Good>>> Ways, Seq<WeekLineView> Week, Amount Price, Seq<UseView> Uses, Seq<int> BuildsTiers, ChainView Chain);
 
 public static class GoodsShown
 {
@@ -86,7 +86,7 @@ public static class GoodsShown
         GoodsBook book = new(reading, coming);
         Recipe[] ways = book.WaysTo(good);
         Key<BuildingKind> maker = ways[0].Building;
-        return new(book.Card(good), reading.WordOf(good, "flavor"), maker, reading.BuildingName(maker), reading.Standing(maker) is not null,
+        return new(book.Card(good), reading.WordOf(good, "flavor"), maker, reading.BuildingName(maker), reading.Standing(maker)?.Tier,
             ways.Where(way => way.From.Count > 0).Select(way => way.From.Select(one => new Named<Good>(one, reading.NameOf(one))).ToSeq()).ToSeq(),
             book.Week(good), reading.StallPrice(good, Amount.Of(1)), book.Uses(good).OrderBy(use => use.Kind).ThenBy(use => use.State == UseState.NotYet).ThenBy(use => use.Tier).ToSeq(), book.BuildsTiers(good), book.Chain(good));
     }

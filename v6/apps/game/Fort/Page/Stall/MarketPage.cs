@@ -19,7 +19,7 @@ namespace Misfits.Game.Fort.Page.Stall;
 internal sealed partial class MarketPage : Control, IOpenPage
 {
     private const float Edge = 28, HeadHigh = 100, StripWide = 54, SideWide = 414, ListTop = 16, Foot = 14, RowGap = 10, ColumnGap = 11, BlockGap = 19, Engraved = .27f, Woodcut = 620, Flight = .3f;
-    private const int TierColumns = 6, SmallMarksFrom = 61, InAShelf = 4;
+    private const int SmallMarksFrom = 61, InAShelf = 4;
     private readonly KitTools _kit;
     private readonly Playing _playing;
     private readonly Action<Seq<int>> _leavesOut;
@@ -146,7 +146,7 @@ internal sealed partial class MarketPage : Control, IOpenPage
     private void LayStrip(int tier)
     {
         _strip?.QueueFree();
-        AddChild(_strip = new(_kit, new("carvings/buildings/market", tier - 1, TierColumns), StripWide, isMirrored: false));
+        AddChild(_strip = new(_kit, CarvingOf.Building("market", tier), StripWide, isMirrored: false));
         MoveChild(_strip, _bar.GetIndex());
     }
 

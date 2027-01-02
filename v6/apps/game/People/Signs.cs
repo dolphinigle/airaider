@@ -23,6 +23,20 @@ internal static class Signs
     };
     public static string Of(Gender gender) => Peoples + (gender == Gender.Man ? "man" : "woman");
 
+    /// <summary>The drawing on their paper: "wolfkin-man/bow". Of a fighter that of how they fight, of anybody else that of their main skill.</summary>
+    public static string DrawingOf(PersonPageView page) => DrawingOf(page.Who.People, page.Who.Gender) + "/" + DrawingOf(page.Style, page.Who.Skills[0].Skill);
+
+    internal static string DrawingOf(Key<Units.People> people, Gender gender) => $"{(people.Name == "catfolk" ? "catkin" : people.Name)}-{(gender == Gender.Man ? "man" : "woman")}";
+
+    internal static string DrawingOf(Key<Style>? style, Key<Skill> skill) => style?.Name switch
+    {
+        null => skill.Name,
+        "melee/beast-form" or "melee/natural-weapons" => "melee-natural-or-beast",
+        "spirit/nature" => "spirit-nature",
+        var name when name.EndsWith("/unorthodox", StringComparison.Ordinal) => name.Replace('/', '-'),
+        var name => name[(name.IndexOf('/') + 1)..],
+    };
+
     public static string Of(MarkView mark, Gender gender) => mark.Kind switch
     {
         MarkKind.Background => "backgrounds/" + mark.Key,

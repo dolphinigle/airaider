@@ -24,6 +24,10 @@ namespace Misfits.Views;
 /// <param name="Deeds">What can be done with them, each with its reason where it can't.</param>
 public sealed record PersonPageView(PersonView Who, Said? Epithet, Line Character, Line? Since, int Height, Line Body, SpiritsPageView? Spirits, AttackView? Attack, Amount? Hp, Amount? Wage, Seq<SkillLine> Skills, Seq<WoundLine> Wounds, Seq<PersonDeed> Deeds)
 {
+    /// <summary>The three of their clothes, #4b4fa8: their paper is printed in them.</summary>
+    public Seq<string> Colours { get; init; } = [];
+    /// <summary>How they fight. None: they are no fighter.</summary>
+    public Key<Style>? Style { get; init; }
     /// <summary>The player's own person courts them (4001).</summary>
     public bool IsLoveInterest { get; init; }
     /// <summary>None: nobody made one of us of them lately.</summary>
@@ -80,6 +84,8 @@ public static class PersonPageShown
             isCaptive || isRetired || !isOurs ? null : Spirits(reading, unit), isCaptive ? null : Attack(reading, id), isCaptive ? null : reading.FighterOf(id).MaxHp, reading.WageOf(id) is var wage && wage > Amount.Zero ? wage : null,
             reading.PersonView(id).Skills.Select(skill => Learned(reading, id, skill)).ToSeq(), reading.WoundsOf(id).Select(wound => new WoundLine(Wounds.NameOf(wound), wound.Star, new Topic.OfInjury(wound.Kind, wound.Star, wound.Name))).ToSeq(), Deeds(reading, id))
         {
+            Colours = reading.ColoursOf(id).Select(colour => colour.Code).ToSeq(),
+            Style = reading.AttackOf(id).Style,
             IsLoveInterest = reading.Courtship().LoveInterest == id,
             Recovers = reading.RecoveryOf(id) is { } recovery ? new(recovery.Left, recovery.WorkLostNow) : null,
         };

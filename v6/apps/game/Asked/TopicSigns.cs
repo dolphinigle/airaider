@@ -1,4 +1,5 @@
 using Misfits.Core;
+using Misfits.Game.Kit.Pieces;
 using Misfits.Game.People;
 using Misfits.Game.People.Relics;
 using Misfits.Game.People.Items;
@@ -64,18 +65,18 @@ internal static class TopicSigns
         _ => throw new ArgumentOutOfRangeException(nameof(sign), sign, "It has no sign."),
     };
 
-    /// <param name="building">Whose carving a need has.</param>
-    public static string CarvingOf(Topic thing, Key<Misfits.Fort.BuildingKind>? building) => thing switch
+    /// <param name="building">Whose carving a need or an upgrade has.</param>
+    /// <param name="tier">None: it doesn't stand.</param>
+    public static CarvingOf Carved(Topic thing, Key<Misfits.Fort.BuildingKind>? building, int? tier) => thing switch
     {
-        Topic.OfMark or Topic.OfPeople => "popups/trait",
-        Topic.OfAttribute => "popups/attribute",
-        Topic.OfSkill => "popups/skill",
-        Topic.OfInjury => "popups/injury",
-        Topic.OfMood => "popups/mood",
-        Topic.OfRelic or Topic.OfItem => "popups/item",
-        Topic.OfDamage or Topic.OfMove or Topic.OfChange => "popups/fighting",
-        Topic.OfEnemyType or Topic.OfFoeMod => "popups/enemy",
-        Topic.OfBattleItem => "buildings/arsenal",
-        _ => "buildings/" + building,
+        Topic.OfMark or Topic.OfPeople => CarvingOf.Popup("trait"),
+        Topic.OfAttribute => CarvingOf.Popup("attribute"),
+        Topic.OfSkill => CarvingOf.Popup("skill"),
+        Topic.OfInjury => CarvingOf.Popup("injury"),
+        Topic.OfMood => CarvingOf.Popup("mood"),
+        Topic.OfRelic or Topic.OfItem => CarvingOf.Popup("item"),
+        Topic.OfDamage or Topic.OfMove or Topic.OfChange => CarvingOf.Popup("fighting"),
+        Topic.OfEnemyType or Topic.OfFoeMod => CarvingOf.Popup("enemy"),
+        _ => CarvingOf.Building(building!.Value.ToString(), tier),
     };
 }

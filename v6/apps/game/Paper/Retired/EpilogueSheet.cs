@@ -18,7 +18,7 @@ namespace Misfits.Game.Paper.Retired;
 internal sealed partial class EpilogueSheet : Control
 {
     public const float Wide = 1460, High = 1080;
-    private const float Edge = 72, Button = 60, Between = 34, Heading = 60;
+    private const float Edge = 72, Button = 60, Between = 34, Heading = 60, CardHigh = 929;
     private readonly KitTools _kit;
     private readonly OpenThings _open;
     private readonly PaperTools _tools;
@@ -61,10 +61,11 @@ internal sealed partial class EpilogueSheet : Control
         _coming = null;
         // What can't be read is the fault of a broken file, and is seen where every fault is.
         LetterText? letter = come.GetAwaiter().GetResult();
-        float wide = OwnPaper.WithoutRight;
-        OwnPaper card = new(_kit, _kit.Asks) { Size = new(wide, OwnPaper.SplashHigh) };
-        card.Show(page, page.Epithet is { } epithet ? _kit.Book.Said(epithet) : null, page.Attack is null ? null : _tools.People.AttackNameOf(game, _who));
-        Words story = new(_tools.People.StoryOf(game, _who)?.Says ?? "", TextSize.Small) { Wraps = true, Ink = Colours.Faint, Position = new(OwnPaper.Left, 700), Size = new(OwnPaper.MiddleWide, 220) };
+        OwnPlan plan = OwnPlan.Retired;
+        float wide = plan.WithoutRight;
+        OwnPaper card = new(_kit, plan, _kit.Asks) { Size = new(wide, CardHigh) };
+        card.Show(page, game, _tools.People);
+        Words story = new(_tools.People.StoryOf(game, _who)?.Says ?? "", TextSize.Small) { Wraps = true, Ink = Colours.Faint, Position = new(plan.Left, plan.LifeFrom + 12), Size = new(plan.MiddleWide, CardHigh - plan.LifeFrom - 24) };
         card.AddChild(story);
         MemoriesPart memories = new(_kit, _open, _tools) { Around = _all, Size = new(wide, High - Between - Heading) };
         Words heading = new(_kit, Line.Of("mail-room/time-with-us", ("who", page.Who.Name)), TextSize.Title, Weight.Heavy) { GivesWay = true, Size = new(wide, Heading) };
