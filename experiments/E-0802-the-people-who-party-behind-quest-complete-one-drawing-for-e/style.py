@@ -9,7 +9,7 @@ def one(s):
     a, b = (Image.open(p).convert('RGB') for p in (REF, H / f'raw/pics/{s}.png')); w = 1100; a, b = (i.resize((w, round(i.height * w / i.width)), Image.LANCZOS) for i in (a, b))
     t = Image.new('RGB', (w, a.height + b.height + 20), 'white'); t.paste(a, (0, 0)); t.paste(b, (0, a.height + 20)); p = H / f'raw/style/{s}.jpg'; t.save(p, quality=90)
     r = subprocess.run(['python3', str(LOOK), str(p), Q], capture_output=True, text=True).stdout.strip(); m = re.search(r'SCORE\W*(\d+)', r); return s, {'score': int(m[1]) if m else None, 'said': r}
-todo = [s for s in (sys.argv[1:] or sorted(p.stem for p in (H / 'raw/pics').glob('[0-9]*.png'))) if s not in seen or sys.argv[1:]]
+todo = [s for s in (sys.argv[1:] or sorted(p.stem for p in (H / 'raw/pics').glob('[0-9F]*.png'))) if s not in seen or sys.argv[1:]]
 with ThreadPoolExecutor(4) as pool:
     for s, v in pool.map(one, todo): seen[s] = v; print(s, v['score'], '|', ' '.join(v['said'].split('\n')[1:])[:330], flush=True)
 out.write_text(json.dumps(seen, indent=1)); n = [v['score'] for v in seen.values() if v['score']]; print(len(n), 'sheets, lowest', min(n, default=0), ', mean', round(sum(n) / max(1, len(n)), 1))

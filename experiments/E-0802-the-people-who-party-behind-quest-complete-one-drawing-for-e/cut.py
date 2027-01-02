@@ -27,6 +27,6 @@ def cut(s):
     return bad
 if __name__ == '__main__':  # without names: every drawn sheet not cut yet, two at a time; what is wrong goes to raw/cut.json
     import json; from concurrent.futures import ProcessPoolExecutor
-    log = H0 / 'raw/cut.json'; seen = json.loads(log.read_text()) if log.exists() else {}; todo = sys.argv[1:] or [p.stem for p in sorted((H0 / 'raw/pics').glob('[0-9]*.png')) if p.stem not in seen]
+    log = H0 / 'raw/cut.json'; seen = json.loads(log.read_text()) if log.exists() else {}; todo = sys.argv[1:] or [p.stem for p in sorted((H0 / 'raw/pics').glob('[0-9F]*.png')) if p.stem not in seen]
     with ProcessPoolExecutor(2) as pool:
         for s, b in zip(todo, pool.map(cut, todo)): seen[s] = b; log.write_text(json.dumps(seen, indent=1)); print(s, 'wrong:' if b else 'ok', b or '', flush=True)
