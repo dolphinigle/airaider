@@ -36,6 +36,7 @@ One moment of the game said in a few words, large, over the running scene, for a
 | Place | upper third; no plate hangs lower than the heads of the people on the stage |
 | Time | plate opens from its middle at once; most fade from 2.85 s and are gone at 3.4 s; Combat Start is short, 1.95 s; the two that end a quest stay |
 | Figures | 10 to 15 steps a second, like paper on a stick |
+| Whoever rises from behind the plate | starts clear and is solid when it is up (the designer, point 4639), so nobody shows below the plate; E-0791 `fade_in.py` adds it to any new row |
 | Words | dark on a light plate, cream on a dark one; the ink is kept with each plate |
 
 ## Making a new one
@@ -51,5 +52,7 @@ One moment of the game said in a few words, large, over the running scene, for a
 Records: [E-0791](../../experiments/E-0791-the-quest-s-big-banners-as-one-set-combat-start-the-boss-que/README.md) (figures, movement), [E-0793](../../experiments/E-0793-the-place-s-name-opens-a-quest-one-woodcut-banner-a-kind-of-/README.md) (places, sounds), [E-0800](../../experiments/E-0800-a-plate-of-its-own-for-each-quest-title-in-place-of-the-one-/README.md) (plates). All plates on one page: https://claude.ai/artifact/FzQT3r3JfzDc6iMEkmnA4d
 
 ## Other uses
+
+**Every toast is a small banner of this system** (4630, 4631): [moments.md](moments.md), "The toast".
 
 **Which moment gets a banner, an animated popup or a small toast: [moments.md](moments.md)** (4489). Outside quests only a new Prestige tier gets a large banner so far. Several at once become one banner with a list, never a row of banners to wait for. The titles' player lives in `Playback/Titles`: folder 1 decides where it moves when a second screen needs it.

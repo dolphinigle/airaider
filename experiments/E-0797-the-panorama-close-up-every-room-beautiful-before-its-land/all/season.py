@@ -1,4 +1,4 @@
-"""python3 season.py : the accepted summer pictures of the lands whose layers were painted anew, painted again in autumn, winter and spring (the designer, 2 January 2027: "generate their 4 seasons").
+"""python3 season.py: the accepted summer pictures of the lands whose layers were painted anew, painted again in autumn, winter and spring (the designer, 2 January 2027: "generate their 4 seasons").
 Each summer picture is attached; only the plants change (point 3480), never light, rock or water. Writes <folder>-<season>/{ask,prompts} and season-todo.txt (folder id [second picture]); draw them with drawlist.sh.
 bowl.py LAND SEASON and join.py LAND SEASON then build the land from them as they built the summer."""
 import os,json,sys; from PIL import Image
@@ -56,5 +56,6 @@ def main():
                     im=Image.open(A+T[l]['seasons'][s]['front']).convert('RGBA'); w=im.width; c=im.crop((0,0,1254,1480) if k[0]=='L' else (w-1254,0,w,1480)); q=Image.new('RGBA',c.size,(255,0,255,255)); q.alpha_composite(c); q.convert('RGB').save(o+f'ask/{k}-old.png')
                 open(o+f'prompts/{k}.txt','w').write(text(l,s,k,near,two)); todo.append(f'{f}-{s} {k}'+(f' {k}-old' if two else ''))
             for k in('back','shoal','ground') if l=='riverlands' and 'falls' in ks else (): Image.open(D+f+f'/raw/pics/{k}.png').save(o+f'raw/pics/{k}.png')   # the blue hills far away and the river are the same all year
+    # cut.py and layer.py look for these beside the summer's: link hills-front-<season>/raw/pics/L2, R2 as hills-front/raw/pics/L2-<season>, and mountains-far-<season>'s F the same way, once drawn
     open(D+'season-todo.txt','w').write('\n'.join(todo)+'\n'); print(len(todo),'pictures')
 if __name__=='__main__': main()

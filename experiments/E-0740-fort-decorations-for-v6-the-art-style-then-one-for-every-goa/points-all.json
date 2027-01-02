@@ -2325,5 +2325,136 @@
 "w": 44,
 "h": 8
 }
+],
+"lion-shield": [
+{
+"name": "torch flame",
+"x": 8.6,
+"y": 56.0,
+"w": 13.6,
+"h": 12.8
+},
+{
+"name": "torch flame",
+"x": 91.2,
+"y": 56.1,
+"w": 13.9,
+"h": 12.5
+},
+{
+"name": "lion",
+"x": 50.5,
+"y": 43,
+"w": 61,
+"h": 58
+}
+],
+"fire-arrows": [
+{
+"name": "arrow flame",
+"x": 4.5,
+"y": 14,
+"w": 8,
+"h": 7
+},
+{
+"name": "arrow flame",
+"x": 17.9,
+"y": 8.7,
+"w": 8.6,
+"h": 8.5
+},
+{
+"name": "arrow flame",
+"x": 33.4,
+"y": 6,
+"w": 9,
+"h": 8
+},
+{
+"name": "arrow flame",
+"x": 50,
+"y": 4.2,
+"w": 9,
+"h": 8.5
+},
+{
+"name": "arrow flame",
+"x": 66,
+"y": 6,
+"w": 7.7,
+"h": 8
+},
+{
+"name": "arrow flame",
+"x": 82,
+"y": 8.7,
+"w": 8.2,
+"h": 8.5
+},
+{
+"name": "arrow flame",
+"x": 96.4,
+"y": 13.5,
+"w": 8,
+"h": 7.5
+}
+],
+"spinning-wheel": [
+{
+"name": "wheel",
+"x": 63,
+"y": 29,
+"w": 70,
+"h": 57
+}
+],
+"flower-ladder": [
+{
+"name": "flowers",
+"x": 50,
+"y": 42,
+"w": 64,
+"h": 84
+}
+],
+"mug-tree": [
+{
+"name": "candle flame",
+"x": 49.8,
+"y": 3.8,
+"w": 9.5,
+"h": 7.5
+},
+{
+"name": "mugs",
+"x": 49.8,
+"y": 55.8,
+"w": 98.8,
+"h": 68.5
+}
+],
+"old-book-stand": [
+{
+"name": "candle flame",
+"x": 7,
+"y": 4.5,
+"w": 6,
+"h": 8.6
+},
+{
+"name": "candle flame",
+"x": 93.5,
+"y": 4.5,
+"w": 6,
+"h": 8.6
+},
+{
+"name": "book",
+"x": 50,
+"y": 22,
+"w": 81,
+"h": 42.5
+}
 ]
 }

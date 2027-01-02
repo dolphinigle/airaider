@@ -6,6 +6,7 @@
 #     --grown   the packs of these sets are meant to be much bigger than last time
 #     --ready   makes and tries the build, but doesn't put it up; it waits in .build/release
 #     --as-it-is    from the commit this folder is on, without what came to main since: when that was never seen running
+#     --checked <commit>   every check has passed on that commit, in more than one run: none is made again. Since then nothing but tools may have changed.
 #     --known-lag   a build to be tried although some page is over the limit of the lag test: all other checks as always, and it wants the line "Known lag in <number>:"
 #               in docs/v6-play.md, with the pages and their times. Only folder 1 or the designer decides that; the next build has to pass again.
 #   tools/release/release.sh --up        puts up the build that waits
@@ -23,6 +24,12 @@ pulls=yes
 if [ "${1:-}" = --as-it-is ]; then shift; pulls=""; fi
 number=$(sed -n 's|.*<Version>\(.*\)</Version>.*|\1|p' Directory.Build.props)
 checks=quick; [ "${number##*.}" != 0 ] || checks=""
+checked=""
+if [ "${1:-}" = --checked ]; then
+  checked=${2:?which commit}; shift 2
+  since=$(git diff --name-only "$checked" HEAD -- . ':!tools') || stop "there is no commit $checked."
+  [ -z "$since" ] || stop "since $checked more than the tools have changed: $(head -3 <<< "$since")"
+fi
 if [ "${1:-}" = --known-lag ]; then
   shift; checks=quick
   grep -q "Known lag in $number:" ../docs/v6-play.md || stop "docs/v6-play.md doesn't say what lags in $number."
@@ -32,10 +39,13 @@ fi
 case $what in
   up) ;; # checked when it was made
   starter) git pull --rebase --autostash -q; ./check.sh quick ;; # nothing of the game is in it, so its speed says nothing here
-  *) [ -z "$pulls" ] || git pull --rebase --autostash -q
+  *) [ -z "$checked" ] || echo "every check has passed on $checked"
+     if [ -z "$checked" ]; then
+     [ -z "$pulls" ] || git pull --rebase --autostash -q
      ./check.sh $checks | tee .build/release-check.log
      # A PC that is always busy must not hide a lag (agreed with folder 1).
-     ! grep -q "NOT MEASURED" .build/release-check.log || stop "the lag test couldn't measure everything. Try again when the PC is quieter." ;;
+     ! grep -q "NOT MEASURED" .build/release-check.log || stop "the lag test couldn't measure everything. Try again when the PC is quieter."
+     fi ;;
 esac
 exec 9> /tmp/airaider-heavy.lock; flock 9 # one heavy thing at a time on this PC
 

@@ -697,6 +697,7 @@ Shares in % of a gender's looks, to one decimal. **Source:** E-0564 `distributio
 - **No re-rolls on a placeholder run**; on the final set Claude proposes re-rolls and the designer picks (memory).
 - **Refusals** are held, never reworded around the filter (D-1259); "slave", stacked sultry cues, and a gag plus chains together have drawn refusals (pts 245, 314, 1599).
 - **Install** only passing art; keep native sources, prompts and receipts; archive originals (D-1269).
+- **A finished unit picture is never edited, unless it is to mend one specific mistake** (pt 4632: a picture given back to the painter with "change only this" came out bad, its scales weird). A unit that needs a new picture is drawn from scratch, from its own prompt, like every other unit, without the old picture attached.
 - The in-game redraw uses the same instructions ([unit-redraw.md](unit-redraw.md); pt 867); a look the player writes carries no bulge line (pt 1093).
 
 ## 11. Restrictions under review

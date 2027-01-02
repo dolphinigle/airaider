@@ -1,0 +1,26 @@
+"""title_people.py find|pair: the eighteen people of the accepted title painting (E-0804 title-bare-6a) beside their mercs (D-1103 4534). find: Haiku gives each one's box; pair: crop | splash side by side, Haiku says same person or what differs -> raw/title/<n>.json, .jpg"""
+import sys, json, re, subprocess, glob, os; from concurrent.futures import ThreadPoolExecutor; from PIL import Image
+E='/mnt/work/airaider/4/experiments/'; G=lambda p: glob.glob(E+p)[0]; LOOK=G('E-0792*')+'/look.py'; T=Image.open(G('E-0804*')+'/raw/final/title-bare-6a.png').convert('RGB'); W,H=T.size; P='/mnt/work/airaider/airaider-splash-v6/pics/'; O='raw/title/'; os.makedirs(O,exist_ok=True)
+WHO=[('northerner-woman/crafting-1','blonde woman who drives a nail into a beam with a hammer, on the scaffold'),('orc-man/athletics-1','green-skinned orc man pulling a rope over a pulley'),('northerner-man/survival-2','big bearded bare-chested man in a fur, sitting in a chair on the lookout at the top right, with a tankard'),('southerner-woman/negotiation-3','dark-skinned woman with long dark hair who stirs a pot with a wooden spoon, in the kitchen'),('easterner-woman/artistry-1','black-haired woman in a blue flowered robe with a frying pan over the fire, in the kitchen'),('southerner-man/leadership-2','dark-skinned man with dreadlocks at the map table'),('elf-woman/bow-3','elf woman with long silver-lavender hair, in white, arms folded, beside the map table'),('dragonkin-man/smithing-6','red-scaled horned dragonkin smith at the anvil, breathing fire'),('dragonkin-woman/alchemy-2','woman with pink and blonde hair and two small horns, with a cup of red wine, in the tavern'),('elf-man/lore-2','pale elf man with long straight black hair, sipping from a glass, in the tavern'),('orc-woman/smithing-1','green-skinned orc woman with a blonde ponytail drinking from a big mug, in the tavern'),('catkin-woman/roguery-3','woman with cat ears and golden curls, clapping, in the tavern'),('wolfkin-woman/dual-wield-2','woman with wild auburn hair and wolf ears, orange top, wooden mug, in the tavern'),('catkin-man/artistry-2','snow leopard man in purple playing the lute'),('easterner-man/single-weapon-1','man in a straw hat and cape splitting a log with an axe'),('westerner-woman/animal-handling-2','woman with her hair in a bun, brown dress, carrying a basket of apples'),('westerner-man/weapon-and-shield-2','dark curly-haired bearded man in chainmail with a round blue shield and a short sword'),('wolfkin-man/single-weapon-7','grey-white wolf fighter with a sword')]
+def ask(img,q):
+    r=subprocess.run(['python3',LOOK,os.path.abspath(img),q],capture_output=True,text=True,timeout=50,cwd=os.path.dirname(LOOK)).stdout; return r.strip()
+def js(t): m=re.search(r'\{.*\}',t,re.S); return json.loads(m[0]) if m else {'raw':t}
+# the painting in 3 x 2 overlapping tiles, so that a person is large enough to be found
+if sys.argv[1]=='find':
+    TI=[(x,y,x+700,y+560) for y in (0,381) for x in (0,330,660,972)]; [T.crop(b).resize((1400,1120),Image.LANCZOS).save(f'{O}t{i}.png') for i,b in enumerate(TI)]
+    L='\n'.join(f'{n+1}: {d}' for n,(_,d) in enumerate(WHO)); q=f'Part of a busy painting. Which of these people are in this part, whole or nearly whole?\n{L}\nAnswer only JSON: for each one you really see, its number and the box round the whole person in percent of this picture: {{"8": [left, top, right, bottom], ...}}'
+    with ThreadPoolExecutor(8) as e: R=list(e.map(lambda i: js(ask(f'{O}t{i}.png',q)),range(8)))
+    F={}
+    for b,r in zip(TI,R):
+        for k,v in r.items():
+            if not k.isdigit() or len(v)!=4: continue
+            x0,y0,x1,y1=[b[0]+v[0]*7,b[1]+v[1]*5.6,b[0]+v[2]*7,b[1]+v[3]*5.6]; edge=sum(c<2 or c>98 for c in v); F.setdefault(k,[]).append((edge,-(x1-x0)*(y1-y0),[round(c) for c in (x0,y0,x1,y1)]))
+    F={k:min(v)[2] for k,v in F.items()}; json.dump(F,open(O+'boxes.json','w')); print(len(F),'missing',[n for n in range(1,19) if str(n) not in F]); print(F)
+else:
+    F=json.load(open(O+'boxes.json')); only=sys.argv[2:]
+    def one(n):
+        i,d=WHO[n-1]; b=F[str(n)]; w,h=b[2]-b[0],b[3]-b[1]; c=T.crop((max(0,int(b[0]-w*.15)),max(0,int(b[1]-h*.12)),min(W,int(b[2]+w*.15)),min(H,int(b[3]+h*.1)))); c=c.resize((round(c.width*900/c.height),900),Image.LANCZOS)
+        s=next(p for p in (P+i+'.webp',E+G('E-0806*').split('/')[-1]+'/raw/pics/'+i.replace('/','~')+'.png') if os.path.exists(p)); s=Image.open(s).convert('RGB').resize((900,900),Image.LANCZOS); o=Image.new('RGB',(c.width+920,900),'white'); o.paste(c,(0,0)); o.paste(s,(c.width+20,0)); o.save(f'{O}{n}.jpg',quality=92)
+        r=js(ask(f'{O}{n}.jpg',f'Left: a detail of a busy woodcut painting; the person meant is the {d}. Right: the full picture of a game character. Are they the same character, allowing for the other drawing style, pose and job? Compare people and animal features, skin or fur, face, hair colour and style, beard, horns or ears, build, clothes and their colours, headgear. Answer only JSON: {{"found": true or false (is that person whole in the left picture), "same": "yes" | "mostly" | "no", "differs": "the differences a player would notice, at most 25 words"}}')); json.dump(r,open(f'{O}{n}.json','w')); return n,i,r
+    with ThreadPoolExecutor(9) as e:
+        for n,i,r in e.map(one,[int(x) for x in only] or range(1,19)): print(n,i,r)
