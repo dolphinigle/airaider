@@ -2,6 +2,7 @@
 import sys,os,glob,numpy as np; from PIL import Image; import cut as C
 r=lambda p:np.asarray(Image.open(p).convert('RGB').resize((222,111),Image.BOX),np.float32)
 FORCE=set(filter(None,os.environ.get('FORCE','').split())) # pieces to draw again in any case: FORCE='m-3 m-4'
+import fcntl; lock=open(C.DATA+'heavy.lock','w'); fcntl.flock(lock,fcntl.LOCK_EX); os.nice(10)
 for n in sys.argv[1:]:
     l,s=n.split('-'); o=C.DATA+n+'/'; was={os.path.basename(p).rsplit('.',1)[0]:r(p) for p in glob.glob(o+'ask/*.*')}
     for p in glob.glob(o+'ask/*.*')+glob.glob(o+'prompts/*'): os.remove(p)

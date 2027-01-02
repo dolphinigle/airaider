@@ -66,19 +66,19 @@ The Gate view has sizes of its own, below. The same numbers are in `lands.json`.
 
 ## The land close up: how v6 draws the new pictures (pt 4433)
 
-**The same land, sharp enough for one room over the whole screen.** Each land and season is its accepted painting, painted again piece by piece. What it is, where it lies and how it moves stay as they were; only the pictures are larger and come in pieces. Accepted on the Taiga in summer: [the page](https://claude.ai/artifact/SxSCTADm8ySXvx2AZrtvN6). All 56 lands and seasons are drawn (2 January 2027): [all of them, with the fort](https://claude.ai/artifact/N4T54xrCCGLWPCVNdeZipp).
+**The same land, sharp enough for one room over the whole screen.** Each land and season is its accepted painting, painted again piece by piece. What it is, where it lies and how it moves stay as they were; only the pictures are larger and come in pieces. Accepted on the Taiga in summer: [the page](https://claude.ai/artifact/SxSCTADm8ySXvx2AZrtvN6). The pictures in the assets are being mended after the designer's look (point 4457), so do not build on them before folder 2 says the new ones are in. All 56 lands and seasons were drawn once (2 January 2027): [all of them, with the fort](https://claude.ai/artifact/N4T54xrCCGLWPCVNdeZipp).
 
 **Files:** assets `v6/land-near/<land>-<season>/`: WebP pictures and **`near.json`, the only list the game reads for it.** A file named `land/...` there is one of the old pictures, in `v6/land`. They lie outside `v6/land` so that the packer leaves them out until the game draws them; it then needs a set for them (without `look/`), and the old pictures that no `near.json` names can go. `lands.json` keeps what is not about pictures (weathers, the Gate view, winter roofs).
 
 **One formula places everything, and it is the one the game has: `LandPlace.Put(at, share)`, `ScaleOf(share)`.** Every piece has `at` (its upper left corner) and `size` in the land's page units (1,672 x 941 at rest), and a share. Its corner lies at `Put(at, share)`, its size is `size * ScaleOf(share)`. **No piece, layer or kind of land gets an offset, a speed or a case of its own, sideways or up and down.**
 
-**The up-and-down parallax is part of that formula: `Sunk * share`.** It was lost in v6 once. When the camera goes up by 100 points of the screen, the fort and the front sink by 100, the close layer by 50, the middle by 30, the far by 12, the horizon by 0. **The test for it:** [put-check.json](../../experiments/E-0797-the-panorama-close-up-every-room-beautiful-before-its-land/all/put-check.json), 270 points worked out by the accepted page's own code: for 9 places of the camera (two high up, one deep down) and 2 screens, where points of each share lie. `Put` as it stands in the code agrees with all of them to a thousandth of a point (checked 2 January 2027). Keep it as a unit test of `LandPlace`, with `Zoom`, `Slide` and `Sunk` worked out from the camera by the code that draws, not by the test.
+**The up-and-down parallax is part of that formula: `Sunk * share`.** It was lost in v6 once. When the camera goes up by 100 points of the screen, the fort and the front sink by 100, a layer of share .5 by 50, one of .3 by 30, one of .12 by 12, the horizon by 0. **The test for it:** [put-check.json](../../experiments/E-0797-the-panorama-close-up-every-room-beautiful-before-its-land/all/put-check.json), 270 points worked out by the accepted page's own code: for 9 places of the camera (two high up, one deep down) and 2 screens, where points of each share lie. `Put` as it stands in the code agrees with all of them to a thousandth of a point (checked 2 January 2027). Keep it as a unit test of `LandPlace`, with `Zoom`, `Slide` and `Sunk` worked out from the camera by the code that draws, not by the test.
 
 **Layers, back to front, as `near.json` lists them:**
 
 | `name` | What it is | Share |
 |---|---|---|
-| `far`, `middle`, `close` | a layer of a land in layers | its `share`: .12, .3, .5 |
+| `far`, `middle`, `close` | a layer of a land in layers | its `share`, **another one in each land** (about .12 to .6): always read from `near.json` |
 | `ground` | a land of one ground. Its `rows` are the old `ground_rows`; each row of a piece has the share of its own row, `ShareOf(y + 47)` with `y` in page units | by row |
 | `standing` | what stands on that ground, each one whole. `s` is its box on the sheet, in points. Drawn in the order of the list | its `share` if it has one, else `ShareOf(row)` |
 | `mist` | the air between two layers | its `share` |
