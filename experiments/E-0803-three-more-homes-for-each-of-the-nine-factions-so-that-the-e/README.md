@@ -67,7 +67,7 @@ On round 2 the designer accepted the audience hall, the imperial gardens and the
 | The great bonfire, `horde-6` | a bonfire surrounded by orcs | a ring of dark shapes, no face seen clearly, no drum, no captive; the giant stone idol stays behind the fire; grandeur 8 |
 
 - **Second tries:** the market (a small castle on a hill still stood behind the roofs: the common line "layer behind layer fades into haze" brought it in) and the forest (bare reddish trunks that looked like redwoods). `OWN` in `table.py` gives such a picture its own lines in place of the common ones.
-- **Doubtful:** the market is the least grand of the Kingdom's four; the market, the port and the bonfire are judged by Haiku alone for their calm right third.
+- **Doubtful:** the market is the least grand of the Kingdom's four; with an envoy in front (Haiku, on the page's samples) every envoy stands out clearly, but the envoy covers much of the gate's right king and, with the axe, the right part of the bonfire.
 
 ## Verdict
 
