@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "comments",
+  "title": "Comments",
+  "description": "What people say in one week's paper and report. Answers: each field of `all`, and how it sounds.",
+  "$defs": {
+    "CommentAsked": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "field",
+        "speaker",
+        "about"
+      ],
+      "properties": {
+        "field": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "speaker": {
+          "$ref": "people#/$defs/Speaker"
+        },
+        "about": {
+          "description": "What it is about, in a sentence.",
+          "type": "string",
+          "maxLength": 400
+        }
+      }
+    },
+    "CommentsDealt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "company",
+        "all"
+      ],
+      "properties": {
+        "company": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "all": {
+          "type": "array",
+          "maxItems": 30,
+          "items": {
+            "$ref": "#/$defs/CommentAsked"
+          }
+        }
+      }
+    }
+  }
+}

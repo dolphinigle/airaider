@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "people",
+  "title": "People",
+  "description": "People as the AI is told of them: in English words, and no number.",
+  "$defs": {
+    "Gender": { "enum": ["man", "woman"] },
+    "PersonStanding": { "enum": ["mercenary", "captive", "thrall", "child", "retired"] },
+    "Person": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "gender", "race", "standing", "archetypes", "traits", "skills"],
+      "properties": {
+        "name": { "type": "string", "maxLength": 80 },
+        "isYou": { "description": "The player's own person: what is told of them says \"you\" (D-1103 point 4286).", "type": "boolean" },
+        "gender": { "$ref": "#/$defs/Gender" },
+        "race": { "type": "string", "maxLength": 40 },
+        "standing": { "$ref": "#/$defs/PersonStanding" },
+        "archetypes": { "description": "Keys; the first leads. The server knows who they are and how they talk.", "type": "array", "maxItems": 2, "items": { "type": "string", "maxLength": 60 } },
+        "disposition": { "description": "A key. A captive or thrall talks by it, not by their archetype.", "type": "string", "maxLength": 60 },
+        "traits": { "type": "array", "maxItems": 8, "items": { "type": "string", "maxLength": 60 } },
+        "skills": { "description": "What they do best, the best first, in the words the game has for doing it: \"fighting up close\".", "type": "array", "maxItems": 6, "items": { "type": "string", "maxLength": 60 } },
+        "background": { "type": "string", "maxLength": 80 },
+        "life": { "description": "Their life story.", "type": "string", "maxLength": 1200 },
+        "speaks": { "description": "Their own way of speaking, where somebody wrote one. It goes before the archetype's.", "type": "string", "maxLength": 400 }
+      }
+    },
+    "Speaker": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["who", "sample"],
+      "properties": {
+        "who": { "$ref": "#/$defs/Person" },
+        "isTo": { "description": "What they are to whoever it is about: \"wife of Dagg\".", "type": "array", "maxItems": 6, "items": { "type": "string", "maxLength": 120 } },
+        "sample": { "description": "The written line they would say. It shows what they think of it.", "type": "string", "maxLength": 300 }
+      }
+    }
+  }
+}

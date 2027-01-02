@@ -683,4 +683,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0805](E-0805-the-journal-s-own-pieces-for-v6-the-empty-book-and-its-bookm/) | The Journal's own pieces for v6: the empty book and its bookmarks, drawn after the accepted painting | lab | done | Yes, both at the first drawing; the bookmarks needed their white ground taken off and some length taken out. | 2027-01-02 |
 | [E-0806](E-0806-the-six-mercenaries-of-the-logo-and-the-title-screen-in-the-/) | the six mercenaries of the logo and the title screen, in the cast | lab | done | "yes: all six accepted (points 4583, 4617), finished and on folder 1's pack list" | 2027-01-02 |
 | [E-0807](E-0807-painted-blank-pieces-for-the-real-screens-name-field-buttons/) | Painted blank pieces for the real screens: name field, buttons, picked card, frames, dye pot, arrow, slider, pennants | lab | running |  | 2027-01-02 |
+| [E-0808](E-0808-the-ai-server-s-texts-twenty-samples-of-v6-s-recipes-on-luna/) | The AI server's texts: twenty samples of v6's recipes on Luna for the designer | lab | planned |  | 2027-01-02 |
 <!-- index:end -->

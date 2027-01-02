@@ -1,0 +1,247 @@
+{
+  "request": {
+    "kind": "card",
+    "form": 1,
+    "key": "8367cd66fdd136bba8ba23f8805bb050dd6289401c8ec3b0be44a3c233eef90d",
+    "dealt": {
+      "company": "Brotherhood of Chains",
+      "who": {
+        "name": "Dagg Brannoc",
+        "gender": "man",
+        "race": "Orc",
+        "standing": "mercenary",
+        "archetypes": [
+          "gentle-giant"
+        ],
+        "traits": [
+          "Kind",
+          "Strong"
+        ],
+        "skills": [
+          "fighting up close",
+          "handling animals"
+        ],
+        "background": "Soldier"
+      },
+      "from": "hired at the Tavern.",
+      "backgrounds": [
+        {
+          "key": "soldier",
+          "jobs": [
+            "stretcher-bearer",
+            "city guard"
+          ]
+        },
+        {
+          "key": "farmer",
+          "jobs": [
+            "shepherd",
+            "ox driver"
+          ]
+        }
+      ]
+    },
+    "fields": [
+      {
+        "name": "background",
+        "sort": "one-of",
+        "of": [
+          "soldier",
+          "farmer"
+        ]
+      },
+      {
+        "name": "archetypes",
+        "sort": "some-of",
+        "of": [
+          "gentle-giant",
+          "team-mom-dad",
+          "grump"
+        ],
+        "least": 1,
+        "most": 2
+      },
+      {
+        "name": "about",
+        "sort": "text",
+        "longest": 60
+      },
+      {
+        "name": "biography",
+        "sort": "text",
+        "longest": 480
+      },
+      {
+        "name": "shown-as",
+        "sort": "text",
+        "longest": 30
+      },
+      {
+        "name": "speech",
+        "sort": "text",
+        "longest": 140
+      },
+      {
+        "name": "orders/hired",
+        "sort": "texts",
+        "longest": 140,
+        "most": 1
+      },
+      {
+        "name": "skill/greeting",
+        "sort": "texts",
+        "longest": 140,
+        "most": 1
+      },
+      {
+        "name": "skill/put-to-work",
+        "sort": "texts",
+        "longest": 140,
+        "most": 2
+      }
+    ]
+  },
+  "answers": [
+    {
+      "about": "good",
+      "answer": {
+        "background": [
+          "farmer"
+        ],
+        "archetypes": [
+          "Gentle-Giant"
+        ],
+        "about": [
+          "A big man who is careful with everything."
+        ],
+        "biography": [
+          "He drove oxen for a big farm, and talked to them all day so that they would not be afraid of him. The farm was sold, and the oxen with it."
+        ],
+        "shown-as": [
+          "ox driver"
+        ],
+        "speech": [
+          "slow, soft, few words"
+        ],
+        "orders/hired": [
+          "Thank you. I will be careful."
+        ],
+        "skill/greeting": [
+          "Hello. I'm Dagg. I can fight, but I like animals more."
+        ],
+        "skill/put-to-work": [
+          "I can lift that.",
+          "Tell me where it goes."
+        ]
+      },
+      "counts": {
+        "background": [
+          "farmer"
+        ],
+        "archetypes": [
+          "gentle-giant"
+        ],
+        "about": [
+          "A big man who is careful with everything."
+        ],
+        "biography": [
+          "He drove oxen for a big farm, and talked to them all day so that they would not be afraid of him. The farm was sold, and the oxen with it."
+        ],
+        "shown-as": [
+          "ox driver"
+        ],
+        "speech": [
+          "slow, soft, few words"
+        ],
+        "orders/hired": [
+          "Thank you. I will be careful."
+        ],
+        "skill/greeting": [
+          "Hello. I'm Dagg. I can fight, but I like animals more."
+        ],
+        "skill/put-to-work": [
+          "I can lift that.",
+          "Tell me where it goes."
+        ]
+      },
+      "bad": []
+    },
+    {
+      "about": "not as it was asked: background, shown-as",
+      "answer": {
+        "background": [
+          "sailor"
+        ],
+        "archetypes": [
+          "Gentle-Giant"
+        ],
+        "about": [
+          "A big man who is careful with everything."
+        ],
+        "biography": [
+          "He drove oxen for a big farm, and talked to them all day so that they would not be afraid of him. The farm was sold, and the oxen with it."
+        ],
+        "shown-as": [
+          "driver of oxen on a very big farm"
+        ],
+        "speech": [
+          "slow, soft, few words"
+        ],
+        "orders/hired": [
+          "Thank you. I will be careful."
+        ],
+        "skill/greeting": [
+          "Hello. I'm Dagg. I can fight, but I like animals more."
+        ],
+        "skill/put-to-work": [
+          "I can lift that.",
+          "Tell me where it goes."
+        ]
+      },
+      "counts": {
+        "archetypes": [
+          "gentle-giant"
+        ],
+        "about": [
+          "A big man who is careful with everything."
+        ],
+        "biography": [
+          "He drove oxen for a big farm, and talked to them all day so that they would not be afraid of him. The farm was sold, and the oxen with it."
+        ],
+        "speech": [
+          "slow, soft, few words"
+        ],
+        "orders/hired": [
+          "Thank you. I will be careful."
+        ],
+        "skill/greeting": [
+          "Hello. I'm Dagg. I can fight, but I like animals more."
+        ],
+        "skill/put-to-work": [
+          "I can lift that.",
+          "Tell me where it goes."
+        ]
+      },
+      "bad": [
+        "background",
+        "shown-as"
+      ]
+    },
+    {
+      "about": "empty",
+      "answer": {},
+      "counts": {},
+      "bad": [
+        "background",
+        "archetypes",
+        "about",
+        "biography",
+        "shown-as",
+        "speech",
+        "orders/hired",
+        "skill/greeting",
+        "skill/put-to-work"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "thrall-words",
+  "title": "Thrall words",
+  "description": "How somebody speaks as a thrall, and what they say. Answers: whatever `fields` asks for.",
+  "$defs": {
+    "ThrallWordsDealt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "who"
+      ],
+      "properties": {
+        "who": {
+          "$ref": "people#/$defs/Person"
+        }
+      }
+    }
+  }
+}

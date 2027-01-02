@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "attack-words",
+  "title": "Attack words",
+  "description": "What somebody's weapon and attack are called; of several attacks one may be picked. Answers: pick, weapon, attack, as `fields` asks.",
+  "$defs": {
+    "AttackOffered": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "style",
+        "does"
+      ],
+      "properties": {
+        "style": {
+          "description": "\"Sword and shield\".",
+          "type": "string",
+          "maxLength": 60
+        },
+        "does": {
+          "description": "What it does, a sentence each.",
+          "type": "array",
+          "maxItems": 8,
+          "items": {
+            "type": "string",
+            "maxLength": 300
+          }
+        }
+      }
+    },
+    "AttackWordsDealt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "who",
+        "offered"
+      ],
+      "properties": {
+        "who": {
+          "$ref": "people#/$defs/Person"
+        },
+        "offered": {
+          "description": "By their number from 1. The first is the one they have.",
+          "type": "array",
+          "maxItems": 5,
+          "items": {
+            "$ref": "#/$defs/AttackOffered"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "request": {
+    "kind": "attack-words",
+    "form": 1,
+    "key": "360a62cd8fe6469dc2146d06d0e1f7be225bfa024c17b9bc5b47bacd2d82e7c9",
+    "dealt": {
+      "who": {
+        "name": "Dagg Brannoc",
+        "gender": "man",
+        "race": "Orc",
+        "standing": "mercenary",
+        "archetypes": [
+          "gentle-giant"
+        ],
+        "traits": [
+          "Kind",
+          "Strong"
+        ],
+        "skills": [
+          "fighting up close",
+          "handling animals"
+        ],
+        "background": "Soldier",
+        "life": "He carried stretchers in a long war, and slept across the entrance of the hospital tent to guard the wounded."
+      },
+      "offered": [
+        {
+          "style": "Axe",
+          "does": [
+            "Hits one foe hard.",
+            "The foe bleeds afterwards."
+          ]
+        },
+        {
+          "style": "Axe",
+          "does": [
+            "Hits the two in front.",
+            "Pushes them back."
+          ]
+        }
+      ]
+    },
+    "fields": [
+      {
+        "name": "pick",
+        "sort": "one-of",
+        "of": [
+          "1",
+          "2"
+        ]
+      },
+      {
+        "name": "weapon",
+        "sort": "text",
+        "longest": 32
+      },
+      {
+        "name": "attack",
+        "sort": "text",
+        "longest": 28
+      }
+    ]
+  },
+  "answers": [
+    {
+      "about": "good",
+      "answer": {
+        "pick": [
+          "2"
+        ],
+        "weapon": [
+          "worn woodcutter's axe"
+        ],
+        "attack": [
+          "Make Room"
+        ]
+      },
+      "counts": {
+        "pick": [
+          "2"
+        ],
+        "weapon": [
+          "worn woodcutter's axe"
+        ],
+        "attack": [
+          "Make Room"
+        ]
+      },
+      "bad": []
+    },
+    {
+      "about": "not as it was asked: attack",
+      "answer": {
+        "pick": [
+          "2"
+        ],
+        "weapon": [
+          "worn woodcutter's axe"
+        ],
+        "attack": [
+          "The Great and Terrible Sweep of Dagg"
+        ]
+      },
+      "counts": {
+        "pick": [
+          "2"
+        ],
+        "weapon": [
+          "worn woodcutter's axe"
+        ]
+      },
+      "bad": [
+        "attack"
+      ]
+    },
+    {
+      "about": "empty",
+      "answer": {},
+      "counts": {},
+      "bad": [
+        "pick",
+        "weapon",
+        "attack"
+      ]
+    }
+  ]
+}

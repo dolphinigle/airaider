@@ -1,0 +1,56 @@
+{
+  "request": {
+    "kind": "event",
+    "form": 1,
+    "key": "9f2c5f0e7b1d4a3c8e6f0a1b2c3d4e5f60718293a4b5c6d7e8f9a0b1c2d3e4f5",
+    "dealt": {
+      "company": "Brotherhood of Chains",
+      "title": "Stew for Everybody",
+      "text": "Edvardt Garnas worked in the Thrall Mess all week and made the food go further. The thralls ate better.",
+      "did": ["The thralls' dread about food eases."],
+      "people": [
+        { "name": "Edvardt Garnas", "gender": "man", "race": "Westerner", "standing": "thrall", "archetypes": ["gentle-giant"], "disposition": "cheerful-survivor", "traits": ["Patient"], "skills": ["cooking"], "background": "Baker" }
+      ],
+      "speaker": {
+        "who": { "name": "Edvardt Garnas", "gender": "man", "race": "Westerner", "standing": "thrall", "archetypes": ["gentle-giant"], "disposition": "cheerful-survivor", "traits": ["Patient"], "skills": ["cooking"] },
+        "sample": "Glad the pots held more this week."
+      }
+    },
+    "fields": [
+      { "name": "title", "sort": "text", "longest": 40 },
+      { "name": "text", "sort": "text", "longest": 300 },
+      { "name": "comment", "sort": "text", "longest": 140, "speakers": ["Edvardt Garnas"] },
+      { "name": "comment-sounds", "sort": "one-of", "of": ["agreeing", "pleased", "laughing", "sad"] }
+    ]
+  },
+  "answers": [
+    {
+      "about": "good",
+      "answer": {
+        "title": ["A Fuller Pot"],
+        "text": ["Edvardt Garnas stretched the food in the Thrall Mess, patient as ever, and the thralls ate better this week."],
+        "comment": ["Edvardt: \"Glad the pots held more.\""],
+        "comment-sounds": ["Pleased"]
+      },
+      "counts": {
+        "title": ["A Fuller Pot"],
+        "text": ["Edvardt Garnas stretched the food in the Thrall Mess, patient as ever, and the thralls ate better this week."],
+        "comment": ["Glad the pots held more."],
+        "comment-sounds": ["pleased"]
+      },
+      "bad": []
+    },
+    {
+      "about": "a title that is too long and a sound nobody knows",
+      "answer": {
+        "title": ["The Week in Which Edvardt Garnas Made the Food Go Further"],
+        "text": ["Edvardt Garnas stretched the food, and the thralls ate better."],
+        "comment": ["There was enough for all."],
+        "comment-sounds": ["delighted"]
+      },
+      "counts": { "text": ["Edvardt Garnas stretched the food, and the thralls ate better."], "comment": ["There was enough for all."] },
+      "bad": ["title", "comment-sounds"]
+    },
+    { "about": "empty", "answer": {}, "counts": {}, "bad": ["title", "text", "comment", "comment-sounds"] }
+  ]
+}

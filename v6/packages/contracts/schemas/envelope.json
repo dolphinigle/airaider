@@ -1,0 +1,111 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "envelope",
+  "title": "Envelope",
+  "description": "What every request and every answer looks like, whatever it is for.",
+  "$defs": {
+    "FieldForm": {
+      "description": "One field the answer is to have, and how it is checked. Game and server check by this and nothing else, so they can't disagree.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "sort"],
+      "properties": {
+        "name": { "type": "string", "pattern": "^[a-z0-9][a-z0-9 /-]{0,59}$" },
+        "sort": {
+          "description": "text: something said or told. texts: several, a bad one is passed over. name: Latin letters, no digits. names: exactly `most` of them. one-of: one of `of`. some-of: `least` to `most` of `of`, all different. nearest: one of `of`, a slip in its spelling is forgiven. as-it-is: kept as it comes. other: whoever asks checks it alone.",
+          "enum": ["text", "texts", "name", "names", "one-of", "some-of", "nearest", "as-it-is", "other"]
+        },
+        "longest": { "description": "Letters of one text.", "type": "integer", "minimum": 1, "maximum": 4000 },
+        "shortest": { "description": "Letters of one text.", "type": "integer", "minimum": 1, "maximum": 4000 },
+        "words": { "description": "The most words of one text.", "type": "integer", "minimum": 1, "maximum": 1000 },
+        "noDigits": { "type": "boolean" },
+        "least": { "description": "So many at least.", "type": "integer", "minimum": 1, "maximum": 60 },
+        "most": { "description": "So many at most.", "type": "integer", "minimum": 1, "maximum": 60 },
+        "of": { "description": "What can be picked.", "type": "array", "maxItems": 400, "items": { "type": "string", "minLength": 1, "maxLength": 80 } },
+        "speakers": { "description": "Their names may stand before a text (\"Ann: …\") and are taken off.", "type": "array", "maxItems": 12, "items": { "type": "string", "maxLength": 80 } }
+      }
+    },
+    "AiRequest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "form", "key", "dealt", "fields"],
+      "properties": {
+        "kind": { "type": "string", "pattern": "^[a-z][a-z-]{0,39}$" },
+        "form": { "description": "The number of the kind's form. A changed form is a new number.", "type": "integer", "minimum": 1 },
+        "key": { "description": "Names the request for good. Sent twice, it is paid once.", "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "dealt": { "description": "What the kind's own form says.", "type": "object" },
+        "fields": { "type": "array", "minItems": 1, "maxItems": 80, "items": { "$ref": "#/$defs/FieldForm" } },
+        "most": { "description": "By button only: the most credits the player saw on it.", "type": "integer", "minimum": 0 }
+      }
+    },
+    "Used": {
+      "description": "Tokens.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["in", "remembered", "out"],
+      "properties": {
+        "in": { "description": "Without those that were remembered.", "type": "integer" },
+        "remembered": { "type": "integer" },
+        "out": { "type": "integer" }
+      }
+    },
+    "AiAnswer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["key", "answer", "used", "charge", "balance"],
+      "properties": {
+        "key": { "type": "string" },
+        "answer": { "description": "Each field with what it says, one text or several. A field that is missing keeps what the game has.", "type": "object", "additionalProperties": { "type": "array", "items": { "type": "string" } } },
+        "used": { "$ref": "#/$defs/Used" },
+        "charge": { "description": "In millionths of a dollar of our spend; 4,000 are one credit.", "type": "integer" },
+        "balance": { "description": "The same.", "type": "integer" }
+      }
+    },
+    "RefusedBecause": {
+      "description": "credit: the balance doesn't cover it. price: dearer than the player saw. bad: not in the form. update: a form that is no longer known. slow: over a limit, or the same one is still under way. refused: the provider won't. gone: the answer was deleted. failed: no answer that can be used; it cost nothing. closed: provider down, our ceiling reached, or switched off. session: no pass, or an old one.",
+      "enum": ["credit", "price", "bad", "update", "slow", "refused", "gone", "failed", "closed", "session"]
+    },
+    "AiRefusal": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["refused"],
+      "properties": {
+        "key": { "type": "string" },
+        "refused": { "$ref": "#/$defs/RefusedBecause" },
+        "balance": { "type": "integer" }
+      }
+    },
+    "SessionRequest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["proof"],
+      "properties": { "proof": { "description": "At home the test build's key; later a ticket from Steam.", "type": "string", "minLength": 1, "maxLength": 4000 } }
+    },
+    "SessionAnswer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["pass", "until", "balance"],
+      "properties": {
+        "pass": { "type": "string" },
+        "until": { "description": "Seconds since 1970.", "type": "integer" },
+        "balance": { "type": "integer" }
+      }
+    },
+    "KnownKind": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "forms"],
+      "properties": { "kind": { "type": "string" }, "forms": { "type": "array", "items": { "type": "integer" } } }
+    },
+    "MeAnswer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["balance", "isOpen", "kinds"],
+      "properties": {
+        "balance": { "type": "integer" },
+        "isOpen": { "description": "No: everything gets written words for now.", "type": "boolean" },
+        "kinds": { "type": "array", "items": { "$ref": "#/$defs/KnownKind" } }
+      }
+    }
+  }
+}

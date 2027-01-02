@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "card",
+  "title": "Card",
+  "description": "Somebody new, whom the player has not seen yet: who they are, their life and what they say. Answers: whatever `fields` asks for; what the player wrote is not asked.",
+  "$defs": {
+    "BackgroundOffered": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "key",
+        "jobs"
+      ],
+      "properties": {
+        "key": {
+          "type": "string",
+          "maxLength": 60
+        },
+        "jobs": {
+          "description": "Jobs such a person can have had: \"ship's cook\".",
+          "type": "array",
+          "maxItems": 8,
+          "items": {
+            "type": "string",
+            "maxLength": 60
+          }
+        }
+      }
+    },
+    "CardDealt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "company",
+        "who",
+        "from",
+        "backgrounds"
+      ],
+      "properties": {
+        "company": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "who": {
+          "$ref": "people#/$defs/Person"
+        },
+        "from": {
+          "description": "How they come to us: \"caught on a quest\".",
+          "type": "string",
+          "maxLength": 200
+        },
+        "isOurChild": {
+          "description": "Grown up at the fort.",
+          "type": "boolean"
+        },
+        "backgrounds": {
+          "description": "The first is the one they have. More than one: one may be picked.",
+          "type": "array",
+          "maxItems": 6,
+          "items": {
+            "$ref": "#/$defs/BackgroundOffered"
+          }
+        }
+      }
+    }
+  }
+}

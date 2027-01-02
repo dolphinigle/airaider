@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "event",
+  "title": "Event",
+  "description": "An event of the week, told in words that fit its people, with what somebody says of it. Answers: title, text; comment and comment-sounds if somebody speaks.",
+  "$defs": {
+    "EventDealt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["company", "title", "text", "did", "people"],
+      "properties": {
+        "company": { "type": "string", "maxLength": 80 },
+        "title": { "description": "The written one.", "type": "string", "maxLength": 120 },
+        "text": { "description": "The written one, with the names in it.", "type": "string", "maxLength": 900 },
+        "did": { "description": "What came of it, a sentence each. The AI changes nothing of that.", "type": "array", "maxItems": 12, "items": { "type": "string", "maxLength": 300 } },
+        "people": { "description": "Who plays in it.", "type": "array", "maxItems": 4, "items": { "$ref": "people#/$defs/Person" } },
+        "child": { "description": "The name of a child in it.", "type": "string", "maxLength": 80 },
+        "speaker": { "$ref": "people#/$defs/Speaker" }
+      }
+    }
+  }
+}

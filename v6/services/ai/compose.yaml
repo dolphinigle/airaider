@@ -1,0 +1,34 @@
+# The AI server at home with its own Postgres: services/ai/home.sh up
+name: misfits-ai
+services:
+  ai:
+    build: { context: ../.., dockerfile: services/ai/Dockerfile }
+    environment:
+      AI_DATABASE: postgresql://misfits:${AI_DATABASE_PASSWORD:?}@database/misfits
+      AI_ADDRESS: 0.0.0.0
+      AI_PORT: "8710"
+      # $1 an hour for all players together.
+      AI_CEILING_AN_HOUR: "1000000"
+      AI_SIGNING_KEYS: ${AI_SIGNING_KEYS:?}
+      AI_TEST_PLAYERS: ${AI_TEST_PLAYERS:?}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:?}
+    # AI_LISTEN is this PC alone unless the settings say the home network.
+    ports: ["${AI_LISTEN:-127.0.0.1}:8710:8710"]
+    depends_on: { database: { condition: service_healthy } }
+    restart: unless-stopped
+    stop_grace_period: 70s
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    logging: { driver: json-file, options: { max-size: 10m, max-file: "3" } }
+  database:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: misfits
+      POSTGRES_DB: misfits
+      POSTGRES_PASSWORD: ${AI_DATABASE_PASSWORD:?}
+    volumes: ["database:/var/lib/postgresql/data"]
+    healthcheck: { test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "misfits"], interval: 2s, retries: 30 }
+    restart: unless-stopped
+volumes:
+  database:

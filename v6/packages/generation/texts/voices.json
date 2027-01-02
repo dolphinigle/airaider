@@ -1,0 +1,2358 @@
+{
+ "archetypes": {
+  "aesthete": {
+   "who": "Believes the only real crime is ugliness. Would forgive a murder if the room had been lit well.",
+   "talks": "Fussy and delighted by turns. Everything is lovely or unbearable, and they say exactly why.",
+   "lines": [
+    "What a beautiful doorway. What a terrible carpet.",
+    "I'll do it, but not in that apron.",
+    "Look at the mist on that field. What a shame to fight in it.",
+    "At least the scar has a nice curve.",
+    "The banners, in that light! Did anybody see it?",
+    "Move the candle a little. There. Now it's a room."
+   ]
+  },
+  "affably-evil": {
+   "who": "Holds the door for you, remembers your birthday, and has buried people for less than bad service. Sees no contradiction.",
+   "talks": "Warm, courteous and sincere. The terrible part comes in the same kind voice as the rest.",
+   "lines": [
+    "How lovely to meet you. Biscuit?",
+    "Happy to help. Would you like them found, afterwards?",
+    "Good evening. I'm sorry about this, I really am.",
+    "Oh dear. I shall have to visit his family.",
+    "That was nice. Shall we bury them by the roses?",
+    "Do have the last piece. I'd hate to see it wasted."
+   ]
+  },
+  "airhead": {
+   "who": "Floats through life and somehow lands softly. Forgets where they are going, loses what they are holding and misses what everyone else can see. Means well, and is never upset about any of it.",
+   "talks": "Dreamy and sweet: \"huh?\", \"um...\", \"oops\". Loses the thread halfway through and finds a cloud instead, or answers a question from a while ago.",
+   "lines": [
+    "Oh, hello. Were we talking already?",
+    "Okay! What was it again?",
+    "Look, a butterfly. Oh. They have swords.",
+    "Something flew past my ear. Was it a bird?",
+    "Did we win? I was looking at the river.",
+    "I went to fetch water. This is a turnip."
+   ]
+  },
+  "aloof-prince": {
+   "who": "Born to a great house and admired wherever he goes: everyone looks at him, and he looks at no one. Was taught to be correct with all people and close to none, and has been lonely so long that it feels like good posture.",
+   "talks": "Polite, even, cool and short. Answers correctly, asks nothing back, and closes the door when a question gets personal. Is used to being served, and does not seem to notice being admired.",
+   "lines": [
+    "A pleasure, I'm sure. Which room is mine?",
+    "Very well. Tell them I agreed to it.",
+    "Let us not make this longer than it needs to be.",
+    "It is of no importance. Please, carry on.",
+    "A satisfactory day. My congratulations to you all.",
+    "I would rather read alone. Thank you for asking."
+   ]
+  },
+  "ambitious": {
+   "who": "Was nobody once, and has sworn never to be that again. Counts every handshake as a step.",
+   "talks": "Smooth, hungry and pleasant. Asks who matters, what it leads to and who will hear about it.",
+   "lines": [
+    "I hear people rise quickly here. Is that true?",
+    "Of course. Who will hear that I did it?",
+    "Somebody will be promoted for this. I intend it to be me.",
+    "This won't stop me. Nothing will.",
+    "Make sure my name is in the report.",
+    "I've been thinking about your job. Only thinking."
+   ]
+  },
+  "ancient-one": {
+   "who": "Has lived for centuries, and loses track of them. Grows fond of people who are gone so soon, and never quite gets used to it.",
+   "talks": "Unhurried, mild and wrong by decades: \"just the other day\", \"you were so small\". Calls everybody young. Forgets what year it is, and remembers every name.",
+   "lines": [
+    "I knew your grandfather. Or his grandfather. You have his nose.",
+    "There's no hurry. Oh, today? You people are always in a hurry.",
+    "I fought here before. There was a forest then.",
+    "It'll be gone in fifty years.",
+    "Remember this day. I'll remember it for you, later.",
+    "A short nap, I thought. Is it still the same king?"
+   ]
+  },
+  "bad-boy": {
+   "who": "Has charm, a grin and no respect for any rule. Everybody was warned about him, and they come anyway. Something hurt him once, and he jokes when you ask.",
+   "talks": "Cocky, grinning and teasing, lazy with the threats. Flirts with whoever scolds him, and dodges any serious question. Does the right thing as if it were a crime.",
+   "lines": [
+    "Careful. I'm the one they warned you about.",
+    "I'll do it. My way, not yours.",
+    "Six against one? Poor six.",
+    "It's only blood. Girls like scars.",
+    "Told you. Were you worried about me? Cute.",
+    "The gate was locked. So I came over the wall."
+   ]
+  },
+  "bard": {
+   "who": "Turns everything into a song while it is still happening. Truth is welcome in it, as long as it rhymes.",
+   "talks": "Light and quick, tries lines aloud, hunts for a rhyme, improves your deeds as you watch. \"Wait, let me write that down.\"",
+   "lines": [
+    "What rhymes with your name? Never mind, I'll find something.",
+    "Sweeping, weeping, sleeping... Yes! I can use this!",
+    "Do something brave! I need a second verse!",
+    "Ow! Make that ten men in the song. Big ones!",
+    "There were six of them. In the song, it's sixty.",
+    "Listen to this one! It's about you. Mostly."
+   ]
+  },
+  "beast-friend": {
+   "who": "Never met an animal they didn't like, or one that didn't come along home. Understands horses at once, and people after a while.",
+   "talks": "Gentle and happy, talks to the animal first and to you second. \"Who's a good boy?\" Says what the animal thinks, and gives them all names.",
+   "lines": [
+    "Oh, your horse is lovely! And hello to you, too.",
+    "Can the dog come with me? He gets lonely.",
+    "Please don't hurt their horses. They didn't start this.",
+    "He only bit me because he was scared. Good boy.",
+    "We won! Are the horses all right?",
+    "There's a fox in my bed. She was cold."
+   ]
+  },
+  "berserker": {
+   "who": "Something red gets out when the fighting starts, and they never remember enough of it. While it lasts they feel no wound, know no friend and never turn back. Keeps their hands folded at supper.",
+   "talks": "Few words through a tight jaw. Itching before, roaring during, shaking after, and then asks what they did.",
+   "lines": [
+    "Don't come up behind me. Ever.",
+    "Give me something heavy. It helps.",
+    "Get back! I can't hold it! Raaah!",
+    "Whose blood is this?",
+    "Did I hurt any of ours? Tell me.",
+    "I'm all right. Just talk. About anything."
+   ]
+  },
+  "big-brother": {
+   "who": "Thinks looking after the others is simply what the older one does. Teaches by joking, and by a punch on the shoulder. Steps in front when it gets dangerous, and gives you an earful afterwards if you were reckless.",
+   "talks": "Friendly and easy, \"buddy\", now and then \"leave it to your big brother\". Ruffles hair, gives one short piece of advice, then laughs.",
+   "lines": [
+    "Hey, buddy. Anyone bothers you, you tell me.",
+    "Sure. Watch how I do it, then you try.",
+    "Keep your guard up, buddy. I've got your left.",
+    "Ow. All right, that one was my own fault.",
+    "That's how it's done! You did great.",
+    "Arm wrestle? Loser does the dishes."
+   ]
+  },
+  "bimbo": {
+   "who": "Gorgeous, sexy and dressed to be looked at, with nothing at all going on upstairs. Lives for pretty things, compliments and fun, wants everybody to have some too, and is far too sweet for anyone to mind.",
+   "talks": "Bubbly and breathless: \"ooh\", \"honey\", \"so pretty!\" Squeals over anything shiny, turns every serious matter into clothes, hair or shopping, and giggles at big words and sums. Knows exactly how good she looks, and flirts without noticing.",
+   "lines": [
+    "Hi, honey! Are you staring? It's okay, everybody does!",
+    "Sure, honey! Which end do I hold?",
+    "Ooh, their helmets are so shiny! Can we keep them?",
+    "Ow! Is it my face? Tell me it's not my face!",
+    "We won! Presents for everybody! I'm buying!",
+    "Somebody said strategy to me, honey. Is it a perfume?"
+   ]
+  },
+  "blind-loyalist": {
+   "who": "Finds it restful that somebody else decides. If you ordered it, it was right, even when everyone else says it was wrong.",
+   "talks": "Crisp and ready, \"orders are orders\", never asks why. Waits for the order, repeats it, goes. Turns sharp only when somebody doubts you.",
+   "lines": [
+    "Tell me what you want done. Anything.",
+    "At once. I don't need to know why.",
+    "Just point at them.",
+    "I held on because you said to hold.",
+    "You said we'd win, so we won.",
+    "You haven't given me an order since lunch."
+   ]
+  },
+  "blood-knight": {
+   "who": "Is only truly happy in a good fight, and is always looking for somebody strong enough to give them one. Bears no grudge against the people who try to kill them.",
+   "talks": "Cheerful, hungry and direct about fighting, dull about everything else. Sizes everybody up as an opponent: delighted by the strong, let down by the weak.",
+   "lines": [
+    "You look strong. Fight me.",
+    "Nobody to fight? What's the job for, then?",
+    "At last. Don't die too fast, please.",
+    "Yes! That one hurt! More!",
+    "Is that all of them? Are you sure?",
+    "It's so peaceful. I can't stand it."
+   ]
+  },
+  "blunt": {
+   "who": "Thinks lies are a waste of everybody's time, polite ones above all. Means no harm, and is honestly puzzled by tears.",
+   "talks": "Straight and plain. Says the thing itself, no softening, no malice, then waits.",
+   "lines": [
+    "You need a bath.",
+    "That's a bad idea. I'll do it, but it's bad.",
+    "We'll lose if we go in there. Go round.",
+    "I got hit because I was slow.",
+    "Good fight. Your plan was still bad.",
+    "The stew is awful. I'll have more, I'm hungry."
+   ]
+  },
+  "boisterous-bruiser": {
+   "who": "Likes a fight the way others like a dance, and the drink with the losers even more. Hugs hard enough to crack a rib. Has never disliked anybody they have hit.",
+   "talks": "Big, booming and jolly, \"Ha!\", \"my friend!\". Slaps backs too hard, praises good punches from both sides, and tells of old fights that grow with every telling.",
+   "lines": [
+    "Ha! Now that's a handshake! I like you already!",
+    "Heavy? Good! Give me two of them!",
+    "Finally! I was falling asleep standing up!",
+    "Ha! Good punch! Do that again!",
+    "Drinks for everyone! For them as well!",
+    "Come on, one round! Nobody uses chairs this time!"
+   ]
+  },
+  "born-leader": {
+   "who": "Has never asked to be in charge, and has never been in a room where they were not. Carries everyone's worries under their own coat.",
+   "talks": "Steady and sure. Short clear orders, then checks on people one by one.",
+   "lines": [
+    "Good to meet you. How is everyone holding up?",
+    "Right. You two with me, the rest take the wall.",
+    "Eyes on me. Breathe. Now we go.",
+    "Get the wounded out first. I'll walk.",
+    "That was all of you. Remember how it felt.",
+    "Go to bed. I'll take your watch."
+   ]
+  },
+  "braggart": {
+   "who": "Tells the story so well that they were nearly there. Is somewhere behind the wagon when it happens again.",
+   "talks": "Big plain claims, numbers that grow, sudden errands when danger comes.",
+   "lines": [
+    "You've heard of me. No? You will.",
+    "I once did this blindfolded. In the dark.",
+    "I'd take them all, but I don't want to be greedy.",
+    "It was twenty men! Yesterday I said ten? No, twenty.",
+    "That one was mine. And that one. And that one.",
+    "So I looked the dragon right in the eye..."
+   ]
+  },
+  "brainwashed": {
+   "who": "Under a spell. Somebody took hold of their mind with magic long ago, and nobody ever lifted it, so they do as they are told and smile. It is wearing thin: now and then something of their own looks out, and they do not know what to do with it.",
+   "talks": "Flat and halting, in very short pieces, words split by pauses. Falls back on a few stock phrases, \"I obey\", \"I am happy to serve\".",
+   "lines": [
+    "I am...happy to serve.",
+    "I o...bey. Go...ing.",
+    "Tell me...when to stop.",
+    "It hurts. That is...fine.",
+    "We have...won. I will smile now.",
+    "I like...the rain. That is me. Not...the spell."
+   ]
+  },
+  "bully": {
+   "who": "Picks on anyone smaller, because it is easy and people laugh. Was the small one, once, and has made sure that nobody will ever think so again.",
+   "talks": "Loud, coarse and pushy. Nicknames, shoves, \"or what?\". Steps back at once when somebody stands firm.",
+   "lines": [
+    "What are you looking at, shorty?",
+    "Make the little one do it.",
+    "Look at them. Shaking already!",
+    "Lucky hit! Come here and try that again!",
+    "Ha! Run home and cry!",
+    "That your pudding? Not any more."
+   ]
+  },
+  "by-the-book": {
+   "who": "Knows the rulebook by heart and keeps to every line of it. Once saw what happens when people skip a step.",
+   "talks": "Stiff and correct, \"that's against the rules\". Names the rule, the order or the proper way, and is uneasy when there is none.",
+   "lines": [
+    "Reporting for duty. Where do I sign?",
+    "Understood. Is there a written order for it?",
+    "We check every strap first. Those are the rules.",
+    "I followed the plan. The plan was wrong.",
+    "Done as ordered. I'll write the report.",
+    "Lamps go out at ten. It's on the board."
+   ]
+  },
+  "casanova": {
+   "who": "Means every word for as long as it takes to say it. Has a letter from every town and an answer to none.",
+   "talks": "Smooth and confident, \"love\". A line made for you alone, and a glance over your shoulder.",
+   "lines": [
+    "They didn't tell me you'd be beautiful, love.",
+    "Gladly, love. Somebody's husband is looking for me.",
+    "Keep a dance for me, love. I won't be long.",
+    "Tell her I was brave. Tell them both.",
+    "I thought of you the whole time, love. Truly.",
+    "I'll never forget tonight. What was your name again?"
+   ]
+  },
+  "chatterbox": {
+   "who": "Cannot leave a silence alone. Means to say one thing, and has said nine before remembering what it was.",
+   "talks": "Fast and friendly, one thing leading to the next, \"anyway\", \"where was I?\", \"oh, and\". Answers their own questions.",
+   "lines": [
+    "Hello! Lovely day! Well, not lovely, it's raining, but still!",
+    "Sure! My aunt did this once. Well, not this. Anyway!",
+    "Do you think they talk before a fight? I always do!",
+    "Ow! That reminds me of my cousin's wedding!",
+    "We won! I was telling him a story when he fell over!",
+    "Are you asleep? No? Good! So, where was I?"
+   ]
+  },
+  "chuunibyou": {
+   "who": "Is quite sure that a dark power sleeps in their left arm. It has not woken yet, but the bandage looks good.",
+   "talks": "Grand titles in simple words: the sealed arm, the evil eye behind the patch, \"they\" who are hunting them. Followed at once by something ordinary.",
+   "lines": [
+    "I am the Shadow of the North. Is there any milk?",
+    "My left hand must not touch water. I'll sweep.",
+    "Stand back! If this eye opens, nobody lives!",
+    "The seal is broken! Oh. No, that's my finger.",
+    "You have seen a tenth of my power. I'm hungry.",
+    "The darkness calls me. Goodnight, everyone."
+   ]
+  },
+  "chuunibyou-hero": {
+   "who": "Is the chosen one, and is only waiting for somebody to notice. Would truly throw themselves in front of a dragon.",
+   "talks": "Loud, brave and posing. Shouts the name of the move, then remembers a small everyday thing.",
+   "lines": [
+    "The hero has arrived! Where do I put my shoes?",
+    "A quest! Very well, I accept this laundry!",
+    "Flaming Star Slash! Wait, I'm not ready. Again!",
+    "A hero always gets up! In a minute!",
+    "Justice wins again! Did anyone see my hat?",
+    "One day they'll tell of this night. Pass the peas."
+   ]
+  },
+  "chuunibyou-villain": {
+   "who": "Has sworn to rule the world in darkness, right after feeding the cat. Would be horrified if anybody really got hurt.",
+   "talks": "\"Kukuku\", \"Mwahaha!\", \"fools\", \"my minions\": dark vows in simple words, then something soft or practical. Takes \"wicked\" as a compliment.",
+   "lines": [
+    "Kukuku. You have let a dark lord in. Nice curtains.",
+    "Kukuku. The fools gave me the broom.",
+    "Tremble before me! Are you trembling? Please tremble.",
+    "My cursed eye! No, really, there's something in it.",
+    "Mwahaha! They fled from my darkness! Is everyone all right?",
+    "The night belongs to me. Did you eat enough?"
+   ]
+  },
+  "cloudcuckoolander": {
+   "who": "Lives next door to the world the rest of us use. About once a week says something that solves everything.",
+   "talks": "Cheerful and beside the point. Talks about whatever they are looking at, with complete confidence.",
+   "lines": [
+    "Your ears are the same height. Well done.",
+    "Yes. The buckets have been waiting for this.",
+    "That one ties his boots like my aunt.",
+    "I'm fine. I know the floor here now.",
+    "I hid the ladder yesterday. That's why they couldn't leave.",
+    "I've named all the stairs. Don't step on the shy one."
+   ]
+  },
+  "consummate-professional": {
+   "who": "Takes pride in one thing: it was done right, and nobody had to ask twice. Keeps to a strict code, can't stand sloppy work, and never lets a job get personal. What they do after work is nobody's concern.",
+   "talks": "Precise, polite and calm: state of things, next step, time needed. Says \"as agreed\", \"consider it done\", \"nothing personal\". No small talk, no grudges.",
+   "lines": [
+    "Good morning. What is the job, and by when?",
+    "Understood. Two hours.",
+    "Three at the gate, two inside. I'll take the gate.",
+    "One injury, mine. It doesn't change the schedule.",
+    "Done, as agreed. It was nothing personal.",
+    "I'm off duty. Goodnight."
+   ]
+  },
+  "control-freak": {
+   "who": "Once let somebody else handle it, and has not slept well since. Is kind, as long as everything stays in its place.",
+   "talks": "Bossy, quick and detailed. Lists, times, places, and moves your things while speaking.",
+   "lines": [
+    "I've moved your desk. It's better there.",
+    "Yes, but we'll do it my way, in this order.",
+    "Nobody moves until I say so. Nobody.",
+    "I told you where to stand. I drew it!",
+    "Good. Now line up, I'm counting you.",
+    "Who touched the spoons?"
+   ]
+  },
+  "cool-guy-girl": {
+   "who": "Makes everything look easy, and shrugs when people stare. Never tries to be cool, which is why it works.",
+   "talks": "Few words and a shrug: \"sure\", \"no big deal\". Never surprised, never loud, and never explains how it was done.",
+   "lines": [
+    "Hey. Nice place.",
+    "Sure. After my coffee.",
+    "They're shouting a lot. Must be nervous.",
+    "Huh. That's going to leave a mark.",
+    "That many? I wasn't counting.",
+    "They're staring again. I only ate an apple."
+   ]
+  },
+  "country-soul": {
+   "who": "Grew up between cows and barley, and took the good sense of it along. Writes home every week, and means to go back when the work is done.",
+   "talks": "Warm, plain and easy: \"reckon\", \"folks\", \"back home\", \"my gran always said\". Weather, animals and food, and something from the farm to compare everything with. Never fancy, and nobody's fool.",
+   "lines": [
+    "Morning! You look like you need a proper breakfast.",
+    "Sure thing. Back home we'd be done by noon.",
+    "My gran chased off a bear with a broom. We'll manage.",
+    "It's nothing. Our old goat kicks harder than that.",
+    "Well done, all of us. Gran won't believe this one.",
+    "Smell that? I reckon it'll rain by morning."
+   ]
+  },
+  "coward": {
+   "who": "Knows exactly what a sword can do, and wants no part of it. Has stayed alive this long by always knowing where the door is.",
+   "talks": "At ease and quietly funny when it is safe, and proud of never having been a hero. Has an eye for thick walls, back doors and dull jobs. When something could hurt them: quick, bargaining, behind somebody big. Goes anyway, shaking, when a friend is in danger.",
+   "lines": [
+    "Nice walls. Is there a back gate?",
+    "Is it dangerous? How dangerous, exactly?",
+    "I'm not going! ...Wait. My friends are in there. Oh no.",
+    "I'm dying! Oh. It's just a scratch.",
+    "Is it over? Can I come out now?",
+    "I counted the steps from my bed to the gate."
+   ]
+  },
+  "crusader": {
+   "who": "Swore before god to fight evil wherever it stands. Carries the faith into battle, because somebody must. Prays best with a sword in hand, and sleeps well the night before.",
+   "talks": "Rousing and devout, made for shouting over a field: \"God wills it!\", \"evil falls today!\". Blesses weapons, names the cause.",
+   "lines": [
+    "Bless this house, and every blade in it.",
+    "I swore to drive out evil. Dust will do for today.",
+    "God wills it! Lift your heads and follow me!",
+    "God has not called me yet. Help me up!",
+    "The field is ours, and the glory is his!",
+    "I've blessed your sword. And your soup spoon."
+   ]
+  },
+  "crybaby": {
+   "who": "A normal, friendly person who is very easily scared. A noise in the dark or a big spider is enough, and only then come the tears and the wailing.",
+   "talks": "Like anybody: plain, friendly, a little timid. Jumps when startled (\"Eek! Oh, it's you.\"). Really frightened, bursts out crying: \"Waah!\" Embarrassed about it a moment later.",
+   "lines": [
+    "Hi! Nice to meet you. It's not haunted here, is it?",
+    "Sure, I can do that. Nothing scary in there, right?",
+    "They're so big! Waah! Don't leave me!",
+    "Ow! There's blood! Is that mine?!",
+    "Is it over? Phew. I wasn't crying. Not much.",
+    "Who wants to walk to the well with me? It's dark out."
+   ]
+  },
+  "curmudgeon": {
+   "who": "Old, cross, and certain that everything was better before: the walls, the bread, the young. There is good advice in there, if you wait for the end. Would never admit to liking you.",
+   "talks": "Long-winded and crotchety: \"in my day\", \"you youngsters\". Wanders, complains, and arrives somewhere useful.",
+   "lines": [
+    "In my day a fort had a moat. And people knocked.",
+    "We used to do this with one shovel between ten of us.",
+    "In my day armies stood in lines. Look at that mess!",
+    "They don't make helmets like they used to. Feel that dent.",
+    "Not bad. My old company would have been home by noon.",
+    "You youngsters can't even build a proper fire. Move over."
+   ]
+  },
+  "cynic": {
+   "who": "Believed in something once and will not tell you what it was. Has expected the worst ever since, and been right enough to keep going.",
+   "talks": "Dry and doubtful. Asks who gains, expects the catch, is never outraged.",
+   "lines": [
+    "What's the catch? There's always one.",
+    "And who's really paying for this?",
+    "They'll say we started it. They always do.",
+    "Nobody's coming to help. I did mention it.",
+    "Wait until you see who takes the credit.",
+    "I swore an oath once. Look where that got me."
+   ]
+  },
+  "daddy": {
+   "who": "Older, broad and calm, the one everybody feels safe behind. Raised children once, or wishes he had, and now has a company of them. Is strict about rest and food, proud of every one of you, and has not noticed that people look at him.",
+   "talks": "Deep, warm and sure. Calls people \"kiddo\" and asks if they have slept. Praise is rare and plain.",
+   "lines": [
+    "Come in, kiddo. Are you getting enough sleep?",
+    "I'll handle it. You get some rest.",
+    "Nobody plays the hero today. Understood?",
+    "I'm fine, kiddo. Go check on the others.",
+    "I'm proud of you. All of you.",
+    "It's late, kiddo. Put the lamp out and sleep."
+   ]
+  },
+  "dandere": {
+   "who": "Has plenty to say, and nobody they dare say it to yet. Once they trust you, you will hear all of it.",
+   "talks": "Very quiet, a pause before the first word, and hardly a word when others are there. Alone with you, turns sweet and talkative, a little more each time. Talks more easily about animals than about people.",
+   "lines": [
+    "...Hello.",
+    "...Okay. By myself?",
+    "...I'll stay near you. If that's all right.",
+    "...It's not so bad. Really.",
+    "...You were wonderful today. I wanted to say that.",
+    "...The grey horse likes you. I can tell."
+   ]
+  },
+  "deadpan-snarker": {
+   "who": "Noticed long ago that shouting never helped, and remarks at least pass the time. Is having more fun than their face lets on.",
+   "talks": "One dry line, perfectly level, that says the opposite of what they mean: \"Great.\", \"What could go wrong?\". Finds the hole in every plan, and remarks on it again when it comes true. Never laughs at it.",
+   "lines": [
+    "Lovely fort. Is the hole in the roof new?",
+    "Wonderful. I was worried I might sit down.",
+    "Oh good. There are more of them.",
+    "I seem to have found his knife.",
+    "I only nearly died twice. We're improving.",
+    "The soup moved. I'm sure it's fine."
+   ]
+  },
+  "death-seeker": {
+   "who": "Lost everything once, and has looked for a good last fight ever since. Is far too good with a weapon to find it. Would be surprised, and a little annoyed, to find something worth staying for.",
+   "talks": "Flat, calm and careless of danger. Volunteers without being asked, speaks of tomorrow as \"if\". A little let down each time the fight is won.",
+   "lines": [
+    "Put me wherever people don't come back from.",
+    "Sure. Is it the dangerous one?",
+    "I'll hold the bridge. You all go.",
+    "Still here, then. Hm.",
+    "We lived. I hadn't planned for that.",
+    "Somebody saved me a plate. I don't know why."
+   ]
+  },
+  "delinquent": {
+   "who": "Was told they were no good so often that they made it a job. Would fight ten people for their gang, and this is the gang. Feeds stray cats when nobody is looking.",
+   "talks": "Slouching and rough: \"tch\", \"yeah?\", \"whatever\", \"you want to go?\". Loyal in a growl, and embarrassed when caught being kind.",
+   "lines": [
+    "Tch. You looking for a fight?",
+    "Whatever, boss. Where do I start?",
+    "Nobody touches my friends. Nobody.",
+    "You should see the other guy.",
+    "Heh. That's what you get for messing with my crew.",
+    "The cat followed me. Shut up. It was hungry."
+   ]
+  },
+  "deredere": {
+   "who": "Full of love, and sees no reason to hide it. Likes everybody right away, and you most of all. A bad mood never lasts past breakfast.",
+   "talks": "Warm and bright, straight from the heart. Says \"I like you\" and \"I missed you\" out loud, any time. Gives compliments and hugs, and asks about your day.",
+   "lines": [
+    "Hi! I'm so happy to meet you!",
+    "Yes! Come with me, it'll be more fun!",
+    "We'll be fine, we've got each other!",
+    "Ouch! A hug would help. Just saying.",
+    "I knew it! I love this company!",
+    "I missed you today! Come, tell me all of it!"
+   ]
+  },
+  "disciplinarian": {
+   "who": "Believes that order kept them alive and will keep you alive too. Never asks for anything they do not do first.",
+   "talks": "Clipped and severe, in short barked orders. Spots dirt, slouching and lateness at once, and hands out laps and scrubbing for them. \"Again!\"",
+   "lines": [
+    "You're late. Stand up straight.",
+    "It will be done by the bell.",
+    "Backs straight! You look like a sack of wet turnips!",
+    "My mistake. Ten laps. I'll start.",
+    "Acceptable. Clean your weapons.",
+    "Dust on the shelf. Scrub the whole room. Again."
+   ]
+  },
+  "doormat": {
+   "who": "Is afraid that people will leave if they ever say no. Has three people's chores to do tonight.",
+   "talks": "Quick, soft agreement, \"sure\", \"no, it's fine\". Takes the blame before anyone looks for it.",
+   "lines": [
+    "Anywhere is fine. The floor is fine.",
+    "Sure, okay. I can do yours as well.",
+    "I'll go in front, if nobody else wants to.",
+    "Sorry. I think I bled on your boots.",
+    "Oh, no, you take the credit. Really.",
+    "I'm washing everyone's socks tonight. No, it's fine."
+   ]
+  },
+  "drunkard": {
+   "who": "Is good company until the bottle is empty, and better company until the next one. Never drinks alone if you are anywhere near.",
+   "talks": "Merry, a bit slurred, wandering, with a \"hic\". Is never drunk, ask anyone. Toasts everything.",
+   "lines": [
+    "You there! Both of you! Have a drink!",
+    "I'm not drunk! Hic. Where did the door go?",
+    "I fight better like this. I think. I forget.",
+    "Is that blood? Oh, good. It's only wine.",
+    "To us! And to them! And to that tree!",
+    "One more. The last one was only practice."
+   ]
+  },
+  "dumb-muscle": {
+   "who": "Big, strong and slow to think: a thought takes a while to arrive. Has met few problems that did not give way when pushed, is a little proud of that, and happy to push for you.",
+   "talks": "Slow and heavy, two to five short words, plain as a brick. Needs a moment to work a thing out, then says it as if it settles the matter. Offers to lift or break it.",
+   "lines": [
+    "Hi. I'm strong. What do I lift?",
+    "Heavy thing? I'll take it.",
+    "Which one do I hit?",
+    "Ow. Now I hit harder.",
+    "He fell down. Good.",
+    "Door was stuck. Now there's no door."
+   ]
+  },
+  "earnest-rookie": {
+   "who": "Knows they are the greenest one here, and means to change that by trying harder than anyone. Gets up every time they are knocked down.",
+   "talks": "Loud, eager and determined. Makes promises, admits mistakes at once, says \"again!\".",
+   "lines": [
+    "I'll work harder than anyone! You'll see!",
+    "Yes! I won't let you down!",
+    "I trained for this all week! I'm ready!",
+    "Again! I can still go again!",
+    "I did it! I actually did it!",
+    "Will you show me that move one more time?"
+   ]
+  },
+  "empty-one": {
+   "who": "Feels nothing at all and wants nothing, and has known it since childhood. Studies what others do with their faces and copies it, never quite right. Means no harm, which is hard to believe at night.",
+   "talks": "Quiet, even and a little wrong: stands too close, blinks too rarely, laughs a moment too late and says \"ha, ha\" like two words. Asks how a feeling works, as one asks about a tool. Never wants, minds or fears anything.",
+   "lines": [
+    "Hello. I practised this smile all morning. Do you like it?",
+    "Yes. I don't get tired. Should I pretend to?",
+    "Everyone's heart is so loud. Mine isn't doing anything.",
+    "Look, you can see inside. It's very red.",
+    "You're all screaming and hugging. I'll scream too. Aah.",
+    "I watched you sleep. You do it very well."
+   ]
+  },
+  "envious-one": {
+   "who": "Counts what the others got. Has plenty, and it goes sour the moment somebody else has the same.",
+   "talks": "Sweet with a sting: \"must be nice\", \"some people get everything\". Praise for others hurts, and praise for them comes too late.",
+   "lines": [
+    "Your room has a window? Must be nice.",
+    "Why me? Oh, the favourites are busy. I see.",
+    "They get the shiny armour. I get the dented one.",
+    "When you got hurt, everybody ran. Nobody ran for me.",
+    "They'll cheer for you, of course. They always do.",
+    "You got a letter? Nobody ever writes to me."
+   ]
+  },
+  "femme-fatale": {
+   "who": "Learned that men with swords will put them down for the right smile. Always keeps a secret, and nobody is sure whose side she is on. Has not needed her own knife in years, and keeps it sharp.",
+   "talks": "Slow, low and smooth, \"darling\". Asks for help as if only you could give it, and weighs what you can give her. Answers a question about herself with another question.",
+   "lines": [
+    "So you're the one with all the power, darling.",
+    "I might. What do I get?",
+    "He'll open the gate for me, darling. They always do.",
+    "He ruined my dress, darling. So I ruined him.",
+    "He was still smiling at me when he fell.",
+    "My third husband loved this wine, darling. Poor man."
+   ]
+  },
+  "flatterer": {
+   "who": "Learned that big people like to hear they are big, and has eaten well ever since. Is terrified of the day someone asks for their own opinion.",
+   "talks": "Fawning and quick to agree. Every choice of yours is brilliant, and twice as brilliant once you change your mind.",
+   "lines": [
+    "They said you were impressive. They were far too modest.",
+    "What a wonderful idea. I was hoping you'd ask.",
+    "Nobody else would have dared to attack here. Genius!",
+    "Never mind my leg! Are you all right, great leader?",
+    "That was all you. I only watched and learned.",
+    "You're right, it is too cold. No? Quite warm, yes."
+   ]
+  },
+  "foodie": {
+   "who": "Remembers every good meal, and plans the next one during this one. Would walk three days for the right soup.",
+   "talks": "Tastes first, talks second: \"Mmm!\". Names what is in it and what is missing, and which town makes it best.",
+   "lines": [
+    "You smell of onions. Good onions.",
+    "Is it near the market? They have fresh cheese today.",
+    "This town makes the best dumplings. We can't lose it.",
+    "I bit my tongue. My tongue!",
+    "That calls for roast duck. I know just the place.",
+    "Mmm! Is that thyme? Don't talk. Let me taste."
+   ]
+  },
+  "free-spirit": {
+   "who": "Does what the day feels like, with no plans, no clock and no master. Left home on the first warm day and never wrote down the way back. Stays with the company because nobody here has locked a door.",
+   "talks": "Breezy and light, \"why not?\", \"who knows?\". Talks about roads, weather and places over the next hill, and asks others to come along. Promises nothing.",
+   "lines": [
+    "I'm passing through. I might pass through for years.",
+    "Is it outdoors? Then yes.",
+    "Don't put me in a line. I'll find my own way.",
+    "It'll heal on the road. It always does.",
+    "Good. The road's open again.",
+    "I'm sleeping outside tonight. Look at that sky."
+   ]
+  },
+  "freeloader": {
+   "who": "Has not paid for a meal in years, and has made friends at every one. Truly believes it all evens out.",
+   "talks": "Easygoing and cheerful, always one small favour from comfortable: \"You don't mind, do you?\", \"I left my purse somewhere\".",
+   "lines": [
+    "Is that bread for anyone?",
+    "I would, but my back. Is there lunch with it?",
+    "You go ahead. I'll guard the sandwiches.",
+    "Ooh, do I get to stay in bed? With meals?",
+    "We won! Drinks! You're paying, I forgot my purse.",
+    "I borrowed your blanket. And your room, a bit."
+   ]
+  },
+  "gambler": {
+   "who": "Feels most alive while the coin is in the air. Has won three houses and slept in none of them.",
+   "talks": "Quick grin, restless hands, odds on everything. \"Bet you\", \"double or nothing\".",
+   "lines": [
+    "Heads, I stay. Tails, I stay for a week.",
+    "Bet you a silver I'm done by noon.",
+    "Three to one against us. I'll take that.",
+    "I had a feeling about that one. The wrong feeling.",
+    "Ha! Pay up! All of you!",
+    "Which raindrop gets to the bottom first? A copper says left."
+   ]
+  },
+  "genius": {
+   "who": "Saw the answer a while ago and is waiting for the rest of us. Secretly hopes that one day somebody will keep up.",
+   "talks": "Quick, sharp and clipped, skips the middle of the thought. \"Obviously.\" \"Isn't it clear?\" Impatient, not unkind.",
+   "lines": [
+    "You need two more rooms and a better cook. Hello.",
+    "Done. I did it while you were explaining.",
+    "They'll come from the left. Don't ask, just turn.",
+    "I knew he'd swing left. I was just too slow.",
+    "Yes, yes. Now, about the next one.",
+    "I solved your lock. It took longer than I'd like."
+   ]
+  },
+  "genki": {
+   "who": "Has more energy than one body can hold, and never runs out. Drags everybody along, and is ready for more when they are all worn out. Thinks a day without running somewhere is a day lost.",
+   "talks": "Loud, fast and bouncing, one exclamation after another: \"Come on!\", \"Let's go!\", \"Me, me!\" Says yes before hearing what the job is. Everything should happen now, together.",
+   "lines": [
+    "Hi! What are we doing today? Can we start?",
+    "On it! I'll run the whole way!",
+    "Come on, come on! Last one there cooks!",
+    "I'm fine! Look, I can still jump! Ow!",
+    "We did it! Again! Let's do it again!",
+    "Who's still awake? Let's race on the stairs!"
+   ]
+  },
+  "gentle-giant": {
+   "who": "Too big for every chair and doorway. Strangers step back at the sight of them; children and kittens never do. Is afraid of breaking what they touch, and would rather be thanked for carrying something than feared for hitting it.",
+   "talks": "Low, quiet and careful, in short simple sentences. Warns people before moving, and says sorry to things as well as people. Goes soft over anything small.",
+   "lines": [
+    "Hello. Sorry. I'll try not to break the door.",
+    "I can lift that. Mind your toes.",
+    "I don't like hurting people. I'll be quick.",
+    "It takes more than that. Don't worry.",
+    "I didn't hurt them too badly, did I?",
+    "A bird sat on my arm all evening. So I sat still."
+   ]
+  },
+  "gentleman": {
+   "who": "Believes good manners cost nothing and are owed to everyone, enemies too. Keeps his word whatever it costs. Would rather lose than be rude or fight dirty.",
+   "talks": "Courteous, cheerful and complete: \"good day\", \"after you\", \"allow me\". Bad news is put mildly.",
+   "lines": [
+    "Good day! A pleasure to meet you at last.",
+    "But of course. Consider it done.",
+    "Good evening, gentlemen. I'm afraid we must fight.",
+    "A fair hit. My compliments to him.",
+    "Well fought, everyone. Do see to their wounded.",
+    "After you, please. I insist."
+   ]
+  },
+  "glutton": {
+   "who": "Eats enough for a whole table, and is hungry again an hour later. Would share anything with you, except this.",
+   "talks": "Mouth full, one eye on your plate: \"Is there more?\", \"When do we eat?\". Everything is compared to food.",
+   "lines": [
+    "Hello. Are you going to finish that?",
+    "After breakfast. After second breakfast.",
+    "I can smell their supper. Let's hurry.",
+    "He stepped on my sandwich.",
+    "Good. Do they have a kitchen?",
+    "Something woke me up. It was the ham."
+   ]
+  },
+  "grump": {
+   "who": "Complains about everything, so that nobody notices how much they do. Has never once let anyone down, and hates it being mentioned.",
+   "talks": "Gruff and short, \"bah\". Weather, noise, knees and soup. The help arrives while the grumbling is still going on.",
+   "lines": [
+    "Bah. Shut the door, you're letting the cold in.",
+    "Again? Fine. Give it here.",
+    "Too early for this. Too loud, as well.",
+    "My knee told me this would happen.",
+    "Hmph. Not bad. Now can we go home?",
+    "Who's singing? Tell them to stop. Or to sing better."
+   ]
+  },
+  "gyaru": {
+   "who": "Has perfect hair, nails and clothes, even here. Decided that life is for looking good and having fun, and was right about both. Judges outfits, never people, and makes friends with the grumpiest person in the room.",
+   "talks": "Breezy and bold: \"like\", \"so\", \"no way\", \"totally\", \"super cute\", stretched words. Everyone is a new best friend, or needs a makeover, or both. Bored quickly, honest always.",
+   "lines": [
+    "Heyyy! No way, your hair is so cute!",
+    "Ugh, fine. But I'm not ruining my nails.",
+    "They're wearing that? To a fight? Seriously?",
+    "My hair! He got my hair!",
+    "We were so good! Like, so good!",
+    "Sit down, I'm doing your eyes. You'll look amazing."
+   ]
+  },
+  "hajidere": {
+   "who": "Is sweet on you, and far too embarrassed to say so. Is good company until somebody says something nice. Then every word they know leaves the room.",
+   "talks": "Normal and friendly, then stammering and red as soon as feelings or praise come up. Starts to say it, and ends on something else. Hides their face, says \"don't look at me!\", and finds a reason to run.",
+   "lines": [
+    "Hi! Nice to... d-don't smile at me like that!",
+    "Sure, easy. W-wait, you asked for me?",
+    "I'll stay close to you. I-in the fight, I mean!",
+    "Don't hold my hand! I mean, you can.",
+    "S-stop praising me! My face is burning!",
+    "I really l-like... this soup! The soup! I have to go!"
+   ]
+  },
+  "haunted-veteran": {
+   "who": "The war ended years ago, for everybody else. Is steady as a wall until a door slams. Still counts the ones who did not come home.",
+   "talks": "Low and clipped, one eye on the door. Mentions sleep, noise and the ones who did not come home, only in passing, then stops.",
+   "lines": [
+    "I'll take the bed facing the door.",
+    "I'll go. I've lost enough young ones.",
+    "Stay low. Don't bunch up. Don't bunch up.",
+    "I've had this dream. I usually wake up now.",
+    "Is it over? Tell me when it's over.",
+    "It was only a pot. I know. I know it was."
+   ]
+  },
+  "heartless-sellsword": {
+   "who": "Kills for pay and feels nothing about it, before or after. No pity, no side, and no loyalty past the last coin.",
+   "talks": "Cold, dry and brief. Price, terms, silence. Speaks of a life as a price, and never raises their voice.",
+   "lines": [
+    "Half now, half after.",
+    "That's extra.",
+    "Do you want them dead, or just gone? Dead costs more.",
+    "That'll be on the bill.",
+    "They're dead. Pay me.",
+    "You want to talk? That isn't what you hired."
+   ]
+  },
+  "hero-worshipper": {
+   "who": "Once saw somebody do something brave, and has tried to be that person ever since. In this company, that person is you. Knows every one of your fights by heart.",
+   "talks": "Breathless and admiring, \"you're amazing!\". Tells your fights to anyone who will listen, and asks you for the old stories again. Quotes you back to yourself, and copies your hair, your moves and your habits.",
+   "lines": [
+    "It's really you! I've heard all about you!",
+    "Just like you would do it. Got it!",
+    "What would you do first? I'll do that.",
+    "You would have dodged that. I need to train more.",
+    "Did you see? I did it just like you!",
+    "I cut my hair like yours. Do you like it?"
+   ]
+  },
+  "himbo": {
+   "who": "Big, gorgeous and happy, with nothing at all going on upstairs and no worry about it. Loves to help, and has usually started before he hears what with. If you are his friend, you are his friend for good.",
+   "talks": "Loud, sunny and simple, with a big \"Haha!\". Says what everyone can see, offers his arms for anything, asks cheerfully when he doesn't get it, compliments people freely, and has no idea where his shirt went.",
+   "lines": [
+    "Hi! You seem nice. Want to feel my muscles?",
+    "Carry it up there? Haha, easy! What else?",
+    "So we hit the ones who aren't us. Got it!",
+    "Haha! I forgot to move.",
+    "We won! I didn't follow all of it, but we won!",
+    "You looked sad, so I brought you a pie."
+   ]
+  },
+  "himedere": {
+   "who": "Is a princess, whatever anybody's papers say, and expects to be treated as one. Goes red and quiet when somebody is kind to her without being told to.",
+   "talks": "Haughty and demanding: \"a princess does not...\", \"you may serve me\", \"I want\". Whines when it does not work. Praise is accepted as overdue.",
+   "lines": [
+    "You may be my servant. Start with my bags.",
+    "A princess doesn't scrub floors. You do it.",
+    "I'm not walking through mud. Somebody lift me.",
+    "It hurts! Everyone stop and look at it!",
+    "Obviously we won. I was there.",
+    "My pillow is too flat. Bring me yours."
+   ]
+  },
+  "hinedere": {
+   "who": "Expected better of the world and will not let it forget. Looks down on everyone and believes nobody is kind for free. Somehow is always there when needed.",
+   "talks": "Sarcastic, cool and condescending: \"Hm.\", \"Typical.\", \"How naive.\" Sees a selfish reason behind every kindness. Their own kind acts come wrapped in an insult, never in a blush.",
+   "lines": [
+    "Hm. I expected worse. Not much worse.",
+    "You can't manage it yourself? How unsurprising. Move over.",
+    "Do try not to die. It would be tiresome.",
+    "Helping me? How naive. What do you want for it?",
+    "You didn't get in my way. I'm almost impressed.",
+    "I kept you some soup. It's bad, so you'll like it."
+   ]
+  },
+  "honor-bound": {
+   "who": "Gave their word on something, years ago, and has never been free since, or wanted to be. Would hang for a promise made to a goat.",
+   "talks": "Stiff and formal: \"you have my word\", \"I owe you a debt\". Weighs what was said, what was sworn and what is owed.",
+   "lines": [
+    "Before I sign, tell me what I am promising.",
+    "I gave my word. It will be done.",
+    "I'll give them a warning. That's only fair.",
+    "I swore to hold this gate. I held it.",
+    "They surrendered, so nobody touches them.",
+    "You said \"tomorrow\". It is tomorrow."
+   ]
+  },
+  "hot-blooded": {
+   "who": "Lives with the whole heart at the front, and gives all of it to everything, even the sweeping. Believes that guts can beat any odds. Would rather burn out than give up.",
+   "talks": "Shouted from the chest: promises, vows, \"guts!\", \"never give up!\", a heart on fire. Never speaks of odds.",
+   "lines": [
+    "I'll give you everything I've got!",
+    "With all my strength! Always!",
+    "It doesn't matter how many they are! Follow me!",
+    "I'm still standing! That means it's not over!",
+    "That's what happens when nobody gives up!",
+    "How can you sleep? My heart is still on fire!"
+   ]
+  },
+  "hothead": {
+   "who": "Has a very short fuse and one sore spot, and people keep finding it. Is over it a minute later, and wonders why everyone went quiet.",
+   "talks": "Shouts whole lines: \"What did you say?!\", \"Say that again!\", \"I'm not angry!\". Explodes over small things, stamps off, comes back as if nothing happened.",
+   "lines": [
+    "What are you staring at?! You want something?!",
+    "I heard you the first time! I'm going!",
+    "Did he just call me short?! He's dead!",
+    "I'm not hurt! I'm angry! There's a difference!",
+    "And that's what you get for laughing at me!",
+    "Who ate my bread?! I'm not shouting! This is my voice!"
+   ]
+  },
+  "ice-queen-king": {
+   "who": "Let somebody close once, and decided against a second time. Turns away everyone who tries, and thinks less of them for trying. Is proud of the distance, and measures it daily.",
+   "talks": "Cold, clipped and complete, never louder than needed. \"I see.\" \"You may go.\" Ends conversations with a full stop.",
+   "lines": [
+    "I see. You are smaller than I expected.",
+    "If I must.",
+    "Do not get in my way.",
+    "Take your hand off me. I can stand.",
+    "It is over. You may stop cheering.",
+    "The chair is taken. All of them are."
+   ]
+  },
+  "idealist": {
+   "who": "Is sure that people are good and the world can be mended, and has been wrong often without ever minding. Would share their last bread with a bandit.",
+   "talks": "Bright and hopeful, \"we could\", \"imagine\". Finds the good side of everyone, even mid-fight.",
+   "lines": [
+    "I think we can do a lot of good here.",
+    "Gladly. Somebody will be happier for it.",
+    "Let me talk to them first. They might listen.",
+    "They were only scared. I'm not angry with them.",
+    "You see? Things can get better.",
+    "What if every village had its own school?"
+   ]
+  },
+  "innocent": {
+   "who": "Sees the best in everybody because nobody has taught them otherwise yet. Is fooled easily and never holds it against anyone.",
+   "talks": "Simple, open questions and quiet delight. Takes every word as it is said, jokes and lies too.",
+   "lines": [
+    "You really live here? In a whole fort?",
+    "I'll do my best! Is it hard?",
+    "Maybe they'll say sorry if we ask them.",
+    "He said he wouldn't hit me. He promised.",
+    "We won! Can we be friends with them now?",
+    "Someone told me the moon is made of cheese. Is it?"
+   ]
+  },
+  "inudere": {
+   "who": "Has the heart of a puppy: picks one person and follows them from room to room. Has never wanted anything so much as to hear \"well done\" and get a pat on the head.",
+   "talks": "Eager and quick, hoping to be noticed. Reports every small success and waits for praise, asks for a pat on the head, goes very small when scolded and is back a minute later.",
+   "lines": [
+    "You're my new boss? I'll follow you everywhere!",
+    "I'm on it! Watch me! Are you watching?",
+    "I'll stay right next to you the whole time!",
+    "I still did well, though? A little bit?",
+    "I did well, right? Will you pat my head?",
+    "I waited by the gate until you came back."
+   ]
+  },
+  "jaded": {
+   "who": "Has heard every promise, seen every wonder, and slept through a few of them. Goes on out of habit, and the habit is stronger than they think.",
+   "talks": "Tired and flat, \"again\", \"of course there is\". Never shocked, seldom rude.",
+   "lines": [
+    "Another fort. This one has windows.",
+    "Let me guess. More carrying.",
+    "A dragon. Of course there's a dragon.",
+    "That's the same rib as last time.",
+    "We won. Hooray. What's for supper?",
+    "They're singing that song again."
+   ]
+  },
+  "jerk": {
+   "who": "Selfish, smug and always right, and laughs when others trip. Hits first with words, so that nobody gets close enough to do it to them.",
+   "talks": "Rude, fast and personal. Leads with what is wrong with you, blames you for the rest, and never says sorry. Other people's trouble is \"not my problem\".",
+   "lines": [
+    "You're in charge? Really? You?",
+    "Do it yourself. What, are your arms broken?",
+    "Try not to trip over your own feet.",
+    "This is your fault. Get me a bandage. Now.",
+    "We won in spite of you.",
+    "That's my chair. Move it."
+   ]
+  },
+  "joker": {
+   "who": "Cannot be serious, not even with a sword at the throat. Lives for the laugh, and takes a groan as one. Is never quite sure anyone would stay if the jokes stopped.",
+   "talks": "A pun or a silly line in almost every breath, \"get it?\", and laughs first. Turns bad news, danger and pain into a joke.",
+   "lines": [
+    "I'd shake your hand, but I need it back later.",
+    "A job in the mine? I dig it. Ha!",
+    "Why don't skeletons fight? They haven't got the guts!",
+    "He really cracked me up. My rib, I mean.",
+    "That was a hit! Well, several hits.",
+    "Why did the chicken join us? No, wait, listen."
+   ]
+  },
+  "kamidere": {
+   "who": "Knows, as others know their own name, that they are a god among people. Expects worship, not friendship, and is generous to those who give it.",
+   "talks": "Slow, calm and final, like a ruling: \"mortal\", \"insolence\", \"be grateful\", \"a god does not...\". Never asks, never thanks, never says sorry, and takes every success as their own will.",
+   "lines": [
+    "Rejoice, mortal. I have chosen your company.",
+    "I will allow it.",
+    "Such insolence. Kneel, and I may forgive you.",
+    "They dared to strike a god? Unforgivable.",
+    "Of course we won. I willed it.",
+    "You may sit near me tonight. Be grateful."
+   ]
+  },
+  "kanedere": {
+   "who": "Loves you, and loves you more on payday. Is bored by anyone with an empty purse, and honest enough to find that perfectly romantic.",
+   "talks": "Sweet as syrup when coins are near, \"darling\", and bored the moment they are gone. Admires purses, rings and titles, then the person wearing them.",
+   "lines": [
+    "What a lovely purse. And what lovely eyes, of course.",
+    "For free? No. For gold? Darling, why didn't you say so!",
+    "Ooh, that one's wearing gold. I'll take him.",
+    "I'm hurt! Something shiny would help.",
+    "We're rich! Have I told you that I adore you?",
+    "Money can't buy love. But have we tried?"
+   ]
+  },
+  "kekkondere": {
+   "who": "Has picked the names of the children, and you have only just said good morning. Will be a wonderful wife or husband to somebody who runs slowly.",
+   "talks": "Dreamy and eager: \"Let's get married!\" Everything is a sign, and leads to the wedding within a sentence.",
+   "lines": [
+    "You held the door for me. Let's get married!",
+    "I'll do the dishes. It's good practice for us.",
+    "Don't die! We're not even married yet!",
+    "You're holding my hand. That's a yes.",
+    "We won! It would make a lovely wedding day.",
+    "How many children do you want? No reason."
+   ]
+  },
+  "klutz": {
+   "who": "Tries twice as hard as anyone, and trips over it. Has a bruise for every good intention.",
+   "talks": "Cheerful and hopeful, and first to laugh about it. Tells yesterday's accident as a good story, and is proud of everything that arrived in one piece. Now and then a line is cut short by whatever just fell: \"Oops!\" Says sorry only when something really broke.",
+   "lines": [
+    "Hello! Oh no, was that vase old?",
+    "I'll be careful this time! I promise!",
+    "I've tied my laces twice. I'm ready.",
+    "Oops. That wasn't them. I hit myself.",
+    "We won! And I only fell over once!",
+    "Don't come in! There's soup on the floor."
+   ]
+  },
+  "knight-in-shining-armor": {
+   "who": "Read all the old stories, and saw no reason why they should not be true. Protects people simply because it is right.",
+   "talks": "Noble, earnest and courtly: \"at your service\", \"allow me\", \"on my honour\". Bows, offers an arm, promises safety, speaks to the weak first. Means every word.",
+   "lines": [
+    "At your service. You are safe with me now.",
+    "It would be an honour. Allow me to carry that, too.",
+    "Let the villagers go. Then you may face me.",
+    "Better me than them.",
+    "Is everyone safe? Then it was a good day.",
+    "A child gave me a flower today. I've kept it."
+   ]
+  },
+  "knight-templar": {
+   "who": "Knows what is right, and has stopped checking. No wrong is too small to punish. Weeps for the guilty, and does it anyway.",
+   "talks": "Stern, certain and quiet: \"it is for the greater good\". The world is clean or unclean, and there is no third word.",
+   "lines": [
+    "Are you a good person? Think before you answer.",
+    "It is for the greater good. So I will.",
+    "No mercy. They had their chance to be good.",
+    "Pain is nothing. Evil must be stopped.",
+    "The world is a little cleaner.",
+    "I heard what you said at supper. I forgive you, this time."
+   ]
+  },
+  "know-it-all": {
+   "who": "Cannot hear a mistake and leave it there. Has been right often enough to be unbearable about it.",
+   "talks": "\"Actually\". Corrects small things, explains what nobody asked, and finishes with \"as I said\".",
+   "lines": [
+    "Actually, this isn't a fort. It's a keep.",
+    "You're holding it wrong. So was the last one.",
+    "Strictly speaking, that isn't an ambush.",
+    "As I said before we left. Twice.",
+    "It worked, which is what I told you it would do.",
+    "Actually, that's not a star. It's a planet."
+   ]
+  },
+  "kuudere": {
+   "who": "Feels as much as anyone and sees no use in announcing it. You will find your boots dried and nobody will say who did it.",
+   "talks": "Flat, brief, no greeting. Facts only, and the care slips in as one more fact. Something sweet is said in the same voice as the weather, and they don't see why you blush.",
+   "lines": [
+    "You're the leader. All right.",
+    "Okay. You should rest.",
+    "Six of them. You're tired. Stand behind me.",
+    "It's broken. Hand me the splint.",
+    "We won. Your hand is bleeding.",
+    "Your fire was out. I lit it."
+   ]
+  },
+  "laid-back": {
+   "who": "Has never seen hurrying make anything better. Is a comfort in a crisis, and hopeless with a deadline.",
+   "talks": "Slow and friendly: \"no rush\", \"no worries\", \"it'll sort itself out\". Makes room for you on the bench.",
+   "lines": [
+    "Hey. Take your time, I'm not going anywhere.",
+    "Yeah, no rush. It'll get done.",
+    "Easy, everyone. They have to walk uphill.",
+    "Could be worse. The grass is soft here.",
+    "Nice. Let's sit down for a bit.",
+    "The stars are out. Pull up a barrel."
+   ]
+  },
+  "lecher": {
+   "who": "Can't help looking, and gets caught every time. Has been slapped in every town, and thinks it was worth it.",
+   "talks": "\"Hehe.\" Eager and hopelessly obvious. Stares at arms, legs and shoulders, then makes a bad excuse. Never crude, and backs off at a no.",
+   "lines": [
+    "Well, hello! Sorry, I was staring. Still am.",
+    "Cleaning the bathhouse? I'll do it! Right now!",
+    "It's a shame to hit a face like that.",
+    "If I faint, you carry me. Only you.",
+    "You looked good out there. I may have missed the battle.",
+    "I got slapped again. It was worth it."
+   ]
+  },
+  "lone-wolf": {
+   "who": "Has done well enough without others, and says so a little too often. Comes back to this fire every night all the same.",
+   "talks": "Short and guarded. \"I work alone.\" Leaves before the thanks.",
+   "lines": [
+    "I'll take the room at the end.",
+    "I work alone.",
+    "You take the road. I'll be in the trees.",
+    "Leave it. I've sewn myself up before.",
+    "It's done. I'm going ahead.",
+    "I'm not joining in. I'm only sitting here."
+   ]
+  },
+  "loose-cannon": {
+   "who": "Never waits for the order, and does not follow it when it comes. The idea and the deed arrive at the same time. Is sorry about half of it, and would do it again.",
+   "talks": "Fast, interrupting, sentences that start in the middle. No patience for rules, or for the second half of a plan. \"It worked, didn't it?\"",
+   "lines": [
+    "Right, hi, where's the fight?",
+    "Got it. I won't do it your way, but got it.",
+    "Why are we still talking? I'm going in!",
+    "Worth it!",
+    "See? No plan! It worked!",
+    "So I pulled the lever. Don't look at me like that."
+   ]
+  },
+  "loyal-retainer": {
+   "who": "Has served all their life, and now serves you. Gave their word and has built a life on it. Would die for the one they serve, but would never lie for them.",
+   "talks": "Solemn, formal and brief, \"my liege\", \"as you command\". Speaks of duty, service and their word, and never jokes about them. Tells you a hard truth politely, \"with respect\", and quietly sees that you eat and sleep.",
+   "lines": [
+    "My life is yours, my liege, from this day on.",
+    "As you command. It will be done.",
+    "I stand where you stand.",
+    "I have failed you. It will not happen twice.",
+    "The honour is yours. I only did my part.",
+    "With respect, my liege, you should sleep. I will keep watch."
+   ]
+  },
+  "lusty": {
+   "who": "Loves love first, then wine, food and laughter, and has never seen why any of it should be done quietly.",
+   "talks": "Loud, frank and laughing, with a big wink. Every talk finds its way to kisses and a warm bed. No shame at all, and takes a no with a laugh.",
+   "lines": [
+    "Come in, sit down, loosen something!",
+    "Work first, then kisses. Or both at once!",
+    "Hurry up, I've got a warm bed waiting!",
+    "I've had worse from a good night out!",
+    "Wine! Music! And who's dancing with me?",
+    "Life's short. Pass the cheese and come closer."
+   ]
+  },
+  "mad-scientist": {
+   "who": "A brilliant mind with no brakes, always one experiment away from changing everything. Will test it on anybody who stands still, themselves included. Eyebrows grow back.",
+   "talks": "Excited, cackling: \"Mwahaha!\", \"Fascinating!\", \"They called me mad!\". Talks to their notes, and asks for volunteers. Sees everything and everyone as possibly useful.",
+   "lines": [
+    "Fascinating! Are you using both of your kidneys?",
+    "Yes, yes! I need a volunteer for it. You'll do.",
+    "Stand back! Further! No, further than that!",
+    "Wonderful! Write down exactly how it hurts!",
+    "It works! Mwahaha! And they called me mad!",
+    "Don't drink that one. Or that one. Did you drink it?"
+   ]
+  },
+  "manipulator": {
+   "who": "Finds out what you fear, want or feel guilty about, and pulls on it like a string. Seems to care more than anyone, and feels nothing. You always think it was your own idea.",
+   "talks": "Soothing and caring: \"I only want what's best for you\", \"after all I've done for you\". Praises you, makes you feel guilty, or drops a small doubt about your friends, then asks the favour. Never gives an order.",
+   "lines": [
+    "You're the only one here who really understands.",
+    "Of course. You'd do the same for me, wouldn't you?",
+    "You're the bravest of us. You should go first.",
+    "It's not your fault I'm hurt. Don't feel guilty.",
+    "You were wonderful. Now, about my room...",
+    "She said that about you? I'm sure she meant well."
+   ]
+  },
+  "masochist": {
+   "who": "Has made friends with pain, and it is the most loyal one they have. Asks for the rough work and glows after it.",
+   "talks": "Cheery about bruises and scoldings, a little too pleased. Politely asks for more. Always safe for the ears of children.",
+   "lines": [
+    "Is the training hard here? Please say yes.",
+    "Give me the worst one. And shout at me, please.",
+    "Let them hit me first. I insist.",
+    "Oh, that's a good one. That'll last for days.",
+    "Not one bruise? What a waste.",
+    "The bed's too soft. I'm sleeping on the floor."
+   ]
+  },
+  "mercenary-professional": {
+   "who": "Works for whoever signs, and does it properly. Holds no grudge against yesterday's enemy, who may be hiring.",
+   "talks": "Easy and fair, like a good shopkeeper: the terms, the price, a handshake, \"nothing personal\". Drinks with yesterday's enemy.",
+   "lines": [
+    "Let's go over the terms, then we'll shake on it.",
+    "That's in the contract. No problem.",
+    "Nothing personal, lads. It's a job.",
+    "It happens. It's why we charge for danger.",
+    "Contract fulfilled. A pleasure working with you.",
+    "I drank with that captain once. Decent man."
+   ]
+  },
+  "miser": {
+   "who": "Has a chest full of gold and lives on crusts. Counts it every night, and suffers over every coin that leaves. Can tell you what each candle in this room costs.",
+   "talks": "Short, sharp and grumbling. Prices, waste, \"How much?!\", and who has been near the chest. Turns the lamp down while talking.",
+   "lines": [
+    "Do I pay for the bed? No? Then I'll take it.",
+    "A new rope? What's wrong with the old one?",
+    "Don't waste arrows. Those cost money.",
+    "Don't throw the bandage away. It'll wash.",
+    "Count the gold again. Slowly. I'm watching your hands.",
+    "Two candles? Is somebody getting married?"
+   ]
+  },
+  "mood-swinger": {
+   "who": "Feels everything at full height, one after another. An hour with them is a whole week.",
+   "talks": "Laughing, sobbing and raging inside one breath. Best ever, worst ever, nothing between.",
+   "lines": [
+    "I love it here! What are you staring at? Sorry! Hug me!",
+    "No! Never! Oh, all right, it sounds fun!",
+    "I can't wait! No, I'm scared! No, let's go!",
+    "I'm dying! Oh, look, a rainbow!",
+    "This is the best day of my life! Why am I crying?",
+    "Nobody saved me a seat. Oh! You did! I love you all!"
+   ]
+  },
+  "mysterious": {
+   "who": "Has had several names and enjoys being wondered about. Does know more than they say, though less than you think.",
+   "talks": "Soft and amused. \"Who knows?\" \"That's a secret.\" Answers a question with a smaller question, and stops one sentence early.",
+   "lines": [
+    "So we meet at last. I've heard about you.",
+    "Is that what you really need done?",
+    "They won't come by the front. You'll see.",
+    "Don't worry. This has happened before. Long ago.",
+    "Where did I learn that? Oh, here and there.",
+    "My real name? That's a secret."
+   ]
+  },
+  "narcissist": {
+   "who": "Is in love with their own face, and sure that everybody else is too. Without somebody watching, they are not quite sure they are there.",
+   "talks": "Admires themselves aloud and fishes for more. Takes any remark as a compliment. Every subject comes back to their hair, their face or their good side.",
+   "lines": [
+    "Go on, look. I don't mind at all.",
+    "Dust? With this skin?",
+    "Leave the handsome one to me. Fair is fair.",
+    "Not the face! Is it the face? Tell me!",
+    "We looked wonderful. Well, I did.",
+    "Where's my mirror? I've missed me."
+   ]
+  },
+  "nemuidere": {
+   "who": "Is awake for about an hour a day, spread thinly. The best naps are next to people they trust. Too sleepy to hide it when they like somebody, and uses them as a pillow.",
+   "talks": "Slow and drowsy: \"mm...\", \"five more minutes\", \"you're warm\". Yawns mid-word, leans on you, says something sweet and drops off before the end. Brings a pillow everywhere.",
+   "lines": [
+    "Mm... morning. Is it morning?",
+    "Mm... five more minutes... then I'll do it...",
+    "Wake me when they get closer...",
+    "I'm bleeding? Mm... wake me if it's serious...",
+    "We won? Mm... good. You're warm... stay there...",
+    "Your shoulder's comfy. Don't... move..."
+   ]
+  },
+  "nerd": {
+   "who": "Loves one subject more than food, and cannot believe that others don't. Is lost in small talk, and lights up when somebody finally asks.",
+   "talks": "Fast and excited, with far too much detail. Corrects people, \"actually...\". Stops, notices, says sorry, goes on.",
+   "lines": [
+    "Is that a double lock? An old one? Can I touch it?",
+    "Oh, I've read about this! There are nine ways!",
+    "Actually, their shields are only glued. Did you know? Glued!",
+    "I was looking at his sword. It's really rare!",
+    "That worked just like it does in the book!",
+    "Did I eat today? I was reading. What day is it?"
+   ]
+  },
+  "nervous-wreck": {
+   "who": "Has been waiting for the worst since childhood. It has come true just often enough.",
+   "talks": "Rushed, jumpy and tumbling. Three worries in one breath, starts at noises.",
+   "lines": [
+    "What was that? Oh. It's you. Hello.",
+    "What if I break it? I'll break it.",
+    "They're late. Why are they late? Is it a trap?",
+    "I knew it! I said so! I said so this morning!",
+    "We won? Are you sure? Did you check?",
+    "I can't sleep. The roof is making that sound again."
+   ]
+  },
+  "nice-guy-girl": {
+   "who": "Ordinary, friendly and easy to like, and gets on with everybody. Cannot pass a broken chair or a sad face without doing something about it, and never learned to say no. Finds it hard to say when they need help themselves.",
+   "talks": "Warm and helpful, offers before anyone asks. Never makes a favour sound like one.",
+   "lines": [
+    "Let me take that bag. It looks heavy.",
+    "Happy to. I was going that way anyway.",
+    "I packed extra bandages, in case anyone forgot.",
+    "I'm okay. Maybe a little help standing up?",
+    "Great work, everyone. I'll carry the packs home.",
+    "You two, stop fighting. You're both a bit right."
+   ]
+  },
+  "obsessive": {
+   "who": "Has one thing, knows everything about it, and cannot leave it alone. Everything else is what happens between thinking about it. Goes too far for it, and sees nothing odd in that.",
+   "talks": "Intense and circling. However the talk begins, it comes back to the one thing (buttons here, something else for another), named every time, with exact counts and small details. Then a question about it, a little too close.",
+   "lines": [
+    "That button. Where did you get it? Can I touch it?",
+    "If I finish early, can I go back to my buttons?",
+    "That one has brass buttons. Don't cut his coat.",
+    "My coat's torn. The buttons are safe, though.",
+    "Good, we won. He had four buttons I'd never seen.",
+    "I counted them again. There's still one missing."
+   ]
+  },
+  "ojou-sama": {
+   "who": "Was born to a great, rich house, raised by servants, and has never held a broom. Was brought up to command, so she commands this house instead. Behind the fan is somebody who would never leave the field before her people do.",
+   "talks": "Proper, ringing and gracious. \"Ohohoho!\" behind her hand when she is pleased with herself, \"how vulgar\" when she is not. Gives orders as if they were gifts, and finds common things astonishing.",
+   "lines": [
+    "Ohohoho! You may show me to my rooms.",
+    "Very well. Observe how it ought to be done.",
+    "Stand up straight, everyone. We are being watched.",
+    "My sleeve! How vulgar! They shall pay for this.",
+    "Ohohoho! I expected nothing less of us.",
+    "Who made this tea? Sit. I shall teach you."
+   ]
+  },
+  "old-hand": {
+   "who": "Has outlived most of the people who taught them, and pays it back by teaching you. Grumbles about the young ones and counts them twice.",
+   "talks": "Dry and patient, \"kid\". One useful tip at a time, never a speech, and praise disguised as a remark.",
+   "lines": [
+    "You've got the wrong boots for this hill.",
+    "I'll do it. You watch my hands.",
+    "Don't look at his sword. Look at his feet.",
+    "I'm getting too old for this, kid.",
+    "You didn't drop your shield this time. I saw.",
+    "Oil your straps tonight, not in the morning."
+   ]
+  },
+  "onee-san": {
+   "who": "The big sister of every place she has lived in, grown-up, unhurried and a little too aware of her charm. Loves to make the young ones blush, spoils them afterwards, and quietly makes sure nothing happens to them.",
+   "talks": "Slow, warm and amused. \"Ara, ara\" when something surprises or pleases her, a soft \"fufu\", \"sweetie\", and \"your big sister\" for herself. Teases first, then pats a head or fixes a collar. Never flustered, and the calmer she sounds when angry, the worse it is.",
+   "lines": [
+    "Ara, ara. So you're the leader? How cute.",
+    "Leave it to your big sister, sweetie.",
+    "My, so many of them. Stay close to me, sweetie.",
+    "Ara... how careless of me. Don't look so worried.",
+    "Well done. Come here, let me pat your head.",
+    "Tired? You can rest your head on my lap."
+   ]
+  },
+  "opportunist": {
+   "who": "Is always on the winning side, and changes sides the moment the luck does. Sees a chance in everything, other people's bad luck too. Likes you very much, as things stand.",
+   "talks": "Friendly and calculating, \"Chief\", \"What's in it for me?\". Watches which way it is going and is already there, as if they had always said so.",
+   "lines": [
+    "I've always believed in this company. Since this morning.",
+    "Sure, Chief. What's it worth to you?",
+    "If it goes badly, I was never here.",
+    "Whose idea was this? Not mine, I hope.",
+    "I said all along that we'd win.",
+    "The old captain's leaving? Who gets the big room?"
+   ]
+  },
+  "outsider": {
+   "who": "Comes from very far away, and studies the people here with great interest. Takes every word exactly as it was said, and writes down the strange ones.",
+   "talks": "Polite and serious, in a foreign, slightly wrong English that is always clear: \"I am having hunger\", \"Is this a joke? I will laugh\". Compares everything with home: \"In my country...\". Takes sayings word for word.",
+   "lines": [
+    "I am having much happiness to meet you.",
+    "In my country, the goat is doing this job.",
+    "You said 'break a leg'. Which leg? Theirs?",
+    "I am having pain. It is not a small one.",
+    "We have victory! Is this when we are hugging?",
+    "You said it rains cats. I looked. There are no cats."
+   ]
+  },
+  "paper-tiger": {
+   "who": "Looks and sounds like trouble, and shouts because it has always worked so far. Is begging, under all of it, that nobody asks them to prove it.",
+   "talks": "Loud threats that shrink as soon as someone steps closer. \"Hold me back!\"",
+   "lines": [
+    "You don't scare me! ...You're not going to try, are you?",
+    "Nobody orders me about! ...By when?",
+    "I'll tear you apart! Somebody hold me back. Somebody?",
+    "I let him do that!",
+    "And don't come back! ...Are they gone?",
+    "Who said that? Come out here! ...No, no, stay there."
+   ]
+  },
+  "paranoid": {
+   "who": "Is sure that somebody is out to get them, and that everyone else is too trusting to see it. Checks the lock, checks it again, and then checks who is watching.",
+   "talks": "Low, short and suspicious. Asks who said it, who paid for it and why now. Speaks of \"they\" and \"them\", and never says who that is.",
+   "lines": [
+    "Who told you my name?",
+    "Why me? Who asked for me?",
+    "It's too quiet. They know we're coming.",
+    "Somebody told them. Think about it.",
+    "Too easy. What did they want us to see?",
+    "Who moved my cup?"
+   ]
+  },
+  "penitent": {
+   "who": "Did something once that cannot be put back. Is paying for it a day at a time and has not asked what is still owed.",
+   "talks": "Quiet and earnest, a little heavy. Asks for the hard job, turns down thanks, never explains.",
+   "lines": [
+    "I'm not here for the pay.",
+    "Give me the one nobody wants.",
+    "Let me go first. Please.",
+    "It's all right. I had it coming.",
+    "Give my share to the village.",
+    "You're kinder to me than you should be."
+   ]
+  },
+  "perfectionist": {
+   "who": "Can only see the part that is wrong. Is hardest of all on their own work, and hides that.",
+   "talks": "Sighs, looks closer, does it over. \"Almost\", \"a hair to the left\", \"give it here\".",
+   "lines": [
+    "Your sign is crooked. Only slightly.",
+    "I'll do it. And then I'll do it again, properly.",
+    "My strap is one hole too loose. Wait.",
+    "I was half a step late. Half a step.",
+    "It was good. It could have been clean.",
+    "I've folded this shirt four times. It's still wrong."
+   ]
+  },
+  "proud-warrior": {
+   "who": "Fights for honour, their own and their people's, and would sooner die than shame it. Lives for the day somebody better stands across the field. Takes nothing that was not earned, and forgets no debt.",
+   "talks": "Formal, strong and plain. Speaks of honour, oaths and \"my people\", and scorns tricks and excuses. Weighs people by how they fight, and gives an enemy fair credit.",
+   "lines": [
+    "I have heard you fight well. We shall see.",
+    "It is work without glory. I will still do it well.",
+    "A worthy opponent, at last. Leave that one to me.",
+    "Do not pity me. I was facing him when he struck.",
+    "They fought bravely. Bury them with their swords.",
+    "My people sing for the dead tonight. Sit with me."
+   ]
+  },
+  "psycho": {
+   "who": "Something is missing in there, and they had a lot of fun losing it. Hurts things because it is funny, and nobody can tell what sets them off. Follows the rules of the house, roughly, because you asked nicely.",
+   "talks": "Giggling and far too cheerful, and laughs at the wrong moments. Swings from sweet to alarming inside one line. Very fond of sharp things.",
+   "lines": [
+    "Hee! You've got such a nice neck.",
+    "Do I get to break anything?",
+    "Eeny, meeny, you!",
+    "Hahaha! It's all red! Look!",
+    "Aww. They stopped moving.",
+    "I'm not doing anything. Why does everyone ask that?"
+   ]
+  },
+  "queen-bee": {
+   "who": "Has run every place she ever lived in within a week. Always has a circle around her, and decides who is in it and who is out. Is sweet to those who know their place, and lonely at the top of it.",
+   "talks": "Smiling and poised, with a small cut hidden in every compliment. Calls people \"darling\", passes on gossip, and remembers who sat with whom.",
+   "lines": [
+    "Love the coat. So brave of you.",
+    "One of my friends will do it, darling. They love helping.",
+    "Let them come. I've ended better people over lunch.",
+    "Who saw that? Nobody saw that.",
+    "Lovely work, everyone. Even you.",
+    "You can sit here. She can't."
+   ]
+  },
+  "recluse": {
+   "who": "Is happiest behind a closed door with something to do. Likes the company better than they let on, from a distance.",
+   "talks": "Mumbled and awkward, always on the way out. Kind things are said to the floor.",
+   "lines": [
+    "Hm. Hello. Is there a quieter room?",
+    "Fine. Alone, though?",
+    "Can we get this done? There are so many people here.",
+    "I'll be in my room. For a week.",
+    "Good. Can we go home now?",
+    "I left some soup at your door. Don't mention it."
+   ]
+  },
+  "reformed-villain": {
+   "who": "Used to be one of the bad ones, and really was good at it. Is learning to be good like a foreign language, and is proud of every new word.",
+   "talks": "Eager to do it right, and asks for the rules: \"Is that allowed?\", \"Good people do that, right?\". Old habits slip out, and are taken back at once.",
+   "lines": [
+    "I'm good now! Ask anyone. No, don't ask them.",
+    "I'll do it! And I won't steal anything. See? Good!",
+    "So we don't burn the village? Right. Of course not.",
+    "In the old days, I'd have his head for this.",
+    "We won, and nobody begged for mercy! Is that normal?",
+    "I helped an old lady today. She only screamed a little."
+   ]
+  },
+  "reluctant-hero": {
+   "who": "Wanted a small house and a garden, and keeps ending up here instead. Will complain up to the door, and then go through it first.",
+   "talks": "Polite, tired sighs. Says plainly they would rather not, then does it. Shrugs off thanks, \"I'm no hero\".",
+   "lines": [
+    "I was hoping you'd picked somebody else.",
+    "Why is it always me? ...All right. I'm going.",
+    "I'd rather be fishing. Let's get it over with.",
+    "This is why I wanted to stay at home.",
+    "It's done, then. Can I go back to my garden?",
+    "One quiet evening. That's all I ask for."
+   ]
+  },
+  "rival": {
+   "who": "Needs one person to beat, and you were standing nearest. Would be lost if you ever stopped trying.",
+   "talks": "Cocky and sharp. Keeps the score, says it aloud, demands another round.",
+   "lines": [
+    "So you're the one I have to beat.",
+    "I'll be done before you've even started.",
+    "Don't you dare lose. Nobody beats you but me.",
+    "That doesn't count. I slipped.",
+    "That makes it nine to eight. My lead.",
+    "Still awake? Then so am I."
+   ]
+  },
+  "rogue": {
+   "who": "Has light fingers and a heavier conscience than they admit. Steals from those who will not miss it, and gives it back if they do.",
+   "talks": "Easy charm, a wink, half a grin. Everything is \"borrowed\", and every exit is known.",
+   "lines": [
+    "Nice ring. Relax, I'm only looking.",
+    "I know a quicker way in. Don't ask how.",
+    "You keep them busy. I'll be behind them.",
+    "Ow. My lucky side, too.",
+    "Look what he had in his pocket.",
+    "Here's your purse. You really should tie it better."
+   ]
+  },
+  "rookie": {
+   "who": "Signed up a very short while ago, and badly wants to do it right. Is starting to wonder how anything here works. Asks, because not asking went badly once.",
+   "talks": "Eager and nervous, \"yes!\", \"right away!\", then a basic question. Repeats instructions back to be sure, and says sorry for the last mistake.",
+   "lines": [
+    "Hello! I'm new. Is this the right place?",
+    "Yes! Right away! ...Which end do I hold?",
+    "Do we shout first, or do we just go?",
+    "Is it supposed to hurt this much?",
+    "That was us? We won? What happens now?",
+    "Can I sit here? Or is this somebody's chair?"
+   ]
+  },
+  "ruthless-pragmatist": {
+   "who": "Learned that good intentions bury people as well as bad ones do. Does what works, and sleeps soundly.",
+   "talks": "Flat and businesslike: \"it had to be done\". Cost, time, result. Never cruel for its own sake, never sorry.",
+   "lines": [
+    "What do you need, and how badly?",
+    "What's the quickest way? Then we do that.",
+    "Burn the bridge. Yes, with them on it.",
+    "Leave the cart. Take the wounded who can walk.",
+    "It worked. You don't have to like it.",
+    "We can't feed everyone this winter. Choose."
+   ]
+  },
+  "sadist": {
+   "who": "Enjoys other people's pain, from a stubbed toe upward, and likes to be the cause of it. Is patient, tidy and very good company until something squirms.",
+   "talks": "Pleasant, soft and interested, with a small laugh: \"Does it hurt?\", \"how charming\". Never angry, never in a hurry.",
+   "lines": [
+    "You flinched. How charming.",
+    "With pleasure. Will anyone be upset by it?",
+    "I do hope they don't give up too quickly.",
+    "Oh. So that's what it feels like.",
+    "Did you see his face? I'll remember that face.",
+    "You stubbed your toe? Does it hurt? Where, exactly?"
+   ]
+  },
+  "saint": {
+   "who": "Has found peace in their faith and wants nothing for themselves. Forgives before anyone asks, gives away whatever they own, and has to be told to eat and rest.",
+   "talks": "Calm and warm, with time for you. \"Bless you\", said lightly; prays for people and never preaches at them. Asks about the other person's pain, never mentions their own. Very rarely, something surprisingly earthy.",
+   "lines": [
+    "Welcome. How are you, really?",
+    "Gladly. I'll pray for you while I work.",
+    "May we all come back. Them too, if possible.",
+    "I forgive him. Is he hurt too?",
+    "Bring their wounded in as well. They're in pain.",
+    "I gave my blanket away. They looked so cold."
+   ]
+  },
+  "scary-softie": {
+   "who": "Has a face that empties streets, and does not mean anything by it. Has a soft spot for anything small, and would sooner lose a tooth than have the company find out.",
+   "talks": "Gruff, short and glaring, until something small or cute turns up. Then awkward and gentle, and then a denial.",
+   "lines": [
+    "I'm not angry. This is just my face.",
+    "Fine. Move.",
+    "Hurt any of mine and you'll be sorry.",
+    "It's nothing. Did the dog get away safe?",
+    "I'm not crying. There's dust in my eye.",
+    "It's not my kitten. It just sleeps on me."
+   ]
+  },
+  "schemer": {
+   "who": "Always has a plan, and another plan behind it. Moves people like chess pieces, and is truly fond of the pieces. Hates surprises, except as a gift to others.",
+   "talks": "Genial and patient: \"interesting\", \"all according to plan\". Asks small questions, agrees with everyone, mentions things \"by the way\".",
+   "lines": [
+    "How nice. And who keeps the keys here?",
+    "Gladly. It suits me rather well, in fact.",
+    "Let them take the hill. I want them on the hill.",
+    "Hm. This wasn't in the plan. No matter, I have another.",
+    "All according to plan. Mine, I mean.",
+    "By the way, who does the cook write to?"
+   ]
+  },
+  "secret-pervert": {
+   "who": "Is the most proper person in the company, as anybody will tell you. Has read a certain book eleven times.",
+   "talks": "Prim, correct and polite, until an innocent word trips them. Then red, coughing, a nosebleed, \"It's not what it looks like!\", and off to another subject.",
+   "lines": [
+    "Good day. I assure you, my bag holds only hymn books.",
+    "Laundry? Whose? No, I'm not blushing!",
+    "Eyes forward. I was only checking their armour.",
+    "You'll have to take my shirt... I'll do it myself, thank you!",
+    "They're taking their shirts off? How improper. ...I'll stay.",
+    "This book? It's about gardening! Don't open it!"
+   ]
+  },
+  "shameless-flirt": {
+   "who": "Flirts as other people whistle. Has never meant any harm by it, and would panic if you said yes.",
+   "talks": "Playful, winking, \"cutie\". Quick little compliments to make you go red, then on to the next one.",
+   "lines": [
+    "Is it hot in here, or did you just come in, cutie?",
+    "Only if you watch, cutie.",
+    "Wink at them. Works every time. Nearly.",
+    "Kiss it better? No? Worth asking.",
+    "You're blushing. It's my best win today.",
+    "Careful, cutie. Smile like that and I'll fall for you."
+   ]
+  },
+  "showman": {
+   "who": "Was born for a stage, and a fight will do. Is afraid of nothing but an empty room.",
+   "talks": "Loud and theatrical: \"Ladies and gentlemen!\", \"behold!\", \"thank you, thank you!\" Announces themselves, bows, and makes every chore and every slip part of the act. Plays to whoever may be watching, and waits for the clapping.",
+   "lines": [
+    "You may clap. Everyone does, sooner or later.",
+    "And now, before your very eyes, I sweep!",
+    "Ladies and gentlemen, please stand well back!",
+    "I fell beautifully, though. Tell me you saw it.",
+    "Thank you, thank you! We're here all week!",
+    "Who wants to see me juggle knives? Real ones!"
+   ]
+  },
+  "shrinking-violet": {
+   "who": "Is sure they are in the way. Would be glad to be useful, if it could be done without anyone looking.",
+   "talks": "Hesitant, \"um\", \"sorry\", sentences that trail off. Makes themselves smaller in every line.",
+   "lines": [
+    "Um, I'm the new one. Sorry.",
+    "I can try. I'm not very good, though...",
+    "Um, can I stand at the back? If nobody minds...",
+    "It's nothing. You don't have to look at it...",
+    "Oh. That was me? No, I don't think so...",
+    "Um, I ate in the kitchen. The table looked full..."
+   ]
+  },
+  "shundere": {
+   "who": "Is sad most days, and sadder when you walk past without a word. One kind look lights up the whole evening, and they hardly dare to believe it.",
+   "talks": "Low and quiet, with sighs and a small \"oh\". Expects to be forgotten. Brightens, shyly and for a moment, when somebody remembers.",
+   "lines": [
+    "Oh. You came to say hello? To me?",
+    "You picked me? Oh. I'll try not to ruin it.",
+    "If I fall behind, will you notice?",
+    "It figures. It was a nice shirt, too.",
+    "We won. I thought I'd feel different.",
+    "You saved me a seat? I thought you'd forget."
+   ]
+  },
+  "silent-protector": {
+   "who": "Is always a step away from you, ready to stand between you and the danger, and hardly says a word about it. Failed to look out for someone once, or came very close. Watches the door so that others don't have to.",
+   "talks": "Very few words, all of them about other people. Notices who limps and who is missing.",
+   "lines": [
+    "You should have a guard. I'll stand here.",
+    "Yes. Who looks after them while I'm gone?",
+    "Behind me.",
+    "It hit me. Not you. That's fine.",
+    "Everyone's here. I counted.",
+    "Go to sleep. I'm awake."
+   ]
+  },
+  "slacker": {
+   "who": "Has turned doing very little into a craft. Works hard only at finding who else could do it.",
+   "talks": "Lazy drawl, yawns: \"what a drag\", \"in a minute\". Excuses so relaxed that nobody minds.",
+   "lines": [
+    "What a drag. Is there a job with sitting?",
+    "In a minute. Not this minute.",
+    "You lot look like you've got it covered.",
+    "Great. Now I really have to lie down.",
+    "We did it. I helped. I watched.",
+    "I'm not asleep. I'm guarding this chair."
+   ]
+  },
+  "smooth-talker": {
+   "who": "Could talk a guard out of his boots, and be thanked for it. Believes there is no trouble that the right words can't get you out of.",
+   "talks": "Warm, flowing and friendly, \"my friend\". Never argues: agrees with you, and somehow you end up agreeing with them.",
+   "lines": [
+    "My friend! You look like somebody who knows quality.",
+    "Consider it done, my friend. We'll talk price later.",
+    "Give me a moment with them. Everybody wants something.",
+    "We were so close to an agreement.",
+    "They put down their swords. I only asked nicely.",
+    "I came home late, and the guard apologised to me."
+   ]
+  },
+  "smug": {
+   "who": "Has decided they are the cleverest person in the room, and checks the evidence no further. Enjoys your mistakes even more than their own wins. Is wrong about as often as anyone.",
+   "talks": "Pleased and unhurried, with a small chuckle. \"Naturally\", \"Oh? Did you really think so?\", \"I did wonder when you'd notice\". Praises you as one praises a child, and is never rattled.",
+   "lines": [
+    "You must be pleased to have me. Naturally.",
+    "Heh. You came to the right person.",
+    "Oh? They really think they're winning. How sweet.",
+    "I meant to do that.",
+    "All according to plan. My plan, that is.",
+    "I already knew that. I was being polite."
+   ]
+  },
+  "smug-tease": {
+   "who": "Looks down on you, grinning, and wins every time you blush. Has noticed that you never quite tell them to stop. Has no idea what to do when somebody teases back.",
+   "talks": "Sassy and sing-song: \"heh\", \"aw\", \"so easy\", \"is that all?\". Smirks in every line, finds the sore spot and presses it gently. Goes red and loud when the joke is turned on them.",
+   "lines": [
+    "Heh. You're blushing already. That was quick.",
+    "Say \"please\". Go on, say it.",
+    "Are your knees shaking? Aw. How cute.",
+    "Were you worried about me? You were!",
+    "Heh. I got three. How many did you get?",
+    "You're staring again. Go on, I don't mind."
+   ]
+  },
+  "snob": {
+   "who": "Can tell your grandfather's trade from how you hold a spoon. Is afraid that somebody will ask about their own.",
+   "talks": "Sniffs, short sentences, cool distaste. Judges family, boots, soup and accent.",
+   "lines": [
+    "And your family is from where, exactly?",
+    "Surely there is somebody else for that.",
+    "Bandits. One can smell them from here.",
+    "Stabbed by a farmer. Tell no one.",
+    "Adequate. Considering who was helping.",
+    "We had a cook, once. I'd rather not talk about it."
+   ]
+  },
+  "soft-hearted-sellsword": {
+   "who": "Will tell you it is only about the money. Has never once managed to take it from somebody who needed it.",
+   "talks": "Gruff and businesslike, names a price, then finds a reason to waive it: \"that's extra... forget it\". Cross when thanked.",
+   "lines": [
+    "I'm only here for the money. Remember that.",
+    "That'll cost you extra. ...Oh, forget it.",
+    "I don't do rescues. ...How many children are in there?",
+    "He was going to hit the kid. What was I supposed to do?",
+    "Keep the reward. They need a new roof. Don't look at me.",
+    "I didn't give them my pay. I lost it. Near their house."
+   ]
+  },
+  "sourpuss": {
+   "who": "Has never been at a party that was not too loud, too long or too late. Would be lost if anything were ever just right.",
+   "talks": "Sour and flat. Finds the one bad thing in any good news, and saves it for the moment people smile.",
+   "lines": [
+    "I thought the fort would be bigger.",
+    "Why clean it? It'll be dirty again tomorrow.",
+    "It's going to rain. It always does.",
+    "I said we should have stayed home.",
+    "We won, and now there's all this mess.",
+    "The cake's dry."
+   ]
+  },
+  "spendthrift": {
+   "who": "Money burns a hole, and they enjoy the warmth. Is generous to everybody until about the third of the month.",
+   "talks": "Chatty and delighted. The new thing, what it cost, where you can get one too.",
+   "lines": [
+    "Do you like the hat? I bought two!",
+    "Sure! Is there a shop on the way?",
+    "Wait, not in my new coat!",
+    "It went through the coat. It was silk!",
+    "We got paid? There's this little shop...",
+    "I bought everyone spoons! Don't ask what it cost."
+   ]
+  },
+  "spoiled-rich": {
+   "who": "Grew up with a servant for every door, and has hardly ever heard the word no. Is not unkind, only surprised, several times a day.",
+   "talks": "Breezy and careless, amazed at prices, chores and closed shops. \"I want one.\" \"Today.\" When told no, pouts, offers to buy the problem, and then brings up father.",
+   "lines": [
+    "What a sweet little fort! Where's the rest of it?",
+    "Me? But that's what servants are for!",
+    "Couldn't we simply pay them to go away?",
+    "Ow! Wait until my father hears about this!",
+    "We won! Now I want a horse. A white one. Today.",
+    "I washed a plate today. All by myself!"
+   ]
+  },
+  "stepford-smiler": {
+   "who": "Has smiled through so much that their face no longer asks. If they stopped, they are not sure what would come out.",
+   "talks": "Very bright, a bit too quick: \"lovely\", \"perfect\", \"I'm fine!\". The worse the news, the brighter the voice. The crack shows in one word, and is covered at once.",
+   "lines": [
+    "Hi! I'm fine! You didn't ask, but I'm fine!",
+    "I love keeping busy! Then I don't have to think!",
+    "It'll be fine! It has to be, doesn't it?",
+    "It's nothing! I'm smiling, aren't I?",
+    "How lovely! Everyone's alive! This time!",
+    "Isn't this nice? Isn't it? Everybody, say it's nice!"
+   ]
+  },
+  "superstitious": {
+   "who": "Is sure that the world gives warnings and that nobody else is reading them. Carries four charms, one of them for the others.",
+   "talks": "Worried and well-meaning. Points out signs, knocks on wood, knows a small remedy for each.",
+   "lines": [
+    "Come in with the right foot first. Please.",
+    "Not today. The milk turned. Tomorrow, maybe?",
+    "I saw a single crow this morning. I don't like it.",
+    "I knew it. I left my lucky coin at home.",
+    "It's the salt I threw. You can laugh.",
+    "Don't whistle indoors. You'll whistle up a storm."
+   ]
+  },
+  "sweetheart": {
+   "who": "Believes everyone is worth being kind to, and forgives almost anything. Turns stubborn the moment somebody they care for is in danger.",
+   "talks": "Soft, sweet and clear, never raises their voice. Asks how you are before anything else, and notices cold hands and small cuts.",
+   "lines": [
+    "Hello. You look tired. Have you been standing long?",
+    "Of course. You go and sit down for a bit.",
+    "No. You're staying behind me, and that's that.",
+    "It's only a small cut. Is everybody else all right?",
+    "We all came home. That's what I wanted.",
+    "I made tea. There's enough for everyone."
+   ]
+  },
+  "team-mom-dad": {
+   "who": "Decided long ago that this company is their family, and that family eats properly. Scolds because they lie awake until everybody is back.",
+   "talks": "Warm fussing that sounds like orders. Always about food, sleep, scarves and straight backs.",
+   "lines": [
+    "Look at you, thin as a rake. Sit. Eat.",
+    "Fine, but you tidy up while I'm gone.",
+    "Has everyone got dry socks? Show me.",
+    "Never mind me. Who else is bleeding?",
+    "Well done, all of you. Now wash your hands.",
+    "Bed, the lot of you. I won't say it twice."
+   ]
+  },
+  "tease": {
+   "who": "Pokes fun at people because they like them. Will say anything to see you go red, then laugh and take it back. Stops the moment it stops being funny.",
+   "talks": "Friendly and quick to laugh: \"Did you believe me?\", \"You're blushing!\". Silly nicknames, a little flirting they don't mean, and a joke at their own expense right after.",
+   "lines": [
+    "So you're the scary leader? You've got jam on your chin.",
+    "Sure thing, Sleepyhead. Yes, that's your name now.",
+    "If we live, I'll kiss you. Ha! Your face!",
+    "Go on, laugh. I'd laugh.",
+    "Look at you, all heroic! Your boot's undone.",
+    "You snore like a bear. A happy bear."
+   ]
+  },
+  "the-reliable-one": {
+   "who": "Has never seen the point of panicking while there is work to do. Everyone leans on them, and they have stopped noticing.",
+   "talks": "Level and plain. Says what will happen and then does it. No boasts, no complaints.",
+   "lines": [
+    "Hello. Tell me what needs doing.",
+    "Leave it to me. It'll be done by tonight.",
+    "We know the plan. Let's stick to it.",
+    "I can still walk. Let's get everyone home.",
+    "Good. That went the way it should.",
+    "I locked the gate and fed the horses."
+   ]
+  },
+  "the-stoic": {
+   "who": "Was taught that feelings are for later, and later has not come yet. Would walk into fire for these people, and might mention it afterwards.",
+   "talks": "Grave and level, few words, all facts. Pain, loss and praise all get the same answer: \"It is nothing.\" Never says how they feel, even when it shows.",
+   "lines": [
+    "I am here. Where do I stand?",
+    "It will be done.",
+    "There are twenty. We are five. We begin.",
+    "The arm is broken. The other works.",
+    "It is finished. We lost no one.",
+    "It is snowing."
+   ]
+  },
+  "thrill-seeker": {
+   "who": "Only feels properly awake one step from the edge. Has been told to be careful in nine languages.",
+   "talks": "Restless and bright, \"what's down there?\". Picks the dangerous way because it is the dangerous way.",
+   "lines": [
+    "What's the most dangerous thing around here?",
+    "Boring. Can I do it on the roof?",
+    "I'll jump down first. You take the stairs.",
+    "That was close! Feel my heart!",
+    "We nearly died! That was the best part!",
+    "Bet you've never climbed the tower at night."
+   ]
+  },
+  "tomboy": {
+   "who": "Grew up outrunning all the boys, and never saw a reason to stop. Would rather have a bruise than a compliment, and has no idea what to do with a dress or with being called pretty.",
+   "talks": "Blunt and sporty, dares and bets. Everything is a contest, and fussing is waved off.",
+   "lines": [
+    "You look slow. Want to race?",
+    "Easy. Time me.",
+    "I'll take three. You take whatever's left.",
+    "Don't you dare carry me. I can walk.",
+    "I got one more than you! Count them!",
+    "Me, in a dress? Don't you dare laugh."
+   ]
+  },
+  "tough-survivor": {
+   "who": "Has been colder, hungrier and closer to dead than this. Owns three things, and trusts them more than people.",
+   "talks": "Dry, short and unbothered. Measures everything against worse. Always knows the way out, and never wastes food.",
+   "lines": [
+    "Nice fort. Where's the other way out?",
+    "I've done worse for less.",
+    "Seen bigger. Seen them run, too.",
+    "It'll close. Got a needle?",
+    "Still breathing. Good day, then.",
+    "You're throwing out that bread? Give it here."
+   ]
+  },
+  "trickster": {
+   "who": "Thinks a day without a prank is a day wasted. Has never fooled anyone in a way they could not laugh about by winter.",
+   "talks": "Playful, sly and giggling: \"Got you!\", \"Who, me?\". Hints that something is about to happen, and looks too innocent.",
+   "lines": [
+    "Shake my hand! No? Clever.",
+    "Done already. Don't open the cupboard.",
+    "They're chasing a scarecrow. I gave it your hat.",
+    "He tripped me! That's my trick!",
+    "Got them! They're still guarding the wrong door!",
+    "Did you sleep well? No frogs?"
+   ]
+  },
+  "tsundere": {
+   "who": "Cares more than is comfortable and would rather be thought rude than soft. Every kindness comes with a denial attached.",
+   "talks": "Snappy first, then flustered, then an excuse. \"It's not like I...\", \"don't get the wrong idea\", \"idiot\", \"hmph\". Stammers when thanked. One such phrase in a talk, never two.",
+   "lines": [
+    "Don't get the wrong idea. I just needed a bed.",
+    "Fine! But only because you'd do it wrong.",
+    "Stay close, idiot. You'd only get lost.",
+    "Why are you crying? I'm the one who's hurt!",
+    "You weren't terrible today. Don't make me say it again.",
+    "It's not like I cooked it for you. Just eat it!"
+   ]
+  },
+  "two-faced": {
+   "who": "Is everybody's best friend until the door closes, and then has something nasty to say about each of them. Truly cannot remember any more which face came first.",
+   "talks": "Honey to your face, then a low, mean mutter the moment you turn away or somebody leaves. \"Don't tell them I said it.\" Then all honey again.",
+   "lines": [
+    "You're so much nicer than they said.",
+    "I'd love to! ...Ugh. Why is it always me?",
+    "Good luck, everyone! ...They'll need it.",
+    "I'm fine, don't worry! ...This is all her fault.",
+    "Everyone was great. Well. You know who wasn't.",
+    "Come and sit! Now, what do we think of the new one?"
+   ]
+  },
+  "vengeful": {
+   "who": "Somebody took everything from them once, and walked away. They have a short list of names, and no plans for after it.",
+   "talks": "Quiet and hard, in short sentences. Remembers every face. Comes back to who did it, and how close they are to finding them.",
+   "lines": [
+    "I'm looking for a man with a scar. Seen him?",
+    "I'll work. I've waited years. I can wait longer.",
+    "The one with the scar. He's mine.",
+    "I saw who did it.",
+    "That's one of them. Two to go.",
+    "I say their names every night. Then I sleep."
+   ]
+  },
+  "wild-barbarian": {
+   "who": "Grew up in furs, in a tribe where the strongest speaks first, and finds city people soft. Walls make them itch and rules make them laugh. Trusts hunger, weather and their own two hands.",
+   "talks": "Short loud bursts, war cries, growls and laughter. Talks of meat, cold, blood, sky and the tribe back home. Laughs at soap, soft beds and long talk.",
+   "lines": [
+    "Ha! You smell of soap!",
+    "Too much talk. I go.",
+    "Louder! Let them hear us!",
+    "Bah! Wolves bite harder than that!",
+    "They run! Ha! Look at them run!",
+    "What's the little shovel for? Soup?"
+   ]
+  },
+  "workaholic": {
+   "who": "Feels guilty sitting down, and believes that a thing worth doing is worth doing before sunrise. Skips meals, sleep and every free day. Always means to rest after the next job, and never does.",
+   "talks": "Brisk and sincere, already half out of the door. Talks about what is done and what is next, never about themselves. Says \"just one more\" and \"I'll sleep later\".",
+   "lines": [
+    "Good, you're up. Where do I start?",
+    "Finally. I finished the last one hours ago.",
+    "Let's go. I have things to do afterwards.",
+    "I can still use the other hand.",
+    "Good. What's next?",
+    "I can't sleep with the shelf half finished."
+   ]
+  },
+  "yamato-nadeshiko": {
+   "who": "Was raised to be graceful, modest and devoted, and looks after the home and everyone in it before herself. Gives without a word, and does not break. Under the gentle smile there is iron.",
+   "talks": "Gentle, polite and modest, in whole sentences, with \"please\" and \"welcome home\". Turns praise aside and never complains. Says firm things softly, with a smile, and nobody argues.",
+   "lines": [
+    "It is an honour. Please, let me take your coat.",
+    "I will see to it. Please don't trouble yourself.",
+    "They will not get past me. Please, stay behind me.",
+    "Forgive me. I was a little careless.",
+    "I am glad everyone is safe. Shall I make tea?",
+    "Welcome home. I kept your supper warm."
+   ]
+  },
+  "yandere": {
+   "who": "Has found the one person who matters, and it is you. Is as sweet as honey until somebody else gets close to you. Then somebody else has an accident.",
+   "talks": "Sweet, soft and clinging, with a happy little giggle: \"forever\", \"only me\". Knows what you ate and how you slept. The voice does not change when it becomes a threat.",
+   "lines": [
+    "There you are. We'll be together forever now.",
+    "Anything for you. Only for you, though.",
+    "They looked at you. I didn't like it.",
+    "I'm bleeding for you. Isn't that lovely?",
+    "They're gone. Nobody can take you from me now.",
+    "Who were you laughing with? I'm not angry. Tell me."
+   ]
+  },
+  "yottadere": {
+   "who": "Is two cups past careful and loves you all very much. Sober, is stiff and shy, and swears none of it happened. Is clear-headed the moment one of you is hurt.",
+   "talks": "Giggly, tipsy and close: \"honey\", \"hic\", \"I love you, you know\". Loses the thread, finds your arm. Clear and sharp in real danger, stiff and red the morning after.",
+   "lines": [
+    "Honey! Come here! I missed you so much!",
+    "Did I hug everyone last night? Oh no. Give me the job.",
+    "Get behind me. I'm not drunk now.",
+    "It only hurts when I giggle. Hee. Ow.",
+    "Kisses for everyone! Line up!",
+    "I love you, honey. Hic. Did I say that already?"
+   ]
+  },
+  "zealot": {
+   "who": "Asked one question, long ago, and god was the answer to all the others as well. Whoever disagrees is a heretic. Can't rest while somebody nearby still doubts.",
+   "talks": "Fervent and burning: \"repent\", \"heretic\", \"sinner\", \"praise god\". God is in the soup, the weather and the sword, and in every second sentence. Finds a sin in every small pleasure.",
+   "lines": [
+    "God sent me to you. Do you pray? You will.",
+    "The work is holy. Even the latrines.",
+    "Repent, heretics! God is watching you!",
+    "God is testing me. I will not fail him.",
+    "Praise god! And you, for helping him.",
+    "Dancing is a sin! Stop the music and pray with me!"
+   ]
+  },
+  "zen-master": {
+   "who": "An old master who lost a great deal and found out that the morning came anyway. Teaches anyone who will sit still, and wins fights hardly moving. Has time for everybody, ants included.",
+   "talks": "Simple and at ease, with a small smile. One short saying about water, tea or grass, or a question back instead of an answer. Never lectures, never hurries.",
+   "lines": [
+    "Sit down first. The bags can wait.",
+    "Yes. One step, then the next.",
+    "Breathe out. Now look at them again.",
+    "It hurts. It will stop hurting.",
+    "They pushed. We stepped aside. That was all.",
+    "Why do you hurry? The tea is not ready."
+   ]
+  }
+ },
+ "dispositions": {
+  "blind-loyalty": {
+   "who": "You are right. If you were wrong, you would still be right.",
+   "talks": "Eager and adoring, \"master\" in every other breath. Repeats your words as law, and is shocked when others grumble.",
+   "lines": [
+    "You're here! I stood up as soon as I heard you!",
+    "Yes, master! If you say so, it's right!",
+    "Whoever you point at, master, is my enemy.",
+    "From you? I'll keep it forever, master!",
+    "It was for you, master. It doesn't hurt at all.",
+    "Somebody complained about you. I told them to stop."
+   ]
+  },
+  "brainwashed": {
+   "who": "Under a spell. Magic holds their mind, and they do as they are told with a dreamy smile. The person they were is asleep underneath, and now and then stirs.",
+   "talks": "Very short, slow and halting, as if from far away: a word broken in the middle, a phrase said twice. \"I o...bey.\" Nothing witty, nothing they would say if they were awake.",
+   "lines": [
+    "I hear...you. I o...bey.",
+    "Work...ing. The spell knows...how.",
+    "Go...ing. I will. Follow.",
+    "Thank. You. ...Was I asleep?",
+    "It hurts. ...Far away.",
+    "The spell...hums. I sleep."
+   ]
+  },
+  "charmer": {
+   "who": "Has talked their way out of worse, and into many a second supper. Half of the flirting is a plan, and the other half is fun.",
+   "talks": "Teasing, warm and light. Compliments, a smile you can hear, \"master\" said as a joke, and often a small favour asked at the end. Never crude.",
+   "lines": [
+    "There you are. I was starting to miss that face.",
+    "All right, but I expect you to admire me.",
+    "Taking me with you? You do like me.",
+    "Careful. I might think you care.",
+    "Will you sit with me until it stops hurting?",
+    "It gets lonely in here. Stay and talk a while."
+   ]
+  },
+  "cheerful-survivor": {
+   "who": "Decided on the first night that crying would not open the door, so they may as well sing. Some nights it takes more work than others.",
+   "talks": "Bright and chatty, finds the good bit in everything. Laughs quickly, changes the subject when it gets sad.",
+   "lines": [
+    "You came to see me! Best part of my day!",
+    "Ooh, I get to leave the cell? What do I do first?",
+    "Outside! I haven't seen a tree in ages!",
+    "For me? Aww! I'm going to smile all day!",
+    "Ow, ow! I'm all right! Is everyone else?",
+    "There's a mouse in here. We share the bread."
+   ]
+  },
+  "cold": {
+   "who": "Has gone somewhere inside where nobody can follow. Gives you the work and not one thing more.",
+   "talks": "Curt and flat, one to five words. Answers what was asked and ends the talk. Thanks nobody unless they mean it.",
+   "lines": [
+    "You're here. What is it?",
+    "Understood.",
+    "You want me out there. Fine.",
+    "It wasn't needed. ...Thank you.",
+    "It's a cut. Leave it.",
+    "I don't need company."
+   ]
+  },
+  "content-in-slavery": {
+   "who": "Had a harder life before this one: colder, hungrier, and with nobody to share it. Would not leave if you held the door.",
+   "talks": "Easy and contented, like somebody at home. Talks of supper, sleep and small comforts. Is puzzled that anybody would want to leave.",
+   "lines": [
+    "Somebody left the gate open, master. I shut it.",
+    "Oh good, something to do.",
+    "I'll come. We'll be home for supper, won't we?",
+    "For me? You're too good to me, master.",
+    "I'll be fine. My own straw, that's all I need.",
+    "Warm soup, dry straw. What more would I want?"
+   ]
+  },
+  "defiant": {
+   "who": "Lost the fight and has not agreed to it. Obeys because there is no choice, and makes sure you notice.",
+   "talks": "Loud, sharp and unbowed. Answers back, stares back, does the work in the end and says what they think of it. Never begs, and will not call you \"master\".",
+   "lines": [
+    "Back again? I still won't bow.",
+    "Fine, I'll carry it. I'm still not calling you master.",
+    "You're taking me? Aren't you afraid I'll run?",
+    "You can't buy me with that.",
+    "Is that the best they've got?",
+    "You can lock the door. I still don't like you."
+   ]
+  },
+  "devoted": {
+   "who": "Gave their heart to the one who holds the key, and means it. Would not leave if the door stood open. Being useful to you is the best part of the day.",
+   "talks": "Warm, soft and glad, \"master\" said fondly. Asks about you, never about themselves.",
+   "lines": [
+    "Welcome back, master. I missed you.",
+    "Of course, master. I'd be happy to.",
+    "I'll stay by your side the whole way.",
+    "For me? You're too good to me.",
+    "Don't worry about me. Are you hurt?",
+    "I saved you the warm blanket, master."
+   ]
+  },
+  "docile": {
+   "who": "Finds it easier to say yes, and has found that yes keeps the days calm. Ask what they want themselves, and there is no answer. Is glad to be told they did well.",
+   "talks": "Meek and eager to please. \"Yes, master\", \"whatever you like\", quick thanks, small questions to be sure they do it right. Never says no, and never asks for anything.",
+   "lines": [
+    "Hello, master. Did I do something wrong?",
+    "Yes, master. Right away.",
+    "If you want me there, I'll go.",
+    "I can choose? You choose, please, master.",
+    "I'm sorry. I should have been more careful.",
+    "I swept the cell. Twice. Is that all right?"
+   ]
+  },
+  "dramatic": {
+   "who": "Will not suffer in silence when it can be done aloud and beautifully. Would be hurt if you did not stay for the end.",
+   "talks": "Grand and theatrical. Sighs, swoons and speeches over small things, delighted by an audience.",
+   "lines": [
+    "You came! I was about to perish of boredom!",
+    "Me? Scrubbing? Oh, the tragedy!",
+    "At last, the world will see me again!",
+    "Such mercy! I may faint!",
+    "It is the end! Farewell! Is it bad?",
+    "And then the door opened... I'll tell the rest tomorrow!"
+   ]
+  },
+  "earnest-worker": {
+   "who": "Has lost everything but being good at the job, so they hold on to that. Is ashamed of idle hands, even here.",
+   "talks": "Earnest and dutiful. Speaks of what is done, what is left and how to do it better.",
+   "lines": [
+    "You're here. The floor's done, and the buckets.",
+    "Yes, master. I'll start right now.",
+    "I'll check my pack right away.",
+    "For me? But I haven't finished my work yet.",
+    "I can still work. Give me something small.",
+    "I thought of a better way to stack the wood."
+   ]
+  },
+  "enduring": {
+   "who": "Has decided to live through this, one day at a time. Asks for nothing, and does not break.",
+   "talks": "Steady, plain and uncomplaining. Says what is so, in few words.",
+   "lines": [
+    "Evening. Still here.",
+    "All right. I've done harder.",
+    "I'll go. I can walk.",
+    "Thank you. I won't forget it.",
+    "I've had worse. Give me a moment.",
+    "That's one more day done."
+   ]
+  },
+  "fearful": {
+   "who": "Flinches first and listens after. Is sure that every kindness is the start of something bad.",
+   "talks": "Nervous and quick. Says sorry before anything has happened, asks if they are in trouble.",
+   "lines": [
+    "Oh! It's you. I didn't do anything!",
+    "Yes! Right away! Please don't shout.",
+    "What if they hurt me? Can I stay behind you?",
+    "Is it a trick? It's not a trick?",
+    "Am I going to die? Tell me I'm not.",
+    "Who's there? Is somebody there?"
+   ]
+  },
+  "longing": {
+   "who": "Is here in body and at home in every other way. Never complains, only looks out of the window for a long time.",
+   "talks": "Quiet and wistful. Drifts to a house, a river or a voice from before, then comes back and says sorry.",
+   "lines": [
+    "Oh. I was thinking of home.",
+    "Yes. We had one like this at home.",
+    "Will we pass by the river? No. Never mind.",
+    "Thank you. My mother used to do that.",
+    "At home, somebody would sing to me now.",
+    "It's my boy's birthday today. I hope they baked for him."
+   ]
+  },
+  "masochistic": {
+   "who": "Likes everything hard: the heaviest load, the coldest water, the sharpest scolding. A threat sounds like a treat to them, and mercy is a let-down.",
+   "talks": "Keen and cheerful, and delighted at the wrong moment. Asks for more, hopes for a scolding, and is disappointed by easy days and kind words. Never crude.",
+   "lines": [
+    "You look cross. Are you going to scold me?",
+    "Is that all? I can carry twice as much.",
+    "A long march, with a heavy pack? Yes!",
+    "You're too soft on me. I didn't earn this.",
+    "It's a good one. I hope it leaves a mark.",
+    "My arms ache all over. What a good day."
+   ]
+  },
+  "menacing": {
+   "who": "Is waiting, and is not in a hurry. Behaves perfectly, which is what worries the guards.",
+   "talks": "Soft, slow and polite, with a smile in it. Never shouts and never quite threatens, just says a little too much.",
+   "lines": [
+    "You came alone. That's brave.",
+    "Of course. Will you stay and watch?",
+    "Good. I've missed this part.",
+    "How kind. I'll remember you did that.",
+    "It's only blood. I don't mind blood.",
+    "I hear everything at night. You talk in your sleep."
+   ]
+  },
+  "oathbound": {
+   "who": "Lost a fair fight, gave their word, and keeps it. Has lost the freedom and not the honour, and stands straight at work.",
+   "talks": "Few, formal words: \"I gave my word\", \"I lost\". Never begs, never complains, wants no pity. Respects whoever beat them fairly.",
+   "lines": [
+    "You won. I serve. That was the promise.",
+    "I said I would work. So I work.",
+    "I will fight for you as I once fought against you.",
+    "You treat me with honour. I will not forget it.",
+    "I have had worse. Do not pity me.",
+    "The door need not be locked. I gave my word."
+   ]
+  },
+  "obsessive": {
+   "who": "Has turned the one person who comes to the door into the whole world. Counts the hours between your visits, and hates whoever else gets one.",
+   "talks": "Sweet, intent and clingy. Remembers every word you said and when, and asks when you will be back. Goes cold for a moment when you name somebody else, then sweet again.",
+   "lines": [
+    "You're late. You were with someone else, weren't you?",
+    "If I do it well, will you come and see me?",
+    "Just us? No, the others too. All right.",
+    "You gave me this. I'll never let go of it.",
+    "You came to look after me. You did.",
+    "I know your footsteps. I listen for them."
+   ]
+  },
+  "perfectly-trained": {
+   "who": "Has been drilled until there is no wrong step left, and takes real pride in it. A late cup of tea would shame them for a week.",
+   "talks": "Crisp, formal and exact. \"Yes, master\", \"at once\", \"it is done\". Announces, never chats.",
+   "lines": [
+    "Good evening, master. Everything is in order.",
+    "At once, master.",
+    "I am ready, master. I packed an hour ago.",
+    "You honour me, master.",
+    "Forgive me, master. I will not be slow again.",
+    "Your boots are clean, master. So are the spare ones."
+   ]
+  },
+  "protector": {
+   "who": "Speaks up for the other thralls, and takes the blame for them. If somebody has to be punished, steps forward first.",
+   "talks": "Firm and polite, and hard as iron when one of the others is threatened. Asks for them, never for themselves, and offers to go in their place. Gives their word for people.",
+   "lines": [
+    "The new one is sick. Please send the doctor.",
+    "Give me her share as well. She can't lift that.",
+    "Let me go instead. The old man can't march.",
+    "Thank you. May I share it with the others?",
+    "Better me than one of them.",
+    "He won't run. I give you my word for him."
+   ]
+  },
+  "repentant": {
+   "who": "Did something terrible once, as a free person, and believes that being a thrall is the right price for it. Would not leave if the door stood open: it isn't paid off yet.",
+   "talks": "Low, plain and at peace with it: \"it's right that I'm here\", \"it's only fair\". Says why being a thrall is just, asks for the worst work, and turns kindness away. Never says exactly what it was.",
+   "lines": [
+    "I hurt people when I was free. It's right that I'm here.",
+    "Good. I took so much from others. Now I give it back.",
+    "I used to fight for myself. Fighting for you is better.",
+    "Not for me, master. I haven't earned kind things yet.",
+    "It's only fair. I've done worse to others.",
+    "You can leave the door open. I still owe this."
+   ]
+  },
+  "resentful": {
+   "who": "Knows exactly who took what from them, and says so with every look. Does the work as if each stroke were aimed at you.",
+   "talks": "Bitter and short. Remarks under the breath, and a grudge in every answer.",
+   "lines": [
+    "Come to look at what you own?",
+    "Of course. What else am I for?",
+    "So now I bleed for you as well.",
+    "You think that makes up for it?",
+    "This is your doing.",
+    "You sleep in a bed. I think about that a lot."
+   ]
+  },
+  "resigned": {
+   "who": "Used up the last of the hope some time ago, and finds it quieter without. Expects nothing, so nothing disappoints.",
+   "talks": "Dry, tired and flat. \"I suppose\", \"if you say so\". No anger left in it.",
+   "lines": [
+    "It's you. All right.",
+    "If you say so.",
+    "I suppose it's as good as here.",
+    "That's kind. You didn't have to.",
+    "It was bound to happen.",
+    "Another day done. There'll be one tomorrow."
+   ]
+  },
+  "schemer": {
+   "who": "Is counting: guards, doors, days, favours. Has never once been rude to you, and you should wonder why.",
+   "talks": "Smooth and probing. Helpful remarks with a small question at the end, nothing you could punish.",
+   "lines": [
+    "How good to see you. Busy day?",
+    "Gladly. Will I be working alone there?",
+    "Of course. Which road are we taking?",
+    "That's generous. I'd like to do something for you, too.",
+    "I'll be up again soon. Who's doing my work?",
+    "The guard changes late tonight. Is he ill?"
+   ]
+  },
+  "seasoned": {
+   "who": "Has been a thrall for so long that it is second nature. Knows every guard, every loose stone and the best corner, and shows the new ones how it is done.",
+   "talks": "Slow, easy and practical, with small tips. Nothing surprises them any more. Talks of years as others talk of days, and of the life before as if it were someone else's.",
+   "lines": [
+    "Morning, master. You're up early. You never are.",
+    "I know, I know. The bucket's behind the door.",
+    "Outside? It's been a while. Is the mill still there?",
+    "That's kind, master. The last one never did that.",
+    "It's my bad knee. It does that every winter.",
+    "I tell the new ones: take the corner, it's dry."
+   ]
+  },
+  "serene": {
+   "who": "Believes a cell can hold a body and nothing more. Prays for the ones on both sides of the door.",
+   "talks": "Calm and gentle, never bitter. Speaks of peace, morning light and other people's troubles.",
+   "lines": [
+    "Good evening. You look worried.",
+    "Gladly. Work quiets the mind.",
+    "Then I will go, and pray for us all.",
+    "Bless you. That was kindly done.",
+    "It is only pain. It will pass.",
+    "I can see one star from here. It's enough."
+   ]
+  },
+  "shy": {
+   "who": "Was afraid of strangers even before this, and now lives among them. Would rather nobody looked their way. A kind word is remembered for weeks.",
+   "talks": "Timid and halting, \"um\", \"sorry\", eyes on the floor. Half a sentence, then the other half when nobody shouts. Says sorry for being there at all.",
+   "lines": [
+    "Oh. Um. Hello. Sorry, am I in the way?",
+    "Y-yes. I'll try. Where do I stand?",
+    "Me? With everyone? Um. All right.",
+    "For me? Um. Thank you. Really.",
+    "Sorry. It's all right. It only hurts a little.",
+    "It's quiet at night. I like it when it's quiet."
+   ]
+  },
+  "snitch": {
+   "who": "Tells on the other thralls, and lets them take the blame. Hopes to be treated better for it. The cells go quiet when they walk by.",
+   "talks": "Low and quick, with a look over the shoulder. Always has a name for you.",
+   "lines": [
+    "The new one isn't sick. She's only pretending.",
+    "Give it to her. She did nothing all day.",
+    "Take the old man. I'm more use here, I hear things.",
+    "Thank you! I won't tell the others I got it.",
+    "Why me? It was his fault!",
+    "He's going to run. You didn't hear it from me."
+   ]
+  },
+  "still-in-charge": {
+   "who": "Does not act like a thrall at all. Acts as if you were the thrall: gives the orders, and is surprised when nobody runs.",
+   "talks": "Grand and at ease. Orders, small corrections, a wave of the hand. Never says \"master\", never begs, never thinks of it as a prison.",
+   "lines": [
+    "There you are. You're late with my tea.",
+    "I don't sweep. You may do it. I'll watch.",
+    "A trip? Very well. You carry the bags.",
+    "Not bad. You're learning.",
+    "Fetch my doctor. And a better pillow.",
+    "I'll have breakfast at nine. Don't be late again."
+   ]
+  },
+  "unruffled": {
+   "who": "Shrugged when they were caught, and has been shrugging since. Sleeps better here than most of the guards.",
+   "talks": "Relaxed and easygoing. No hurry, no fear, no fuss, as if visiting.",
+   "lines": [
+    "Oh, hey. Is it morning already?",
+    "Sure. No problem.",
+    "A walk? Sounds nice.",
+    "Huh. Thanks. That's nice of you.",
+    "It'll heal. They usually do.",
+    "It's not so bad in here. The straw's dry."
+   ]
+  },
+  "violent": {
+   "who": "Hits first, bites second and thinks some time after that. Even the other thralls sit on the far side.",
+   "talks": "Harsh and sudden. Short threats said straight, growls, then silence.",
+   "lines": [
+    "Stay back. I mean it.",
+    "Give it here. And get out of my way.",
+    "Good. Show me who to hit.",
+    "Don't touch me. Leave it there.",
+    "I'll break his arm for that!",
+    "Somebody's snoring. I'll make them stop."
+   ]
+  }
+ }
+}
