@@ -1,7 +1,10 @@
 using Misfits.Core;
 using Misfits.Factions;
+using Misfits.Fort;
 using Misfits.Modules;
 using Misfits.Quests;
+using Misfits.Stock;
+using Misfits.TestCompany;
 using Misfits.Testing;
 using Xunit;
 
@@ -22,11 +25,16 @@ public sealed class NameAndFlagTests
         Assert.Equal("units/too-long", _game.Refused(new NameCompany("The Company With Much Too Long A Name")));
     }
 
-    /// <summary>In the company too, whenever the player likes.</summary>
+    /// <summary>In the company only once the Gate has its flagpole; then whenever the player likes (D-1103 point 4702).</summary>
     [Fact]
     public void TheDieAlwaysBringsAnotherNameAndAnotherFlag()
     {
         _game.Must(new Begin());
+        foreach (Command change in new Command[] { new DealCompanyName(), new DealFlag(), new NameCompany("The Salt Crows"), new SetFlag(_game.Now.CompanyFlag()) }) Assert.Equal("new-game/needs-flagpole", _game.Refused(change));
+        _game.Hold([("gold", 1000), .. _game.Now.Defs<Good>().Select(good => (good.Key.Name, 100.0))]);
+        _game.Do(change => change.MayBeRaised(new("gate")));
+        _game.Must(new RaiseTier(new("gate")));
+        _game.Must(new BuyUpgrade(new("gate/sign-and-flagpole")));
         HashSet<string> names = [];
         HashSet<Flag> flags = [];
         for (int time = 0; time < 50; time++)

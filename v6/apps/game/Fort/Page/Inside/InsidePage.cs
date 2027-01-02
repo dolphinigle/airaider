@@ -244,9 +244,7 @@ internal sealed partial class InsidePage : Control, IOpenPage
         bool isOther = _sheetOf != view.Building;
         // The Prison has only its cells; in the Dormitory they stand beside its comforts.
         bool hasBeds = view is { Beds: not null, Need: not null };
-        // All the Gate can have are its tiers, and they stand on its own sheet.
-        Part[] parts = hasBeds ? [Part.Main, Part.Beds, Part.Upgrades] : view.Gate is null ? [Part.Main, Part.Upgrades] : [Part.Main];
-        // Whoever goes through the upgrades of all buildings isn't led away from them by one that has none.
+        Part[] parts = hasBeds ? [Part.Main, Part.Beds, Part.Upgrades] : [Part.Main, Part.Upgrades];
         Part wanted = parts.Contains(_part) ? _part : Part.Main;
         // What a building with a menu is there for stands in that menu: here are its upgrades.
         Part shown = wanted == Part.Main && view.Leads is not null ? Part.Upgrades : wanted;

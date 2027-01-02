@@ -303,7 +303,7 @@ A squad's friend, rival, leader and odd-quest factors are no `Stat`: Quests hand
 | Quests | `NobodyWasHurt`, `HadTheRightItem`, `WeakSpotWasHit`, `QuestAsksForSkill` | goals |
 | Factions | `SomebodyLikesUs`, `FactionsAreAtOdds` | goals |
 | Trade | `DeliveredGoods` | goals |
-| Records | `FoodLastsThrough`, `NobodyWentHungryIn`, `NotYet` | goals |
+| Records | `FoodInStore`, `NobodyWentHungryIn`, `NotYet` | goals |
 | Calendar | `SeasonIs` | Work, Events |
 | Calendar | `FirstWeekOfYear` | Events, Records |
 | Stock | `RunsLow` | Events |

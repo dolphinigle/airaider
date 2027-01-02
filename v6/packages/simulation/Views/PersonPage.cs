@@ -5,6 +5,7 @@ using Misfits.Epithets;
 using Misfits.Fight;
 using Misfits.Finds;
 using Misfits.Needs;
+using Misfits.NewGame;
 using Misfits.Relations;
 using Misfits.Retirement;
 using Misfits.Stock;
@@ -159,7 +160,7 @@ public static class PersonPageShown
         bool isFree = reading.Avatar() is { } you && reading.PartnerOf(you) is null && !reading.Courtship().HasProposed;
         return reading.Choices(id).Select(choice => choice.Command switch
         {
-            ChooseLoveInterest when isFree => new PersonDeed(DeedKind.IsCourted, choice.Command, choice.Refused?.Why),
+            ChooseLoveInterest when isFree && reading.MayCourt() => new PersonDeed(DeedKind.IsCourted, choice.Command, choice.Refused?.Why),
             Propose => new PersonDeed(DeedKind.IsProposedTo, choice.Command, choice.Refused?.Why),
             ForgetLoveInterest when isFree => new PersonDeed(DeedKind.IsCourtedNoMore, choice.Command, choice.Refused?.Why),
             TryForAChild tries when reading.PartnerOf(id) is not null => new PersonDeed(tries.Try ? DeedKind.TriesForAChild : DeedKind.TriesNoMore, choice.Command, choice.Refused?.Why),

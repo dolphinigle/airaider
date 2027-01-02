@@ -44,7 +44,7 @@ For every screen there is one view: a plain value put together from the modules'
 | New company, seven pages: story and difficulty; you, rolled; you, created; companions; home; name and flag; look over | NewGame (`Draft` with its `Flavor`, `PointsLeft`, `MayBegin`), Factions (the lands), Units (the people; the avatar's words can be changed here and later, 3996) | NewGame's: `NewCompany`, `PickScenario`, `PickDifficulty`, `Wish`, `Roll`, `ChooseWay`, `Choose`, `WriteSelf`, `PickHome`, `NameCompany`, `SetFlag`, `Begin` |
 | The opening story | NewGame (scenario, name) | |
 | Menu, Save, Load | the session, Calendar, Stock | none: the session's |
-| Options (`GameOptionsView` for what belongs to the game; volumes and window are the app's own, `options.json` beside the saves) | NewGame, Units (`PeopleSettings`), Relations (`ChildrenSetting`) | `LowerDifficulty`, `NameCompany`, `SetFlag`, `SetOrientations`, `SetShownPeople`, `SetChildren`; all else is the app's |
+| Options (`GameOptionsView` for what belongs to the game; volumes and window are the app's own, `options.json` beside the saves) | NewGame, Units (`PeopleSettings`), Relations (`ChildrenSetting`) | `LowerDifficulty`, `SetOrientations`, `SetShownPeople`, `SetChildren`; all else is the app's |
 
 ## The fort
 

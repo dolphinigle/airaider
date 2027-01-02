@@ -1,5 +1,7 @@
 using Misfits.Core;
 using Misfits.Fort;
+using Misfits.NewGame;
+using Misfits.Prestige;
 using Misfits.Stock;
 using Misfits.Trade;
 using Misfits.Work;
@@ -31,7 +33,11 @@ public enum UpgradeSort { Good, Toggle, Seat, Supplies, Auto, Room, GoldLevel, T
 /// <param name="Does">Buys it.</param>
 /// <param name="BuysMissing">Buys on the market what it lacks, and then it.</param>
 /// <param name="Undo">Gives back the Prestige it holds.</param>
-public sealed record UpgradeView(UpgradeSort Sort, Key<UpgradeKind>? Kind, Line Name, Named<Good>? Good, int Has, int? Of, UpgradeState State, Seq<PriceView> Price, Line? WhyNot, Command? Does, BuysMissingView? BuysMissing, Command? Undo);
+public sealed record UpgradeView(UpgradeSort Sort, Key<UpgradeKind>? Kind, Line Name, Named<Good>? Good, int Has, int? Of, UpgradeState State, Seq<PriceView> Price, Line? WhyNot, Command? Does, BuysMissingView? BuysMissing, Command? Undo)
+{
+    /// <summary>The company's own flag is its picture. None: it has another.</summary>
+    public FlagView? Flag { get; init; }
+}
 
 /// <param name="Gold">What the missing goods cost there.</param>
 public sealed record BuysMissingView(Command Does, Amount Gold);
@@ -113,8 +119,9 @@ public static class UpgradesShown
         Named<Good>? good = kind.Good is { } uses ? new(uses, reading.NameOf(uses)) : null;
         bool isUndone = reading.Upgrade(kind.Key)?.Toggle is { IsUndone: true };
         int has = kind.IsEndless ? bought : isUndone ? 0 : Math.Clamp(bought - before, 0, of);
-        return For(reading, new BuyUpgrade(kind.Key), sort, kind.Key, reading.UpgradeName(kind.Key), good, has, kind.IsEndless ? null : of, isLater: building.Tier < tier,
+        UpgradeView all = For(reading, new BuyUpgrade(kind.Key), sort, kind.Key, reading.UpgradeName(kind.Key), good, has, kind.IsEndless ? null : of, isLater: building.Tier < tier,
             undo: reading.Refuse(new Undo(kind.Key)) is null ? new Undo(kind.Key) : null);
+        return kind.Can.OfType<ChangesNameAndFlag>().Any() ? all with { Flag = reading.FlagView(reading.CompanyFlag()) } : all;
     }
 
     /// <param name="before">So many steps of Auto come before this one. The command buys the next, so only that one may be pressed.</param>
@@ -138,7 +145,10 @@ public static class UpgradesShown
         if (of is { } most && has >= most) return new(sort, kind, name, good, has, of, UpgradeState.Bought, [], null, null, null, undo);
         Line? whyNot = reading.Refuse(buy)?.Why;
         Seq<PriceView> price = BuildShown.Price(reading, reading.CostOf(buy));
-        bool isShort = price.Any(one => one.IsShort);
+        // Until its step of the ladder is reached it doesn't matter what it costs.
+        Rung? holdsBack = buy is RaiseTier { Building: var raised } ? reading.HoldsBack(new(raised, reading.Standing(raised)!.Tier + 1)) : null;
+        if (holdsBack is not null) whyNot = Line.Of("prestige/opens-at", ("at", holdsBack.At));
+        bool isShort = holdsBack is null && price.Any(one => one.IsShort);
         UpgradeState state = isLater ? UpgradeState.Later : whyNot is null ? UpgradeState.CanBuy : isShort ? UpgradeState.Short : UpgradeState.Waits;
         BuysMissingView? buys = state == UpgradeState.Short ? reading.BuysMissing(buy) : null;
         return new(sort, kind, name, good, has, of, state, price, whyNot, whyNot is null ? buy : null, buys, undo);

@@ -215,6 +215,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 4613 | Introduction to Production in two goals | **done, folder 1** |
 | 4594, 4598, 4608 | the quest board and squad page, "End the week?" and the week's report closer to their pictures; the newspaper unfolds (below) | 4594 done but for three small pieces (below); 4598, 4608 done |
 | 4603 to 4607, 4611, 4616 | "Goal complete!" as the accepted moving sample, the loot card in the Kit, the Goals page's tabs, View on a new goal, a page's icon beside its title (`WayBack.SignOf`) | done |
+| 4699 to 4702, 4709, 4711, 4721 | the Holiday Room from 271 Prestige, its first place at tier 2; the Training Hall, the Embassy and the Broker's Hall cost what others do; the Gate's tiers wait for Prestige, "Sign and Flagpole" changes name and flag there; the Dock only below ground; the Love Interest from 271 Prestige, kept for later companies, with two goals; what a Prestige step opens is named | folder 5, done for 0.6.7 |
 | 4596, 4597 | mercs comment as the quest starts; fights slower at 1x | done |
 | 4587, 4620 | the building tree's ground: painted whole, the company's flag in its middle; names bold, lines plain | **done, folder 1** |
 | 4573, 4668, 4669, 4678, 4679 | Build: until a War Room stands it opens on Quests; what can't be built yet isn't on the shelf; a tab comes with the first building in it that can be built (what stood there from the first day doesn't count: `FamilyView.IsOnShelf`, `OnShelf`); what stands has the stamp BUILT; the tabs wider, their feet under the board. The building tree shows everything as before | **done, folder 1** |
@@ -223,7 +224,6 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 4674 | a menu is marked NEW until the pointer was on it (`SideMenu.New`, the desk's "menus-met") | **done, folder 1** |
 | 4695 | whoever comes back to the fort from a page sees the plain fort (`OpenThings.PageOpened`); only from a building's page opened in the building tree one comes back to the tree | **done, folder 1** |
 | 4696 to 4698 | the simpler start: three places, the Build menu of week 1, Introduction to Fame as week 2's one building goal, with its hint | folder 1, 0.6.7 |
-| 4699 to 4702, 4709, 4711 | Holiday Room from tier 2 and at rung-34; one build price; the Gate's tiers behind rungs, "Sign and Flagpole"; the Dock below ground only; the Love Interest at rung-34, two goals | folder 5, 0.6.7 |
 | 4601, 4686, 4692, 4694 | the newspaper: what an event brought, its picture whole, the main story's popup, the picture on the full screen, why it happened | folder 1, 0.6.7 |
 | 4673, 4703 | the starting place: the tall map, the tavern, the moving mark, the land's icon and the faction on the card | folder 1, 0.6.7 |
 | 4680 to 4683, 4691, 4693 | the quest board in 3 by 2 with its help, the squad page as repainted, QUEST and ON LOAN, "Locked" | **done, folder 3** |

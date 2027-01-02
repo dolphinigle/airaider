@@ -7,7 +7,7 @@ namespace Misfits.Fort;
 public enum BuildingGroup { Prestige, Gatherers, Workshops, Morale, Captives, Quests }
 
 /// <summary>Where it may stand. The gate has its place from the start and keeps it.</summary>
-public enum Stands { Anywhere, OnGround, BelowGround, OnGroundOrBelow, InTheMiddle }
+public enum Stands { Anywhere, OnGround, BelowGround, InTheMiddle }
 
 /// <summary>What a building or an upgrade makes possible. Each system adds those it knows, so no rule asks for a building by its name.</summary>
 public abstract record Ability

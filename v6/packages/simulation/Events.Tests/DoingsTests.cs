@@ -145,7 +145,7 @@ public sealed class DoingsTests
     public void WhoIsOnVacationLearnsNothingOfIt()
     {
         TestGame game = OfLevel(9);
-        game.Do(change => change.Build(new("holiday-room")));
+        game.Do(change => change.Place(new("holiday-room"), 2, change.Now.Openable()[^1]));
         Id<Unit> ann = game.JoinsPlain(Standing.Merc, "cooking", 5), bob = game.JoinsPlain(Standing.Merc, "cooking", 8);
         game.Must(new GiveJob(bob, Company.Laborer));
         Assert.Equal([ann], game.Now.OnVacation().Select(guest => guest.Unit));

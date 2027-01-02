@@ -27,7 +27,9 @@ public sealed class TitlesTests
         HashSet<string> heard = [.. JsonSerializer.Deserialize<SoundRow[]>(File.ReadAllText(Path.Combine(TestGame.Folder, "sound", "sounds.json")), JsonSerializerOptions.Web)!.Select(row => row.Key)];
         Assert.Equal([], new[] { "combat-start", "quest-complete", "quest-failed", "plain" }.Except(rows.Keys));
         Dictionary<string, Plate> plates = JsonSerializer.Deserialize<Dictionary<string, Plate>>(files.Find("quest-ui/plates")!.Read(), JsonSerializerOptions.Web)!;
-        Assert.Equal(rows.Keys.Order(), plates.Keys.Order());
+        // A title has its plate, or several under its name: "new-tier/respected".
+        string RowOf(string plate) => rows.ContainsKey(plate) ? plate : plate.Split('/')[0];
+        Assert.Equal(rows.Keys.Order(), plates.Keys.Select(RowOf).Distinct().Order());
         Assert.Equal([], plates.Values.Where(plate => files.Find($"quest-ui/titles/{plate.Picture}") is null));
         foreach ((string name, TitleRow row) in rows)
         {

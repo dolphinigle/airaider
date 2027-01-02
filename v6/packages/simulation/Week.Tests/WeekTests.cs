@@ -57,8 +57,11 @@ public sealed class WeekTests
     private static IEnumerable<Fact> Foreseeable(Seq<Fact> told, Id<Unit>[] inOtherSpirits)
     {
         bool isShort = told.OfType<PrestigeShort>().Any(one => one.Covered != Share.All);
-        return told.Where(fact => !IsAmongPeople(fact) && !IsOfFactions(fact) && !IsAnEpithet(fact) && fact is not Asked and not QuestGone).Select(fact => ButForWhatIsHidden(fact, isShort, inOtherSpirits));
+        return told.Where(fact => !IsAmongPeople(fact) && !IsOfFactions(fact) && !IsAnEpithet(fact) && fact is not Asked and not QuestGone && !(RisenIn(fact) is { } risen && inOtherSpirits.Contains(risen))).Select(fact => ButForWhatIsHidden(fact, isShort, inOtherSpirits));
     }
+
+    /// <summary>Who rose a level. Whether one comes hangs on what their spirits carry.</summary>
+    private static Id<Unit>? RisenIn(Fact fact) => fact switch { SkillLevelRose skill => skill.Unit, LevelRose all => all.Unit, _ => null };
 
     /// <summary>What people are to each other only shows when the week is over.</summary>
     private static bool IsAmongPeople(Fact fact) => fact.GetType().Assembly == typeof(RelationsModule).Assembly;
@@ -77,7 +80,7 @@ public sealed class WeekTests
     {
         SpiritsSet set => set with { Now = isShort ? Amount.Zero : new((set.Now.Hundredths % 100 + 100) % 100), Level = 0 },
         // How much somebody learns above what their spirits carry, hangs on those.
-        XpGained gained when inOtherSpirits.Contains(gained.Unit) => gained with { Xp = Amount.Zero },
+        XpGained gained when inOtherSpirits.Contains(gained.Unit) => gained with { Xp = Amount.Zero, Why = Unlearned.None },
         FindCame came => came with { Find = default },
         _ => fact,
     };

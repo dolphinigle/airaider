@@ -3,6 +3,7 @@ using Misfits.Core;
 using Misfits.Fort;
 using Misfits.Items;
 using Misfits.Needs;
+using Misfits.NewGame;
 using Misfits.Quests;
 using Misfits.Relics;
 using Misfits.Trade;
@@ -49,6 +50,8 @@ public sealed record InsideView(Key<BuildingKind> Building, Line Name, Line Abou
     public FameView? Fame { get; init; }
     /// <summary>The Gate's tiers, the lowest first. None: it gives no Prestige by standing there.</summary>
     public Seq<GateTierView>? Gate { get; init; }
+    /// <summary>Here the company takes another name or another flag.</summary>
+    public bool ChangesNameAndFlag { get; init; }
     /// <summary>None: nobody looks for people here.</summary>
     public SearchView? Search { get; init; }
 }
@@ -90,6 +93,7 @@ public static class InsideShown
             Embassy = Has<Factions.MeetsFactions>() ? reading.EmbassyView(building, coming) : null,
             Fame = reading.FameView(building),
             Gate = reading.GateView(building, upgrades),
+            ChangesNameAndFlag = reading.Able<ChangesNameAndFlag>().Any(able => able.Building.Kind == building),
             Search = reading.SearchView(building),
             Leads = Has<SellsGoods>() ? Goes.Market : null,
         };

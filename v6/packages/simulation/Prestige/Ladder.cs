@@ -53,6 +53,12 @@ public static class Ladder
             foreach (Key<BuildingKind> building in rung.Opens) change.Close(building, Line.Of("prestige/opens-at", ("at", rung.At)));
     }
 
+    /// <summary>The rung that must be reached before the building can be raised to this tier. None: nothing holds it back, or not any more.</summary>
+    public static Rung? HoldsBack(this Reading reading, TierOfBuilding tier) => reading.Rungs().FirstOrDefault(rung => rung.OpensTiers.Contains(tier) && reading.Paid(rung.Key) is null);
+
+    internal static Refusal? WhyNotRaise(Reading reading, RaiseTier raise) =>
+        reading.Standing(raise.Building) is { } building && reading.HoldsBack(new(raise.Building, building.Tier + 1)) is { } rung ? Refusal.Because("prestige/opens-at", ("at", rung.At)) : null;
+
     /// <summary>With its event.</summary>
     public static void GiveTierReward(this Change change, Key<Tier> tier)
     {

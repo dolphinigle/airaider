@@ -69,7 +69,7 @@ Between others, none: the player steers it by whom they put together. For the av
 
 | Command | Refused when | Back |
 |---|---|---|
-| `ChooseLoveInterest(unit)` | not a merc; the avatar; the avatar is married or has proposed; they have a partner; `MayPair` says no (kin); their orientation does not fit the avatar's gender. The card says which | choose another, or none |
+| `ChooseLoveInterest(unit)` | its step of the Prestige ladder wasn't reached yet, in this company or an earlier one (4711; it holds for the player's own person alone, mercs love and marry each other from the first week); not a merc; the avatar; the avatar is married or has proposed; they have a partner; `MayPair` says no (kin); their orientation does not fit the avatar's gender. The card says which | choose another, or none |
 | `ForgetLoveInterest` | there is none; already proposed | choose again |
 | `Propose` | no Love Interest; not yet friends; already proposed | no |
 | `TryForAChild(on or off)` | the avatar is not married | set again |

@@ -66,7 +66,9 @@ FIRST = {'rung-0': {'at': hundredths(LADDER['gate'][0]), 'manpower': 0, 'gives':
 STEP = {'step-15': {'at': hundredths(15), 'manpower': 0, 'gives': []}}
 # What opens at how much Prestige (point 4417).
 OPENS_AT = {10: ['farm', 'work-yard', *of_group('prestige')], 15: of_group('morale'), 22: ['inn', *of_group('workshops'), 'mine', 'pasture', 'hunter-s-lodge'], 25: ['market'], 28: ['warehouse'], 34: ['reliquary'],
-            51: ['arsenal'], 77: ['prison', 'training-ground'], 102: ['contracts-office', 'embassy'], 143: ['holiday-room', 'mail-room']}
+            51: ['arsenal'], 77: ['prison', 'training-ground'], 102: ['contracts-office', 'embassy'], 143: ['mail-room'], 271: ['holiday-room']}
+# The Gate's tiers (point 4702), and the Love Interest of the player's own person (point 4711).
+TIERS_AT, COURTING_AT = {77: {'building': 'gate', 'tier': 2}, 376: {'building': 'gate', 'tier': 3}, 1546: {'building': 'gate', 'tier': 4}}, 271
 # The chest of 11 is gone, and the one of 25 (4417); in place of the potion of 22 there are goods (4419).
 GONE = 11
 GIVES_AT = {22: [{'Gain': {'what': {good: hundredths(10) for good in ('wood', 'water', 'vegetables')}}}], 25: []}
@@ -83,7 +85,7 @@ if free := [row['key'] for row in BUILDINGS if row['key'] not in OPEN and not ro
 if len({row['at'] for row in ladder.values()}) != len(ladder):
     stop('two rungs ask for the same')
 
-write_rows('prestige/rungs.json', [{'key': one, 'opens': OPENS.get(one, []), 'isOfOurCountry': one in FIRST} for one in ladder], 111)
+write_rows('prestige/rungs.json', [{'key': one, 'opens': OPENS.get(one, []), 'opensTiers': [TIERS_AT[at]] if (at := row['at'] // 100) in TIERS_AT else [], 'opensCourting': at == COURTING_AT, 'isOfOurCountry': one in FIRST} for one, row in ladder.items()], 111)
 write_balance('prestige/rungs', ladder)
 write_rows('prestige/tiers.json', [{'key': key(name), 'order': order, 'from': None if first is None else rung_key(first)} for order, (first, name) in enumerate(TIERS)], 22)
 write_words('prestige/tiers.json', {key(name): {'name': name} for _, name in TIERS})

@@ -12,7 +12,6 @@ public sealed class VacationModule : Module
     {
         to.Says<GivesVacation>();
         to.Says<TakesThrallsOnVacation>();
-        to.Says<SparesTheIdle>();
         to.Numbers<VacationNumbers>("vacation/numbers");
         to.Part(VacationState.Idle.Table);
         to.Part(VacationState.Stays.Table);

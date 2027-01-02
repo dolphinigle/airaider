@@ -171,7 +171,7 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 The whole of it: [holiday-room.md](holiday-room.md), [mail-room.md](mail-room.md), [epilogue.md](epilogue.md). *v5: none of it.*
 
 - **People without a job can go on vacation in the Holiday Room. They use 90% less of every need;** a merc still gets a wage, a thrall's Defiance isn't counted. (4154, 4156)
-- **Tiers 1 to 5 give one place each: one merc or two thralls. Thralls may come only after the upgrade "Thralls Welcome". At tier 6 everybody else who is idle uses 25% less.** (4195, 4230)
+- **Tier 1 has no place; tiers 2 to 6 give one each: one merc or two thralls. Thralls may come only after the upgrade "Thralls Welcome".** (4195, 4230, 4699)
 - **On vacation nobody learns or levels up. Morale moves as anybody's.** (4167, 4192)
 - **Whoever has been idle longest goes first; the player can swap.** (4154)
 - **A merc who has been one of our mercs for 16 weeks can retire once the Mail Room stands: it keeps 10, 20, 30 and 100 retired at tiers 1 to 4.** Thralls and your own merc never retire. (4156, 4190)

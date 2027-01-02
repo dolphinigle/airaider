@@ -12,12 +12,18 @@ public sealed record EarnsPrestige(Measure Counts) : Ability;
 /// <summary>By what the own bonus of a building that earns Prestige is measured: each goes by something else.</summary>
 public enum Measure { Epithets, EnemiesBeaten, PlacesWon, CuriosMet, GoodsMade, Blueprints, TraitsMet, ItemsGained, PrestigeInUse, MoraleOrTerror }
 
+public sealed record TierOfBuilding(Key<BuildingKind> Building, int Tier);
+
 /// <summary>A step of the ladder. It is paid once, when there is so much Prestige for the first time.</summary>
 /// <param name="Manpower">On top of that of all before it, for as long as it is reached.</param>
 public sealed record Rung(Key<Rung> Key, [property: FromBalance] Amount At, [property: FromBalance] Amount Manpower, [property: FromBalance] Seq<Effect> Gives) : IRow<Rung>
 {
     /// <summary>Until then a new company can't build these. It stays so when Prestige falls again.</summary>
     public Seq<Key<BuildingKind>> Opens { get; init; } = [];
+    /// <summary>Until then these buildings can't be raised so high (D-1103 point 4702). It stays so, too.</summary>
+    public Seq<TierOfBuilding> OpensTiers { get; init; } = [];
+    /// <summary>From then on the player's own person may choose a Love Interest, in this company and in every later one (D-1103 point 4711).</summary>
+    public bool OpensCourting { get; init; }
     /// <summary>Whoever it brings is of the people of the country our fort stands in.</summary>
     public bool IsOfOurCountry { get; init; }
 }

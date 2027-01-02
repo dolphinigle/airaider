@@ -73,7 +73,7 @@ public sealed class FollowingTests
         Begin([.. _game.Now.Defs<Goal>().SelectMany(goal => goal.After).Distinct().Select(goal => (goal, StepsOf(goal)))]);
         _game.Do(change =>
         {
-            foreach (int prestige in new[] { 10, 15, 22, 25, 28, 34, 51, 77, 102, 143 }) change.HasReached(prestige);
+            foreach (int prestige in new[] { 10, 15, 22, 25, 28, 34, 51, 77, 102, 143, 271 }) change.HasReached(prestige);
         });
         foreach (Key<Goal> goal in _game.Now.FollowedGoals()) _game.Must(new DropGoal(goal));
         Key<Goal>[] open = [.. _game.Now.OpenGoals().Select(goal => goal.Key)];

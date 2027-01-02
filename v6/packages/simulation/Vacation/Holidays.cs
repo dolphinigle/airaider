@@ -53,11 +53,7 @@ public static class Holidays
     public static bool IsOnVacation(this Reading reading, Id<Unit> unit) => reading.OnVacation().Any(guest => guest.Unit == unit);
 
     /// <summary>How much of what they need they use this week.</summary>
-    public static Share UseShare(this Reading reading, Id<Unit> unit)
-    {
-        if (reading.IsOnVacation(unit)) return reading.The<VacationNumbers>().Uses;
-        return reading.IsIdle(unit) && reading.Able<SparesTheIdle>().Any(room => room.Building.Tier >= room.Ability.FromTier) ? reading.The<VacationNumbers>().UsesIdle : Share.All;
-    }
+    public static Share UseShare(this Reading reading, Id<Unit> unit) => reading.IsOnVacation(unit) ? reading.The<VacationNumbers>().Uses : Share.All;
 
     internal static void Add(Registry to)
     {

@@ -2,6 +2,7 @@ using System.Collections.Immutable;
 using Misfits.Core;
 using Misfits.Epithets;
 using Misfits.Fort;
+using Misfits.Prestige;
 using Misfits.Records;
 using Misfits.Units;
 
@@ -10,7 +11,7 @@ namespace Misfits.NewGame;
 /// <summary>What the player keeps of one company for the next ones: each thing has a name, under which their profile remembers it.</summary>
 public static class Kept
 {
-    private const string Goals = "goals/", Epithets = "epithets/", Decorations = "decorations/";
+    private const string Goals = "goals/", Epithets = "epithets/", Decorations = "decorations/", Courting = "opened/love-interest";
 
     public static string NameOf(StepDone done) => $"{Goals}{done.Goal}/{done.Step}";
 
@@ -18,6 +19,9 @@ public static class Kept
     public static string NameOf(Key<Epithet> epithet) => Epithets + epithet;
 
     public static string NameOf(DecorationWon won) => Decorations + won.Decoration;
+
+    /// <summary>None: nothing of it is kept.</summary>
+    public static string? NameOf(Reading reading, RungReached reached) => reading.Def(reached.Rung).OpensCourting ? Courting : null;
 
     /// <param name="names">All that the profile remembers. What this build doesn't know any more is passed over.</param>
     public static PlayedBefore Of(Reading reading, IEnumerable<string> names, LastSelf? last)
@@ -29,6 +33,7 @@ public static class Kept
             After(Decorations).Select(name => new Key<Decoration>(name)).Where(key => reading.Find(key) is not null).ToSeq())
         {
             LastSelf = last?.In(reading) ?? Flavor.None,
+            MayCourt = all.Contains(Courting),
             HasDoneAGoal = goals.Any(goal => goal.Done.Count == reading.Def(goal.Goal).Steps.Count),
         };
 

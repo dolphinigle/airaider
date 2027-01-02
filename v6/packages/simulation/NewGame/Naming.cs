@@ -1,14 +1,16 @@
 using Misfits.Core;
+using Misfits.Fort;
 
 namespace Misfits.NewGame;
 
-/// <summary>Any time, and free.</summary>
+/// <summary>Name and flag can be changed, as often as the player likes and for free (D-1103 point 4702). While a company is chosen they always can.</summary>
+public sealed record ChangesNameAndFlag : Ability;
+
 public sealed record NameCompany(string Name) : Command;
 
 /// <summary>An idea for a name, and another one than now.</summary>
 public sealed record DealCompanyName : Command;
 
-/// <summary>Any time, and free.</summary>
 public sealed record SetFlag(Flag Flag) : Command;
 
 public sealed record DealFlag : Command;
@@ -40,26 +42,29 @@ public static class Naming
 
     internal static TheCompany? TheCompany(this Reading reading) => reading.Of(NewGameState.Company.Part).It;
 
+    /// <summary>None: the company may take another name and another flag.</summary>
+    public static Refusal? WhyNotRename(this Reading reading) => reading.IsChoosing() || reading.Able<ChangesNameAndFlag>().Count > 0 ? null : Refusal.Because("new-game/needs-flagpole");
+
     internal static void SetCompany(this Change change, Func<TheCompany, TheCompany> set) => change.Set(NewGameState.Company, new(set(change.Now.TheCompany()!)));
 
     internal static void Add(Registry to)
     {
-        OfCompany<NameCompany>(to, (_, set) => Clean(set.Name) switch
+        OfCompany<NameCompany>(to, (reading, set) => reading.WhyNotRename() ?? Clean(set.Name) switch
         {
             "" => Refusal.Because("new-game/no-name"),
             { Length: > LongestName } => Refusal.Because("units/too-long", ("most", Amount.Of(LongestName))),
             _ => null,
         }, (change, set) => Call(change, Clean(set.Name)));
-        OfCompany<DealCompanyName>(to, (_, _) => null, (change, _) =>
+        OfCompany<DealCompanyName>(to, (reading, _) => reading.WhyNotRename(), (change, _) =>
         {
             Dice dice = change.NextDice("another name");
             string was = change.Now.CompanyName(), name = was;
             while (name == was) name = change.Now.Scenario().Names.Deal(dice);
             Call(change, name);
         }, throwsDice: true);
-        OfCompany<SetFlag>(to, (reading, set) => reading.The<FlagNumbers>() is var flags && (set.Flag.Size < flags.Smallest || set.Flag.Size > flags.Largest) ? throw new ArgumentException("No emblem has this size.") : null,
+        OfCompany<SetFlag>(to, (reading, set) => reading.The<FlagNumbers>() is var flags && (set.Flag.Size < flags.Smallest || set.Flag.Size > flags.Largest) ? throw new ArgumentException("No emblem has this size.") : reading.WhyNotRename(),
             (change, set) => Fly(change, set.Flag));
-        OfCompany<DealFlag>(to, (_, _) => null, (change, _) => Fly(change, change.NextDice("another flag").Deal(change.Now)), throwsDice: true);
+        OfCompany<DealFlag>(to, (reading, _) => reading.WhyNotRename(), (change, _) => Fly(change, change.NextDice("another flag").Deal(change.Now)), throwsDice: true);
         OfCompany<LowerDifficulty>(to, (reading, lower) => reading.IsChoosing() || reading.Def(lower.To).Order <= reading.GameDifficulty().Order ? Refusal.Because("new-game/only-easier") : null, (change, lower) =>
         {
             change.SetCompany(company => company with { Difficulty = lower.To });

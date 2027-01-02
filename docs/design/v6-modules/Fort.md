@@ -142,7 +142,7 @@ No step. Nothing in the fort changes by itself.
 | Reliquary | Warehouse |
 | Inn; Market | Training Ground, **Holiday Room, Mail Room** (4161, 4168); Embassy |
 
-**Where it may stand** (hold.ts:59; the Pasture: D-1103 points 4414, 4430): the Farm on the ground; the Mine below it; the Port on the ground or below; all others anywhere, the Torture Chamber too (828).
+**Where it may stand** (hold.ts:59; the Pasture: D-1103 points 4414, 4430): the Farm on the ground; the Mine and the Port below it (2258, 4709); all others anywhere, the Torture Chamber too (828).
 
 ## 10. Rules and tests
 
