@@ -43,6 +43,8 @@ internal sealed partial class OpenGame
         }
     }
 
+    private AchievementsKept Achieved => new(_profile);
+
     private GoalActions Acts => new(Lead, command => Do(command));
 
     /// <summary>All that the player has for a person they make themselves, from every game.</summary>

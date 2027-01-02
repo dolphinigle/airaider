@@ -10,7 +10,7 @@ namespace Misfits.Game.Playback.Titles;
 /// <param name="Steps">So many pictures a second the figures have: paper on a stick.</param>
 /// <param name="Lasts">None: it stays.</param>
 /// <param name="Fades">From then on all of it fades as one sheet.</param>
-/// <param name="Deals">What is drawn by lot each time: who parties, which treasures.</param>
+/// <param name="Deals">What is drawn by lot each time.</param>
 internal sealed record TitleRow(Strip Strip, Piece[] Pieces, float Steps = 12, float? Lasts = null, float? Fades = null, Cue[]? Sounds = null, Dictionary<string, Deal>? Deals = null, Throw[]? Throws = null, Blow? Blow = null);
 
 /// <summary>Where the plate with the words is, and when it opens from its middle. How wide the plate is, its own row says.</summary>
@@ -18,25 +18,20 @@ internal sealed record Strip(float Y, float Wide, float At = .05f, Move? Dips = 
 
 internal sealed record Cue(string Sound, float At, float Loud = 1, float Pitch = 1);
 
-/// <param name="Take">So many of them, no two of one group.</param>
+/// <param name="Take">So many of them.</param>
 internal sealed record Deal(int Take, Lot[] Of)
 {
     /// <summary>By lot, in any order. Dice for what is only seen, never the rules'.</summary>
-    /// <param name="wanted">One of each of these groups is among them, as often as it is named and as long as there is another drawing.</param>
-    public Lot[] Drawn(IEnumerable<string> wanted, Random dice)
+    public Lot[] Drawn(Random dice)
     {
         Lot[] mixed = [.. Of];
         dice.Shuffle(mixed);
-        List<Lot> taken = [];
-        foreach (string group in wanted) if (taken.Count < Take && mixed.FirstOrDefault(lot => lot.Group == group && !taken.Contains(lot)) is { } own) taken.Add(own);
-        Lot[] all = [.. taken, .. mixed.Where(lot => taken.All(one => (one.Group ?? one.Picture) != (lot.Group ?? lot.Picture))).DistinctBy(lot => lot.Group ?? lot.Picture).Take(Take - taken.Count)];
-        dice.Shuffle(all);
-        return all;
+        return mixed[..Take];
     }
 }
 
 /// <param name="Throws">What comes out of it.</param>
-internal sealed record Lot(string Picture, string? Group = null, string[]? Throws = null);
+internal sealed record Lot(string Picture, string[]? Throws = null);
 
 /// <summary>Where two meet: who is shaken by it jolts, and it dies away.</summary>
 internal sealed record Blow(float At, float Lasts, float X, float Y);

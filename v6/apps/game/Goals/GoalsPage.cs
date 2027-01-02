@@ -27,21 +27,35 @@ internal sealed partial class GoalsPage : Control, IOpenPage
     private readonly Control _list = new() { MouseFilter = MouseFilterEnum.Ignore };
     private readonly LongSheet _others = new();
     private readonly Words _count = new("", TextSize.Heading, Weight.Heavy), _none;
+    /// <summary>What belongs to the goals alone, and goes while the achievements are shown.</summary>
+    private readonly Control[] _ofGoals;
+    private readonly AchievementsSheet? _achievements;
+    private readonly PageTitle _title;
+    private readonly PageTitle? _second;
     private GoalsView? _shown;
 
     /// <param name="leads">To where a step is done.</param>
     /// <param name="opens">A goal's card.</param>
     /// <param name="has">All the points the player has, from every game.</param>
-    public GoalsPage(KitTools kit, Playing playing, Func<int> has, Action<GoalWay> leads, Action<Key<Goal>> opens, Action<Goes> goes, Action closes)
+    /// <param name="kept">The achievements are there from the first that was earned, in any game.</param>
+    public GoalsPage(KitTools kit, Playing playing, Func<int> has, AchievementsKept kept, Action<GoalWay> leads, Action<Key<Goal>> opens, Action<AchievementView> opensAchievement, Action<Goes> goes, Action closes)
     {
         (_kit, _playing, _has, _opens, _acts) = (kit, playing, has, opens, new(leads, command => playing.Does(command)));
         _bar = new(kit, goes);
         _points = new(kit, "", TextSize.Title, 50);
         _none = new(kit, Line.Of("goals/no-others"), TextSize.Strong) { Ink = Colours.Faint, Wraps = true };
         AddChild(WayBack.Of(kit, closes));
-        Lie(new Words(kit, Line.Of("goals/title"), TextSize.Title, Weight.Heavy) { IsSign = true }, new(WayBack.Ends, TopBar.High + 4, 400, 56));
+        Seq<AchievementView> all = playing.Game()?.AllAchievements() ?? [];
+        AddChild(_title = new(kit, Line.Of("goals/title"), () => Turn(isToAchievements: false)) { Position = new(WayBack.Ends, TopBar.High + 4), IsOpen = true });
+        if (kept.IsAny(all))
+        {
+            AddChild(_second = new(kit, Line.Of("goals/achievements"), () => Turn(isToAchievements: true)) { Position = new(WayBack.Ends + _title.Size.X + 40, TopBar.High + 4) });
+            AddChild(_achievements = new(kit, all, kept, opensAchievement) { Visible = false });
+        }
         Lie(_count, new(Left, Head, ListWide, 44));
-        Lie(new Words(kit, Line.Of("goals/more"), TextSize.Heading, Weight.Heavy) { IsSign = true }, new(Right, Head, 400, 44));
+        Words more = new(kit, Line.Of("goals/more"), TextSize.Heading, Weight.Heavy) { IsSign = true };
+        Lie(more, new(Right, Head, 400, 44));
+        _ofGoals = [_count, more, _list, _others];
         foreach (Control part in new Control[] { _list, _others, _none, _points, _bar }) AddChild(part);
     }
 
@@ -56,6 +70,7 @@ internal sealed partial class GoalsPage : Control, IOpenPage
     public override void _Draw()
     {
         DrawRect(new(Vector2.Zero, Size), Colours.Paper);
+        if (_achievements is { Visible: true }) return;
         DrawRect(new(Between - 1, Head, 2, Size.Y - Head - 24), Colours.Low with { A = .5f });
     }
 
@@ -71,6 +86,16 @@ internal sealed partial class GoalsPage : Control, IOpenPage
 
     public bool StepBack() => false;
 
+    public void Turn(bool isToAchievements)
+    {
+        if (_achievements is null || _second is null) return;
+        _achievements.Visible = _second.IsOpen = isToAchievements;
+        _title.IsOpen = !isToAchievements;
+        foreach (Control part in _ofGoals) part.Visible = !isToAchievements;
+        _none.Visible = !isToAchievements && _shown?.Others.Count == 0;
+        QueueRedraw();
+    }
+
     private void Lay(GoalsView view)
     {
         if (Size.X <= 0) return;
@@ -81,7 +106,7 @@ internal sealed partial class GoalsPage : Control, IOpenPage
         foreach ((int at, GoalView goal) in view.Followed.AsEnumerable().Index())
             _list.AddChild(new GoalOnList(_kit, goal, _acts, full, () => _opens(goal.Key), new(ListWide, high)) { Position = new(0, at * (high + ListGap)) });
         if (view.Followed.Count == 0) _list.AddChild(new Words(_kit, Line.Of("goals/nothing-on-the-list"), TextSize.Strong) { Ink = Colours.Faint, Wraps = true, Size = new(ListWide, 80) });
-        _none.Visible = view.Others.Count == 0;
+        _none.Visible = view.Others.Count == 0 && _achievements is not { Visible: true };
         // It stays where the player had scrolled to.
         float was = _others.At;
         _others.Show([Cards(view, full)]);
@@ -112,6 +137,7 @@ internal sealed partial class GoalsPage : Control, IOpenPage
         (_list.Position, _list.Size) = (new(Left, Top), new(ListWide, Size.Y - Top));
         (_others.Position, _others.Size) = (new(Right, Top), new(Size.X - Right - 24, Size.Y - Top - 20));
         (_none.Position, _none.Size) = (new(Right, Top + 10), new(700, 80));
+        if (_achievements is not null) (_achievements.Position, _achievements.Size) = (new(Left, Head), new(Size.X - 2 * Left, Size.Y - Head - 14));
         PlacePoints();
         if (_shown is { } view) Lay(view);
     }

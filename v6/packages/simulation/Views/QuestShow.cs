@@ -56,12 +56,17 @@ public sealed record EnvoyView(string Drawn, Line Of, string Cloth, string? Voic
 public sealed record GoerView(Id<Unit> Unit, string Name, Key<Look> Look, Key<Voice>? Voice, Key<BattleItem>? Item, Amount Hp, Amount MaxHp, AttackHeard Attack)
 {
     public Star Star { get; init; }
+    /// <summary>The picture of them at the party when it is won: "party/wolfkin-man/magic-blood".</summary>
+    public required string Parties { get; init; }
     /// <summary>So many as they leave.</summary>
     public int Wounds { get; init; }
     /// <summary>What they strike with, and how the foes of this quest take it.</summary>
     public required Named<DamageKind> Strikes { get; init; }
     public Match Match { get; init; }
     public required Line MoveName { get; init; }
+
+    /// <summary>One for each people, gender, and skill or style (D-1103 points 4487, 4513).</summary>
+    public static string PartyOf(Look look) => $"party/{look.People}-{look.Gender}/{look.Skill?.Name ?? look.Style!.Value.Name.Replace('/', '-')}".ToLowerInvariant();
 }
 
 /// <summary>What an attack sounds like, by the keys of the sound table. What isn't said is silent.</summary>

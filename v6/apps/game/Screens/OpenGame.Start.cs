@@ -4,6 +4,7 @@ using Misfits.Core;
 using Misfits.Epithets;
 using Misfits.Events;
 using Misfits.Fort;
+using Misfits.Game.Goals;
 using Misfits.Game.Journal;
 using Misfits.Game.Kit.Layers;
 using Misfits.Game.Screens.Start;
@@ -77,7 +78,7 @@ internal sealed partial class OpenGame
         ProfileRules =
         [
             ProfileRule.On<StepDone>((_, done) => [Kept.NameOf(done)]),
-            ProfileRule.On<EpithetEarned>((_, earned) => [Kept.NameOf(earned)]),
+            ProfileRule.On<EpithetEarned>((_, earned) => [Kept.NameOf(earned)]) with { With = NamesFor },
             ProfileRule.On<DecorationWon>((_, won) => [Kept.NameOf(won)]),
             .. Found.Facts.Select(fact => new ProfileRule(fact, Found.By) { With = NamesFor }),
         ],
@@ -87,6 +88,7 @@ internal sealed partial class OpenGame
     private IReadOnlyDictionary<string, string>? NamesFor(Reading reading, Fact fact) => fact switch
     {
         EventCame came when reading.NewsStory(came.Story) is { } story => _stories.NamesIn(reading, story),
+        EpithetEarned earned => new Dictionary<string, string> { [AchievementsKept.Who] = reading.Unit(earned.Unit).Name.Given, [AchievementsKept.Is] = reading.Unit(earned.Unit).Standing.ToString() },
         UnitJoined joined => Named(reading, joined.Unit),
         StandingChanged changed => Named(reading, changed.Unit),
         _ => null,

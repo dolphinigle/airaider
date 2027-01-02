@@ -6,6 +6,8 @@ using Misfits.Media;
 using Misfits.Modules;
 using Misfits.Quests;
 using Misfits.Testing;
+using Misfits.Units;
+using Misfits.Views;
 using Xunit;
 
 namespace Misfits.Game.Tests;
@@ -62,23 +64,13 @@ public sealed class TitlesTests
         Assert.True(lettersUnder == 0 ? fits.Under == 0 : fits.Under >= 15 && fits.Under * lettersUnder * .6f <= wide, $"{fits}");
     }
 
-    /// <summary>Whoever won it is among those who celebrate, two of a kind with both their drawings; no kind of the others is there twice.</summary>
-    [Theory]
-    [InlineData("wolfkin-man", "orc-woman", "elf-man")]
-    [InlineData("wolfkin-man", "wolfkin-man", "elf-man")]
-    [InlineData("wolfkin-man", "wolfkin-man", "wolfkin-man")]
-    public void TheSquadIsAtItsOwnParty(params string[] squad)
+    /// <summary>Whoever won it parties as their own people, gender and skill or style: each of those is drawn.</summary>
+    [Fact]
+    public void EveryoneIsAtTheirOwnParty()
     {
         LooseFiles files = new(Sets);
         Assert.SkipUnless(files.Find("quest-ui/titles") is not null, "The pictures aren't on this PC.");
-        Deal party = JsonSerializer.Deserialize<Dictionary<string, TitleRow>>(files.Find("quest-ui/titles")!.Read(), JsonSerializerOptions.Web)!["quest-complete"].Deals!["party"];
-        for (int seed = 0; seed < 50; seed++)
-        {
-            Lot[] there = party.Drawn(squad, new(seed));
-            Assert.Equal(party.Take, there.Select(lot => lot.Picture).Distinct().Count());
-            Assert.All(squad.CountBy(kind => kind), kind => Assert.Equal(Math.Min(2, kind.Value), there.Count(lot => lot.Group == kind.Key)));
-            Assert.All(there.Where(lot => !squad.Contains(lot.Group)).CountBy(lot => lot.Group ?? ""), kind => Assert.Equal(1, kind.Value));
-        }
+        Assert.Equal([], new TestGame(GameModules.All()).Now.Defs<Look>().Select(GoerView.PartyOf).Distinct().Where(one => files.Find($"quest-ui/{one}") is null));
     }
 
     /// <summary>A title goes by its condition's key; one that is called otherwise would never be seen.</summary>
