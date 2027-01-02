@@ -60,6 +60,9 @@ public sealed partial class FortStage(KitTools kit) : Control
         }
     }
 
+    /// <summary>Even the first fort is made piece by piece, beside whatever else goes on.</summary>
+    internal bool ComesInTurns { private get; init; }
+
     /// <summary>The camera moved: the place of everything that stands on the fort is another.</summary>
     public event Action? Moved;
 
@@ -79,15 +82,16 @@ public sealed partial class FortStage(KitTools kit) : Control
         int turn = ++_turn;
         bool isBare = IsBare;
         FortPicture? before = _picture;
-        FortDrawing drawing = before is null ? new(view, kit.Tables, IsBare) : await Task.Run(() => new FortDrawing(view, kit.Tables, isBare));
-        if (before is not null && IsInstanceValid(this)) await Frame();
+        bool isWaitedFor = before is null && !ComesInTurns;
+        FortDrawing drawing = isWaitedFor ? new(view, kit.Tables, IsBare) : await Task.Run(() => new FortDrawing(view, kit.Tables, isBare));
+        if (!isWaitedFor && IsInstanceValid(this)) await Frame();
         if (turn != _turn || !IsInstanceValid(this)) return false;
         FortPicture next = new(kit.Pictures, kit.Tables, drawing);
         (FortCamera, Vector2, float)? seenFrom = null;
-        if (before is not null)
+        if (!isWaitedFor)
         {
             // Made piece by piece under the old one, then shown at once.
-            seenFrom = (_camera, Size, Sharpness);
+            if (before is not null) seenFrom = (_camera, Size, Sharpness);
             next.Visible = false;
             AddChild(next);
             foreach (Action piece in next.Pieces(_walks, seenFrom)) kit.Turns.Take(next, piece);
@@ -106,7 +110,7 @@ public sealed partial class FortStage(KitTools kit) : Control
         _picture?.QueueFree();
         (_picture, View) = (next, view);
         if (next.People is { } people) people.Posed += (person, pose) => Posed?.Invoke(person, pose);
-        if (before is null) AddChild(next);
+        if (isWaitedFor) AddChild(next);
         next.Visible = true;
         ShowPeople();
         MoveChild(next, 0);

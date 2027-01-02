@@ -2,6 +2,7 @@ using Misfits.Captives;
 using Misfits.Core;
 using Misfits.Finds;
 using Misfits.Needs;
+using Misfits.Prestige;
 using Misfits.Quests;
 using Misfits.Trade;
 using Misfits.Training;
@@ -55,7 +56,7 @@ internal static class Hearing
     public static IEnumerable<FittingComment> OnHowThingsStand(Reading reading) => reading.Get(AtAnyTime).SelectMany(row => Fitting(reading, row, Cast.Nobody));
 
     /// <summary>A new kind of thing in the report is a new line here.</summary>
-    public static bool IsForReport(Fact fact) => fact is QuestEnded or SideQuestDone or CaptiveSold or Converted or Wounded or LevelRose or SkillLevelRose or LessonFinished or LessonWaited or UnitTiredOfWaiting or TreatmentUnpaid or WentHungry
+    public static bool IsForReport(Fact fact) => fact is QuestEnded or SideQuestDone or CaptiveSold or Converted or Wounded or LevelRose or SkillLevelRose or LessonFinished or LessonWaited or UnitTiredOfWaiting or TreatmentUnpaid or WentHungry or RungReached or TierReached
         or XpGained { Why: Unlearned.Full };
 
     private static IEnumerable<FittingComment> Fitting(Reading reading, Comment row, Cast start) =>

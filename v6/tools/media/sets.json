@@ -119,6 +119,9 @@
     { "set": "goals", "group": "paper", "from": [
       { "folder": "repo/docs/img/concept-art/goals", "files": "(.+)\\.webp", "key": "goals/$1" }
     ] },
+    { "set": "prestige", "group": "paper", "from": [
+      { "folder": "assets/prestige", "files": "((?:papers/)?[a-z-]+)\\.webp", "key": "prestige/$1" }
+    ] },
     { "set": "chests", "group": "paper", "from": [
       { "folder": "repo/docs/img/concept-art/lootbox/boxes", "files": "box-(.+)\\.webp", "key": "chests/$1" }
     ] },

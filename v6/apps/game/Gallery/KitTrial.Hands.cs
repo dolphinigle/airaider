@@ -65,7 +65,9 @@ internal sealed partial class KitTrial
     private async Task Wheel(Vector2 at, int turns)
     {
         await Point(at);
-        for (int turn = 0; turn < turns; turn++) on.GetViewport().PushInput(new InputEventMouseButton { Position = at, GlobalPosition = at, ButtonIndex = MouseButton.WheelDown, Pressed = true, Factor = 1 }, inLocalCoords: true);
+        // A wheel lets go as well; the engine gives the next press to whatever is still held.
+        foreach (bool isDown in Enumerable.Repeat<bool[]>([true, false], Math.Abs(turns)).SelectMany(turn => turn))
+            on.GetViewport().PushInput(new InputEventMouseButton { Position = at, GlobalPosition = at, ButtonIndex = turns < 0 ? MouseButton.WheelUp : MouseButton.WheelDown, Pressed = isDown, Factor = 1 }, inLocalCoords: true);
         await Settle();
     }
 

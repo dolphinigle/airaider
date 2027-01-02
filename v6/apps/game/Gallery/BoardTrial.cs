@@ -12,7 +12,7 @@ namespace Misfits.Game.Gallery;
 
 /// <summary>
 /// The quest board of the company "quest" (tools/saves), whose squad is picked for one of them; it can be played, and nothing of it is saved:
-/// <c>--kit=board</c>, <c>squad</c> for the squad's page, <c>items</c> with the battle items open, <c>send</c> for how it is sent, <c>side-merc</c>, <c>side-goods</c>, <c>side-captive</c> and
+/// <c>--kit=board</c>, <c>squad</c> for the squad's page, <c>items</c> with the battle items open, <c>send</c> for how it is sent, <c>send-soft</c> over ground that keeps footprints, <c>side-merc</c>, <c>side-goods</c>, <c>side-captive</c> and
 /// <c>side-relic</c> with the drawer of such a side quest.
 /// </summary>
 internal sealed partial class BoardTrial : Node
@@ -20,6 +20,7 @@ internal sealed partial class BoardTrial : Node
     private readonly GameSession _game = SomeCompany.SessionOf("quest");
     private readonly QuestsPage _page;
     private const double UntilSent = 2;
+    private static readonly string?[] Soft = ["step-snow", "step-sand", "step-mud", "step-dirt"];
     private long _seen = -1;
 
     private BoardTrial(KitTools kit, Action closes)
@@ -44,9 +45,10 @@ internal sealed partial class BoardTrial : Node
                 trial._page.OpenSide(side.Id);
             }
         }
+        else if (view == "send-soft" && trial._game.Reading.QuestBoardView().Notices.FirstOrDefault(notice => Soft.Contains(notice.Step)) is { } there) trial._page.OpenSquad(there.Id);
         else if (view != "board" && trial._game.Reading.PlanNow().Quest is { } quest) trial._page.OpenSquad(quest);
         if (view == "items") trial._page.OpenItems(1);
-        if (view == "send") trial.GetTree().CreateTimer(UntilSent).Timeout += trial._page.Send;
+        if (view.StartsWith("send", StringComparison.Ordinal)) trial.GetTree().CreateTimer(UntilSent).Timeout += trial._page.Send;
         return () => trial._game.Reading.QuestBoardView().Notices.All(notice => trial._game.Ask(Chances.OfCard, notice.Id).IsKnown);
     }
 

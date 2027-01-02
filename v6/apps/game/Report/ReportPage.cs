@@ -42,7 +42,12 @@ internal sealed partial class ReportPage : Control, IOpenPage
         (_report, _coming) = (report, Task.Run(ReportWords.Of(game, report, _tools.People)));
     }
 
-    public bool StepBack() => _extra?.Close() == true;
+    /// <summary>Escape leads on as the board does, so nothing of the week is missed.</summary>
+    public bool StepBack()
+    {
+        if (_extra?.Close() != true) _goesOn();
+        return true;
+    }
 
     public override void _Draw()
     {
