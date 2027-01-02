@@ -9,7 +9,7 @@ using Misfits.Views;
 
 namespace Misfits.Game.Report;
 
-/// <summary>Along the foot of the report: every building that made something, with its good, and what is left of it when the week's use is taken off.</summary>
+/// <summary>Along the foot of the report: every building that made something, with its good, and what is left of it when the week's use is taken off. Where there are few, the others of the fort stand behind them.</summary>
 internal sealed partial class MadeRow : ReportPart
 {
     public const float Wide = 1010, High = 138;
@@ -17,13 +17,13 @@ internal sealed partial class MadeRow : ReportPart
 
     public MadeRow(KitTools kit, WeekReportView report, Extra extra) : base(kit)
     {
-        Seq<MadeThere> all = report.Buildings;
-        bool isAll = all.Count <= Most;
-        MadeThere[] shown = [.. all.Take(isAll ? Most : Most - ButtonTakes)];
+        MadeThere[] all = [.. report.Buildings.Where(one => one.Made is not null)];
+        bool isAll = all.Length <= Most;
+        MadeThere[] shown = [.. report.Buildings.Take(isAll ? Most : Most - ButtonTakes)];
         float each = Wide / Most;
         foreach ((int i, MadeThere one) in shown.Index()) Put(new MadeTile(kit, one, report.Season), i * each, (High - MadeTile.Whole.Y) / 2, MadeTile.Whole.X, MadeTile.Whole.Y);
         if (isAll) return;
-        MoreButton more = new(kit, all.Count - shown.Length, extra, () => [.. all.Select(one => new MadeTile(kit, one, report.Season))], 760);
+        MoreButton more = new(kit, all.Length - shown.Length, extra, () => [.. all.Select(one => new MadeTile(kit, one, report.Season))], 760);
         Put(more, Wide - more.Size.X, (High - MoreButton.High) / 2, more.Size.X, MoreButton.High);
     }
 }
@@ -37,10 +37,11 @@ internal sealed partial class MadeTile : ReportPart
     public MadeTile(KitTools kit, MadeThere made, Key<Season> season) : base(kit)
     {
         (Size, MouseFilter) = (Whole, MouseFilterEnum.Pass);
-        this.Tells(kit, new Tip(made.Name) { Rows = [new(made.GoodName, made.Net)] });
+        this.Tells(kit, new Tip(made.Name) { Rows = made.Made is { } row ? [new(row.Name, row.Net)] : [] });
         Put(new RoomTile(kit, made.Building, season), 3, 3, RoomWide, RoomHigh);
-        Put(new Icon(kit, "goods/" + made.Good, null), Whole.X - Good, RoomHigh - Good * .62f, Good, Good);
-        Write(Numbers.Change(made.Net), TextSize.Strong, new(0, RoomHigh + 6, RoomWide + 6, 34), HorizontalAlignment.Center, made.Net < Amount.Zero ? Colours.Bad : made.Net > Amount.Zero ? Colours.Good : Colours.Ink);
+        if (made.Made is not { } good) return;
+        Put(new Icon(kit, "goods/" + good.Good, null), Whole.X - Good, RoomHigh - Good * .62f, Good, Good);
+        Write(Numbers.Change(good.Net), TextSize.Strong, new(0, RoomHigh + 6, RoomWide + 6, 34), HorizontalAlignment.Center, good.Net < Amount.Zero ? Colours.Bad : good.Net > Amount.Zero ? Colours.Good : Colours.Ink);
     }
 }
 

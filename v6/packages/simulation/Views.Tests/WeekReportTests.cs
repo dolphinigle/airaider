@@ -1,5 +1,6 @@
 using Misfits.Calendar;
 using Misfits.Core;
+using Misfits.Modules;
 using Misfits.Stock;
 using Misfits.TestCompany;
 using Misfits.Testing;
@@ -57,6 +58,21 @@ public sealed class WeekReportTests
         Assert.NotEmpty(_report.Buildings);
         Assert.Equal(_report.Buildings.Select(one => one.Building).Distinct().Count(), _report.Buildings.Count);
         Assert.All(_report.RunningOut, one => Assert.True(one.Used > one.Made));
+    }
+
+    /// <summary>D-1103 point 4598: it is never empty, also when next to nothing stands and nobody has risen.</summary>
+    [Fact]
+    public void AVeryFirstWeekHasItsBuildingsAndWhoWorked()
+    {
+        TestGame game = new(GameModules.All());
+        game.Begins();
+        game.Must(new EndWeek());
+        WeekReportView report = game.Now.WeekReportView()!;
+        Assert.NotEmpty(report.Buildings);
+        Assert.NotEmpty(report.Levels.Concat(report.Worked));
+        Assert.All(report.Worked, one => Assert.True(one is { Level: null, Way: not null, Skills.Count: 1 }));
+        Assert.Equal(report.Made.Count, report.Made.Select(one => one.Good).Distinct().Count());
+        Assert.Equal(report.Buildings.OrderBy(one => one.Made is null), report.Buildings);
     }
 
     /// <summary>Before the first week is over there is nothing to tell.</summary>

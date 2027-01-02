@@ -21,7 +21,9 @@ internal sealed partial class ReportMiddle : ReportPart
     {
         (_words, _extra) = (words, extra);
         bool hasMore = report.Skills.Count > 0 || report.HeldBack.Count > 0;
-        float below = report.Levels.Count > 0 ? Levels(report.Levels) : Empty(hasMore);
+        // Nobody has a new level: whoever worked most stands there, and a picture only if nobody did.
+        Seq<RoseView> first = report.Levels.Count > 0 ? report.Levels : report.Worked;
+        float below = first.Count > 0 ? Levels(first) : Empty(hasMore);
         if (hasMore)
         {
             float high = InkPiece.HighAt("divider-tools", Wide);

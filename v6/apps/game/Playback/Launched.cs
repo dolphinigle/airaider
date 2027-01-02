@@ -3,6 +3,7 @@ using Misfits.Core;
 using Misfits.Game.Battle;
 using Misfits.Game.Fort;
 using Misfits.Game.Kit;
+using Misfits.Game.Kit.Pieces;
 using Misfits.Views;
 
 namespace Misfits.Game.Playback;
@@ -25,7 +26,7 @@ internal sealed partial class Launched : Control
     private Launched(KitTools kit, LootView loot)
     {
         (MouseFilter, _colour) = (MouseFilterEnum.Ignore, loot.Rarity is { } rarity ? RarityRim.Light(LootSigns.StarsOf(rarity)) : Light);
-        AddChild(_card = new(kit, loot, LootCard.Large));
+        AddChild(_card = new(kit, LootSigns.GainOf(loot), LootCard.Large));
         _card.Position = -LootCard.Large / 2;
     }
 

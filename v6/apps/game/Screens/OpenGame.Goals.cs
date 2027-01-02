@@ -43,7 +43,7 @@ internal sealed partial class OpenGame
         }
         switch (ofGoal)
         {
-            case GoalDone done: GoalDoneBox.Open(_kit, _open, Acts, () => game.Reading.GoalDoneView(done.Goal)); break;
+            case GoalDone done: GoalDoneBox.Open(_kit, _open, game.Reading.GoalDoneView(done.Goal), OpenGoal); break;
             case GoalOpened { Goal: var goal } when !game.Reading.IsDone(goal): OpenGoal(goal); break;
         }
     }

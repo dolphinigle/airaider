@@ -18,10 +18,12 @@ namespace Misfits.Views;
 /// <param name="Hold">None: there are no thralls.</param>
 /// <param name="Levels">Who is better now than they ever were, the highest first.</param>
 /// <param name="Skills">Who only raised another skill.</param>
+/// <param name="Worked">In a week in which nobody has a new level: who did the most, and how far they are to the next. If nobody did anything, whoever is here.</param>
+/// <param name="Made">Every good that was made, the most valuable first.</param>
 /// <param name="Small">One line each; left out first when there is no room.</param>
 public sealed record WeekReportView(int Week, Key<Season> Season, GoldOfWeek Gold, PrestigeOfWeek Prestige, SpiritsOfWeek? Morale, SpiritsOfWeek? Terror, HoldOfWeek? Hold,
-    Seq<RoseView> Levels, Seq<RoseView> Skills, Seq<HeldBackView> HeldBack, QuestOfReport? Quest, Seq<DoneForView> SideQuests, Seq<CaptiveForSale> Captives, Seq<LessonOfReport> Lessons,
-    Seq<RunsOutView> RunningOut, Seq<MadeThere> Buildings, Seq<SaidInReport> Says, Seq<Line> Small);
+    Seq<RoseView> Levels, Seq<RoseView> Skills, Seq<RoseView> Worked, Seq<HeldBackView> HeldBack, QuestOfReport? Quest, Seq<DoneForView> SideQuests, Seq<CaptiveForSale> Captives, Seq<LessonOfReport> Lessons,
+    Seq<RunsOutView> RunningOut, Seq<MadeGood> Made, Seq<MadeThere> Buildings, Seq<SaidInReport> Says, Seq<Line> Small);
 
 /// <summary>Somebody's face: on a card, in a frame, beside what they say.</summary>
 public sealed record FaceView(Id<Unit> Unit, string Name, Key<Look> Look, Star Star);
@@ -43,7 +45,11 @@ public sealed record SpiritsOfWeek(Amount Now, Amount Change, int? Level, Amount
 public sealed record HoldOfWeek(Amount Control, Amount ControlChange, Amount Defiance, Amount DefianceChange);
 
 /// <param name="Level">Of a new level; none: only a skill rose.</param>
-public sealed record RoseView(FaceView Who, int? Level, Seq<(Key<Skill> Skill, int To)> Skills);
+public sealed record RoseView(FaceView Who, int? Level, Seq<(Key<Skill> Skill, int To)> Skills)
+{
+    /// <summary>None: they rose. Otherwise how far they are to the next level of their one skill here.</summary>
+    public Share? Way { get; init; }
+}
 
 /// <param name="Lacks">Morale for a merc, Terror for a thrall.</param>
 public sealed record HeldBackView(FaceView Who, Standing As, int Level, Amount Has, Amount Lacks);
@@ -80,8 +86,12 @@ public sealed record RunsOutView(Key<Good> Good, Line Name, int Weeks, Amount Ma
 /// <summary>A building of the fort as it stands now.</summary>
 public sealed record BuildingHere(Key<BuildingKind> Kind, int Tier);
 
-/// <summary>A building and the good it did the most of, with what is left of it once the week's use is taken off.</summary>
-public sealed record MadeThere(BuildingHere Building, Line Name, Key<Good> Good, Line GoodName, Amount Net);
+/// <param name="HowMuch">In the whole fort.</param>
+/// <param name="Net">What is left of it once the week's use is taken off.</param>
+public sealed record MadeGood(Key<Good> Good, Line Name, Amount HowMuch, Amount Net);
+
+/// <summary>A building and the good it did the most of. None: it makes no goods, or made none this week; those come last.</summary>
+public sealed record MadeThere(BuildingHere Building, Line Name, MadeGood? Made);
 
 /// <summary>What a comment stands beside.</summary>
 public enum SaidBeside { Levels, HeldBack, Quest, RunningOut }
@@ -106,8 +116,8 @@ public static class WeekReports
             Seq<HeldBackView> heldBack = HeldBack();
             QuestOfReport? quest = brief.Quest is { } went ? Quest(went) : null;
             Seq<RunsOutView> out_ = reading.SoonGone().Select(RunsOut).ToSeq();
-            return new(report.Week, reading.SeasonOf(report.Week).Key, Gold(), Prestige(), Spirits(Standing.Merc, one => one.Morale), Spirits(Standing.Thrall, one => one.Terror), Hold(), levels, skills, heldBack, quest,
-                report.Facts.OfType<SideQuestDone>().Select(DoneFor).OfType<DoneForView>().ToSeq(), Captives(), Lessons(), out_, Buildings(), Said(levels, heldBack, quest), Small());
+            return new(report.Week, reading.SeasonOf(report.Week).Key, Gold(), Prestige(), Spirits(Standing.Merc, one => one.Morale), Spirits(Standing.Thrall, one => one.Terror), Hold(), levels, skills, levels.Count > 0 ? [] : Worked(skills), heldBack, quest,
+                report.Facts.OfType<SideQuestDone>().Select(DoneFor).OfType<DoneForView>().ToSeq(), Captives(), Lessons(), out_, Made(), Buildings(), Said(levels, heldBack, quest), Small());
         }
 
         private GoldOfWeek Gold() => new(brief.GoldIn + brief.GoldOut, reading.Held(Holdings.Gold),
@@ -152,6 +162,21 @@ public static class WeekReports
 
             // Whoever rose twice in one is shown with the last.
             Seq<(Key<Skill>, int)> Skills(Id<Unit> unit) => rose.Where(one => one.Unit == unit).GroupBy(one => one.Skill).Select(one => (one.Key, one.Max(each => each.Level))).OrderByDescending(one => one.Item2).ToSeq();
+        }
+
+        private Seq<RoseView> Worked(Seq<RoseView> skills)
+        {
+            XpGained[] gained = [.. report.Facts.OfType<XpGained>().Where(one => one.Xp > Amount.Zero && reading.IsHere(one.Unit) && skills.All(other => other.Who.Unit != one.Unit))];
+            if (gained.Length > 0) return gained.GroupBy(one => one.Unit).OrderByDescending(Sum).Select(all => OnTheWay(all.Key, all.GroupBy(one => one.Skill).MaxBy(Sum)!.Key)).ToSeq();
+            return skills.Count > 0 ? [] : reading.Company().Select(unit => OnTheWay(unit, reading.SkillsOf(unit).MaxBy(skill => skill.Value.Level).Key)).OrderByDescending(one => one.Skills[0].To).ToSeq();
+
+            static Amount Sum(IEnumerable<XpGained> all) => all.Aggregate(Amount.Zero, (sum, one) => sum + one.Xp);
+        }
+
+        private RoseView OnTheWay(Id<Unit> unit, Key<Skill> skill)
+        {
+            OwnSkill own = reading.SkillsOf(unit)[skill];
+            return new(Face(unit), null, [(skill, own.Level)]) { Way = Parts(own.Xp, reading.XpToRise(own.Level)) };
         }
 
         private Seq<HeldBackView> HeldBack() => report.Facts.OfType<XpGained>().Select(one => one.Unit).Distinct().Where(reading.IsHere).Select(unit =>
@@ -208,9 +233,17 @@ public static class WeekReports
             from building in reading.Buildings()
             let best = reading.Defs<Recipe>().Where(recipe => recipe.Building == building.Kind).Select(recipe => reading.GoodOf(recipe.Makes)?.Key).OfType<Key<Good>>().Distinct()
                 .Select(good => (Good: good, Page: reading.LastWeek(Holdings.Of(good)))).Where(one => one.Page.Made > Amount.Zero).OrderByDescending(one => one.Page.Made * reading.Def(one.Good).Worth).FirstOrDefault()
-            where best.Page is not null
-            orderby reading.Def(building.Kind).Order
-            select new MadeThere(Here(building.Kind), reading.BuildingName(building.Kind), best.Good, reading.NameOf(best.Good), best.Page.Made - best.Page.Used)).ToSeq();
+            orderby best.Page is null, reading.Def(building.Kind).Order
+            select new MadeThere(Here(building.Kind), reading.BuildingName(building.Kind), best.Page is null ? null : Good(best.Good, best.Page))).ToSeq();
+
+        private Seq<MadeGood> Made() => (
+            from good in reading.Defs<Good>()
+            let page = reading.LastWeek(Holdings.Of(good.Key))
+            where page.Made > Amount.Zero
+            orderby page.Made * good.Worth descending
+            select Good(good.Key, page)).ToSeq();
+
+        private MadeGood Good(Key<Good> good, BookPage page) => new(good, reading.NameOf(good), page.Made, page.Made - page.Used);
 
         /// <summary>Each beside what it is about; the rest wherever there is room, one in each place.</summary>
         private Seq<SaidInReport> Said(Seq<RoseView> levels, Seq<HeldBackView> heldBack, QuestOfReport? quest)

@@ -214,8 +214,8 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 4610 | "Waiting List" instead of "Who stays", its icon; after opening, buttons to where the things went | **done, folder 1** |
 | 4612, 4615 | Build: who of the company is best at the building's skill; all but rooms and free places goes dark | **done, folder 1** |
 | 4613 | Introduction to Production in two goals | **done, folder 1** |
-| 4594, 4598, 4608 | the quest board and squad page, "End the week?" and the week's report closer to their pictures; the newspaper unfolds (below) | 4594 done but for three small pieces (below); folder 5: 4598, 4608, after the goals |
-| 4603 to 4607, 4611, 4616 | "Goal complete!" as the accepted moving sample, the loot card in the Kit, the Goals page's tabs, View on a new goal | folder 5 |
+| 4594, 4598, 4608 | the quest board and squad page, "End the week?" and the week's report closer to their pictures; the newspaper unfolds (below) | 4594 done but for three small pieces (below); 4598, 4608 done |
+| 4603 to 4607, 4611, 4616 | "Goal complete!" as the accepted moving sample, the loot card in the Kit, the Goals page's tabs, View on a new goal, a page's icon beside its title (`WayBack.SignOf`) | done |
 | 4596, 4597 | mercs comment as the quest starts; fights slower at 1x | done |
 | 4587, 4620 | the building tree's ground: painted whole, the company's flag in its middle; names bold, lines plain | **done, folder 1** |
 | 4573 | until a War Room stands, Build opens on Quests; a tab whose buildings are all locked is grey under a lock and says what opens its first building (`FamilyView.Opens`, `BuildView.First`) | done |

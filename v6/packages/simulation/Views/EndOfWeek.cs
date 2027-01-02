@@ -80,10 +80,14 @@ public abstract record SmallTrouble
     public sealed record SideQuestEnds(GoodLacking? Good, Named<Skill>? Skill, int? Level, Amount Gold) : SmallTrouble;
 }
 
+/// <summary>A building that makes more, or less, in the season that comes: something grows there again, or no longer.</summary>
+public sealed record FieldsTurn(Key<BuildingKind> Building, Line Name, bool BearsMore);
+
 /// <summary>What is certain of the next week.</summary>
 public abstract record SoonView
 {
-    public sealed record SeasonComes(Key<Season> Season, Line Name) : SoonView;
+    /// <param name="Farm">What it does to the fields. None: nothing, or there are none.</param>
+    public sealed record SeasonComes(Key<Season> Season, Line Name, FieldsTurn? Farm) : SoonView;
 
     /// <summary>Raiders, or collectors, strike as this week ends, and nobody goes to meet them.</summary>
     public sealed record TheyStrike(Line Called) : SoonView;
@@ -181,6 +185,13 @@ public static class EndOfWeekShown
     {
         if (reading.Board().FirstOrDefault(card => card.LastWeek == reading.Week() && card.Id != board.Planned && reading.ThreatOf(card.Id) is Raiders or Collectors) is { } threat) return new SoonView.TheyStrike(reading.CalledOf(threat));
         Key<Season> next = reading.SeasonOf(reading.Week() + 1).Key;
-        return next == reading.SeasonOf(reading.Week()).Key ? null : new SoonView.SeasonComes(next, reading.NameOf(next));
+        Key<Season> now = reading.SeasonOf(reading.Week()).Key;
+        return next == now ? null : new SoonView.SeasonComes(next, reading.NameOf(next), Turn(reading, now, next));
     }
+
+    private static FieldsTurn? Turn(Reading reading, Key<Season> now, Key<Season> next) => (
+        from recipe in reading.Defs<Recipe>()
+        where recipe.NotIn.Contains(now) != recipe.NotIn.Contains(next) && reading.Standing(recipe.Building) is not null
+        orderby recipe.Order
+        select new FieldsTurn(recipe.Building, reading.BuildingName(recipe.Building), recipe.NotIn.Contains(now))).FirstOrDefault();
 }

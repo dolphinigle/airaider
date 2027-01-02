@@ -4,6 +4,7 @@ using Misfits.Game.Fort.Page;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
+using Misfits.Game.People;
 using Misfits.Game.Playback;
 using Misfits.Units;
 using Misfits.Views;
@@ -79,6 +80,17 @@ internal sealed partial class RiseCard : ReportPart
 
     private void Skills(RoseView rose, float of)
     {
+        if (rose.Way is { } way)
+        {
+            (Key<Skill> skill, int level) = rose.Skills[0];
+            string now = Numbers.Rounded(Amount.Of(level));
+            TextSize small = of > 1.3f ? TextSize.Strong : TextSize.Plain;
+            float side = SkillsHigh * of, digits = Words.WidthOf(now, small, Weight.Heavy), from = 7 * of + side + digits + 4 * of;
+            Sign(People.Signs.Of(skill), Line.Of($"units/skills/{skill}/name"), 7 * of, SkillsAt * of, side);
+            Write(now, small, new(7 * of + side + of, SkillsAt * of, digits, side));
+            Put(new Ruler(Colours.Good) { Full = way }, from, (SkillsAt + SkillsHigh * .25f) * of, Size.X - 8 * of - from, side * .5f);
+            return;
+        }
         (string Icon, Line Name, string To)[] all = [.. rose.Skills.Take(MostSkills).Select(one => (People.Signs.Of(one.Skill), Line.Of($"units/skills/{one.Skill}/name"), Numbers.Rounded(Amount.Of(one.To))))];
         TextSize letters = of > 1.7f && all.Length == 1 ? TextSize.Heading : of > 1.3f ? TextSize.Strong : TextSize.Plain;
         float arrow = (int)letters * .6f, sign = Math.Min(SkillsHigh * of, (int)letters * 1.35f), high = SkillsHigh * of, near = 2 * of;

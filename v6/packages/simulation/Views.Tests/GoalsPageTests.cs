@@ -57,6 +57,9 @@ public sealed class GoalsPageTests
         game.Do(change => change.BeginGoals([(Quest, game.Now.Def(Quest).Steps.Select(step => step.Name).ToSeq())]));
         GoalDoneView done = game.Now.GoalDoneView(Quest);
         Assert.Contains(done.Opens, goal => goal.Key == Prepared);
+        Assert.True(done.Goal is { Wins: not null, Points: > 0 } && done.Goal.Steps.All(step => step.IsDone));
+        Assert.Contains(game.Now.GoalsView().Done, goal => goal.Key == Quest);
+        Assert.All(game.Now.GoalsView().Done, goal => Assert.Null(goal.Now));
         Assert.DoesNotContain(game.Now.GoalsView().Followed.Concat(game.Now.GoalsView().Others), goal => goal.Key == Quest);
     }
 

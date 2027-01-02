@@ -8,16 +8,16 @@ namespace Misfits.Game.Report;
 
 /// <summary>
 /// The right column, the only one that changes its length (points 2915, 2921): quest, side quests, captives, lessons, goods running out. A separator belongs
-/// to the group under it, and goes with it. What doesn't fit gives way in one order: small lines, the remark under the goods, goods, the quest's remark.
+/// to the group under it, and goes with it. What doesn't fit gives way in one order: small lines, the remark under the goods, goods, the quest's remark, the second row of side quests.
 /// </summary>
 internal sealed partial class ReportRight : ReportPart
 {
     public const float Wide = 558, High = 876;
-    private const float Divider = 54, Remark = 82, SmallLine = 32, MoreHigh = MoreButton.High + 10, LeastForest = 120, LeastRoad = 300, Road = 190;
-    private const int MostSides = 4, MostCaptives = 3, MostLessons = 4, LeastGoods = 2;
+    private const float Divider = 54, Remark = 82, SmallLine = 32, MoreHigh = MoreButton.High + 10, LeastForest = 120, LeastRoad = 300, Road = 190, MadeHigh = 62;
+    private const int MostSides = 4, MostCaptives = 3, MostLessons = 4, LeastGoods = 2, MadeBeside = 4, MostRows = 4;
 
     /// <summary>What has been left out so far.</summary>
-    private sealed record Plan(int Goods, int Small, bool HasGoodsRemark, bool HasQuestRemark);
+    private sealed record Plan(int Goods, int SideRows, int Small, bool HasGoodsRemark, bool HasQuestRemark);
 
     private sealed record Group(string Divider, float High, Action<float> Lays);
 
@@ -53,13 +53,16 @@ internal sealed partial class ReportRight : ReportPart
 
     private IEnumerable<Plan> Plans()
     {
-        Plan plan = new(_report.RunningOut.Count, _report.Small.Count, _words.At(SaidBeside.RunningOut) is not null, _words.At(SaidBeside.Quest) is not null);
+        Plan plan = new(_report.RunningOut.Count, MostSides / 2, _report.Small.Count, _words.At(SaidBeside.RunningOut) is not null, _words.At(SaidBeside.Quest) is not null);
         yield return plan;
         while (plan.Small > 0) yield return plan = plan with { Small = plan.Small - 1 };
         yield return plan = plan with { HasGoodsRemark = false };
         while (plan.Goods > LeastGoods) yield return plan = plan with { Goods = plan.Goods - 1 };
         yield return plan = plan with { HasQuestRemark = false };
-        yield return plan with { Goods = Math.Min(plan.Goods, 1) };
+        yield return plan = plan with { Goods = Math.Min(plan.Goods, 1) };
+        // A week with everything in it: what is left out here is still behind "…and N more".
+        yield return plan = plan with { SideRows = 1 };
+        yield return plan with { Goods = 0 };
     }
 
     private IEnumerable<Group> Groups(Plan plan)
@@ -71,12 +74,12 @@ internal sealed partial class ReportRight : ReportPart
         });
         if (_report.SideQuests is { Count: > 0 } sides)
         {
-            bool isMore = sides.Count > MostSides;
-            int rows = (Math.Min(sides.Count, MostSides) + 1) / 2;
+            int most = plan.SideRows * 2, rows = (Math.Min(sides.Count, most) + 1) / 2;
+            bool isMore = sides.Count > most;
             yield return new("divider-cart", rows * DonePart.High + (isMore ? MoreHigh : 0), y =>
             {
-                foreach ((int i, DoneForView done) in sides.Take(MostSides).Index()) Put(new DonePart(Kit, done), i % 2 * (DonePart.Wide + 14), y + i / 2 * DonePart.High, DonePart.Wide, DonePart.High);
-                if (isMore) More(sides.Count - MostSides, y + rows * DonePart.High + 6, () => [.. sides.Select(done => new DonePart(Kit, done))]);
+                foreach ((int i, DoneForView done) in sides.Take(most).Index()) Put(new DonePart(Kit, done), i % 2 * (DonePart.Wide + 14), y + i / 2 * DonePart.High, DonePart.Wide, DonePart.High);
+                if (isMore) More(sides.Count - most, y + rows * DonePart.High + 6, () => [.. sides.Select(done => new DonePart(Kit, done))]);
             });
         }
         if (_report.Captives is { Count: > 0 } captives) yield return new("divider-chain", CaptivePart.High + (captives.Count > MostCaptives ? MoreHigh : 0), y =>
@@ -116,11 +119,26 @@ internal sealed partial class ReportRight : ReportPart
     /// <summary>What is left below is not left empty.</summary>
     private void Foot(float left)
     {
-        if (left >= LeastRoad) Put(new Woodcut("scene-road"), 0, High - (left + Road) / 2, Wide, Road);
-        else if (left >= LeastForest)
+        // First what was made, as far as there is room.
+        int rows = Math.Min(Math.Min(MostRows, (_report.Made.Count + MadeBeside - 1) / MadeBeside), (int)((left - Divider) / MadeHigh));
+        if (rows > 0)
         {
-            float high = InkPiece.HighAt("scene-forest", Wide);
-            Put(new InkPiece("scene-forest"), 0, High - high, Wide, high);
+            float vine = InkPiece.HighAt("divider-tools", Wide), y = High - left + Divider, each = (float)Wide / MadeBeside;
+            Put(new InkPiece("divider-tools"), 0, y - Divider + (Divider - vine) / 2, Wide, vine);
+            foreach ((int i, MadeGood made) in _report.Made.Take(rows * MadeBeside).Index())
+            {
+                float x = i % MadeBeside * each, top = y + i / MadeBeside * MadeHigh;
+                Sign("goods/" + made.Good, made.Name, x, top + 5, 52);
+                Write(Numbers.Change(made.HowMuch), TextSize.Strong, new(x + 58, top + 5, each - 62, 52), ink: Colours.Good);
+            }
+            left -= Divider + rows * MadeHigh;
+        }
+        float forest = InkPiece.HighAt("scene-forest", Wide);
+        bool isTall = left >= LeastRoad + forest;
+        if (left >= LeastRoad) Put(new Woodcut("scene-road"), 0, High - (left + Road + (isTall ? forest : 0)) / 2, Wide, Road);
+        if (isTall || (left >= LeastForest && left < LeastRoad))
+        {
+            Put(new InkPiece("scene-forest"), 0, High - forest, Wide, forest);
         }
     }
 

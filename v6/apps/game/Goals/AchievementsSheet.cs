@@ -4,6 +4,7 @@ using Misfits.Epithets;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
 using Misfits.NewGame;
+using Misfits.Records;
 using Misfits.Session;
 using Misfits.Views;
 
@@ -16,6 +17,9 @@ internal sealed class AchievementsKept(Profile profile)
     public const string Who = "who", Is = "is";
 
     public bool IsAny(Seq<AchievementView> all) => all.Any(one => Of(one) is not null);
+    /// <summary>When and in which company the last step of a goal was done.</summary>
+    public ProfileEntry? Of(GoalView goal) => goal.Steps.Select(step => profile.Find(Kept.NameOf(new StepDone(goal.Key, step.Name)))).OfType<ProfileEntry>().MaxBy(step => step.At);
+
     public ProfileEntry? Of(AchievementView one) => profile.Find(Kept.NameOf(one.Epithet.Key));
 
     /// <summary>The picture of its own news: the one the player has seen, if the newspaper has brought it.</summary>

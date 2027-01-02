@@ -1,6 +1,5 @@
 using Godot;
 using Misfits.Core;
-using Misfits.Game.Fort.Page;
 using Misfits.Game.Fort.Page.Held;
 using Misfits.Game.Fort.Page.Inside;
 using Misfits.Game.Kit;
@@ -19,7 +18,7 @@ internal sealed record EndWeekWays(Playing Playing, Action<Goes> Goes, Action<Id
 internal sealed partial class BigRow : Control
 {
     public const float High = 146;
-    private const float Sign = 84, Said = 98, SaidWide = 290, Things = 396, ButtonWide = 200, ButtonHigh = 84, Card = 88, Gap = 6;
+    private const float Sign = 84, Said = 98, SaidWide = 290, Things = 396, ButtonWide = 200, ButtonHigh = 84, Card = 104, Gap = 6;
     private const int Most = 3;
     private readonly KitTools _kit;
     private readonly EndWeekWays _ways;
@@ -92,7 +91,7 @@ internal sealed partial class BigRow : Control
         if (more > 0) Put(new Words(Numbers.Change(Amount.Of(more)), TextSize.Strong, Weight.Heavy) { GivesWay = true }, new(x + 2, High / 2 - 20, Size.X - ButtonWide - x - 8, 40));
     }
 
-    private UnitCard Person(PersonView who) => new(_kit, SortBy.Level, who, () => _ways.Person(who.Unit), Card);
+    private NamedCard Person(PersonView who) => new(_kit, who, () => _ways.Person(who.Unit), Card);
 
     private LackTile Good(GoodLacking good) => new(_kit, good, () => _ways.Playing.ShowsGood(good.Good.Key));
 
@@ -123,18 +122,18 @@ internal sealed partial class BigRow : Control
 /// <summary>A good there is too little of: what there is, and what is needed.</summary>
 internal sealed partial class LackTile : Pressable
 {
-    private static readonly Vector2 Whole = new(92, 104);
+    private static readonly Vector2 Whole = new(100, 130);
 
     public LackTile(KitTools kit, GoodLacking good, Action opens) : base(kit, opens)
     {
         (CustomMinimumSize, Size) = (Whole, Whole);
         Tip = new(good.Good.Name);
-        AddChild(new Icon(kit, "goods/" + good.Good.Key, null) { CustomMinimumSize = Vector2.Zero, Position = new(16, 6), Size = new(60, 60), MouseFilter = MouseFilterEnum.Ignore });
-        AddChild(new Words($"{Numbers.Short(good.Has)}/{Numbers.Short(good.Needs)}", TextSize.Plain, Weight.Heavy)
+        AddChild(new Icon(kit, "goods/" + good.Good.Key, null) { CustomMinimumSize = Vector2.Zero, Position = new(11, 8), Size = new(78, 78), MouseFilter = MouseFilterEnum.Ignore });
+        AddChild(new Words($"{Numbers.Short(good.Has)}/{Numbers.Short(good.Needs)}", TextSize.Strong, Weight.Heavy)
         {
             CustomMinimumSize = Vector2.Zero,
-            Position = new(4, 68),
-            Size = new(Whole.X - 8, 32),
+            Position = new(5, 89),
+            Size = new(Whole.X - 10, 34),
             Align = HorizontalAlignment.Center,
             GivesWay = true,
             Ink = Colours.Bad,

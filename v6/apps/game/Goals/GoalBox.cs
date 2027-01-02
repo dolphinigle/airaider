@@ -11,6 +11,7 @@ namespace Misfits.Game.Goals;
 internal sealed partial class GoalBox : PanelContainer
 {
     private const float Wide = 860, Strip = 52, In = 34, Cross = 50;
+    private static readonly Vector2 Gain = new(138, 172);
     private readonly KitTools _kit;
     private readonly GoalActions _acts;
     private readonly Action _closes;
@@ -49,8 +50,11 @@ internal sealed partial class GoalBox : PanelContainer
         WordButton list = goal.Turns is { } turns
             ? new(_kit, goal.IsFollowed ? Line.Of("goals/take-off") : Line.Of("goals/put-on"), () => _acts.Does(turns), goal.IsFollowed || goal.ShowsHow is not null ? Deed.Plain : Deed.Main)
             : new(_kit, Line.Of("goals/list-full-short"), () => { }) { WhyNot = [Line.Of("goals/list-is-full")] };
-        float foot = steps.Position.Y + steps.Size.Y + 20;
+        // What it gives lies at the left, and the buttons stand beside its foot.
+        float gives = steps.Position.Y + steps.Size.Y + 18;
+        foreach ((int at, Gain gain) in GoalGains.Of(goal).Index()) _sheet.AddChild(new LootCard(_kit, gain, Gain) { Position = new(In + at * (Gain.X + 14), gives) });
         Vector2 size = list.GetCombinedMinimumSize();
+        float foot = gives + Gain.Y - size.Y;
         (list.Position, list.Size) = (new(In + inside - size.X, foot), size);
         if (goal.ShowsHow is not null)
         {
@@ -59,9 +63,8 @@ internal sealed partial class GoalBox : PanelContainer
             (shows.Position, shows.Size) = (list.Position - new Vector2(wide.X + 14, 0), wide);
             _sheet.AddChild(shows);
         }
-        StarPoints points = new(_kit, $"{goal.Points}", TextSize.Heading, 44) { Position = new(In, foot + (size.Y - 44) / 2) };
         SignButton cross = new(_kit, "cross", Line.Of("kit/close"), _closes, Cross) { Position = new(Wide - Strip - Cross - 16, 16), Size = new(Cross, Cross) };
-        foreach (Control part in new Control[] { head, steps, points, list, cross }) _sheet.AddChild(part);
+        foreach (Control part in new Control[] { head, steps, list, cross }) _sheet.AddChild(part);
         _sheet.CustomMinimumSize = new(Wide - Strip, foot + size.Y + 26);
     }
 }
