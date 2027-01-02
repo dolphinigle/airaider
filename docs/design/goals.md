@@ -14,7 +14,7 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 - **Unlocked is not appearing** (3017). Unlocked: it stands in the menu. A path is unlocked once its building can be built (`OPENS`, by Prestige) and the path before it is done (4435). Appears: the game opens the card by itself, once, unless the path is completed.
 - **"The first quest" is active when a game starts; up to five goals are active** at the top right with their steps (3014). A card that appears becomes active if there is room; the player can put any goal there or take it away. **A card comes at its moment** (4435, 4437); where two are due at the same moment, the second comes the next week.
 - **Every step counts at any time, also before its path opens, and stays done in every later company** (2987). The deeds are tallied from week 1 and kept outside the saves.
-- **Every path pays the same** (2998): 3 points for making your own character, once. A company starts with 40, so any 20 paths reach the target of 100, and all 61 reach 223.
+- **Every path pays the same** (2998): 3 points for making your own character, once. A company starts with 40, so any 20 paths reach the target of 100, and all 62 reach 226.
 - **Hard** is only a mark. Some paths are done in any order, others in the order written (3001).
 - **The paths never lock the game:** everything can be built and done without them.
 - **A menu of its own, "Goals"** (3077): the open goals as cards, scrolling, and the player's list of up to five at the side; a finished goal is gone from it (3074).
@@ -135,10 +135,15 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 *Your buildings make goods from other goods. You need them for meals, upgrades, quests and clients.* **Unlocked:** when “Introduction to Fame” is done.
 
 **Introduction to Production**: after Introduction to Fame; in order. Appears: when “Introduction to Fame” is done.
-"Each tile makes one good. With too few tiles, work is lost."
+"Buildings make goods every week."
 1. Build the Work Yard
-1. Swap a production tile with another
-1. Buy more tiles for a building
+1. Assign a worker to the Work Yard
+1. Produce wood by ending the week
+
+**Production Tiles**: after Introduction to Production; any order. Appears: when “Introduction to Production” is done.
+"Each tile makes one good. With too few tiles, work is lost."
+- Swap a production tile with another
+- Buy more tiles for a building
 
 **More production**: from 22 Prestige, after Introduction to Production; any order. Appears: when you reach 22 Prestige.
 "Workshops turn goods into better ones."

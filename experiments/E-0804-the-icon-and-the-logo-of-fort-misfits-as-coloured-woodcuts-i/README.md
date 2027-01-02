@@ -22,6 +22,10 @@ Eight drawings on the Codex subscription, the title painting (assets `v6/start/t
 
 None yet: drawn once build 0.6.4 is up.
 
+## State on 2 January, 19:50
+
+Title painting E (4588) is handed to folder 1 as layers: painting, sign, board, icon (`airaider-data/v6-new-company-pieces/title`).
+
 ## Next
 
 Haiku looks (letters right, one thing off on each face, no malformed muzzle); a page with each icon large, at 256, 64 and 32 pixels among other icons, and the logos on light, dark and at 462 x 174; the designer picks.

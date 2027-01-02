@@ -185,5 +185,42 @@
   "kit": "a long-handled well spade with a narrow iron blade and a worn ash shaft",
   "variant": "well spade",
   "work": "Athletics: digs wells and hauls up the earth for the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-6",
+  "name": "Orc jolly firewood splitter",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A booming orc who splits firewood for the whole village and laughs at every log that falls apart.",
+  "personality": "loud, jolly, hearty, tireless, friendly",
+  "expression": "a wide tusked laugh, eyes narrowed with delight",
+  "face": "olive-green skin, a ruggedly handsome adult face with a broad jaw and a flat nose, laugh lines round warm brown eyes, thick dark brows, strong upward ivory tusks, plain bare pointed ears, black-brown hair pulled up into a shaggy topknot, a short dark beard along the jaw",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, olive-green skin",
+  "mark": "",
+  "heightCm": 196,
+  "bulge": "none",
+  "clothingFamily": "armoured, heavy",
+  "clothingSubtype": "short-sleeved chainmail worn as a work shirt",
+  "clothes": "an old short-sleeved silver-grey chainmail shirt, shut over chest and belly, over rolled cream linen sleeves, one brown leather strap across the chest with a square brass buckle, a broad brown belt, leather work bracers, sturdy dark brown canvas work trousers with patched knees, heavy brown boots",
+  "palette": [
+   [
+    "mail grey",
+    "#9da3a7"
+   ],
+   [
+    "saddle brown",
+    "#7c4c23"
+   ],
+   [
+    "linen cream",
+    "#e2d0ad"
+   ]
+  ],
+  "kit": "a big long-handled felling axe with a single broad, scratched blade",
+  "variant": "long-handled felling axe",
+  "work": "Athletics: splits logs and stacks the firewood for the Work Yard"
  }
 ]

@@ -3640,6 +3640,7 @@
 "orc-man/athletics-3": {"attack": {"start": "throw", "blow": "smash", "touches": "wood", "along": [], "loud": "loud"}, "work": "wheels or barrel rolling", "work loud": "normal", "work beside": "", "leisure": ""},
 "orc-man/athletics-4": {"attack": {"start": "whirl", "blow": "smash", "touches": "wood", "along": ["rope", "loose metal"], "loud": "loud"}, "work": "wooden crank or winch", "work loud": "normal", "work beside": "", "leisure": ""},
 "orc-man/athletics-5": {"attack": {"start": "heavy swing", "blow": "smash", "touches": "metal", "along": ["earth"], "loud": "normal"}, "work": "spade into earth", "work loud": "normal", "work beside": "", "leisure": ""},
+"orc-man/athletics-6": {"attack": {"start": "heavy swing", "blow": "smash", "touches": "wood", "along": ["loose metal"], "loud": "loud"}, "work": "axe into wood", "work loud": "normal", "work beside": "", "leisure": ""},
 "orc-man/blood-1": {"attack": {"start": "whirl", "blow": "wrap", "touches": "liquid", "along": [], "loud": "normal"}, "work": "drum beat", "work loud": "normal", "work beside": "low magic hum", "leisure": ""},
 "orc-man/blood-2": {"attack": {"start": "rush", "blow": "wave", "touches": "", "along": ["metal"], "loud": "loud"}, "work": "spell humming", "work loud": "soft", "work beside": "", "leisure": ""},
 "orc-man/blood-3": {"attack": {"start": "whirl", "blow": "lash", "touches": "", "along": [], "loud": "loud"}, "work": "whip crack", "work loud": "loud", "work beside": "low magic hum", "leisure": ""},

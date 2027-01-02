@@ -103,8 +103,16 @@ With E-0763's own scripts, as E-0784 did it (`join.py`, `with763.py`, `sprites.s
 - **Poses and sounds** in E-0646 and E-0758. Three of five came with the same work picture, somebody in the pillory; the captain now balances a full bucket on his sword and the white wolfkin slices flying turnips (`sprites/mend.json`).
 - **Five sheets** on the Codex subscription. The ale wolf's was drawn again: his blow came blade first, not pommel first, and his chest smooth. The blow's line is changed to what fits (`redraw.json`); the chest stays smooth on the small figures although the splash has fur: two finished bare-chested wolfkin (animal-companion-1, blood-5) look the same to Haiku. Left: the captain's pancake looks like a gold coin; the walking legs of three change little.
 
+### The woodcutter into the cast (point 4617)
+
+"orc drawing 1 is good": `up-3`, now `raw/pics/orc-man~athletics-6.png` (the others in `raw/pics/out`, so `edge.py` and `swing.py` no longer find them in `raw/pics`). He is "Orc jolly firewood splitter" in row, line and pose; his family is the unit table's "wild barbarian" ("boisterous warlord" stands among its people). He went the same way alone: `ONE=orc-man/athletics-6` before `join.py`, `with763.py`, `sprites.sh` and `effects.sh`, with files of his own (`rows-orc-man`, `E-0806-orc-man.json`). Background Laborer, right at once.
+
+- **The gate:** his sheet would have been the 31st pilot picture. The whole table was written, read by a fresh reader and accepted by then (4583 for five, 4617 for him), so `art-table.json` names that approval now.
+- **The fresh reader** found the dancer's row a little different from her picture (belt, veil, skirt, brows): mended in E-0564.
+- **His sheet**, drawn once: a normal axe everywhere, the sharp edge leads in the raised swing and is down in the wood in the landed one. Left: in picture 2 he holds one whole log, not two halves.
+
 ## Verdict
 
 ## Next
 
-- [ ] The designer picks a woodcutter (the page: https://claude.ai/artifact/E7GSLzJ8eLHM6V1r1vLyRS). Then his picture becomes `raw/pics/orc-man~athletics-6.png`, its pose goes into `pilot/splash.json`, he leaves `HELD` in `join.py`, and he goes the way below alone (`NOW` must then hold only him: the others are in).
+- [ ] The effects, sway and game files of the five and of the woodcutter (`raw/effects.log`, `raw/effects-one.log`), then their names onto E-0763's `pack-names.txt` for folder 1.

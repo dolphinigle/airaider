@@ -54,6 +54,7 @@ for c, x in enumerate(p.FIX): W[x] = f'r-fix{c // 4}-{c % 4}'
 for i, x in enumerate(p.NEW): W[x] = f'n-{i % 5}-{i // 5}'
 for i, x in enumerate(p.NT): W[x] = f'n-t-{i}'
 W['Skills and attributes', 'Strength'] = 'r-str-0'
+W['Menus and layers', 'Waiting list'] = 'waiting-1-2'  # D-1103 point 4610
 PLAIN = {n: f'b-{i % 14:02}-{i // 14}' for i, n in enumerate(p.BLD)}  # every building without a sign
 PLAIN |= {'Laundry': 'r-pal-0', 'Captive Classroom': 'r-pal-1'}
 for n in p.BLD: W['Buildings', n] = 'on-' + n.lower().replace(' ', '-').replace("'", '')  # on its family's sign (signs.py)

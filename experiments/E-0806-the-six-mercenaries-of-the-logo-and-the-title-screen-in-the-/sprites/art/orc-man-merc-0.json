@@ -1,0 +1,38 @@
+[
+ {
+  "id": "orc-man/athletics-6",
+  "who": "A towering, massively muscled olive-green orc man with a small dark topknot, scruffy beard, two short white tusks and a big long-handled felling axe",
+  "idle": "He holds out a big armful of firewood to the viewer, grinning warmly, axe on his back.",
+  "sad": "He sadly presses two halves of a split log back together, shoulders drooping.",
+  "leisure": "He sits on a chopping block, whittling a tiny laughing orc from kindling, quietly delighted.",
+  "rest": "He sits slumped against a small woodpile, snoring happily, a bark chip on his nose.",
+  "talk": "He holds a log up to his ear and knocks on it, chatting merrily to the right.",
+  "angry": "He snaps a thick branch over his raised knee, bellowing with rage.",
+  "surprised": "He reels back gaping at his bare axe handle as the axe head flies off above him.",
+  "torn": "chainmail shirt burst open across the chest, one sleeve gone, trouser legs in shreds",
+  "celebrate": "He juggles three logs high above his head, roaring with laughter.",
+  "a": "He holds the axe high overhead with both hands, laughing, a short upright log on the block before him.",
+  "b": "He bends over the block, axe swung down with both hands through the short log, its halves falling apart, laughing.",
+  "other": "",
+  "windup": "He twists far back to the left, a whole log drawn up behind his shoulder in both hands, grinning fiercely.",
+  "attack": "He lunges far to the right, swinging the whole log sideways at full stretch with both hands, roaring.",
+  "carry": "Firewood bundle on left shoulder, axe in right hand",
+  "swing": "right",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "wood",
+    "along": [
+     "loose metal"
+    ],
+    "loud": "loud"
+   },
+   "work": "axe into wood",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ }
+]

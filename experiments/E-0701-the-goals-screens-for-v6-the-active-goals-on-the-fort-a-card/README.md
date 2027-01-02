@@ -83,3 +83,5 @@ The goals Changing sides, One of us and Thrall recovery (E-0771). Same style wor
 ## Three more goals (2 January 2027, D-1103 point 4421)
 
 `goals-10`, one drawing, taken: **A real fighter** (q10: a woman with a sword against a wolf, a cook beside her with a frying pan), **Battle items** (q9: a man throwing a bomb, flasks and scrolls on his belt), **Learning a skill** (e6: a teacher sets a pupil's elbow right at a straw dummy). Concepts in `goal-pictures.py` `NEW2`, cut by `goal-cut.py`. Haiku: all adults, nothing wrong or cut off.
+
+**2 January 2027 (D-1103 points 4603 to 4616):** the moving "Goal complete" is accepted: https://claude.ai/artifact/D8mboqiH1ykc1DRbtwussz, source `airaider-data/goal-complete-page/`; its garland without the sun (`garland-bare`) and the sun alone (E-0804 `goal-sun`), the woodcut for the foot of the Goals page (`goals-foot`) are in the assets, `v6/goals/`. The woodcut of the new goal Production Tiles: `goal-i4`, cut by `goal-cut.py`.

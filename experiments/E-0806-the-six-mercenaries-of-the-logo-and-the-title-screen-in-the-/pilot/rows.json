@@ -122,14 +122,14 @@
   "twist": "A fiery Indian veil dancer who throws her whole heart into every dance and laughs out loud.",
   "personality": "fiery, joyful, generous, proud, tireless",
   "expression": "a wide, delighted laugh, eyes shining",
-  "face": "an Indian face with warm brown skin, a smooth oval shape, large dark brown eyes under full black brows, a small straight nose, full lips, very long, full, wavy black-brown hair, loose over the shoulders and covering the ears",
+  "face": "an Indian face with warm brown skin, a smooth oval shape, large dark brown eyes under thin arched dark brows, a small straight nose, full lips, very long, full, wavy black-brown hair, loose over the shoulders and covering the ears",
   "body": "toned",
   "bodyText": "a toned build, the sporty girl archetype: slim, firm and fit, a flat stomach with only a hint of muscle, slim firm arms; warm brown skin over her bare midriff, shoulders and arms",
   "mark": "",
   "heightCm": 167,
   "clothingFamily": "revealing",
   "clothingSubtype": "a midriff top over a full-length wrap skirt",
-  "clothes": "a firmly covering red silk dancer's top edged with gold beads, bare midriff, a low gold-medallion hip belt, a long swirling red wrap skirt over ochre and cream layers with a beaded gold hem, gold bangles on both wrists and one upper arm, a thin gold neck chain, gold anklets, bare feet",
+  "clothes": "a fitted red silk bandeau top edged below with round gold discs, bare midriff, a low hip belt of gold coins over a red sash, a long swirling crimson wrap skirt with a gold-bordered hem over cream and gold ruffled layers, gold bangles, a plain gold band on one upper arm, a thin gold neck chain, gold anklets, bare feet",
   "palette": [
    [
     "dancer's red",
@@ -144,7 +144,7 @@
     "#ece4b1"
    ]
   ],
-  "kit": "a long flowing veil of red silk",
+  "kit": "a long, semi-sheer crimson veil with a gold border",
   "variant": "long flowing red silk veil",
   "work": "Artistry: lively veil dances for the tavern crowd",
   "heritage": "indian",
@@ -193,9 +193,9 @@
   "group": "athletics",
   "job": "Athletics (work skill)",
   "id": "athletics-6",
-  "name": "Orc big-tree woodcutter",
+  "name": "Orc jolly firewood splitter",
   "archetypeFamily": "wild barbarian",
-  "twist": "A booming orc woodcutter who fells the biggest trees and laughs as each one comes down.",
+  "twist": "A booming orc who splits firewood for the whole village and laughs at every log that falls apart.",
   "personality": "loud, jolly, hearty, tireless, friendly",
   "expression": "a wide tusked laugh, eyes narrowed with delight",
   "face": "olive-green skin, a ruggedly handsome adult face with a broad jaw and a flat nose, laugh lines round warm brown eyes, thick dark brows, strong upward ivory tusks, plain bare pointed ears, black-brown hair pulled up into a shaggy topknot, a short dark beard along the jaw",
@@ -223,6 +223,6 @@
   ],
   "kit": "a big long-handled felling axe with a single broad, scratched blade",
   "variant": "long-handled felling axe",
-  "work": "Athletics: fells big trees and chops the timber for the Work Yard"
+  "work": "Athletics: splits logs and stacks the firewood for the Work Yard"
  }
 }
