@@ -22,8 +22,8 @@ The designer's order: D-1103 point 4487. Today 36 people party there, two for ea
 
 ## Result
 
-None yet. Paused on 2 January at 13:11 for the quiet hour of build 0.6.4, in its first race.
+2 January, 14:28: the table is written, 810 rows, all 165 archetypes used, none more than 7 times, about $4. A fresh reader reads it (`read.json`).
 
 ## Next
 
-Start `write.py` again after the quiet hour; draw two sheets first and show them with the table, then the rest.
+Put the reader's mends in, `art-table.json`, then after build 0.6.4 is up two sheets first, shown with the table, then the rest.
