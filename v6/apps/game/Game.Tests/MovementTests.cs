@@ -39,11 +39,10 @@ public sealed class MovementTests
     [InlineData(16)]
     public void AtHomeNothingSaidCoversAPrizeOrWhatWasLearned(int prizes)
     {
-        const float Button = 330;
-        (Vector2 learned, Vector2 prize) = (new(580, 128), HomeLayout.PrizeSize(prizes, Button));
-        Rect2 said = HomeLayout.Said(learned, prize.Y), page = new(0, 0, BattleStage.Wide, BattleStage.High), button = HomeLayout.Button(new(Button, 90));
+        (Vector2 learned, Vector2 prize) = (new(580, 128), HomeLayout.PrizeSize(prizes));
+        Rect2 said = HomeLayout.Said(learned, prize.Y), page = new(0, 0, BattleStage.Wide, BattleStage.High), button = HomeLayout.Button;
         Assert.True(said.Size.Y > 450);
-        Assert.All(Enumerable.Range(0, prizes).Select(number => HomeLayout.Prize(number, prizes, prize, Button)), box => Assert.True(page.Encloses(box) && !box.Intersects(said) && !box.Intersects(button)));
+        Assert.All(Enumerable.Range(0, prizes).Select(number => HomeLayout.Prize(number, prizes, prize)), box => Assert.True(page.Encloses(box) && !box.Intersects(said) && !box.Intersects(button)));
         Assert.All(Enumerable.Range(0, 3).Select(number => HomeLayout.Learned(number, 3, learned)), box => Assert.True(page.Encloses(box) && !box.Intersects(said)));
     }
 }

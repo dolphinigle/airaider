@@ -280,7 +280,8 @@ internal abstract partial class Scene : Control
     {
         const double Long = 3.6;
         // Those who did it are among those who celebrate (D-1103, film 4): "people/wolfkin-man/melee-2".
-        Title.Play(Tools, Time, Front, At, "quest-complete", Tools.Kit.Book.Say(Line.Of("playback/won")), stays: Long, among: [.. Tools.Squad.Select(sheet => sheet.Split('/')[1])]);
+        Title.Play(Tools, Time, Front, At, "quest-complete", Tools.Kit.Book.Say(Line.Of("playback/won")), stays: Long, among: [.. Tools.Squad.Select(sheet => sheet.Split('/')[1])],
+            treasures: [.. new[] { 1, 2 }.Select(number => $"treasures/{Tools.Show.Quest.Place}-{number}")]);
         Time.At(At, () =>
         {
             Front.AddChild(new Snips());
