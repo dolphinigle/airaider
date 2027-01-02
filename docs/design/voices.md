@@ -183,7 +183,7 @@ The bar for all others. The direction stands in brackets; the fights have those 
 | Hurt | "Ngh!" "Agh!" "Gah!" | "Ngh!" "Argh!" "Gah!" | "Ngh!" "Argh!" "Oof!" | "Ngh!" "Agh!" "Gah!" |
 | Knocked out | "This isn't... over..." | "Told you... so..." | "Fetch... my doctor..." | "I won't... kneel..." |
 
-Hear them: https://claude.ai/artifact/QJ7bu8j4NATZmsorYmuDWe
+Hear them: https://claude.ai/artifact/3tNjTv9fhh4fKQRafRYjJF
 
 ## 9. Recording
 
