@@ -9375,3 +9375,5 @@ Next: the remaining concept art (concept-art.md section 7).
 4693. **The quest board and the squad page are accepted as repainted** (2 January 2027, the designer, to folder 4, on the mocks of 4689). Verbatim: "yup the quest board and assignment looks goo dnow". The pictures: `screens/quest-11-board.jpg`, `screens/quest-12-squad.jpg`; for the look and the layout they go before `quest-1`, `quest-2` and `quest-3`.
 
 4694. **An event's popup says why it happened, where there is a known cause** (2 January 2027, the designer, to folder 4, playing 0.6.5; for folder 1; with 4692). Verbatim: "for minor events / events, if you click the popup it should tell why you are getting this, if there are any known trigger" / "(for example, proud merc)".
+
+4695. **Coming back to the fort always shows the plain fort, never Build** (2 January 2027, the designer, to folder 4, playing 0.6.5; for folder 1). Verbatim: "when you re0enter fort menu from any screen it should default to the base one, even when you were from build".
