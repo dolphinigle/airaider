@@ -89,9 +89,9 @@ Everything is filled in when it opens; one click begins (2925).
 
 ### Name and flag
 
-- The name is filled in from 24 ideas, dice deal another, 28 letters, changed at any time, told to the AI (1617). Built in v5.
+- The name is filled in from 24 ideas, dice deal another, 28 letters, told to the AI (1617). **Changed later only from the Gate's page, after its tier-2 upgrade "Sign and Flagpole", then as often as you like for free (4702; before that at any time).** Built in v5.
 - Each company has its own flag and the fort flies it (2812, 2817). **It is a background motif and an emblem, 100 of each to pick from** (2902, 3623). Code makes the waving cloth from the drawn pieces: [flag-art.md](flag-art.md).
-- **Six picks** (2908, 3624): the motif, the emblem, two colours for the cloth, one for the emblem, and the emblem's size, a slider with limits (50% to 125%). 16 fixed colours that suit the game; the emblem always has a dark outline. One die for the whole flag. All of it is open from the start, does nothing but show who you are, and can be changed at any time for free.
+- **Six picks** (2908, 3624): the motif, the emblem, two colours for the cloth, one for the emblem, and the emblem's size, a slider with limits (50% to 125%). 16 fixed colours that suit the game; the emblem always has a dark outline. One die for the whole flag. All of it is open from the start, does nothing but show who you are, and can be changed later as the name can (4702).
 
 ### The scenario
 
