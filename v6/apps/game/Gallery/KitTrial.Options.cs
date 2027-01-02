@@ -18,7 +18,7 @@ internal sealed partial class KitTrial
         await Settle();
         await Press(Line.Of("menu/options"));
         await Settle();
-        LevelSlider music = All<LevelSlider>().First();
+        LevelSlider music = All<LevelSlider>().ElementAt(1);
         music.GrabFocus();
         await Key(Godot.Key.Left);
         Must(new KeptOptions(file).Now.Music == new AppOptions().Music - 5, "the music gets quieter, and stays so", new KeptOptions(file).Now.Music);
