@@ -73,3 +73,19 @@ About 800 pictures a season, 3,200 in all, a minute each. Old faults mended on t
 **The designer's page** (`airaider-data/panorama-near/`, its sources here): `light.py` makes light copies, `pack.py` one file a land, `shots.mjs` looks at it in Chrome. `pages.py`: three pages with one menu, since an artifact holds 256 MiB (slugs aa8b359f-9a14-46a6-b8df-9cd12f0ac4a9, 3df5bd78-2507-41db-9823-8bb66b325246, fdb08534-ecab-41d1-9514-dfa971dcc36f).
 
 **Result (2 January 2027, 07:45):** all 56 lands and seasons drawn, 3,176 pictures in use and about 310 drawn again, from 44% to 62% of the Codex week. Each was looked at by Haiku in seven views; the assets hold what was joined, file by file. Left as they are: a soft patch in the Desert's old deep painting under the Gate; foam in the Waterside's sea round an islet, seen apart from it from very high; a stone slab on the Marsh's path; all three in the old accepted paintings.
+
+## Mended land by land after the designer's look (2 January 2027; point 4457): summer first
+
+**State:** accepted: Plains, Taiga (its other three seasons are drawn and wait for a look), Marsh, Tundra, Volcanic. Mended, wait for a look: Savanna, Waterside, Hills (quick version), Mountains, Wasteland, Riverlands (rough ground), Desert (rough ground). Forest: three new concepts wait for a choice (https://claude.ai/artifact/3aHHJFJ8sY7zjMSE5RzL1e); Jungle after it, the same way. **Assets `v6/land-near` still hold the old versions:** export only after the designer's yes, then the other seasons.
+
+**What was learned**
+- Count layers from the front. A higher factor is nearer.
+- Show a rough version before drawing in detail.
+- A painted layer pressed flat looks squashed wherever things stand on it. What works: the bare ground painted flat anew, with the standing things as pieces of their own on top.
+- What crosses several pieces (a cliff, a waterfall, a hillside) is painted whole in one picture first, then cut. Pieces that each paint their own part do not meet.
+- A ground painted anew moves its water: run `ashore.py` after it (Riverlands: 44 of 145 things had their feet in water).
+- When a layer goes down, its mist goes with it.
+
+**Scripts in `all/`, beside those above:** `foot.py` (cut feet painted down), `layer.py` (a layer's missing lower part, or a whole new one), `rim.py` (edges), `floor.py` (one flat floor; Jungle only now), `stand.py` and `parts.py` (a land built from floor, back and separate standing things), `ashore.py`, `draw2.sh` (two attached pictures). In `join.py`: `SET` (how much lower, and the factor), `BIG` (layer enlarged), `NEARER`, `DROP`, `SINK`, `EVEN`. Heavy steps share one lock (`panorama-all/heavy.lock`) and run niced; `NICE=0` for an urgent one.
+
+**Not repeatable from the scripts yet:** these went straight into `out/near.json` and a new `join.py` run would undo them: Hills' `front-quick.webp`, Desert's `ground-bushes.webp` (from `desert-ground/raw/pics/G.png`), Riverlands' `ground-flat.webp` (from `riverlands-ground/raw/pics/G.png`, then `ashore.py`). After a yes, each is recut from its new source and drawn in detail. Waterside's cliff is its piece `b71-0-0.png` and stays.
