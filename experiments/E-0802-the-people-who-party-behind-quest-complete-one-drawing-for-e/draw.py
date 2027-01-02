@@ -15,7 +15,7 @@ HEAD = '''A sheet of {n} separate paper cut-outs for a finished medieval fantasy
 
 {who}
 
-Two rows of three, in that order, evenly spaced, all the same scale, with wide empty space between them: no piece touches another or the edge. Each piece is cut out of paper closely along its outline with a thin cream paper border, each person with two arms and everything held whole; the bottom of each is one straight cut across the thighs. Everything outside the borders is one flat, even, pure magenta, #FF00FF, edge to edge, also in every gap that shows through a piece: no glow, no shadow, no loose paper on it. Nothing in the pieces is pink or purple. No words.
+Two rows of three, in that order, evenly spaced, all the same scale, with wide empty space between them: no piece touches another or the edge. Each piece is cut out of paper closely along its outline with a thin cream paper border, each person with two arms and everything held whole; the bottom of each is one straight cut across the thighs; only someone who stands on their hands or shows a foot is drawn whole, smaller. Everything outside the borders is one flat, even, pure magenta, #FF00FF, edge to edge, also in every gap that shows through a piece: no glow, no shadow, no loose paper on it. Nothing in the pieces is pink or purple; lightning is yellow. No words.
 '''
 def draw(s):
     if stop.is_set() or (here / f'raw/pics/{s}.png').exists(): return

@@ -1,0 +1,500 @@
+[
+ {
+  "id": "orc-man/ranged/firearm",
+  "fault": 5,
+  "why": "the pistol points at his own face",
+  "artConcept": "A rugged dark-green orc man with stubble, a black undercut and a ringed tusk, in an open black leather coat, smirking round a fat cigar, twirling a smoking flintlock pistol on one finger."
+ },
+ {
+  "id": "orc-woman/artistry",
+  "fault": 4,
+  "why": "brush, kiss and a portrait that nobody holds; a second face in a frame",
+  "artConcept": "A curvy jade-green orc woman with glossy black waves and tiny white tusks, in an off-shoulder red gown, paintbrush behind her ear, blowing a kiss to the little clay figure of herself in her hand."
+ },
+ {
+  "id": "orc-woman/magic/dark",
+  "fault": 6,
+  "why": "a grape comes out violet",
+  "artConcept": "A pale grey-green orc woman with a blunt black fringe and heavy eyelids, in a black lace dress with bare shoulders, drily feeding a green grape to a small round shadow imp on her hand."
+ },
+ {
+  "id": "orc-woman/melee/two-handed-heavy",
+  "fault": 4,
+  "why": "an axe blade has no hollow to drink from",
+  "artConcept": "A mountainous dark pine-green orc woman with a shaggy white mane and a scarred eye, in an iron bikini top, grinning fiercely with foam on her chin, clinking a full tankard against her giant axe."
+ },
+ {
+  "id": "orc-woman/ranged/crossbow",
+  "fault": 6,
+  "why": "a bunch of grapes comes out violet",
+  "artConcept": "A curvy grey-green orc woman with a bouncy auburn ponytail, in a laced black leotard, sticking out her tongue and dangling a bunch of green grapes from a string tied to her crossbow bolt."
+ },
+ {
+  "id": "orc-woman/spirit/faith",
+  "fault": 2,
+  "why": "nothing of faith, only a robe; the bells are tied round clasped hands",
+  "artConcept": "A strong, solemn slate-grey orc woman with a plain black braid, in a rough brown robe slipping off one shoulder, a carved wooden moon at her neck, letting out a first shy smile as she shakes a string of little bells."
+ },
+ {
+  "id": "orc-woman/survival",
+  "fault": 7,
+  "why": "food on a stick, the same as the orc man of survival",
+  "artConcept": "A rugged grey-green orc woman with a rough brown tail of hair, in a patched hide bikini top and fur hood, scowling under a garland of daisies, grudgingly beating out a tune on her camp pot with a spoon."
+ },
+ {
+  "id": "elf-man/alchemy",
+  "fault": 3,
+  "why": "only carries bottles and is afraid; no party",
+  "artConcept": "A thin, fair-skinned elf man with pointed ears and rumpled ash-blond hair, in an unbuttoned green lab coat, with a shaky smile, tiptoeing under a wobbling pyramid of party glasses full of smoking blue potion."
+ },
+ {
+  "id": "elf-man/animal-handling",
+  "fault": 1,
+  "why": "a donkey is bigger than the man and makes him small",
+  "artConcept": "A wiry old elf man with pointed ears, sun-browned skin and a short white beard, in a brown wool vest, grumbling at the big speckled turkey under his arm, which is eating the brim of his straw hat."
+ },
+ {
+  "id": "elf-man/magic/lightning",
+  "fault": 3,
+  "why": "wailing in a blanket reads as misery",
+  "artConcept": "A lanky, freckled elf man with pointed ears and frizzy copper hair, in a loose ochre tunic, laughing through big tears of joy as he waves a fizzing sparkler of yellow lightning."
+ },
+ {
+  "id": "elf-man/melee/unorthodox",
+  "fault": 4,
+  "why": "a two-handed scythe and a loaf that nobody holds",
+  "artConcept": "A skinny, chalk-pale elf man with pointed ears and ragged green hair, in a black sleeveless coat, giggling with wide eyes as he shakes his war scythe like a rattle, dozens of silver spoons jingling along its shaft."
+ },
+ {
+  "id": "elf-man/ranged/throwing",
+  "fault": 3,
+  "why": "ogles somebody who is not in the picture, and drools; no party",
+  "artConcept": "A rakish, golden-skinned elf man with pointed ears and shoulder-length chestnut hair, in a wide-open cream shirt, grinning dreamily with red lipstick kisses on both cheeks, a fan of feathered darts in one hand, a wine cup in the other."
+ },
+ {
+  "id": "elf-woman/melee/dual-wield",
+  "fault": 7,
+  "why": "food on two blades: 11 of the 18 dual-wield rows",
+  "artConcept": "An athletic, fair-skinned elf woman with pointed ears and two red side tails, in a fitted white tunic, glaring and blushing, thrusting out one short sword with a bunch of blue flowers tied to its hilt, the other sword hugged."
+ },
+ {
+  "id": "elf-woman/ranged/firearm",
+  "fault": 5,
+  "why": "reads as a gun in her mouth",
+  "artConcept": "A handsome, mature elf woman with pointed ears, brown skin and a silver braid, in an open blue captain's coat, chuckling over a raised tankard, her brass-mouthed blunderbuss on her shoulder, her feathered hat hung over its muzzle."
+ },
+ {
+  "id": "dragonkin-man/nature",
+  "fault": 7,
+  "why": "the third dragonkin man who drinks through a tube (alchemy, blowpipe)",
+  "artConcept": "A soft-bellied moss-green-scaled dragonkin man with flowering vines wound round his dragon's horns and a leafy-finned tail, in a loose brown wrap, lazily munching one of the big orange carrots, leaves and all, that hang in a bunch round his neck."
+ },
+ {
+  "id": "dragonkin-woman/magic/unorthodox",
+  "fault": 4,
+  "why": "loose mirrors in the air, each with a face or the ground in it",
+  "artConcept": "A stunning, honey-skinned dragonkin woman with a human face, silver horns, glossy black hair to her hips and a heavy silver dragon tail, in a silver halter gown, pouting sweetly as she crowns herself with a tall glowing tiara of magic."
+ },
+ {
+  "id": "dragonkin-woman/melee/two-handed-heavy",
+  "fault": 4,
+  "why": "a tiny walnut that lies on nothing and cannot be seen",
+  "artConcept": "A gigantic, fair-skinned dragonkin woman with a human face, thick green horns, a stubby blond tail of hair and a massive plated green dragon tail, in a hide top, frowning hard, tying a big party bow round her warhammer."
+ },
+ {
+  "id": "dragonkin-woman/melee/unarmed",
+  "fault": 4,
+  "why": "\"scar-free\" draws scars",
+  "artConcept": "A powerful, deep-brown dragonkin woman with a human face, swept-back red horns, tight black cornrows and a thick spiked dragon tail, in white hand wraps and a red chest band, grinning, bending an iron bar into a heart."
+ },
+ {
+  "id": "wolfkin-man/cooking",
+  "fault": 3,
+  "why": "cries over onions at work; no party",
+  "artConcept": "A heavyset charcoal wolfkin man with a wolf's head, fur all over and a grey chest, in a striped white apron, scowling under a paper party hat, holding out a huge onion pie, a string of onions round his neck."
+ },
+ {
+  "id": "wolfkin-man/lore",
+  "fault": 3,
+  "why": "alone with a book, no party",
+  "artConcept": "A bony black jackal wolfkin man with a tall-eared jackal's head and fur all over, in a gold collar and white linen wrap, grinning in rapture, hugging a huge ancient book, a wine cup raised, scrolls stuck behind both ears."
+ },
+ {
+  "id": "wolfkin-man/magic/lightning",
+  "fault": 3,
+  "why": "only trembles; no party",
+  "artConcept": "A skinny pale grey wolfkin man with a wolf's head and fur all over, in a blue scarf, with a shaky smile, spilling the beer mug in his paws, his fur puffed into a giant ball crackling with yellow lightning."
+ },
+ {
+  "id": "wolfkin-man/mining",
+  "fault": 3,
+  "why": "envy of somebody not shown, over a crack too small to see",
+  "artConcept": "A dusty dark brown wolfkin man with a wolf's head, fur all over and a lamp between his ears, in a ragged vest, pickaxe on his back, pouting jealously over his armful of foaming stone beer steins."
+ },
+ {
+  "id": "wolfkin-man/ranged/bow",
+  "fault": 6,
+  "why": "a grape comes out violet",
+  "artConcept": "A lithe black wolfkin man with a wolf's head, fur all over and one torn ear, in a dark hooded half-cloak, longbow on his back, coolly catching a tossed green grape in his open jaws."
+ },
+ {
+  "id": "wolfkin-man/ranged/unorthodox",
+  "fault": 7,
+  "why": "weapon in the teeth, as the wolfkin man with the throwing disc",
+  "artConcept": "A big soft grey and cream wolfkin man with a wolf's head, fur all over and a floppy brown fringe, in a loose ochre vest, dreamily stirring the punch bowl in his arm with his own painted boomerang."
+ },
+ {
+  "id": "wolfkin-woman/artistry",
+  "fault": 3,
+  "why": "judges a vase, unimpressed; no joy or joke",
+  "artConcept": "A slim, fair-skinned wolfkin woman with a human face, white wolf's ears and tail and a coiled platinum bun, in a strapless black gown, chisel behind her ear, eyebrow raised behind a monocle, sipping sparkling wine from her small marble vase."
+ },
+ {
+  "id": "wolfkin-woman/melee/dual-wield",
+  "fault": 7,
+  "why": "food on both blades, as the wolfkin man of the same style",
+  "artConcept": "A strapping, bronze-skinned wolfkin woman with a human face, brown wolf's ears and tail and a high dark ponytail, in a cropped mail top, boasting loudly, a cutlass on each shoulder, dozens of winner's ribbons pinned all over her mail."
+ },
+ {
+  "id": "wolfkin-woman/melee/polearm",
+  "fault": 4,
+  "why": "bends under a spear that she must hold herself; cannot be seen from the front",
+  "artConcept": "A supple, olive-skinned wolfkin woman with a human face, grey-brown wolf's ears and tail and loose hair to her hips, in a fringed green top, dancing with closed eyes, her spear across her shoulders, ribbons and bells tied along it."
+ },
+ {
+  "id": "wolfkin-woman/nature",
+  "fault": 6,
+  "why": "blackberries and their stains come out violet",
+  "artConcept": "A soft, round-hipped, brown-skinned wolfkin woman with a human face, cream wolf's ears and tail and fluffy black hair, in a dress of ivy, smiling with bulging cheeks, a heaped basket of red strawberries in her arms."
+ },
+ {
+  "id": "wolfkin-woman/roguery",
+  "fault": 4,
+  "why": "from the front nobody sees what is behind her back",
+  "artConcept": "A sweet-looking, fair-skinned wolfkin woman with a human face, fox-red ears and tail and wavy orange hair, in a modest grey hood over a low black bodice, batting her eyelashes, hand on heart, a stolen roast chicken under her arm."
+ },
+ {
+  "id": "catfolk-man/leadership",
+  "fault": 6,
+  "why": "a bunch of grapes comes out violet",
+  "artConcept": "A magnificent golden lion catfolk man with a lion's head, fur all over and a vast red-gold mane, in an open white and gold general's coat, baton in hand, lowering a bunch of green grapes into his mouth."
+ },
+ {
+  "id": "catfolk-man/melee/dual-wield",
+  "fault": 1,
+  "why": "a tall meat spit on its own stand; also food and two swords again",
+  "artConcept": "A bulky orange tiger catfolk man with a tiger's head and striped fur all over, in a white sash and bronze armbands, two curved swords on his back, cheeks bulging, blissfully holding a heaped plate of grilled fish in each paw."
+ },
+ {
+  "id": "catfolk-man/melee/two-handed-heavy",
+  "fault": 4,
+  "why": "loose sweets in the air under a pot that hangs from nothing",
+  "artConcept": "A massive dark-maned lion catfolk man with a lion's head and brown fur all over, in heavy white and steel armour, utterly stern, greathammer in his fists, sweets and shards of a smashed clay party pot stuck all over his mane."
+ },
+ {
+  "id": "catfolk-man/ranged/crossbow",
+  "fault": 4,
+  "why": "cutting cheese with a crossbow string cannot be read or held",
+  "artConcept": "A spare, hard-eyed puma catfolk man with a puma's head, grey-brown fur all over and a notched ear, in a neat black leather jacket, crossbow on his shoulder, drily raising a small glass, a curled paper streamer hanging over one ear."
+ },
+ {
+  "id": "catfolk-man/ranged/throwing",
+  "fault": 4,
+  "why": "holds his coat open and a cupcake too",
+  "artConcept": "A twitchy spotted leopard catfolk man with a leopard's head and fur all over, in a long open brown coat lined with throwing knives, ears flat, sniffing suspiciously at the cupcake in his paw."
+ },
+ {
+  "id": "catfolk-man/ranged/unorthodox",
+  "fault": 5,
+  "why": "\"young-hearted\" draws him young",
+  "artConcept": "A bouncy, broad-shouldered orange tiger catfolk man with a tiger's head and striped fur all over, in a short blue vest, leaping after the fluttering red ribbons on his own whirling bolas."
+ },
+ {
+  "id": "catfolk-woman/leadership",
+  "fault": 6,
+  "why": "\"rosy-red\" hair comes out pink",
+  "artConcept": "A haughty, fair-skinned catfolk woman with a human face, fluffy white cat's ears and tail and copper-red ringlets, in a huge medal-covered general's coat over a satin bodice, blushing, hand held out to be kissed."
+ },
+ {
+  "id": "catfolk-woman/lore",
+  "fault": 3,
+  "why": "sneezes at work, pages loose in the air; no party",
+  "artConcept": "A lean, light-brown-skinned catfolk woman with a human face, grey cat's ears and a puffed tail, bushy brown hair, in a wrinkled blue scholar's robe, giggling over a sliding armful of fat books, a cream cake squashed between them."
+ },
+ {
+  "id": "northerner-man/animal-handling",
+  "fault": 1,
+  "why": "a pony is bigger than the man and makes him small",
+  "artConcept": "A sturdy Nordic man with freckled fair skin, straw-blond hair and a short beard, in an open cream shirt, a halter rope over his shoulder, laughing with a fat brown hen under each arm, one wearing his green hat."
+ },
+ {
+  "id": "northerner-man/crafting",
+  "fault": 3,
+  "why": "at work on a figurehead; no party",
+  "artConcept": "A rawboned Nordic man with pale skin and a wild copper beard full of sawdust, in a leather tool belt and open grey shirt, grinning madly as he offers his beer mug to the carved wooden dragon's head under his arm."
+ },
+ {
+  "id": "northerner-man/lore",
+  "fault": 7,
+  "why": "about nine of the 45 Northern men have their joke in the beard",
+  "artConcept": "A heavy Nordic man with pale skin, round spectacles and a short ash-grey beard, in a loose brown robe, a quill behind his ear, reading a thick book with one eyebrow up, mug resting on his belly."
+ },
+ {
+  "id": "northerner-man/ranged/crossbow",
+  "fault": 7,
+  "why": "herring again, as on the Northern spear",
+  "artConcept": "A sharp-nosed Slavic man with fair skin, tousled ginger hair and pale green eyes, in an unbuttoned blue peasant shirt, snickering over a crossbow loaded with a big fluffy feather duster."
+ },
+ {
+  "id": "northerner-man/spirit/draconic",
+  "fault": 7,
+  "why": "the joke in the beard again",
+  "artConcept": "An old Nordic man with wrinkled ruddy skin, bushy brows and a long white beard, in a scaly blue cloak, wagging his finger at the small glowing blue sea-dragon spirit on his arm, which is smoking his pipe."
+ },
+ {
+  "id": "northerner-man/survival",
+  "fault": 3,
+  "why": "coolly cuts bacon; no joy or joke",
+  "artConcept": "A hard Slavic man with wind-chapped skin, cold blue eyes and dark blond stubble, in a wolf-fur hat and open sheepskin over chest hair, coolly raising a drinking horn, a whole slab of bacon on his hunting knife."
+ },
+ {
+  "id": "northerner-woman/animal-handling",
+  "fault": 1,
+  "why": "a reindeer is bigger than the woman and makes her small",
+  "artConcept": "A hearty Nordic woman with wind-pinked cheeks and two thick blond plaits, in a laced blue bodice, lead rope at her belt, laughing with both arms round a fat grey seal that wears a collar of bells."
+ },
+ {
+  "id": "northerner-woman/melee/dual-wield",
+  "fault": 4,
+  "why": "two swords in two hands and a giant loaf that nobody holds; food on two blades again",
+  "artConcept": "A thick, motherly Nordic woman with rosy skin, a greying blond crown braid and strong bare arms, in a low brown dress and mail collar, two short swords crossed on her back, firmly holding out two steaming bowls of soup."
+ },
+ {
+  "id": "northerner-woman/melee/unorthodox",
+  "fault": 7,
+  "why": "dances with her weapon, as the Northern woman with the zweihander; war club or fish, unclear",
+  "artConcept": "A lanky Nordic woman with pale skin, faraway blue eyes and a bird's nest of cream-blond hair, in a patchwork dress, smiling at nothing, hugging the giant frozen swordfish she fights with, ribbons tied along its nose."
+ },
+ {
+  "id": "northerner-woman/melee/weapon-and-shield",
+  "fault": 6,
+  "why": "beet soup is magenta",
+  "artConcept": "A plump, strong Slavic woman with red cheeks and a loose flame-red plait, in scale mail over a low blouse, sabre at her hip, blissfully slurping cabbage soup from her upturned round shield."
+ },
+ {
+  "id": "westerner-man/artistry",
+  "fault": 3,
+  "why": "only gazes at a statue; no party",
+  "artConcept": "A lean Roman man with fair skin, black curls and bright grey eyes, in a clay-smeared cream tunic off one shoulder, chisel in his belt, one arm round a marble hero's bust, adoringly lifting his wine cup to its lips."
+ },
+ {
+  "id": "westerner-man/intimidation",
+  "fault": 2,
+  "why": "a closed hood hides the face and the people",
+  "artConcept": "A huge, bare-chested European man with fair skin, brown curls and a wide frozen smile, in a pushed-back black executioner's hood, thick leather belts and spiked cuffs, daintily waving a little red paper flag."
+ },
+ {
+  "id": "westerner-man/melee/unarmed",
+  "fault": 4,
+  "why": "a ham that hangs from nothing",
+  "artConcept": "A burly European man with fair skin, a slick middle parting and a curled brown moustache, bare-chested in striped boxing trousers, holding up a big ham by the bone and staring it down, his other fist cocked."
+ },
+ {
+  "id": "westerner-man/negotiation",
+  "fault": 4,
+  "why": "three hands, and the joke is behind his back",
+  "artConcept": "A smooth Roman man with fair skin, silver-flecked black hair and a broad smile, in a red-bordered white toga, a treaty scroll under his arm, holding out an olive branch, the fingers of his other hand crossed on his hip."
+ },
+ {
+  "id": "westerner-man/spirit/fae",
+  "fault": 6,
+  "why": "glowing flowers without a colour come out pink",
+  "artConcept": "A handsome, dazed European man with fair skin, wavy auburn hair and glowing green eyes, in an unlaced cream shirt, smiling blissfully, big furry donkey ears and a crown of glowing gold fairy flowers on his head."
+ },
+ {
+  "id": "westerner-woman/lore",
+  "fault": 3,
+  "why": "marks mistakes on a sheet, and draws writing; no party",
+  "artConcept": "A pointy-nosed European woman with fair skin, a monocle and a severe brown centre parting, in a high-waisted grey dress, smugly beating time in the air with an enormous goose quill, a fat closed book under her arm."
+ },
+ {
+  "id": "westerner-woman/roguery",
+  "fault": 1,
+  "why": "\"handing back\" needs the owner and the story",
+  "artConcept": "A slinky European woman with fair skin, sharp green eyes and short black waves, in a grey catsuit with an open neck and lockpick belt, pouting virtuously over an armful of silver candlesticks, a big gift bow tied on each."
+ },
+ {
+  "id": "westerner-woman/spirit/fae",
+  "fault": 6,
+  "why": "glowing roses without a colour come out pink",
+  "artConcept": "A lovely, drowsy European woman with fair skin and honey-brown hair flowing to her hips, in a loose white gown, asleep standing up, smiling, wrapped in a bower of glowing white fairy roses."
+ },
+ {
+  "id": "easterner-man/alchemy",
+  "fault": 3,
+  "why": "stares at a pill too small to see; no party",
+  "artConcept": "A thin Chinese man with light skin, ink-dark hair in a messy knot and a wispy beard, in a soot-marked grey robe, smoking gourd on his hip, wine cup raised, enraptured by the orange-sized golden pill in his chopsticks."
+ },
+ {
+  "id": "easterner-man/melee/polearm",
+  "fault": 5,
+  "why": "red face, long black beard, green and gold armour and glaive: this is Guan Yu, a god people pray to",
+  "artConcept": "A majestic Chinese man with light-tan skin, grey temples and a short forked beard, in blue and bronze general's armour, glaive hugged in one arm, courteously lifting his plumed helmet, a wine flask tied to the blade."
+ },
+ {
+  "id": "easterner-man/negotiation",
+  "fault": 5,
+  "why": "\"fox-eyed\" with a pencil moustache is a caricature",
+  "artConcept": "A smiling, handsome Chinese man with fair skin, one raised eyebrow and a smooth black topknot, in a black and gold silk merchant's robe, a contract in his sash, fanning himself with a spread of fat red gift envelopes."
+ },
+ {
+  "id": "easterner-man/spirit/fae",
+  "fault": 5,
+  "why": "\"slant\" beside a Japanese face reads as an insult",
+  "artConcept": "A pretty, sly-smiling Japanese man with fair skin and loose cream-blond hair, in a white kimono sliding off both shoulders, a green leaf on his head, hugging one of his glowing fox-glamour tails."
+ },
+ {
+  "id": "easterner-woman/lore",
+  "fault": 4,
+  "why": "scroll, dumpling and ink pot in two hands",
+  "artConcept": "A wispy Chinese woman with pale skin, big round spectacles and brushes stuck in her black hair, in a loose white hanfu, lost in a bamboo scroll, absently sipping from her ink pot, lips and chin black with ink."
+ },
+ {
+  "id": "easterner-woman/magic/blood",
+  "fault": 5,
+  "why": "\"doll-perfect\" draws a doll; the rules forbid it",
+  "artConcept": "A tall, flawless Japanese woman with snow-pale skin, a straight-cut black fringe and hair to her hips, in a black kimono off her shoulders, smiling adoringly, glowing crimson butterflies streaming from her cupped hands."
+ },
+ {
+  "id": "easterner-woman/ranged/firearm",
+  "fault": 5,
+  "why": "a whole face black with white eyes is a blackface picture",
+  "artConcept": "A tall Japanese woman with fair skin and a long dark ponytail blown straight back, in an open black coat and chest wrap, holding a smoking matchlock, expressionless, her head and shoulders covered in confetti and paper streamers."
+ },
+ {
+  "id": "easterner-woman/spirit/holy",
+  "fault": 6,
+  "why": "a grape comes out violet",
+  "artConcept": "A severe Chinese woman with fair skin, straight brows and a gold-crowned black topknot, in high-collared white armour, trying not to smile as she feeds a green grape to the phoenix of solid golden light on her arm."
+ },
+ {
+  "id": "southerner-man/alchemy",
+  "fault": 5,
+  "why": "\"groaning with pleasure as he licks\" is too sexual",
+  "artConcept": "A bronzed Mediterranean man with olive skin, glossy dark curls and full lips, in a white linen shirt open to the waist, flushed and smiling with closed eyes, hugging his tall glass still and sipping golden lemon liqueur from its spout."
+ },
+ {
+  "id": "southerner-man/animal-handling",
+  "fault": 1,
+  "why": "a camel is far bigger than the man and makes him small",
+  "artConcept": "A lean desert man with brown skin, a trimmed black beard and a loosening blue turban, in an open cream robe, lead rope in hand, scowling and blushing as the grown desert fox round his neck licks his cheek."
+ },
+ {
+  "id": "southerner-man/crafting",
+  "fault": 5,
+  "why": "\"fresh-faced\" draws him young",
+  "artConcept": "An eager, broad-chested Mediterranean man with olive skin and short dark brown curls, in a scorched leather apron and no shirt, cheeks bursting, blowing a huge, wobbly green glass bottle from a glassblower's pipe."
+ },
+ {
+  "id": "southerner-man/doctor",
+  "fault": 3,
+  "why": "treats himself; no party or joke",
+  "artConcept": "A solid, mature Indian-style man with brown skin, a grey-flecked moustache and a shaved head, in a plain white wrap, medicine bottles on his belt, matter-of-factly winding a clean bandage round a cracked coconut."
+ },
+ {
+  "id": "southerner-man/intimidation",
+  "fault": 5,
+  "why": "bone in the hair and necklace of fangs: the old savage caricature",
+  "artConcept": "A giant tribal man with deep tan skin, a thick black topknot and white war paint, in spiked bronze shoulder plates, weeping happily, his paint running, a spiked club tied with party ribbons."
+ },
+ {
+  "id": "southerner-man/leadership",
+  "fault": 5,
+  "why": "\"young-looking\" draws a boy; and who holds the parasol",
+  "artConcept": "A pampered desert prince, a man with light brown skin, a neat black beard and a jewelled white turban, in an open gold coat, sceptre in his sash, lazily twirling his own fringed red royal parasol over his shoulder."
+ },
+ {
+  "id": "southerner-man/magic/elemental",
+  "fault": 5,
+  "why": "red-brown skin, face stripes, hide loincloth and feather headdress: a caricature of Native Americans",
+  "artConcept": "A bold tribal man with tan skin and long black braids, in a green waist wrap, one fist thrown up in a hero's pose, three thick arm rings on it, of flame, ice and stone."
+ },
+ {
+  "id": "southerner-man/melee/dual-wield",
+  "fault": 7,
+  "why": "food on both blades, as the Southern woman of the same style",
+  "artConcept": "A broad desert man with warm brown skin, a short beard and laughing eyes, in an open orange-brown vest and white turban, laughing as he beats time for a dance, clapping the flats of his two curved daggers together."
+ },
+ {
+  "id": "southerner-man/melee/polearm",
+  "fault": 5,
+  "why": "a brown tribal man with a load of bananas reads as an insult",
+  "artConcept": "A colossal tribal man with tan skin, a soft smile and long black hair tied with beads, in a green loincloth, carrying his spear close, holding quite still as a blue parrot on his shoulder tucks a flower behind his ear."
+ },
+ {
+  "id": "southerner-man/melee/single-weapon",
+  "fault": 7,
+  "why": "desert man and little coffee cup, as the Southern man of dark magic; drinks on a flat blade twice",
+  "artConcept": "A haughty desert man with light brown skin, arched brows and a sculpted black beard, in a white and gold robe, little finger out, holding a gaudy paper garland far away on the tip of his scimitar."
+ },
+ {
+  "id": "southerner-man/ranged/throwing",
+  "fault": 5,
+  "why": "red splatter on a white shirt beside axes reads as blood",
+  "artConcept": "A smirking Mediterranean man with tanned skin, a broken tooth and slicked black hair, in a tight white undershirt and belt of throwing axes, arm cocked, a squashy ripe tomato in his fist."
+ },
+ {
+  "id": "southerner-man/spirit/unorthodox",
+  "fault": 5,
+  "why": "clay hair and a skirt of bones on a \"wild\" tribal man: the savage caricature",
+  "artConcept": "A stocky, powerful tribal man with sun-darkened brown skin, a thick black mane and a wide grin, bare-chested in a blue kilt, whooping and stamping, shaking a big rattle of glowing ancestor bones in each hand."
+ },
+ {
+  "id": "southerner-woman/cooking",
+  "fault": 4,
+  "why": "stands behind a pyramid that stands on nothing and hides her",
+  "artConcept": "A soft, round-hipped Indian-style woman with brown skin, dimples and a thick jasmine-strung braid, in a yellow-ochre sari baring her midriff, smiling warmly, holding out a brass tray with a tall golden pyramid of syrupy sweet balls."
+ },
+ {
+  "id": "southerner-woman/magic/unorthodox",
+  "fault": 6,
+  "why": "a grape comes out violet",
+  "artConcept": "A cunning desert woman with golden-tan skin, slanted brows and a high black ponytail, in a cropped dark blue vest and sash, smirking as the glowing henna snake on her arm stretches off to steal a green grape."
+ },
+ {
+  "id": "southerner-woman/melee/polearm",
+  "fault": 1,
+  "why": "a tent is bigger than she is and hides her and the spear",
+  "artConcept": "A shy, slim desert woman with light brown skin, big dark eyes and messy black hair, cosy and smiling under the striped blanket over her head, her tall spear hugged close, a teacup in her hand."
+ },
+ {
+  "id": "southerner-woman/melee/single-weapon",
+  "fault": 7,
+  "why": "drinks through a reed, as the Southern woman of survival",
+  "artConcept": "A breezy Mediterranean woman with sun-browned skin, a gap-toothed grin and a cropped dark mop, in a knotted striped shirt and rolled breeches, scimitar over her shoulder, milk on her chin, raising half a split coconut like a mug."
+ },
+ {
+  "id": "southerner-woman/melee/unarmed",
+  "fault": 4,
+  "why": "\"bruiseless\" draws bruises, the red stains read as blood, the grapes come out violet",
+  "artConcept": "A fierce, muscular Mediterranean woman with olive skin, a proud face and a tied-up black mane, in fist wraps and a short blue tunic, boxing the air while stomping green grapes in a wooden tub."
+ },
+ {
+  "id": "southerner-woman/melee/unorthodox",
+  "fault": 3,
+  "why": "beats a rug in a bad mood; only work",
+  "artConcept": "A broad, mature desert woman with brown skin, a grand nose and a grey-streaked black bun, in a dusty blue robe with sleeves rolled up, glowering under a tiny paper party hat, arms crossed over her giant iron carpet beater."
+ },
+ {
+  "id": "southerner-woman/ranged/firearm",
+  "fault": 4,
+  "why": "\"scar-free\" draws scars",
+  "artConcept": "A dangerous-looking desert woman with tawny skin, sharp kohl and a red headscarf over black curls, in an open black coat and gold bandeau, grinning awkwardly, pouring sugared almonds from her hand cannon."
+ },
+ {
+  "id": "southerner-woman/spirit/nature",
+  "fault": 5,
+  "why": "a brown tribal woman with a monkey and a banana reads as an insult",
+  "artConcept": "An easy-going tribal woman with tan skin, a wide friendly smile and bushy dark brown hair, in a leaf-green chest wrap, breaking a big flatbread in two with the small green antelope spirit at her hip."
+ }
+]
