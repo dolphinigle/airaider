@@ -3220,11 +3220,6 @@
   "artConcept": "a goat chewing on the end of a long garland of leaves and bows"
  },
  {
-  "id": "y-small",
-  "concept": "Small Fireworks for Indoors",
-  "artConcept": "a thin stick throwing sparks, standing in a candlestick"
- },
- {
   "id": "y-bonfire",
   "concept": "Bonfire. Bring Old Chairs.",
   "artConcept": "a big bonfire with the legs of broken chairs sticking out of it"
@@ -3270,16 +3265,6 @@
   "artConcept": "a big round cake with one slice cut out of it"
  },
  {
-  "id": "y-wishing",
-  "concept": "Wishing Candles, One Breath",
-  "artConcept": "a candle just blown out, a long curl of smoke rising from it"
- },
- {
-  "id": "y-oldcalendars",
-  "concept": "Old Calendars Burn Well",
-  "artConcept": "a thick bundle of papers tied with string, burning in an iron fire basket"
- },
- {
   "id": "y-fresh",
   "concept": "Fresh Start. Soap Included.",
   "artConcept": "a wooden bathtub full of foam, a cake of soap on its rim"
@@ -3320,24 +3305,9 @@
   "artConcept": "a big shaggy dog with a thick knitted cap pulled down over its ears"
  },
  {
-  "id": "y-rattles",
-  "concept": "Rattles, Louder Than Last Year",
-  "artConcept": "a big wooden ratchet rattle with a handle"
- },
- {
-  "id": "y-pickled",
-  "concept": "Pickled Herring for Sore Heads",
-  "artConcept": "three rolled herrings on a plate with onion rings"
- },
- {
   "id": "y-barrel",
   "concept": "Barrel, Empty Since Midnight",
   "artConcept": "a barrel lying on its side, one last drop falling from its tap"
- },
- {
-  "id": "y-foundtrousers",
-  "concept": "Found: Trousers, on the Roof",
-  "artConcept": "a pair of trousers hanging over a smoking chimney"
  },
  {
   "id": "y-tables",
@@ -3388,5 +3358,35 @@
   "id": "y-ugly",
   "concept": "Ugly Vase. It Was a Present.",
   "artConcept": "a fat vase with a scowling face on its side and a big bow round its neck"
+ },
+ {
+  "id": "y-oldcalendars",
+  "concept": "Old Calendars Burn Well",
+  "artConcept": "a long paper sheet ruled into small empty squares, hanging by one corner from a nail, its lower half in flames"
+ },
+ {
+  "id": "y-small",
+  "concept": "Small Fireworks for Indoors",
+  "artConcept": "two thin sparklers crossed, each throwing a big star of sparks from its tip"
+ },
+ {
+  "id": "y-wishing",
+  "concept": "Wishing Candles, One Breath",
+  "artConcept": "a thick candle in a low dish, its flame blown flat to one side"
+ },
+ {
+  "id": "y-rattles",
+  "concept": "Rattles, Louder Than Last Year",
+  "artConcept": "a round wooden hand rattle on a stick with short lines of noise on both sides"
+ },
+ {
+  "id": "y-pickled",
+  "concept": "Pickled Herring for Sore Heads",
+  "artConcept": "a tall glass jar packed with small whole fish standing head up"
+ },
+ {
+  "id": "y-foundtrousers",
+  "concept": "Found: Trousers, on the Roof",
+  "artConcept": "a pair of trousers with two long legs spread out flat on the slope of a thatched roof"
  }
 ]

@@ -113,6 +113,7 @@ An animal with the thing of the unit's skill, in the unit's three colours, plant
 - **The large picture of a week with no events:** thin, even pen lines, shade by fine parallel lines over every surface, the sky too; one dark brown; a full scene in a thin frame. Nothing in it reads as news. 105 (points 3765, 3766): `newspaper.json`, kind `large`, 1536 × 1024, brown ink on a clear ground with its thin frame.
 - **Adverts and small news are drawn far simpler** (points 3727, 3732, 3734): tiny, a few strong lines, half of it bare paper. **An advert** is one thing standing free on the paper. **A small news** is a whole scene that fills its frame, twice as wide as high.
 - **DONE: 404 adverts and 200 small news** (point 3766). Look: https://claude.ai/artifact/XrYVU7oUpWdCqTad8pDkPt. Files: assets `v6/newspaper/<id>.webp`, brown ink on a clear ground, and `newspaper.json` with each one's kind and line. **To make more of any of the three: [E-0735 HOWTO.md](../../experiments/E-0735-newspaper-adverts-for-v6-the-first-ten/HOWTO.md).**
+- **45 more only for the New Year's paper** (point 4820): `newspaper/new-year.json`; no other week shows them, and that paper shows no others.
 
 **On the page:**
 
