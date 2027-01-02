@@ -137,7 +137,8 @@ internal sealed partial class NoticeCard : Pressable
             _ => ("quest-and-route/company-s-own-work", Line.Of("board/company-work")),
         };
         float text = Math.Min(250, Words.WidthOf(Kit.Book.Say(says), TextSize.Plain, Weight.Bold) + 4), from = (Whole.X - text - 36) / 2, middle = MathF.Round(Whole.Y * _paper.Name);
-        _inside.AddChild(new Icon(Kit, icon, null) { CustomMinimumSize = Vector2.Zero, Position = new(from, middle - 15), Size = new(30, 30) });
+        Icon whose = new(Kit, icon, null) { CustomMinimumSize = Vector2.Zero, Position = new(from, middle - 15), Size = new(30, 30) };
+        _inside.AddChild(notice is { Origin: Origin.Ordinary, Client: { } giver } ? whose.Asking(Kit, new Topic.OfFaction(giver.Faction)) : whose);
         _inside.AddChild(new Words(Kit, says, TextSize.Plain, Weight.Bold) { Ink = _paper.IsPale ? Colours.Ink : Colours.OnDark, GivesWay = true, Position = new(from + 36, middle - 16), Size = new(text, 32) });
     }
 
@@ -160,7 +161,7 @@ internal sealed partial class NoticeCard : Pressable
         foreach ((int number, ConditionOnNotice on) in notice.Conditions.AsEnumerable().Index())
         {
             Plate plate = new(Colours.Plate) { Position = new(Edge + 7 + number * 48, PictureEnds - 50), Size = new(43, 43) };
-            plate.AddChild(new Icon(Kit, People.Signs.Of(on.What), on.About) { CustomMinimumSize = Vector2.Zero, Position = new(4, 4), Size = new(35, 35) });
+            plate.AddChild(new Icon(Kit, People.Signs.Of(on.What), on.About) { CustomMinimumSize = Vector2.Zero, Position = new(4, 4), Size = new(35, 35) }.Asking(Kit, new Topic.OfCondition(on.What)));
             _inside.AddChild(plate);
         }
     }

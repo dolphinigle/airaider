@@ -37,6 +37,8 @@ internal abstract partial class StopScene : Scene
         WalkIn(ahead);
         if (_stop.Number == 0) At = Math.Max(At, Opens(comes));
         if (_stop.Number == 0 && tools.Show.Envoy is { } envoy && tools.Words.Opening is { } opening) Hear(envoy, opening, _foes);
+        // Then what they think of it themselves (point 4596).
+        if (_stop.Number == 0) foreach (Spoken line in tools.Words.Begins.AsEnumerable()) Say(line);
         foreach (Spoken line in _stop.Before.AsEnumerable()) Say(line);
     }
 

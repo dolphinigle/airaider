@@ -24,14 +24,14 @@ internal static class GoalsTrial
     {
         PlayedCompany company = new(kit, "full");
         while (company.Game.GoalsView() is { } goals && goals.Followed.Count < OnList) company.Does(goals.Others[0].Turns!);
-        GoalActions acts = new(_ => { }, command => company.Does(command));
+        GoalActions acts = new(_ => { }, command => company.Does(command), () => { });
         string[] parts = view.Split(':');
         Key<Goal> goal = new(parts.ElementAtOrDefault(1) ?? "the-first-upgrades");
         switch (parts[0])
         {
             case "goals":
                 AchievementsKept kept = new(SomeEarned(company.Game));
-                GoalsPage page = new(kit, company.Playing, () => 46, kept, acts.Leads, one => GoalBox.Open(kit, open, acts, () => company.Game.GoalView(one)), one => AchievementBox.Open(kit, open, company.Game, one, kept), _ => { }, open.CloseTop);
+                GoalsPage page = new(kit, company.Playing, () => 46, kept, acts, one => GoalBox.Open(kit, open, acts, () => company.Game.GoalView(one)), one => AchievementBox.Open(kit, open, company.Game, one, kept), _ => { }, open.CloseTop);
                 open.Open(page, Layer.Page);
                 company.Shows(page);
                 page.Turn(parts.Length > 1);

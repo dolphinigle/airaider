@@ -98,7 +98,7 @@ internal sealed partial class LagTest
             Toasts toasts = new();
             under.AddChild(toasts);
             // What opens by itself would lie over what is measured.
-            _real = new(kit, open, toasts, under, new Saves(Path.Combine(folder, "saves")), folder) { TellsOfGoals = false };
+            _real = new(kit, open, toasts, under, new Saves(Path.Combine(folder, "saves")), folder) { SpeaksUp = false };
             under.AddChild(_real);
             _real.GoOn();
             _realFort = (FortPage)under.FindChildren("*", owned: false).First(node => node is FortPage);

@@ -8,6 +8,8 @@ public enum SaidWhen
 {
     /// <summary>To the envoy, who has just told them what it is about.</summary>
     ToEnvoy,
+    /// <summary>About the quest, or about themselves on it, before the first room. Each of them has something; the first two are heard.</summary>
+    AsItStarts,
     BeforeRoom,
     AfterRoom,
     Home,

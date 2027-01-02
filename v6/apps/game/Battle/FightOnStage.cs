@@ -54,6 +54,8 @@ internal sealed class FightOnStage
 
     public Vitals Vitals { get; }
     public double Ends => _director.Ends;
+    /// <summary>How fast its time goes now.</summary>
+    public double Rate => _director.Rate;
     /// <summary>The bars and what flies up over them.</summary>
     public bool HasBars
     {

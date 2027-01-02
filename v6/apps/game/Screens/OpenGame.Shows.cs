@@ -1,0 +1,84 @@
+using Misfits.Core;
+using Misfits.Fort;
+using Misfits.Game.Kit.Layers;
+using Misfits.Session;
+using Misfits.Views;
+
+namespace Misfits.Game.Screens;
+
+/// <summary>What the player is shown on the fort, each thing once in a company: how the first building is built, and every menu that opens (D-1103 points 4571, 4572, 4574).</summary>
+internal sealed partial class OpenGame
+{
+    // On the desk of the save.
+    private const string MenusSeen = "menus-seen", BuildWasShown = "build-was-shown";
+    /// <summary>The menus that have opened since the player last stood on the fort.</summary>
+    private Goes[] _newMenus = [];
+    /// <summary>"Show me" was pressed: the way is shown again, though it was shown before.</summary>
+    private bool _isAsked;
+
+    /// <summary>The button that opens the Build layer; what comes then is <see cref="ShowHowToBuild"/>.</summary>
+    private void ShowTheWay()
+    {
+        _open.CloseAll();
+        _page.ShowLayer(Goes.Rooms);
+        _isAsked = true;
+        Spotlight light = new(_kit, [new(() => _page.MenuAt(Goes.Build), Line.Of("fort-page/show/click-this"))]);
+        light.Ended += wasPressed => _isAsked &= wasPressed;
+        _open.Point(light);
+    }
+
+    /// <summary>The first time the Build layer opens: a place, and then the sign.</summary>
+    private void ShowHowToBuild()
+    {
+        if (_game is not { } game || !_isAsked && (!SpeaksUp || game.Desk.Get(BuildWasShown, otherwise: false))) return;
+        _isAsked = false;
+        if (game.Reading.FirstToBuild() is not { } building || _page.Build.PlaceFor(building) is not { } place) return;
+        game.Desk.Set(BuildWasShown, true);
+        // Another empty place is as good as the one that is shown.
+        Spotlight light = new(_kit, [new(() => _page.Build.At(place), Line.Of("fort-page/show/a-place"))]) { AlsoTakes = _page.Build.IsEmptyPlace };
+        light.Ended += wasPressed => { if (wasPressed && _page.Build.HasPlace) ShowTheSign(building); };
+        _open.Point(light);
+    }
+
+    private void ShowTheSign(Key<BuildingKind> building)
+    {
+        if (_game is not { } game) return;
+        _page.Build.ShowSign(building);
+        _open.Point(new(_kit, [new(() => _page.Build.SignAt(building), Line.Of("fort-page/show/a-sign", ("building", game.Reading.ToBuild(building).Sign.Name)))]));
+    }
+
+    /// <summary>What was open when the company was first seen is nothing new.</summary>
+    private void NoteMenus(GameSession game, FortPageView view)
+    {
+        string[] open = [.. view.Menus.Where(menu => menu.Opens is null).Select(menu => $"{menu.To}")];
+        string[] seen = game.Desk.Get<string[]>(MenusSeen, []);
+        if (seen.Length == 0) game.Desk.Set(MenusSeen, open);
+        _newMenus = seen.Length == 0 ? [] : [.. view.Menus.Where(menu => menu.Opens is null && !seen.Contains($"{menu.To}")).Select(menu => menu.To)];
+    }
+
+    private void ShowNewMenus(GameSession game)
+    {
+        Goes[] shown = _newMenus;
+        _newMenus = [];
+        game.Desk.Set(MenusSeen, game.Desk.Get<string[]>(MenusSeen, []).Concat(shown.Select(menu => $"{menu}")).ToArray());
+        _open.Point(new(_kit, [.. shown.Select(menu => new PointedAt(() => _page.MenuAt(menu), DoneAt(menu)))], saysHowToClose: true));
+    }
+
+    /// <summary>What a menu that wasn't there from the beginning is for.</summary>
+    private static Line DoneAt(Goes menu) => menu switch
+    {
+        Goes.Quests => Line.Of("fort-page/new/quests"),
+        Goes.Newspaper => Line.Of("fort-page/new/newspaper"),
+        Goes.Captives => Line.Of("fort-page/new/captives"),
+        Goes.MailRoom => Line.Of("fort-page/new/mail-room"),
+        Goes.Teaching => Line.Of("fort-page/new/teaching"),
+        Goes.Fortune => Line.Of("fort-page/new/fortune"),
+        Goes.Market => Line.Of("fort-page/new/market"),
+        Goes.Inventory => Line.Of("fort-page/new/inventory"),
+        Goes.Relics => Line.Of("fort-page/new/relics"),
+        Goes.Embassy => Line.Of("fort-page/new/embassy"),
+        Goes.WarRoom => Line.Of("fort-page/new/war-room"),
+        Goes.Journal => Line.Of("fort-page/new/journal"),
+        _ => throw new ArgumentOutOfRangeException(nameof(menu), menu, "This one is there from the beginning."),
+    };
+}

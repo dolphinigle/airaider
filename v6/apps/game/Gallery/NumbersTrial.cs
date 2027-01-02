@@ -64,11 +64,14 @@ internal static class NumbersTrial
             "ability" => new Topic.OfMove(new("cleave")),
             "attack-change" => new Topic.OfChange(new("heavy")),
             "foe-mod" => new Topic.OfFoeMod(new("vampiric")),
+            "faction" => new Topic.OfFaction(new("elven-woods")),
+            "condition" => new Topic.OfCondition(new("blood-moon")),
+            "epithet" => new Topic.OfEpithet(new("by-a-hair")),
             "battle-item" => new Topic.OfBattleItem(new("venom-coating")),
             "service" => new Topic.OfBuilding(new("mess-hall")),
             _ => new Topic.OfBuilding(new("kitchen")),
         };
-        TopicPopups.Open(kit, open, new(one => game.TopicView(one, game.FortPageView(coming), coming), _ => { }, _ => { }, _ => { }, _ => { }, need => (game.BuildingFor(need), game.Def(need).Whose), one => game.Def(one), _ => { }), topic);
+        TopicPopups.Open(kit, open, new(one => game.TopicView(one, game.FortPageView(coming), coming), _ => { }, _ => { }, _ => { }, _ => { }, need => (game.BuildingFor(need), game.Def(need).Whose), one => game.Def(one), one => game.Def(one), _ => { }), topic);
     }
 
     /// <summary>Whoever leads the foes of the hardest quest on the board.</summary>

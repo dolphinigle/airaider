@@ -40,12 +40,32 @@
   "warns": {
     "nobody-goes": "Nobody on a quest this week"
   },
+  "show": {
+    "click-this": "Click this",
+    "a-place": "Click a [+] to build there",
+    "a-sign": "Now click the {building}"
+  },
+  "new": {
+    "quests": "Quests: pick one and send a squad",
+    "newspaper": "Newspaper: what happened last week",
+    "captives": "Captives: everyone you hold, and what to do with them",
+    "mail-room": "Mail Room: letters from the people who left",
+    "teaching": "Teaching: choose who learns what",
+    "fortune": "Fortune: open what you found",
+    "market": "Market: buy and sell goods",
+    "inventory": "Inventory: items for your people",
+    "relics": "Relics: choose which ones work for you",
+    "embassy": "Embassy: what the factions think of you",
+    "war-room": "War Room: upgrades for your quests",
+    "journal": "Journal: all you have ever found"
+  },
   "opens": {
     "mail-room": "Opens when someone has retired",
     "captives": "Opens with a Prison or your first captive",
     "teaching": "Opens with a building where people can learn",
     "fortune": "Opens with your first find",
     "journal": "Opens with your first Prestige building",
+    "newspaper": "Your first newspaper comes next week",
     "building": "Build the {building} first"
   },
   "jobs": {

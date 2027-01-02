@@ -47,11 +47,18 @@ internal sealed partial class GoalBox : PanelContainer
         GoalHead head = new(_kit, goal, inside, Cross, isLarge: true) { Position = new(In, 26) };
         GoalSteps steps = new(_kit, goal, _acts, inside, isLarge: true) { Position = new(In, head.Position.Y + head.Size.Y + 18) };
         WordButton list = goal.Turns is { } turns
-            ? new(_kit, goal.IsFollowed ? Line.Of("goals/take-off") : Line.Of("goals/put-on"), () => _acts.Does(turns), goal.IsFollowed ? Deed.Plain : Deed.Main)
+            ? new(_kit, goal.IsFollowed ? Line.Of("goals/take-off") : Line.Of("goals/put-on"), () => _acts.Does(turns), goal.IsFollowed || goal.ShowsHow is not null ? Deed.Plain : Deed.Main)
             : new(_kit, Line.Of("goals/list-full-short"), () => { }) { WhyNot = [Line.Of("goals/list-is-full")] };
         float foot = steps.Position.Y + steps.Size.Y + 20;
         Vector2 size = list.GetCombinedMinimumSize();
         (list.Position, list.Size) = (new(In + inside - size.X, foot), size);
+        if (goal.ShowsHow is not null)
+        {
+            WordButton shows = new(_kit, Line.Of("goals/show-me"), _acts.Shows, Deed.Main);
+            Vector2 wide = shows.GetCombinedMinimumSize();
+            (shows.Position, shows.Size) = (list.Position - new Vector2(wide.X + 14, 0), wide);
+            _sheet.AddChild(shows);
+        }
         StarPoints points = new(_kit, $"{goal.Points}", TextSize.Heading, 44) { Position = new(In, foot + (size.Y - 44) / 2) };
         SignButton cross = new(_kit, "cross", Line.Of("kit/close"), _closes, Cross) { Position = new(Wide - Strip - Cross - 16, 16), Size = new(Cross, Cross) };
         foreach (Control part in new Control[] { head, steps, points, list, cross }) _sheet.AddChild(part);

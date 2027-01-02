@@ -119,7 +119,8 @@ internal sealed partial class SideNote : Pressable
         float right = Whole.X - (view.IsNew ? Math.Max(Ribbon, _paper.Strip) : _paper.Strip), most = right - _paper.Strip - Sign - Gap;
         string name = view.Client is { } client ? Kit.Book.Say(client.Name) : asker is { Length: > 0 } ? char.ToUpperInvariant(asker[0]) + asker[1..] : Kit.Book.Say(Line.Of("board/somebody"));
         float wide = Math.Min(most, Words.WidthOf(name, TextSize.Small, Weight.Bold) + 3), from = view.Client is null ? _paper.Strip : MathF.Round((_paper.Strip + right - wide - Sign - Gap) / 2);
-        _inside.AddChild(Small(view.Client is { } faction ? "faction-marks/" + faction.Faction : "menus-and-layers/talk", null, new(from, _paper.Name - Sign / 2, Sign, Sign)));
+        Icon whose = Small(view.Client is { } faction ? "faction-marks/" + faction.Faction : "menus-and-layers/talk", null, new(from, _paper.Name - Sign / 2, Sign, Sign));
+        _inside.AddChild(view.Client is { } who ? whose.Asking(Kit, new Topic.OfFaction(who.Faction)) : whose);
         bool isLong = view.Client is null && wide >= most;
         _inside.AddChild(new Words(name, TextSize.Small, Weight.Bold)
         {

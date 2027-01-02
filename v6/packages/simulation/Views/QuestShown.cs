@@ -28,6 +28,7 @@ public static class QuestShown
             new(ended.Walk.End!.Value, ended.Gold, ended.Walk.Loot.Select(loot => LootView.Of(before, loot)).ToSeq(), Learned(before, after, left, facts).ToSeq(), talk.SaidAt(SaidWhen.Home)))
         {
             Envoy = left.Quest.Client is { } client ? Envoy(before, client) : null,
+            Opinions = talk.SaidAt(SaidWhen.AsItStarts),
             Kind = place.Kind.Name,
             Route = left.Quest.Rooms.Select(room => QuestBoards.Stop(before, room)).ToSeq(),
             Prizes = left.Quest.Rooms.Index().SelectMany(room => Prizes(before, room.Item).Select(loot => new PrizeView(room.Index, loot))).ToSeq(),

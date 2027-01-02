@@ -22,6 +22,8 @@ public sealed record GoalView(Key<Goal> Key, Line Name, Line? About, Named<GoalF
 {
     /// <summary>What the player does next for it.</summary>
     public GoalStepView? Now => Steps.FirstOrDefault(step => !step.IsDone);
+    /// <summary>The first goal of all shows how the building is built that it asks for (D-1103 point 4572). None: it shows nothing, or that one stands.</summary>
+    public Key<BuildingKind>? ShowsHow { get; init; }
     public Share Done => Share.Percent(100 * Steps.Count(step => step.IsDone) / Steps.Count);
 }
 
@@ -68,9 +70,13 @@ public static class GoalsShown
         Seq<string> done = reading.StepsDone(key);
         bool isFollowed = reading.FollowedGoals().Contains(key);
         Command turns = isFollowed ? new DropGoal(key) : new FollowGoal(key);
-        return new(key, reading.NameOf(key), goal.HasAbout ? reading.WordOf(key, "about") : null, new(goal.Family, reading.NameOf(goal.Family)), goal.IsHard, goal.InOrder, isFollowed, reading.The<SelfPrices>().ForAGoal, reading.Refuse(turns) is null ? turns : null,
+        GoalView view = new(key, reading.NameOf(key), goal.HasAbout ? reading.WordOf(key, "about") : null, new(goal.Family, reading.NameOf(goal.Family)), goal.IsHard, goal.InOrder, isFollowed, reading.The<SelfPrices>().ForAGoal, reading.Refuse(turns) is null ? turns : null,
             goal.Steps.Select(step => new GoalStepView(step.Name, reading.WordOf(key, $"step/{step.Name}"), step.IsExplained ? reading.WordOf(key, $"how/{step.Name}") : null, done.Contains(step.Name), WayOf(reading, step))).ToSeq());
+        return goal.FromStart && view.Now?.Leads is GoalWay.ToBuild { Building: { } first } ? view with { ShowsHow = first } : view;
     }
+
+    /// <summary>What a new company is shown how to build. None: it stands.</summary>
+    public static Key<BuildingKind>? FirstToBuild(this Reading reading) => reading.GoalsView() is var goals ? goals.Followed.Concat(goals.Others).Select(goal => goal.ShowsHow).FirstOrDefault(building => building is not null) : null;
 
     public static GoalDoneView GoalDoneView(this Reading reading, Key<Goal> key) => new(key, reading.NameOf(key), reading.The<SelfPrices>().ForAGoal, reading.Def(key).Wins is { } wins ? new(wins, reading.NameOf(wins)) : null,
         reading.OpenGoals().Where(goal => goal.After.Contains(key)).Select(goal => reading.GoalView(goal.Key)).ToSeq());

@@ -65,7 +65,7 @@ public sealed partial class FortPage : Screen<FortPageView>
         _build.NeedsRoom += Place;
         _build.Built += building => Built?.Invoke(building);
         _bar = new(kit, goes);
-        _menu = new(kit, to => { if (to == Goes.Build) Switch(to); else goes(to); });
+        _menu = new(kit, Menu);
         _goods = new(kit, good => _playing?.ShowsGood(good));
         _tray = new(kit, _ => goes(Goes.People)) { HasVeil = true };
         _goals = new(kit, goal => GoalPressed?.Invoke(goal));
@@ -92,7 +92,8 @@ public sealed partial class FortPage : Screen<FortPageView>
     {
         // What stayed the same isn't made anew. Only the first time everything is there at once; later each part gets a picture of its own.
         if (View.Bar != before?.Bar) _bar.Show(View.Bar);
-        if (View.Menus != before?.Menus) _menu.Show(new(View.Menus));
+        // What isn't open yet isn't spoken of (D-1103 point 4571).
+        if (View.Menus != before?.Menus) _menu.Show(new(View.Menus.Where(menu => menu.Opens is null).ToSeq()));
         if (View.Goods != before?.Goods) Part(() => _goods.Show(View.Goods));
         if (View.Jobs != before?.Jobs) _jobs.Show(View.Jobs);
         if (View.Goals != before?.Goals) _goals.Show(View.Goals);

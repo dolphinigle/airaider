@@ -12,7 +12,7 @@ namespace Misfits.Game.Gallery;
 /// <summary>What is seen where a blow lands, for the eye (D-1103 point 4478): one kind after the other, each as a hit, a strong one and a critical one. <c>--kit=hits</c>. The blows are made up; who strikes whom is not the point.</summary>
 internal sealed partial class HitsTrial(KitTools kit) : Control
 {
-    private const double Each = 5.2, Before = .5;
+    private const double Each = 5.2 / Director.Goes, Before = .5;
     private static readonly (string Says, string Sheet, string Damage)[] Kinds =
     [
         ("Blade", "westerner-man/two-handed-graceful-1", "physical"),
@@ -36,9 +36,10 @@ internal sealed partial class HitsTrial(KitTools kit) : Control
         int at = Math.Min((int)(_now / Each), Kinds.Length - 1);
         if (at != _at) Show(Kinds[_at = at]);
         if (_shown is not { } shown) return;
-        shown.Time.Pass(delta);
-        shown.Stage.Pass(delta);
-        shown.Fight.Pass(delta);
+        double on = delta * shown.Fight.Rate;
+        shown.Time.Pass(on);
+        shown.Stage.Pass(on);
+        shown.Fight.Pass(on);
     }
 
     private void Show((string Says, string Sheet, string Damage) kind)

@@ -22,6 +22,8 @@ public sealed record QuestShow(Quest Quest, Line Called, Line Place, string Pict
     public bool IsAtHome => Quest.Origin == Origin.AtHome;
     /// <summary>Whoever asked for it and tells the squad what it is about. None: nobody did.</summary>
     public EnvoyView? Envoy { get; init; }
+    /// <summary>What each of them thinks of it as it starts, in the order in which they would speak.</summary>
+    public required Seq<Spoken> Opinions { get; init; }
     /// <summary>What the place is, by which the victory is played: "caves".</summary>
     public required string Kind { get; init; }
     /// <summary>The whole way, with what they never came to.</summary>
@@ -35,6 +37,11 @@ public sealed record QuestShow(Quest Quest, Line Called, Line Place, string Pict
     public required Seq<Walk> Walks { get; init; }
     /// <summary>All this way: bandits.</summary>
     public required Line Foes { get; init; }
+
+    /// <summary>Who is heard as it starts, before the first room (D-1103 point 4596): two of them, or the only one there is.</summary>
+    /// <param name="shouted">Who was heard as they were sent: the others come first now. None: nobody was.</param>
+    public Seq<Spoken> Begins(Id<Unit>? shouted) =>
+        Squad.Count == 1 ? Opinions : Opinions.Where(line => line.Remark.By != shouted).Take(2).ToSeq();
 }
 
 /// <param name="Room">Where it is, from 0.</param>

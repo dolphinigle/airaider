@@ -81,6 +81,9 @@ internal abstract partial class Scene : Control
     /// <summary>When the next thing happens, as the scene is made.</summary>
     protected double At { get; set; }
 
+    /// <summary>How fast its time goes now, beside what the player has chosen.</summary>
+    public virtual double Rate => 1;
+
     /// <summary>What goes by itself beside the timeline.</summary>
     public virtual void Pass(double seconds)
     {

@@ -18,6 +18,7 @@ public sealed partial class OpenThings : Control
     private readonly List<Opened> _all = [];
     private readonly Control _ground;
     private readonly Action<string> _sound;
+    private Spotlight? _light;
 
     /// <param name="ground">The title or the fort. Nothing closes it.</param>
     public OpenThings(Control ground, Action<string> sound)
@@ -33,6 +34,17 @@ public sealed partial class OpenThings : Control
 
     public bool IsGroundOnTop => _all.Count == 0;
 
+    /// <summary>The screen is dark but for something that is shown.</summary>
+    public bool IsPointing => _light is { HasEnded: false };
+
+    /// <summary>Over all that is open now. Whatever opens or closes meanwhile ends it.</summary>
+    internal void Point(Spotlight light)
+    {
+        _light?.End();
+        light.ZIndex = (_all.Count + 2) * StepsInARoom - 1;
+        AddChild(_light = light);
+    }
+
     /// <summary>It is open, and nothing lies over it.</summary>
     public bool IsOnTop(Control what) => _all is [.., var top] && IsInstanceValid(what) && top.Room.IsAncestorOf(what);
 
@@ -40,6 +52,7 @@ public sealed partial class OpenThings : Control
     /// <param name="onEscape">What Escape does instead of closing it.</param>
     public void Open(Control what, Layer layer, Control? keysOn = null, Action? onEscape = null)
     {
+        _light?.End();
         Control? keysWere = GetViewport()?.GuiGetFocusOwner();
         Control room = new() { MouseFilter = MouseFilterEnum.Stop, ZIndex = (_all.Count + 1) * StepsInARoom };
         room.SetAnchorsPreset(LayoutPreset.FullRect);
@@ -77,6 +90,7 @@ public sealed partial class OpenThings : Control
     public void CloseTop()
     {
         if (_all.Count == 0) return;
+        _light?.End();
         Opened top = _all[^1];
         _all.RemoveAt(_all.Count - 1);
         RemoveChild(top.Room);

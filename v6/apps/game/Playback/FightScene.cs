@@ -124,6 +124,9 @@ internal sealed partial class FightScene : StopScene
 
     public override bool IsFighting => Time.Now >= _begins && Time.Now < _fight.Ends;
 
+    /// <summary>Only the blows are slower: what comes before and after them keeps its pace (D-1103 points 4350, 4597).</summary>
+    public override double Rate => IsFighting ? _fight.Rate : 1;
+
     public override void Pass(double seconds)
     {
         base.Pass(seconds);

@@ -23,7 +23,7 @@ internal sealed class Moments(KitTools kit, BattleStage stage, Timeline time, IR
     /// <summary>So long the last blow of a fight without a boss is held (D-1103 point 4453).</summary>
     public const float Wins = .34f;
     private const float Nearer = .05f, ComesNear = .07f, GoesBack = .2f;
-    private const float Announces = 1.25f, ComesIn = .16f, GoesOut = .2f, Settles = .1f, Still = .06f;
+    private const float Announces = 1.25f * Director.Goes, ComesIn = .16f, GoesOut = .2f, Settles = .1f, Still = .06f;
     private readonly HashSet<Who> _announced = [];
     private readonly Who[] _bosses = [.. record.Blows.OfType<Began>().Single().Bout.Foes.Index().Where(foe => foe.Item.Rank == Rank.Boss).Select(foe => new Who(Side.Foes, foe.Index))];
 
