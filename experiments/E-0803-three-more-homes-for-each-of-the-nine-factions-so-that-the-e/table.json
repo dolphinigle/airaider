@@ -22,15 +22,15 @@
   "quiet": "only calm water, a low misty bank and far hills"
  },
  {
-  "id": "kingdom-4",
+  "id": "kingdom-5",
   "faction": "kingdom",
-  "name": "The water gardens",
-  "concept": "The royal gardens, built down a whole mountainside below the castle.",
-  "artConcept": "A giant stair of white marble basins and waterfalls pours down a whole mountainside from the King’s white castle with its blue slate spires. Terraces of blooming roses, clipped hedges and marble lions line it, and a great round lake with swans lies at its foot.",
-  "grand": "The stair of water has a hundred steps, each as wide as a castle.",
-  "view": "from the lake at its foot, up the whole slope to the castle",
-  "light": "Clear early summer noon, fresh green, white clouds, rainbows in the spray. Bright, splendid and romantic.",
-  "quiet": "only low terraces, open sky and soft blue hills"
+  "name": "The royal city",
+  "concept": "The King’s white capital, a city without end.",
+  "artConcept": "An endless city of white stone and steep blue slate roofs climbs in tier over tier to a colossal cathedral whose golden-tipped spires touch the clouds. Broad stairs, arched bridges over deep streets, fountains and a great square full of market stalls and citizens fill the city below it.",
+  "grand": "The cathedral is as high as a mountain, and its bells hang above the clouds over thousands of roofs.",
+  "view": "from a high bridge inside the city, along the great square and steeply up to the cathedral",
+  "light": "Bright midday after rain, deep blue sky, huge white clouds, wet roofs shining. Splendid, lively and proud.",
+  "quiet": "only lower roofs, haze and open sky"
  },
  {
   "id": "jarldom-2",
@@ -66,17 +66,6 @@
   "quiet": "only open air, blowing snow and far peaks"
  },
  {
-  "id": "empire-2",
-  "faction": "empire",
-  "name": "The audience hall",
-  "concept": "The great palace hall where the Empress receives a thousand guests.",
-  "artConcept": "A hall with a hundred crimson pillars and a dark polished floor, under a carved golden ceiling. The Empress’s empty seat stands high on white steps before giant golden screens painted with cranes. One whole side is open to a sea of cherry trees.",
-  "grand": "The pillars are as high as pagodas, and the guests are tiny between them.",
-  "view": "from a low place on the floor, slantwise through the hall to the garden",
-  "light": "Soft spring morning, petals drifting in over the floor. Calm, splendid and precious.",
-  "quiet": "only the open garden, pale blossom and haze"
- },
- {
   "id": "empire-3",
   "faction": "empire",
   "name": "The grand canal",
@@ -88,26 +77,26 @@
   "quiet": "only dark water, a few far lanterns and night sky"
  },
  {
-  "id": "empire-4",
+  "id": "empire-5",
   "faction": "empire",
-  "name": "The mountain academy",
-  "concept": "The scholars’ city of libraries and pagodas on the peaks over the clouds.",
-  "artConcept": "Crimson pagodas and long libraries with curved black roofs crown a row of needle-steep peaks above the clouds. Endless white stairs and covered bridges join peak to peak, and a waterfall drops a thousand metres between red maples.",
-  "grand": "The stairs climb for miles, and the scholars on them are tiny.",
-  "view": "from a neighbouring peak, straight over the gorge",
-  "light": "Autumn morning, white mist between the peaks, clear soft sun. Quiet, learned and sublime.",
-  "quiet": "only mist, clouds and far pale peaks"
+  "name": "The audience hall",
+  "concept": "The great palace hall where the Empress receives a thousand guests.",
+  "artConcept": "An immense crimson hall with a dark polished floor under a carved golden ceiling. The Empress’s empty golden seat stands high on broad white steps before one giant golden screen of painted cranes. The whole seat, its steps and the way to it are free and open, and the crimson pillars stand only in two long rows, one along each side wall.",
+  "grand": "The pillars are as high as pagodas, and the guests kneeling along the sides are tiny.",
+  "view": "from the middle of the open floor, straight at the seat, which stands a little left of the middle of the picture with nothing in front of it",
+  "light": "Soft spring morning, light falling in between the pillars, petals on the floor. Calm, splendid and precious.",
+  "quiet": "only the far row of pillars, pale blossom and haze"
  },
  {
-  "id": "isles-2",
-  "faction": "isles",
-  "name": "The great lighthouse",
-  "concept": "The giant lighthouse at the mouth of the Prince’s harbour.",
-  "artConcept": "A colossal white lighthouse with round arches, balconies and a shining turquoise dome rises out of the sea on a rock. A long white bridge on arches joins it to the city on the cliffs, and big merchant ships with saffron sails pass at its foot.",
-  "grand": "The tallest masts do not reach its first balcony.",
-  "view": "from the deck of a small boat among the waves, steeply up",
-  "light": "Hot bright noon, deep blue sky, white spray on turquoise waves. Bold, sunny and proud.",
-  "quiet": "only open turquoise sea, white clouds and far small sails"
+  "id": "empire-6",
+  "faction": "empire",
+  "name": "The imperial gardens",
+  "concept": "The Empress’s gardens, as large as a country.",
+  "artConcept": "Immense gardens of winding lakes, rocky hills and seas of pink cherry trees and hanging wisteria. Crimson pavilions many roofs high stand on islands, red arched bridges as long as streets join them, and high waterfalls drop into the lakes. The Empress’s palace crowns a far hill.",
+  "grand": "The gardens reach to the horizon, and the court ladies on the bridges are tiny.",
+  "view": "from a high garden terrace, wide over the lakes and islands",
+  "light": "Clear spring morning, fresh light, thin mist on the water, white cranes in flight. Graceful, rich and dreamlike.",
+  "quiet": "only open lake, mist and far blossoming hills"
  },
  {
   "id": "isles-3",
@@ -132,6 +121,17 @@
   "quiet": "only still water, glowing sky and far palm islands"
  },
  {
+  "id": "isles-5",
+  "faction": "isles",
+  "name": "The great port",
+  "concept": "The busiest port of all the seas.",
+  "artConcept": "A forest of masts and saffron sails fills a vast harbour. Huge round-bellied merchant ships lie along white stone quays under tall wooden cranes, among mountains of fruit, barrels, clay pots and bright cloth and crowds of sailors and traders. Behind them the white city rises up the cliffs, turquoise dome over turquoise dome, to the Prince’s palace.",
+  "grand": "Hundreds of ships lie in the port, and the largest are higher than the houses on the quay.",
+  "view": "from the upper deck of a ship coming in, over the quays and up to the domes",
+  "light": "Hot bright noon, deep blue sky, sparkling turquoise water. Loud, sunny and generous.",
+  "quiet": "only open turquoise water, a few far sails and bright sky"
+ },
+ {
   "id": "tribes-2",
   "faction": "tribes",
   "name": "The Chieftain’s lodge",
@@ -143,17 +143,6 @@
   "quiet": "only log walls, soft daylight and thin smoke"
  },
  {
-  "id": "tribes-3",
-  "faction": "tribes",
-  "name": "The mammoth road",
-  "concept": "The road to the village, under the bones of giant mammoths.",
-  "artConcept": "A snowy road runs through an endless row of colossal mammoth skeletons, their ribs and tusks arching over it like a high roof. Ox sledges and hunters travel along it toward the great tusked lodge and its village under giant pines.",
-  "grand": "The sledges are tiny under the ribs, which are as high as castle towers.",
-  "view": "from the open snow to the right of the road, outside the bones, slantwise along the row, looking up",
-  "light": "Bright cold winter noon, blue sky, glittering snow, long clear shadows. Proud, wild and awe-inspiring.",
-  "quiet": "only snowy forest, far pines and pale sky"
- },
- {
   "id": "tribes-4",
   "faction": "tribes",
   "name": "The totem hill",
@@ -163,6 +152,28 @@
   "view": "from the foot of the steps, steeply up at the totems",
   "light": "First light of a winter dawn, golden rays through freezing mist. Silent, ancient and mighty.",
   "quiet": "only misty treetops and soft light"
+ },
+ {
+  "id": "tribes-5",
+  "faction": "tribes",
+  "name": "The great forest",
+  "concept": "The heart of the forest, where the tribes live among the giant pines.",
+  "artConcept": "Ancient pines as thick as castle towers rise out of sight over a snowy forest floor. Log lodges with bark walls and hide roofs stand between their roots and climb up round the trunks, joined by rope bridges and plank stairs. Carved wolf totems, mammoth tusks and big fires stand among them.",
+  "grand": "A whole lodge is smaller than one root, and the trunks go up and up into the mist.",
+  "view": "from the forest floor, steeply up between the trunks",
+  "light": "Late winter afternoon, long golden shafts of sun between the trunks, blue shade, warm windows and fires. Wild, ancient and sheltering.",
+  "quiet": "only far giant trunks, snow and golden mist"
+ },
+ {
+  "id": "tribes-6",
+  "faction": "tribes",
+  "name": "The great village",
+  "concept": "The tribes’ winter village, climbing the forest slope to the Chieftain’s lodge.",
+  "artConcept": "The broad snowy main street climbs in wide steps through a village of hundreds of log houses with carved gables and snowy hide roofs, past market stalls, a glowing smithy and big fires. At the top the Chieftain’s colossal lodge, its gable of giant mammoth tusks between two wolf totems, towers over it all under pines as tall as mountains.",
+  "grand": "The lodge is as high as a castle, and the village runs up both sides of the valley without end.",
+  "view": "from the foot of the street, low, steeply up to the lodge, which stands left of the middle",
+  "light": "Blue winter dusk, a huge pale moon behind the pines, thousands of golden windows, falling snow. Warm, wild and mighty.",
+  "quiet": "only dark pines, small far lights and snowy mist"
  },
  {
   "id": "bazaar-2",
@@ -220,15 +231,15 @@
   "quiet": "only dark leaves, moonlit mist and stars"
  },
  {
-  "id": "woods-4",
+  "id": "woods-5",
   "faction": "woods",
-  "name": "The star tower",
-  "concept": "The tower above the whole forest, where the sages watch the stars.",
-  "artConcept": "A slender white tower, grown out of the highest tree of all, rises far above an endless sea of treetops. Winding stairs and balconies as fine as lace circle it up to an open silver dome, and smaller towers stand around it in the green.",
-  "grand": "The forest reaches to the horizon, and white birds circle only halfway up.",
-  "view": "from the air above the treetops, level with the lower balconies, looking up",
-  "light": "Late afternoon, golden light on the leaves, tall white clouds. Free, serene and sublime.",
-  "quiet": "only the far green sea of leaves, clouds and sky"
+  "name": "The Tree of Life",
+  "concept": "The giant tree that gives the woods their life, with the elves’ first city in it.",
+  "artConcept": "One ancient tree as large as a mountain, its whole crown in white blossom, stands over a lake as still as a mirror. A city of slender white towers, stairs and arched terraces lies among its giant roots and climbs along its boughs, full of silver lanterns.",
+  "grand": "Clouds drift through the tree’s branches, and a whole tower stands on a single bough.",
+  "view": "from the shore across the lake, looking up at the whole tree, which stands left of the middle",
+  "light": "First light of dawn, pale pink and silver blue sky, white petals drifting over the water. Silent, tender and sublime.",
+  "quiet": "only still water, mist and far low forest"
  },
  {
   "id": "throne-2",
@@ -253,15 +264,15 @@
   "quiet": "only black rock, smoke and dull red glow"
  },
  {
-  "id": "throne-4",
+  "id": "throne-5",
   "faction": "throne",
-  "name": "The dragons’ terrace",
-  "concept": "The highest terrace of the palace, where the great dragons land.",
-  "artConcept": "A bare terrace of black basalt as wide as a battlefield, edged by giant worn dragon statues. An enormous living dragon rests on it, with three dragonkin guards before it. Behind it the palace rises like a second mountain, wide sweeping roofs of golden glazed tiles with upturned ends, tier over tier, crowned by three huge carved dragon heads.",
-  "grand": "The dragon is larger than any ship, and the palace towers far above it.",
-  "view": "from the air just beyond the terrace’s edge, level with the dragon, looking up at the palace, black peaks and ash clouds far below at the right",
-  "light": "Before dawn, a thin line of cold gold light on the horizon, dark storm sky, wind. Lonely, cold and majestic.",
-  "quiet": "only clouds, wind and far peaks"
+  "name": "The dragon’s lair",
+  "concept": "The lair of the oldest dragon, in a ruined temple on the mountain’s peak.",
+  "artConcept": "One colossal living dragon lies enthroned in its lair, a ruined temple hall of black stone with broken golden roofs. It is majestic and fearsome: a long noble head raised high, strong closed jaws, deep-set burning golden eyes, a crown of long swept-back horns, black and dark red scales, four mighty clawed legs and two vast wings half spread. Three tiny dragonkin kneel before it on the bare floor.",
+  "grand": "The dragon is as large as a castle, its horns reach through the broken roof, and the dragonkin are no higher than its claws.",
+  "view": "from low on the temple floor, up at the dragon, the clear focus of the painting, which fills the left and middle",
+  "light": "One shaft of cold pale light from the storm sky falls on the dragon’s head and wings, ember glow from below, drifting ash. Ancient, silent and terrible.",
+  "quiet": "only broken dark pillars, smoke and a strip of storm sky"
  },
  {
   "id": "horde-2",
@@ -286,14 +297,14 @@
   "quiet": "only the bare earth rim, dust and hazy sky"
  },
  {
-  "id": "horde-4",
+  "id": "horde-5",
   "faction": "horde",
-  "name": "The horde on the move",
-  "concept": "The whole war camp rolling over the steppe to its next raid.",
-  "artConcept": "War wagons as tall as castles, of black logs and iron spikes with hide tents and towers on top, roll over the steppe behind shaggy tusked beasts as big as hills. Endless columns of orc warriors march beside them, with iron-barred cage wagons full of captives.",
-  "grand": "The columns reach to the horizon, and a wheel is higher than ten orcs.",
-  "view": "from a low rise beside the track, the first wagon towering over us",
-  "light": "A black thunderstorm over dry yellow grass, lightning, one red strip of evening sky. Ferocious, heavy and unstoppable.",
-  "quiet": "only open steppe, far rain and storm clouds"
+  "name": "The night of the war drums",
+  "concept": "The great night when the whole horde drums itself into war.",
+  "artConcept": "A bonfire as high as a tower burns before a giant stone idol of an orc with huge real tusks. War drums as large as houses stand round it, each beaten by a team of orcs with tree trunks, and thousands of roaring orcs with torches and axes fill the valley.",
+  "grand": "The idol is as high as a mountain cliff, and the horde reaches as far as the torches can be seen.",
+  "view": "from a rock above the crowd, over the drums and up at the idol, which stands left of the middle",
+  "light": "Black night, blood red firelight, a storm of sparks, smoke under a red moon. Wild, deafening and ferocious.",
+  "quiet": "only dark valley, far small torches and smoke"
  }
 ]
