@@ -186,5 +186,42 @@
   "variant": "oversized iron-edged greatsword",
   "work": "Smithing: hammers out heavy blades at the anvil in the forge",
   "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-9",
+  "name": "Wolfkin ale-loving greatsword fighter",
+  "archetypeFamily": "foodie",
+  "twist": "A jolly wolfkin greatsword fighter who never refuses a battle or a mug of ale.",
+  "personality": "jolly, thirsty, generous, easy-going, fearless",
+  "expression": "a broad, fanged laugh, eyes nearly shut",
+  "face": "a handsome, rugged adult grey wolf's face with thick grey fur, a lighter cream muzzle and throat, warm amber eyes creased nearly shut with laughter, thick dark grey brows, a black nose, clean white fangs, plain upright grey ears; shaggy grey neck fur, short fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, thick grey fur with a lighter cream furry chest and belly, a bushy grey tail",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crossed-strap harness over a bare torso, one-shouldered armour",
+  "clothes": "bare furry chest and belly, two crossed brown leather straps meeting at a large iron ring in the middle of the chest, one polished steel plate on one shoulder, brown leather bracers with brass buckles, a broad brown leather belt with pouches, fitted dark grey trousers, brown boots",
+  "palette": [
+   [
+    "strap brown",
+    "#84512b"
+   ],
+   [
+    "iron grey",
+    "#878f96"
+   ],
+   [
+    "ale gold",
+    "#dca032"
+   ]
+  ],
+  "kit": "a broad plain greatsword with a back scabbard, and an iron-banded wooden ale tankard",
+  "variant": "broad plain greatsword",
+  "work": "Cooking: taps the ale barrels and serves out hearty stew in the mess hall",
+  "mark": ""
  }
 ]

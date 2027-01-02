@@ -11540,5 +11540,54 @@
    "work beside": "",
    "leisure": ""
   }
+ },
+ {
+  "id": "bow-7",
+  "concept": {
+   "idle": "rests longbow upright, turning her bare shoulder away",
+   "sad": "lets yellow fletchings blow away from her open palm",
+   "leisure": "combs her long pale hair with carved bone",
+   "rest": "dozes upright against her longbow, one boot unbuckled",
+   "talk": "speaks over her bare shoulder, halting approach with raised palm",
+   "angry": "snaps a flawed arrow one-handed, face perfectly still",
+   "surprised": "pinned by her cloak to an arrow, trousers slashed",
+   "celebrate": "splits her own bullseye arrow, allows half a smile",
+   "work": "spins the iron weathercock, halting it with one arrow",
+   "walk": "longbow over left shoulder, right hand gathering cloak",
+   "blow": "looses three fanned arrows at once, barely looking"
+  },
+  "art": {
+   "who": "Elf woman, tall and willowy, very long pale golden hair with pointed ear tips, long moss-green cloak, tall orange-brown longbow, yellow-fletched arrows",
+   "idle": "She rests a hand on her upright longbow, turning a bare shoulder to us, coolly aloof.",
+   "sad": "She lets yellow feathers blow away from her open palm, head bowed, quietly sorrowful.",
+   "leisure": "She draws a carved bone comb through her long pale hair, calm and absorbed.",
+   "rest": "She sits dozing on a low stone, hugging her upright longbow, one unbuckled boot stretched out.",
+   "talk": "She speaks coldly over her bare shoulder, one palm raised to halt someone on the right.",
+   "angry": "She snaps an arrow in one raised fist, her face perfectly still and icy.",
+   "surprised": "An arrow pins her stretched cloak to a post and jerks her backwards, wide-eyed.",
+   "torn": "Cloak ripped up the middle, one trouser leg slashed open, jerkin torn at the waist",
+   "celebrate": "She leans an elbow on a small straw target, its bullseye arrow split by another, half smiling.",
+   "a": "She swings one arrow up high above a small spinning iron weathercock, watching it coolly.",
+   "b": "She brings the arrow down against the small iron weathercock, stopping it dead, watching it coolly.",
+   "other": "",
+   "windup": "She leans far back to the left, longbow raised high, three fanned arrows fully drawn.",
+   "attack": "She lunges to the right, longbow thrust far out, three fanned arrows flying off, looking bored.",
+   "carry": "Longbow on left shoulder, cloak gathered in right hand",
+   "swing": "none",
+   "grip": "left hand"
+  },
+  "sounds": {
+   "attack": {
+    "start": "bow",
+    "blow": "stab",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "tapping metal",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
  }
 ]
