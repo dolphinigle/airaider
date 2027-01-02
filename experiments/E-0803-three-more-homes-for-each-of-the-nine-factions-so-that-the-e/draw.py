@@ -2,13 +2,13 @@
 Skips what exists. Asks the art gate first. Stops at a quota refusal (exit 3). A picture drawn again: move the old one to raw/old/ first (again.py does it). Every call is a line in raw/calls.txt."""
 import glob, os, pathlib, re, subprocess, sys, threading, time
 from concurrent.futures import ThreadPoolExecutor
-from table import NOLOGO
+from table import EDIT, NOLOGO
 here = pathlib.Path(__file__).resolve().parent; ref = next(here.parent.glob('E-0725*')) / 'raw/ref'; stop = threading.Event()
 def draw(i):
     png = here / f'raw/pics/{i}.png'
     if stop.is_set() or png.exists(): return
     if subprocess.run(['node', str(here.parent.parent / 'tools/art-gate.mjs'), str(here), i]).returncode: return
-    k = i.split('-')[0]; cmd = ['nice', '-n', '19', 'bash', str(here / 'draw.sh'), i, '1536x1024'] + ([] if k == 'empire' or i in NOLOGO else [str(ref / f'logo-{k}.png')])
+    k = i.split('-')[0]; cmd = ['nice', '-n', '19', 'bash', str(here / 'draw.sh'), i, '1536x1024'] + ([str(next(p for p in (here / f'raw/pics/{EDIT[i][0]}.png', here / f'raw/old/{EDIT[i][0]}-a.png') if p.exists()))] if i in EDIT else [] if k == 'empire' or i in NOLOGO else [str(ref / f'logo-{k}.png')])
     with open(here / 'raw/calls.txt', 'a') as f: f.write(f'{time.strftime("%H:%M:%S")} {i}\n')
     print(subprocess.run(cmd, capture_output=True, text=True).stdout.strip()[-700:], flush=True)
     if png.exists():   # Codex keeps a second copy of each picture: take away only the copy of this one

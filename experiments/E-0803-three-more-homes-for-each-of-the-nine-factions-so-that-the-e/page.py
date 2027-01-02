@@ -20,11 +20,11 @@ def envoy(k, n, who, title, tag=''):
     u = jpg(use(k, n, who), f'{k}-{n}-use.jpg')
     return f'<figure class="use"><button type="button" data-t="{e(title)}, with an envoy"><img src="{u}" alt="An envoy of the {T[k][0]} in front of {e(title)}" loading="lazy" width="1734" height="1206"></button><figcaption><b>{e(tag or title)}</b><p>With an envoy, standing where every envoy stands in the Embassy.</p></figcaption></figure>'
 def old(i): return Image.open(sorted((here / 'raw/old').glob(f'{i}-?.png'))[-1])
-# round 2 (point 4526): the envoy of each new one, the name of the one it takes the place of
-WHO2 = {'kingdom-5': 'kingdom-man4', 'empire-5': 'empire-woman1', 'empire-6': 'empire-woman1', 'isles-5': 'isles-woman1', 'tribes-5': 'tribes-man4', 'tribes-6': 'tribes-man4', 'woods-5': 'woods-woman3', 'throne-5': 'throne-man1', 'horde-5': 'horde-woman1'}
-OLD = {'kingdom-4': 'The water gardens', 'empire-2': 'The audience hall, first painting', 'empire-4': 'The mountain academy', 'isles-2': 'The great lighthouse', 'tribes-3': 'The mammoth road', 'woods-4': 'The star tower', 'throne-4': 'The dragons’ terrace', 'horde-4': 'The horde on the move', 'tribes-1': 'The great village in the game now'}
-NOTE = {'tribes-6': 'An extra proposal: the village from the game painted once more, as grand as the others. The one in the game stays unless you choose this one.'}
-body = '<section id="r2" class="part"><h2>Round 2: painted anew</h2></section>\n'
+# round 3 (points 4555, 4557): the envoy of each new one, the name of the one it takes the place of
+WHO2 = {'kingdom-6': 'kingdom-man4', 'kingdom-7': 'kingdom-man4', 'isles-6': 'isles-woman1', 'tribes-7': 'tribes-man4', 'throne-6': 'throne-man1', 'horde-6': 'horde-woman1'}
+OLD = {'kingdom-5': 'The royal city', 'kingdom-3': 'The river gate, first painting', 'isles-5': 'The great port without piers', 'tribes-5': 'The great forest with lodges', 'throne-5': 'The lair with the dragonkin', 'horde-5': 'The war drums'}
+NOTE = {'kingdom-7': 'The same place, with one sun low at the left, outside the picture.', 'throne-6': 'The same dragon, now with its treasure and nobody below it.'}
+body = '<section id="r3" class="part"><h2>Round 3: painted anew</h2></section>\n'
 for k, (name, R) in T.items():
     s = ''
     for r in R:
@@ -34,14 +34,14 @@ for k, (name, R) in T.items():
         if o[-1] != '1': jpg(old(o), f'{o}.jpg')
         s += f'<div class="r">{fig(im, t, "New", r[2] + (" " + NOTE[i] if i in NOTE else ""), "new")}<div class="side">{fig(o + ".jpg", OLD[o], "Now" if o[-1] == "1" else "Old", "", "old")}{envoy(k, r[0], WHO2[i], t, "With an envoy")}</div></div>'
     if s: body += f'<section id="{k}-new" style="--c:{COL[k][0]};--t:{COL[k][1]}"><h2>{name}</h2>{s}</section>\n'
-body += '<section id="kept" class="part"><h2>The ones that stay</h2></section>\n'
+body += '<section id="kept" class="part"><h2>The accepted ones</h2></section>\n'
 for k, (name, R) in T.items():
     s = fig(jpg(Image.open(A / f'faction-homes/{NAME[k]}.webp'), f'{k}-1.jpg'), NOW[k], 'In the game now', 'The accepted picture.', 'now')
     for r in R:
-        if f'{k}-{r[0]}' not in NEW: s += fig(jpg(Image.open(here / f'raw/pics/{k}-{r[0]}.png'), f'{k}-{r[0]}.jpg'), r[1], 'Stays', r[2], 'new')
+        if f'{k}-{r[0]}' not in NEW: s += fig(jpg(Image.open(here / f'raw/pics/{k}-{r[0]}.png'), f'{k}-{r[0]}.jpg'), r[1], 'Accepted', r[2], 'new')
     if k in USE: s += envoy(k, *USE[k], next(r[1] for r in R if r[0] == USE[k][0]))
     body += f'<section id="{k}" style="--c:{COL[k][0]};--t:{COL[k][1]}"><h2>{name}</h2><div class="g">{s}</div></section>\n'
-nav = ''.join(f'<a href="#{k}{"-new" if any(i.startswith(k) for i in NEW) else ""}" style="--c:{COL[k][0]};--t:{COL[k][1]}">{v[0]}</a>' for k, v in T.items()) + '<a href="#kept" class="k">The ones that stay</a>'
+nav = ''.join(f'<a href="#{k}{"-new" if any(i.startswith(k) for i in NEW) else ""}" style="--c:{COL[k][0]};--t:{COL[k][1]}">{v[0]}</a>' for k, v in T.items()) + '<a href="#kept" class="k">The accepted ones</a>'
 for p in out.glob('*.jpg'):   # pictures no longer on the page
     if f'"{p.name}"' not in body: p.unlink()
 (out / 'index.html').write_text((here / 'page.html').read_text().replace('<!--NAV-->', nav).replace('<!--BODY-->', body)); print(len(list(out.glob('*'))), 'files', round(sum(f.stat().st_size for f in out.glob('*')) / 1e6, 1), 'MB')

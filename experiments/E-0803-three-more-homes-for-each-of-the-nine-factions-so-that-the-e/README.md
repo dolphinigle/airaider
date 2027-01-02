@@ -53,10 +53,26 @@ The designer's words on round 1 are point 4526: eight places to paint anew, what
 - No writing, no flag on a ship, no malformed person or child found. The wolfkin of both new pictures read as wolfkin.
 - **Doubtful:** the port and the war drums are busy where the envoy stands (with an envoy in front, Haiku says both envoys still stand out clearly); the envoy covers a lower corner of the village's lodge and the edge of the hall's golden screen; the war drums have some captives in iron collars in the crowd.
 
+## Result, round 3 (points 4555 to 4557)
+
+On round 2 the designer accepted the audience hall, the imperial gardens and the Tree of Life; the accepted Wolfkin village stays and `tribes-6` is dropped. **Six are painted anew and shown at the top of the same page, waiting for the designer.** Nine Codex calls (49 in all), one of which gave no picture (Codex tried a size field the tool does not have; `draw.sh` now says so). The week's limit still stood at 73%.
+
+| New | The designer's word | What Haiku found |
+|---|---|---|
+| The great market, `kingdom-6` | another section of the city | clearly another section, nothing seen behind the roofs; blind grandeur 7, the lowest of the Kingdom's four (8 9 7 10) |
+| The river gate, `kingdom-7` | the sun is incorrectly located | no sun in sight; light from the low left on all things, shadows to the right, no sun path on the water; grandeur 10 |
+| The great port, `isles-6` | have piers | four or five long piers with ships moored along them, a main part of the picture; grandeur 7, as the accepted one |
+| The snowy pine forest, `tribes-7` | a proper snowy pine forest, no villages | nobody and nothing built; thick snow on every bough, one sun; grandeur 7 (the accepted village 5) |
+| The dragon's lair, `throne-6` | no dragonkin, far more treasure, no skeletons | made from `throne-5` as an edit: the dragon the same in every part; no figure and no bone in the whole picture or in three enlarged pieces; the treasure immense |
+| The great bonfire, `horde-6` | a bonfire surrounded by orcs | a ring of dark shapes, no face seen clearly, no drum, no captive; the giant stone idol stays behind the fire; grandeur 8 |
+
+- **Second tries:** the market (a small castle on a hill still stood behind the roofs: the common line "layer behind layer fades into haze" brought it in) and the forest (bare reddish trunks that looked like redwoods). `OWN` in `table.py` gives such a picture its own lines in place of the common ones.
+- **Doubtful:** the market is the least grand of the Kingdom's four; with an envoy in front (Haiku, on the page's samples) every envoy stands out clearly, but the envoy covers much of the gate's right king and, with the axe, the right part of the bonfire.
+
 ## Verdict
 
 Waiting for the designer.
 
 ## Next
 
-On the yes: WebP into assets `v6/faction-homes/`, the pictures into concept-art.md, and folder 1 told that a faction has four. The accepted Wolfkin village is replaced by `tribes-6` only on the designer's word.
+On the yes: WebP into assets `v6/faction-homes/`, the pictures into concept-art.md, and folder 1 told that a faction has four.
