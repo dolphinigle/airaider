@@ -159,7 +159,7 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
         if (!IsInstanceValid(this) || !IsLeaving || _stage is not { } stage) return;
         // The route makes room for what is said.
         _route?.GetParent<Control>().Hide();
-        stage.Leave(shout, _answers.Hears, () =>
+        stage.Leave(shout, View.Notice.Step, _answers.Hears, () =>
         {
             _notice.Send();
             GetTree().CreateTimer(StampIsSeen).Timeout += () =>

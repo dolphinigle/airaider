@@ -19,7 +19,7 @@ internal abstract partial class StopScene : Scene
     private readonly StopView? _next;
     private readonly int _foes;
 
-    protected StopScene(PlayTools tools, StopView stop, IReadOnlyList<string> foes) : base(tools, tools.PlaceOf(stop.Where), foes, StepOf(tools.Show.Quest, stop.Where))
+    protected StopScene(PlayTools tools, StopView stop, IReadOnlyList<string> foes) : base(tools, tools.PlaceOf(stop.Where), foes, stop.Where.Step)
     {
         (_foes, _stop, _next) = (foes.Count, stop, tools.Show.Stops.SkipWhile(one => one != stop).Skip(1).FirstOrDefault());
         Time.At(0, () => Tools.Heard?.At("room-changes"));
@@ -105,13 +105,4 @@ internal abstract partial class StopScene : Scene
         });
         At += EnvoyGoes * .4;
     }
-
-    /// <summary>Snow lies on every ground under the open sky but on water, and rain makes earth mud.</summary>
-    private static string? StepOf(Quest quest, SettingView where) => (where.Step, where.Cover, quest.Weather.Name) switch
-    {
-        (null, _, _) => null,
-        (not "step-water", Cover.Outdoors, "snowfall" or "blizzard") => "step-snow",
-        ("step-dirt", Cover.Outdoors, "rain" or "downpour" or "storm") => "step-mud",
-        var (own, _, _) => own,
-    };
 }

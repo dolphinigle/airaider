@@ -168,7 +168,7 @@ public static class QuestShown
         {
             if (room.Where.OfFort is { } building) return new(null, Cover.Indoors, [], null) { Building = (building, reading.Standing(building)?.Tier ?? 1) };
             Room there = place.Rooms.First(one => one.Key == room.Where.OfPlace);
-            return new($"{place.Picture}-{there.Key}", there.Cover, [.. place.Sounds.Air, .. there.Heard], there.Step);
+            return new($"{place.Picture}-{there.Key}", there.Cover, [.. place.Sounds.Air, .. there.Heard], there.StepIn(left.Quest.Weather));
         }
 
         private Seq<Spoken> Said(SaidWhen when, int room) => talk.SaidAt(when, room);
