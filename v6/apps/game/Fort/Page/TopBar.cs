@@ -9,7 +9,7 @@ namespace Misfits.Game.Fort.Page;
 /// <summary>The paper bar over every page (concept-art.md, "The top bar, on every screen"). It shows only what the company has.</summary>
 public sealed partial class TopBar(KitTools kit, Action<Goes> goes) : Screen<TopBarView>
 {
-    public const float High = 48;
+    public const float High = Kit.Layers.Page.TopBar;
     private const float LeftEdge = 14, RightEdge = 12, WidestGap = 42, NarrowestGap = 9;
     private readonly List<List<BarThing>> _groups = [];
     private readonly List<float> _lines = [];
@@ -20,6 +20,8 @@ public sealed partial class TopBar(KitTools kit, Action<Goes> goes) : Screen<Top
         CustomMinimumSize = new(0, High);
         TextureFilter = TextureFilterEnum.LinearWithMipmaps;
         Resized += Place;
+        // It may have had its size and its view before it was part of a page.
+        Place();
     }
 
     public override void _Draw()

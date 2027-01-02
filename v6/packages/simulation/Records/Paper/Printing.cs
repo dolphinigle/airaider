@@ -33,6 +33,7 @@ internal static class Printing
         LeaveForTheReport(change, news.Select(one => one.Of));
         OnTheYear.Say(change, dice, week, [.. spoke, .. comments.Select(comment => comment.Says.By)]);
         CommentsFromAi.Ask(change, week);
+        StoryFromAi.Ask(change, week);
         change.Tell(new PaperPrinted(week));
     }
 

@@ -8,7 +8,7 @@ using Misfits.Views;
 namespace Misfits.Game.Fort.Page;
 
 /// <summary>
-/// Somebody as a small square card in the look of their rarity (point 4330): the face with level and where they work, and over its lower edge, in one line, their name and the level of
+/// Somebody as a small square card in the look of their rarity (point 4330): the face with level and where they work, or that they are idle (4377), and over its lower edge, in one line, their name and the level of
 /// the skill the cards are sorted by. A name too long for that has the line to itself, and the number stands over it.
 /// </summary>
 internal sealed partial class UnitCard : Pressable
@@ -38,7 +38,7 @@ internal sealed partial class UnitCard : Pressable
         Put(new FaceBox(kit, card.Unit, card.Look), face);
         Put(new ColorRect { Color = Colours.Shade with { A = .8f } }, band);
         if (!isOneLine) Put(new ColorRect { Color = Colours.Shade with { A = .8f } }, over);
-        if (card.Place is { } works) Put(new Icon(kit, Signs.Of(works), null), new(band.Position - new Vector2(1, Works - 1), new(Works, Works)));
+        if ((card.Place is { } works ? Signs.Of(works) : card.IsIdle ? Signs.Is + "idle" : null) is { } duty) Put(new Icon(kit, duty, null), new(band.Position - new Vector2(1, Works - 1), new(Works, Works)));
         if (SignOf(card) is { } sign) Put(new Icon(kit, Signs.Is + sign, null), new(side - 34, 2, 30, 30));
         Put(new Words(card.Name, TextSize.Small, Weight.Heavy) { Ink = Colours.OnDark, Align = isOneLine ? HorizontalAlignment.Left : HorizontalAlignment.Center, GivesWay = true, Least = SmallestName }, new(band.Position.X + (isOneLine ? 4 : 2), band.Position.Y, isOneLine ? free : band.Size.X - 4, Line));
         Put(new Icon(kit, sort.Kind == SortKind.Spirits && card.Standing == Units.Standing.Thrall ? Signs.Numbers + "terror" : Choices.SignOf(sort), null), new(band.End.X - stat + 1, over.Position.Y + (Line - Picture) / 2, Picture, Picture));
@@ -75,7 +75,6 @@ internal sealed partial class UnitCard : Pressable
         { IsPatient: true } => "in-a-sickbed",
         { IsHurt: true } => "hurt",
         { IsOnVacation: true } => "on-vacation",
-        { IsIdle: true } => "idle",
         { Standing: Units.Standing.Thrall } => "thrall",
         _ => null,
     };

@@ -27,6 +27,9 @@ public static class Stall
     /// <summary>Whether it is among its goods, be it shut or not.</summary>
     public static bool IsStocked(this Reading reading, Key<Good> good) => reading.Def(good).Tier <= reading.StallTier() && IsKnown(reading, good);
 
+    /// <summary>So many goods come with this tier alone: those the company knows by now.</summary>
+    public static int GoodsAtStallTier(this Reading reading, int tier) => reading.Defs<Good>().Count(good => good.Tier == tier && IsKnown(reading, good.Key));
+
     /// <summary>Why it can't be bought now.</summary>
     public static Refusal? WhyNotSold(this Reading reading, Key<Good> good)
     {

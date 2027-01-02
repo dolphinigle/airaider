@@ -211,7 +211,7 @@ internal sealed partial class QuestPlayer(PlayTools tools, Func<Key<Skill>, Line
         return tools.Kit.Pictures.Fetch(Course.PicturesOf(next, tools), _tools.Sharpness);
     }
 
-    private void Music() => _head.Plays(sounds!.Music.Piece);
+    private void Music() => _head.Plays(sounds!.Music.Named);
 
     private float Scaling() => Math.Max(Size.X / BattleStage.Wide, Size.Y / BattleStage.High);
 

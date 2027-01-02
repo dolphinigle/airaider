@@ -205,8 +205,14 @@ public sealed class GameSession : IDisposable
     }
 
     /// <summary>Puts down all it takes to play this error again, and says where.</summary>
-    public string Report(Exception error) => new ErrorReport(
-        About(SaveKind.Now, Company, _rules.Read(_weekStart)), error.ToString(), _rules.Save(_weekStart), JsonSerializer.Serialize(CommandsToReport(), _rules.Form)).Write(_place.ReportFolder);
+    public string Report(Exception error)
+    {
+        string path = new ErrorReport(
+            About(SaveKind.Now, Company, _rules.Read(_weekStart)), error.ToString(), _rules.Save(_weekStart), JsonSerializer.Serialize(CommandsToReport(), _rules.Form)).Write(_place.ReportFolder);
+        // The game goes on without it: the next error is another.
+        if (!IsWeekPlaying) _underWay = null;
+        return path;
+    }
 
     /// <summary>Leaves the game, which is saved. In the middle of a week the save from before it stands: that week ends the same way again.</summary>
     public void Dispose()

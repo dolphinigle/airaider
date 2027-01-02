@@ -7,11 +7,15 @@
     content/sound/fort-rooms.json   what sounds in each room of the fort, by its picture (E-0758)
     content/sound/lands.json        what one hears around the fort: the air, what lives there, what is far off, by land and season (E-0758)
 
+Every ambience is brought to one loudness here (D-1103 point 4375), so that the game alone decides how far it lies under the music.
+
 Run again when the assets repo has new sounds, or library.json new music. Never edit the two tables by hand.
 """
 import glob
 import json
 import re
+import statistics
+import subprocess
 from pathlib import Path
 
 V6 = Path(__file__).resolve().parents[2]
@@ -41,6 +45,11 @@ CHECKS = {"sharp-1": SARDIN, "sharp-2": SARDIN, "sharp-run": SARDIN, "whoosh": S
 # Whoever strikes with a blade sounds as in the accepted mock.
 BLADES = {"melee", "survival"}
 
+# How loud every ambience is, and the weather, which is heard over the rest (docs/design/sound.md), in LUFS.
+AMBIENCE, WEATHER = -23, -17
+# A very quiet recording is made no louder than this, or its noise would be heard.
+LOUDEST = 300
+
 read = lambda path: json.loads(Path(path).read_text())
 key = lambda name: re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
 percent = lambda pair: [round(x * 100) for x in pair]
@@ -54,6 +63,21 @@ def write(name, rows):
     text = "[\n" + ",\n".join("  " + json.dumps(row, ensure_ascii=False) for row in rows) + "\n]\n"
     (V6 / "content/sound" / name).write_text(text)
     print(f"{name}: {len(rows)} rows")
+
+
+def loudness(file):
+    """In LUFS. A short one is measured as if it were heard again and again: the measure needs some seconds."""
+    said = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-threads", "1", "-stream_loop", "-1", "-t", "30", "-i", file, "-af", "ebur128=framelog=quiet", "-f", "null", "-"],
+                          capture_output=True, text=True, check=True).stderr
+    return float(re.findall(r"I:\s+(-?[\d.]+) LUFS", said)[-1])
+
+
+def level(row):
+    """Brings an ambience to its loudness: as loud as it stands in the list by the middle of its recordings."""
+    path = lambda key: OLDER / f"{key.removeprefix('sound/game/')}.ogg" if key.startswith("sound/game/") else CONTENT / f"{key.removeprefix('sound/')}.ogg"
+    loud = statistics.median(loudness(path(file)) for file in row["files"])
+    most = min(LOUDEST, round(100 * 10 ** (((WEATHER if row["key"].startswith("wx-") else AMBIENCE) - loud) / 20)))
+    row["volume"] = [round(most * .9), most]
 
 
 def sounds():
@@ -85,6 +109,9 @@ def sounds():
         rows.append({"key": f"title/{file.stem}", "files": [f"sound/title/{file.stem}"], "bus": "effects", "volume": [100, 100], "pitch": [100, 100], "loop": False, "tune": False, "licences": licences_of[TITLES[file.stem]]})
     for file in sorted((ASSETS / "quest-ui/check").glob("*.ogg")):
         rows.append({"key": f"check/{file.stem}", "files": [f"sound/check/{file.stem}"], "bus": "effects", "volume": [100, 100], "pitch": [97, 103], "loop": False, "tune": False, "licences": [CHECKS[file.stem]]})
+    for row in rows:
+        if row["bus"] == "ambience":
+            level(row)
     write("sounds.json", rows)
 
 

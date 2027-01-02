@@ -33,7 +33,7 @@ internal sealed partial class Printing : Control
         QueueRedraw();
     }
 
-    /// <summary>In one line. If it is too long for its place it gets smaller.</summary>
+    /// <summary>In one line. If it is too long for its place it gets smaller, and what would be too small to read then stands in two lines.</summary>
     /// <returns>How wide it came out.</returns>
     public float Text(string text, Rect2 where, int size, Color ink, Weight weight = Weight.Heavy, HorizontalAlignment align = HorizontalAlignment.Left)
     {
@@ -44,12 +44,22 @@ internal sealed partial class Printing : Control
             size = Math.Max(Smallest, Math.Min(size - 1, (int)(size * where.Size.X / wide)));
             wide = Width();
         }
+        if (wide > where.Size.X && text.Contains(' ')) return InTwo(text, where, size, ink, weight, align);
         Vector2 at = where.Position + new Vector2(align switch { HorizontalAlignment.Center => (where.Size.X - wide) / 2, HorizontalAlignment.Right => where.Size.X - wide, _ => 0 },
             (where.Size.Y - font.GetHeight(size)) / 2 + font.GetAscent(size));
         _all.Add(() => DrawString(font, at, text, fontSize: size, modulate: ink));
         return wide;
 
         float Width() => font.GetStringSize(text, fontSize: size).X;
+    }
+
+    /// <summary>Broken at the space nearest to its middle.</summary>
+    private float InTwo(string text, Rect2 where, int size, Color ink, Weight weight, HorizontalAlignment align)
+    {
+        int middle = text.Length / 2, before = text.LastIndexOf(' ', middle), after = text.IndexOf(' ', middle);
+        int at = before < 0 || (after >= 0 && after - middle < middle - before) ? after : before;
+        Vector2 half = new(where.Size.X, where.Size.Y / 2);
+        return Math.Max(Text(text[..at], new(where.Position, half), size, ink, weight, align), Text(text[(at + 1)..], new(where.Position + new Vector2(0, half.Y), half), size, ink, weight, align));
     }
 
     public void Frame(Rect2 where, Color ground, Color line, float edge = 2, float round = 8)

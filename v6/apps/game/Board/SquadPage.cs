@@ -1,7 +1,9 @@
 using Godot;
 using Misfits.Core;
+using Misfits.Game.Fort.Page;
 using Misfits.Game.Fort.Page.Held;
 using Misfits.Game.Kit;
+using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Quests;
 using Misfits.Session;
@@ -23,7 +25,7 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
     private readonly Action<SquadSheet> _sent;
     private readonly PictureBox _wood;
     private readonly Ornament _bar, _frame;
-    private readonly SignButton _close;
+    private readonly SignButton _back;
     private readonly WordButton _clear, _auto, _send;
     private const int TabGap = 8;
     private const double StampIsSeen = .6;
@@ -46,7 +48,7 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
         (_kit, _playing, _answers, _sent) = (kit, playing, answers, sent);
         _wood = new(kit, BoardPage.Wood, fills: true);
         (_bar, _frame) = (new(kit, "seat-bar"), new(kit, "map-frame") { ZIndex = 1 });
-        _close = new(kit, "cross", Line.Of("kit/close"), back);
+        _back = WayBack.Of(kit, back, TopBar.High);
         _clear = new(kit, Line.Of("board/clear"), () => playing.Does(new ClearSquad()));
         _auto = new(kit, Line.Of("board/auto-pick"), Fill);
         _send = new(kit, Line.Of("board/send"), Send, Deed.Main, ButtonSize.Large);
@@ -62,7 +64,7 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
 
     public override void _Ready()
     {
-        foreach (Control part in new Control[] { _wood, _close, _tabs, _notice, _bar, _middle, _frame, _win, _hurt, _clear, _auto, _send, _picker, _items, _hand, _skip }) AddChild(part);
+        foreach (Control part in new Control[] { _wood, _back, _tabs, _notice, _bar, _middle, _frame, _win, _hurt, _clear, _auto, _send, _picker, _items, _hand, _skip }) AddChild(part);
         _skip.GuiInput += happened =>
         {
             if (happened is InputEventMouseButton { Pressed: true }) Sent();
@@ -198,9 +200,8 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
         (_wood.Size, _skip.Size) = (Size, Size);
         (_bar.Position, _bar.Size) = (new(middle - 6, Size.Y - BarHigh + 2), new(seats + 12, BarHigh - 6));
         (_frame.Position, _frame.Size) = (new(middle, HeadHigh), new(seats, stageHigh));
-        (_close.Position, _close.Size) = (new(Size.X - Edge - BoardPage.CloseSide, 3), new(BoardPage.CloseSide, BoardPage.CloseSide));
         float room = _tabs.Size.X;
-        (_tabs.Position, _tabs.Size) = (new(Edge, 7), new(_close.Position.X - Edge - Gap, QuestTab.High));
+        (_tabs.Position, _tabs.Size) = (new(WayBack.Ends, 7), new(Size.X - WayBack.Ends - Edge, QuestTab.High));
         if (_tabs.Size.X != room && HasView && _playing.Game() is { } now) Tabs(now);
         _notice.Position = new(Edge, HeadHigh + 8);
         (_middle.Position, _middle.Size) = (new(middle, HeadHigh), new(seats, Size.Y - HeadHigh));

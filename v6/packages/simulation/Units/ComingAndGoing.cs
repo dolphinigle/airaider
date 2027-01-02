@@ -97,6 +97,7 @@ public static class ComingAndGoing
         // Their page still tells of them, but no figure of theirs moves, and nobody asks after their wounds.
         change.Drop(UnitState.Carried, unit);
         change.Drop(UnitState.Sounds, unit);
+        change.Drop(UnitState.Seen, unit);
         change.CloseRequestsOf(new OneUnit(unit));
         change.KeepOnlyThePortrait(unit);
         foreach (Injury wound in change.Now.WoundsOf(unit)) change.Drop(UnitState.Injuries, wound.Id);

@@ -45,6 +45,9 @@ public sealed partial class Field
     public static Field NameFrom(string name, Seq<string> list, IReadOnlyDictionary<string, string>? otherNames = null) =>
         One(name, text => Find(text, list) ?? Find(otherNames?.FirstOrDefault(other => IsSame(other.Key, text)).Value ?? "", list) ?? Nearest(text, list));
 
+    /// <summary>One thing, checked by whoever asks for it: what comes back is taken.</summary>
+    public static Field Checked(string name, Func<string, string?> check) => One(name, check);
+
     /// <summary>The number of a drawn or recorded file.</summary>
     public static Field FileNumber(string name) => One(name, text => int.TryParse(text, NumberStyles.None, CultureInfo.InvariantCulture, out int number) && number > 0 ? text : null);
 

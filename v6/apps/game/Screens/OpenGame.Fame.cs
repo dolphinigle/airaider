@@ -3,6 +3,7 @@ using Misfits.Core;
 using Misfits.Game.Fame;
 using Misfits.Game.Fortune.Reveal;
 using Misfits.Prestige;
+using Misfits.Records;
 using Misfits.Session;
 using Misfits.Units;
 using Misfits.Views;
@@ -12,9 +13,6 @@ namespace Misfits.Game.Screens;
 /// <summary>What a week did for the company's name: small steps lie over the report, and a new tier comes before the newspaper (v6-screens.md, "After End Week").</summary>
 internal sealed partial class OpenGame
 {
-    /// <summary>So many of them say something in the hall.</summary>
-    private const int Speakers = 6;
-
     private static string PaintingOf(Key<Tier> tier) => "painting/" + tier;
 
     private void ShowWeek(GameSession game, FortPageView view)
@@ -23,11 +21,8 @@ internal sealed partial class OpenGame
         if (reached?.Tier is { Begun: var begun }) PaintFort(game, view, begun);
         // Everybody begins as Unknown: it is painted, and nobody cheers for it.
         if (reached?.Tier is { Level: > 1 } tier)
-        {
-            // They lie on the disk, and the report is read meanwhile.
-            Task<IReadOnlyList<(Id<Unit>, Greeting)>> says = Task.Run(SaysOf(game.Reading, tier));
-            OpenReport(Line.Of("report/next-week"), () => OpenTier(tier, says));
-        }
+            // While the report is read the AI may still answer: so what they say is asked only then.
+            OpenReport(Line.Of("report/next-week"), () => OpenTier(tier, Task.Run(SaysOf(game.Reading))));
         else OpenReport(Line.Of("report/next-week"), ToPaper);
         if (reached?.Small is { } small) SmallStepBox.Open(_kit, _open, small);
     }
@@ -52,14 +47,10 @@ internal sealed partial class OpenGame
         foreach (Key<Tier> tier in tiers) game.Desk.Set(PaintingOf(tier), name);
     }
 
-    /// <summary>A few by chance, and what each could say of it. Whose lines they are is asked at once; what is returned takes them from the disk.</summary>
-    private Func<IReadOnlyList<(Id<Unit>, Greeting)>> SaysOf(Reading reading, NewTier tier)
+    /// <summary>What a few say of it, in their order. Who says what is asked at once; what is returned takes the lines from the disk.</summary>
+    private Func<IReadOnlyList<(Id<Unit>, Greeting)>> SaysOf(Reading reading)
     {
-        Moment moment = reading.Def(new Key<Moment>($"prestige/tier-{tier.Level}"));
-        FaceView[] all = [.. tier.Who];
-        Random.Shared.Shuffle(all);
-        (Id<Unit> Unit, string? Voice, Func<Seq<SpokenLine>> Lines)[] some = [.. all.Take(Speakers).Select(one => (one.Unit, reading.Unit(one.Unit).Voice?.Name, _words.LinesFor(reading, one.Unit, moment)))];
-        return () => [.. some.Select(one => (one.Unit, one.Voice, Lines: one.Lines())).Where(one => one.Lines.Count > 0)
-            .Select(one => (one.Unit, one.Lines[Random.Shared.Next(one.Lines.Count)] is var line ? new Greeting(line.Says, one.Voice, line.Expression?.Name) : null!))];
+        (Id<Unit> Unit, string? Voice, Func<SpokenLine?> Says)[] some = [.. (reading.LastReport()?.AtNewTier ?? []).Select(one => (one.By, reading.Unit(one.By).Voice?.Name, _words.SaidFor(reading, one)))];
+        return () => [.. from one in some let line = one.Says() where line is not null select (one.Unit, new Greeting(line.Says, one.Voice, line.Expression?.Name))];
     }
 }

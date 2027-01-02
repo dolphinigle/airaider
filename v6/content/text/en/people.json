@@ -20,6 +20,7 @@
   "hurt": "Hurt",
   "morale": "Morale",
   "terror": "Terror",
+  "recovering": "{weeks} wk to recover, work {lost}",
   "recovers": "Weeks to recover: {weeks}",
   "relic": "Relic",
   "price": "Price on the Captive Market",
@@ -89,5 +90,21 @@
   "stay": "Let them stay",
   "hire": "Hire",
   "capture": "Capture",
-  "undo": "Undo"
+  "undo": "Undo",
+  "court": "Love Interest",
+  "court-no-more": "Forget Love Interest",
+  "propose": "Propose",
+  "try-for-a-child": "Try for a child",
+  "try-no-more": "Stop trying for a child",
+  "love-interest": "Your Love Interest",
+  "epithets": {
+    "title": "Which epithet?",
+    "newest": "Always the newest"
+  },
+  "close": {
+    "title": "Friends, family and rivals",
+    "nobody": "Nobody here means much to them yet",
+    "colleagues": "Other colleagues: {count}",
+    "opinion": "What they think of each other"
+  }
 }

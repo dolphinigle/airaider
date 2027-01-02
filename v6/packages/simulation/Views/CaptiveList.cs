@@ -26,6 +26,9 @@ public static class CaptivesShown
     /// <summary>All that is slow about it, somebody at a time. Whoever has done them all gets it at once.</summary>
     public static IEnumerable<Action> CaptivesAhead(this Reading reading) => reading.NewestCaptives().Select(unit => (Action)(() => reading.PersonView(unit)));
 
+    /// <summary>None: they aren't a captive of ours.</summary>
+    public static CaptiveDeedsView? CaptiveDeeds(this Reading reading, Id<Unit> unit) => reading.CaptivesView().Captives.FirstOrDefault(one => one.Who.Unit == unit) is { } captive ? reading.CaptiveDeeds(captive) : null;
+
     public static CaptiveDeedsView CaptiveDeeds(this Reading reading, ObeyingView captive)
     {
         Id<Unit> unit = captive.Who.Unit;

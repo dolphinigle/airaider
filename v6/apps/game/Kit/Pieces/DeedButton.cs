@@ -57,6 +57,8 @@ public sealed partial class DeedButton : Pressable
         (_first.Letters, _second.Letters) = hasSign || !hasSecond ? (TextSize.Strong, TextSize.Plain) : (TextSize.Small, TextSize.Strong);
         float sign = hasSign ? Size.Y - 2 * Edge : 0, left = hasSign ? Edge + sign + Gap : Side, wide = Size.X - left - Side, line = (Size.Y - 2 * Edge) / 2, small = _small.Visible ? line * .95f : 0;
         (_sign.Position, _sign.Size) = (new(Edge, Edge), new(sign, sign));
+        // Words that find no room in a narrow one are set smaller before they are cut.
+        if (Words.WidthOf(_second.Text, _second.Letters, Weight.Bold) > wide - small - Gap) _second.Letters = TextSize.Small;
         float first = Math.Min(wide, Words.WidthOf(_first.Text, _first.Letters, Weight.Bold) + 1), second = Math.Min(wide - small - Gap, Words.WidthOf(_second.Text, _second.Letters, Weight.Bold) + 1);
         float top = hasSign ? Edge + line : Edge, under = !hasSecond ? (Size.Y - line) / 2 : hasSign ? Edge : Edge + line;
         (_first.Position, _first.Size) = (new(hasSign ? left : left + (wide - first) / 2, under), new(first, line));

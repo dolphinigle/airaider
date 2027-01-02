@@ -25,7 +25,7 @@ public sealed class QuestTalkTests
         for (int number = 0; number < 36; number++)
         {
             Id<Quest> id = default;
-            Client client = new(countries[number % countries.Length], Gender.Man);
+            Key<Country> client = countries[number % countries.Length];
             game.Do(change => id = change.AddCard(new(Origin.Outside, 1) { Difficulty = new(number % 2 == 0 ? "medium" : "hard"), Wish = new() { Client = client } }));
             Quest card = game.Now.Quest(id)!;
             foreach ((Id<Unit> unit, string skill) in squad.Zip(["melee", "spirit", "ranged"])) game.Knows(unit, skill, Math.Max(1, card.Level - 2 + number % 7));

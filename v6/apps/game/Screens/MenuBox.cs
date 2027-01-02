@@ -13,7 +13,7 @@ public sealed record MenuOf(string Company, string Number, bool CanSave, Action<
 /// <summary>The menu that Escape opens in a game.</summary>
 public static class MenuBox
 {
-    public static void Open(KitTools kit, OpenThings open, SaveBoxes saves, MenuOf of)
+    public static void Open(KitTools kit, OpenThings open, SaveBoxes saves, Action options, MenuOf of)
     {
         CarvedBox box = Dialog.Box(kit, Line.Of("menu/title"), DialogSize.Menu, About.Menu, Mood.Everyday, open.CloseTop);
         box.Inside.AddThemeConstantOverride("separation", 14);
@@ -28,7 +28,7 @@ public static class MenuBox
         Add(Line.Of("menu/save"), () => saves.OpenSave(of)).WhyNot = whyNot;
         if (!of.CanSave) box.Inside.AddChild(new WhyList(kit, whyNot));
         Add(Line.Of("menu/load"), () => saves.OpenLoad(isInGame: true));
-        Add(Line.Of("menu/options"), () => OptionsBox.Open(kit, open));
+        Add(Line.Of("menu/options"), options);
         Add(Line.Of("menu/to-title"), () => Dialog.Ask(kit, open,
             new(Line.Of("menu/to-title-asks"), Line.Of("menu/to-title-says"), Line.Of("menu/to-title")) { Stays = Line.Of("menu/stay"), Mood = Mood.Everyday }, of.ToTitle));
         open.Open(box, Layer.Dialog, goOn);

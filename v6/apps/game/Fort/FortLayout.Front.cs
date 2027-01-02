@@ -42,8 +42,6 @@ public sealed partial class FortLayout
         int[] row = storey < 0 ? CellarWalls[(-storey - 1) % CellarWalls.Length] : Walls[storey % Walls.Length];
         int design = _cloths.Contains(new(wall, storey)) ? WallWithRod : _stairs.Any(stair => stair.Storey == storey && Math.Abs(stair.Along - wall) < HalfStair) ? row[Turn(wall, row.Length)] % BareWalls : row[Turn(wall, row.Length)];
         Put(Band.Front, (storey < 0 ? "wall-d" : "wall-u") + design, new(wall * Column, floor), WallShape(wall, storey, floor, Chance(wall + 3, storey, 8) < .5f, 20), DepthOf(wall, storey));
-        foreach (int side in new[] { -1, 1 })
-            Put(Band.Rails, $"wrap-{1 + Turn(wall, 2)}", new(wall * Column + side * (Wall / 2 - 19), floor + 34), new() { IsBelow = storey < 0, Scale = .62f });
         if (design == WallWithRod) Hang(wall, storey);
     }
 

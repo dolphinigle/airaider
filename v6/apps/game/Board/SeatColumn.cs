@@ -106,13 +106,9 @@ internal sealed partial class ItemBox : Pressable
     public override void _Draw()
     {
         Rect2 box = new(Vector2.Zero, Size);
-        DrawRect(box, State is PressState.Under or PressState.Pressed ? Colours.PickedCard : _item is null ? Colours.Sunk : Colours.Paper);
-        if (_item is not null) DrawRect(box.Grow(-1.5f), Colours.Picked, false, 3);
-        else
-        {
-            Vector2[] corners = [box.Position, new(box.End.X, box.Position.Y), box.End, new(box.Position.X, box.End.Y)];
-            for (int side = 0; side < corners.Length; side++) DrawDashedLine(corners[side], corners[(side + 1) % corners.Length], Colours.Faint, 3, 9);
-        }
+        bool isUnder = State is PressState.Under or PressState.Pressed;
+        if (_item is null) Framed.Stitched(this, box, isUnder ? Colours.PickedCard : Colours.Sunk, Colours.Faint);
+        else Framed.Card(this, box, isUnder ? Colours.PickedCard : Colours.Paper, Colours.Picked);
         DrawFocus(box);
     }
 }

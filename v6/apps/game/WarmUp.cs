@@ -39,7 +39,7 @@ internal static class WarmUp
         {
             behind.Open(new AllPieces(silent, isButtons: true), Layer.Page);
             behind.Open(new AllPieces(silent, isButtons: false), Layer.Page);
-            MenuBox.Open(silent, behind, saves, new("", "", CanSave: true, _ => { }, () => { }));
+            MenuBox.Open(silent, behind, saves, () => { }, new("", "", CanSave: true, _ => { }, () => { }));
             saves.OpenLoad(isInGame: true);
             FortPage fort = new(silent, _ => { });
             behind.Open(fort, Layer.Page);

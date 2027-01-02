@@ -13,17 +13,31 @@ internal static class Leaving
         Dice dice = change.Dice("talk as they leave", walk.Quest.Id.Number);
         Telling telling = new(now, dice, new(walk.Quest.Id, []));
         if (walk.Quest.Client is { } client)
-            telling.Say(SaidWhen.ToEnvoy, dice.Pick(walk.Squad.Select(walker => walker.Unit).Where(unit => now.Unit(unit).Standing == Standing.Merc).ToSeq()), now.Telling().Envoys[client.Country]);
+            telling.Say(SaidWhen.ToEnvoy, dice.Pick(walk.Squad.Select(walker => walker.Unit).Where(unit => now.Unit(unit).Standing == Standing.Merc).ToSeq()), now.Telling().Envoys[client]);
         change.Set(QuestState.Talk, telling.Told);
     }
 
-    /// <summary>A plain shout, or a word about the quest or about them on it.</summary>
+    /// <summary>A plain shout, a word about the quest or about them on it, or one about the land it lies in.</summary>
     public static Seq<Key<Moment>> Shouts(Reading now, Walk walk, Id<Unit> unit)
     {
         LeavingMoments moments = now.Telling().Leaving;
         Key<Moment>[] about = [.. AboutIt(now, moments, walk, unit).Distinct()];
-        return [moments.Shout, .. about.Length == 0 ? [moments.Plain] : about];
+        Key<Moment>[] land = now.Def(walk.Quest.Place).Land is { } lies ? [AboutLand(now.Def(lies).Kind)] : [];
+        return [moments.Shout, .. about.Length == 0 ? [moments.Plain] : about, .. land];
     }
+
+    /// <summary>Every moment that is called after something a quest can have.</summary>
+    public static IEnumerable<Key<Moment>> CalledAfterIt(Reading now) =>
+    [
+        .. now.Defs<QuestCondition>().Select(one => AboutMod(one.Key.Name)), .. now.Defs<FoeMod>().Where(IsWorthAWord).Select(mod => AboutMod(mod.Key.Name)),
+        .. now.Defs<Skill>().Where(skill => skill.Group != SkillGroup.Combat).Select(skill => AboutOdd(skill.Key.Name)), .. now.Defs<People>().Select(people => AboutOdd(people.Key.Name)),
+        .. now.Defs<LandKind>().Select(kind => AboutLand(kind.Key)),
+    ];
+
+    private static Key<Moment> AboutMod(string mod) => new("leave/mod/" + mod);
+    private static Key<Moment> AboutOdd(string wanted) => new("leave/odd/" + wanted);
+    private static Key<Moment> AboutLand(Key<LandKind> kind) => new("leave/land/" + kind);
+    private static bool IsWorthAWord(FoeMod mod) => mod.Group != FoeModGroup.Easier;
 
     /// <summary>All that is worth a word about this quest or about them on it. Nothing: it is a plain job.</summary>
     private static IEnumerable<Key<Moment>> AboutIt(Reading now, LeavingMoments moments, Walk walk, Id<Unit> unit)
@@ -32,10 +46,23 @@ internal static class Leaving
         if (quest.Origin == Origin.AtHome) yield return moments.FortAttacked;
         if (moments.ByDifficulty.TryGetValue(quest.Difficulty, out Key<Moment> hard)) yield return hard;
         if (quest.Conditions.Any(one => moments.Strange.Contains(one.What))) yield return moments.StrangeTime;
-        if (quest.Mods.Any(mod => now.Def(mod).Group != FoeModGroup.Easier)) yield return moments.ToughFoes;
+        foreach (Key<Moment> lies in quest.Conditions.Select(one => AboutMod(one.What.Name))) yield return lies;
+        foreach (Key<FoeMod> mod in quest.Mods.Where(mod => IsWorthAWord(now.Def(mod))))
+        {
+            yield return moments.ToughFoes;
+            yield return AboutMod(mod.Name);
+        }
         if (Danger(now, moments, walk) is { } danger) yield return danger;
-        if (quest.Odd is { Skill: { } skill }) yield return skill == now.FightsWith(unit) ? moments.WantsMySkill : moments.WantsAnotherSkill;
-        if (quest.Odd is { People: { } people }) yield return people == now.Unit(unit).People ? moments.WantsMyPeople : moments.WantsOthers;
+        if (quest.Odd is { Skill: { } skill })
+        {
+            yield return skill == now.FightsWith(unit) ? moments.WantsMySkill : moments.WantsAnotherSkill;
+            yield return AboutOdd(skill.Name);
+        }
+        if (quest.Odd is { People: { } people })
+        {
+            yield return people == now.Unit(unit).People ? moments.WantsMyPeople : moments.WantsOthers;
+            yield return AboutOdd(people.Name);
+        }
         Attack attack = now.AttackOf(unit);
         if (attack.IsImprovised) yield return moments.NoFighter;
         if (walk.Squad.First(walker => walker.Unit == unit) is { Item: not null }) yield return moments.Packed;

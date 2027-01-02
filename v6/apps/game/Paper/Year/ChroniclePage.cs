@@ -35,9 +35,10 @@ internal sealed partial class ChroniclePage : Control, IOpenPage
     public ChroniclePage(KitTools kit, OpenThings open, PaperTools tools, Action closes, int year)
     {
         (_kit, _open, _tools, _year) = (kit, open, tools, year);
-        _foot = new(kit, _tools.Game()!.Defs<Season>().OrderBy(season => season.Order).Select(season => new Named<Season>(season.Key, _tools.Game()!.NameOf(season.Key))).ToArray(), GoTo, Turn, closes);
+        _foot = new(kit, _tools.Game()!.Defs<Season>().OrderBy(season => season.Order).Select(season => new Named<Season>(season.Key, _tools.Game()!.NameOf(season.Key))).ToArray(), GoTo, Turn);
         AddChild(_sheet);
         AddChild(_foot);
+        AddChild(WayBack.Of(kit, closes));
         _sheet.Scrolled += Mark;
         Resized += Place;
     }

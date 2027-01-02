@@ -3,6 +3,7 @@ using Misfits.Core;
 using Misfits.Game.Fort.Page;
 using Misfits.Game.Fort.Page.Held;
 using Misfits.Game.Kit;
+using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.Screens;
 using Misfits.Records;
@@ -37,10 +38,10 @@ internal sealed partial class GoalsPage : Control, IOpenPage
         _bar = new(kit, goes);
         _points = new(kit, "", TextSize.Title, 50);
         _none = new(kit, Line.Of("goals/no-others"), TextSize.Strong) { Ink = Colours.Faint, Wraps = true };
-        Lie(new SignButton(kit, "arrow", Line.Of("kit/back"), closes, 52), new(18, TopBar.High + 10, 52, 52));
-        Lie(new Words(kit, Line.Of("goals/title"), TextSize.Title, Weight.Heavy), new(86, TopBar.High + 8, 400, 56));
+        AddChild(WayBack.Of(kit, closes));
+        Lie(new Words(kit, Line.Of("goals/title"), TextSize.Title, Weight.Heavy) { IsSign = true }, new(WayBack.Ends, TopBar.High + 4, 400, 56));
         Lie(_count, new(Left, Head, ListWide, 44));
-        Lie(new Words(kit, Line.Of("goals/more"), TextSize.Heading, Weight.Heavy), new(Right, Head, 400, 44));
+        Lie(new Words(kit, Line.Of("goals/more"), TextSize.Heading, Weight.Heavy) { IsSign = true }, new(Right, Head, 400, 44));
         foreach (Control part in new Control[] { _list, _others, _none, _points, _bar }) AddChild(part);
     }
 

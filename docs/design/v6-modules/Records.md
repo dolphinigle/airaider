@@ -30,7 +30,7 @@ It listens to everything and remembers what will be told: this week in the repor
 
 **No card of those who left:** Units keeps the person for good (4233), so an old paper, a memory and the year's page ask it for name and face as for anybody.
 
-**Part `Report`: what the last week brought** *(Claude's: only the last one is kept, as facts)*. Its facts are those of one list in `Report/Heard.cs`: the quest, side quests, captives sold, who was won over or became a thrall, wounds, levels, lessons, who was held back (`XpGained` of somebody full: the unit and the skill, 2155), who went hungry; and in one small line each, left out first when the page is full: a newcomer who got tired of waiting, a lesson that waited, a treatment nobody could pay. Beside them who said what. Gold by where it came from, made and used, and what is running out are read from Stock's `Book`, which has the same week.
+**Part `Report`: what the last week brought** *(Claude's: only the last one is kept, as facts)*. Its facts are those of one list in `Report/Heard.cs`: the quest, side quests, captives sold, who was won over or became a thrall, wounds, levels, lessons, who was held back (`XpGained` of somebody full: the unit and the skill, 2155), who went hungry; and in one small line each, left out first when the page is full: a newcomer who got tired of waiting, a lesson that waited, a treatment nobody could pay. Beside them who said what. Gold by where it came from, made and used, and what is running out are read from Stock's `Book`, which has the same week. What a few people say of a tier reached stands in it too (`AtNewTier`; none for the tier every company begins with).
 
 **Table `Weeks`, by week: the week in brief, for good.** What the graph, the year's page and the clearing out need, about 640 bytes:
 
@@ -143,7 +143,7 @@ None.
 | Step | What | Must come before it | Dice |
 |---|---|---|---|
 | `CloseWeek` | the report and who comments it, the `Weeks` row, the year's sums | everything of the old week | yes: who speaks |
-| `Print` | front, small news, engravings, comments; then one request to Asks for all comments, the report's and the small news' (4218); in the year's first week (`FirstWeekOfYear`) the special edition | the new week's event, quests and requests | yes: which telling, which engravings |
+| `Print` | front, small news, engravings, comments; then one request to Asks for all comments, the report's and the small news' (4218), with what is said of a new tier; and one for each event told (`StoryDealt`); in the year's first week (`FirstWeekOfYear`) the special edition | the new week's event, quests and requests | yes: which telling, which engravings |
 | `OpenLateGoals`, as the week begins | the cards that waited come next, one at a time. **Any other card opens at its moment** in Records' `CloseUp`, after whatever brought it, and joins the five if there is room | all that opens others | no |
 
 None of them is a home step.

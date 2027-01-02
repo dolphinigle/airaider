@@ -4,6 +4,7 @@ using Misfits.Finds;
 using Misfits.Game.Fort.Page;
 using Misfits.Game.Fort.Page.Held;
 using Misfits.Game.Kit;
+using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.Screens;
 using Misfits.Views;
@@ -27,6 +28,7 @@ internal sealed partial class FortunePage : Control, IOpenPage
     private readonly Action<Seq<Id<Find>>> _opens;
     private readonly Action _whoStays;
     private readonly TopBar _bar;
+    private readonly SignButton _back;
     /// <summary>Laid out for 1920 x 1080, in the middle of whatever is there.</summary>
     private readonly Control _sheet = new() { MouseFilter = MouseFilterEnum.Ignore }, _finds = new() { MouseFilter = MouseFilterEnum.Ignore };
     private readonly Carving _left, _right;
@@ -37,9 +39,9 @@ internal sealed partial class FortunePage : Control, IOpenPage
     {
         (_kit, _playing, _opens, _whoStays) = (kit, playing, opens, whoStays);
         _bar = new(kit, goes);
+        _back = WayBack.Of(kit, closes);
         (_left, _right) = (new(kit, Carved, Strip, isMirrored: false), new(kit, Carved, Strip, isMirrored: true));
         Lie(new Woodcut("fortune-procession"), new(1010, 58, 800, 140));
-        Lie(new SignButton(kit, "arrow", Line.Of("kit/back"), closes, 56), new(Strip + 18, TopBar.High + 40, 56, 56));
         PrintedBox wheel = new("fortune-wheel", 116);
         Lie(wheel, new(new(162, TopBar.High + 12), wheel.CustomMinimumSize));
         Lie(new Words(kit, Line.Of("fortune/title"), TextSize.Key, Weight.Heavy) { IsSign = true }, new(280, TopBar.High + 32, 600, 76));
@@ -48,7 +50,7 @@ internal sealed partial class FortunePage : Control, IOpenPage
 
     public override void _Ready()
     {
-        foreach (Control part in new Control[] { _left, _right, _sheet, _bar }) AddChild(part);
+        foreach (Control part in new Control[] { _left, _right, _sheet, _back, _bar }) AddChild(part);
         Resized += Place;
         Place();
     }

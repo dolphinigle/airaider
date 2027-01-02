@@ -13,6 +13,9 @@ public static class GrowingUp
 {
     private static readonly Line From = Line.Of("relations/born-here");
 
+    /// <summary>Whether anybody in this company has children: the player says so in the options.</summary>
+    public static bool ChildrenAreWanted(this Reading reading) => reading.Of(RelationState.ChildrenSetting.Part).AreWanted;
+
     public static Child Child(this Reading reading, Id<Child> child) => reading.Row(RelationState.Children.Table, child) ?? throw new InvalidOperationException($"There is no {child}.");
 
     /// <summary>Does what was told to be due still hold, now that its turn has come? When a parent leaves, their child mostly goes with them.</summary>
@@ -88,7 +91,7 @@ public static class GrowingUp
     {
         foreach (Child child in change.Now.Of(RelationState.Children.Table).Values)
             if (child.Next <= change.Now.Week() + 1) TellDue(change, child with { Next = null });
-        if (change.Now.Of(RelationState.ChildrenSetting.Part).AreWanted) ThrowForNew(change);
+        if (change.Now.ChildrenAreWanted()) ThrowForNew(change);
     }
 
     /// <summary>A baby goes with the parent who leaves. Who is growing up comes home as long as somebody is there.</summary>

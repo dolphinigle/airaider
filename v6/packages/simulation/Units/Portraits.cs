@@ -32,6 +32,9 @@ public static class Portraits
         return reading.DrawnOf(unit, DrawnPart.Figures) is not null && reading.Row(UnitState.Sounds.Table, unit) is { } own ? own.Drawn.On(look) : look;
     }
 
+    /// <summary>How the attack goes in the figures drawn for them alone. None: they wear those of their look, whose marks say it, or the AI didn't say.</summary>
+    public static AttackSeen? AttackSeenIn(this Reading reading, Id<Unit> unit) => reading.DrawnOf(unit, DrawnPart.Figures) is null ? null : reading.Row(UnitState.Seen.Table, unit)?.Drawn;
+
     /// <summary>The three of their clothes.</summary>
     public static Seq<NamedColour> ColoursOf(this Reading reading, Id<Unit> unit) =>
         reading.OwnWordsOf(unit).Colours?.Are ?? reading.Def(reading.Unit(unit).Look).Colours.Select(code => new NamedColour("", code)).ToSeq();
@@ -44,11 +47,12 @@ public static class Portraits
         OwnWords own = change.Now.OwnWordsOf(unit);
         WrittenText? was = own.Texts.GetValueOrDefault(text), now = says.Trim() is { Length: > 0 } written ? new(written, by) : null;
         if (was == now || by == Writer.Ai && was?.By == Writer.Player) return;
-        // What is in the picture, and what is heard of it, was said of the pose as it was.
+        // What is in the picture, what is heard of it and how the blow goes, was said of the pose as it was.
         if (now?.Says != was?.Says)
         {
             own = own with { InThePicture = own.InThePicture.Remove(text) };
             if (change.Now.Def(text).Heard is { } figure) change.Hear(unit, heard => heard with { Written = heard.Written.Only(other => other != figure) });
+            if (change.Now.Def(text).Heard == Figure.Attack) change.See(unit, seen => seen with { Written = null });
         }
         change.PutWords(unit, own with { Texts = now is null ? own.Texts.Remove(text) : own.Texts.SetItem(text, now) });
     }
@@ -91,5 +95,12 @@ public static class Portraits
         HeardFigures own = set(change.Now.Row(UnitState.Sounds.Table, unit) ?? HeardFigures.None);
         if (own == HeardFigures.None) change.Drop(UnitState.Sounds, unit);
         else change.Put(UnitState.Sounds, unit, own);
+    }
+
+    internal static void See(this Change change, Id<Unit> unit, Func<AttackSeenOf, AttackSeenOf> set)
+    {
+        AttackSeenOf own = set(change.Now.Row(UnitState.Seen.Table, unit) ?? AttackSeenOf.None);
+        if (own == AttackSeenOf.None) change.Drop(UnitState.Seen, unit);
+        else change.Put(UnitState.Seen, unit, own);
     }
 }

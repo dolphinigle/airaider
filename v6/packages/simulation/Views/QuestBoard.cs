@@ -99,7 +99,7 @@ public static class QuestBoards
             quest.Rooms.OfType<FightRoom>().Aggregate(treasure?.Gold ?? Amount.Zero, (sum, fight) => sum + fight.Gold), (treasure?.Loot ?? []).Select(loot => LootView.Of(reading, loot)).ToSeq(),
             quest.Conditions.Select(on => Condition(reading, quest, on)).ToSeq(), Room(reading, place, quest.Rooms[0]), isPlanned ? plan.Squad.Select(goer => goer.Unit).ToSeq() : [])
         {
-            Client = quest.Client is { } client && reading.Defs<Faction>().FirstOrDefault(one => one.Country == client.Country) is { } faction ? new(faction.Key, reading.NameOf(faction.Country), faction.Cloth) : null,
+            Client = quest.Client is { } client && reading.Defs<Faction>().FirstOrDefault(one => one.Country == client) is { } faction ? new(faction.Key, reading.NameOf(faction.Country), faction.Cloth) : null,
             Step = place.Rooms.FirstOrDefault(one => one.Key == quest.Rooms[0].Where.OfPlace)?.StepIn(quest.Weather),
             IsReady = isPlanned && reading.IsSquadReady(),
             Odd = quest.Odd,

@@ -2,6 +2,7 @@ using Godot;
 using Misfits.Core;
 using Misfits.Game.Fort.Page.Held;
 using Misfits.Game.Kit;
+using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.People;
 using Misfits.Game.Screens;
@@ -25,7 +26,7 @@ internal sealed partial class GoodsPage : Control, IOpenPage
     private readonly HBoxContainer _row = new();
     private readonly Control _over = new() { MouseFilter = MouseFilterEnum.Ignore };
     private Control _list = new() { MouseFilter = MouseFilterEnum.Ignore };
-    private readonly SignButton _close;
+    private readonly SignButton _back;
     private readonly HashSet<string> _closed = [];
     private GoodsPageView? _view;
     private Control? _menu;
@@ -34,7 +35,7 @@ internal sealed partial class GoodsPage : Control, IOpenPage
     {
         (_kit, _playing) = (kit, playing);
         _bar = new(kit, goes);
-        _close = new(kit, "cross", Line.Of("kit/close"), closes);
+        _back = WayBack.Of(kit, closes);
         _row.AddThemeConstantOverride("separation", 6);
     }
 
@@ -45,7 +46,7 @@ internal sealed partial class GoodsPage : Control, IOpenPage
 
     public override void _Ready()
     {
-        foreach (Control part in new Control[] { _list, _row, _close, _bar, _over }) AddChild(part);
+        foreach (Control part in new Control[] { _list, _row, _back, _bar, _over }) AddChild(part);
         Resized += Lay;
         Lay();
     }
@@ -94,9 +95,7 @@ internal sealed partial class GoodsPage : Control, IOpenPage
     {
         if (Size.X <= 0) return;
         Lie(_bar, new(0, 0, Size.X, TopBar.High));
-        float side = _close.CustomMinimumSize.X;
-        Lie(_close, new(Size.X - Edge - side, TopBar.High + 8, side, side));
-        Lie(_row, new(Edge, TopBar.High + 4, Size.X - 2 * Edge - side - 12, RowHigh - 4));
+        Lie(_row, new(WayBack.Ends, TopBar.High + 4, Size.X - WayBack.Ends - Edge, RowHigh - 4));
         Lie(_over, new(Edge, TopBar.High + RowHigh + 8, Math.Min(820, Size.X - 2 * Edge), Size.Y - TopBar.High - RowHigh - 8));
         if (_view is not { } view) return;
         LayRow(view);

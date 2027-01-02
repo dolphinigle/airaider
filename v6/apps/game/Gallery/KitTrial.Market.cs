@@ -30,6 +30,7 @@ internal sealed partial class KitTrial
         await Click(Middle(In<PickedRow, SignButton>()[2]));
         await Settle();
         Must(page.Basket.Of(card.Good) == picked + 1, "plus takes one more", page.Basket.Of(card.Good));
+        await Look("basket");
         await Click(Middle(In<BasketSide, DeedButton>()[^1]));
         await Settle(20);
         Must(Held(card.Good) == held + Amount.Of(picked + 1) && Gold() < gold && page.Basket.Goods.Count == 0, "Buy brings it and empties the basket", Held(card.Good));
@@ -37,6 +38,7 @@ internal sealed partial class KitTrial
         await Click(Middle(In<MarketPage, BasketSide.BuildingButton>()[0]));
         await Settle(60);
         Must(Top<InsidePage>() is not null, "the button beside the goods leads into the building");
+        await Look("building");
         await Click(Middle(In<InsidePage, Tab>()[0]));
         await Settle(20);
         Must(Top<InsidePage>() is null && Top<MarketPage>() == page, "and Buy goods leads back to the same page");

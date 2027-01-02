@@ -45,6 +45,15 @@ public sealed class PaperWordsTests
         Assert.InRange(stories, Weeks, 12 * Weeks);
     }
 
+    [Fact]
+    public void WordsOfItsOwnGoBeforeTheWrittenOnes()
+    {
+        TestGame game = FullFort.New();
+        while (game.Now.StoriesOf(game.Now.Week()).Count == 0) game.Must(new EndWeek());
+        NewsStory story = game.Now.StoriesOf(game.Now.Week())[0] with { InWords = new("A Fine Day", "Everybody came.") };
+        Assert.Equal(new StoryWords("A Fine Day", "Everybody came."), Words.StoryFor(game.Now, story)());
+    }
+
     /// <summary>Every hole is filled, and what fills it has words: a missing one shows its key in brackets.</summary>
     private static void IsWhole(string text)
     {

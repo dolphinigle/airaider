@@ -109,7 +109,7 @@ def the_talk():
     ai, feats = PARAMS['ai'], PARAMS['ai']['moments']
     of = lambda group, **moments: {one: f'{group}/{name}' for one, name in moments.items()}
     write_rows('quests/talk.json', [{
-        'key': 'talk', 'speakBefore': share(PARAMS['quest']['dialogueFraction']), 'unhurt': share(ai['flawless']), 'close': share(ai['closeCall']), 'quick': ai['quickFight'] * 1000,
+        'key': 'talk', 'speakBefore': share(PARAMS['quest']['dialogueFraction']), 'sure': share(.6), 'unhurt': share(ai['flawless']), 'close': share(ai['closeCall']), 'quick': ai['quickFight'] * 1000,
         
         'featsFrom': {'blocked': share(feats['ward']), 'healed': share(feats['heal']), 'almostDown': share(feats['low']), 'hugeBlow': share(feats['blow']), 'barely': share(feats['brink']), 'many': feats['streak']},
         'feats': [{'feat': feat, 'weight': weight, 'moment': f'after/{moment}'} for feat, weight, moment in (

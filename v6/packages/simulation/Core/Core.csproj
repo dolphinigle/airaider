@@ -5,6 +5,7 @@
     <InternalsVisibleTo Include="Misfits.Session.Tests" />
     <InternalsVisibleTo Include="Misfits.Content" />
     <InternalsVisibleTo Include="Misfits.Cli" />
+    <InternalsVisibleTo Include="Misfits.Player" />
     <InternalsVisibleTo Include="Misfits.Cli.Tests" />
   </ItemGroup>
 </Project>

@@ -149,16 +149,8 @@ internal sealed partial class ItemSeat : Pressable
 
     public override void _Draw()
     {
-        StyleBoxFlat look = Sheet.LookOf(SheetKind.Card, IsAsked ? Colours.Good : _isPicked ? Colours.Picked : null);
-        look.BgColor = _isPicked ? Colours.PickedCard : Colours.Card;
-        look.SetBorderWidthAll(_isPicked || IsAsked ? 4 : 2);
-        DrawStyleBox(look, new(Vector2.Zero, Size));
-        if (Tip is null)
-        {
-            Rect2 box = new(97, 15, 62, 62);
-            Vector2[] corners = [box.Position, new(box.End.X, box.Position.Y), box.End, new(box.Position.X, box.End.Y)];
-            for (int side = 0; side < corners.Length; side++) DrawDashedLine(corners[side], corners[(side + 1) % corners.Length], Colours.Faint, 3, 8);
-        }
+        Framed.Card(this, new(Vector2.Zero, Size), _isPicked ? Colours.PickedCard : Colours.Card, IsAsked ? Colours.Good : _isPicked ? Colours.Picked : Colours.Ink);
+        if (Tip is null) Dashed.Draw(this, new(97, 15, 62, 62), Colours.Faint);
         DrawFocus(new(Vector2.Zero, Size));
     }
 }
@@ -207,11 +199,8 @@ internal sealed partial class ItemTile : Pressable
 
     public override void _Draw()
     {
-        Color line = _isTheirs ? Colours.Picked : _item.BeatsHere ? Colours.Good : Colours.Faint;
-        StyleBoxFlat look = Sheet.LookOf(SheetKind.Card, line);
-        look.BgColor = _isTheirs || State is PressState.Under or PressState.Pressed ? Colours.PickedCard : State == PressState.Impossible ? Colours.Sunk : Colours.Card;
-        look.SetBorderWidthAll(_isTheirs || _item.BeatsHere ? 4 : 2);
-        DrawStyleBox(look, new(Vector2.Zero, Size));
+        Framed.Card(this, new(Vector2.Zero, Size), _isTheirs || State is PressState.Under or PressState.Pressed ? Colours.PickedCard : State == PressState.Impossible ? Colours.Sunk : Colours.Card,
+            _isTheirs ? Colours.Picked : _item.BeatsHere ? Colours.Good : Colours.Faint);
         DrawFocus(new(Vector2.Zero, Size));
     }
 }

@@ -20,8 +20,8 @@ public sealed class TalkTests : Going
         int second = 0;
         foreach (Talk talk in Often(Prize(Gold(1)), Fight(1), Hazard(Holds.Healing, "melee"), Boss(1), Treasure(1)))
         {
-            Assert.Equal([(_cid, "curio/thing")], Said(talk, SaidWhen.BeforeRoom, 0));
-            Assert.Equal([(_ann, "curio/thing")], Said(talk, SaidWhen.BeforeRoom, 2));
+            Assert.Equal(_cid, Assert.Single(Said(talk, SaidWhen.BeforeRoom, 0)).By);
+            Assert.Equal(_ann, Assert.Single(Said(talk, SaidWhen.BeforeRoom, 2)).By);
             Assert.Equal([(_ann, $"boss/{_game.Now.EnemyOf(_card)}")], Said(talk, SaidWhen.BeforeRoom, 3));
             Assert.InRange(Said(talk, SaidWhen.AfterRoom, 3).Length, 1, 2);
             Assert.DoesNotContain(talk.Lines, line => line.Room == 4);
@@ -33,6 +33,18 @@ public sealed class TalkTests : Going
     }
 
     [Fact]
+    public void BeforeACheckTheyKnowTheirChanceAndAfterItHowItWent()
+    {
+        foreach ((Talk talk, Walk walk) in Often(Prize(Gold(1)), Boss(1), Treasure(1)).Select(talk => (talk, _game.Now.WalkNow()!)))
+        {
+            Tried tried = walk.Checks[0];
+            string chance = tried.Chance >= Share.Percent(60) ? "likely" : "risky";
+            Assert.Contains(Assert.Single(Said(talk, SaidWhen.BeforeRoom, 0)).What, new[] { "curio/thing", $"check/cooking/{chance}" });
+            Assert.Equal((tried.By, $"check/cooking/{(tried.IsPassed ? "worked" : "failed")}"), Said(talk, SaidWhen.AfterRoom, 0)[0]);
+        }
+    }
+
+    [Fact]
     public void ToSomebodyTheySpeakInAnotherWayThanOfAThing()
     {
         Place place = _game.Now.Defs<Place>().First(one => one.Curios.Any(curio => curio is { Is: CurioIs.Person, Other: not null }));
@@ -41,11 +53,8 @@ public sealed class TalkTests : Going
         Assert.Equal(["curio/person"], At(somebody.Other!));
         Assert.Equal(["curio/thing"], At(place.Curios.First(curio => curio.Is != CurioIs.Person).Key));
 
-        string[] At(string curio)
-        {
-            Goes(Of(Prize(Gold(1)) with { Curio = curio }, Boss(1), Treasure(1)) with { Id = new(_card.Id.Number + _asked++), Place = place.Key });
-            return [.. Said(_game.Now.TalkNow(), SaidWhen.BeforeRoom, 0).Select(line => line.What)];
-        }
+        // What is said of the skill fits both.
+        string[] At(string curio) => [.. Often(Of(Prize(Gold(1)) with { Curio = curio }, Boss(1), Treasure(1)) with { Place = place.Key }).SelectMany(talk => Said(talk, SaidWhen.BeforeRoom, 0)).Select(line => line.What).Where(what => !what.StartsWith("check/", StringComparison.Ordinal)).Distinct()];
     }
 
     [Fact]
@@ -58,7 +67,7 @@ public sealed class TalkTests : Going
     [Fact]
     public void AMercAnswersTheEnvoy()
     {
-        foreach (Talk talk in Often(Of(Boss(1), Treasure(1)) with { Client = new(new("elven-woods"), Gender.Woman) }))
+        foreach (Talk talk in Often(Of(Boss(1), Treasure(1)) with { Client = new("elven-woods") }))
         {
             (Id<Unit> by, string what) = Assert.Single(Said(talk, SaidWhen.ToEnvoy));
             Assert.Equal((Standing.Merc, "envoy/elven"), (_game.Now.Unit(by).Standing, what));
@@ -70,11 +79,11 @@ public sealed class TalkTests : Going
     public void WhatIsSpecialAboutItOrThemCouldBeShouted()
     {
         Assert.Empty(_game.Now.ShoutsOf(_ann));
-        Picks(Of(Boss(1), Treasure(1)) with { Mods = [new("ironclad")], Odd = new(Share.All, Share.All) { Skill = new("ranged") } }, _ann, _bob, _cid);
+        Picks(Of(Boss(1), Treasure(1)) with { Mods = [new("ironclad")], Odd = new(Share.All, Share.All) { Skill = new("cooking") } }, _ann, _bob, _cid);
         foreach (Id<Unit> unit in new[] { _ann, _bob, _cid })
         {
             string[] could = Shouts(unit);
-            Assert.Superset(new HashSet<string> { "out/shout", "out/enemies-are-very-tough", unit == _bob ? "out/client-wants-my-skill" : "out/client-wants-a-skill-i-lack" }, could.ToHashSet());
+            Assert.Superset(new HashSet<string> { "out/shout", "out/enemies-are-very-tough", "leave/mod/ironclad", "leave/odd/cooking", unit == _cid ? "out/client-wants-my-skill" : "out/client-wants-a-skill-i-lack" }, could.ToHashSet());
             Assert.Equal(unit == _cid, could.Contains("out/i-am-no-fighter"));
             Assert.DoesNotContain("out/plain-job", could);
         }
@@ -84,7 +93,15 @@ public sealed class TalkTests : Going
     public void AJobLikeAnyOtherIsAPlainJob()
     {
         Picks(Of(Boss(1), Treasure(1)), _ann, _bob, _cid);
-        Assert.Equal(["out/shout", "out/plain-job"], Shouts(_ann));
+        string[] land = _game.Now.Def(_card.Place).Land is { } lies ? [$"leave/land/{_game.Now.Def(lies).Kind}"] : [];
+        Assert.Equal(["out/shout", "out/plain-job", .. land], Shouts(_ann));
+    }
+
+    [Fact]
+    public void AnEasierQuestIsNotSpokenOf()
+    {
+        Picks(Of(Boss(1), Treasure(1)) with { Mods = [new("weakened")] }, _ann, _bob, _cid);
+        Assert.DoesNotContain(Shouts(_ann), shout => shout.StartsWith("leave/mod/", StringComparison.Ordinal));
     }
 
     [Theory]
@@ -167,7 +184,7 @@ public sealed class TalkTests : Going
         TestGame quiet = _game.Copy();
         Goes(card);
         // Somebody more has something to say there.
-        quiet.Do(change => change.Put(QuestState.Board, card.Id, card with { Client = new(new("elven-woods"), Gender.Woman) }));
+        quiet.Do(change => change.Put(QuestState.Board, card.Id, card with { Client = new("elven-woods") }));
         quiet.Must(new PickQuest(card.Id));
         foreach (Id<Unit> unit in new[] { _ann, _bob, _cid }) quiet.Must(new PutInSquad(unit, 3));
         quiet.Do(QuestsModule.SquadLeaves);
@@ -218,9 +235,9 @@ public sealed class TalkTests : Going
     /// <summary>The same quest many times, each with dice of its own.</summary>
     private IEnumerable<Talk> Often(Quest card, Action<TestGame>? before = null)
     {
-        for (int number = 1; number <= Many; number++)
+        for (int time = 0; time < Many; time++)
         {
-            Picks(card with { Id = new(_card.Id.Number + 1000 + number) }, _ann, _bob, _cid);
+            Picks(card with { Id = new(_card.Id.Number + 1000 + _asked++) }, _ann, _bob, _cid);
             before?.Invoke(_game);
             Walks();
             yield return _game.Now.TalkNow();

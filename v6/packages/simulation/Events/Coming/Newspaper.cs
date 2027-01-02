@@ -23,6 +23,9 @@ public static class Newspaper
 
     public static NewsStory? NewsStory(this Reading reading, Id<NewsStory> id) => reading.Row(EventState.Told.Table, id);
 
+    /// <summary>The AI tells it. What it did stays as it is.</summary>
+    public static void TellInWords(this Change change, Id<NewsStory> id, StoryInWords words) => change.Put(EventState.Told, id, change.Now.NewsStory(id)! with { InWords = words });
+
     /// <summary>The one that told of those who wait at this quest: raiders, collectors, somebody who ran away.</summary>
     public static NewsStory? StoryOfCard(this Reading reading, Id<Quest> card) => reading.At(ByCard, card) is [var story, ..] ? story : null;
 

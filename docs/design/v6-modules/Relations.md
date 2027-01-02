@@ -416,7 +416,7 @@ Thralls have them too; for them they count as Terror (1536). A mood of a kind re
 
 **The phrase** (448): the family word first, then the status, "of" the name. Neither: "just met" if one of them is here less than 4 weeks; opinion 5 or more "on good terms with", −5 or less "on bad terms with"; else "distant colleague of". A relative who is not in the company carries where they are: "sister of Bera, sold".
 
-**The list on the unit's page** (3845, model RimWorld's social list): partner first, then family, then by strength of the opinion. People with no tie and an opinion within ±4 are only counted ("and 9 colleagues").
+**The list on the unit's page** (3845, model RimWorld's social list): partner first, then family, then by strength of the opinion. People with no tie and an opinion within ±4 are only counted ("and 9 colleagues"). As built: a button on the person's page opens it; each row has the face, what they are, a sign for partner, family, friendly or hostile, and the opinion; under the pointer what makes them get along; a press goes to that one's page.
 
 **An event makes two people friends, rivals or lovers** (203 events, `BecomeTied`; 3863):
 

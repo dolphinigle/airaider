@@ -24,6 +24,7 @@ public sealed partial class PaperWords(string contentFolder, string language, Te
 
     public Func<StoryWords?> StoryFor(Reading reading, NewsStory story)
     {
+        if (story.InWords is { } own) return () => new(own.Title, own.Text);
         IReadOnlyDictionary<string, string> names = NamesIn(reading, story);
         return () => Told(reading, story.Event, story.Story, names);
     }

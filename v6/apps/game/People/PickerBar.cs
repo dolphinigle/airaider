@@ -52,6 +52,15 @@ internal sealed partial class PickerBar : HBoxContainer
     }
 
     internal Toggle RowsButton => _rows;
+
+    /// <summary>It begins further right, for what stands at its left.</summary>
+    public void BeginAt(float left)
+    {
+        Control room = new() { CustomMinimumSize = new(left, 0), MouseFilter = MouseFilterEnum.Ignore };
+        AddChild(room);
+        MoveChild(room, 0);
+    }
+
     /// <summary>It says how many are shown; where there is no room for it, it doesn't.</summary>
     public bool HasCount { get; init; } = true;
 

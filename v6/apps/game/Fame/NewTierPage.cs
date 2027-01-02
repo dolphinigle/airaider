@@ -35,7 +35,7 @@ internal sealed partial class NewTierPage : Control, IOpenPage
     private readonly Task<IReadOnlyList<(Id<Unit> By, Greeting Says)>> _says;
     private Crowd? _crowd;
     private double _waited;
-    private bool _hasFallen;
+    private bool _isHung, _hasFallen;
 
     /// <summary>The painting is seen, and the name stands there.</summary>
     internal bool IsUncovered { get; private set; }
@@ -82,11 +82,11 @@ internal sealed partial class NewTierPage : Control, IOpenPage
     public override void _Process(double delta)
     {
         _time.Pass(delta);
+        // On a slow PC the cloth may fall before the painting is dry: then it comes into its frame later.
+        if (!_isHung && _painted() is { } painted) (_painting.Painted, _isHung) = (painted, true);
         if (_hasFallen) return;
         _waited += delta;
-        Texture2D? painted = _painted();
-        if (_waited < Waits || (painted is null || !_says.IsCompleted) && _waited < LongestWait) return;
-        _painting.Painted = painted;
+        if (_waited < Waits || !(_isHung && _says.IsCompleted) && _waited < LongestWait) return;
         Fall();
     }
 

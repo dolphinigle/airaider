@@ -1,6 +1,7 @@
 using Godot;
 using Misfits.Core;
 using Misfits.Game.Kit;
+using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.Screens;
 using Misfits.Views;
@@ -15,7 +16,7 @@ namespace Misfits.Game.Paper.Old;
 internal sealed partial class OldPapersPage : Control, IOpenPage
 {
     private const int InARow = 4;
-    private const float Button = 52, FromTheCorner = 18;
+    private const float Button = 52;
     // Where things are in the painting, in its own points (E-0785, cellar.py).
     private static readonly Vector2 Painting = new(1672, 941), Slot = new(238, 165), CatSize = new(168, 120);
     private static readonly float[] Columns = [579, 830, 1081, 1332], Rows = [143, 322, 500, 678];
@@ -28,7 +29,7 @@ internal sealed partial class OldPapersPage : Control, IOpenPage
     private readonly PictureBox _cellar;
     private readonly Control _lies = new() { MouseFilter = MouseFilterEnum.Ignore };
     private readonly Words _title = new("", TextSize.Title, Weight.Heavy) { IsSign = true, Align = HorizontalAlignment.Center, GivesWay = true };
-    private readonly SignButton _before, _after, _close;
+    private readonly SignButton _before, _after, _back;
     private int? _year;
     private YearOfPapersView? _view;
 
@@ -39,8 +40,8 @@ internal sealed partial class OldPapersPage : Control, IOpenPage
         _cellar = new(kit, Cellar(isOver: true), fills: true);
         _before = new(kit, "arrow", Line.Of("paper/year-before"), () => Turn(-1), Button);
         _after = new(kit, "arrow", Line.Of("paper/year-after"), () => Turn(1), Button) { IsMirrored = true };
-        _close = new(kit, "cross", Line.Of("kit/close"), closes);
-        foreach (Control part in new Control[] { _cellar, _lies, _title, _before, _after, _close }) AddChild(part);
+        _back = WayBack.Of(kit, closes);
+        foreach (Control part in new Control[] { _cellar, _lies, _title, _before, _after, _back }) AddChild(part);
         Resized += Place;
     }
 
@@ -87,8 +88,7 @@ internal sealed partial class OldPapersPage : Control, IOpenPage
         Lay(_cellar, new(Vector2.Zero, Painting));
         Lay(_title, Title);
         (_before.Position, _after.Position) = (Point(Before) - _before.CustomMinimumSize / 2, Point(After) - _after.CustomMinimumSize / 2);
-        (_before.Size, _after.Size, _close.Size) = (_before.CustomMinimumSize, _after.CustomMinimumSize, _close.CustomMinimumSize);
-        _close.Position = new(Size.X - _close.Size.X - FromTheCorner, FromTheCorner);
+        (_before.Size, _after.Size) = (_before.CustomMinimumSize, _after.CustomMinimumSize);
         foreach (Node gone in _lies.GetChildren()) gone.QueueFree();
         if (_view is { } view) Fill(view);
 

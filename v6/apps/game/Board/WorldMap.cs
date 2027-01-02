@@ -97,8 +97,7 @@ internal sealed partial class WorldMap : Control
                 DrawLine(tag, at, Colours.Ink, 5, true);
                 DrawLine(tag, at, colour.Lightened(.35f), 2.6f, true);
                 if (isPicked && Home is { } from) Route(from, at);
-                DrawCircle(at, 8, Colours.Ink, antialiased: true);
-                DrawCircle(at, 6, colour.Lightened(.35f), antialiased: true);
+                Framed.Disc(this, at, 9, colour.Lightened(.35f), Colours.Ink);
             }
             if (Home is not { } home) return;
             MapMarks.Home(this, home);

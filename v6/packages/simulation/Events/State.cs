@@ -28,7 +28,12 @@ public sealed record NewsStory(Id<NewsStory> Id, int Week, Key<Event> Event, int
     /// <summary>What else its text names: a land, another faction.</summary>
     public Seq<Slot> With { get; init; } = [];
     public Seq<Deed> Did { get; init; } = [];
+    /// <summary>None: as the event's row tells it.</summary>
+    public StoryInWords? InWords { get; init; }
 }
+
+/// <summary>An event as the AI tells it, with everybody's names in it.</summary>
+public sealed record StoryInWords(string Title, string Text);
 
 /// <summary>Its title, in a text. Only who reads the stories knows it.</summary>
 public sealed record StoryTitle(Id<NewsStory> Story) : Said;

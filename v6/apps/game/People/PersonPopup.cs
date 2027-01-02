@@ -3,7 +3,9 @@ using Misfits.Content;
 using Misfits.Core;
 using Misfits.Game.Fort.Page.Held;
 using Misfits.Game.Kit;
+using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
+using Misfits.Game.People.Captives;
 using Misfits.Units;
 using Misfits.Views;
 
@@ -23,22 +25,26 @@ internal sealed partial class PersonPopup : Control
     private readonly PeopleWords _words;
     private readonly OwnPaper _paper;
     private readonly FaceStrip _faces;
+    private readonly CaptiveDeeds _captive;
+    private readonly WordButton _closeOnes;
     private readonly HBoxContainer _deeds = new() { Alignment = BoxContainer.AlignmentMode.End };
     private readonly Words _life, _character;
     private PersonPageView? _page;
     private Id<Unit> _who;
 
-    public PersonPopup(KitTools kit, Playing playing, PeopleWords words, Id<Unit> who, Action closes)
+    public PersonPopup(KitTools kit, OpenThings open, Playing playing, PeopleWords words, Id<Unit> who)
     {
         (_kit, _playing, _words, _who, CustomMinimumSize, Size, ClipContents) = (kit, playing, words, who, Whole, Whole, true);
-        _paper = new(kit, kit.Asks) { Size = Whole };
+        _paper = new(kit, kit.Asks) { Size = Whole, PicksEpithet = () => { if (_playing.Game() is { } game) EpithetsBox.Open(kit, open, game.EpithetsView(_who), Do); } };
         _faces = new(kit, Turn) { Position = new(0, Whole.Y - Foot), Size = new(Whole.X, Foot) };
         _life = new("", TextSize.Small) { Wraps = true, Ink = Colours.Faint, Position = new(OwnPaper.Left, 788), Size = new(790, 130) };
         _character = new("", TextSize.Small) { Ink = Colours.Faint, GivesWay = true, Align = HorizontalAlignment.Right, Position = new(Whole.X - Edge - 220, 886), Size = new(220, 30) };
         _deeds.AddThemeConstantOverride("separation", 12);
         (_deeds.Position, _deeds.Size) = (new(OwnPaper.Left, 712), new(Whole.X - Edge - OwnPaper.Left, DeedHigh));
-        SignButton close = new(kit, "cross", Line.Of("kit/close"), closes) { Position = new(Edge, Edge) };
-        foreach (Control part in new Control[] { _paper, _life, _character, _deeds, _faces, close }) AddChild(part);
+        SignButton close = new(kit, "cross", Line.Of("kit/close"), open.CloseTop) { Position = new(Edge, Edge) };
+        _closeOnes = new(kit, Line.Of("people/close/title"), () => { if (_playing.Game() is { } game) CloseOnesBox.Open(kit, open, game.CloseTo(_who), Turn); }, size: ButtonSize.Small, icon: "bonds/friends") { Position = new(OwnPaper.Left, 716) };
+        _captive = new(kit, Do, asked => { open.CloseTop(); _playing.Teaches(asked); }) { Position = new(OwnPaper.Right, 24), Size = new(OwnPaper.RightWide, CaptiveDeeds.High) };
+        foreach (Control part in new Control[] { _paper, _life, _character, _deeds, _captive, _closeOnes, _faces, close }) AddChild(part);
         Again();
     }
 
@@ -50,13 +56,22 @@ internal sealed partial class PersonPopup : Control
         if (_playing.Game() is not { } game) return;
         PersonPageView page = game.PersonPage(_who);
         _faces.Show(page.Who.Captive is null ? game.Roster() : game.CaptiveList(), _who);
+        CaptiveDeedsView? captive = game.CaptiveDeeds(_who);
+        // Whoever only waits in the pens has no friends here, and their own buttons at the right.
+        (_captive.Visible, _deeds.Visible, _closeOnes.Visible) = (captive is not null, captive is null, captive is null);
+        if (captive is not null) _captive.Show(captive);
         if (page == _page) return;
         _page = page;
         _paper.Show(page, page.Epithet is { } epithet ? _kit.Book.Say(Line.Of("kit/name", ("name", epithet))) : null, page.Attack is null ? null : _words.AttackNameOf(game, _who));
         _life.Text = _words.StoryOf(game, _who)?.Says ?? "";
         _character.Text = _kit.Book.Say(page.Character);
         foreach (Node old in _deeds.GetChildren()) old.QueueFree();
-        foreach (PersonDeed deed in page.Deeds) _deeds.AddChild(DeedButtons.Of(_kit, deed, page.Who, () => { if (_playing.Does(deed.Does)) Again(); }, ButtonSize.Small));
+        foreach (PersonDeed deed in page.Deeds) _deeds.AddChild(DeedButtons.Of(_kit, deed, page.Who, () => Do(deed.Does), ButtonSize.Small));
+    }
+
+    private void Do(Command does)
+    {
+        if (_playing.Does(does)) Again();
     }
 
     public override void _UnhandledKeyInput(InputEvent happened)

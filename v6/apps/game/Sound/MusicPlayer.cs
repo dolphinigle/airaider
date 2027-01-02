@@ -31,10 +31,24 @@ public sealed partial class MusicPlayer : Node
         _quiet.Timeout += NextAtHome;
     }
 
-    /// <summary>What plays now, for its name on the screen; null in the quiet between.</summary>
+    /// <summary>What plays now; null in the quiet between.</summary>
     public Recording? Piece { get; private set; }
 
-    /// <summary><see cref="Piece"/> is another.</summary>
+    /// <summary>What plays now, for its name on the screen; null also when the player doesn't want to read it.</summary>
+    public Recording? Named => IsNamed ? Piece : null;
+
+    public bool IsNamed
+    {
+        get;
+        set
+        {
+            if (field == value) return;
+            field = value;
+            Changed?.Invoke();
+        }
+    } = true;
+
+    /// <summary><see cref="Named"/> is another.</summary>
     public event Action? Changed;
 
     public void AtHome(string season)

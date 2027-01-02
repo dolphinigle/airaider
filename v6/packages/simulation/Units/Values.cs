@@ -84,6 +84,10 @@ public static class Residence
 /// <summary>What somebody is like and what they can do.</summary>
 public static class Nature
 {
+    /// <summary>How common the player wants an orientation to be among those who come from now on.</summary>
+    public static Key<Commonness> CommonnessOf(this Reading reading, Key<Trait> orientation) =>
+        reading.Of(UnitState.Settings.Part).Orientations.TryGetValue(orientation, out Key<Commonness> wanted) ? wanted : reading.Defs<Commonness>().Single(one => one.IsDefault).Key;
+
     /// <summary>Whom the player wants to see in the game's own pictures: enemies, people in curios.</summary>
     public static Seq<Gender> ShownPeople(this Reading reading) => reading.Of(UnitState.Settings.Part).Shown;
 

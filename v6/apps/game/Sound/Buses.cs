@@ -7,30 +7,36 @@ public enum Volume
 {
     Main,
     Effects,
+    Voices,
     Ambience,
     Music,
 }
 
-/// <summary>The ways a sound takes to the ear: Main with a limiter; in it Effects (in it Voices), Ambience (in it Sky) and Music.</summary>
+/// <summary>The ways a sound takes to the ear: Main with a limiter; in it Effects, Voices, Ambience (in it Sky) and Music.</summary>
 internal sealed class Buses
 {
     public const string Effects = "Effects", Voices = "Voices", Ambience = "Ambience", Sky = "Sky", Music = "Music";
-    private const float OpenAir = 20_000, UnderARoof = 1_400, QuieterUnderARoof = 0.65f, VoicesAmongEffects = 0.85f, MusicUnderATune = 0.3f;
+    private const float OpenAir = 20_000, UnderARoof = 1_400, QuieterUnderARoof = 0.65f, MusicUnderATune = 0.3f;
+
+    /// <summary>
+    /// All ambience together lies about 10 LU under the music (D-1103 point 4375). Each comes at -23 LUFS, a land and a near room are about five at once (+7), the music
+    /// comes at -19; with the sliders as they stand at first that leaves 14 to take away.
+    /// </summary>
+    private const float AmbienceUnderMusic = 0.2f;
 
     private readonly AudioEffectLowPassFilter _roof = new() { CutoffHz = OpenAir };
-    private readonly Dictionary<Volume, float> _sliders = new() { [Volume.Main] = 0.5f, [Volume.Effects] = 1, [Volume.Ambience] = 0.8f, [Volume.Music] = 0.7f };
+    private readonly Dictionary<Volume, float> _sliders = new() { [Volume.Main] = 0.5f, [Volume.Effects] = 1, [Volume.Voices] = 0.92f, [Volume.Ambience] = 0.8f, [Volume.Music] = 0.7f };
     private float _music = 1;
 
     public Buses()
     {
         AudioServer.AddBusEffect(0, new AudioEffectHardLimiter());
         Add(Effects, "Master");
-        Add(Voices, Effects);
+        Add(Voices, "Master");
         Add(Ambience, "Master");
         Add(Sky, Ambience);
         Add(Music, "Master");
         AudioServer.AddBusEffect(AudioServer.GetBusIndex(Sky), _roof);
-        SetVolume(Voices, VoicesAmongEffects);
         foreach (var of in _sliders.Keys)
             Apply(of);
     }
@@ -69,7 +75,7 @@ internal sealed class Buses
 
     private void Apply(Volume of)
     {
-        var gain = _sliders[of] * _sliders[of] * (of == Volume.Music ? _music : 1);
+        var gain = _sliders[of] * _sliders[of] * (of switch { Volume.Music => _music, Volume.Ambience => AmbienceUnderMusic, _ => 1 });
         SetVolume(of == Volume.Main ? "Master" : of.ToString(), gain);
     }
 

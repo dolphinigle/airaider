@@ -119,7 +119,8 @@ The designer: "feels like ther should be two pools, the "ambience" and the sound
 | **Effects** | what somebody does, or what happens | a hammer blow, a sword hit, a chest lid, a footstep, water being poured | **once**; **on each blow** (hammer, chop); **there and back** (saw, scrub); **while they do it** (pour, play a lute) |
 
 - **Each pool is shared by everything that needs it.** A fire is a fire in a curio, a fort room, a quest room or a decoration; the fort and the decorations need no set of their own.
-- **Each has its own volume slider,** Effects and Ambience, as in v5.
+- **Each has its own volume slider,** Effects and Ambience (called Surroundings in the options), as in v5. Voices have a third, beside them and not under Effects (*Claude's*).
+- **All ambience comes at one loudness** (-23 LUFS, `tools/media/sound_lists.py`) **and lies about 10 LU under the music** (4375; `Sound/Buses.cs`).
 - **Two effects of one name can still differ:** a smith's hammer on the anvil is not a war hammer on a skull.
 
 ## What Opus reads

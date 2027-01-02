@@ -141,6 +141,15 @@ internal sealed record HeardFigures(OwnSounds Picked, OwnSounds Drawn, OwnSounds
     public static readonly HeardFigures None = new(new(), new(), new(), new());
 }
 
+/// <summary>How the attack goes that their figures show. None: nobody has said it.</summary>
+/// <param name="Drawn">Of the figures drawn for them alone.</param>
+/// <param name="Waiting">Of those that wait to be kept.</param>
+/// <param name="Written">Of the pose as it is written now, not drawn yet.</param>
+internal sealed record AttackSeenOf(AttackSeen? Drawn, AttackSeen? Waiting, AttackSeen? Written)
+{
+    public static readonly AttackSeenOf None = new(null, null, null);
+}
+
 /// <summary>The level somebody's Morale or Terror carries, and the one it will carry after this week. The module that counts them writes it.</summary>
 internal sealed record Carried(int Now, int Next);
 
@@ -166,6 +175,7 @@ internal static class UnitState
     public static readonly TablePen<Id<Unit>, Attack> Attacks = new("unit-attacks", 1);
     public static readonly TablePen<Id<Unit>, OwnWords> Words = new("unit-words", 1);
     public static readonly TablePen<Id<Unit>, HeardFigures> Sounds = new("unit-sounds", 1);
+    public static readonly TablePen<Id<Unit>, AttackSeenOf> Seen = new("unit-attacks-seen", 1);
     public static readonly TablePen<Id<Unit>, DrawnPieces> Drawn = new("unit-drawn", 1);
     public static readonly TablePen<Id<Injury>, Injury> Injuries = new("injuries", 1);
     public static readonly TablePen<Id<Unit>, Carried> Carried = new("carried", 1);

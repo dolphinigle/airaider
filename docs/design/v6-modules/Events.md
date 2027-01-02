@@ -13,7 +13,7 @@ Every week the newspaper brings one kind of news: what must come (raiders, debt 
 | Part or table | Fields | Why it is kept |
 |---|---|---|
 | `Queue` (by number) | the fact that happened, whole; the week in which it is heard of first; its rank (rule 2; the player's own wedding right behind the MUST). The event is found only when its turn comes | waits for weeks |
-| `Told` (by number) | a `NewsStory`: week, event, which of its stories, the fact behind it, cast (`A`, `B`, and `C`, a child), what else its words name (a land, another faction), and what it did, each as a line to read with its weeks | the paper and the Library's Journal |
+| `Told` (by number) | a `NewsStory`: week, event, which of its stories, the fact behind it, cast (`A`, `B`, and `C`, a child), what else its words name (a land, another faction), and what it did, each as a line to read with its weeks; the AI's own title and text, if it told it (`InWords`) | the paper and the Library's Journal |
 | `LastTold` (by event) | the week | "not again for 20 weeks", without going through the years |
 | `Running` (by number) | whose number (a `Stat`), the bonus with whom it is for, its last week | what holds for some weeks. What lies on the quests of the board (Blood Moon, a land in danger, a bounty ...) stands in Quests' `Lying`, not here |
 | `Threats` (by quest) | `Raiders` (which enemy), `Collectors` (which faction), `Runaway` (who) | the card is Quests', and says itself how long it stands; what follows is here |

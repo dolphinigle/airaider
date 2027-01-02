@@ -21,7 +21,7 @@ public sealed class WordsOfViewsTests
     {
         TestGame game = FullFort.LeavingFor(new("the-crypt"), new("melee"), new("ranged"), new("spirit"));
         // One of every faction, since each has its own name and cloth.
-        foreach (Factions.Faction faction in game.Now.Defs<Factions.Faction>()) game.Do(change => change.AddCard(new(Origin.Outside, 1) { Wish = new() { Client = new(faction.Country, Units.Gender.Man) } }));
+        foreach (Factions.Faction faction in game.Now.Defs<Factions.Faction>()) game.Do(change => change.AddCard(new(Origin.Outside, 1) { Wish = new() { Client = faction.Country } }));
         QuestBoardView board = game.Now.QuestBoardView();
         Assert.Equal(game.Now.Defs<Factions.Faction>().Select(faction => faction.Key).Order(), board.Notices.Select(notice => notice.Client?.Faction).OfType<Key<Factions.Faction>>().Distinct().Order());
         Assert.Equal([], Unwritten(game.Now, board));
