@@ -79,7 +79,7 @@ internal sealed partial class QuestPlayer(PlayTools tools, Func<Key<Skill>, Line
         _waited = LongestWait;
         scene.IsPaused = pace.IsPaused;
         if (!pace.IsPaused) _around?.Pass(delta);
-        scene.Pass(pace.Of(delta, scene.Time));
+        scene.Pass(pace.Of(delta, scene.Time, scene.Rate));
         if (_strip.Visible) tools.Tally.Ask();
         if (tools.Tally.IsComplete) _head.HasButtons = false;
         _head.IsFighting = scene.IsFighting;

@@ -114,6 +114,13 @@ public sealed class PlaybackTests
         Assert.Equal(0, new Pace { Speed = speed, IsPaused = true }.Of(.1, time));
     }
 
+    /// <summary>A fight goes slower, and 2x and 4x are its double and fourfold (D-1103 point 4597).</summary>
+    [Theory]
+    [InlineData(1)]
+    [InlineData(2)]
+    [InlineData(4)]
+    public void AFightGoesSlowerAtEverySpeed(int speed) => Assert.Equal(.1 * Director.Goes * speed, new Pace { Speed = speed }.Of(.1, new Timeline(), Director.Goes), 5);
+
     /// <summary>A sound that is missing is found here and not by whoever listens.</summary>
     [Fact]
     public void EverythingThatHappensHasItsSound()
