@@ -1,6 +1,6 @@
 #!/bin/bash
 # Groups 2 to 5 of D-1103 point 4339, one after the other, once group 1 is through (README "RESUME"): systemd-run --user --unit=airaider-lines-all --nice=19 --working-directory=$PWD bash groups.sh
-# A group that stopped by itself (85% of the week, the price, a STOP file) stops the row; start this again and it goes on where it was.
+# A group that stopped by itself (90% of the week, the price, a STOP file) stops the row; start this again and it goes on where it was.
 cd "$(dirname "$0")"
 while systemctl --user is-active -q airaider-lines-g1b; do sleep 20; done
 go() { [ -e raw/$1.ok ] && return; python3 -u talk.py $1 $2 --lanes $(cat raw/lanes 2>/dev/null || echo 14) >> raw/$1.log 2>&1; grep -a '^== done' raw/$1.log | tail -1 | grep -q ' done [0-9:]* short' && touch raw/$1.ok || { echo "$1 stopped $(date)" >> raw/groups.log; exit 1; }; }
