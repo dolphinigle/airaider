@@ -6,12 +6,12 @@ namespace Misfits.Game.Kit.Layers;
 /// <param name="To">Where its head is, at the edge of what it points at.</param>
 internal sealed record LabelPlace(Rect2 Label, Vector2 From, Vector2 To);
 
-/// <summary>Where the labels of a <see cref="Spotlight"/> stand: each beside its square, on the screen, over no other square, no other label and no arrow if there is any such place.</summary>
+/// <summary>Where the labels of a <see cref="Spotlight"/> stand: each beside its square, on the screen, over no other square, no other label and no arrow if there is any such place. Of a large square in a crowd it may lie on that square itself.</summary>
 internal static class LabelPlaces
 {
     private const float Edge = 16, Gap = 6, Corner = 14;
     private const float Covers = 1000, Crosses = 400;
-    private static readonly float[] Aways = [72, 120, 190, 280], Alongs = [0, -.5f, .5f, -1, 1];
+    private static readonly float[] Aways = [72, 120, 190, 280, 400], Alongs = [0, -.5f, .5f, -1, 1];
     private static readonly Vector2[] Sides = [Vector2.Right, Vector2.Left, Vector2.Down, Vector2.Up];
 
     /// <param name="sizes">Of each square's label. None: it has no label.</param>

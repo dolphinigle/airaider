@@ -33,9 +33,10 @@ public sealed class LabelPlacesTests
     private static void Free(Rect2[] squares, Vector2 label)
     {
         LabelPlace?[] places = LabelPlaces.Of(Screen, squares, [.. squares.Select(_ => (Vector2?)label)], []);
-        foreach (LabelPlace? place in places)
+        foreach ((int at, LabelPlace? place) in places.Index())
         {
-            Assert.DoesNotContain(squares, square => square.Intersects(place!.Label));
+            // On its own square, if need be: there is no doubt then what it speaks of.
+            Assert.DoesNotContain(squares.Where((_, one) => one != at), square => square.Intersects(place!.Label));
             Assert.DoesNotContain(places, other => other != place && other!.Label.Intersects(place!.Label));
         }
     }

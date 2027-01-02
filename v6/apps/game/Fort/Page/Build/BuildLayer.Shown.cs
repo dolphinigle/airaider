@@ -1,6 +1,7 @@
 using Godot;
 using Misfits.Core;
 using Misfits.Fort;
+using Misfits.Views;
 
 namespace Misfits.Game.Fort.Page.Build;
 

@@ -31,7 +31,7 @@ internal static class GoalsTrial
         {
             case "goals":
                 AchievementsKept kept = new(SomeEarned(company.Game));
-                GoalsPage page = new(kit, company.Playing, () => 46, kept, acts.Leads, one => GoalBox.Open(kit, open, acts, () => company.Game.GoalView(one)), one => AchievementBox.Open(kit, open, company.Game, one, kept), _ => { }, open.CloseTop);
+                GoalsPage page = new(kit, company.Playing, () => 46, kept, acts, one => GoalBox.Open(kit, open, acts, () => company.Game.GoalView(one)), one => AchievementBox.Open(kit, open, company.Game, one, kept), _ => { }, open.CloseTop);
                 open.Open(page, Layer.Page);
                 company.Shows(page);
                 page.Turn(parts.Length > 1);

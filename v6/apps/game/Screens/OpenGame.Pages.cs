@@ -90,7 +90,7 @@ internal sealed partial class OpenGame
             case Goes.EndWeek: OpenPage(() => new EndWeekPage(_kit, new(_playing, Go, Meet), quest => _game!.Ask(Chances.OfCard, quest).Last, EndTheWeek, _open.CloseTop)); break;
             case Goes.Market when Beneath<MarketPage>() is not null: _open.CloseTop(); break;
             case Goes.Market: OpenPage(() => new MarketPage(_kit, _playing, game.Desk.Get(MarketLeavesOut, Array.Empty<int>()).ToSeq(), tiers => game.Desk.Set(MarketLeavesOut, tiers.ToArray()), () => Inside(new("market")), Go, _open.CloseTop)); break;
-            case Goes.Goals: OpenPage(() => new GoalsPage(_kit, _playing, PointsForYourself, Achieved, Lead, OpenGoal, one => AchievementBox.Open(_kit, _open, game.Reading, one, Achieved), Go, _open.CloseTop)); break;
+            case Goes.Goals: OpenPage(() => new GoalsPage(_kit, _playing, PointsForYourself, Achieved, Acts, OpenGoal, one => AchievementBox.Open(_kit, _open, game.Reading, one, Achieved), Go, _open.CloseTop)); break;
             case Goes.Embassy: Inside(new("embassy")); break;
             case Goes.Journal: OpenJournal(game); break;
             case Goes.Prestige: OpenPage(() => new PrestigeMenu(_kit, _playing, _paintings, Inside, Go, _open.CloseTop)); break;
