@@ -10,9 +10,9 @@ TABLE={'riverlands':{
   {'kind':'spray','x':.669,'y':.385,'w':.075,'h':.05,'color':'#ffffff','strength':2,'on':'where the great waterfall strikes the rocks'},
   {'kind':'mist','x':.672,'y':.385,'w':.15,'h':.11,'color':'#f2f9ff','strength':2,'on':'the cloud at the foot of the great waterfall'}],
  'ground':[
-  {'kind':'ripples','gate':[960,425,3200,70],'color':'#cfeaf6','strength':1,'on':'the far river, slow'},
-  {'kind':'ripples','gate':[960,488,3200,60],'color':'#cfeaf6','strength':2,'on':'the near river'},
-  {'kind':'glint','gate':[960,440,3200,100],'color':'#fff6d0','strength':1,'on':'sun on the river','seasons':['spring','summer','autumn']}]}}
+  {'kind':'ripples','gate':[960,418,3200,70],'color':'#cfeaf6','strength':1,'on':'the far river, slow'},
+  {'kind':'ripples','gate':[960,520,3200,120],'color':'#cfeaf6','strength':2,'on':'the near river, over its net of light'},
+  {'kind':'glint','gate':[960,430,3200,90],'color':'#fff6d0','strength':1,'on':'sun on the river','seasons':['spring','summer','autumn']}]}}
 def go(n):
     import see; land,season=n.rsplit('-',1); f=D+n+'/out/near.json'; J=json.load(open(f)); P,sc=see.place(4000,-392,1.2)[:2]; k=0
     for l in J['layers']: l.pop('effects',None)
