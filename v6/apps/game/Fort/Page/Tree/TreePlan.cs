@@ -123,15 +123,6 @@ internal static class TreePlan
         [BuildFamily.Thralls] = new(40, 650, 204, 56),
     };
 
-    /// <summary>The blank places between the families, each with its woodcut (point 2808). No sign, name or line comes near them.</summary>
-    public static readonly IReadOnlyList<(string Woodcut, Rect2 Where)> Woodcuts =
-    [
-        ("tree-hearth", new(246, 14, 236, 326)), ("tree-castle", new(968, 20, 114, 262)), ("tree-windmill", new(1332, 266, 122, 256)), ("tree-forge", new(1328, 655, 128, 240)),
-        ("tree-dungeon", new(368, 600, 98, 130)), ("tree-ship", new(842, 352, 212, 128)), ("tree-wagon", new(838, 518, 218, 92)), ("tree-logs", new(1208, 966, 118, 62)),
-        ("tree-compass", new(372, 950, 262, 80)), ("tree-leaves", new(4, 474, 360, 18)), ("tree-leaves-short", new(1088, 501, 236, 22)),
-        ("tree-leaves-tall", new(1058, 626, 26, 404)), ("tree-leaves-tall-short", new(655, 640, 27, 250)),
-    ];
-
     public static Vector2 At(string building) => At(Places[building]);
     public static Vector2 At(Vector2 place) => new(Across(place.X), Down(place.Y));
     public static float Across(float column) => 64 + column * 120.3f;

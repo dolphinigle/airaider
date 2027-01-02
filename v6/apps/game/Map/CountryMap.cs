@@ -35,8 +35,12 @@ internal sealed partial class CountryMap : Control
         }
     }
 
+    /// <summary>Where only a little of it is seen they would be cut off.</summary>
+    public bool HasNames { get; init; } = true;
+
     public override void _Draw()
     {
+        if (!HasNames) return;
         Font font = Type.Of(Weight.Heavy);
         foreach ((Vector2 at, string name) in _names)
         {

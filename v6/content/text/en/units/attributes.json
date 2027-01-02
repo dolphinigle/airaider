@@ -1,7 +1,7 @@
 {
-  "charisma": {"name": "Charisma", "flavor": "How much others like and follow them."},
-  "constitution": {"name": "Constitution", "flavor": "How much they can take."},
-  "dexterity": {"name": "Dexterity", "flavor": "Quick hands and quick feet."},
-  "intelligence": {"name": "Intelligence", "flavor": "How fast they learn and how well they think."},
-  "strength": {"name": "Strength", "flavor": "How hard they hit and how much they lift."}
+  "charisma": {"name": "Charisma", "short": "CHA", "flavor": "How much others like and follow them."},
+  "constitution": {"name": "Constitution", "short": "CON", "flavor": "How much they can take."},
+  "dexterity": {"name": "Dexterity", "short": "DEX", "flavor": "Quick hands and quick feet."},
+  "intelligence": {"name": "Intelligence", "short": "INT", "flavor": "How fast they learn and how well they think."},
+  "strength": {"name": "Strength", "short": "STR", "flavor": "How hard they hit and how much they lift."}
 }

@@ -25,7 +25,8 @@ internal sealed partial class BuildingTree : Control
     private readonly Dictionary<Key<BuildingKind>, TreeSign> _signs = [];
     private Playing? _playing;
     private BuildView? _view;
-    private TreeBanner? _flag;
+    private readonly TreeFlag _flag;
+    private TreeLines? _lines;
     private FlagView? _flagIs;
     private Key<BuildingKind>? _picked;
     private Carving? _carving;
@@ -35,6 +36,7 @@ internal sealed partial class BuildingTree : Control
     public BuildingTree(KitTools kit, FortStage stage, Action<Key<BuildingKind>> builds, Action closes)
     {
         (_kit, _stage, _rooms, _builds, _closes) = (kit, stage, new(kit.Tables), builds, closes);
+        _flag = new(kit) { Position = TreePlan.Flag - TreeFlag.Whole / 2 };
         AddChild(_page);
         Resized += Place;
         VisibilityChanged += () => { if (IsVisibleInTree()) Open(); };
@@ -72,7 +74,7 @@ internal sealed partial class BuildingTree : Control
         _kit.Turns.Forget(this);
         foreach (SignView sign in view.Families.SelectMany(family => family.Signs).Where(sign => _signs.GetValueOrDefault(sign.Building)?.View != sign)) _kit.Turns.Take(this, () => Put(sign), IsVisibleInTree());
         if (IsVisibleInTree()) LayPanel();
-        QueueRedraw();
+        _lines!.Show(view);
     }
 
     public void Pick(Key<BuildingKind> building)
@@ -82,20 +84,19 @@ internal sealed partial class BuildingTree : Control
         _kit.Turns.Take(_page, () => { if (_picked == building) LayPanel(); });
     }
 
-    public override void _Draw()
-    {
-        DrawRect(new(Vector2.Zero, Size), Colours.Paper);
-        DrawSetTransform(_page.Position, 0, _page.Scale);
-        foreach (TreeLine line in TreePlan.Lines) Line(line);
-        Stroke(TreePlan.Flag with { Y = TreePlan.PrestigeRail }, TreePlan.Flag, Colours.Family((int)BuildFamily.Prestige), isOpen: true);
-        DrawSetTransform(Vector2.Zero);
-    }
+    public override void _Draw() => DrawRect(new(Vector2.Zero, Size), Colours.Paper);
 
-    /// <summary>What never changes: the woodcuts and the names of the families.</summary>
+    /// <summary>What never changes: the painted ground, the flag's pole and the names of the families.</summary>
     private void LayGround(BuildView view)
     {
-        foreach ((string woodcut, Rect2 where) in TreePlan.Woodcuts) _page.AddChild(new Woodcut(woodcut) { Position = where.Position, Size = where.Size });
-        foreach (FamilyView family in view.Families) _page.AddChild(new FamilyName(_kit, family, TreePlan.Names[family.Family]));
+        _page.AddChild(new PictureBox(_kit, "tree/ground", fills: true) { Size = TreePlan.Page });
+        _page.AddChild(_lines = new() { Size = TreePlan.Page });
+        foreach (FamilyView family in view.Families)
+        {
+            Rect2 at = TreePlan.Names[family.Family];
+            _page.AddChild(new Words(_kit, family.Name, TextSize.Family, Weight.Darkest) { Ink = Colours.Family((int)family.Family), GivesWay = true, Position = at.Position, Size = at.Size });
+        }
+        _page.AddChild(_flag);
     }
 
     private void Put(SignView sign)
@@ -111,8 +112,7 @@ internal sealed partial class BuildingTree : Control
         if (_view is not { } view) return;
         if (_stage.View?.Flag is { } flag && flag != _flagIs)
         {
-            _flag?.QueueFree();
-            _page.AddChild(_flag = new(_kit, _flagIs = flag) { Position = TreePlan.Flag - TreeBanner.Whole / 2 });
+            _flag.Show(_flagIs = flag);
         }
         // First the one that can be built first.
         Pick(_picked ?? (view.Families.SelectMany(family => family.Signs).FirstOrDefault(sign => sign.State == SignState.CanBuild) ?? view.Families[0].Signs[0]).Building);
@@ -150,39 +150,5 @@ internal sealed partial class BuildingTree : Control
         if (_carving is not null) (_carving.Position, _carving.Size) = (new(free, 0), new(Strip, Size.Y));
         if (_panel is not null) (_panel.Position, _panel.Size) = (new(free + Strip, 0), new(PanelWide, Size.Y));
         QueueRedraw();
-    }
-
-    // One shared rail, and from it a stub to each building.
-    private void Line(TreeLine line)
-    {
-        if (_view is null) return;
-        Color colour = Colours.Family((int)_view.Families.First(family => family.Signs.Any(sign => sign.Building.Name == line.To[0])).Family);
-        (Vector2 At, bool IsOpen)[] to = [.. line.To.Select(name => (TreePlan.At(name), _view.Sign(new(name)).State != SignState.Locked))];
-        Vector2[] from = line.From is { } point ? [point] : [.. line.Before.Select(TreePlan.At)];
-        bool any = to.Any(one => one.IsOpen);
-        if (line.RailDown is null && line.RailAcross is null)
-        {
-            foreach ((Vector2 at, bool isOpen) in to) Stroke(from[0], at, colour, isOpen);
-            return;
-        }
-        bool isUpright = line.RailDown is not null;
-        float rail = isUpright ? TreePlan.Across(line.RailDown!.Value) : TreePlan.Down(line.RailAcross!.Value);
-        foreach ((Vector2 at, bool isOpen) in to) Stroke(OnRail(at), at, colour, isOpen);
-        foreach (Vector2 at in from) Stroke(at, OnRail(at), colour, any);
-        float[] along = [.. from.Concat(to.Select(one => one.At)).Select(at => isUpright ? at.Y : at.X)];
-        Stroke(isUpright ? new(rail, along.Min()) : new(along.Min(), rail), isUpright ? new(rail, along.Max()) : new(along.Max(), rail), colour, any);
-
-        Vector2 OnRail(Vector2 at) => isUpright ? new(rail, at.Y) : new(at.X, rail);
-    }
-
-    private void Stroke(Vector2 from, Vector2 to, Color colour, bool isOpen)
-    {
-        const float Thick = 5, Dash = 9;
-        if (isOpen)
-        {
-            Vector2 cap = (to - from).Normalized() * Thick / 2;
-            DrawLine(from - cap, to + cap, colour, Thick);
-        }
-        else DrawDashedLine(from, to, colour with { A = .7f }, Thick, Dash);
     }
 }

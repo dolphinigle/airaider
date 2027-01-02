@@ -11,11 +11,13 @@ Everything is filled in when it opens; one click begins (2925).
 | | What the player does | Whose |
 |---|---|---|
 | Scenario | Picks one: the world and who they are in it. One to pick at Early Access | ruled 905, 910 |
-| Difficulty | Hard, Normal or Easy | ruled 906 |
 | You | Makes their own merc: **either** rolls it, **or** creates it from scratch with points | ruled 904, 907, 2902 |
 | Companions | Rolls the other starters; nothing to edit | ruled 906, 2902 |
 | Home | Clicks the base's spot on the map | ruled 451 |
 | Name and flag | A name filled in, with dice; a flag of a background motif and an emblem | ruled 1617, 2902 |
+| Difficulty | Easy, Normal or Hard, on the last page, "Ready to go": only what is picked there leads on | ruled 906, 4579 |
+
+**The first page is the dice** (4579): no story and no difficulty before it. Both pages of the person, the flag and the last page are as accepted in 4589 to 4591 and 4619; the opening story is the box over the fort.
 
 ## Ruled
 
@@ -60,7 +62,7 @@ Everything is filled in when it opens; one click begins (2925).
 ### Creating yourself from scratch (2925)
 
 - **Every flavor text of the avatar can be changed freely** (3996): background, name, sexual orientation, body type "etc". *Claude's reading:* title, voice and life story too; no points, no stats, and also after a roll ("you cannot roll then edit" is about the stats). Built: the box "Who you are" on both pages.
-- **Who you are is free:** gender, race (with its small plus and minus), voice (one of 165, E-0684), background, fighting style, move, name and title. **The face is only a picture and no part of this system** (2914).
+- **Who you are is free:** gender, race (with its small plus and minus), voice (one of 165, E-0684), background, name and title. Fighting style and move are dealt by the best skill; since 4590 no page asks for them, and the attack's name can be written. **The face is only a picture and no part of this system** (2914).
 - **What you can do costs points:** skills, attributes and traits, one pool, at the prices above.
 - Points not spent are lost; below zero the game can't begin.
 - **At most three traits of character, three of body, one mood.** Three of body is new and holds for every unit in v6 (2914; until now two); in rolls as rare as now, 0 to 3 at 70, 25, 4, 1% (Claude's numbers). The most one can get back is 66 points (56 with one attribute kept at 10).
@@ -122,9 +124,11 @@ The designer's first words (2026-11-17): "scenario can be that your setting is a
 
 ## The concept art
 
-- **Steps, then a page to confirm** (point 2941; page tab "Concept art", E-0694): the story and how hard (2A), you by rolling (3B) or from scratch (4B), companions (5A), home (6A), name and flag (7A, Claude's pick: "whichever works"), and last everything looked over with Begin (1B, no dice, a ribbon "Your avatar" on the player's own card, 2943). **All accepted (2954);** pictures and notes in [concept-art.md](concept-art.md), section 5.
+- **The accepted pages (4579, 4589 to 4591, 4619):** pictures, pieces and the order in `airaider-data/v6-new-company-pieces/ORDER.md`, the clickable model in E-0807 `mock/new-company`. Each page is one painted scene of 1672 by 941; the frames, buttons, the die and the chest are pieces of their own (`v6/apps/game/Kit/printed/company`, assets `v6/new-company`). They take the place of E-0694's pages (2941, 2954) but for Home.
+- **The dice never make anyone wait** (4579): the next person stands there at the press, the die tumbles beside them.
+- **"Create from scratch" opens with the first goal done**, and begins with the person the dice brought. The first time a box tells what the points are for; after that nothing opens by itself (4551).
 - **A splash has its own background:** a person always stands in a frame or on a card, never cut out on paper or in the scene (2941).
-- **From scratch, the interface** *(Claude's; left to Claude, 2954)*: press a skill or an attribute and its levels stand there as stacks of coins, each as tall as its price; press a stack to buy it. What you have is always on one sheet, what can be bought on another with four tabs (skills, body, character, past). `mock/` in E-0694.
+- **From scratch, the interface** (4590, 4619): − and + at every attribute and skill, "+ Choose a skill" and "+ Choose a trait" open all there are on the board in the middle, a can takes away, and the points are coins in the chest.
 - **Where a roll shows** (2909): one person at a time, everything at once, no covers, a filter for gender and race, its own die; the player may roll fifty times. Accepted cards to start from: the reveal's and Who stays (`opening/`), the unit's page (`merc/`).
 - **People to show:** `/mnt/work/airaider/airaider-splash-v6/keyed/<race>-<gender>/<id>.webp`; the splash is the left part of the sheet (to about 940 of 1,254 pixels), the four faces the right (E-0693 `gather.py` cuts it). Names, skills and archetypes in E-0564 `tables/`; lines in E-0684 `final/`.
 - **The world map is in the sprite style (point 3138, E-0704); it was to be a colour woodcut** (2941: "our world map style should be this colored woodchip i think"), as in 6A. **It is painted and accepted** (3208): [world-map.md](world-map.md), with the data of every land and place; **the accepted Home page stays; v6 only puts this map in it** (3216).

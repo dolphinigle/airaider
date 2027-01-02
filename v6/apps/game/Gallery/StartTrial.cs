@@ -22,20 +22,24 @@ internal static class StartTrial
             case "start-title":
                 TitlePage title = new(kit, new(_ => { }, () => { }, () => { }, () => { }, () => { }));
                 open.Open(title, Layer.Page);
+                title.Finish();
                 if (which is not null) title.Show(new("", new("", "", SaveNote.Of(SomeCompany.Of(which)), "", "", SaveKind.Now, default), null));
                 break;
             case "start-story":
                 OpeningBox.Open(kit, open, SomeCompany.New().OpeningStory());
                 break;
             default:
-                // start-page:1:made shows the page of the person one makes; with a word after it that tab of the shop.
+                // start-page:0:made shows the page of the person one makes, with a word after it that side of its board; describe and voices the boxes over it.
                 Founder founder = new(new(ContentFolder.Read(ContentHere.Folder), GameModules.All()), _ => PlayedBefore.Nothing with { HasDoneAGoal = true });
-                StartPages pages = new(kit, open, toasts, founder, new(ContentHere.Folder, "en"), (_, _) => { }, () => { }, () => { });
+                StartPages pages = new(kit, open, toasts, founder, new(ContentHere.Folder, "en"), (_, _) => { }, () => parts.Contains("first"), () => { }, () => { });
                 if (parts.ElementAtOrDefault(2) == "made") founder.Do(new TakeYourself(IsMade: true));
                 open.Open(pages, Layer.Page, onEscape: pages.Back);
                 pages.Go(int.Parse(which ?? "0", System.Globalization.CultureInfo.InvariantCulture));
-                if (parts.ElementAtOrDefault(3) is { } tab) pages.FindChildren("*", owned: false).OfType<Shop>().First().Open(Enum.Parse<Shop.Part>(tab));
-                if (parts.ElementAtOrDefault(2) == "describe") DescribeBox.Open(pages.Tools);
+                MakePage? makes = pages.GetChildren().OfType<MakePage>().FirstOrDefault();
+                if (makes is not null && Enum.TryParse(parts.ElementAtOrDefault(3), out MakeBoard.Part part)) makes.Open(part);
+                if (parts.Contains("describe")) DescribeBox.Open(pages.Tools);
+                if (parts.Contains("voices")) Voices.Choose(pages.Tools);
+                if (parts.Contains("picked")) pages.FindChildren("*", owned: false).OfType<DifficultyCloth>().Last().Press();
                 break;
         }
     }

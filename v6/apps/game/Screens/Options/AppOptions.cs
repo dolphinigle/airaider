@@ -8,8 +8,9 @@ namespace Misfits.Game.Screens.Options;
 /// <param name="Everything">How loud, from 0 to 100, as the others. It holds for all of them together.</param>
 /// <param name="Surroundings">The wind, the birds, the people at work.</param>
 /// <param name="NamesMusic">What is playing is written beside the cards.</param>
+/// <param name="HasMadeSomebody">They were told once what the points for a person of their own are for. Nobody is asked for it.</param>
 internal sealed record AppOptions(int Everything = AppOptions.UsualVolume, int Music = AppOptions.UsualVolume, int Effects = AppOptions.UsualVolume, int Voices = AppOptions.UsualVolume,
-    int Surroundings = AppOptions.UsualVolume, bool NamesMusic = true, bool IsFullScreen = false)
+    int Surroundings = AppOptions.UsualVolume, bool NamesMusic = true, bool IsFullScreen = false, bool HasMadeSomebody = false)
 {
     /// <summary>At the first start: loud enough, and there is room above it.</summary>
     public const int UsualVolume = 80;

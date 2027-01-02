@@ -159,7 +159,8 @@ STEPS = {
     'p2': [tier('Obscure'), some_stand(EARNERS, 2), said('OwnBonusAtLeast', share=share(0.05)), stands('gate', tier=2), said('AnUpgradeHoldsPrestige')],
     'p3': [tier('Familiar'), tier('Popular'), tier('Celebrated'), tier('Legendary')],
     'p4': [tier('Legends Tier 1'), *(not_yet(f'the Prestige tier “Legends Tier {number}” (v6-todo C2)') for number in (2, 3, 4, 5))],
-    'i1': [stands('work-yard'), [told('TilePainted', recipe=THERE), said('Not', that=told('TilePainted', building='embassy'))], told('TilesBought')],
+    'i1': [stands('work-yard'), somebody_works_in(['work-yard']), said('MadeGood', good='wood')],
+    'i4': [[told('TilePainted', recipe=THERE), said('Not', that=told('TilePainted', building='embassy'))], told('TilesBought')],
     'i3': [some_stand(MAKERS, 2), said('MadeGoodOutOfAnother')],
     'i2': [said('MadeGoodOfTier', tier=number) for number in (2, 3, 4)],
     'b1': [told('PlaceOpened'), any_of(*(told(fact, where__floor=floor) for fact in ('BuildingBuilt', 'RoomAdded') for floor in (at_least(1), {'atMost': -1})))],
@@ -212,7 +213,7 @@ LEADS_TO = {
     'q7': ['squad', 'squad'], 'q8': ['quests', 'building/torture-chamber'],
     's1': ['build/contracts-office', 'side-quests'], 's2': ['building/contracts-office', 'side-quests', 'side-quests', 'building/contracts-office'], 's3': ['building/contracts-office', 'side-quests', 'side-quests'],
     'p1': ['build/prestige', 'jobs/prestige'], 'p2': ['prestige', 'build/prestige', 'prestige', 'building/gate', UPGRADES_ARE_AT], 'p3': ['prestige'] * 4, 'p4': ['prestige'] * 5,
-    'i1': ['build/gatherers', UPGRADES_ARE_AT, UPGRADES_ARE_AT], 'i3': ['build/workshops', 'goods'], 'i2': [UPGRADES_ARE_AT] * 3, 'b1': ['build/gatherers'] * 2,
+    'i1': ['build/gatherers', 'jobs/work-yard', 'week'], 'i4': [UPGRADES_ARE_AT] * 2, 'i3': ['build/workshops', 'goods'], 'i2': [UPGRADES_ARE_AT] * 3, 'b1': ['build/gatherers'] * 2,
     'b2': [UPGRADES_ARE_AT, UPGRADES_ARE_AT, 'build/gatherers', UPGRADES_ARE_AT], 'b3': [UPGRADES_ARE_AT] * 3, 'w1': ['toggles'] * 3, 'w2': ['toggles'] * 2, 'w3': [UPGRADES_ARE_AT] * 2,
     'n1': ['build/morale', 'build/morale', 'morale'], 'n2': ['goods'] * 2, 'n3': ['jobs/morale', UPGRADES_ARE_AT, 'morale', 'morale'], 'n4': ['morale'] * 3,
     'e1': ['fortune', 'recruits'], 'e7': ['build/inn', 'build/dormitory', 'fortune'], 'e2': ['jobs/inn', 'building/inn'], 'e6': ['build/training-ground', 'building/training-ground'], 'e3': ['fortune'] * 4,
@@ -230,7 +231,7 @@ LEADS_TO = {
 AN_ORB = [told('ItemGained', item__kind=one) for one in ('reroll-orb', 'exalt-orb')]
 APPEARS = {
     'q6': [told('Wounded'), reached(15)], 'q7': [tier('Recognized')], 'q8': [told('DutyBegan', kind='escaped')], 'q9': [reached(51)], 'q10': [done('i1')],
-    's1': [reached(102)], 'p1': [done('e1')], 'p2': [said('PrestigeIsShort')], 'i1': [done('p1')], 'i3': [reached(22)], 'b1': [reached(15)], 'w1': [told('TierRaised')],
+    's1': [reached(102)], 'p1': [done('e1')], 'p2': [said('PrestigeIsShort')], 'i1': [done('p1')], 'i4': [done('i1')], 'i3': [reached(22)], 'b1': [reached(15)], 'w1': [told('TierRaised')],
     'n1': [done('b1')], 'n2': [said('SeasonIs', season='autumn')],
     'e1': [told('FindCame', kind='recruit')], 'e2': [said('SkillIsMissing')], 'e4': [reached(143)], 'e5': [reached(143)], 'e6': [reached(77)], 'e7': [reached(22)],
     'm1': [reached(25)], 'o1': [any_of(told('FindCame', kind='chest'), told('FindCame', kind='relic'))], 'r1': [reached(34)], 'r2': [any_of(*AN_ORB)], 'x1': [reached(28)],
@@ -267,9 +268,9 @@ def goals():
         words[names[short]] = {'name': name, **({'about': about} if about else {}), 'step': {row['name']: text for row, (text, _) in zip(made, steps)}}
         if how := {row['name']: how for row, (_, how) in zip(made, steps) if how}:
             words[names[short]]['how'] = how
-    if steps_in_all != 186:
-        stop(f'{steps_in_all} steps, not 186')
-    write_rows('records/goals.json', rows, expect=61)
+    if steps_in_all != 188:
+        stop(f'{steps_in_all} steps, not 188')
+    write_rows('records/goals.json', rows, expect=62)
     write_words('records/goals.json', words)
 
 

@@ -2,11 +2,11 @@ using Godot;
 
 namespace Misfits.Game.Kit;
 
-/// <summary>The six sizes of writing, in the pixels of a 1920 x 1080 screen; the last three are the newspaper's: its own title, and the headlines of a year's page, by how loud a story is.</summary>
-public enum TextSize { Small = 18, Plain = 22, Strong = 26, Heading = 32, Title = 42, Key = 56, Masthead = 88, Headline = 128, Shout = 164 }
+/// <summary>The six sizes of writing, in the pixels of a 1920 x 1080 screen; `Family` is the building tree's, for the names of its parts; the last three are the newspaper's: its own title, and the headlines of a year's page, by how loud a story is.</summary>
+public enum TextSize { Small = 18, Plain = 22, Strong = 26, Heading = 32, Family = 38, Title = 42, Key = 56, Masthead = 88, Headline = 128, Shout = 164 }
 
-/// <summary>How dark and wide the letters are.</summary>
-public enum Weight { Plain = 500, Bold = 700, Heavy = 800 }
+/// <summary>How dark the letters are. The darkest are a little narrower: for names that lie free over a picture.</summary>
+public enum Weight { Plain = 500, Bold = 700, Heavy = 800, Darkest = 900 }
 
 /// <summary>The two fonts: one to read, one for titles and signs (D-1103 points 2770, 4465). What is set in which: docs/design/ui-language.md.</summary>
 public static class Type
@@ -22,7 +22,7 @@ public static class Type
         return Made[(weight, isSlanted)] = new FontVariation
         {
             BaseFont = GD.Load<FontFile>(Folder + (isSlanted ? "Merriweather-Italic[opsz,wdth,wght].ttf" : "Merriweather[opsz,wdth,wght].ttf")),
-            VariationOpentype = new() { [writing.NameToTag("wght")] = (int)weight, [writing.NameToTag("wdth")] = 100, [writing.NameToTag("opsz")] = 18 },
+            VariationOpentype = new() { [writing.NameToTag("wght")] = (int)weight, [writing.NameToTag("wdth")] = weight == Weight.Darkest ? 87 : 100, [writing.NameToTag("opsz")] = 18 },
             OpentypeFeatures = EvenDigits(writing),
         };
     }

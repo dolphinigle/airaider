@@ -4,50 +4,23 @@ using Misfits.Views;
 
 namespace Misfits.Game.Fort;
 
-/// <summary>The company's flag at one place, a drawn cloth with pattern, emblem and colours on it (docs/design/flag-art.md).</summary>
-internal sealed partial class FlagCloth : ColorRect
+/// <summary>The company's flag at one place of the fort, flying from a pole or hanging from a rod (docs/design/flag-art.md).</summary>
+internal sealed partial class FlagCloth : FlagDesign
 {
     // The shader's quad is this much larger than the cloth on each side, so that it has room to wave.
-    private const float Room = .1f, Whole = 1 - 2 * Room, Usual = 100;
-    private readonly Picture _drawn, _pattern, _emblem;
-    private readonly ShaderMaterial _look;
+    private const float Room = .1f, Whole = 1 - 2 * Room, Hanging = 1.5f, Flying = 2 / 3f;
+    private readonly FlagPlace _place;
 
     public FlagCloth(PictureLoader pictures, FlagView flag, FlagPlace place)
+        : base(pictures, place.IsHanging ? "flag/cloth-hanging" : "flag/cloth-flying", place.IsHanging ? "hanging" : "flying", "flag", place.IsHanging ? Hanging : Flying, detail: .3f)
     {
-        float tall = place.IsHanging ? 1.5f : 2 / 3f;
-        string cloth = place.IsHanging ? "hanging" : "flying";
-        _drawn = pictures.Show($"flag/cloth-{cloth}", .3f);
-        _pattern = pictures.Show($"flag/patterns/{flag.Pattern}-{cloth}", .3f);
-        _emblem = pictures.Show($"flag/emblems/{flag.Emblem}", .3f);
-        Size = new Vector2(place.Wide, place.Wide * tall) / Whole;
+        _place = place;
+        Size = new Vector2(place.Wide, place.Wide * (place.IsHanging ? Hanging : Flying)) / Whole;
         Position = place.At - Size * Room;
-        MouseFilter = MouseFilterEnum.Ignore;
-        Material = _look = new() { Shader = GD.Load<Shader>("res://Fort/shaders/flag.gdshader") };
-        _look.SetShaderParameter("cloth", new Color(flag.Cloth));
-        _look.SetShaderParameter("second", new Color(flag.Second));
-        _look.SetShaderParameter("emblem_colour", new Color(flag.EmblemColour));
-        _look.SetShaderParameter("emblem_box", (place.IsHanging ? new Vector2(.72f, .74f) : new Vector2(.66f, .74f)) * flag.Size / Usual);
-        _look.SetShaderParameter("emblem_wide", (float)_emblem.Size.X / _emblem.Size.Y);
-        _look.SetShaderParameter("tall", tall);
-        _look.SetShaderParameter("is_hanging", place.IsHanging);
-        foreach (Picture picture in new[] { _drawn, _pattern, _emblem }) picture.Changed += Dress;
-        Dress();
+        Visible = false;
+        Look("is_hanging", place.IsHanging);
+        Show(flag);
     }
 
-    public override void _ExitTree()
-    {
-        foreach (Picture picture in new[] { _drawn, _pattern, _emblem })
-        {
-            picture.Changed -= Dress;
-            picture.Dispose();
-        }
-    }
-
-    private void Dress()
-    {
-        Visible = _drawn.Texture is not null && _pattern.Texture is not null && _emblem.Texture is not null;
-        _look.SetShaderParameter("drawn", _drawn.Texture!);
-        _look.SetShaderParameter("pattern", _pattern.Texture!);
-        _look.SetShaderParameter("emblem", _emblem.Texture!);
-    }
+    protected override Vector2 EmblemBox => _place.IsHanging ? new(.72f, .74f) : new(.66f, .74f);
 }

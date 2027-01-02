@@ -54,7 +54,7 @@ public static class MakingShown
         return new(left,
             reading.Defs<AttributeKind>().OrderBy(attribute => attribute.Order).Select(Attribute).ToSeq(),
             reading.Defs<Skill>().OrderBy(skill => skill.Group).ThenBy(skill => skill.Key).Select(Skill).ToSeq(),
-            prices.Traits.Select(trait => Trait(reading, prices, choices, trait.Key, left)).ToSeq());
+            InPairs(reading, prices.Traits.Keys).Select(trait => Trait(reading, prices, choices, trait, left)).ToSeq());
 
         AttributeForSale Attribute(AttributeKind kind)
         {
@@ -78,6 +78,11 @@ public static class MakingShown
 
         StepForSale Step(Amount? points, Star? star, int costs, int now, bool isNow, SelfMade then) => new(points, star, costs, costs - now, isNow, IsTooDear(costs - now, left), new MakeYourself(then));
     }
+
+    /// <summary>Character first, then body, then mood; and what can't go together stands together: brave beside craven.</summary>
+    private static IEnumerable<Key<Trait>> InPairs(Reading reading, IEnumerable<Key<Trait>> all) => all
+        .OrderBy(trait => reading.Def(trait).Group switch { TraitGroup.Personality => 0, TraitGroup.Mood => 2, _ => 1 })
+        .ThenBy(trait => reading.RivalsOf(trait).Append(trait).Min()).ThenBy(trait => trait);
 
     /// <summary>Whoever is over their points can still give something back.</summary>
     private static bool IsTooDear(int takes, int left) => takes > 0 && takes > left;

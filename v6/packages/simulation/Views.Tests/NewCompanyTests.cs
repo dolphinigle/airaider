@@ -29,7 +29,7 @@ public sealed class NewCompanyTests
     [Fact]
     public void ThreeCardsSayHowHardItIs()
     {
-        Assert.Equal([("easy", 50_000, 2, false), ("normal", 75_000, 1, false), ("hard", 95_000, 0, true)], View.Difficulties.Select(card => (card.Key.Name, (int)card.Uses.Parts, (int)(card.Manpower.Hundredths / 100), card.IsPicked)));
+        Assert.Equal([("easy", 50_000, 2, false), ("normal", 75_000, 1, false), ("hard", 100_000, 0, true)], View.Difficulties.Select(card => (card.Key.Name, (int)card.Uses.Parts, (int)(card.Manpower.Hundredths / 100), card.IsPicked)));
     }
 
     [Fact]
