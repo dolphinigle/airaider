@@ -89,16 +89,7 @@ internal sealed partial class KitTrial
         Must(game.Week == week + 1, "the week ends", game.Week);
         await Until(() => !open.IsGroundOnTop);
         Must(!Says(game.Reading!, back), "nobody is greeted while the report lies there");
-        // Escape leads on, as the report's board does.
-        for (int press = 0; press < 6 && Top<NewspaperPage>() is null; press++)
-        {
-            await Key(Godot.Key.Escape);
-            await Settle(40);
-        }
-        Must(Top<NewspaperPage>() is not null, "after the report comes the paper");
-        await Until(() => Top<Envelope>() is not null);
-        await Settle(20);
-        Must(Top<Envelope>() is not null, "the paper has the letter of whoever left");
+        await ToTheEnvelope();
         await Look("one-retires-and-one-is-back");
         await Click(Middle(Top<Envelope>()!));
         await Until(() => Top<EpilogueSheet>() is { IsThere: true });
@@ -127,5 +118,20 @@ internal sealed partial class KitTrial
         WordButton ButtonOf(string words) => Buttons().Last(button => button.FindChildren("*", owned: false).OfType<Words>().Any(one => one.Text == kit.Book.Say(Line.Of(words))));
 
         bool Says(Reading reading, Id<Unit> who) => ground.FindChildren("*", owned: false).OfType<Words>().Any(one => one.Text == kit.Book.Say(Line.Of("mail-room/back-again", ("who", new Somebody(who)))));
+    }
+
+    /// <summary>From the report on to the paper, until the letter lies in it.</summary>
+    private async Task ToTheEnvelope()
+    {
+        // Escape leads on, as the report's board does.
+        for (int press = 0; press < 6 && Top<NewspaperPage>() is null; press++)
+        {
+            await Key(Godot.Key.Escape);
+            await Settle(40);
+        }
+        Must(Top<NewspaperPage>() is not null, "after the report comes the paper");
+        await Until(() => Top<Envelope>() is not null);
+        await Settle(20);
+        Must(Top<Envelope>() is not null, "the paper has the letter of whoever left");
     }
 }
