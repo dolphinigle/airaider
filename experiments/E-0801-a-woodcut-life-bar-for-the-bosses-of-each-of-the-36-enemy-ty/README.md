@@ -2,10 +2,10 @@
 id: E-0801
 title: A woodcut life bar for the bosses of each of the 36 enemy types
 date: 2027-01-02
-status: running
+status: done
 type: lab
 question: Can the boss's name and life bar be one woodcut piece for each enemy type, easy to read in play?
-verdict:
+verdict: "Yes: 36 pieces, all with a measured slot and name strip, a plain red life in them; in the assets as v6/quest-ui/boss."
 decisions: [D-1103]
 commit:
 ---
@@ -23,4 +23,10 @@ The designer picked ideas A (something grips the bar's ends) and B (a banner) of
 
 ## Result
 
-Pilot of four (beasts, western-kingdom, slimes, ghosts): slot and name strip found in all; Haiku: names clear, red inside its frame, clean edges. The ghosts' name was weak on mid-grey, so their cloth is nearly white now and drawn again. The other 32 are being drawn.
+All 36 are drawn, cut and measured; Haiku passed each with the name "Captain Bramblethorn", a life of 60 per cent and a little just lost. Redrawn once: ghosts (a paler cloth for the name), skeletons and tribesmen (the life ran past the frame). A carved life (point 4482: flames cut into red, gold, blue and dark strips, `strips.py`) was too much for the designer and is out (4483): plain colours, as in the pilot; `again.py` made the trials anew.
+
+`some.py <part> <key ...>` cuts a few, `sheet.py` makes the contact sheets, `join.py` files everything in the assets. All side by side: `airaider-data/boss-bar/all.html`.
+
+## Verdict
+
+One picture a kind and two measured boxes are enough; the game's `Battle/BossBar.cs` already draws in these layers and keeps its plain life. With folder 3.
