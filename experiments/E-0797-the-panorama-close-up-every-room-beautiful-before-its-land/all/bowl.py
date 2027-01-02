@@ -1,11 +1,15 @@
-"""python3 bowl.py [woods tree size]: the Forest in summer as a hilltop over one broad wooded bowl (the designer, 2 January 2027). Few layers, each painted as one picture from the chosen concept (panorama-all/forest-bowl): back (mountains), bowl (the valley), woods (the near belt), front (the fort's ground with small woods at both sides). The mist between them is the game's, not painted.
+"""python3 bowl.py LAND [cut]: the Forest and the Jungle in summer. The Forest is a hilltop over one broad wooded bowl (the designer, 2 January 2027). Few layers, each painted as one picture from the chosen concept (panorama-all/forest-bowl): back (mountains), bowl (the valley), woods (the near belt), front (the fort's ground with small woods at both sides). The mist between them is the game's, not painted.
 Each far layer: which of its rows lies at which height of the screen in the Gate view, its size and its factor; its place follows from the one formula."""
 import json,sys,os,numpy as np; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); import see,join,cut as C; from PIL import Image
-B=C.DATA+'forest-bowl/raw/pics/'; O=C.DATA+'forest-summer/out/'; G=(4000,-392,1.2); P,sc=see.place(*G)[:2]
-#       row of the picture, its height on the screen at the Gate, size, factor, mirrored copies at the sides
-SET={'back':(150,145,1.45,.04,0),'bowl':(0,262,1.5,.09,0),'r3':(0,310,1.35,.16,1),'r2':(0,362,1.15,.25,1),'r1':(0,425,1.0,.36,1),'woods':(0,480,.78,.5,1)}
+G=(4000,-392,1.2); P,sc=see.place(*G)[:2]
+#       SET: row of the picture (0: its middle crest), its height on the screen at the Gate, size, factor, mirrored copies at the sides; MIST: row, height, thickness; SMALL: the side woods' size
+LANDS={'forest':{'SET':{'back':(150,145,1.45,.04,0),'bowl':(0,262,1.5,.09,0),'r3':(0,310,1.35,.16,1),'r2':(0,362,1.15,.25,1),'r1':(0,425,1.0,.36,1),'woods':(0,480,.78,.5,1)},
+'MIST':{'back':(330,150,.5),'bowl':(420,170,.4),'r3':(480,120,.35),'r2':(560,110,.3),'r1':(640,100,.3),'woods':(760,90,.3)},'SMALL':.58},
+'jungle':{'SET':{'back':(150,120,1.45,.04,0),'bowl':(0,330,1.5,.11,1),'r2':(0,372,1.15,.23,1),'r1':(0,430,1.0,.36,1),'woods':(0,480,.78,.5,1)},
+'MIST':{'back':(420,150,.5),'bowl':(480,150,.4),'r2':(560,110,.35),'r1':(640,100,.3),'woods':(760,90,.3)},'SMALL':.4}}
 AIR=[[0,.26],[.04,.20],[.09,.13],[.16,.10],[.25,.07],[.36,.05],[.5,.03],[.62,.02]]   # lighter than elsewhere: the far forest must not go faint (the designer)
-MIST={'back':(330,150,.5),'bowl':(420,170,.4),'r3':(480,120,.35),'r2':(560,110,.3),'r1':(640,100,.3),'woods':(760,90,.3)}   # row of the picture, height, thickness
+def use(l):
+    global LAND,B,O,HD,SET,MIST,SMALL; LAND=l; B=C.DATA+l+'-bowl/raw/pics/'; O=C.DATA+l+'-summer/out/'; HD=C.DATA+l+'-hi/'; SET,MIST,SMALL=(LANDS[l][k] for k in('SET','MIST','SMALL'))
 def rim(c,a,z=1.):   # the painter's light edge goes. Two points off, then every ring of the next twelve gets the colour balance of the leaves farther in; z: so many times larger than the concept
     from scipy import ndimage as N
     a=N.gaussian_filter(N.grey_erosion(a,size=(round(4*z)|1,)*2),.7); d=N.distance_transform_edt(a>.5); m=(d>12*z)&(d<=22*z)
@@ -14,9 +18,8 @@ def rim(c,a,z=1.):   # the painter's light edge goes. Two points off, then every
     for i in range(3): v=np.bincount(q.ravel(),c[...,i].ravel(),minlength=14)/np.maximum(n,1); g[:13,i]=np.minimum(1,t[i]/np.maximum(v[:13],.01))
     g[0]=g[1]; return c*g[q],a
 GREEN={'bowl':np.array([1.3,1,.74],np.float32)}   # it was painted too blue; the air is the game's
-def load(k): c,a=join.split(B+k+'.png',*Image.open(B+k+'.png').size); c,a=rim(c,a); return (np.dstack([c*GREEN.get(k,1),a]).clip(0,1)*255).round().astype('uint8')
+def load(k): c,a=join.split(B+k+'.png',*Image.open(B+k+'.png').size); c,a=rim(c,a); return (np.dstack([c*(GREEN.get(k,1) if LAND=='forest' else 1),a]).clip(0,1)*255).round().astype('uint8')
 # ---- full size: each layer's part that can ever be seen (measured over all places of the camera) painted again in pieces, panorama-all/forest-hi
-HD=C.DATA+'forest-hi/'
 #         rows of the picture, width of a piece, columns, rows of pieces, the size of things
 HI={'back':(40,443,806,3,1,"The mountains are many kilometres away, and the woods at their feet are a soft fleece of tiny crowns."),
 'bowl':(105,425,640,3,1,"The valley is kilometres away: each tree's crown is a small soft dot of leaves, and thousands of them lie side by side like a fleece."),
@@ -65,18 +68,19 @@ def go(keep=False):   # keep: the near ground as join.py has just joined it from
         for p in W: p['at']=[round(v,3) for v in p['at']]; p['size']=[round(v,3) for v in p['size']]
         n,e,o=MIST[k]; L+=[{'name':'close' if k=='woods' else 'far' if k=='back' else 'middle','share':f,'under':None,'pieces':W},{'name':'mist','share':f,'foot':round(y+n*j),'high':e,'thick':o}]
     if keep: L.append(next(l for l in R['layers'] if l['name']=='front'))
-    else: f=C.front('forest','summer',C.table()['lands']['forest']); q=1440; f.crop((0,0,3840,q)).save(O+'front-bowl.webp',quality=92,method=4); L.append({'name':'front','share':1,'pieces':[{'f':'front-bowl.webp','at':[-325,-47],'size':[2332,round(q/C.K,3)],'share':1}]})
+    else: f=C.front(LAND,'summer',C.table()['lands'][LAND]); q=1440; f.crop((0,0,3840,q)).save(O+'front-bowl.webp',quality=92,method=4); L.append({'name':'front','share':1,'pieces':[{'f':'front-bowl.webp','at':[-325,-47],'size':[2332,round(q/C.K,3)],'share':1}]})
     L.append(next(l for l in R['layers'] if l['name']=='deep')); R['layers']=L
     R['look']['air']=AIR; json.dump(R,open(O+'near.json','w')); return 'the bowl: '+', '.join(k for k in SET if not os.path.exists(O+f'n-{k}-0.webp'))+' still small'
-SMALL=.58   # the side woods came out twice as tall as the concept's trees: so much smaller on the same ground line
 def wood(f):   # the two side pictures in place of the old tall trees, on the same ground: smaller, and a mirrored copy of the dense half fills the outer side
     o=np.asarray(f,np.float32).copy(); o[...,:3]*=o[...,3:]/255; w=o.shape[1]; n=round(1254*SMALL); line=1187
     for k,x0 in(('Ls',0),('Rs',w-1254)):
         c,a=join.split(B+k+'.png',1254,1254); q=Image.fromarray((np.dstack([c*a[...,None],a]).clip(0,1)*255).round().astype('uint8'),'RGBA').resize((n,n),Image.LANCZOS); q=np.asarray(q,np.float32)
         if k=='Rs': q=q[:,::-1]
-        q=np.concatenate([q[:,1:1254-n+1][:,::-1],q],1)   # dense at the seam, thin towards the fort
+        d=q[:,1:round(n*.62)]; k_=0
+        while q.shape[1]<1254: q=np.concatenate([d[:,::-1] if k_%2==0 else d,q],1); k_+=1   # dense at the seam, thin towards the fort
+        q=q[:,-1254:]
         if k=='Rs': q=q[:,::-1]
         t=o[:1330,x0:x0+1254]; i=np.arange(1254); v=np.clip((1244-i)/90,0,1) if k=='Ls' else np.clip((i-10)/90,0,1); m=(v*v*(3-2*v))[None,:,None]
         y0=60+line-round(line*SMALL); z=np.zeros_like(t); e=min(1330,y0+n); z[y0:e]=q[:e-y0]; y=np.clip((e-4-np.arange(1330))/24,0,1)[:,None,None]; z=z*y+t*(1-y); o[:1330,x0:x0+1254]=t*(1-m)+z*m
     o[...,:3]/=np.maximum(o[...,3:]/255,1/255); return Image.fromarray(o.clip(0,255).round().astype('uint8'),'RGBA')
-if __name__=='__main__': cut() if sys.argv[1:]==['cut'] else print(go())
+if __name__=='__main__': use(sys.argv[1]); cut() if sys.argv[2:]==['cut'] else print(go())
