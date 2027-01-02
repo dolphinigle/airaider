@@ -4218,6 +4218,1350 @@
 "I'm sorry about that pie. It was for sharing.",
 "They never seat me near the roast. Why?"
 ]
+},
+"check/alchemy/likely": {
+"man": [
+"It should smell like burnt sugar. Perfect.",
+"Stop me if I lick the stirrer.",
+"Powder first, then liquid. Like gravy.",
+"This bottle's not for drinking. Pity.",
+"I never mix powders hungry. One moment."
+],
+"woman": [
+"When it bubbles like porridge, it's ready.",
+"Vinegar smell. That's what we want.",
+"My lunch and my powders travel separately.",
+"Stir slowly. It mustn't go lumpy.",
+"Quick bit of alchemy, then we eat?"
+]
+},
+"check/alchemy/risky": {
+"man": [
+"Was this the salt or the powder?",
+"I've got crumbs in the powder.",
+"It shouldn't smell this delicious. Should it?",
+"If it explodes, save the food.",
+"Which bottle did I put the vinegar in?"
+],
+"woman": [
+"I may have drunk the important bottle.",
+"Wrong bubbles. Soup bubbles like that.",
+"Stand back. And take my lunch with you.",
+"Sour fumes. I don't trust sour.",
+"My stirring spoon's been in everything. Oh dear."
+]
+},
+"check/alchemy/worked": {
+"man": [
+"It fizzed just right! Now I'm starving.",
+"Smell that? Like roast chestnuts. It worked!",
+"Mixed it like batter. No lumps!",
+"Perfect mixture! I even scraped the jar.",
+"It's stopped fizzing. I had a spoon ready, too."
+],
+"woman": [
+"Right powder, right pinch. Feed me.",
+"My nose knew. It knows pies, too.",
+"Used every drop. I hate leftovers.",
+"No more bubbles. It's done. Where's my fork?",
+"My mixture did that! Me, with jammy thumbs!"
+]
+},
+"check/alchemy/failed": {
+"man": [
+"Too much powder. I always take too much.",
+"Bad eggs! It's not meant to smell so.",
+"I stirred too soon. I was hungry.",
+"The fizz went flat. Like a sad pudding.",
+"It went off bang. I've dropped my pickled egg."
+],
+"woman": [
+"Ugh, I can taste those fumes.",
+"Did any powder get in the food?",
+"The mixture's gone lumpy. I'm sorry.",
+"It boiled over. I'd turned to the bread bag.",
+"Bad fumes everywhere! Cover the butter!"
+]
+},
+"check/animal-handling/likely": {
+"man": [
+"I kept a crust back for it.",
+"Easy now. Are you hungry too?",
+"Never bother a beast at mealtimes.",
+"Stay quiet. It can hear chewing.",
+"Feed it first, then talk. Works on me."
+],
+"woman": [
+"Flat palm, bit of apple. It hurts me.",
+"Here. That's my own cheese. Be nice.",
+"Let it come to the food. I would.",
+"I've hand-fed geese. This'll be fine.",
+"Have my apple core. I've left some on."
+]
+},
+"check/animal-handling/risky": {
+"man": [
+"I smell of bacon. Is that bad?",
+"It wants my lunch. I can't do it.",
+"What if it's hungrier than me?",
+"I ate the treats meant for this.",
+"My pockets are full of ham. It'll know."
+],
+"woman": [
+"I've never tamed anything. Only eaten it.",
+"My stomach's growling. It might growl back.",
+"Please don't bite. I need that hand for eating.",
+"Do beasts like onion? It's all I've got.",
+"Don't run. It thinks running means dinner."
+]
+},
+"check/animal-handling/worked": {
+"man": [
+"There. Calm as a cow after supper.",
+"Good beast. You've earned my last biscuit.",
+"It only wanted feeding. So do I.",
+"We're friends now. I'm not eating it.",
+"It's leaning on me! It wants seconds."
+],
+"woman": [
+"It took the crust so gently. Aw.",
+"I shared my food with it. Tell nobody.",
+"See? Scratch the belly. Works on me.",
+"No more growling. That's my stomach now.",
+"Can we keep it? I'd even leave it scraps."
+]
+},
+"check/animal-handling/failed": {
+"man": [
+"It took my cheese and still hates me.",
+"I shouldn't have chewed in front of it.",
+"Never reach for a beast's food. I forgot.",
+"It won't come. Not even for sausage!",
+"Wouldn't be led. I'd follow a ham anywhere."
+],
+"woman": [
+"It smelled supper on me and got upset.",
+"Oh, don't sulk. I offered you bacon!",
+"I gave it the small piece. It knew.",
+"No use calling it. I need a snack.",
+"I rustled the bread bag. It took fright."
+]
+},
+"check/artistry/likely": {
+"man": [
+"Let me clear my throat. Crumbs.",
+"I'll sing with real hunger. I've plenty.",
+"I do a grand death scene. Choking on a plum.",
+"I'll drum on a pot. I'm always near one.",
+"I know a reaping dance. They gave us pies for it."
+],
+"woman": [
+"I'll dance. Save my place at supper.",
+"I know forty songs. Thirty are about food.",
+"Give me paint. I do lovely hams.",
+"Big breath, from the belly. Mine's good.",
+"After my song, pass the hat. For food."
+]
+},
+"check/artistry/risky": {
+"man": [
+"Singing makes me hungry. I may not finish.",
+"Dancing? I've just eaten!",
+"I might burp in the quiet part.",
+"I must act like I'm not hungry. Help.",
+"I sway when I sing. Move the plates."
+],
+"woman": [
+"My mouth's too dry to sing. Any soup?",
+"They threw cabbages last time. I kept them.",
+"I can only paint fruit. Will that do?",
+"My tummy's rumbling off the beat.",
+"I'll forget the verse if I smell food."
+]
+},
+"check/artistry/worked": {
+"man": [
+"It liked my song! Do I get supper?",
+"Such a long note! I need feeding.",
+"I wept real tears. I imagined no pudding.",
+"I took my bow. Where's my pie?",
+"Every verse, and I never stopped for a snack."
+],
+"woman": [
+"That song's worth a dumpling. Two, even.",
+"I danced it all off. Feed me again.",
+"That tune always works. It's about gravy.",
+"I put my whole belly into that song.",
+"My painting came out good enough to eat."
+]
+},
+"check/artistry/failed": {
+"man": [
+"No applause. Not even a thrown tomato!",
+"I was acting brave. My stomach spoke up.",
+"I stopped mid-verse to swallow. It noticed.",
+"My big speech, and I hiccuped pickle.",
+"Poor dancing. I was dragging three helpings about."
+],
+"woman": [
+"Stitch! I shouldn't dance after dumplings.",
+"I painted a ham. It always comes out ham.",
+"It yawned at my dancing. I need a crumpet.",
+"I painted it in beetroot juice. It ran.",
+"I took my bow too early. I wanted tea."
+]
+},
+"check/athletics/likely": {
+"man": [
+"This is what the third helping's for. Heave!",
+"I shift flour sacks. I can shift this.",
+"Let me swallow first. Then I'll push.",
+"Climbing's easy. I learnt in apple trees.",
+"Stand clear. There's a big breakfast behind this."
+],
+"woman": [
+"Hold my food. Don't eat it. I'm climbing.",
+"I ran for the dinner bell for years.",
+"One good heave, then one good meal.",
+"Belt loosened. Now I can lift.",
+"Grip it low, like a full cauldron."
+]
+},
+"check/athletics/risky": {
+"man": [
+"Running? On an empty stomach?",
+"My legs are jelly. Nice, wobbly jelly.",
+"I've never lifted anything I couldn't eat.",
+"My knees want to sit down to table.",
+"I've never climbed higher than the jam shelf."
+],
+"woman": [
+"I get puffed just chewing. This is worse.",
+"My fingers are greasy. I might slip.",
+"Who's got cake? I need pushing strength.",
+"I can feel lunch moving. Must I jump?",
+"I only run when pies are running out."
+]
+},
+"check/athletics/worked": {
+"man": [
+"Did it! That was all porridge, that push.",
+"I lifted like there was cheese under it.",
+"My arms are shaking. Somebody feed me.",
+"Puff. I've earned a second supper.",
+"Up and over, and my lunch stayed down!"
+],
+"woman": [
+"They said eat less. Look who pushed!",
+"Hungry again. It's all that heaving.",
+"Kept my balance. I carry soup, you know.",
+"Who called me slow? I want pudding.",
+"Ha! Strong arms! That's dumplings for you."
+]
+},
+"check/athletics/failed": {
+"man": [
+"My belly got there. My legs didn't.",
+"My hands slipped. It was the butter.",
+"Couldn't shift it. I skipped second breakfast.",
+"Can't... breathe. Can... eat.",
+"Had to stop running. My dumplings were jumping."
+],
+"woman": [
+"I pulled something. Is there broth?",
+"I'd have jumped further for a pie.",
+"Don't laugh. I ran on one turnip.",
+"I slipped. On my own plum stone, probably.",
+"I pushed, it didn't budge. Fetch me honey."
+]
+},
+"check/cooking/likely": {
+"man": [
+"I'll taste it first. And second.",
+"Bit of garlic. No, all the garlic.",
+"I'm cooking for six. So, me.",
+"I've been planning this dish since dawn.",
+"Nobody touch the pan. That includes me."
+],
+"woman": [
+"Get the pan hot. I'm dribbling already.",
+"Let it simmer an hour. I'll suffer.",
+"Trust me with gravy. Trust me completely.",
+"Save the fat! The fat's the best.",
+"Spoon, please. The biggest one."
+]
+},
+"check/cooking/risky": {
+"man": [
+"I always eat it before it's cooked.",
+"I eat. I never learnt the cooking bit.",
+"It might taste wrong. I'd still eat it.",
+"Burning good food would break my heart.",
+"My cooking gets eaten. Only by me."
+],
+"woman": [
+"If it burns, I'm having the burnt bits.",
+"If I keep tasting, there'll be none left.",
+"Can you even eat this bit?",
+"Everybody thinks I can cook. I can't.",
+"I've put honey and herring in. Was that silly?"
+]
+},
+"check/cooking/worked": {
+"man": [
+"Oh, that crust. I could cry.",
+"Taste it! Small bite. Smaller!",
+"Done to a turn! Leave me the pot.",
+"I cooked that, and I didn't eat it!",
+"Needs nothing. Not even salt."
+],
+"woman": [
+"Mmf. Hot. Good. Hot!",
+"Cooked just right! I'm so proud. And hungry.",
+"Smell that gravy. I made that smell.",
+"That's how you cook. Who's got bread?",
+"It thickened! Oh, you lovely sauce."
+]
+},
+"check/cooking/failed": {
+"man": [
+"Burnt. All that lovely fat, burnt.",
+"Even I can't finish this.",
+"Too much salt. I'll eat it, though.",
+"I couldn't wait. It's raw inside.",
+"A moment's silence for that gravy."
+],
+"woman": [
+"I ruined food. Me! Hold me.",
+"It boiled dry. I could weep into it.",
+"It's lumpy. I'll have yours, then.",
+"I looked away from the pan. I never do!",
+"That pot's ruined, and I'd told everyone to come."
+]
+},
+"check/crafting/likely": {
+"man": [
+"I build good dinner tables. Same thing.",
+"Nails in my mouth. Makes a change.",
+"Saw first, then snack. No, saw.",
+"Fresh sawdust smells like toast. Let's start.",
+"I'll mend it. I've mended chairs I've broken."
+],
+"woman": [
+"Measure twice, then lunch.",
+"I've fixed many a larder door. Easy.",
+"Glue's just thick porridge. Pass it over.",
+"Cut the plank thick. I like thick slices.",
+"Good rope. I've hung hams on worse."
+]
+},
+"check/crafting/risky": {
+"man": [
+"I only know how to open barrels.",
+"Is this glue or honey? Oh dear.",
+"The only thing I carve is roast.",
+"I cracked nuts with this hammer. It's loose.",
+"I built a shelf once. The cheese fell."
+],
+"woman": [
+"I'll saw my finger. I eat with that!",
+"This knot only ever held sausages.",
+"If the wood crumbles like cake, run.",
+"I can't hammer and think about supper.",
+"Do I saw here? I'd cut pie here."
+]
+},
+"check/crafting/worked": {
+"man": [
+"All nailed down. Now can we eat?",
+"Those joints fit like lid and pot.",
+"Built that hungry. Imagine me fed!",
+"Sawdust on my tongue. Not bad, actually.",
+"Nailed tight. I only stopped to nibble twice."
+],
+"woman": [
+"Sturdy. I'd eat my supper off that.",
+"Good knot! I'm having cake for that.",
+"I'd hammer through lunch for work that good.",
+"Nice clean cut. I slice bread like that.",
+"That's mended. My stomach isn't. Food?"
+]
+},
+"check/crafting/failed": {
+"man": [
+"It crumbled like a dry biscuit. Bad nailing.",
+"I hit my thumb. It needs a pudding.",
+"The glue didn't set. Neither do my custards.",
+"That knot gave way. It always held bacon!",
+"It broke when I leaned. I shouldn't lean."
+],
+"woman": [
+"Snapped! Like a carrot. Bad wood.",
+"Bent every nail. I want my dinner.",
+"I sawed it crooked. I never cut cake crooked.",
+"It's come apart. I'm too hungry to fix it.",
+"I used a spoon as a hammer. Sorry."
+]
+},
+"check/doctor/likely": {
+"man": [
+"Honey on the wound. Not all of it.",
+"I bandage like I wrap pasties. Snug.",
+"Broth and bed rest. I'd love that cure.",
+"Swallow this medicine. Something nicer comes after.",
+"Tongue out. I know about tongues."
+],
+"woman": [
+"I've cured worse bellyaches. Mostly mine.",
+"Pass the bandages. They're under the sausages.",
+"Chew this healing herb. Slowly. Enjoy it.",
+"I'll stitch it shut, like a stuffed goose.",
+"Let me wipe the jam off, then I'll bandage."
+]
+},
+"check/doctor/risky": {
+"man": [
+"I've only ever stitched up a roast.",
+"Indigestion's the only thing I've treated.",
+"Is this ointment? I've been spreading it on toast.",
+"I know bones. Just not from living things.",
+"One spoonful of medicine or six? I'd take six."
+],
+"woman": [
+"I ate the healing herbs. They were lovely.",
+"My only cure is soup. Will soup do?",
+"Blood puts me right off eating. Oh dear.",
+"Do I starve a fever? That seems cruel.",
+"My bandages have jam on them. Sorry."
+]
+},
+"check/doctor/worked": {
+"man": [
+"It's healed! It'll be wanting toast.",
+"The fever's down. Bring it some soup!",
+"The bone's back in. I fancy ribs now.",
+"The honey healed it. I licked the lid.",
+"Medicine all swallowed. Good patient. Clean spoon."
+],
+"woman": [
+"That ointment worked. It's mostly butter.",
+"Better already! It can share my bun. Half.",
+"I healed it without one snack break.",
+"No more fever! I'm putting the kettle on.",
+"Healed! I tied the bandage like a pretzel."
+]
+},
+"check/doctor/failed": {
+"man": [
+"The honey didn't heal it. I wasted honey.",
+"I rubbed in goose fat. No better.",
+"That dose was a mouthful. Too much, then.",
+"I doctored it badly. I was shaking for sugar.",
+"The bandage came undone. I'd used sausage string."
+],
+"woman": [
+"I bandaged it too tight. Like my belt.",
+"It spat my medicine out. I'd have swallowed.",
+"Wrong herb. That one's for stuffing.",
+"The stitches burst. I know that feeling.",
+"My poultice was mostly porridge. It didn't heal."
+]
+},
+"check/intimidation/likely": {
+"man": [
+"I've eaten nothing since dawn. Tell it that.",
+"I'll just show it my teeth. And chew.",
+"Watch this. It's my last-slice face.",
+"Shift, or I start biting.",
+"I'll roar at it. I've had onions."
+],
+"woman": [
+"I'll stare at it like it's a chop.",
+"Give me room. I'm going to lick my lips.",
+"I'll be as nasty as I am before breakfast.",
+"I'm jolly. Wait till I put my fork down.",
+"I'll use my who-ate-my-tart voice."
+]
+},
+"check/intimidation/risky": {
+"man": [
+"Nobody's scared of me. Only bakers.",
+"It's hard to snarl while chewing.",
+"I can't look fierce. I've just had a bun.",
+"If it growls back, it can have my crusts.",
+"I shout about burnt toast. Will that do?"
+],
+"woman": [
+"I only frighten people at banquets.",
+"Grr? No. That was my tummy.",
+"I'd rather offer it a biscuit than shout.",
+"How do I sound fierce with sticky lips?",
+"I've only ever shouted at geese near my picnic."
+]
+},
+"check/intimidation/worked": {
+"man": [
+"It thought I'd really bite. I would have.",
+"My big voice did it. Now, bacon.",
+"It's scared stiff. I feel bad. Biscuit?",
+"That stare works on it and on bakers.",
+"It backed off. I stared like it was ribs."
+],
+"woman": [
+"I licked my lips. That settled it.",
+"Ha! They said I was too jolly to scare!",
+"Scared it! And I wasn't even starving yet.",
+"Empty-plate face. Works every time.",
+"All that snarling worked. My jaw needs a sausage."
+]
+},
+"check/intimidation/failed": {
+"man": [
+"I told it I bite. It didn't care.",
+"My roar turned into a burp.",
+"I can't stay angry after breakfast. It noticed.",
+"It wasn't scared. It must've eaten well.",
+"I snarled and lost a good mouthful."
+],
+"woman": [
+"It saw I was nice. It's the crumbs.",
+"I glared and glared. Now I'm starving.",
+"Shouting didn't scare it. My throat wants honey.",
+"Not even a flinch! The cook flinches.",
+"I stamped my foot, and my apples fell out."
+]
+},
+"check/leadership/likely": {
+"man": [
+"Listen to me. Quick orders, then we eat.",
+"Stay close together. Like buns on a tray.",
+"I get ten people to table. I'll manage you.",
+"Swallow, everyone. I'm giving orders.",
+"I'm in charge now. Nobody opens the rations."
+],
+"woman": [
+"I've run a kitchen queue. I'll run this.",
+"No pushing, no snacking. Wait for my word.",
+"I'll call you like I call breakfast. Loudly.",
+"Gather round. Elbows in. I'll tell you your places.",
+"Follow me. I always find the way to the table."
+]
+},
+"check/leadership/risky": {
+"man": [
+"I've only ever led the way to breakfast.",
+"My orders are usually for pies.",
+"Don't all wait on my word. I'll start nibbling.",
+"If I lead us wrong, have my rations.",
+"You'd follow me to a pork roast. But here?"
+],
+"woman": [
+"Do captains eat before or after giving orders?",
+"Nobody obeys me at table. Why here?",
+"If I mumble an order, I'm chewing. Ask again.",
+"I can't decide for everyone. I can't choose jam.",
+"I'll order a halt too soon. Halts have snacks."
+]
+},
+"check/leadership/worked": {
+"man": [
+"You all listened! Usually they just pass the salt.",
+"Good orders. Captain gets the biggest slice.",
+"Everyone did as I said. Buns all round!",
+"I was in charge and forgot to snack.",
+"I led, you followed, nobody went without."
+],
+"woman": [
+"Well led, me. Captains don't eat last, right?",
+"Well followed, all of you. Have a biscuit. One.",
+"My orders worked. Giving them makes me peckish.",
+"They only ever asked me to peel. I led!",
+"Every one of you, right on my word. Delicious."
+]
+},
+"check/leadership/failed": {
+"man": [
+"Nobody understood my order. I was chewing.",
+"Bad leading. I can't even face a bun.",
+"I shouted go. I meant wait. Pie brain.",
+"That order was mine, and it's a rotten egg.",
+"Put the cook in charge. I've made a mess."
+],
+"woman": [
+"I pointed with my spoon. You all went wrong.",
+"Never make me captain again. Make me toast.",
+"Too many orders at once. Like me at inns.",
+"I lost you all at the word breakfast.",
+"I tried to lead from the back. With the rations."
+]
+},
+"check/lore/likely": {
+"man": [
+"I've read this bit. There's a banquet after.",
+"I know my history. I read it over kippers.",
+"Old writing's easy. I started with bakery signs.",
+"Let me find the page. It's a bit jammy.",
+"Kings, battles, what they ate. I know it all."
+],
+"woman": [
+"I've read every old cookbook. This was in one.",
+"Let me remember the legend. I'll chew on something.",
+"I marked that chapter with a bacon rind.",
+"They told me, read or eat. I did both.",
+"I learnt that legend waiting for bread to rise."
+]
+},
+"check/lore/risky": {
+"man": [
+"I only remember the feasts in history.",
+"The page I need has soup on it.",
+"Is that old word cursed or custard?",
+"I read that book starving. Nothing stuck.",
+"I put a hot pie on that chapter."
+],
+"woman": [
+"I skipped to the recipes. Sorry.",
+"My copy of the legend had a bite missing.",
+"I swapped that history book for plums.",
+"Old writing looks like spilt barley to me.",
+"I dozed through history. It came straight before lunch."
+]
+},
+"check/lore/worked": {
+"man": [
+"It was in the book, under the crumbs.",
+"All that reading at table paid off.",
+"I read it right! Old words are delicious.",
+"History got us through. History and toast.",
+"I remembered it! I'd read it between courses."
+],
+"woman": [
+"See? I don't only read recipes.",
+"I remembered the whole tale. I deserve a tart.",
+"Clever me. Books make me starving, though.",
+"I swallowed that whole chapter once. Still there!",
+"I did learn something at lessons. Besides the buns."
+]
+},
+"check/lore/failed": {
+"man": [
+"I read it wrong. That word meant turnip.",
+"Two pages stuck together. Honey, I think.",
+"I had that date. Then I thought of pancakes.",
+"That wasn't history. That was a tavern menu.",
+"I had the wrong century. I was peckish."
+],
+"woman": [
+"I mixed up the history with a recipe.",
+"My book left that out. It had the menu.",
+"I misread one letter. I need a biscuit.",
+"I wrapped fish in that page. I'm sorry.",
+"So that's not how the legend goes. Any nuts?"
+]
+},
+"check/magic/likely": {
+"man": [
+"A spell's like dough. Let it rise.",
+"That tingle's magic. Or mustard. No, magic.",
+"I say the magic words, then I need toast.",
+"Stand back. Magic spits, like bacon.",
+"Shh. My magic comes when I think of crackling."
+],
+"woman": [
+"Magic makes me ravenous. Have something ready.",
+"The charm's warm. Like a fresh loaf.",
+"I'm casting it now. Cover your plates.",
+"My magic's well fed. Watch it go.",
+"Clear a space. My spells come in large portions."
+]
+},
+"check/magic/risky": {
+"man": [
+"Last time, this spell turned my bread blue.",
+"I can't cast properly when I'm peckish.",
+"My magic's thin today. Like inn soup.",
+"I forget the middle magic word. Is it parsley?",
+"This charm wants a full moon. I'm only full."
+],
+"woman": [
+"Spells burn if you look away. Like onions.",
+"This charm curdles things. Guard the milk.",
+"Magic takes something from you. Not my appetite, please!",
+"Half my spells only warm up soup.",
+"What if the spell makes me full forever?"
+]
+},
+"check/magic/worked": {
+"man": [
+"Ooh, good magic. It tickles like pepper.",
+"The spell worked! Can I magic up seconds?",
+"That spell rose beautifully.",
+"Cast it clean. I'm empty as a barrel.",
+"Real magic, from these fingers! I'd better lick them."
+],
+"woman": [
+"That charm worked. It used up my whole breakfast.",
+"I did magic! I want something fried.",
+"It worked, and the biscuits are still biscuits!",
+"Nice crisp spell, that. Crackled at the edges.",
+"Spell's done! I can still taste the sparks."
+]
+},
+"check/magic/failed": {
+"man": [
+"The spell sank in the middle. I rushed it.",
+"My magic's run out. So have my biscuits.",
+"I said the wrong magic word. I said sausage.",
+"No magic came. Not even a warm bun.",
+"All that magic wasted, and I'm empty."
+],
+"woman": [
+"The spell fizzled. Now I'm starving for nothing.",
+"That spell slipped. Are our rations still rations?",
+"Magic doesn't like me. Butter likes me.",
+"Too weak, that charm. Needed more of everything.",
+"The charm's gone flat. I want something with cream."
+]
+},
+"check/melee/likely": {
+"man": [
+"Hold my bun. I'm going to hit it.",
+"Fists up. I'm fighting for my bacon.",
+"I've fought cooks. Cooks are tougher.",
+"I'll thump it like bread dough.",
+"I'll hit it low, then go back to eating."
+],
+"woman": [
+"I've won every fight over the last sausage.",
+"Guard up. I'm protecting my rations.",
+"I'll flatten it like pastry. Nice and even.",
+"Keep my plate warm. I'll be two punches.",
+"Come on, fight me. I've had my porridge."
+]
+},
+"check/melee/risky": {
+"man": [
+"I can't fight on half a loaf.",
+"I fight best with a ladle. No ladle.",
+"It'll knock the breakfast out of me.",
+"If it knocks me down, don't eat my share.",
+"I swing slow after a big meal."
+],
+"woman": [
+"I should've had a pie before this fight.",
+"My punches are soft. I knead better.",
+"If it breaks my jaw, I'll starve.",
+"One punch, maybe. I've no puff for seconds.",
+"If I'm knocked out, wake me with bacon."
+]
+},
+"check/melee/worked": {
+"man": [
+"Good scrap! I punched right through snack time.",
+"It went down quicker than my porridge.",
+"Down it went! I'm puffing like a kettle.",
+"I kept swinging. I don't leave things half finished.",
+"I was losing, then I remembered there's pie tonight."
+],
+"woman": [
+"They laughed at my third helping. It isn't laughing.",
+"Down you go! That's for my missed elevenses.",
+"Ha, flattened! My rations never left my pocket.",
+"Knocked it down! I'm shaking. Has anybody got honeycomb?",
+"Got it with my elbow! Crowded tables teach you that."
+]
+},
+"check/melee/failed": {
+"man": [
+"I swung like a boiled leek.",
+"It won. I can still taste the road.",
+"Ow. It winded me. I can't even burp.",
+"It knocked me down. There was pie in that pocket.",
+"Too quick for me. I'm built for long dinners."
+],
+"woman": [
+"Knocked flat. I saw pies floating.",
+"It flattened me. My rolls are flat, too.",
+"I'm down. Somebody check my eggs.",
+"Ow. It hits harder than a slammed oven door.",
+"Swung too wide. That's how I reach for seconds."
+]
+},
+"check/mining/likely": {
+"man": [
+"I dig potatoes. Stone's just bigger.",
+"There's a soft layer. There's always a filling.",
+"One crack, all round, like a boiled egg.",
+"Dig here. I've got a nose for truffles.",
+"Mind your mugs. There'll be dust off this rock."
+],
+"woman": [
+"Tap it, listen. I do that with melons.",
+"Keep grit off the rations. I'm digging.",
+"This stone will break in slabs. Like toffee.",
+"Let me at it. Digging's just big spooning.",
+"I scrape pots to the bottom. I'll dig this."
+]
+},
+"check/mining/risky": {
+"man": [
+"I crack walnuts, not rocks. Well, I'll try.",
+"That rock's harder than old rye. I'm worried.",
+"Is a pickaxe held like a fork?",
+"I'm puffed already, just from lifting the pickaxe.",
+"One bad swing, and there's gravel in our rations."
+],
+"woman": [
+"I can't dig long without something in me.",
+"Stone dust gets in your teeth. I'm dreading it.",
+"Which layer do I dig? Trifle's easier.",
+"I'd sooner dig through mashed potato than this.",
+"What if I dig and can't stop? I never can."
+]
+},
+"check/mining/worked": {
+"man": [
+"Cracked it! Like the top of a custard.",
+"It's broken up! Rock dust's quite salty, actually.",
+"That's a good hole. You could roast in it.",
+"It cracked! I pictured a marrowbone and swung.",
+"That's the rock done. My spoon hand's all blisters."
+],
+"woman": [
+"Snapped that stone like brittle. Now I want brittle.",
+"It's rubble now. I'm having a pork chop.",
+"My pickaxe went in like a spoon in jelly.",
+"The rock cracked! Ooh, that's better than crackling.",
+"Rubble! I've only ever made crumbs before."
+]
+},
+"check/mining/failed": {
+"man": [
+"Couldn't break the crust. That never happens to me.",
+"The pickaxe stuck fast, like a spoon in treacle.",
+"The rock won't crack. I'd do better with nuts.",
+"The earth slid back. I'd just sat down to snack.",
+"The pickaxe head flew off. Near my pies, too!"
+],
+"woman": [
+"That stone's tougher than mutton. I give up.",
+"It all caved in. Bad sort of crumble.",
+"Blunt pick, sore arms, and no potatoes.",
+"That rock beat me. I don't usually leave any.",
+"The rock's still whole. I've gone through three pears."
+]
+},
+"check/nature/likely": {
+"man": [
+"Wild garlic helps here. I'll save a bunch.",
+"I know my mushrooms. I've eaten them all.",
+"Sage, and lots of it. Sage fixes plenty.",
+"When do brambles ripen? I know to the day.",
+"I know what grows wild. I graze as I walk."
+],
+"woman": [
+"I know all the hedges with nuts in.",
+"Bitter roots do the job. Sweet ones I keep.",
+"Let me nibble the leaf. Then I'll know.",
+"Mint grows near water. I'll need mint.",
+"Crumble the soil. It should be like fruitcake."
+]
+},
+"check/nature/risky": {
+"man": [
+"I know plants once they're in a pie.",
+"My tongue's gone numb. Bad leaf?",
+"That berry was bitter. Should I have swallowed?",
+"Plants don't like me. I eat their friends.",
+"Somebody watch me. I nibble leaves without thinking."
+],
+"woman": [
+"I once ate a daffodil, thinking onion.",
+"Those roots could be radishes. Or poison.",
+"I grew one cabbage. The slugs had it.",
+"I boiled a weed for an hour. Still a weed.",
+"Do roots get ripe? I just eat them."
+]
+},
+"check/nature/worked": {
+"man": [
+"Good old garlic! Any cloves left over?",
+"That root did the trick. I'll fry the rest.",
+"Clever berries! I only ate half of them.",
+"I know my leaves! Salad's good for something.",
+"Dandelions did it! And they laughed at my salad."
+],
+"woman": [
+"Ha! I don't just know plants by the plateful.",
+"My nettles did the job. Nettle dumplings tonight!",
+"Thank you, mushroom. I nearly fried you.",
+"Those leaves did it! I only chewed one.",
+"Good seeds! I found some in my teeth."
+]
+},
+"check/nature/failed": {
+"man": [
+"Bad leaf. My tongue's stinging. Any milk?",
+"That wasn't wild garlic. Oh, that was not garlic.",
+"Sorrel was no help. Nobody ever asks for sorrel.",
+"That root was rotten. I spat and spat.",
+"Wrong leaf. I've been putting that in my stew!"
+],
+"woman": [
+"The root I dug up was just a parsnip.",
+"The mushroom was no use. I ate one, too.",
+"Those seeds were duds. I'd saved them from my bread.",
+"Those were toadstools. I'd better check my pie.",
+"Useless bark. I left buns behind to carry that."
+]
+},
+"check/negotiation/likely": {
+"man": [
+"Everybody has a favourite pie. I'll offer it that.",
+"I'll offer half my rations. A quarter. A crust.",
+"I bargain daily for the end slice.",
+"Let's talk terms with something on a plate.",
+"Butchers dread me haggling. Watch."
+],
+"woman": [
+"I talk a fishmonger down each market day.",
+"I'll trade anything except my pickled eggs.",
+"Offer low, keep talking, mention cherries.",
+"Let's not rush. Deals want time, like stock.",
+"I'll get a good price. I buy in bulk."
+]
+},
+"check/negotiation/risky": {
+"man": [
+"I always pay the baker's asking price.",
+"I once swapped a horse for a pork pie.",
+"When I haggle, I give in at pastry.",
+"I'm bad at sharing. Bargains need sharing.",
+"It'll see me drool and double the price."
+],
+"woman": [
+"I bargain badly before a meal. Bear with me.",
+"I say yes too quickly. Ask any innkeeper.",
+"My last offer is a pear. It's bruised.",
+"If it wants my pie, no deal.",
+"I can't bargain with my mouth watering."
+]
+},
+"check/negotiation/worked": {
+"man": [
+"It said yes, and I kept my pie!",
+"I talked it round. Talking's dry work. Stew?",
+"Bargain struck. I got a generous helping. Lovely.",
+"I haggled it down like a side of beef.",
+"It shook on my price. I'd wiped my hand specially."
+],
+"woman": [
+"Deal! I'd have gone up to two hams.",
+"We shook on it. My hands were sticky. Sorry.",
+"I got my price, and nobody tempted me with tart.",
+"I talked the price down. I'd like a muffin now.",
+"Deal! I held out. I never hold out."
+]
+},
+"check/negotiation/failed": {
+"man": [
+"I offered it my pie. It said no!",
+"It wanted too much. I know the feeling.",
+"No deal. We should've talked over stew.",
+"I gave away my price, licking my lips.",
+"I even threw in pickles. Still no deal."
+],
+"woman": [
+"I bargained away my plums for nothing.",
+"Bad bargain. I feel like I've eaten air.",
+"It won't budge on price. Worse than my grocer.",
+"I asked for too much. I do, at table.",
+"No deal. Somebody hand me a doughnut."
+]
+},
+"check/ranged/likely": {
+"man": [
+"I throw bones in a bucket from my bed.",
+"Aim a bit high, like tossing pancakes.",
+"I spot pie stalls from further than this.",
+"Let me wipe the grease off, then I'll shoot.",
+"I shoot ducks for the pot. This is easier."
+],
+"woman": [
+"I can throw a grape into any mouth.",
+"One eye shut. Think of a plump partridge.",
+"Bet you a custard tart I hit it.",
+"Licked my finger. Wind's steady. Finger's salty.",
+"Quiet, I'm aiming. No crunching."
+]
+},
+"check/ranged/risky": {
+"man": [
+"My aim's only good across a table.",
+"I wobble when I haven't eaten. Stand well back.",
+"That's a long shot. I'd want a snack halfway.",
+"I threw a bread roll once. Hit the cook.",
+"My throwing arm's only used to passing plates."
+],
+"woman": [
+"I shot at a pheasant once. We had turnips.",
+"My eyes are sharp for tarts. Not for targets.",
+"My arm's tired from stirring. Expect a miss.",
+"I can't land peas in a bowl. Look out.",
+"I squint at far things. Menus I hold close."
+]
+},
+"check/ranged/worked": {
+"man": [
+"Hit it! Like an olive on a stick.",
+"What a shot! I want roast duck.",
+"Good shot. That's the oatcakes, steadying me.",
+"Hit! I'm so pleased, I forgot I'm peckish.",
+"One shot! I usually need several helpings."
+],
+"woman": [
+"Bullseye. I get to lick the bowl.",
+"Hit it one-handed. The other had a pasty.",
+"It flew like a pea off a spoon. Hit!",
+"Nobody laugh at my throwing again. Or my portions.",
+"Hit it! And I hardly had to get up."
+]
+},
+"check/ranged/failed": {
+"man": [
+"Missed. My mouth's a much easier target.",
+"Short. I should've had another potato.",
+"I aimed at it and thought of quail. Missed.",
+"Oh, crumbs. Nowhere near it.",
+"That shot's gone. I hope it hit a rabbit."
+],
+"woman": [
+"Too high! Like my last pancake.",
+"My tummy gurgled just as I let go.",
+"I missed it. Pass me something sweet.",
+"Sailed past, like a tray I can't reach.",
+"Missed. I still had pepper in my eye."
+]
+},
+"check/roguery/likely": {
+"man": [
+"I sneak past the cook nightly. This is easy.",
+"Locks are like oysters. Find the gap, twist.",
+"Creep on your toes. Larder rules.",
+"I'll lie. I tell cooks I haven't eaten.",
+"I'll tell it the missing pie lie. Never fails."
+],
+"woman": [
+"I can lift a tart off a windowsill. Watch.",
+"Ease the pick in, like getting snails out.",
+"No crumbs, no clues. Let's sneak.",
+"I'll say the kitchen sent me.",
+"Look innocent. I do it beside empty jars."
+]
+},
+"check/roguery/risky": {
+"man": [
+"I can't sneak. The nuts in my pockets rattle.",
+"I lie badly with my mouth full.",
+"My insides rumble whenever I sneak.",
+"I can't tiptoe. I've eaten too well for that.",
+"I'll own up at one stern look. Cooks know."
+],
+"woman": [
+"I'd tell it the truth for a scone.",
+"My fingers are sticky. Not the thieving kind.",
+"Sneaking makes me nervous. Nerves make me munch.",
+"I'll fib that I'm full. Who'd believe me?",
+"Sly fingers? I only pick at plates."
+]
+},
+"check/roguery/worked": {
+"man": [
+"Slipped by without one crunch.",
+"Tricked it! I feel guilty. Guilty and peckish.",
+"It fell for it! I never blushed. I never burped.",
+"Not one jar clinked. That's how you sneak.",
+"My trick worked! Cooks, count your buns."
+],
+"woman": [
+"Quick fingers. That's years of pinching pastry.",
+"It never heard me. I didn't even gulp.",
+"It fell for my fib! I'm having eels tonight.",
+"Picked it clean, like a chicken leg.",
+"I'm too good at this. Lock the larder."
+]
+},
+"check/roguery/failed": {
+"man": [
+"It heard me sneaking. I gulped.",
+"It followed my crumbs. So much for sneaking.",
+"My lie fell apart like overdone fish.",
+"Sneaking was going well. Then my walnuts rolled out.",
+"I sneezed while hiding. That's pepper for you."
+],
+"woman": [
+"I was hiding well until I unwrapped something.",
+"Sly fingers? Mine are sausages today.",
+"I hid, then asked what was for tea.",
+"I was creeping along, then I trod on my pie.",
+"My marked card had butter on it. It noticed."
+]
+},
+"check/smithing/likely": {
+"man": [
+"Metal's like treacle. Work it while it's hot.",
+"I mend pans. I can bend this.",
+"I know heat. I've guarded many an oven.",
+"Get the metal glowing like a good griddle.",
+"I'll file it smooth. Nobody likes gristle."
+],
+"woman": [
+"I straighten forks all the time. Same trick.",
+"Once it glows like a carrot, I strike.",
+"I forged my own ladle. A deep one.",
+"Heat it, fold it, press it. Like pasties.",
+"I'll heat the iron slowly. Rushing spoils the middle."
+]
+},
+"check/smithing/risky": {
+"man": [
+"I've bent plenty of spoons. Never on purpose.",
+"I know when roasts are done. Not iron.",
+"I'll burn my tongue. Fingers! I meant fingers.",
+"The last pot I mended leaked stew.",
+"That metal will spit sparks. Cover the bread."
+],
+"woman": [
+"I melted a good saucepan once. I grieved.",
+"Do I cool hot iron in water or broth?",
+"I've only ever filed burnt bits off pans.",
+"Hot metal makes me think of crumpets. Not helpful.",
+"I don't know metals. I know which pans stick."
+]
+},
+"check/smithing/worked": {
+"man": [
+"Listen to it ring! Like a dinner bell.",
+"Bent it like a bit of rind.",
+"Good metal, that. I'd make it a frying pan.",
+"Filed smooth as a licked spoon.",
+"It bent! Hot work, iron. I've earned a trifle."
+],
+"woman": [
+"Off the heat just in time, like steak.",
+"They said I only bend spoons. Look!",
+"Bent, cooled and done. I did want to lick it.",
+"That metal obeyed. Next, a bigger bowl.",
+"It bent! I've fought oyster shells worse than that."
+]
+},
+"check/smithing/failed": {
+"man": [
+"The file slipped. I was dreaming of ribs.",
+"The metal split. I hit it like I was mincing.",
+"The file's gone blunt. I'd used it on bones.",
+"The tongs slipped. I was grabbing for my pasty.",
+"The iron's gone brittle. I want something soft now."
+],
+"woman": [
+"I left the iron cooking too long.",
+"It split, and my fingers taste of iron.",
+"My tongs let go. They never drop a chop.",
+"I've bent it worse. Like all my forks.",
+"I bent it, then it broke. I need treacle."
+]
+},
+"check/spirit/likely": {
+"man": [
+"I say grace six times a day. I'm ready.",
+"I'll leave the spirits a dumpling. They'll come.",
+"My prayers are short. Things go cold.",
+"The gods like a good eater. Watch.",
+"Spirits, it's me. The one who blesses every bun."
+],
+"woman": [
+"Ring the bell. Spirits come running, like me.",
+"I've saved the gods my crispiest bit.",
+"I thank the gods for onions. They know me.",
+"Hello, spirits! There's plum loaf going!",
+"This is my prayer bowl. It's also my porridge bowl."
+]
+},
+"check/spirit/risky": {
+"man": [
+"I nibbled the offering. Will the gods mind?",
+"The only prayer I know is grace.",
+"I never managed a fast day. They'll remember.",
+"I keep asking the gods for pies. They're tired.",
+"Amen comes too early when I'm peckish."
+],
+"woman": [
+"Do spirits eat? I've nothing else to offer.",
+"I'm trying to pray. I keep thinking of trout.",
+"What if the gods want me to fast?",
+"I ate the temple candles. They were honey ones.",
+"The gods saw me take thirds. They'll be cross."
+]
+},
+"check/spirit/worked": {
+"man": [
+"Bless us, it worked! Bless my appetite, too.",
+"The gods answered. I feel full. Actually full!",
+"Blessed! I knew the gods liked my plum jam.",
+"The gods listened! I promised to chew slower.",
+"I felt a spirit pass. It smelt of baking."
+],
+"woman": [
+"Prayer answered! I usually just ask for seconds.",
+"Thank you, spirits. Half my plum loaf's yours.",
+"The spirits touched me. Goosebumps! Mmm, goose.",
+"Blessed! I'll say a proper grace tonight.",
+"They took my offering. Not a crumb left."
+]
+},
+"check/spirit/failed": {
+"man": [
+"The gods must be at table. Nobody answered.",
+"They didn't like my offering. It was good ham!",
+"Amen, and nothing. I feel hollow. Properly hollow.",
+"I knelt all that time without a nibble. Nothing.",
+"No spirits came, and I'd have laid them places."
+],
+"woman": [
+"I prayed, then mentioned waffles. They've gone.",
+"No blessing. Not even on my sausages.",
+"The gods said no. They know I skip fasts.",
+"I called the spirits. Even a cat comes for cream.",
+"I poured the gods my own cider. Nothing. My cider!"
+]
+},
+"check/survival/likely": {
+"man": [
+"I always watch the clouds. Rain ruins a picnic.",
+"Tracks tell you where the fat ones go.",
+"I can tell woodsmoke from oven smoke. Trust me.",
+"I'll set a snare where I'd stop to snack.",
+"I never lose a trail. I'd miss meals."
+],
+"woman": [
+"Flint, tinder, frying pan. I'm ready.",
+"This knot keeps bears off my ham.",
+"I lived wild all autumn. I got fatter!",
+"I know the wild. I've smoked eels in rain.",
+"I pack rope, flint and salt. Always salt."
+]
+},
+"check/survival/risky": {
+"man": [
+"I set a snare and ate the bait.",
+"Living wild? How far's the nearest inn?",
+"The trail's going cold. I hate things cold.",
+"I can't start a fire. I only finish roasts.",
+"My tinder's got dripping on it. Will it burn?"
+],
+"woman": [
+"I used my snare wire to slice eggs.",
+"I know animals by the joint, not the track.",
+"Which way's north? I only ever find bakeries.",
+"Campfires need patience. I eat things raw.",
+"My campfires go out before the pot boils."
+]
+},
+"check/survival/worked": {
+"man": [
+"I kept to the trail. I passed three berry bushes!",
+"Good knot, that. It'd hold a whole pig.",
+"See? I can live wild. I'd miss custard.",
+"My fire caught! I'll sit closest. With a fork.",
+"The shelter's up. I've picked the corner for eating."
+],
+"woman": [
+"Look at those embers! Perfect for potatoes.",
+"They said I'd never manage without a kitchen!",
+"I've lived off the land, and I'm still full!",
+"My snare worked! I gave it my best crust.",
+"Fire's going! I could stay out here and fry."
+]
+},
+"check/survival/failed": {
+"man": [
+"Fire's out. I was going to do kippers!",
+"The snare caught nothing. It's turnips again.",
+"That knot came loose, like my belt at feasts.",
+"The wild and I don't suit. I need an oven.",
+"I trod in my own snare. I saw bait."
+],
+"woman": [
+"I smoked us all like herrings. No flame.",
+"I read the clouds badly. My rolls are soaked.",
+"My own tracks! I'd gone back for seconds.",
+"Empty snare. Empty me. I hate the wild.",
+"I've wasted all our tinder. We'll eat cold."
+]
+},
+"check/tailoring/likely": {
+"man": [
+"I sew my own belts bigger. This is simple.",
+"I stitch flour sacks. Nothing leaks.",
+"I sew pie pockets into everything. Pass the thread.",
+"Leave slack in the seam. You'll want it later.",
+"Pull the thread tight, like sausages on a string."
+],
+"woman": [
+"I let out seams all winter. I'm quick.",
+"Lick the thread. Mine's a bit salty.",
+"Cut the cloth like pastry. No waste.",
+"Pins in my mouth. I mustn't swallow.",
+"I'll gather the cloth on top, like a dumpling."
+]
+},
+"check/tailoring/risky": {
+"man": [
+"I've swallowed a pin. I think. Carry on.",
+"My thimble's full of mustard. Sorry.",
+"I'll leave grease on the cloth. I always do.",
+"I sew like I carve. Big pieces.",
+"My seams never survive a feast."
+],
+"woman": [
+"I can patch a napkin. That's all I've patched.",
+"I keep biting the thread too short.",
+"My stitches are big as beans. It'll split.",
+"I cut cloth with a bread knife. Badly.",
+"This needle's for sewing up turkeys."
+]
+},
+"check/tailoring/worked": {
+"man": [
+"Tight seam! Not a pea could get through.",
+"Stitched it, and left room for seconds.",
+"Seam's done. My thumb needs a sweet bun.",
+"That's stitched! I'd trust it with my apples.",
+"I let the seam out nicely. I've had practice."
+],
+"woman": [
+"They laugh that I burst seams. I sew them, too!",
+"All stitched, and I didn't swallow a pin!",
+"My stitching fits! I wish my belt did.",
+"Leather's sewn. Tough as cheap beef, that was.",
+"No crooked stitches. I deserve something with icing."
+]
+},
+"check/tailoring/failed": {
+"man": [
+"The thread snapped. I'd chewed it thin.",
+"I've sewn my napkin to it.",
+"I've lost the needle. I hope I didn't eat it.",
+"Ripped. That cloth's thinner than inn ham.",
+"My stitches gave way, like buttons at a feast."
+],
+"woman": [
+"My seam's come open, like an overfilled pie.",
+"I got jam on the cloth, then cut it crooked.",
+"The thread's all tangled. I wish it were noodles.",
+"I sewed the pocket shut. My nuts are in there!",
+"That patch fell off. Somebody comfort me with pears."
+]
 }
 },
 "own": {

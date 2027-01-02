@@ -4218,6 +4218,1350 @@
 "Same question for thirty years. I'm still fond of it.",
 "Would anyone like half my bun?"
 ]
+},
+"check/alchemy/likely": {
+"man": [
+"Let the powder sink by itself. No stirring.",
+"It should smell of rain. Then it's ready.",
+"Why shake the bottle? It's awake already.",
+"Sit. This needs ten slow breaths to turn.",
+"I mix it like tea. Warm water first."
+],
+"woman": [
+"One drop. Then we listen.",
+"Would you like to hear it bubble? Come closer.",
+"The bitter powder goes last. It's shy.",
+"I'm fond of this part, before the colours change.",
+"Quietly now. Potions dislike being rushed."
+]
+},
+"check/alchemy/risky": {
+"man": [
+"Salt or sulphur? My nose says both.",
+"This mixture may go bang. Breathe out first.",
+"Which drop comes first? I've forgotten. How interesting.",
+"If the brew turns black, stroll away.",
+"I know tea. This powder is not tea."
+],
+"woman": [
+"Will these two powders get along? I doubt it.",
+"I'd like a gentler potion. We have this one.",
+"Wrong smell already. Well, let us pour.",
+"Perhaps half the dose. Perhaps none would be wiser.",
+"My flask has burst before. I kept the cork."
+]
+},
+"check/alchemy/worked": {
+"man": [
+"Can you still smell it? Like wet grass.",
+"I only poured. The powders did the work.",
+"Rinse the bottle, please. It has earned that.",
+"Seven drops. I did want to add an eighth.",
+"That was the right jar. I never label them."
+],
+"woman": [
+"It mixed so softly. Did you hear it?",
+"Good brew. Now let the fumes go home.",
+"I waited for the bubbles to stop. That helped.",
+"I stirred it the other way round. It agreed.",
+"The fumes are sweet now. That's how I know."
+]
+},
+"check/alchemy/failed": {
+"man": [
+"Too many drops. My hand was thinking of lunch.",
+"Damp powder. I should have dried it in the sun.",
+"Cough, all of you. The fumes will pass.",
+"Ah. It was meant to bubble.",
+"I measured by eye. My eye was being generous."
+],
+"woman": [
+"I poured before it had settled. I hurried. Me!",
+"What a dreadful smell. Let's stand in the wind.",
+"The mixture went flat. I'm a little sad.",
+"Tonight I'll wash the flask and begin again.",
+"Did I mix them backwards? I believe I did."
+]
+},
+"check/animal-handling/likely": {
+"man": [
+"Let it sniff me as long as it likes.",
+"Everyone sit down. Standing people worry it.",
+"I'll look at the grass. It will come closer.",
+"Ants taught me this. Move like nothing's urgent.",
+"I'll turn my back. It will get curious."
+],
+"woman": [
+"I'll yawn. Animals understand a yawn.",
+"No rope. I'll ask it nicely.",
+"May I come nearer? One step. Now you.",
+"Slow blinks. I'll wait until it blinks back.",
+"Foxes used to share my breakfast. I know this."
+]
+},
+"check/animal-handling/risky": {
+"man": [
+"It may not like my smell. Who could blame it?",
+"I talk to ants. This is no ant.",
+"If it growls, I'll bow and back away.",
+"Easy, you. I'm a bit frightened too.",
+"I don't know its language. I'll try sitting."
+],
+"woman": [
+"It may bite. Then it will let go.",
+"Hens ignore me. Why would this one listen?",
+"Will you let me stroke you? No? Perhaps?",
+"I can feel its temper from here. Slowly, then.",
+"Nobody whistle, please. It's nervous, and so am I."
+]
+},
+"check/animal-handling/worked": {
+"man": [
+"It stopped minding me. I'm honoured.",
+"I'd give it sweet grass, if I had some.",
+"Walk past softly. We're friends now, it and I.",
+"I sat, and it calmed. Nice for us both.",
+"It leaned on my hand. I could stay all afternoon."
+],
+"woman": [
+"It let me scratch it. My day is full.",
+"I spoke softly, and it listened. Do you?",
+"My ducks took a year. This was quick.",
+"No shouting now. Let it stay calm.",
+"It sniffed my palm and decided I'm harmless. Quite right."
+]
+},
+"check/animal-handling/failed": {
+"man": [
+"I came too close. I'd have growled too.",
+"It said no. It said it clearly.",
+"Forgive me, friend. I woke your temper.",
+"Not even a sniff. The geese at home understand me.",
+"Give it room. I've worried it enough."
+],
+"woman": [
+"I stared at it. That was rude of me.",
+"It won't be stroked today. I do feel sorry.",
+"Was it my voice? I thought I was purring.",
+"I offered friendship. It preferred its own company.",
+"It needs longer to know me. May we stay?"
+]
+},
+"check/artistry/likely": {
+"man": [
+"I know a song with only three notes.",
+"I'll dance a little. Mostly I stand.",
+"First, a long quiet. Then the flute.",
+"The rice planters sang this one. It goes slowly.",
+"I'll play one note until it's comfortable."
+],
+"woman": [
+"One brushstroke should do. Where's my ink?",
+"I'll sing it the way rain sounds.",
+"Listen for the rest between the notes.",
+"I used to sing this to the kettle.",
+"I'll dance with just my hands. That's enough."
+]
+},
+"check/artistry/risky": {
+"man": [
+"My flute has a crack. So will the tune.",
+"I forget the middle verse. I'll hum there.",
+"Can one dance with this knee? Let us see.",
+"It may dislike music. Some mornings I do.",
+"I've only ever acted one part. A tree."
+],
+"woman": [
+"This song wants a young throat. It gets mine.",
+"My brush wanders. You may not recognise anything.",
+"I sing to snails. They've never said if it's good.",
+"I'll dance. Please be kind with your faces.",
+"My ink runs when I'm nervous. It may run."
+]
+},
+"check/artistry/worked": {
+"man": [
+"The last note is still going. Hear it?",
+"So it likes slow songs. So do I.",
+"I danced three steps. Three was plenty.",
+"That was my morning song. Now it's ours.",
+"Don't clap yet. Let the song finish leaving."
+],
+"woman": [
+"I left the paper mostly empty. It understood.",
+"I sang, and forgot you were there. Lovely.",
+"Ah, my voice still opens. I'm glad.",
+"We should sing more at supper.",
+"That brushstroke wobbled just where it should. Lovely."
+]
+},
+"check/artistry/failed": {
+"man": [
+"A sour note. I heard it coming, too.",
+"I bowed before the dance was over. Oh dear.",
+"Shall we agree that was not singing?",
+"My flute squeaked. I squeaked back, out of sympathy.",
+"I forgot my verse and recited a recipe."
+],
+"woman": [
+"My brush was too dry. A poor picture.",
+"I sang it sad. It needed a cheerful one.",
+"The words went. I stood there like a heron.",
+"I'll practise that verse by the river. Alone.",
+"I danced it too quietly. It thought I was resting."
+]
+},
+"check/athletics/likely": {
+"man": [
+"Bend like grass. Then push.",
+"Where does the weight sit? Ah. There, I think.",
+"I carried water uphill for forty years. This is fine.",
+"Let me stand on one leg first. It helps.",
+"I'll lean on it. No need to grunt."
+],
+"woman": [
+"Heels down. Belly soft. Now I can push.",
+"No run-up. I'll just walk, and then jump.",
+"The temple had nine hundred steps. My legs remember.",
+"Who'll race me afterwards? Slowly, of course.",
+"I'll climb as ivy does. A bit, then a bit."
+]
+},
+"check/athletics/risky": {
+"man": [
+"My knees have asked me not to.",
+"Falling is likely. I'll try to land sitting.",
+"Must it be lifted? My back hopes not.",
+"When did I last jump? Before the flood, I think.",
+"I'm heavier than I feel. Mind your toes."
+],
+"woman": [
+"It's a long stretch for these arms. Well, up.",
+"I balance better on a flat floor.",
+"If I get stuck halfway, send up some tea.",
+"I'll run out of puff. Wait for me.",
+"This wants strong shoulders. I brought patient ones."
+]
+},
+"check/athletics/worked": {
+"man": [
+"I pushed on the out-breath. It went well.",
+"My legs are trembling. They're pleased, I think.",
+"Light as steam. Did you see me?",
+"Good. Now my back would like some grass.",
+"I'm puffing like a kettle. A contented one."
+],
+"woman": [
+"Oh, I was light on my feet today!",
+"I found the balance. It was in my toes.",
+"My heart's knocking. Let me enjoy it.",
+"They always gave me the light basket. Look now!",
+"One good heave. May I sit now?"
+]
+},
+"check/athletics/failed": {
+"man": [
+"I fell. The ground was very welcoming.",
+"I pushed hard. I should have pushed slowly.",
+"My foot slid. I was admiring a cloud.",
+"These arms are done. Give them a moment.",
+"Help me up? No, wait. It's pleasant here."
+],
+"woman": [
+"I jumped like a girl. I landed like me.",
+"My balance left me. It'll be back by supper.",
+"Out of breath. Would you lend me your arm?",
+"My grip opened. I didn't tell it to.",
+"My arms said yes. My knees weren't asked."
+]
+},
+"check/cooking/likely": {
+"man": [
+"Rice first. The rest can be discussed.",
+"I'll taste, wait, and taste again.",
+"Small flame. The soup has all day.",
+"Can you smell the ginger? Not yet. Soon.",
+"I'll cook it plain. I'm good at plain."
+],
+"woman": [
+"A pinch of salt. Only a pinch.",
+"I know this broth. It forgives nearly everything.",
+"Are you hungry? Then I'll fill the big pot.",
+"Lid on. No peeking, please.",
+"I'll steam it. Steam is kind to food."
+]
+},
+"check/cooking/risky": {
+"man": [
+"I boil water beautifully. After that, I guess.",
+"Is this mushroom the good one? Hm.",
+"I daydream over pots. It may burn.",
+"Chew slowly, if we must eat it.",
+"More water, then. I fear I've oversalted it."
+],
+"woman": [
+"My pupils used to fast when I cooked.",
+"I've only three recipes. All of them are tea.",
+"The rice may stick. It often sticks with me.",
+"Will someone brave taste the soup first?",
+"This wants a cook. It has me and a spoon."
+]
+},
+"check/cooking/worked": {
+"man": [
+"Taste that. Say nothing. Just chew.",
+"The rice came out soft. I'm so happy.",
+"I put in salt. Then I left it alone.",
+"Save a crumb for the ants. They'll love this.",
+"It smells like my old kitchen did. Ah."
+],
+"woman": [
+"There. Soup that makes people sit down.",
+"I nearly added pepper. I'm glad I didn't.",
+"It cooked while I hummed. We got along.",
+"Try the crust. I'm rather in love with it.",
+"I've cooked for forty mourners. This tastes happier."
+]
+},
+"check/cooking/failed": {
+"man": [
+"Burnt. I was listening to the pot sing.",
+"The ants may have it. If they want it.",
+"Ah. This was rice, once.",
+"I cooked it until it gave up. Too tough now.",
+"The dumplings fell apart. I'll miss them."
+],
+"woman": [
+"It's charcoal. One could draw with it.",
+"Bitter soup. I made it, so I'll eat it.",
+"Will somebody teach me to season? I'd sit still.",
+"Lumps. I stirred, and they only made friends.",
+"It's gone grey. Food shouldn't be grey, should it?"
+]
+},
+"check/crafting/likely": {
+"man": [
+"Let me find the grain. Then I'll saw.",
+"Three pegs. No nails. You'll see.",
+"I've built my roof twice. I can do this.",
+"Pass me the rope. Whenever you're ready.",
+"Tap, tap. Never bang. Wood hears well."
+],
+"woman": [
+"I'll measure with my hand. I never lose it.",
+"Bamboo would be nicest. Any wood will do.",
+"I'll leave the knot a little room to breathe.",
+"May I have the small hammer? The quiet one.",
+"I enjoy sawing. In, out, like breathing."
+]
+},
+"check/crafting/risky": {
+"man": [
+"My last shelf leaned. I grew fond of it.",
+"Does this knot go under? Or around? Hm.",
+"The wood may split. I'll apologise to it first.",
+"I'll hammer. Keep your fingers at home.",
+"This rope's older than me. It may snap."
+],
+"woman": [
+"I've bent two nails already. Here's the third.",
+"These pegs may hold until supper. Perhaps.",
+"I sawed my own bench short once. I sat lower.",
+"Wish me straight nails, would you?",
+"I can mend a cup. Planks are another matter."
+]
+},
+"check/crafting/worked": {
+"man": [
+"It sits true. Run your thumb along the join.",
+"I've one nail left over. Who needs a nail?",
+"Mended. A spider could move in now.",
+"The hammer hardly spoke. That's a good mend.",
+"Every peg found its hole. I'm always touched by that."
+],
+"woman": [
+"Hear that? Not one creak from the wood.",
+"The pegs slid home like sleepy ducks.",
+"I only hit my thumb once. Lovely work!",
+"You can see where I mended it. I like that.",
+"I've wanted to use that knot for years."
+]
+},
+"check/crafting/failed": {
+"man": [
+"It came apart. I tied it too tightly.",
+"Ah. The saw went for a walk.",
+"I fought the wood. I know better than that.",
+"Keep the splinters. They'll boil our tea.",
+"One peg short. I counted, and then I chatted."
+],
+"woman": [
+"The nail bent. I was already thinking of tea.",
+"Crooked. Tilt your head. No, still crooked.",
+"That knot let go before I did.",
+"Poor plank. I'm sorry, I cut you wrongly.",
+"Undo the ropes, please. I'd like to try again."
+]
+},
+"check/doctor/likely": {
+"man": [
+"Two fingers on the pulse. Now, nobody talk.",
+"I have the right herb. It grew by my gate.",
+"A little ointment, and then a long nap.",
+"I've set worse bones under a leaking roof.",
+"Soft bandage, slow hands. We'll have you comfortable soon."
+],
+"woman": [
+"Lie easy, you. I've brought the kind needle.",
+"Fevers break at dawn, mostly. I'll sit with it.",
+"I nursed a whole village once. Pass the bandages.",
+"This balm stings. I'll say so honestly.",
+"Willow bark tea. It's bitter, and it helps."
+]
+},
+"check/doctor/risky": {
+"man": [
+"My eyes are poor for stitching. Thread it for me?",
+"I don't know this illness. We've never met.",
+"I've more sympathy than medicine today.",
+"My herbs are old and mild. They may do nothing.",
+"My splints have a lean to them. This may too."
+],
+"woman": [
+"I couldn't cure everyone that fever year. I still try.",
+"Is it the liver or the heart? I'm unsure.",
+"My bandages come undone. Keep an eye on it.",
+"If the medicine fails, I'll keep it company.",
+"This remedy worked on my brother. Once."
+]
+},
+"check/doctor/worked": {
+"man": [
+"The pulse is calm now. So is mine.",
+"No more pain? Good. Sit up when you like.",
+"The stitches are small and even. I'm quite proud.",
+"Keep the bandage dry. It will mend by itself.",
+"Healed. What a nice day this is."
+],
+"woman": [
+"The medicine took. I could weep a little.",
+"You'll ache tomorrow, then less. You're mending.",
+"It's getting better. May I sit beside it?",
+"So the old herbs still know their work.",
+"I've missed this. Being of use to the sick."
+]
+},
+"check/doctor/failed": {
+"man": [
+"The fever is stronger than my herbs. I'm sorry.",
+"I bandaged the wrong place. Let me look again.",
+"My cure did nothing. I'll stay beside it anyway.",
+"Wrong herb. The leaves look so alike.",
+"Does it hurt more now? Then I was mistaken."
+],
+"woman": [
+"I couldn't heal it. That never gets lighter.",
+"The stitches won't hold. I pulled too hard.",
+"All that ointment, and no better. Poor thing.",
+"Someone younger should study healing. I'd help them.",
+"My bandage slipped off. I wrapped it in a hurry."
+]
+},
+"check/intimidation/likely": {
+"man": [
+"I'll stop smiling now. That usually does it.",
+"Look at me. I have nothing to lose.",
+"I'll stand very near and say nothing.",
+"Shall I raise my voice? I'd rather not.",
+"Bandits once fled my tea table. I only looked up."
+],
+"woman": [
+"Do you know how long I can stare?",
+"One step closer. Then one more. No rush.",
+"I was fierce at twenty. I've kept some.",
+"Move along, dear one. I shan't ask twice.",
+"I'll tilt my head and say nothing kind."
+]
+},
+"check/intimidation/risky": {
+"man": [
+"My frown looks like indigestion, I'm told.",
+"I'll growl. It may offer me a cushion.",
+"How does one threaten? I've mislaid the habit.",
+"It may see that I wish it well.",
+"I haven't shouted in years. It could come out small."
+],
+"woman": [
+"Children used to laugh at my angry face.",
+"What if it stares longer than I can?",
+"I'd like to sound dangerous. I sound like bedtime.",
+"It has no reason to fear me. I'll try.",
+"My glare keeps softening. I can't make it stay."
+]
+},
+"check/intimidation/worked": {
+"man": [
+"It was afraid. I take no joy in that.",
+"You can relax. I've finished being stern.",
+"So there's still some thunder in me. Hm.",
+"One look did it. Now I want my tea.",
+"I only stood up. I'd forgotten that's frightening."
+],
+"woman": [
+"It backed down. I'd like to apologise to it.",
+"Did I scare you too? Come, sit by me.",
+"I meant that glare. I'm rather surprised.",
+"They called me too gentle to threaten anyone. Well.",
+"Enough. I'm putting my fierce face away."
+]
+},
+"check/intimidation/failed": {
+"man": [
+"I loomed. Nobody was troubled by it.",
+"My stern voice has rusted. I don't miss it.",
+"It's not scared. Would you be? Honestly?",
+"I only frightened a sparrow. I regret the sparrow.",
+"I tried to look like a storm. I was drizzle."
+],
+"woman": [
+"I glared, and then I felt sorry for it.",
+"It knows I wouldn't harm it. How clever.",
+"Not a shiver. I think it pities me.",
+"I tried to be frightening. I didn't enjoy it.",
+"I growled, and had to clear my throat. No use."
+]
+},
+"check/leadership/likely": {
+"man": [
+"Gather round. I'll say it once, softly.",
+"You know what to do. I'll only nod.",
+"Everyone look at me. Good. Now unclench your shoulders.",
+"We go together, at the slowest one's pace.",
+"Is my plan clear to everybody? Ask me anything."
+],
+"woman": [
+"I'll speak low, so you'll all lean in.",
+"I led forty people over the mountains. Follow me.",
+"You're each good at something. I'll place you.",
+"Listen to me now. Worry later, if you must.",
+"Stand where you can see me. I'll set the pace."
+]
+},
+"check/leadership/risky": {
+"man": [
+"I give few orders. This may be a poor one.",
+"I'd follow any of you. Must you follow me?",
+"Do captains close their eyes to think? I do.",
+"I've only ever led a line to breakfast. Follow carefully.",
+"My orders tend to end in a question. Do they?"
+],
+"woman": [
+"You may miss my orders. I speak rather softly.",
+"I led people into snow once. I think of it.",
+"I'd sooner advise than command. Today I must command.",
+"I may call halt too late. Watch your feet.",
+"I know each of you. Leading all of you is harder."
+]
+},
+"check/leadership/worked": {
+"man": [
+"You all moved like one stream. Beautiful.",
+"I said one word. You understood the rest.",
+"Nobody pushed ahead of my signal. That pleased me most.",
+"Good, it's done. Someone else may lead now.",
+"I said go, and off you flowed. Lovely to see."
+],
+"woman": [
+"I gave the order, and everyone kept calm. Thank you.",
+"How well you listened! I'd lead you anywhere.",
+"Was that me commanding? It felt like pouring tea.",
+"I once refused to lead. I'm glad I didn't today.",
+"Nobody asked why. You simply went when I called."
+]
+},
+"check/leadership/failed": {
+"man": [
+"You all bumped together. I gave the order badly.",
+"I pointed east and meant west. Forgive me.",
+"I was so calm, nobody knew I'd begun.",
+"That was my order, so blame me. Then rest.",
+"What would you have ordered? I'd like to know."
+],
+"woman": [
+"I looked round, and no one had followed.",
+"Come close, all of you. I led us badly.",
+"You needed my word sooner. I kept it too long.",
+"I said be calm in a very worried voice. Sorry.",
+"You followed me, and I was following you. Oh dear."
+]
+},
+"check/lore/likely": {
+"man": [
+"There's an old scroll on this. I copied it twice.",
+"The monks wrote about this, between notes on the weather.",
+"I know how the legend starts. Shall I begin?",
+"Let me read the small letters. They matter most.",
+"I've forgotten my breakfast, but not this chronicle."
+],
+"woman": [
+"Every village tells this legend. I collected eleven endings.",
+"One book survived my fire. It speaks of this.",
+"Read it aloud with me. Old words like company.",
+"The legend's true part is small. I know which.",
+"I read every scroll I was meant to dust."
+]
+},
+"check/lore/risky": {
+"man": [
+"The page I need had a tea stain.",
+"I remember who wrote it. Not what they wrote.",
+"This script is older than my eyes like.",
+"I read that scroll in autumn. I watched the leaves.",
+"I learned this chronicle by candle. A short candle."
+],
+"woman": [
+"I gave that book away. I'd like it now.",
+"I may misread it. The old letters all curl.",
+"The chronicle skips this part. I'll have to guess.",
+"Half my old books burned. This may be that half.",
+"I can pronounce the old words. Understanding them is harder."
+]
+},
+"check/lore/worked": {
+"man": [
+"So the old monk wrote the truth. Dear fellow.",
+"That dusty book was worth carrying over the hills.",
+"I recalled the whole page. Even the wormholes.",
+"It's just as the legend says. I feel young.",
+"The old poets had it right. They're usually only close."
+],
+"woman": [
+"Someone wrote that down long ago, for us. Kind.",
+"I read it right! Every curly letter!",
+"The history was true. A sad one, but true.",
+"I lost my books, but I remembered that page.",
+"Now you know the legend too. Pass it on."
+]
+},
+"check/lore/failed": {
+"man": [
+"I quoted the wrong sage. They'd both be amused.",
+"That page was about turnips. I see it now.",
+"I misread one letter. It changed everything.",
+"So the legend was only a legend. A pity.",
+"I shall read that chapter again, awake this time."
+],
+"woman": [
+"I told the legend as I wished it ended.",
+"My history is full of holes. Any scholars here?",
+"Wrong century. I was out by only four.",
+"The book knew. I didn't read it closely enough.",
+"I read the wrong scroll. It was a good one."
+]
+},
+"check/magic/likely": {
+"man": [
+"I'll ask the magic in. It knows the way.",
+"The spell is short. The quiet after it isn't.",
+"My palms are warm. That means the magic's near.",
+"I don't push a spell. I let it fall.",
+"I'll say the spell plainly. It dislikes a fuss."
+],
+"woman": [
+"Magic comes up through my feet. Give it time.",
+"A small spell will do. Let the mountains sleep.",
+"Do your ears tingle? That's my spell waking.",
+"I whisper my spells. Would you shout at a friend?",
+"I cast this every morning, to greet the sun."
+]
+},
+"check/magic/risky": {
+"man": [
+"This spell once turned my tea to frogs.",
+"I have the magic words. I'm unsure of the order.",
+"Magic has its moods. It feels cloudy today.",
+"If the spell wanders, let it. Don't chase it.",
+"Will the magic come? I wouldn't, in its place."
+],
+"woman": [
+"I lost this spell in my grief. It may return.",
+"My spell may come out sideways. Stay behind me.",
+"I know the spell's tune. The words are hazy.",
+"My magic is better at dawn. I hope it's patient.",
+"This spell might only warm our toes. Shall I try?"
+]
+},
+"check/magic/worked": {
+"man": [
+"The magic came and asked for nothing. How generous.",
+"That spell passed through me like a breeze.",
+"Lovely. Did the spell tickle you as well?",
+"The magic did its part. I'll thank it tonight.",
+"I opened my hand, and the magic was there."
+],
+"woman": [
+"My spell opened like a flower. I'm so pleased.",
+"I'd forgotten how bright magic is.",
+"Let the sparks settle on you. They're friendly.",
+"I nearly stopped casting, years ago. I'm glad now.",
+"Such a big spell from such a quiet word."
+]
+},
+"check/magic/failed": {
+"man": [
+"The spell sneezed and was gone.",
+"I called the magic. It's busy elsewhere.",
+"I gripped the spell too tightly. It broke.",
+"Has anyone seen my spell? It flew that way.",
+"No magic came. The quiet was nice, though."
+],
+"woman": [
+"I cast it with a worried heart. It knew.",
+"The spell faded halfway. I felt it let go.",
+"That magic startled me. Is everyone all right?",
+"Let me be still. The magic may come back.",
+"My magic lit up, looked about, and lay down."
+]
+},
+"check/melee/likely": {
+"man": [
+"Let it swing. I'll be somewhere else.",
+"One tap, in the right place. That's plenty.",
+"My feet are settled. You may attack, friend.",
+"I'd rather talk. But I can fight, yes.",
+"I'll strike once and then put my hands down."
+],
+"woman": [
+"Come at me, then. I shan't go far.",
+"I'll borrow its strength. It can have it back.",
+"I win my fights by being late. Watch.",
+"Empty mind, loose elbows. Now I can fight.",
+"Don't worry for me. I spar with the wind daily."
+]
+},
+"check/melee/risky": {
+"man": [
+"It may knock me down. I know how to rise.",
+"I don't see where to strike. Do you?",
+"My punches have grown gentle. That may not help.",
+"Will it strike high or low? I can't tell.",
+"If I lose, don't be angry with it."
+],
+"woman": [
+"I can dodge twice. After that, I'm worried.",
+"I gave up fighting. I wish I'd practised.",
+"This fight may go badly. Stay calm for me.",
+"My guard is thin today. I'll feel every blow.",
+"I'd like to sidestep this whole fight. I can't."
+]
+},
+"check/melee/worked": {
+"man": [
+"It spent its strength. I kept mine.",
+"One blow. I'd been saving it since spring.",
+"My fists may rest now. Thank you, fists.",
+"It struck where I had been. Then I struck.",
+"One soft blow, just where it leaned. It's beaten."
+],
+"woman": [
+"I bent, it missed, and the fight was over.",
+"I hit it once. I wish I hadn't needed to.",
+"So my old elbow is still a good weapon!",
+"I used to lose to that very blow. Not now.",
+"I fought without anger. I wasn't sure I could."
+]
+},
+"check/melee/failed": {
+"man": [
+"I hit it with all my calm. Not enough.",
+"It beat me. I have a new bruise to study.",
+"I saw the blow coming. I found it interesting.",
+"I swung in temper. That's why I missed.",
+"It hit me fairly. I'd like to learn that blow."
+],
+"woman": [
+"My guard dropped. I was thinking of old friends.",
+"Ow. I'd forgotten how much a fight hurts.",
+"It was stronger, and I met it head on.",
+"Will you practise blocks with me tonight? I need to.",
+"I've no wind left. It hit me squarely."
+]
+},
+"check/mining/likely": {
+"man": [
+"The pick is heavy. Let it do the falling.",
+"I'll tap and listen. Hollow stone tells on itself.",
+"Every rock has a tired spot. I'm looking for it.",
+"I dug my own well. Nobody hurried me.",
+"Dig with me, or sit with me. Both help."
+],
+"woman": [
+"Clay above, stone below. I know this kind of ground.",
+"I'll loosen the earth around it. No need to strike.",
+"Mind the worms when I start digging.",
+"Pebble by pebble. I've moved a hillside that way.",
+"I'll dig where it crumbles. The earth shows me where."
+]
+},
+"check/mining/risky": {
+"man": [
+"Rock has more time than I have. It may win.",
+"The pick will jump in my hands, I think.",
+"Should I dig here, or there? The earth won't say.",
+"I raked gravel for years. Breaking stone is different.",
+"If the earth slides, step back and let it."
+],
+"woman": [
+"I've buried things. I've seldom dug anything up.",
+"My shovel finds every root and no way through.",
+"What if the stone is harder than it sounds?",
+"I don't like disturbing deep earth. It may fall in.",
+"Blisters, I expect, and perhaps no hole."
+]
+},
+"check/mining/worked": {
+"man": [
+"The stone opened in its own time. I only knocked.",
+"Look inside the rock. Nobody's seen that until now.",
+"Good digging. I've earned the dirt under my nails.",
+"Set the pick down gently. It worked hard.",
+"The earth moved over for us. How polite."
+],
+"woman": [
+"The rock cracked along its old frost line. Lovely.",
+"I'll keep a pebble from this. For my windowsill.",
+"We're through the stone! My arms are still humming.",
+"Good digging. Now fill the hole, or something will trip.",
+"So much dust, and such a good hole!"
+]
+},
+"check/mining/failed": {
+"man": [
+"I struck, and the rock kept sitting. I envy it.",
+"The hole filled itself in. Very tidy of it.",
+"Wrong layer. I was digging where the digging was nice.",
+"My pick's gone blunt, and I feel blunt too.",
+"Shall we ask a mole? I can't dig this."
+],
+"woman": [
+"I only made gravel. I wanted one clean crack.",
+"All that digging, and the stone hasn't noticed me.",
+"I chose the hardest spot to dig. I often do.",
+"Brush me off, would you? The digging failed.",
+"I put my worries into the pick. The rock stayed."
+]
+},
+"check/nature/likely": {
+"man": [
+"Which way does the moss grow? That'll tell me.",
+"I'll take two leaves and thank the bush.",
+"Fresh sap is strong. A drop will do.",
+"I've talked with weeds for years. I know them.",
+"A handful of damp earth will tell me plenty."
+],
+"woman": [
+"I'll crush some mint. Everything is calmer near mint.",
+"I'll feel the soil. It tells me what grows.",
+"Nettle, dock, plantain. Old friends, all of them.",
+"Let me pick the young leaves. They're the willing ones.",
+"I grew a garden from ashes. I know my plants."
+]
+},
+"check/nature/risky": {
+"man": [
+"Is it bindweed or yam? I never can tell.",
+"Is it the season for that root? I've lost count.",
+"I admire plants. I don't always know their names.",
+"Birds eat this berry. I'm not sure we may.",
+"I only ever grew moss. This needs more than moss."
+],
+"woman": [
+"I may pick the cousin of the right plant.",
+"Do the leaves go on shiny side up? I forget.",
+"I planted a pear tree. It's never given pears.",
+"Thorns don't listen to me. I may need thorns.",
+"I'll try the roots. I've mixed up roots before."
+]
+},
+"check/nature/worked": {
+"man": [
+"Bow to that root. It did very well.",
+"Such a plain little weed, and look what it did.",
+"I was right about the bark! I'm so pleased.",
+"It was the seed, not the leaf. I'd guessed so.",
+"That juice stained my fingers green. It was worth it."
+],
+"woman": [
+"That flower was just right. I'll remember where it grows.",
+"The moss was damp enough. I'd hoped so.",
+"Ah, clever root. I'd like you in my garden.",
+"Did you see which leaf worked? Learn it.",
+"My garden taught me that one, after a frost."
+]
+},
+"check/nature/failed": {
+"man": [
+"I trusted a handsome leaf. It did nothing.",
+"So that root is only for salad.",
+"The sap dried too soon. Shall we try at dawn?",
+"I mistook one green leaf for another green leaf.",
+"I brought the right leaf in the wrong season."
+],
+"woman": [
+"The plant was tired, and I asked too much.",
+"Wrong leaves. Now I itch, and it's no better.",
+"Wrong flower. I should have asked the bees.",
+"That was a lovely flower. It just wasn't any help.",
+"I boiled the leaves. They wanted to be chewed."
+]
+},
+"check/negotiation/likely": {
+"man": [
+"What would you like for it? Let's begin there.",
+"I'll offer tea, then talk about the price.",
+"I'm in no hurry to agree. That helps a bargain.",
+"We can both have enough. Let me count it out.",
+"I'll name a fair price and then be quiet."
+],
+"woman": [
+"Let it complain. After that, we'll talk terms.",
+"I'm hard to cheat in a bargain. I want so little.",
+"Tell me your price. I'd like the reason, too.",
+"Two neighbours share a well because of me. I'll talk.",
+"An honest offer, and my open hand. Shall we?"
+]
+},
+"check/negotiation/risky": {
+"man": [
+"I may give too much. I've never minded giving.",
+"It may take my offer as an insult. A pity.",
+"My purse is light. So is my argument.",
+"I'll haggle, but I may end up agreeing with it.",
+"It may want a promise. I don't promise easily."
+],
+"woman": [
+"I don't know what things cost now. Help me.",
+"If it wants gold, I've only good manners to offer.",
+"It may ask for something we can't give.",
+"Merchants used to love me. I never argued the price.",
+"I can talk. Will it bargain? I have my doubts."
+]
+},
+"check/negotiation/worked": {
+"man": [
+"We met in the middle. It's pleasant there.",
+"It said yes to my price. Yes is a nice word.",
+"A fair deal. Let's keep our side of it.",
+"I asked for less, and it gave more.",
+"Bargain made. I'd share a pot of tea on it."
+],
+"woman": [
+"I asked what it feared. Then we could agree.",
+"Nobody lost by that deal. I checked twice.",
+"It gave its word, and I gave mine. Good.",
+"Let's pay gladly. It was a kind bargain.",
+"I let it talk until it named a fair price."
+]
+},
+"check/negotiation/failed": {
+"man": [
+"No deal. I was honest about our purse. Hm.",
+"It refused my price. I'd refuse it too, perhaps.",
+"I talked of fairness. It talked of coins.",
+"My silence cost us. It thought I'd agreed.",
+"We couldn't agree. I still wish it well."
+],
+"woman": [
+"I offered what I would want. It wants other things.",
+"No bargain. Let it keep its price, and its peace.",
+"I pressed too hard for a yes. I felt it close.",
+"I gave my best offer. It wasn't interested.",
+"We're still strangers, it and I. No deal."
+]
+},
+"check/ranged/likely": {
+"man": [
+"I look at the mark until nothing else is there.",
+"The wind has a pause in it. I'll use that.",
+"I don't aim much. I look, and let go.",
+"It's a far shot. My eyes have been further.",
+"One shot, then we walk on. Stand easy."
+],
+"woman": [
+"I skipped stones across the lake as a girl. Watch.",
+"Watch the leaves. They'll tell me when to let fly.",
+"My eyes are better far off than near. Good.",
+"Elbow soft, thumb soft. It flies better that way.",
+"Let me be still, and the mark comes closer."
+]
+},
+"check/ranged/risky": {
+"man": [
+"The mark is blurred. I'll aim at the middle blur.",
+"I'll let it fly. It may choose its own way.",
+"The wind has opinions. My shot may listen.",
+"Is it far, or am I sleepy? Hard to aim.",
+"I may miss. Would somebody watch where it lands?"
+],
+"woman": [
+"I can see the mark. My arm may not reach it.",
+"I want to hit it. Wanting spoils my aim.",
+"I used to aim at plums. The plums were safe.",
+"So much sky to miss into. Well, here goes.",
+"I'm aiming above it. I think above is right."
+]
+},
+"check/ranged/worked": {
+"man": [
+"It flew as a heron lands. Just there.",
+"I'd let go of hitting it. Then I hit it.",
+"That shot crossed so much open air. Lucky thing.",
+"On the mark! Let me enjoy that quietly.",
+"The wind carried half of that. Thank the wind."
+],
+"woman": [
+"I can still hit a thing I can barely see!",
+"Right in the middle. Who'll fetch it for me?",
+"I waited for the gust to pass. Good shot.",
+"My eyes have seen a lot. They liked that shot.",
+"It flew so straight! I nearly bowed to it."
+]
+},
+"check/ranged/failed": {
+"man": [
+"I missed. The sky took it kindly.",
+"My eye wandered to the hills. So did the shot.",
+"A good shot, for somewhere else.",
+"Did I startle a bird? I missed everything else.",
+"I blinked. My shot went by without me."
+],
+"woman": [
+"It curved away. The wind had changed its mind.",
+"I missed by a hand. A big hand.",
+"Off the mark. I let go too late. Old habit.",
+"Missed. I'll try again when the wind sits down.",
+"My shot dropped early. It was tired, I think."
+]
+},
+"check/roguery/likely": {
+"man": [
+"I'll creep past. Even the gravel won't mind.",
+"Bent pin, loose wrist. Locks don't like force.",
+"I'll tell it one fib, and be sorry tonight.",
+"Heel, toe, pause. That's how I sneak to the kitchen.",
+"I'll drop a coin. While it looks, I'll be busy."
+],
+"woman": [
+"I learned to creep in a house of light sleepers.",
+"I'll pretend I'm lost. It works on everyone.",
+"Click, click, then a little sigh. I like locks.",
+"Everyone admire the view. I'm going to cheat.",
+"I'll sneak by like mist. You be the hills."
+]
+},
+"check/roguery/risky": {
+"man": [
+"I lie so badly that people comfort me.",
+"Must I cheat? Very well. I'll blush.",
+"If it catches me creeping, I'll say I'm meditating.",
+"I yawn when I tell a lie. It may notice.",
+"I have the fingers for picking pockets. Not the heart."
+],
+"woman": [
+"I've never picked a pocket. I've only filled some.",
+"My fib has a hole. I'd see it myself.",
+"I may sneeze while sneaking. I usually do.",
+"What would a thief do now? I wish I knew.",
+"I'd have to lie without smiling. I never could."
+]
+},
+"check/roguery/worked": {
+"man": [
+"It believed my fib. I'll tell two truths at supper.",
+"I crept by like an afternoon. Nothing stirred.",
+"Such sly fingers! I'd wondered if they still were.",
+"I cheated, and it worked. Don't learn that from me.",
+"I crept so slowly that I became scenery."
+],
+"woman": [
+"My lie was kind, at least. It believed me.",
+"So I could have been a thief. What a thought!",
+"One bent pin, and no noise at all. Good.",
+"I told it such a fib! I nearly believed me.",
+"My hand was quick while my mouth was chatting."
+]
+},
+"check/roguery/failed": {
+"man": [
+"I lied, and my ears went warm. It knew.",
+"I was sneaking, and I trod on the only twig.",
+"I'm too honest for this trick. I'm not sorry.",
+"I whispered a lie. I whispered it too honestly.",
+"My stomach rumbled while I sneaked. That gave me away."
+],
+"woman": [
+"I sneaked so carefully that it got curious.",
+"It had one look at my fib. The fib fell over.",
+"So much for sneaking. Shall I say hello?",
+"I winked at the wrong moment. The trick's spoiled.",
+"I forgot my own fib halfway through telling it."
+]
+},
+"check/smithing/likely": {
+"man": [
+"I'll hammer in time with my heart. It's unhurried.",
+"Where does the metal want to bend? There.",
+"I straightened bent nails all one winter. I'm ready.",
+"Bring the hammer with the worn handle. It knows me.",
+"I'll warm it right through. Cold iron only argues."
+],
+"woman": [
+"Heat it until it's orange, like a ripe persimmon.",
+"I mended a temple bell. It still rings true.",
+"Light hammer, many taps. The iron won't mind.",
+"I'll file the edge down. Nobody needs it sharp.",
+"I love watching iron change its mind."
+]
+},
+"check/smithing/risky": {
+"man": [
+"The iron's stubborn, and I'm not. We'll see.",
+"I can bend a willow. Iron, I'm not sure.",
+"Too hot or too cool? I can't tell with iron.",
+"My hammer lands where it likes. Mind your thumbs.",
+"I dented a good kettle this way. I miss it."
+],
+"woman": [
+"Metal needs a firm hand. Mine are mostly kind.",
+"I never liked the clang. I hit too softly.",
+"My file's worn smooth. It may only polish.",
+"I've watched smiths work. I was watching the sparks.",
+"Iron frightens me when it glows. I may flinch."
+]
+},
+"check/smithing/worked": {
+"man": [
+"The metal bent like a reed. Good, good.",
+"Listen, it's still ringing. I'll stay until it stops.",
+"Let it cool by itself. The hammering's done.",
+"I can see my face in that metal. Hello.",
+"So iron can be gentle too. I'm glad I hammered."
+],
+"woman": [
+"I hammered out the dent. You'd never know.",
+"It gave where I hoped it would. Good iron.",
+"Smooth as a river stone. I filed it for ages.",
+"My ears ring and my heart's light. It's forged!",
+"Touch it. No, not yet. It's hot, but it's right."
+]
+},
+"check/smithing/failed": {
+"man": [
+"I bent it, and then I bent it again. Too much.",
+"The iron cooled while I was admiring the glow.",
+"I filed away the part we needed.",
+"That clang was wrong. Even I winced.",
+"I hammered until it was flat. It shouldn't be flat."
+],
+"woman": [
+"I asked iron to hurry. It snapped at me.",
+"My hammer made it more crooked. I'm sorry.",
+"I can't unbend it. I can only bend it differently.",
+"My hammer slipped and kissed my thumb. Bad work.",
+"I cooled it too quickly. It's brittle now, poor iron."
+]
+},
+"check/spirit/likely": {
+"man": [
+"I'll ring the little bell. Then we listen.",
+"Would you sit beside me? Spirits like company.",
+"My prayer asks for little. That's usually granted.",
+"The spirits know me. I bow to them daily.",
+"I'll clap twice, so the spirits know it's us."
+],
+"woman": [
+"I light incense for my dead each morning. They'll come.",
+"I'll say the prayer my village said at harvest.",
+"Palms together. That's all the temple I need.",
+"Any spirit passing by is welcome to help.",
+"I'll tie a paper prayer here. The spirits read slowly."
+]
+},
+"check/spirit/risky": {
+"man": [
+"I've prayed to the wrong mountain before. I may again.",
+"The spirits may be napping. I would be.",
+"What do I say to a spirit I don't know?",
+"My prayers often get silence. This may be another.",
+"I never ask the gods for things. This feels odd."
+],
+"woman": [
+"I prayed hard one winter. Nobody came. I'll ask again.",
+"My beads are missing a few. So is my prayer.",
+"If no spirit answers, sit with me a little.",
+"Are the spirits cross with me? I can't tell.",
+"I doubt as I pray. I hope that's allowed."
+]
+},
+"check/spirit/worked": {
+"man": [
+"A spirit sat down beside me just now. Good company.",
+"The spirits answered! I'd only got as far as hello.",
+"Leave a rice ball for the spirits. They were kind.",
+"My prayer was answered. I'm a little shy about it.",
+"My old beads are warm. The spirits were here."
+],
+"woman": [
+"My old friends' spirits came. I felt them help.",
+"All those mornings of incense. So someone was listening.",
+"Thank you, spirits. Go gently, wherever you go.",
+"I prayed, and the air turned kind.",
+"A blessing, for us! I only asked politely."
+]
+},
+"check/spirit/failed": {
+"man": [
+"I rang the bell. The spirits let it ring.",
+"The gods said nothing. I'll think about that.",
+"The gods are cross. I forgot to bow.",
+"No spirits. Then it's only us. That's all right.",
+"I prayed, and only my knees heard. They're complaining."
+],
+"woman": [
+"My prayer got lost. I was asking for too much.",
+"The spirits didn't come. I'd so hoped to feel them.",
+"I used the spirits' old name. Nobody came.",
+"No answer. I'll pray again tomorrow, as always.",
+"Perhaps the spirits think I can manage. I couldn't."
+]
+},
+"check/survival/likely": {
+"man": [
+"I lit fires through two winters under a pine.",
+"Show me a track. I'll tell you its mood.",
+"Swallows fly low when rain's coming. I watch them.",
+"A few twigs, some bark. Fire isn't fussy.",
+"I'll set the snare loose. I only want to hold it."
+],
+"woman": [
+"I slept under ferns for a whole autumn. I'll manage.",
+"Look for bent ferns. They'll show us the trail.",
+"Sniff the wind. It tells me about tonight's weather.",
+"I'll bank the fire with ash. Then it sleeps.",
+"Do you know the fisherman's knot? Come and learn it."
+]
+},
+"check/survival/risky": {
+"man": [
+"I follow tracks well until I look at the view.",
+"My fire may be mostly smoke. Sit upwind.",
+"Will it rain? I never learned to read clouds.",
+"Most things walk out of my snares. I let them.",
+"North is that way. Or it was, this morning."
+],
+"woman": [
+"I've followed wrong trails for days. It may happen again.",
+"The wild nearly starved me one spring. I'm wary.",
+"Is a track a day old, or a year? I guess.",
+"My knots hold tea parcels. A snare asks more.",
+"What if the kindling won't catch? I'm cold just thinking."
+]
+},
+"check/survival/worked": {
+"man": [
+"The trail wound about, and we wound with it. Found!",
+"The snare worked. I'll untie it when we go.",
+"I said the wind would turn. It turned. Nice of it.",
+"The tracks led true. I walked with my ears, mostly.",
+"Dry moss, a little breath, and there's our fire."
+],
+"woman": [
+"My hungry years taught me that snare. It held.",
+"I read the tracks right. I feel quite wild!",
+"My knot held. I'll show you how it's tied.",
+"That went well. We could live in the wild, us.",
+"Fire, and from such damp little twigs!"
+]
+},
+"check/survival/failed": {
+"man": [
+"The tracks stopped, so I stopped. I've lost it.",
+"The fire won't light. We'll sit closer together.",
+"I misjudged the weather. It had every right to change.",
+"The snare caught my foot. I waited, then undid it.",
+"I followed the prettier trail. It was the wrong one."
+],
+"woman": [
+"My kindling was green. I know that mistake well.",
+"I pulled the wrong end of the knot. All undone.",
+"The wild doesn't remember me. I've lost the trail.",
+"I built my fire in the wind's favourite spot.",
+"I trusted the moss for north. It grows everywhere."
+]
+},
+"check/tailoring/likely": {
+"man": [
+"A plain stitch. I don't know any fancy ones.",
+"It takes me three tries to thread a needle. Then, easy.",
+"Sails taught me to sew. This will be easier.",
+"Does the cloth pull this way? Then I'll follow.",
+"Let the scissors open by themselves. That's how I cut."
+],
+"woman": [
+"I'll patch it in another colour. Why hide it?",
+"Green thread, I think. Or blue. I'm enjoying this.",
+"I made one blanket from everyone's scraps. I can sew.",
+"Even stitches, like walking. I could do it all day.",
+"I'll leave a little slack in the seam. Cloth moves."
+]
+},
+"check/tailoring/risky": {
+"man": [
+"I sew like I nap. In short bits, unevenly.",
+"Leather is tougher than I am. My needle may bend.",
+"If my seam opens, call it a window.",
+"I'll cut where I think. I may think wrong.",
+"I've sewn one button in my life. It fell off."
+],
+"woman": [
+"My thread tangles when I'm uneasy. I'm uneasy.",
+"I mend old cloth. New cloth makes me nervous.",
+"There may be more hole than thread. We'll see.",
+"I might sew it shut for good. Would that matter?",
+"Hold the cloth for me? I may prick you."
+]
+},
+"check/tailoring/worked": {
+"man": [
+"I sewed it, and it still looks like itself. Good.",
+"Every stitch is crooked, and every stitch holds. I'm content.",
+"The thread ran out just as I finished. How kind.",
+"Tug at it. The seam will only smile.",
+"I drew the needle through and felt quite young."
+],
+"woman": [
+"That patch belongs there now. I'm fond of it.",
+"I sewed a wish into the hem. Don't tell.",
+"A good seam. My fingers want to do another.",
+"Look, the tear has become a little river of stitches.",
+"It's sewn up snug. That makes me happy."
+]
+},
+"check/tailoring/failed": {
+"man": [
+"The scissors were sure. I wasn't. Now it's two pieces.",
+"My stitches let go, one by one. I watched them.",
+"I patched the wrong side. The hole's still there.",
+"I sewed it too tight. Cloth dislikes that, too.",
+"I've sewn a pleat. I never meant a pleat."
+],
+"woman": [
+"I tried to darn the tear. It shows twice as much.",
+"The thread snapped. I'd asked it to hold everything.",
+"I cut off more than I meant. I'm truly sorry.",
+"My seam came out like a goat path. Oh well.",
+"My thread ran out a finger's width too soon."
+]
 }
 },
 "own": {

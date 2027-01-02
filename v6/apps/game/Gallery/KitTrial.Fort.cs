@@ -124,6 +124,8 @@ internal sealed partial class KitTrial
         await Settle(20);
         Id<Unit> who = fort.Stage.Layout!.People[0].Who.Unit;
         (Vector2 feet, float centimetre) = fort.Stage.PlaceOf(who)!.Value;
+        // Their picture may still be on its way from the disk.
+        await Until(() => fort.Stage.PersonAt(feet - new Vector2(0, 80 * centimetre)) is not null);
         await Asked(feet - new Vector2(0, 80 * centimetre), who, "in their room");
 
         game.Go(Goes.People);
@@ -181,7 +183,7 @@ internal sealed partial class KitTrial
         await Settle();
         page.GoTo(page.View.Next);
         await Settle(20);
-        Must(page.View.Building != yard && page.Sheet is UpgradesSheet, "the next building comes on the same page", page.View.Building);
+        Must(page.View.Building != yard && page.Sheet is UpgradesSheet or GateSheet, "the next building comes on the same page", page.View.Building);
         await Key(Godot.Key.Escape);
         Must(open.IsGroundOnTop, "and Escape goes back to the fort");
         await Goods(fort, game);

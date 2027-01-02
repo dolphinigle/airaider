@@ -11,7 +11,7 @@ namespace Misfits.Game.Fort.Page.Inside;
 /// <summary>The sheet of a building that keeps thralls in line (point 1784): all Control against all Defiance, where it comes from, and how much each thrall defies.</summary>
 internal sealed partial class ControlSheet : InsideSheet
 {
-    private const float Gap = 12, BarsHigh = 138, RowHigh = 50, Inside = 16, Side = 42, FaceHigh = 126;
+    private const float Gap = 12, BarsHigh = 138, RowHigh = 50, Inside = 16, FaceHigh = 126;
     private readonly KitTools _kit;
     private readonly Playing _playing;
     private InsideView? _view;
@@ -44,7 +44,7 @@ internal sealed partial class ControlSheet : InsideSheet
         }
         Put(SumOf(control), TilesPlan.SumHigh);
         Put(new ControlBars(_kit, control), BarsHigh);
-        Put(new ControlParts(_kit, control.Parts, view.Sum?.Skill is { } skill ? Signs.Of(skill.Key) : Signs.Numbers + "manpower", RowHigh), control.Parts.Count * RowHigh + Inside);
+        Put(new SumRows(_kit, control.Parts, "control", view.Sum?.Skill is { } skill ? Signs.Of(skill.Key) : Signs.Numbers + "manpower", RowHigh), SumRows.HighOf(control.Parts, RowHigh));
         Paged.Lay(_kit, this, control.Thralls.Count, new(LodgerCard.Wide, FaceHigh), new(0, y, Size.X, Size.Y - y), _first, first => { _first = first; Lay(view); }, at => new DefiantFace(_kit, control.Thralls[at]));
 
         void Put(Control part, float high)
@@ -92,49 +92,6 @@ internal sealed partial class ControlSheet : InsideSheet
         }
 
         public override void _Draw() => DrawStyleBox(Sheet.LookOf(SheetKind.Card), new(Vector2.Zero, Size));
-    }
-
-    /// <summary>Where the Control comes from, a row each.</summary>
-    private sealed partial class ControlParts : Control
-    {
-        private const float Gives = 118, Number = 96;
-        private readonly Seq<ControlPart> _parts;
-        private readonly float _high;
-
-        public ControlParts(KitTools kit, Seq<ControlPart> parts, string skill, float high)
-        {
-            (_parts, _high, MouseFilter) = (parts, high, MouseFilterEnum.Ignore);
-            Resized += () => Lay(kit, skill, high);
-        }
-
-        private void Lay(KitTools kit, string skill, float high)
-        {
-            foreach (Node old in GetChildren()) old.QueueFree();
-            foreach ((int at, ControlPart part) in _parts.Index())
-            {
-                float y = Inside / 2 + at * high, end = Size.X - Inside;
-                string sign = part switch { { Building: { } building } => "buildings/" + building, { Work: not null } => skill, _ => Signs.Numbers + "effectiveness" };
-                Put(new Icon(kit, sign, null), new(Inside, y + (high - Side) / 2, Side, Side));
-                Put(new Words(kit, part.Name, TextSize.Strong, Weight.Bold) { GivesWay = true }, new(Inside + Side + 14, y, end - Gives - Number - Inside - Side - 24, high));
-                string? number = part switch { { Work: { } work } => Numbers.Exact(work), { Share: { } share } => Numbers.Percent(share), _ => null };
-                if (number is not null) Put(new Words(number, TextSize.Strong, Weight.Bold) { Ink = Colours.High, Align = HorizontalAlignment.Right }, new(end - Gives - Number, y, Number - 12, high));
-                Put(new Icon(kit, Signs.Numbers + "control", null), new(end - Gives + 6, y + (high - 36) / 2, 36, 36));
-                Put(new Words(Numbers.Change(part.Gives), TextSize.Strong, Weight.Heavy) { GivesWay = true }, new(end - Gives + 48, y, Gives - 48, high));
-            }
-        }
-
-        public override void _Draw()
-        {
-            DrawStyleBox(Sheet.LookOf(SheetKind.Card), new(Vector2.Zero, Size));
-            for (int at = 1; at < _parts.Count; at++) DrawLine(new(Inside, Inside / 2 + at * _high), new(Size.X - Inside, Inside / 2 + at * _high), Colours.Low with { A = .35f }, 1.5f);
-        }
-
-        private void Put(Control part, Rect2 where)
-        {
-            part.CustomMinimumSize = Vector2.Zero;
-            AddChild(part);
-            Lie(part, where);
-        }
     }
 
     /// <summary>A thrall's face, and under it how much they defy.</summary>

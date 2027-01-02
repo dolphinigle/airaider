@@ -58,7 +58,7 @@ Everything is filled in when it opens; one click begins (2925).
 
 ### Creating yourself from scratch (2925)
 
-- **Every flavor text of the avatar can be changed freely** (3996): background, name, sexual orientation, body type "etc". *Claude's reading:* title, voice and life story too; no points, no stats, and also after a roll ("you cannot roll then edit" is about the stats). To do: v6-todo C53; the accepted screens don't show it yet.
+- **Every flavor text of the avatar can be changed freely** (3996): background, name, sexual orientation, body type "etc". *Claude's reading:* title, voice and life story too; no points, no stats, and also after a roll ("you cannot roll then edit" is about the stats). Built: the box "Who you are" on both pages.
 - **Who you are is free:** gender, race (with its small plus and minus), voice (one of 165, E-0684), background, fighting style, move, name and title. **The face is only a picture and no part of this system** (2914).
 - **What you can do costs points:** skills, attributes and traits, one pool, at the prices above.
 - Points not spent are lost; below zero the game can't begin.
@@ -116,7 +116,8 @@ The designer's first words (2026-11-17): "scenario can be that your setting is a
 - **One popup over the fort when the first week opens: a picture and a short text that makes the player want to begin,** as RimWorld's first text does. No sequence, no pages.
 - **It stays vague:** "one way or another you..." ended up here; never how exactly, so it fits every company. **The aim: the most famous company in the region, to prove them wrong** (2952).
 - **The picture:** SA, a vivid woodcut of three travellers with a handcart looking down at their crooked little fort (E-0694 `intro-misfits-3`). *Claude's:* they are seen from behind, so it fits whoever was rolled.
-- *Claude's text, accepted (2954):* "**A fort of your own.** One way or another, the three of you ended up here, with an old fort, a leaking roof and an almost empty purse. Everyone said you would never amount to anything. / Prove them wrong. Make The Iron Larks the most famous company in the region." The company's name is set in by the game; one text a scenario, by hand, no AI.
+- **As built (4403, you begin alone; *Claude's* words):** "One way or another, **you** ended up here, with an old fort, a leaking roof and an almost empty purse. Everyone said you would never amount to anything. / Prove them wrong. Make The Iron Larks the most famous company in the region." **The picture has one traveller** with the handcart (E-0799 `opening`).
+- *Claude's text for three, accepted (2954):* "**A fort of your own.** One way or another, the three of you ended up here, with an old fort, a leaking roof and an almost empty purse. Everyone said you would never amount to anything. / Prove them wrong. Make The Iron Larks the most famous company in the region." The company's name is set in by the game; one text a scenario, by hand, no AI.
 
 ## The concept art
 

@@ -3,24 +3,26 @@ using Misfits.Factions;
 using Misfits.Fight;
 using Misfits.Finds;
 using Misfits.Fort;
+using Misfits.Modules;
 using Misfits.Prestige;
 using Misfits.Quests;
 using Misfits.Stock;
+using Misfits.TestCompany;
 using Misfits.Testing;
 using Misfits.Units;
 using Misfits.Views;
 using Misfits.Week;
 using Xunit;
 
-namespace Misfits.Modules.Tests;
+namespace Misfits.NewGame.Tests;
 
 /// <summary>What a new company has on its first day, and what it may do (D-1103 points 4403, 4406, 4408).</summary>
-public sealed class FirstCompanyTests
+public sealed class FirstDayTests
 {
     private static readonly Key<BuildingKind> WorkYard = new("work-yard"), WarRoom = new("war-room");
     private readonly TestGame _game = new(GameModules.All());
 
-    public FirstCompanyTests() => _game.Must(new BeginCompany());
+    public FirstDayTests() => _game.Founds();
 
     [Fact]
     public void ItIsOnePersonWithADormitoryAndTheGate()
@@ -66,7 +68,7 @@ public sealed class FirstCompanyTests
     [Fact]
     public void WithBothItIsAsRichAsIfTheyHadStoodThere()
     {
-        foreach (Key<BuildingKind> first in new[] { WarRoom, WorkYard }) _game.Do(change => change.Pay(change.Now.Def(first).Build, Line.Of("session/founded")));
+        foreach (Key<BuildingKind> first in new[] { WarRoom, WorkYard }) _game.Do(change => change.Pay(change.Now.Def(first).Build, Line.Of("new-game/founded")));
         Assert.Equal((Amount.Of(200), Amount.Of(30)), (_game.Now.Held(Holdings.Gold), _game.Now.Held(Holdings.Of(new Key<Good>("wood")))));
     }
 

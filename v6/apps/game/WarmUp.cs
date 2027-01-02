@@ -9,7 +9,7 @@ using Misfits.Game.People;
 using Misfits.Game.People.Captives;
 using Misfits.Game.People.Teaching;
 using Misfits.Game.Screens;
-using Misfits.Modules;
+using Misfits.NewGame;
 using Misfits.Session;
 using Misfits.Units;
 using Misfits.Views;
@@ -39,7 +39,7 @@ internal static class WarmUp
         {
             behind.Open(new AllPieces(silent, isButtons: true), Layer.Page);
             behind.Open(new AllPieces(silent, isButtons: false), Layer.Page);
-            MenuBox.Open(silent, behind, saves, new("", CanSave: true, _ => { }, () => { }));
+            MenuBox.Open(silent, behind, saves, new("", "", CanSave: true, _ => { }, () => { }));
             saves.OpenLoad(isInGame: true);
             FortPage fort = new(silent, _ => { });
             behind.Open(fort, Layer.Page);
@@ -66,7 +66,7 @@ internal static class WarmUp
     {
         PersonView who = Anybody().First(), captive = Anybody().Last() with { Learns = new([new(new("melee"), 1, 2, null)], new("melee"), 1) };
         Line name = Line.Of("people/man");
-        Command never = new BeginCompany();
+        Command never = new Begin();
         Key<Skill> skill = new("melee");
         TeachingRow learns = new(kit, (_, _) => { }, () => null);
         TeacherRow teaches = new(kit, _ => { });

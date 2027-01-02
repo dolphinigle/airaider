@@ -29,6 +29,7 @@
     <ProjectReference Include="../Fight/Fight.csproj" />
     <ProjectReference Include="../Quests/Quests.csproj" />
     <ProjectReference Include="../Modules/Modules.csproj" />
+    <ProjectReference Include="../NewGame/NewGame.csproj" />
     <ProjectReference Include="../Testing/Testing.csproj" />
   </ItemGroup>
 </Project>

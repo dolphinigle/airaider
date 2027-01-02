@@ -25,7 +25,7 @@ internal sealed partial class BuildingAside : Control
     public BuildingAside(KitTools kit, Playing playing, InsideView view, Action<Goes> goes, Action closes)
     {
         (_kit, _view, MouseFilter) = (kit, view, MouseFilterEnum.Ignore);
-        _sheet = InsideSheet.For(view, kit, playing, goes, _ => { });
+        _sheet = InsideSheet.For(view, kit, playing, goes, buys: _ => playing.Inside(view.Building), opens: _ => { });
         _close = new(kit, "cross", Line.Of("kit/close"), closes, 44);
         _inside = new(kit, Line.Of("fort-page/build/inside"), () => playing.Inside(view.Building), size: ButtonSize.Small, icon: Signs.Of(view.Building));
         foreach (Control part in new Control[] { _head, _close, _inside, _places, _sheet }) AddChild(part);

@@ -2430,6 +2430,762 @@
 "They said I'd grow out of glitter. I so didn't!",
 "What if I did tiny stars on my nails?"
 ]
+},
+"check/alchemy/likely": {
+"woman": [
+"I mix my own nail polish. This is, like, easier.",
+"Ooh, smell that! That's totally the right powder.",
+"Sweetie, pass me the tiny spoon. Tiny is key.",
+"Shake, shake, wait. So easy!",
+"I really want this potion to come out sparkly."
+]
+},
+"check/alchemy/risky": {
+"woman": [
+"Cover your hair, everyone! This potion could so explode.",
+"Ugh, I always pour too much. Always.",
+"Is it supposed to smell like burnt hair?",
+"I'm, like, really scared of this bottle.",
+"Last time I guessed the powder, I lost my eyebrows."
+]
+},
+"check/alchemy/worked": {
+"woman": [
+"No way, my potion worked! I'm literally a genius!",
+"It went all fizzy, exactly like my bath salts!",
+"Soooo pretty! I'm keeping a bottle of that mix.",
+"I measured and everything! So proud of me!",
+"Who wants to learn that brew? I'll show you tonight."
+]
+},
+"check/alchemy/failed": {
+"woman": [
+"Ewww, wrong powder! That was totally the wrong powder!",
+"The potion just, like, sat there. So rude.",
+"Now I smell of bad eggs. Nobody hug me.",
+"I got bored and stopped stirring. That's on me.",
+"Ugh, I wanted that brew to work so badly."
+]
+},
+"check/animal-handling/likely": {
+"woman": [
+"Heyyy, cutie. Want a little scratch?",
+"Grumpy ones always love me. Give me the treats.",
+"Bracelets off first. Jingling totally spooks animals.",
+"No perfume today, so it'll like how I smell.",
+"I'm going to brush it, and we'll be besties."
+]
+},
+"check/animal-handling/risky": {
+"woman": [
+"It's so not in the mood for petting.",
+"Please don't bite that hand. I just did the nails.",
+"Ugh, I think I smell too flowery for it.",
+"What if it hates treats? That's, like, my whole plan.",
+"Nobody squeal, okay? It's usually me who squeals."
+]
+},
+"check/animal-handling/worked": {
+"woman": [
+"It let me pet it! I'm, like, crying!",
+"See? It was just grumpy. Now we're besties.",
+"Awww, who's a good baby? You are!",
+"Talk sweet, move slow. Totally works on grumps.",
+"It's leaning on me! Nobody move, I'm being cuddled!"
+]
+},
+"check/animal-handling/failed": {
+"woman": [
+"It doesn't want my treats. Or me. Ouch.",
+"I went in for cuddles way too fast.",
+"Okay, okay, no petting! I'm backing off!",
+"Ugh, I squealed. You never squeal at animals.",
+"I called it darling, and it still won't come near me."
+]
+},
+"check/artistry/likely": {
+"woman": [
+"Clap for me, everyone! I'm so much better with clapping.",
+"I know this song, like, backwards. Watch me.",
+"Ooh, wait, I need to do my stage face.",
+"You're going to love my singing, sweetie. Everyone does.",
+"Budge up, darlings, I need space for my big twirl."
+]
+},
+"check/artistry/risky": {
+"woman": [
+"I only know the chorus. Like, only the chorus.",
+"When I'm nervous I dance way too fast.",
+"Be honest, is my singing, like, awful?",
+"What if I do my best twirl and it's bored?",
+"I learned this dance yesterday. I'm so going to trip."
+]
+},
+"check/artistry/worked": {
+"woman": [
+"Did you see my twirl? Tell me you saw!",
+"It totally loved my song! I have a fan!",
+"I was singing and I got actual goosebumps!",
+"Encore? No? Okay, but I'd so do one.",
+"Let's all dance like that tonight! I'll teach you."
+]
+},
+"check/artistry/failed": {
+"woman": [
+"Nooo, I forgot the steps! I never forget the steps!",
+"It didn't like my singing. Like, at all.",
+"That note was so ugly. I'm sorry, everyone.",
+"Ugh, tough crowd. I gave it my best dance.",
+"I was watching my hair swing and lost the beat."
+]
+},
+"check/athletics/likely": {
+"woman": [
+"Hair up first. Then muscles.",
+"I dance all night, so my legs are super strong.",
+"People never guess how much I can lift. Watch.",
+"Running, climbing, whatever. I'm totally up for it.",
+"I'm about to get so sweaty. Don't look, sweetie."
+]
+},
+"check/athletics/risky": {
+"woman": [
+"My arms are, like, already shaking.",
+"I skip morning training, okay? This could go badly.",
+"If I fall in mud, we never speak of it.",
+"Can't we get someone with stronger arms? No? Ugh.",
+"Please don't slip, please don't slip. Ew, sweaty palms."
+]
+},
+"check/athletics/worked": {
+"woman": [
+"Sweaty, puffed and gorgeous. I did it!",
+"They always hand me the light stuff. Not any more!",
+"My legs are jelly, but, like, happy jelly.",
+"All that muscle, and I didn't chip a single nail!",
+"I climb, I lift, I glow. Any questions?"
+]
+},
+"check/athletics/failed": {
+"woman": [
+"I used, like, every muscle. It wasn't enough.",
+"Okay, I'm totally training with you tomorrow.",
+"I slipped! Why did I put on hand cream?",
+"I'm so out of breath, and for what?",
+"Too heavy! Sooo too heavy! I give up."
+]
+},
+"check/cooking/likely": {
+"woman": [
+"Pinch of salt, bit of butter. Yum, seriously.",
+"Tie your hair back, sweetie, we're cooking!",
+"I never let anything burn. Smoke ruins my hair.",
+"I'm so making extra. Somebody here needs feeding up.",
+"Ooh, I want this to be pretty and tasty."
+]
+},
+"check/cooking/risky": {
+"woman": [
+"I always get bored and let the pan burn.",
+"Is this spice, like, sweet or super hot?",
+"Bad food gives you spots, and I can't tell.",
+"Usually I just, like, decorate the food.",
+"I got distracted chatting. Did I salt this already?"
+]
+},
+"check/cooking/worked": {
+"woman": [
+"Oh my days, taste this! It's sooo good!",
+"I cooked that! Me! And it's yummy!",
+"It smells so good I'd wear it.",
+"Not too salty, not burnt. I'm so happy!",
+"Grumpiest person gets the first spoonful. Come here, you!"
+]
+},
+"check/cooking/failed": {
+"woman": [
+"Ew, ew, ew! Way too much salt!",
+"Sweetie, don't swallow that. I cooked it wrong.",
+"I made it so pretty, and it tastes like feet.",
+"I'm so sorry, I really wanted to feed everyone.",
+"Yuck! It's all lumps! Who wants lumps?"
+]
+},
+"check/crafting/likely": {
+"woman": [
+"If I can braid hair, I can totally braid rope.",
+"Everyone thinks I can't saw. I so can.",
+"I'm sanding it too. Splinters are the worst.",
+"Measure, mark, saw. See? I do listen.",
+"This needs a makeover, and I've got a hammer."
+]
+},
+"check/crafting/risky": {
+"woman": [
+"I'm going to hit my thumb. I just know it.",
+"My knots always come undone. Like, always.",
+"Which nails are the strong ones? They're all cute.",
+"Ugh, this wood's so going to crack on me.",
+"Stuff I build looks amazing, then it falls down."
+]
+},
+"check/crafting/worked": {
+"woman": [
+"I built that! With, like, wood and everything!",
+"Give it a wiggle! My knots are so tight!",
+"It's so sturdy! Can I paint it pink?",
+"No splinters, no wobble. I'm obsessed.",
+"Bestie, I'm making you a shelf when we're home."
+]
+},
+"check/crafting/failed": {
+"woman": [
+"The rope snapped! I hate this rope!",
+"There's glue on everything except the joint. Ugh.",
+"It's so wonky. Why did I hammer it so wonky?",
+"I was busy making it pretty. It needed more nails.",
+"Can somebody pull these nails out? I did it wrong."
+]
+},
+"check/doctor/likely": {
+"woman": [
+"Hiii, I'm your healer today. You're going to feel amazing.",
+"I'll tie the bandage in a bow. Healing should be cute.",
+"Ooh, this ointment's so good. I use it on my lips.",
+"Chat to me while I bandage. Tell me gossip.",
+"Deep breath, babe. Medicine first, then compliments."
+]
+},
+"check/doctor/risky": {
+"woman": [
+"Blood makes me, like, really dizzy. Somebody stand close.",
+"What if my bandage just slides right off?",
+"I know face creams, not fevers. This is scary.",
+"Please get better. Please don't let me mess up.",
+"Is that too much medicine? Like, way too much?"
+]
+},
+"check/doctor/worked": {
+"woman": [
+"Look who's feeling better! Hi, gorgeous!",
+"My bandage worked, and it's honestly so stylish.",
+"No way, I actually healed it! I need to sit down.",
+"Rest, water, early nights. Healer's orders, babe.",
+"Aww, you've got your sparkle back! Keep taking that medicine!"
+]
+},
+"check/doctor/failed": {
+"woman": [
+"The bandage fell off. Like, immediately.",
+"I hate this. I really wanted to make it better.",
+"That was the wrong ointment, wasn't it? Oh no.",
+"Don't be nice to me. The medicine didn't work.",
+"Can we find it a proper healer? Like, now?"
+]
+},
+"check/intimidation/likely": {
+"woman": [
+"Watch this. I've got the meanest eyebrow ever.",
+"I'm using the look I give boring people.",
+"Babe, move. You really don't want me cross.",
+"Time for my scary voice. It's, like, super low.",
+"My glare clears a whole bathhouse. This'll be quick."
+]
+},
+"check/intimidation/risky": {
+"woman": [
+"What if I glare and it doesn't even care?",
+"I'm way too friendly for threats. It's a real problem.",
+"My voice goes all squeaky when I shout at people.",
+"Everybody look mean with me? Please? I need help.",
+"I keep wanting to smile. Scary people don't smile."
+]
+},
+"check/intimidation/worked": {
+"woman": [
+"Whoa, my scary face actually works!",
+"One glare! One! I feel so powerful!",
+"Aw, don't be frightened, babe. I'm finished now.",
+"That's the glare that saves my seat at breakfast.",
+"Did I sound mean? Like, properly mean? Yesss!"
+]
+},
+"check/intimidation/failed": {
+"woman": [
+"Not even a bit scared of me. How embarrassing.",
+"I ran out of threats after, like, one.",
+"My angry voice came out all cute. I hate that.",
+"Fine, somebody grumpier try. Scaring isn't my thing.",
+"I did the scary stare, and it got bored. Bored!"
+]
+},
+"check/leadership/likely": {
+"woman": [
+"Listen up, besties! I'm in charge, and it'll be fun!",
+"I organise, like, every party. I can organise this.",
+"Quiet ones, tell me your ideas first. Then I'll decide.",
+"Eyes on me, gorgeous people! Here's the plan.",
+"When I say now, we all go. Cute? Cute."
+]
+},
+"check/leadership/risky": {
+"woman": [
+"I've got half a plan. Like, the fun half.",
+"Nobody listens when I'm serious. Please listen this time.",
+"I change my mind a lot. That's bad for orders.",
+"If I start waffling, somebody else take over, yeah?",
+"I've never bossed anybody about before. Only about shoes."
+]
+},
+"check/leadership/worked": {
+"woman": [
+"My plan worked! My actual plan!",
+"Bossy looks so good on me.",
+"Group hug! You followed that plan perfectly!",
+"Giving orders is so fun! Can I do it tomorrow?",
+"See what happens when you lot do as I say?"
+]
+},
+"check/leadership/failed": {
+"woman": [
+"I told everybody different things. That's my bad.",
+"Worst plan ever. Who let me be in charge?",
+"Did anyone even hear my orders? Like, anyone?",
+"I wanted to be a good leader. I feel awful.",
+"I gave the signal too early. I got impatient, sorry."
+]
+},
+"check/lore/likely": {
+"woman": [
+"I read the old legends for the romance. I know this.",
+"Boring book, amazing gossip. I remember every page.",
+"Old kings had so much drama. Ask me anything.",
+"Hang on, I've read about this! I actually have!",
+"Everyone thinks I only look at the pictures. I read."
+]
+},
+"check/lore/risky": {
+"woman": [
+"History's so boring, I skipped all the dates.",
+"Old words all sound the same to me. Help?",
+"I borrowed that book for the cover. I'm worried now.",
+"What if the legend's, like, completely made up?",
+"I know who kissed who. The history bit's, like, blurry."
+]
+},
+"check/lore/worked": {
+"woman": [
+"The book was right! Reading is so underrated!",
+"Who knew ancient gossip could be this useful?",
+"I remembered a whole legend! Ask me another one!",
+"Clever and gorgeous. That was chapter nine, by the way.",
+"I'm telling everyone that legend at bedtime. With voices."
+]
+},
+"check/lore/failed": {
+"woman": [
+"Wrong legend! That was, like, a completely different legend.",
+"That book lied to me. I carried it everywhere!",
+"I said the ancient word wrong, didn't I? So embarrassing.",
+"Should've read the boring chapters too. Lesson learned.",
+"Now everyone'll think I can't read. I can!"
+]
+},
+"check/magic/likely": {
+"woman": [
+"Ooh, tingles! The spell's ready, and so am I.",
+"Magic loves confidence, and I've got loads.",
+"Stand back, babes, this spell needs room to shine.",
+"I practise this spell in the mirror every morning.",
+"I'm thinking pink. This spell feels pink."
+]
+},
+"check/magic/risky": {
+"woman": [
+"This spell gives me the creeps, like, seriously.",
+"If I turn anybody green, I'll fix it. Promise.",
+"I always giggle halfway through a spell. That's bad.",
+"My magic gets moody, and today it's really moody.",
+"Which finger do I point? Magic's so fussy!"
+]
+},
+"check/magic/worked": {
+"woman": [
+"Magic! I did magic! Did you feel that?",
+"That spell was gorgeous. I want to live in it.",
+"Hey, grumpy, want me to teach you that spell?",
+"My whole body's buzzing. Best spell ever!",
+"First try! The magic likes me!"
+]
+},
+"check/magic/failed": {
+"woman": [
+"Where did my spell go? Like, where?",
+"Is everybody still the right colour? That spell went weird.",
+"Magic, we talked about this! You promised!",
+"I feel so flat now. That spell took everything.",
+"I asked for sparkles and got, like, one sad puff."
+]
+},
+"check/melee/likely": {
+"woman": [
+"Rings on or off for punching? On. Definitely on.",
+"I hit way harder than people expect. Ready?",
+"Rule one, nobody hits my face. Let's fight.",
+"Let me have this fight. I've got energy to burn.",
+"Quick little jab, then a big one. Easy."
+]
+},
+"check/melee/risky": {
+"woman": [
+"I'm going to get a black eye, aren't I?",
+"My punches are, like, basically pats.",
+"If I lose this fight, we're still besties, right?",
+"I'm scared of getting hit. There, I said it.",
+"Somebody remind me, thumb outside the fist? Outside?"
+]
+},
+"check/melee/worked": {
+"woman": [
+"I won the fight, and my face is perfect!",
+"Boom! Did you see that punch? Boom!",
+"No hard feelings, babe. You fought great.",
+"I hit it, like, properly hard! I'm shaking!",
+"Next time someone calls me delicate, tell them about that fight."
+]
+},
+"check/melee/failed": {
+"woman": [
+"It won. I lost a fight, and I'm so cross.",
+"I swung and missed. By, like, a mile.",
+"Can somebody else hit it? My arms are done.",
+"I shut my eyes mid punch. Why do I do that?",
+"Losing a fight feels horrible. Hug me, somebody?"
+]
+},
+"check/mining/likely": {
+"woman": [
+"Give me the pickaxe. I've got so much energy today!",
+"Maybe there's crystals! Like, pink ones! Let me dig!",
+"Rock dust washes off, you know. Let's dig!",
+"Stone always has a weak spot. Found it, bestie.",
+"I even put a ribbon on my pickaxe. We're ready."
+]
+},
+"check/mining/risky": {
+"woman": [
+"Pickaxes are so heavy! I can barely swing this.",
+"Do rocks, like, give a warning before they fall?",
+"I'm super nervous about digging. Chat to me, somebody?",
+"I only know shiny rocks. This digging could go badly.",
+"Stand way back! My pickaxe goes everywhere!"
+]
+},
+"check/mining/worked": {
+"woman": [
+"Hello, I'm a miner now. Get me a cute helmet.",
+"Crack! Ohhh, that was the best sound ever!",
+"We did it! My pickaxe and I deserve a bath.",
+"Bye bye, boring rock! That was so satisfying!",
+"Who needs a gym? I've got a pickaxe, and I won!"
+]
+},
+"check/mining/failed": {
+"woman": [
+"All that digging, and I just got filthy.",
+"Stupid rock! It didn't even crack!",
+"The pickaxe bounced. Like, it actually bounced!",
+"I picked the worst spot to dig. Sorry, besties.",
+"Digging gave me blisters and, like, nothing else."
+]
+},
+"check/nature/likely": {
+"woman": [
+"I know my plants. Half of them are in my creams.",
+"Fresh petals, never brown ones. That's the rule.",
+"Mint, rose, lavender. I know what everything's good for.",
+"Somebody hold my flowers. I need the roots too.",
+"Good mud fixes everything. I'd put it on my cheeks."
+]
+},
+"check/nature/risky": {
+"woman": [
+"Is that the calming leaf or, like, the itchy one?",
+"I only pick flowers because they're cute. This is scary.",
+"I've killed every plant I ever owned. Sorry in advance.",
+"Berries stain everything, and they might not even work.",
+"I picked those herbs ages ago. They could be useless."
+]
+},
+"check/nature/worked": {
+"woman": [
+"Yay, flowers! Flowers fixed it! I love flowers!",
+"That leaf was amazing! I'm putting it in my bath.",
+"See, grumpy? Picking herbs isn't a waste of time.",
+"Thank you, little root! You're a star!",
+"It worked! I'm growing loads of that by my window."
+]
+},
+"check/nature/failed": {
+"woman": [
+"Itchy! That was so the itchy leaf!",
+"Those herbs did, like, absolutely nothing.",
+"I mixed up my mushrooms. They all wear the same hat!",
+"I need a gardener friend. My herbs were useless.",
+"Petals everywhere, and it didn't help one bit. I'm gutted."
+]
+},
+"check/negotiation/likely": {
+"woman": [
+"Let's talk! What would make you happy? Like, honestly?",
+"Compliment, smile, offer. It works at every market.",
+"I'm asking for more than we need. Cheeky, I know!",
+"Nobody mention money yet. We're still making friends.",
+"I'll pretend I'm walking off. They always call me back."
+]
+},
+"check/negotiation/risky": {
+"woman": [
+"I get bored of haggling and just pay. It's bad.",
+"That's my best offer, and it's, like, embarrassing.",
+"It's going to say no. I hate hearing no.",
+"I can't do sums and smile together. Wish me luck.",
+"When I want something, it shows. I'm awful at bargaining."
+]
+},
+"check/negotiation/worked": {
+"woman": [
+"Deal! Ohhh, I love that word! Deal!",
+"We agreed on everything! We should do lunch!",
+"Such a bargain! I'm taking you all shopping!",
+"You were so nice to bargain with. Mwah!",
+"I asked for extra, and I got extra!"
+]
+},
+"check/negotiation/failed": {
+"woman": [
+"No deal? But I was being so charming!",
+"I offered loads! It just, like, wasn't interested.",
+"I talked too much and the bargain went cold.",
+"Did it want compliments or coins? I guessed badly.",
+"Rude! That was a super generous offer!"
+]
+},
+"check/ranged/likely": {
+"woman": [
+"One eye shut, tongue out. That's my aiming look.",
+"Shh, bestie. I never chat when I'm aiming.",
+"Bet you breakfast I hit it. Like, dead centre.",
+"From here I won't even get dusty. Ready, aim...",
+"Ooh, moving my fringe, then I'm taking the shot."
+]
+},
+"check/ranged/risky": {
+"woman": [
+"It's so far away! Who aims at that?",
+"My lashes get in the way when I aim. Help.",
+"Am I aiming too high? It looks too high.",
+"Wind, stop it! I'm a bad enough shot already!",
+"Don't laugh if I miss, bestie. I'll cry."
+]
+},
+"check/ranged/worked": {
+"woman": [
+"Bullseye! Somebody paint my portrait!",
+"I hit it! I'm, like, an eagle! A cute eagle!",
+"That shot was so clean. I've got shivers.",
+"Who said I never concentrate? I hit it!",
+"Perfect shot! Can we do a little cheer?"
+]
+},
+"check/ranged/failed": {
+"woman": [
+"Missed! By so much! I'm actually blushing!",
+"Hey, no giggling! The wind took my shot!",
+"Can I have another go? That shot didn't count.",
+"I was posing, not aiming. My fault, darlings.",
+"My bracelet caught just as I let go. Missed!"
+]
+},
+"check/roguery/likely": {
+"woman": [
+"I've got a hairpin for every lock in the world.",
+"Everyone act natural. I'm going to fib so sweetly.",
+"Bat the lashes, slip a hand in. So easy.",
+"I sneak in after parties all the time. Nobody wakes.",
+"Bestie, make a fuss over there. I've got sly fingers."
+]
+},
+"check/roguery/risky": {
+"woman": [
+"I'm too honest to lie well. It's a curse.",
+"I've only got one good hairpin left. Locks eat them.",
+"Me, sneaky? Everyone notices me! That's the problem!",
+"My whisper is so loud! We're going to get caught!",
+"I'm about to cheat, and my heart's going crazy."
+]
+},
+"check/roguery/worked": {
+"woman": [
+"Sly, silent and stunning. That's me, besties!",
+"It believed every word! I said such rubbish!",
+"My hairpin trick worked! I'm keeping that one forever!",
+"I sneaked! I was quiet! Me! For, like, ages!",
+"I tricked it, and I'm not even sorry. Oops."
+]
+},
+"check/roguery/failed": {
+"woman": [
+"Busted! Quick, everybody look innocent!",
+"My lie had, like, a massive hole in it.",
+"I sneezed! Who sneezes while they're sneaking?",
+"My best hairpin snapped. I hate picking locks.",
+"I got all flustered, and it knew I was fibbing."
+]
+},
+"check/smithing/likely": {
+"woman": [
+"I fix my own earrings. Metal likes me.",
+"File it slowly, or you get ugly edges.",
+"Give me the big hammer! I want sparks!",
+"Warm metal bends like anything. I make bracelets, bestie.",
+"Once it's filed, I'm polishing it till it shines."
+]
+},
+"check/smithing/risky": {
+"woman": [
+"I've only ever bent hairpins. This metal's serious.",
+"Hot metal's so scary. Nobody laugh if I scream.",
+"One bad tap and that metal's going to crack.",
+"Which end of the tongs gets hot? Like, both?",
+"My filing's all wobbly today. Don't expect much."
+]
+},
+"check/smithing/worked": {
+"woman": [
+"The metal bent! I'm, like, stronger than iron!",
+"Look at that shine! I filed that! Me!",
+"Hammered it, nailed it! Sparks so suit me.",
+"Soot on my nose, and the metal did as I asked.",
+"My hammering worked! Bring me all your broken buckles!"
+]
+},
+"check/smithing/failed": {
+"woman": [
+"I bent it the ugly way. Can metal unbend?",
+"Clang, clang, clang, and nothing. My poor ears.",
+"The file slipped. Now there's a horrible big scratch.",
+"Metal hates me today. It wouldn't bend at all.",
+"I got impatient and hammered it cold. Stupid, stupid."
+]
+},
+"check/spirit/likely": {
+"woman": [
+"Heyyy, spirits! It's me again! Got a minute?",
+"I always thank the spirits before I ask. Manners, darling.",
+"Spirits love a bit of perfume. I brought the good one.",
+"My prayers are, like, super chatty. They don't mind.",
+"Shush a sec, I'm praying."
+]
+},
+"check/spirit/risky": {
+"woman": [
+"Do spirits get, like, annoyed if you yawn?",
+"I don't know any proper prayers. Can I just chat?",
+"The spirits are so ignoring me lately. I'll pray anyway.",
+"Ghosts freak me out. Somebody pray with me?",
+"I haven't prayed in ages. This is so awkward."
+]
+},
+"check/spirit/worked": {
+"woman": [
+"The spirits like me! They actually like me!",
+"Mwah! That's for you, spirits! Thank you!",
+"Somebody up there heard my prayer. I'm welling up.",
+"I prayed for, like, two seconds, and they came through!",
+"I owe the spirits flowers. Big, expensive ones."
+]
+},
+"check/spirit/failed": {
+"woman": [
+"Hellooo? Spirits? Nobody? Wow.",
+"I got bored mid prayer, and they so noticed.",
+"My prayer went nowhere. I'm a bit hurt, honestly.",
+"Did I upset the spirits? I was being nice!",
+"Fine, somebody holier can pray. I've tried."
+]
+},
+"check/survival/likely": {
+"woman": [
+"Camping's gross, but I'm weirdly good at it.",
+"I braid all my own snares. They're super strong.",
+"I'm so nosy, I'm great at following tracks.",
+"Pass the flint, darling. I hate being cold.",
+"I learned fires because I like hot baths. Stand back."
+]
+},
+"check/survival/risky": {
+"woman": [
+"I'm an indoors person. This snare might be rubbish.",
+"Which side does moss grow on? I've forgotten.",
+"My campfires go out if you, like, look at them.",
+"Tracks all look like mud to me. I'm worried.",
+"I packed face cream and forgot the flint. Don't shout."
+]
+},
+"check/survival/worked": {
+"woman": [
+"I'm so outdoorsy now! Who even am I?",
+"My snare held! Take that, wilderness!",
+"Followed those tracks perfectly, and I'm still fabulous.",
+"So camping tricks do come in handy. I take it back.",
+"I tracked it all by myself! Somebody fetch me a medal!"
+]
+},
+"check/survival/failed": {
+"woman": [
+"The fire went out. I want my own bed.",
+"I hate the wild, and the wild hates me.",
+"My knot just, like, slid open. Traitor.",
+"Smoke in my eyes, and still no fire! Not fair!",
+"My tinder's soggy and I'm freezing. I want a blanket."
+]
+},
+"check/tailoring/likely": {
+"woman": [
+"Needle, thread, me. Finally, something I love!",
+"I take in all my own sleeves. This is nothing.",
+"Ooh, what colour thread? Gold? I'm saying gold.",
+"Tiny stitches, or it looks cheap. That's my rule.",
+"Pins in my mouth, so don't make me laugh!"
+]
+},
+"check/tailoring/risky": {
+"woman": [
+"I can pick fabrics. Sewing them is, like, different.",
+"These scissors are so blunt! I could cry.",
+"My stitches come out huge when I'm stressed. I'm stressed.",
+"Leather's so stubborn. My needle's going to hate this.",
+"I can't thread this needle. My lashes keep getting tangled."
+]
+},
+"check/tailoring/worked": {
+"woman": [
+"Look at that seam! I could open a shop!",
+"Stitched, snipped, stunning. Next customer, darling!",
+"I sewed that so neatly, I want to hug it.",
+"That hem's perfect! Line up, I'm doing all of yours!",
+"You can't even see the stitches! Go on, look!"
+]
+},
+"check/tailoring/failed": {
+"woman": [
+"I'd never wear that. My stitching's a crime.",
+"Snip, and, oh no. I cut too much.",
+"The thread's in one giant knot. I'm so upset.",
+"It ripped! My poor, lovely seam!",
+"I rushed the hem, and it shows. I hate that."
+]
 }
 },
 "own": {

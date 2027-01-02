@@ -4218,6 +4218,1350 @@
 "I want to swim where I can't see the bottom.",
 "Somebody told me to settle down. I felt quite ill."
 ]
+},
+"check/alchemy/likely": {
+"man": [
+"This powder spits sparks. I've been saving it!",
+"Can I hold the bottle while it boils?",
+"I learnt this mix the hot way. It works.",
+"Smells like lightning. That's how you know!",
+"Short fuse, please. Long ones make me yawn."
+],
+"woman": [
+"Lean in! You'll miss the fizz from there.",
+"I'll pour it fast. Slow is so dull.",
+"This brew will work. I'm almost sad about that.",
+"What's the strongest acid we've got? That one!",
+"My tongue's tingling from the fumes. Perfect!"
+]
+},
+"check/alchemy/risky": {
+"man": [
+"This could blow up! Who wants to stand with me?",
+"One wrong drop and we're all airborne. Ready?",
+"Never mixed these before. My heart's going mad!",
+"The label says never shake it. I've shaken it.",
+"I might lose my eyebrows again. Pour!"
+],
+"woman": [
+"Is it meant to hiss before I've opened it?",
+"Bad odds, angry bottle. I feel so awake!",
+"Somebody told me never to heat this one. Let's see.",
+"If the flask cracks, I'm running through the smoke.",
+"I honestly don't know what this powder does. Lovely!"
+]
+},
+"check/alchemy/worked": {
+"man": [
+"It worked! Did you feel that fizz in your teeth?",
+"Right mix, first go. Can I double it now?",
+"My fingers are still buzzing from that potion!",
+"One more drop would've blown us up. Perfect potion!",
+"Good brew. I wanted a bigger bang, though."
+],
+"woman": [
+"I never measured a drop, and it worked!",
+"It worked! Who's got something stronger to mix?",
+"Lovely stuff! Keep the leftover powder. I've got plans tonight.",
+"They said I was too reckless for potions. Ha!",
+"Smell that? That's a potion that nearly didn't work!"
+]
+},
+"check/alchemy/failed": {
+"man": [
+"Wrong powder! Wow, my ears are ringing!",
+"It fizzled. I'd braced for a bang and everything.",
+"I skipped the stirring. Stirring's the boring bit.",
+"That potion failed, and I'm wide awake. Sorry, all.",
+"Don't sniff the bottle! I did. Everything's spinning!"
+],
+"woman": [
+"The mix went bad. I poured from too high up.",
+"I should've read the label. Properly, I mean.",
+"Ugh, that stench! My brew's gone completely wrong.",
+"Too much acid. I always want one more drop.",
+"I put both bottles in at once. You're meant to take turns."
+]
+},
+"check/animal-handling/likely": {
+"man": [
+"I'll go close enough to feel its breath.",
+"No rope, no gloves. It'll come to me.",
+"I've ridden worse than this bareback. Watch!",
+"Easy now. You and I both hate fences.",
+"I watch the ears. Teeth come second."
+],
+"woman": [
+"Can I ride it once it's calm?",
+"Let it sniff me. This is the best bit!",
+"I'll feed it from my bare hand. No, really.",
+"Shh, shh. I'm only slow for you.",
+"It'll calm down. I hope not too much!"
+]
+},
+"check/animal-handling/risky": {
+"man": [
+"It could have my arm off. I'm still petting it.",
+"I've no treats left. Just me. Hello!",
+"If it charges, I'm jumping on its back!",
+"I only make friends with things that chase me. Hello, you!",
+"I've brought no lead and no plan. Come here, you!"
+],
+"woman": [
+"Everyone says never look them in the eye. I'm looking.",
+"Wild ones usually throw me. I do love the flying.",
+"Please don't bite. Or do it quickly!",
+"My whistle only ever makes them angrier. Here goes.",
+"How do I soothe it when my own heart's galloping?"
+]
+},
+"check/animal-handling/worked": {
+"man": [
+"It let me touch it! My hand's shaking!",
+"It's calm now. I sort of miss the danger.",
+"Good, gentle now. Want to race me?",
+"I was right by its teeth! Friends now!",
+"Soft voice, slow steps. It worked, but what torture!"
+],
+"woman": [
+"It trusts me! Me, of all reckless people!",
+"Who wants to stroke it next? Go on, dare you.",
+"We get along. Neither of us likes a lead.",
+"It's settled! I can still feel its breath on me.",
+"They only ever let me near quiet ponies. Look now!"
+]
+},
+"check/animal-handling/failed": {
+"man": [
+"I spooked it. I always move too fast.",
+"It won't have me near it. Can I try again?",
+"No good. It could smell how excited I was.",
+"Back up slowly. I've only made it wilder!",
+"I got too close. I wanted to feel it breathe."
+],
+"woman": [
+"That was nearly my hand! It's not calming down.",
+"I tried to hug it. Hugging was too soon.",
+"It wanted quiet. I've never been any good at quiet.",
+"Sorry, wild thing. I came at you head on.",
+"I forgot the first rule. Never grin at them."
+]
+},
+"check/artistry/likely": {
+"man": [
+"I'll dance it on one foot. Two's too easy.",
+"Somebody throw me knives! I juggle when I sing.",
+"I've sung this hanging off a bell tower. Ready!",
+"There's a high note coming. I'm going to leap at it!",
+"Clap faster! I want to dance this at a gallop."
+],
+"woman": [
+"I know a tune that's all drums and falling.",
+"Quick, a stage! Something high and wobbly!",
+"I'll make up the last verse as I go.",
+"My stomach's jumping. That's when I sing best!",
+"I do a backflip in the chorus. Stand clear!"
+]
+},
+"check/artistry/risky": {
+"man": [
+"I only know half this song. I'll jump the gap!",
+"Singing scares me more than cliffs do. Brilliant!",
+"I've never danced this without falling off something.",
+"It might hate my singing. Ooh, I feel sick. Good sick.",
+"No practice, no tune, no way back. Music!"
+],
+"woman": [
+"My voice cracks on the high bit. I'm going high.",
+"What rhymes with danger? Quick, I'm about to start!",
+"I can't keep a beat. I always speed up.",
+"I might forget every word. My knees are tingling!",
+"Somebody hum me the first note. I've lost it already."
+]
+},
+"check/artistry/worked": {
+"man": [
+"I hit the high note! It's like jumping off a roof!",
+"It liked my dancing! Again, but faster?",
+"I changed the tune halfway and it still worked!",
+"It really listened to me sing. I've got goosebumps!",
+"That song worked! Next time I'm singing it upside down."
+],
+"woman": [
+"I made up that whole verse! It loved it!",
+"Did you hear? I nearly lost the tune twice!",
+"My dance went down well. My legs are still fizzing!",
+"I'd take a bow, but I'd rather do another.",
+"My song got through! I was shaking from the very start!"
+]
+},
+"check/artistry/failed": {
+"man": [
+"Nobody's ever hated my dancing that quickly!",
+"I sang it far too fast. Slow songs itch.",
+"Wrong song. My face is burning! What a feeling!",
+"I added a spin. The dance didn't need a spin.",
+"I forgot the words and shouted the rest. It noticed."
+],
+"woman": [
+"My mind went blank in the second verse. What a drop!",
+"That's the worst I've ever sung. Can I go again?",
+"I should've learnt the words. I like not knowing.",
+"It didn't care for my song. I'd rather be chased.",
+"Out of tune, out of breath, and no applause."
+]
+},
+"check/athletics/likely": {
+"man": [
+"Don't give me the rope. I'll climb without.",
+"Race me! No? I'll race myself, then.",
+"What's the hardest way up? I'll take that.",
+"I'll take a run at it. A long one!",
+"Somebody count how long I can hang by my fingers!"
+],
+"woman": [
+"I'll lift one handed. Using both is cheating.",
+"Chalk on my palms, wind behind me. Let me go!",
+"I've done harder jumps than this in the dark.",
+"Can I push off your shoulders? I want more height.",
+"I never stretch. I like my muscles to get a surprise."
+]
+},
+"check/athletics/risky": {
+"man": [
+"I don't think I can jump that far. I'm jumping!",
+"My grip's slippery already. Oh, this is good!",
+"What's the longest fall anyone's walked away from? Just asking.",
+"I've never lifted that much. My arms want to know.",
+"No warming up. If I think, I'll stop."
+],
+"woman": [
+"My foot always slips on the last bit. Always!",
+"I'll probably land badly. I know how to roll.",
+"They always said I'd break my neck climbing. Maybe today!",
+"My legs are trembling! Fright or fun, I can't tell.",
+"This needs more muscle than I've got. Long run up, then!"
+]
+},
+"check/athletics/worked": {
+"man": [
+"Both feet left the ground! I did it!",
+"I nearly lost my grip! I'm doing it again!",
+"Every muscle's singing! What else can I climb?",
+"Made it, by a fingertip! That's the best way!",
+"Done, and I'm not even puffed. Find me something harder."
+],
+"woman": [
+"I slipped and still made it! Oh, my heart!",
+"I was always told to climb down. Look, I made it!",
+"Got there! I thought my shoulder was going to pop!",
+"I made that jump with my eyes wide open! Terrifying!",
+"I was strong enough! Load something heavier on me!"
+]
+},
+"check/athletics/failed": {
+"man": [
+"I jumped too early. I can never wait.",
+"I let go too soon. Flying was nice, though.",
+"Down I came. Is my grin still on?",
+"Not strong enough! I hate that more than falling.",
+"I ran at it too hard and couldn't stop."
+],
+"woman": [
+"I missed my hold. My stomach's still up there!",
+"My arms quit before I did. Traitors!",
+"I was showing off. One hand wasn't enough.",
+"One more run at it? My legs say no.",
+"I slipped! For a moment I thought... wow."
+]
+},
+"check/cooking/likely": {
+"man": [
+"Hotter! I want flames up over the pan!",
+"I've tasted every odd mushroom going. I can cook this.",
+"How much pepper can you lot take? More?",
+"I toss the pan high. Mind your heads!",
+"It'll taste wonderful. It might make you sweat."
+],
+"woman": [
+"I brought the chillies the cook won't touch.",
+"I never use a lid. I like it spitting at me.",
+"Smell that pepper? My nose is running! Lovely!",
+"I'll cook it over the biggest fire we can make.",
+"I know when it's done. Just before it burns!"
+]
+},
+"check/cooking/risky": {
+"man": [
+"I can't tell if this is poisonous. Spoon, please!",
+"I've only ever cooked for a dare. Dare me?",
+"It'll be burnt or it'll be raw. Let's find out!",
+"I get bored and turn the fire up. Somebody stop me.",
+"This might make us ill. Who's tasting it with me?"
+],
+"woman": [
+"That's far too much chilli. In it goes!",
+"I never learnt to simmer. I only know boil.",
+"Boiling fat, and me in a hurry. What could happen?",
+"Nobody lets me near the kitchen fire. You'll see why!",
+"I'm guessing at the salt. My pulse is racing!"
+]
+},
+"check/cooking/worked": {
+"man": [
+"It's delicious! My tongue's on fire and it's delicious!",
+"Cooked just right. One more second and it'd have burnt!",
+"That came out perfect! I never tasted it once.",
+"I cooked that! Next time, something that might kill us.",
+"Good and hot! Who dares take a bigger bite?"
+],
+"woman": [
+"Mmm! That pepper kicks like a horse!",
+"Cooked right through! I hardly dared lift the lid.",
+"I threw everything in, and it tastes amazing!",
+"Tasty! Who knew a hot pan could thrill me?",
+"Burnt my tongue checking. It's good! Worth it."
+]
+},
+"check/cooking/failed": {
+"man": [
+"Burnt. I wanted bigger flames, and I got them.",
+"Don't eat that! I can't feel my lips.",
+"I looked away to watch the sparks. It's ruined.",
+"Too much pepper! I can't stop crying. Try some?",
+"It's still raw. Waiting for a pot is torture."
+],
+"woman": [
+"It tastes awful! Go on, have a lick.",
+"I threw in a herb I'd never met. Bad herb.",
+"Disgusting. I've eaten beetles with more flavour.",
+"Charcoal. I should've stirred, not danced about.",
+"My stomach's making noises. Nobody else taste it!"
+]
+},
+"check/crafting/likely": {
+"man": [
+"Pass me nails. I'll hold them in my teeth.",
+"I build rope bridges for fun. This I can do.",
+"I test my woodwork by jumping on it.",
+"Saw away from yourself, they say. Where's the fun?",
+"Good strong rope! I'd swing off a cliff on this."
+],
+"woman": [
+"Two nails will do. Three takes the thrill out.",
+"Who needs a ladder? I hammer better hanging off things.",
+"I've built a raft for rapids. I can build this.",
+"Toss me the hammer. No, properly, throw it!",
+"My knots have held me over some lovely drops."
+]
+},
+"check/crafting/risky": {
+"man": [
+"This rope's frayed. I'm using it anyway!",
+"I hammer too fast and hit my fingers. Ready?",
+"One bad cut and it all comes down. I'm tingling!",
+"My last raft sank under me. Hand me the nails!",
+"It wants careful measuring. Oh, we're in trouble."
+],
+"woman": [
+"I've got four nails and a wild idea.",
+"It'll wobble. I like a wobble. Rope, please!",
+"I never did learn the safe knot. Only the quick one.",
+"Will my planks take any weight? I'll stand on them first.",
+"Glue takes all night to dry. I'll give it a minute."
+]
+},
+"check/crafting/worked": {
+"man": [
+"My nails are holding! Let me bounce on it!",
+"Not one nail bent! I was going so fast!",
+"I'd hang over a waterfall from that knot!",
+"Built it! Now, who'll help me build a catapult?",
+"It creaked, and I thought, here we go! But it's holding."
+],
+"woman": [
+"Solid! I was rather hoping for a wobble.",
+"The pegs are tight! I can't shake them loose.",
+"That saw missed my thumb by a hair! All done!",
+"Hammered and holding! Can I be first to climb on?",
+"Sturdy, and I made it! I usually just break things."
+]
+},
+"check/crafting/failed": {
+"man": [
+"The wood snapped! Ha, that made me jump! Sorry.",
+"I only used half the nails. I wanted it exciting.",
+"My knot slipped. Glad I wasn't dangling from it!",
+"I hurried the sawing. Now it won't hold a thing.",
+"Loose boards, bent nails. I'd still walk across it."
+],
+"woman": [
+"There goes the hammer! I swung it far too hard.",
+"The rope gave way. What a horrible, wonderful sound!",
+"Measure twice, they told me. I didn't even once.",
+"It won't stay up. Building needs somebody patient.",
+"I split the plank. Can we try it without planks?"
+]
+},
+"check/doctor/likely": {
+"man": [
+"Bandages I know. I've worn most of them.",
+"Two fingers on the pulse. Ooh, mine's quicker!",
+"Bitter medicine, big gulp, done. Be brave with me.",
+"Every bone I've broken taught me something. Let me in.",
+"I know this ointment well. I buy it by the bucket."
+],
+"woman": [
+"I've had splints on both legs. Trust me.",
+"Let me clean it. The sting wakes you up!",
+"Who's got the strong ointment, the one that burns?",
+"I always carry bandages. You've seen how I live.",
+"Healers chat while they sew. What's your worst fall?"
+]
+},
+"check/doctor/risky": {
+"man": [
+"I usually faint at this bit. Catch the needle!",
+"Healing's scarier than falling. Somebody's counting on me.",
+"What if I give it too much medicine? Oh, my stomach!",
+"I always picked my own stitches out early. Bad sign.",
+"I can't find a pulse. Is that my thumb?"
+],
+"woman": [
+"I know how bones break. Mending's the other half.",
+"This cure could fail. My mouth's gone dry!",
+"I've never sewn up anybody but me. Needle, quick!",
+"My bandages come undone when I run. Don't run.",
+"No healer for miles, only me. Doesn't that scare you?"
+]
+},
+"check/doctor/worked": {
+"man": [
+"The cure's taken! My own pulse won't settle down.",
+"Bandaged and better. Now go and do something silly.",
+"There! Healed! I do hope it leaves a scar.",
+"That stitch was a close one! It's mended, though!",
+"I healed it! Is this why healers never look bored?"
+],
+"woman": [
+"It's cured! Who needs cliffs?",
+"My splint's good! I ought to wear one myself.",
+"All better! Don't rest too long, you'll go mad.",
+"My needle never shook! The rest of me did.",
+"My patient pulled through! I've got to run about and yell!"
+]
+},
+"check/doctor/failed": {
+"man": [
+"The bandage slid off. I never sit still for knots.",
+"I can't cure it. I'd give it my luck if I could.",
+"My stitches came open. I rushed the last one.",
+"That medicine did nothing. I hate this kind of scared.",
+"It needs rest and a healer. I'm neither."
+],
+"woman": [
+"It's no better. I can laugh at my wounds, not these.",
+"Bad dose. I poured it like I was in a race.",
+"I pressed too hard on the sore bit. Sorry, sorry!",
+"The splint's come loose. Get it to a proper healer!",
+"Couldn't heal it. I don't want to joke about this one."
+]
+},
+"check/intimidation/likely": {
+"man": [
+"I'll stare it down from a nose away.",
+"Look in my eyes. I'm not the careful sort.",
+"I've shouted at thunderstorms. This is easier.",
+"One step closer. Then another. I love this game!",
+"Go on, call my bluff. I'd enjoy that."
+],
+"woman": [
+"I smile when I threaten. It scares people more.",
+"Do you know what I do for fun? Back off!",
+"Let me get closer. Glaring's no good from here.",
+"I don't scare. You do. Shall we begin?",
+"Watch it back away when I start laughing."
+]
+},
+"check/intimidation/risky": {
+"man": [
+"What if it growls back? Oh, I hope it does!",
+"I'm grinning too much to look frightening. Give me a moment.",
+"My threats always come out like invitations.",
+"I don't think my glare will do it. Closer, then!",
+"If my shouting makes it angry, scatter! Meet you after!"
+],
+"woman": [
+"I'm bluffing, and it probably knows. My ears are hot!",
+"Scaring things off isn't my habit. I poke them.",
+"My scary voice squeaks when I'm excited. I'm very excited.",
+"Suppose it doesn't back down? I certainly won't.",
+"I've never frightened anyone but my friends. Growl with me?"
+]
+},
+"check/intimidation/worked": {
+"man": [
+"It backed down! I was one blink from running!",
+"Scared it! I could hear my heart through the shouting!",
+"I got nose to nose, and it gave in!",
+"It flinched, I didn't! Who else wants a staring match?",
+"One roar and it gave up! My throat's on fire!"
+],
+"woman": [
+"It believed me! I'd have done it, too.",
+"One growl from me! I want to growl at a storm.",
+"Oh, don't give in yet! I'd only started glaring!",
+"People always warn me. Today I was the warning!",
+"One more step, and its nerve went! Mine nearly did!"
+]
+},
+"check/intimidation/failed": {
+"man": [
+"It didn't even blink at me. I think I'm in love.",
+"I shouted my loudest. It's not scared, and now I am!",
+"It called my bluff! Nobody does that! Do it again!",
+"I giggled halfway through the threat. Couldn't help it.",
+"It's not backing off. Should we? I vote no."
+],
+"woman": [
+"I stepped in close to scare it. It stayed put!",
+"My glare's no use. I looked too pleased to be here.",
+"It won't scare. Finally, something like me!",
+"I forgot to threaten it. I dared it instead.",
+"That growl hurt my throat, and for nothing!"
+]
+},
+"check/leadership/likely": {
+"man": [
+"Follow me, and keep up! I don't look back.",
+"I give the orders, I take the risky bit. Agreed?",
+"Who's with me? Louder! Who's with me?",
+"Spread out and watch my arm. When it falls, go!",
+"I've got a plan, and you're all in it!"
+],
+"woman": [
+"Listen, all of you! I'll only say this running.",
+"On three. No, on two, three's too far off!",
+"Everyone gets a post. Mine's the dangerous one.",
+"I'm in charge! Nobody be sensible until I say.",
+"Step where I step, everyone. Then leap when I leap!"
+]
+},
+"check/leadership/risky": {
+"man": [
+"I've led people up mountains. They don't come twice.",
+"I only know one order, and it's charge.",
+"You'd follow me? Really? I wouldn't!",
+"Falling off things, fine. Giving orders, my hands sweat!",
+"I'm leading? Then nobody's holding me back. That's a worry."
+],
+"woman": [
+"If I say leap, somebody check there's a floor.",
+"I'm used to risking me. Not all of you.",
+"Why would anyone obey me? I never listened!",
+"Half a plan, then we make it up. Who's in?",
+"Shout if my orders sound mad. I can't tell."
+]
+},
+"check/leadership/worked": {
+"man": [
+"You all followed me! Straight at it! I could cry!",
+"My plan came off! It had no second half!",
+"I said go and you went! What a squad!",
+"It obeyed me! Do captains get this every day?",
+"Nobody argued with my orders! Next time I'll be bolder."
+],
+"woman": [
+"They listened! Me, who never heard a warning in my life!",
+"Everyone moved on my word! Better than a cliff dive!",
+"Good, we did it together. Can I lead tomorrow, too?",
+"A sensible order, from me, and it did the trick!",
+"We did it my way! Let's find something worse!"
+]
+},
+"check/leadership/failed": {
+"man": [
+"My plan fell to bits. I liked the bits.",
+"Nobody followed. I looked round and it was just me!",
+"Bad order. I gambled with you, not just me. Sorry.",
+"Three orders in one go. Even I got lost.",
+"I made the plan up while I was talking. You noticed."
+],
+"woman": [
+"It took no notice of my orders. I never do either.",
+"That plan was daring and no good. I'm sorry, squad.",
+"Somebody calmer should lead. I'd only take you over the edge.",
+"I led you badly. That's worse than any fall.",
+"I waved my arms, and you all thought I was cheering."
+]
+},
+"check/lore/likely": {
+"man": [
+"Books on curses? I read them all under the covers.",
+"This is from the banned shelf. I climbed up for it.",
+"Old writing! The warnings are always the best part.",
+"I know this legend. Everybody in it dies! Listen!",
+"I know the chapter everyone's told to skip."
+],
+"woman": [
+"I only read books about doomed explorers. Useful, today!",
+"There's a legend about this. I've been dying to test it!",
+"Old letters say keep out. So I learned old letters.",
+"I know the history. Do you want the scary version?",
+"Plenty of people in the histories tried this. I know why."
+]
+},
+"check/lore/risky": {
+"man": [
+"I never finish books. Somebody always dares me outside.",
+"If I misread this, we could wake something. Shall I?",
+"I know how the legend starts. What's at the end?",
+"Is the old word door or doom? I'm saying it!",
+"Sitting still with books was never me. I'm sweating!"
+],
+"woman": [
+"I kept the maps and skipped the history. Sorry, scholars.",
+"Reading old words aloud could be a terrible idea. Ready?",
+"Old stories have curses in them. I forget which ones.",
+"I'm guessing the ancient words. One bad guess, and... ooh!",
+"I only remember the gory pages. Will those help?"
+]
+},
+"check/lore/worked": {
+"man": [
+"The old story's true! Even the horrible part!",
+"I read it aloud and we're still alive! Ha!",
+"My book was no lie! What else is in there?",
+"History did that! Dusty old history! I'm out of breath!",
+"I knew the ancient word! It tasted dangerous, too."
+],
+"woman": [
+"That legend paid off! Now I want to find its lost city.",
+"One letter out and we'd be cursed! I read it perfectly!",
+"So the warning in the book was real! Wonderful!",
+"All those nights reading by a stolen candle! Worth every one!",
+"Solved it! Who says reading's the safe hobby?"
+]
+},
+"check/lore/failed": {
+"man": [
+"I read the ending and skipped the middle. It's in the middle!",
+"I misread it! Quick, is anybody cursed?",
+"I lost the book that explains this. Down a well.",
+"My history's failed me. Can we just poke it?",
+"That's the wrong legend! I told you the one I like."
+],
+"woman": [
+"I guessed the old word, and it was a bad guess!",
+"The legend's no help. Nobody in it lived to explain.",
+"I was sure of that date! Out by a thousand years!",
+"I should've listened in history. The window was open.",
+"That's all I remember, and it's not enough. Bother books!"
+]
+},
+"check/magic/likely": {
+"man": [
+"My skin's prickling. The spell's nearly here!",
+"Stand close! You can hear a spell crackle from here.",
+"I cast with my eyes open. I'm not missing this!",
+"Bigger spell? I've got a bigger spell. Just say!",
+"It tickles, then it roars. That's my favourite magic!"
+],
+"woman": [
+"I learned this spell in a lightning storm. Watch!",
+"Magic's like leaning over an edge. Now I lean.",
+"This spell was in a locked book. Naturally, I learned it.",
+"Come on, magic, give me a proper jolt!",
+"I know where this spell goes. I'd still like surprises."
+]
+},
+"check/magic/risky": {
+"man": [
+"Nobody's cast this and kept both boots on. Me next!",
+"Magic, I can't steer you. Go on, surprise me!",
+"If this spell makes me vanish, don't wait. I'll be exploring!",
+"The spell's already shaking, and I haven't said it!",
+"I only half know the magic words. What does half do?"
+],
+"woman": [
+"This spell could bounce back at me. I'm not ducking!",
+"I was told never to cast this indoors. Or outdoors.",
+"My magic bolts like a wild horse. On I get!",
+"What's on the other side of this spell? I'm scared!",
+"I've only cast this in dreams. I always woke up falling."
+]
+},
+"check/magic/worked": {
+"man": [
+"The spell landed! It went through me like a wave!",
+"I cast it, and I'm in one piece! Nearly disappointed!",
+"It obeyed me! That spell nearly took my arms off!",
+"Oh, that was a good spell! I can taste metal!",
+"My spell caught! It pulled like a kite in a storm!"
+],
+"woman": [
+"I grabbed wild magic, and it came along with me!",
+"It's done! Teach me a spell I'm not allowed!",
+"My ears popped, and then the spell took! Glorious!",
+"That spell was perfect! My knees have gone to water!",
+"I cast it! For a second I was nowhere at all!"
+]
+},
+"check/magic/failed": {
+"man": [
+"The magic threw me out! Let me back in!",
+"My spell went sideways. Who's got smoking boots?",
+"Nothing happened. That's the worst thing a spell can do!",
+"I pushed the spell too hard, and it burst.",
+"The spell backfired! I can see two of everyone!"
+],
+"woman": [
+"My spell's loose! Nobody stand still! I'm after it!",
+"Only a puff of magic! I was ready to be struck down!",
+"The magic went out like a candle. I'm cold all over.",
+"The magic bit me! I only gave it a little tug.",
+"I cast too hard. My ears are full of bees!"
+]
+},
+"check/melee/likely": {
+"man": [
+"No shield for me. I'd rather dodge.",
+"Come and get me! Closer! I can't hit you there!",
+"I'll let it swing once. I like to see it coming.",
+"My fists are itching! Stay out of this, all of you.",
+"Toe to toe, then. No stepping back!"
+],
+"woman": [
+"I fight best with my back to a ledge.",
+"One good thump from me. Listen for it!",
+"Don't help! I want this fight all to myself.",
+"Finally, a proper scrap! I was nodding off!",
+"I duck late. It's much more fun that way. Fists up!"
+]
+},
+"check/melee/risky": {
+"man": [
+"It could flatten me! Nobody step in!",
+"I never block. I always mean to learn.",
+"I'm going to get thumped, aren't I? Here I come!",
+"How hard can it hit? I'm about to know!",
+"I've lost easier fights than this. Good ones, too!"
+],
+"woman": [
+"My guard's full of holes. I get bored behind it.",
+"Long odds, short reach. My blood's up!",
+"Bet against me! I fight better when I'm losing.",
+"I don't see how I win this fight. Isn't it thrilling?",
+"One solid punch and I'm asleep. I'd better keep moving!"
+]
+},
+"check/melee/worked": {
+"man": [
+"I won! I could hear that swing whistle!",
+"Beaten! Oh, I didn't want that fight to end!",
+"I left my guard open, and I still beat it!",
+"That's how you win a fight! By a whisker!",
+"My fists are numb, and I won! Who's next?"
+],
+"woman": [
+"Ha! What a punch! I won, and I'm wide awake!",
+"I won! I was sure I'd be flat on my back!",
+"What a scrap! I came out on top! Another!",
+"It nearly had me, so I swung harder! Victory!",
+"My brother said you can't win a fight laughing. I did!"
+]
+},
+"check/melee/failed": {
+"man": [
+"I'm seeing stars! Proper stars! It beat me!",
+"I swung too wide. It looked so good in my head.",
+"Lost! Who cares, did you see how close I got?",
+"It thumped me flat. Give me a minute, then again!",
+"I should've ducked. I was curious."
+],
+"woman": [
+"That knocked the breath clean out of me! I lost!",
+"That blow came from nowhere! I'm beaten, and I'm buzzing!",
+"I kept swinging and lost. Somebody remind me about blocking.",
+"Ow. It won. I hate how much I enjoyed that.",
+"My knees folded! That was some punch! It wins."
+]
+},
+"check/mining/likely": {
+"man": [
+"Pickaxe! I've dug tunnels nobody else dared crawl into.",
+"Listen to that stone. It's dying to crack!",
+"I hope there's a cave under it. A deep one!",
+"Rock dust! Best smell in the world after thunder.",
+"Pit props are for worriers. I know this ground."
+],
+"woman": [
+"What's down there? I'll have us digging in a moment!",
+"Let me swing the big pick. The really heavy one!",
+"I read the cracks, then I hit the boldest one.",
+"Deep mines are where I sleep best. Shovel, somebody!",
+"Stand near if you like flying stone chips. I do."
+]
+},
+"check/mining/risky": {
+"man": [
+"If the ground caves in, I'm seeing where it goes!",
+"One swing could bring down the lot. Helmets on!",
+"I always dig straight down. You're not supposed to.",
+"If the rock rumbles, run. I'll get one more swing in.",
+"This stone could beat me. My palms are tingling!"
+],
+"woman": [
+"I never know when to stop digging. Shout, will you?",
+"Miners carry a canary. We've only got me.",
+"I can't tell solid ground from hollow. Stamp and see!",
+"I've been buried to the neck digging. Here goes again!",
+"My pick could hit anything down there. Anything!"
+]
+},
+"check/mining/worked": {
+"man": [
+"Crack! Did you all see those sparks off my pick?",
+"It split! I want a bigger rock. A mountain!",
+"Broke it open! The ground shook right up my legs!",
+"Dug it! Next I'm digging to the bottom of the world!",
+"No cave in! I'd braced for one. Good solid digging!"
+],
+"woman": [
+"One swing and the stone burst! My arms are humming!",
+"My shovel won! I've got grit in my grin!",
+"That rock put up a struggle! I adored it!",
+"I dug exactly where they say never to dig. Perfect!",
+"Stone's cracked! Anybody fancy exploring a mine tonight?"
+]
+},
+"check/mining/failed": {
+"man": [
+"The rock didn't budge. My bones did, all of them!",
+"I undercut it. That's how you get squashed. Back up!",
+"My pick's stuck. Pull me, somebody!",
+"All that digging and not one tunnel. I'm crushed.",
+"It crumbled on me! I've swallowed half a hill!"
+],
+"woman": [
+"Cave in! Ha, just a baby one. My digging's ruined.",
+"I dug too greedily. The sides slid in.",
+"That stone laughed at my pick. I'll be back, stone!",
+"I hit the one crack I should've left alone.",
+"I swung the pick too hard and spun right round!"
+]
+},
+"check/nature/likely": {
+"man": [
+"The best herbs grow on ledges. I've picked them all.",
+"I know which berries kill you. I checked quite closely.",
+"Nettles, brambles, bog. I've landed in every plant there is.",
+"I know a root that makes your whole head buzz.",
+"Plants I know. I've slept in trees all summer."
+],
+"woman": [
+"I learned my plants by falling into them.",
+"Bogs tell you where to step. I listen, sometimes.",
+"Let me chew the leaf. If I twitch, it's good.",
+"There's a vine for this. I've swung on it, too!",
+"Wild herbs like steep places. So do I. Leave it to me."
+]
+},
+"check/nature/risky": {
+"man": [
+"Hemlock or parsley? My heart's thumping! Which one?",
+"I've only climbed trees. I never studied them.",
+"This sap could bring me out in blisters. Here goes!",
+"I test mushrooms by eating them. You see the trouble.",
+"Does this plant sting or cure? I'll rub it on me."
+],
+"woman": [
+"I always run through the woods. I never see the plants.",
+"If I've picked poisonous moss, tell everyone I was brave.",
+"Herbs take patience. I haven't got any. Stand by!",
+"I hope that's not the herb that made me see purple.",
+"I chose this herb for its thorns. Was that silly?"
+]
+},
+"check/nature/worked": {
+"man": [
+"The herb did it! The one with all the thorns!",
+"Ha, I knew my mushrooms! My tongue can rest now.",
+"That root was strong stuff! Any left to chew?",
+"Good old swamp weed! I'd wade up to my chin for it.",
+"My plants came through! Let's go deeper into the forest."
+],
+"woman": [
+"I chose the leaf everyone's scared of. It was perfect!",
+"That sap did the trick! My fingers are stinging beautifully!",
+"Weeds, and they won! I'm sleeping in a tree tonight!",
+"I knew that plant by its smell! Danger smells sweet!",
+"See? Falling in ditches teaches you your herbs!"
+]
+},
+"check/nature/failed": {
+"man": [
+"That was the itchy leaf. Oh, that's really itchy!",
+"No good. The plant I need grows somewhere horrible. I'll go!",
+"I grabbed the brightest berries. Bright ones are always trouble.",
+"The herb was all dried up. No kick at all!",
+"I pulled the root too soon. I can't wait for seasons."
+],
+"woman": [
+"My mushroom was a dud. I'd braced myself for visions!",
+"That moss did nothing! I climbed a waterfall for moss once!",
+"It was ivy. Only ivy! I was sure it was deadly.",
+"I trampled the good herbs running up to them.",
+"My tongue's numb, and the leaf didn't even help."
+]
+},
+"check/negotiation/likely": {
+"man": [
+"I'll open with a mad offer. They always laugh, then listen.",
+"Let me bargain. I'm not scared of a no.",
+"Double or nothing! Everyone likes double or nothing.",
+"I could talk my way off a gallows. Watch this.",
+"What do you want most? Come on, name something daring!"
+],
+"woman": [
+"I never show my purse. I jingle it. Ooh, the tension!",
+"Make me an offer! Make it outrageous!",
+"Let me haggle. It's a dare with coins!",
+"I'll walk away twice. The third time, we shake.",
+"I'd bet my pay on this deal. All of it!"
+]
+},
+"check/negotiation/risky": {
+"man": [
+"I always raise my own price. I get carried away.",
+"I've got nothing to bargain with. Let's bargain!",
+"This could end with me owing somebody a horse. Again.",
+"All I've got to offer is adventure. Will it take that?",
+"They say stay calm when you haggle. I'm fizzing!"
+],
+"woman": [
+"I say yes to everything. That's my trouble with deals.",
+"One rude word and this bargain's over. My tongue itches!",
+"I'm asking for far too much. I can't help it!",
+"Can I bargain with a coin toss? Terms bore me.",
+"Talking it round could take hours. I'll never last!"
+]
+},
+"check/negotiation/worked": {
+"man": [
+"Deal! I was bluffing about every single coin!",
+"We shook on it! My palm was soaking!",
+"It said yes! I'd have settled for half that!",
+"Bargain struck! I was one word from walking off!",
+"I made a ridiculous offer, and it was taken!"
+],
+"woman": [
+"Agreed! That silence before the yes! Delicious!",
+"I gambled on that offer, and it paid!",
+"We settled it by talking! And my heart's still pounding!",
+"Ha, what a bargain! I want to haggle with a pirate!",
+"It took my terms! I should've asked for a ship."
+]
+},
+"check/negotiation/failed": {
+"man": [
+"It turned down my best offer. Ouch! That stung!",
+"I put everything on one offer. I never keep any back.",
+"I got impatient and named my top price. Fool!",
+"It wants more than I've got. Shall I offer my boots?",
+"We were one coin apart! One coin! I can't bear it!"
+],
+"woman": [
+"I walked away from the bargain, and it let me!",
+"My offer insulted it. Now the air's all prickly.",
+"Talks are over. Can we do something noisy instead?",
+"It said no. I only offered it adventures.",
+"I bid against myself! Twice! The thrill got to me."
+]
+},
+"check/ranged/likely": {
+"man": [
+"Further back! Anyone could hit it from here.",
+"I'll aim for the tiny bit in the middle.",
+"I've shot apples off friends' heads. I can hit this.",
+"Let the wind blow! I like a shot that bends.",
+"Come on, bet me I can't hit it spinning round!"
+],
+"woman": [
+"I've made this shot from a galloping horse.",
+"My favourite bit's after I let go. Quiet, now.",
+"Pick me a harder target next time. I'm aiming!",
+"I'll hit it. Then I'll hit the same spot again.",
+"I'll shoot on the run. Standing about ruins my aim."
+]
+},
+"check/ranged/risky": {
+"man": [
+"I shut my eyes when I shoot. It's more exciting.",
+"Too far for me. I've got to try it, haven't I?",
+"My aim's all over the place. Nobody wander about!",
+"My arm's twitching to let go. Too early! Too early!",
+"My shot could bounce straight back at us. Heads down!"
+],
+"woman": [
+"I'm better close up. From here I'm only guessing.",
+"Aiming means standing still. You see my problem.",
+"One shot in ten, I'd say. This could be the one!",
+"If I miss, I'm running in after it!",
+"The wind could take my shot anywhere. Where would you bet?"
+]
+},
+"check/ranged/worked": {
+"man": [
+"Bullseye! That moment in the air! I could live there!",
+"Hit it! Now let me try it from a roof!",
+"I let go too early, and it still hit! Unbelievable!",
+"What a shot! My whole arm's laughing!",
+"On target! I'd like it further off next time."
+],
+"woman": [
+"It hit! I wasn't sure until the very end!",
+"Straight to the mark! Did anyone else stop breathing?",
+"I aimed at the hardest spot and got it!",
+"Hit! Now somebody dare me to do it blindfolded.",
+"That flew like a hawk! I want to ride the next one!"
+]
+},
+"check/ranged/failed": {
+"man": [
+"Missed! And I picked the harder shot on purpose.",
+"Way over! Pretty, though. Did you see it soar?",
+"I missed. I aimed while I was still moving.",
+"Short! I'll have to go closer. What a shame.",
+"That shot's in the next valley. Can I go after it?"
+],
+"woman": [
+"Missed by a hair! That's worse than by a mile!",
+"I got excited and let go early. Drat!",
+"My shot hit everything but the target.",
+"Wide! And I'd already started cheering!",
+"Nowhere close. I can't aim when I'm this far from trouble."
+]
+},
+"check/roguery/likely": {
+"man": [
+"Sneaking's best when they're awake. Watch me.",
+"I pick locks for the click. Nothing else clicks like it.",
+"I'll creep past close enough to tickle it. Shh!",
+"What's behind a locked door? I always have to know.",
+"I'll tell a huge lie. Small ones get you caught."
+],
+"woman": [
+"Hush! I'm about to sneak somewhere I shouldn't.",
+"Lockpicks out. Oh, my fingers have missed this!",
+"I've crept through a bandit camp for fun. Easy!",
+"Nobody look at my sleeve. I'm about to cheat.",
+"Light toes, quick fingers, and out by the window!"
+]
+},
+"check/roguery/risky": {
+"man": [
+"If I'm caught sneaking, I'll have to run for it. Good!",
+"Creeping's hard when you want to whistle. I want to whistle!",
+"My lockpick's bent. I'm going in with it regardless!",
+"I can't lie without adding a dragon. Stop me!",
+"It could catch me creeping any second. Any second! Ooh!"
+],
+"woman": [
+"My heart's too loud for sneaking. Can you hear it?",
+"I haven't thought of my lie yet. I'm walking up now!",
+"You should pick a lock gently. I rattle.",
+"Light fingers? Mine are shaking! This could end in a chase!",
+"I've been caught cheating in every town. One more!"
+]
+},
+"check/roguery/worked": {
+"man": [
+"I sneaked right under its nose! It never knew!",
+"Click! Oh, that sound runs right down my spine!",
+"It swallowed my lie! I made it as mad as possible!",
+"Sneaked it! I stopped halfway to wave. You missed it.",
+"Not caught! And I'd planned such a good escape!"
+],
+"woman": [
+"I cheated in plain sight! My cheeks are burning!",
+"Slipped by like a cat! Let's rob a castle!",
+"My lockpick danced! Bring me a vault!",
+"I tricked it! Can I go back and do it again?",
+"My sneaking was perfect! I bit my lip not to giggle!"
+]
+},
+"check/roguery/failed": {
+"man": [
+"Caught! Is this the bit where we run?",
+"My lockpick broke! I was listening for footsteps instead.",
+"It heard me creeping. I hummed. I didn't mean to!",
+"It saw through my lie. I'd got to the sea monster.",
+"I got cocky and sneaked past twice. Twice was greedy."
+],
+"woman": [
+"Spotted! Oh, my stomach! That never gets old!",
+"It saw my hand move. I cheated too boldly.",
+"I sneaked so close that I sneezed on it.",
+"Bad lie, that. I should've started smaller.",
+"Jammed! I twisted the pick too hard. Locks hate me."
+]
+},
+"check/smithing/likely": {
+"man": [
+"Get it white hot! Red's for horseshoes!",
+"Let the sparks land on me. I like them.",
+"Ringing metal, flying sparks! I should've been a smith!",
+"I'll bend it the scary way, all in one go.",
+"I know this metal. It screams a bit, then it bends."
+],
+"woman": [
+"File, hammer, tongs. I'm leaving the gloves off.",
+"Hit it hot, hit it hard! Hammer, somebody!",
+"I've worked a forge in a thunderstorm. What a noise!",
+"Let me at that metal. I'll have it glowing!",
+"I swing the hammer right over my shoulder. Mind yourselves!"
+]
+},
+"check/smithing/risky": {
+"man": [
+"Bent metal can spring back and hit you. Come on, then!",
+"My hammer head's loose. It could fly anywhere!",
+"I only know metal from the pointy end. Tongs, anyone?",
+"It needs small, careful taps. Small! Careful! Me!",
+"My tongs are too short for hot iron. I'm going in!"
+],
+"woman": [
+"I was thrown out of a forge for playing with sparks.",
+"Will this metal bend or burst? I'm standing close!",
+"Filing takes an age. I'll skip to the hammering!",
+"Hot iron scares me properly. That's why I like it.",
+"If it snaps, duck! Metal flies further than you think."
+]
+},
+"check/smithing/worked": {
+"man": [
+"It bent! It shrieked like a banshee, and it bent!",
+"Ha! Sparks everywhere, and the metal came good!",
+"That last hammer blow was a gamble! It paid off!",
+"I tamed iron! Bring me something hotter!",
+"The metal's sound! I'd trust it over a canyon."
+],
+"woman": [
+"Clang! It gave! My ears won't stop singing!",
+"I bent it my way! Steel, you stubborn beauty!",
+"Hammered it perfectly! I caught a spark on my tongue!",
+"Good strong metal! Let me forge my own sword next!",
+"No gloves, big hammer, and it came out beautifully!"
+]
+},
+"check/smithing/failed": {
+"man": [
+"It snapped like a whip! Everyone still got their ears?",
+"I got the iron too hot. I can't resist a big blaze.",
+"The metal cracked. I should've stopped three blows ago.",
+"My hammer bounced and came for my head! No luck!",
+"It won't bend an inch! My arms are jelly!"
+],
+"woman": [
+"Filed straight through it. I got into a rhythm!",
+"Dents everywhere! I hammered like I was being chased.",
+"The iron beat me. Heat it up, I'm not finished!",
+"The metal broke. Such a bang, though! Did you jump?",
+"I quenched it too soon. I can't resist that hiss!"
+]
+},
+"check/spirit/likely": {
+"man": [
+"Spirits, I call on you! The wilder ones, if you can!",
+"I pray on the edge of roofs. They hear me better.",
+"I've almost met the spirits several times. They know me.",
+"Knock, knock, other side! Any spirits awake?",
+"Bow your heads. I'm looking up, I want to see them."
+],
+"woman": [
+"I pray every time I leap. I've had lots of practice.",
+"I love the shiver just before a spirit answers. Ready?",
+"Some spirit's kept me alive this long. I'll ask again.",
+"No whispering. I say my prayers at the top of my lungs!",
+"Come through, spirits! I'll meet you halfway!"
+]
+},
+"check/spirit/risky": {
+"man": [
+"I only pray when I'm falling. This'll sound odd to them.",
+"What if I call a spirit and it wants to stay?",
+"I promised the gods I'd be careful. They'll remember that.",
+"An unkind spirit could answer. Ooh, goosebumps!",
+"Which god looks after fools? I need that one, quickly."
+],
+"woman": [
+"I've used up all my blessings on cliffs. One more?",
+"The spirits could be furious with me. I'm calling them anyway!",
+"I don't know the proper prayer. I'm leaping in!",
+"Kneeling makes me fidget. The gods will notice.",
+"What if the spirits say it's my turn to join them?"
+]
+},
+"check/spirit/worked": {
+"man": [
+"The spirits answered! Every hair on my neck stood up!",
+"A spirit brushed past me! Come back! Again!",
+"My prayer got there! And I wasn't even falling!",
+"Blessed! Does that mean I can jump off bigger things?",
+"I asked the gods out loud, and they said yes!"
+],
+"woman": [
+"Somebody heard my prayer! My legs have turned to string!",
+"Amen! That was like standing under a waterfall!",
+"The spirits came! I want to ask where they live!",
+"The gods still listen to me! After everything I've risked!",
+"I'm blessed, and I'm trembling! Who wants to touch my hand?"
+]
+},
+"check/spirit/failed": {
+"man": [
+"No answer. That's the emptiest prayer I've ever said.",
+"The spirits told me to be careful. That's all they said!",
+"I started fidgeting in the middle of the prayer.",
+"I called for a spirit and got a cold draught.",
+"Not even an angry ghost! I prayed my hardest!"
+],
+"woman": [
+"Some spirit heard me, and it wasn't pleased! Run or pray?",
+"The gods have had enough of me asking, haven't they?",
+"No blessing. I'll have to be brave by myself.",
+"I rushed the amen. You can't rush them, it seems.",
+"The spirits won't come. Are they scared of me?"
+]
+},
+"check/survival/likely": {
+"man": [
+"I've lived a week on a ledge with one snare.",
+"Tracks! I never could leave a trail alone.",
+"I follow big tracks for fun. The bigger the better.",
+"I've made camp on a glacier. I know my knots.",
+"No tent, no map, one knife. That's how I like it!"
+],
+"woman": [
+"I got lost on purpose all winter. I know the wild.",
+"Let me read the ground. What came through here?",
+"My snares are good. I've tested them on myself.",
+"Hand me a flint and stand back. I build big fires!",
+"I can find north in a blizzard. I went out to check."
+]
+},
+"check/survival/risky": {
+"man": [
+"I follow tracks until something chases me. That's my method.",
+"I burn all the kindling at once. I can't help it!",
+"Reading the weather's beyond me. I always hope for storms.",
+"No idea which way's north. Isn't it wonderful?",
+"My snares go off when I sneeze. Nobody touch me!"
+],
+"woman": [
+"I left the dry tinder at home. It seemed more fun.",
+"I could track us straight into a den. Stay awake!",
+"I never learned to make camp. I sleep where I land.",
+"This knot's for climbing, not for snares. I'm trying it!",
+"Three sparks left in my flint. I love a countdown!"
+]
+},
+"check/survival/worked": {
+"man": [
+"The trail was real! My legs want to keep running!",
+"Fire! Listen to it roar! I want to leap over it!",
+"My snare snapped shut! I jumped out of my skin!",
+"I guessed the weather to the minute! Let it pour!",
+"I've got the knack! We could live wild for months!"
+],
+"woman": [
+"I read those tracks at a sprint, and I was spot on!",
+"That knot took the strain! I was itching to test it!",
+"Last spark, and it caught! Oh, the suspense!",
+"My old camping tricks came through! Who needs a roof tonight?",
+"I found the trail! I'd quite enjoyed being lost."
+]
+},
+"check/survival/failed": {
+"man": [
+"The trail split, and I picked the scarier one. Bad pick.",
+"My fire's out. I built it too tall!",
+"I walked into my own snare! It's a good one, too!",
+"I've lost my bearings completely! Don't all look so gloomy!",
+"I checked the snare too early. Waiting's agony!"
+],
+"woman": [
+"The knot slid loose. I'd only tied half of it.",
+"I misjudged the wind, and there goes my fire!",
+"The trail's cold. I'd hoped it led somewhere awful.",
+"My tinder smoked and sulked. I shouldn't have poked it.",
+"I left the trail for a shortcut. Now there's no trail."
+]
+},
+"check/tailoring/likely": {
+"man": [
+"I sew my own climbing harness. I can sew this.",
+"Needle and thread! Quick, while I can sit still!",
+"I rip everything I own. I'm very good at patches.",
+"Big scissors, one long cut, no chalk!",
+"I've sewn a sail up a mast in a gale. Thread, somebody!"
+],
+"woman": [
+"I once stitched a kite big enough to carry me.",
+"Waxed thread, double knots. I've trusted my life to those.",
+"I don't wear a thimble. Where's the danger in that?",
+"I know a stitch for sails. It laughs at storms.",
+"Pass me the thickest needle. I like leather that fights back!"
+]
+},
+"check/tailoring/risky": {
+"man": [
+"Sewing's the one thing that makes me sweat. Tiny, tiny stitches!",
+"One bad snip and it's ribbons! Scissors, quick!",
+"I've stabbed myself with this needle twice today.",
+"My seams burst when I jump. They always have.",
+"I can't thread it. My hands want to be climbing!"
+],
+"woman": [
+"I sewed myself wings once. The stitches lasted one jump.",
+"I never measure cloth. I just cut and gulp.",
+"My thread's old and thin. Let's see what it can take!",
+"If I yawn while I'm sewing, poke me with the needle.",
+"It needs a hundred stitches. I've got patience for six."
+]
+},
+"check/tailoring/worked": {
+"man": [
+"Sewn tight! I could hang my whole weight on that!",
+"I cut it without chalk, and it's perfect! My heart!",
+"A whole seam, sitting still! That's my bravest deed yet!",
+"It fits! Now to go and rip it on something.",
+"The thread creaked, but my stitches stayed in! Ha!"
+],
+"woman": [
+"Look at that seam! I'd cross an ocean under it!",
+"Snip, snip, and it came out beautifully! I was terrified!",
+"Patched! It's ready for much worse treatment now.",
+"I sewed that with my last bit of thread! What a finish!",
+"It's sewn! Who knew a needle could be this exciting?"
+]
+},
+"check/tailoring/failed": {
+"man": [
+"I cut in one go, and I cut it in half.",
+"The seam's burst! You should've heard it rip!",
+"I've sewn myself to it! Somebody cut me free!",
+"I got bored halfway along the seam. Now there's a hole.",
+"My thread came undone. I never knot it twice."
+],
+"woman": [
+"My scissors slipped! Down the cloth, whoosh, all the way!",
+"My big wild stitches won't do. It's gaping.",
+"I pricked my finger and lost my place. It's ruined.",
+"My stitches came apart! I hadn't even tested them!",
+"That leather fought back. My needle's snapped in two!"
+]
 }
 },
 "own": {

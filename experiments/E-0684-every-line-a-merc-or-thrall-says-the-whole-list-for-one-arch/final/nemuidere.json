@@ -4218,6 +4218,1350 @@
 "Tonight I'll stay up and see the stars... all... of...",
 "There's crumbs in my blanket again..."
 ]
+},
+"check/alchemy/likely": {
+"man": [
+"Mm... this powder always smells like bedtime...",
+"Wake me when it bubbles...",
+"I know this mix. I've dozed beside it often...",
+"Cork out... slowly... there's no rush...",
+"Lean on me while it brews?"
+],
+"woman": [
+"Not that bottle... that's my sleeping draught.",
+"It'll work... I mixed it before my nap.",
+"Stirring makes me so drow...sy...",
+"Can you hold the bottle? Your hands are warm.",
+"The potion's ready. I kept it under my pillow."
+]
+},
+"check/alchemy/risky": {
+"man": [
+"I dozed off halfway through the recipe...",
+"Mm... should this powder smell burnt?",
+"If the bottle bursts... somebody carry me?",
+"I yawned... and some of the powder blew away.",
+"Stay back from the fumes... even you, warm one..."
+],
+"woman": [
+"Did I put the salts in already?",
+"Please don't explode... I'm so sleepy...",
+"These fumes could knock us all out... mm...",
+"All my bottles look alike with my eyes shut...",
+"I shook the bottle... was I meant to shake it?"
+]
+},
+"check/alchemy/worked": {
+"man": [
+"It worked... mm... even the fumes smell soft.",
+"See? Slow stirring... now, where's my pillow?",
+"The mix was right... can I lie down?",
+"Lovely bubbles... I could listen to them all night.",
+"I stayed awake for every drop..."
+],
+"woman": [
+"Oh... it worked. Put the cork back for me?",
+"I measured that half asleep... and it's right!",
+"Good little powder... sleep well...",
+"It turned clear... like a pond at night... mm...",
+"I got the dose just so... kiss my forehead?"
+]
+},
+"check/alchemy/failed": {
+"man": [
+"I nodded off and poured too much.",
+"Phew... that smell's woken me up. Horrible...",
+"The cork flew off... I was so comfy, too...",
+"I shook it... you're meant to rock it gently...",
+"It's gone to sludge... thick, gloomy sludge... mm..."
+],
+"woman": [
+"It didn't brew... and I wanted to help you...",
+"I let the mix get cold... sorry... mm...",
+"It only went cloudy. I'll mix another after my nap.",
+"All that stirring... and it's just smelly water...",
+"The bottle cracked... I'd grown fond of it..."
+]
+},
+"check/animal-handling/likely": {
+"man": [
+"I'll yawn at it. They often yawn back...",
+"No sudden moves... that's easy for me.",
+"I used to nap in the stable. They let me...",
+"I breathe slowly... then it breathes slowly... you'll see...",
+"A goat used to nap on me... I know beasts..."
+],
+"woman": [
+"Come here... I'll scratch you till you doze...",
+"It can sniff my pillow first...",
+"Blink slowly at it... like this... mm...",
+"I've got oats somewhere... they're nice and warm by now...",
+"I'll hum low... beasts get drowsy when I hum..."
+]
+},
+"check/animal-handling/risky": {
+"man": [
+"I'm too sleepy to run if it bites...",
+"Mm... does it want stroking, or my arm?",
+"I tried feeding one once. It ate my pillow.",
+"If I doze off, pull me away from it...",
+"If it runs, I can't chase it... I really can't..."
+],
+"woman": [
+"Please don't bite... I'm tired enough already...",
+"Mm... the strange ones never let me stroke them.",
+"If I yawn, will it mind my teeth?",
+"Stay close... it could bolt right over me.",
+"I've only ever tamed a cat... and it was old..."
+]
+},
+"check/animal-handling/worked": {
+"man": [
+"It's calm now... can we keep it? Mm...",
+"There... it isn't scared of me any more.",
+"It took the treat... and licked my whole hand...",
+"Mm... it nudged me. That means we're friends...",
+"Look how quiet it's gone... I did that, stroking..."
+],
+"woman": [
+"It ate from my hand... that tickled...",
+"Mm... it's breathing slowly now. Listen...",
+"You were only tired, weren't you? Me too...",
+"It likes a scratch behind the ears... so do I.",
+"It's gone all gentle... I'd sleep next to it."
+]
+},
+"check/animal-handling/failed": {
+"man": [
+"It doesn't want a cuddle... that's sad...",
+"I reached out too fast... me, of all people...",
+"It turned its nose up at my treat...",
+"It won't settle for me... will you hold me instead?",
+"It won't be led... and I can't pull... mm..."
+],
+"woman": [
+"I scared it... I didn't mean to... mm...",
+"I yawned, and it thought I'd bite...",
+"No stroking? All right... I'm grumpy when woken, too.",
+"Even my softest voice didn't calm it...",
+"Somebody else feed it... it's cross with me."
+]
+},
+"check/artistry/likely": {
+"man": [
+"I'll sing the slow one... everybody likes the slow one.",
+"Mm... this lullaby always works on me...",
+"I'll act asleep. I've practised for years...",
+"Nudge me when my verse comes...",
+"Mm... I'll dance. Only swaying... swaying's enough..."
+],
+"woman": [
+"I know a dance that's mostly lying down...",
+"Soft strings first... then softer...",
+"I sing best with my eyes closed.",
+"La... la... mm... there, my voice is awake.",
+"I dreamt this tune. I want it to be heard."
+]
+},
+"check/artistry/risky": {
+"man": [
+"I always drop off before the chorus...",
+"I've never sung this one standing up...",
+"If I snore, just keep the tune going...",
+"If it hates my singing, can I hide behind you?",
+"My singing voice isn't up yet... it's all croaks..."
+],
+"woman": [
+"I can't dance... my feet are still asleep...",
+"My lute's out of tune... will it notice?",
+"What if my voice cracks? Stay near me...",
+"I've only ever acted sleepy. Will that do?",
+"I only learnt half this tune... mm... sorry..."
+]
+},
+"check/artistry/worked": {
+"man": [
+"It liked my lullaby... I nearly went too...",
+"It loved my song... clap quietly, please...",
+"I only hummed... and that was enough...",
+"My song got through... I feel all floaty...",
+"That's the best I've ever sung... mm... sing me one?"
+],
+"woman": [
+"My dance worked... now carry me?",
+"It believed I'd fainted... I was really dozing...",
+"Every note came out... even the yaw...ny one.",
+"That song worked. I'll sing you it tonight... mm...",
+"I danced the whole dance... and it liked me..."
+]
+},
+"check/artistry/failed": {
+"man": [
+"I fell asleep in the middle of my song...",
+"It hated my singing... hold me a minute?",
+"Mm... that was the wrong tune, wasn't it?",
+"The long note ran out... I had no breath...",
+"Mm... my acting was too drowsy... it saw through me..."
+],
+"woman": [
+"It didn't like my painting... I did...",
+"That sounded awful... practise with me at bedtime?",
+"My strings went slack... then I did...",
+"My dancing was only leaning... it wasn't impressed...",
+"I smudged my painting... I put my cheek on it..."
+]
+},
+"check/athletics/likely": {
+"man": [
+"I've slept plenty. I'm full of strength...",
+"One big push... then I'm lying down.",
+"Mm... let me stretch first... ahh...",
+"Hold my pillow. I need both arms.",
+"I'd climb anything with a bed at the top..."
+],
+"woman": [
+"People think I can't run. I just don't...",
+"I'll lean my weight on it... I'm good at leaning.",
+"Count to three before I lift... slowly...",
+"Mm... my legs feel rested. Let's use them.",
+"A quick jump... and you'll catch me after?"
+]
+},
+"check/athletics/risky": {
+"man": [
+"My arms are still asleep... both of them...",
+"I don't think I've ever run before noon...",
+"Mm... I get dizzy just sitting up...",
+"I might lose my grip. Please mind your feet...",
+"I lift blankets... mm... that's about all I lift..."
+],
+"woman": [
+"Can I push lying down? No? Mm...",
+"I'll probably slip... will you catch me?",
+"My knees keep fol...ding...",
+"I haven't the breath for this... I'll try...",
+"That's a big jump... and I've got such lazy legs..."
+]
+},
+"check/athletics/worked": {
+"man": [
+"I pushed and pushed... and it worked. Mm...",
+"That's all my strength used up... but I managed!",
+"I didn't fall... were you watching me?",
+"I landed on my feet... can I sit now?",
+"My arms are jelly... happy jelly. I did it..."
+],
+"woman": [
+"See? I can be quick... don't tell anyone...",
+"All that napping... look how strong I am!",
+"I made it over... carry me the rest?",
+"Puff... mm... I liked that. Not again, though.",
+"I ran the whole way... without one nap."
+]
+},
+"check/athletics/failed": {
+"man": [
+"My legs dozed off just as I jumped...",
+"I let go too early... my fingers got tired.",
+"Mm... out of breath, and I didn't make it...",
+"I jumped... mm... more of a hop, really...",
+"I ran... then I walked... then I sort of stopped..."
+],
+"woman": [
+"I tripped over my pillow... poor pillow...",
+"I only got halfway up... I want my bed...",
+"I pulled and pulled... and now I'm sitting down...",
+"It's too heavy... don't make me try again...",
+"My knees folded... just like that... mm..."
+]
+},
+"check/cooking/likely": {
+"man": [
+"Warm milk, honey... it can't go wrong...",
+"Low heat... slow and cosy... that's how I cook.",
+"Sit by my pot. It's the warm spot.",
+"I cook by smell... I needn't even look...",
+"Onions, butter... mm... then we let it doze..."
+],
+"woman": [
+"I put camomile in everything... mm... it's lovely...",
+"My nose will wake me when it's done...",
+"A pinch of salt... and five more minutes...",
+"It'll smell so nice, you'll hug me.",
+"Dough needs its rest too... we get along."
+]
+},
+"check/cooking/risky": {
+"man": [
+"I always sleep until it burns...",
+"Was that sugar or salt? Mm... sugar... maybe...",
+"Somebody watch the pot... I can't promise...",
+"There may be a pillow feather in it. Sorry...",
+"I can only cook breakfast... and I always miss it."
+],
+"woman": [
+"You don't have to eat it... I'd still like you.",
+"Poke me if it boils over...",
+"I put the salt in twice... or not at all...",
+"If it sticks to the pan... don't tell me...",
+"My gravy grows a skin... like a blanket... mm..."
+]
+},
+"check/cooking/worked": {
+"man": [
+"I didn't burn it! You can hug me now...",
+"Good soup... now everyone gets sle...epy...",
+"It's tasty... save me some for after my nap.",
+"The salt's just right... I'm so happy...",
+"Mm... I licked the spoon... it's so good..."
+],
+"woman": [
+"It came out lovely... eat up, then cuddle up...",
+"It's soft in the middle... mm... just right...",
+"I woke in time to stir... it's perfect!",
+"Try a spoonful... I made it nice for you.",
+"It smells like home on a cold morning..."
+]
+},
+"check/cooking/failed": {
+"man": [
+"I blinked and it burnt... a long blink...",
+"Mm... so much smoke. Open a window... oh...",
+"It's stuck to the pot... let it soak...",
+"I've made soup with bits in... bad bits...",
+"Leave it on your plates... I won't be hurt..."
+],
+"woman": [
+"Don't eat it... I like you too much...",
+"Still raw? I thought I'd waited ages...",
+"Even I can't swallow this... and I'm hungry...",
+"Mine went lumpy... can we have bread instead?",
+"I forgot to light the fire under it... mm..."
+]
+},
+"check/crafting/likely": {
+"man": [
+"I built my own bed. This'll be easy...",
+"A little hammering... mm... sorry about the noise...",
+"I tie knots like I hug... nice and tight.",
+"Pass me the rope... and don't go far...",
+"Let me sand it first. Splinters ruin a nap."
+],
+"woman": [
+"I've mended every hammock I ever slept in...",
+"Tap, tap... then bed... mm...",
+"My nails are in the pillow... reach in...",
+"This joint will fit snugly... like you and me...",
+"I picked soft wood... it's kinder to the saw."
+]
+},
+"check/crafting/risky": {
+"man": [
+"I nailed my pillow to a plank once...",
+"My knots always come loose by morning...",
+"Mm... the saw's heavy... and I'm wobbly...",
+"Is the glue meant to be this runny?",
+"I've got rope and no idea... mm... a bow?"
+],
+"woman": [
+"I made a bed once. It folded up on me.",
+"If my beam creaks, wake me and run...",
+"I measured it in pillows... is that bad?",
+"Do these pegs fit? I can't quite focus...",
+"I'll nail it... but don't rest your head there..."
+]
+},
+"check/crafting/worked": {
+"man": [
+"It's sturdy now... I could sleep on it.",
+"All nailed down... now hush... mm...",
+"My knot held... tell me I'm good...",
+"That joint's so snug... I'm jealous of it...",
+"Every nail's in... mm... count them with me?"
+],
+"woman": [
+"Oh, it fits! What a lovely little click...",
+"I sawed it straight with one eye open...",
+"Mended... mm... I'll fix your bed next, shall I?",
+"Hammering's over, and it's solid. Everybody can rest now...",
+"Sawdust in my hair... and it's mended... mm..."
+]
+},
+"check/crafting/failed": {
+"man": [
+"I fell asleep on the glue... help...",
+"The rope slipped... I was holding it so nicely...",
+"That was my last good plank... I'm sad...",
+"It snapped... what a horrid noise to wake to...",
+"The nail bent over... like it wanted a nap..."
+],
+"woman": [
+"The nails won't stay in... and I'm so tired...",
+"I put it together backwards... mm... didn't I?",
+"It's all wobbly... don't put your weight on it.",
+"All that hammering... and it still fell off...",
+"My knot just sighed and let go..."
+]
+},
+"check/doctor/likely": {
+"man": [
+"Mm... lie still. That's most of the cure...",
+"I've got bandages... and no hurry at all...",
+"Fevers don't scare me. I like a day in bed.",
+"This medicine's bitter... hug me after, it helps...",
+"Shh... let me listen to its heart... mm..."
+],
+"woman": [
+"I'll bandage it up snug... like a blanket...",
+"Bandages... scissors... nee...dle. Mm, that's everything.",
+"Stitches are only sewing... I do that in bed.",
+"Herbs, then a long snooze... it'll mend...",
+"Fevers need somebody sitting up... I'll do it, truly..."
+]
+},
+"check/doctor/risky": {
+"man": [
+"My eyes keep crossing... and this needle's tiny...",
+"The bandage keeps unrolling... mm... come back...",
+"Which is the fever medicine... the brown one? Mm...",
+"I bandaged a doll once... it was very calm...",
+"Splints go on the outside... don't they?"
+],
+"woman": [
+"Is its pulse faint, or am I drifting off?",
+"I've never set a bone... squeeze my hand?",
+"This fever's too much for my herbs... mm...",
+"This salve's old... it smells of my blanket chest...",
+"I can count a pulse... up to about nine..."
+]
+},
+"check/doctor/worked": {
+"man": [
+"Mm... fever's gone. Now doze till supper, you...",
+"I did all those stitches with my eyes open!",
+"It's healing... I could cry... or nap... both...",
+"That bandage looks cosy... I want one too...",
+"The bone's back in... no wriggling, hm?"
+],
+"woman": [
+"It's healed... now I can yaw...n...",
+"Bleeding's stopped... come here, I need a cuddle.",
+"Good medicine... clever medicine... mm... it's better now...",
+"All patched up... tuck it in, somebody?",
+"Good as new... that's my neatest bandage ever..."
+]
+},
+"check/doctor/failed": {
+"man": [
+"The fever won't budge... I feel awful... mm...",
+"Oh... I've bandaged my own thumb in...",
+"My stitches are all over the place... don't look...",
+"I couldn't mend it... put your arm round me?",
+"The splint slipped off... twice... I'm no use..."
+],
+"woman": [
+"It still hurts... I've only made it grumpy...",
+"That herb was for coughs... mm... oh no...",
+"My bandage fell off... it just gave up...",
+"I gave it the dose for napping... not for healing...",
+"It spat my syrup out... all down my blanket..."
+]
+},
+"check/intimidation/likely": {
+"man": [
+"I'm horrid when I've missed a nap... watch...",
+"Grr... mm... give me a moment... grr!",
+"I'll just stare at it... I needn't even blink...",
+"Move... or I'll flop on you. I mean it.",
+"I'll lean in close... and say nothing... for ages..."
+],
+"woman": [
+"I'll creep up close and whisper... that scares anyone...",
+"Everybody fears me at dawn... it will too...",
+"Mm... where's my scowl... there. Found it.",
+"My low voice is scary... like thunder, dozing...",
+"Mm... boo. No? Wait... I've got a bigger one..."
+]
+},
+"check/intimidation/risky": {
+"man": [
+"Can I be scary in the middle of a yaw...n?",
+"I'll shout... but it may come out a mumble...",
+"Mm... do I growl, or just glare?",
+"Look fierce for me, all of you... I can't...",
+"I can't find my cross voice... I had it yesterday..."
+],
+"woman": [
+"I don't like being mean... it'll notice...",
+"My glare keeps drooping... prop me up...",
+"It won't be scared... people pat me on the head...",
+"Shouting makes me dizzy... and it may not even flinch...",
+"Mm... how do I look cross? Somebody show me..."
+]
+},
+"check/intimidation/worked": {
+"man": [
+"I frightened it... mm... I feel a bit mean...",
+"It backed down... can I stop frowning? It aches...",
+"One growl did it... mm... now be gentle with me...",
+"It backed off... I only told it I'm grumpy...",
+"One long stare... and it crumbled... mm..."
+],
+"woman": [
+"Did my glare do that? Oh... I'm fierce...",
+"Couldn't scare a moth, they said... hah... look...",
+"I hissed at it... and it listened... mm...",
+"My scowl beat it... now smooth my forehead?",
+"It flinched... me... I made it flinch... mm..."
+]
+},
+"check/intimidation/failed": {
+"man": [
+"I roared... but it came out as a yawn...",
+"It's not scared... mm... I wouldn't be, either...",
+"It saw through me... I only wanted it to budge...",
+"Being scary's hard... I'd rather be cuddled...",
+"Grr didn't do it... and I haven't another..."
+],
+"woman": [
+"Mm... you glare at it. Mine's worn out.",
+"I said I'd bite... it didn't believe me...",
+"My mean voice squeaked... don't laugh... mm...",
+"I stamped my foot... it didn't care at all...",
+"I meant to be terrible... it wasn't frightened, though..."
+]
+},
+"check/leadership/likely": {
+"man": [
+"Nobody panics when I'm in charge... I'm too drowsy...",
+"Mm... nobody run. We'll do this at my pace...",
+"You watch the road... you watch me... I might drift...",
+"Hands on shoulders... nobody gets lost... now, off we go...",
+"I speak quietly, so you'll have to listen... mm..."
+],
+"woman": [
+"One of you each side of me... cosy... now, forward...",
+"I've planned it so nobody has to hurry...",
+"Follow me... and if I drift, steer me back...",
+"I'll do the talking... you lot look awake...",
+"Quick ones at the back... then nobody drags me along..."
+]
+},
+"check/leadership/risky": {
+"man": [
+"Mm... don't follow me if I wander off...",
+"You'll all look at me... and my orders will vanish...",
+"I'm no captain... I can hardly lead myself to bed.",
+"If I trail off, the order was probably duck...",
+"I'd lead you somewhere shady... and we'd never come back..."
+],
+"woman": [
+"Will anybody hear my orders? I mumble so...",
+"I can't boss you about... I like you all...",
+"What if someone gets hurt because I said go?",
+"If I nod, that isn't the signal... or maybe...",
+"I can't tell which of you I've already told to..."
+]
+},
+"check/leadership/worked": {
+"man": [
+"You followed my orders... even the mumbly bits...",
+"We did it... that's my last order to...day...",
+"Well led, me... somebody take over now... mm...",
+"Mm... you all moved when I said. That's sweet...",
+"We did it? I thought leading would be louder..."
+],
+"woman": [
+"We did it! Captain's orders... everybody cuddle...",
+"One little word from me... and it's done... mm...",
+"So I can lead... do captains get longer naps?",
+"Nobody got left behind... I kept counting you...",
+"You all marched at my pace... and it was enough..."
+]
+},
+"check/leadership/failed": {
+"man": [
+"My orders got all tangled... mm... my fault...",
+"You followed me, and I got it wrong... forgive me?",
+"I pointed... you all looked at my hand... mm...",
+"You needed a louder captain... nobody could hear me...",
+"I took charge... and we got nowhere... don't be cross..."
+],
+"woman": [
+"Mm... too many orders... I even muddled myself...",
+"Don't let me lead again... not this week...",
+"I said wait... I should've said go... mm...",
+"I'm no good at the front... put me at the back...",
+"I sent you all one way... and drifted off another..."
+]
+},
+"check/lore/likely": {
+"man": [
+"I read that chapter twice... I kept losing my place...",
+"Old words? Give them here... I read them in bed.",
+"I like history... it never hurries me...",
+"I know the old tales by heart... long ones, too...",
+"Mm... an old scholar droned on about this... I listened..."
+],
+"woman": [
+"Big old books make good blankets... I read them, too...",
+"Shall I tell you the legend? Snuggle up...",
+"I remember the page... I dribbled on it...",
+"I've dreamt about this legend... I know every bit...",
+"It's in the chronicles... mm... third shelf, by the window..."
+]
+},
+"check/lore/risky": {
+"man": [
+"All the old kings share one name... I'm lost...",
+"Blessing or curse? Mm... the words are swimming...",
+"History always makes me nod off... even now...",
+"I only heard this legend through a wall... mm...",
+"That history book was my headrest... I hardly opened it..."
+],
+"woman": [
+"I may have dreamt this legend... not read it...",
+"That book was so heavy... I never finished it...",
+"Don't trust my dates... I lose whole days...",
+"Can anyone else read this old language? Mm... anyone?",
+"I remember the book's cover... so smooth... not the words..."
+]
+},
+"check/lore/worked": {
+"man": [
+"I remembered the old name... it just floated up...",
+"The legend had the answer... mm... at the very end.",
+"I read it without one mistake... stroke my hair?",
+"It was just like the legend... tell me I'm clever?",
+"I had the date... the day, even... mm..."
+],
+"woman": [
+"The story was real... oh... I've got goosebumps...",
+"I solved the old riddle... now you read to me?",
+"That old tale fitted... every bit of it... mm...",
+"I've always loved that legend... now it's helped us...",
+"The scribe wrote it so small... but I remembered..."
+]
+},
+"check/lore/failed": {
+"man": [
+"The old letters swam about... I read them badly...",
+"Two pages were stuck together... I missed a bit...",
+"I should've finished that book... it's under my bed...",
+"I skipped the dull chapter... it wasn't dull, was it...",
+"That's a different legend... the one with the geese..."
+],
+"woman": [
+"I told the legend wrong... and it's such a good one...",
+"That chronicle lied to me... I trusted it... mm...",
+"I can't remember the ending... it mattered, too...",
+"So much history... and none of it stuck...",
+"I only remember how the book smelled... no help..."
+]
+},
+"check/magic/likely": {
+"man": [
+"It's a short spell... I picked it specially...",
+"Mm... my fingers are tingling... here it comes...",
+"Magic's like dozing... you just let it...",
+"I say this spell in my dreams... every night...",
+"Come close... my magic likes you... so do I."
+],
+"woman": [
+"I'll mumble it... spells don't mind mumbling...",
+"Mm... one big yawn... then the magic word...",
+"This charm comes when I call... like a cat...",
+"Little spell... time to get up... there you are...",
+"The magic gathers behind my eyelids... then out it comes..."
+]
+},
+"check/magic/risky": {
+"man": [
+"If I yawn in the middle of the spell, duck...",
+"I always slur the last magic word...",
+"Mm... does this spell need three circles, or four?",
+"This spell might land on me... look after me?",
+"My magic comes out sideways when I'm drowsy..."
+],
+"woman": [
+"I haven't enough magic left to light a candle...",
+"This charm gives me bad dreams... I'll still try...",
+"What if the spell makes us all frogs? Mm...",
+"The magic keeps slipping off... I can't catch it...",
+"Take my hand... big spells frighten me..."
+]
+},
+"check/magic/worked": {
+"man": [
+"I cast it properly... even the hard word...",
+"The spell's done... catch me... I'm so happy...",
+"Did you see my magic? Was I good?",
+"That's the only spell I've finished all week...",
+"The magic's gone home... it did so well..."
+],
+"woman": [
+"It listened to my spell... thank you, magic...",
+"That spell's still humming in me... come and feel...",
+"I dreamt my spell would do that... just like that...",
+"My charm came true... mm... make a wish, quick...",
+"That's today's magic used up... and well used, too..."
+]
+},
+"check/magic/failed": {
+"man": [
+"My spell rolled over and wouldn't get up...",
+"I yawned out the magic word... all wrong...",
+"No spark... not even a little one... mm...",
+"The magic's gone cold... rub my hands?",
+"I called and called... my magic didn't come..."
+],
+"woman": [
+"I felt it slip away... my poor spell...",
+"The charm fell flat... can I flop down too?",
+"Ask me again tomorrow... my magic's sulking... mm...",
+"That was my best spell... and nothing happened...",
+"My charm sparked... then thought better of it... mm..."
+]
+},
+"check/melee/likely": {
+"man": [
+"One good swing... then back to my blanket...",
+"I'll fight it... mind my bedroll, someone?",
+"Mm... fists up... chin down... eyes... open...",
+"I don't like hitting... but I don't miss...",
+"It'll think I'm dozing... then I'll hit it."
+],
+"woman": [
+"I kick in my dreams... hard... I'm well practised.",
+"Stand back, sweet ones... I swing wide...",
+"Mm... I'll hit it once. Properly. That's enough.",
+"Nobody bothers my friends... I'll fight for you...",
+"I'll flop on it, elbows down... nobody gets up from that..."
+]
+},
+"check/melee/risky": {
+"man": [
+"It'll knock me flat... leave me there a while...",
+"I can't keep my guard up... my arms droop...",
+"If it hits me, don't let me nod off...",
+"Mm... do I duck now, or after?",
+"I hate fighting alone... be near me, will you?"
+],
+"woman": [
+"One punch and I'll be dreaming...",
+"I'm too slow to dodge... mm... I'll try anyway...",
+"Shout when I should swing... I might miss it...",
+"I bruise like a pear... this fight worries me...",
+"Mm... I've never won a fight standing up..."
+]
+},
+"check/melee/worked": {
+"man": [
+"That last punch felt good... all the way up...",
+"It's down... and I'm still up... fancy that...",
+"One hit, no hitting back... mm... best sort of fight...",
+"It swung, I sagged... then I got it... mm...",
+"I punched it like a lumpy mattress... now it's flat..."
+],
+"woman": [
+"I hit it for you... all of you... we're safe...",
+"I got it with my elbow... my good leaning elbow...",
+"I hugged it till it gave up... mm... hard...",
+"Slow, slow... then thump... it never expected the thump...",
+"I let it wear itself out... then one drowsy punch..."
+]
+},
+"check/melee/failed": {
+"man": [
+"I swung... and it wasn't there any more...",
+"I saw the punch coming... I just didn't move...",
+"It won... mm... tell everyone I was brave...",
+"I swung right round... then it got me... mm...",
+"I blocked with my face... that isn't how, is it..."
+],
+"woman": [
+"I'm seeing stars... mm... pretty... did I lose?",
+"My punch just sort of... flopped...",
+"I was winning in my head... mm... not out here...",
+"It knocked the puff out of me... sit me down?",
+"I ducked... then forgot to come back up... it won..."
+]
+},
+"check/mining/likely": {
+"man": [
+"Stone's in no rush... we suit each other...",
+"Mm... tap here, tap there... then it crumbles...",
+"I'll dig till I yawn... about four shovelfuls...",
+"Shh... I always listen to the rock a while...",
+"Rock has a grain... like brushed fur... mm... there..."
+],
+"woman": [
+"I like digging... the earth smells like evening...",
+"Mm... find the crack, lean on the shovel, done...",
+"Cheek on the stone... mm... I'll strike here...",
+"Earth's like deep quilts... I dig in gently...",
+"Loosen the small stones... mm... the big ones follow..."
+]
+},
+"check/mining/risky": {
+"man": [
+"Mm... this pickaxe is so heavy... who made it...",
+"I can't tell where the rock's weak... can you?",
+"My shovel and I have never got on...",
+"Stone dust makes me sneeze... and then I miss...",
+"This rock's so old... why would it budge for me..."
+],
+"woman": [
+"This stone's harder than I am... I can feel it...",
+"I may need digging out by supper... come quickly...",
+"Will you dig with me? I don't like holes...",
+"My arms will give out long before this rock does...",
+"I put a shovel through my own boot once..."
+]
+},
+"check/mining/worked": {
+"man": [
+"The stone cracked... such a deep, drowsy sound...",
+"Good pickaxe... give it a pat from me...",
+"One more swing... oh... the rock's already broken... mm...",
+"The stone fell in two... one half each?",
+"Big stone, small stones... mm... gravel. Goodnight, stone..."
+],
+"woman": [
+"It crumbled like cake... mm... now I want cake...",
+"I found the weak spot... just under my thumb...",
+"Hear that trickle? That's the last of the stone...",
+"I did all that digging... feel my poor arms...",
+"Tap... tap... crack! Mm... I do like that last bit..."
+]
+},
+"check/mining/failed": {
+"man": [
+"Not even a chip... my poor elbows...",
+"My pickaxe is stuck fast... pull with me?",
+"Only a dent in the rock... I'd hoped for...",
+"I only scratched the rock's back... I think it liked it...",
+"I swung the pickaxe... and it carried on without me..."
+],
+"woman": [
+"It fell in... all my digging... I could cry...",
+"I struck the hard bit... my teeth are humming...",
+"The stone didn't crack... can't we walk round it?",
+"I struck too gently... I felt bad for the stone...",
+"The pickaxe got too heavy... and the rock's still there..."
+]
+},
+"check/nature/likely": {
+"man": [
+"Mm... crushed mint... that opens my eyes a bit...",
+"I know plants... I've lain in most of them...",
+"Moss here, root there... I'll find what we need...",
+"Smell my fingers... that's valerian... good root...",
+"Give me a stalk to chew... then I'll know..."
+],
+"woman": [
+"Some sap's drowsy stuff... I know just which...",
+"Let me crumble some soil... mm... that tells me plenty...",
+"Poppies are my friends... I know how much is enough...",
+"Roots come up if you coax them... mm... come on...",
+"Some flowers shut at dusk... I know all of those..."
+]
+},
+"check/nature/risky": {
+"man": [
+"Was it the root you boil... or the stalk?",
+"Nettles... or mint? My fingers will find out...",
+"I only know the plants that make me drowsy...",
+"Three leaves or five? One's medicine... one's... mm...",
+"I think I ate this plant once... I felt awful..."
+],
+"woman": [
+"I think these roots are too old... like string...",
+"Don't let me lick my fingers... that sap's strange...",
+"The frost's had these leaves, I think... poor things...",
+"Mm... does this moss heal, or make you see things?",
+"I'd know more if I'd ever weeded anything..."
+]
+},
+"check/nature/worked": {
+"man": [
+"So it was the root... I had a feeling...",
+"That moss did the trick... I want a bed of it...",
+"Good old bark... bitter... but it did the job...",
+"I crushed the petals... and that was plenty... mm...",
+"Somebody thank the nettles... they stung, but they helped..."
+],
+"woman": [
+"My flowers helped... I'll put one behind your ear...",
+"I got the season spot on... without counting days...",
+"The berries were ripe enough... oh, I'm glad... mm...",
+"Thank you, roots... you did ever so well...",
+"One handful of moss... and look... it took..."
+]
+},
+"check/nature/failed": {
+"man": [
+"The root was rotten inside... how sad...",
+"That was plain grass... I was so sure...",
+"That root just sat there... like me at sunrise...",
+"Mm... they were only dandelions... I liked them, though...",
+"That wasn't a healing root... that was a parsnip... mm..."
+],
+"woman": [
+"The petals fell off... I've only got a stalk...",
+"Burrs in my blanket... and still the wrong plant...",
+"The bark was too old... it's just crumbs now...",
+"I lay on the good leaves... they're all squashed...",
+"I steeped the leaves too long... mm... it's all bitter..."
+]
+},
+"check/negotiation/likely": {
+"man": [
+"Let's not haggle long... say what you want... mm...",
+"I never argue... I yawn till the price drops...",
+"I'll offer half... and a seat beside me...",
+"You want something, I want my bed... let's agree...",
+"Traders go easy on me... I think they worry..."
+],
+"woman": [
+"Mm... sit by me and we'll talk terms...",
+"I've got all day to bargain... have you?",
+"Find out what it wants, then offer most... easy...",
+"I won't pay full price... not even half awake...",
+"Leave the bargaining to me... I'm hard to quarrel with..."
+]
+},
+"check/negotiation/risky": {
+"man": [
+"I'll agree to any price just to lie down...",
+"If my head nods, I haven't agreed... tell it...",
+"Mm... what's a fair price? I never know...",
+"I haggle so slowly... I'll end up owing money...",
+"Mm... do I say a number now, or wait?"
+],
+"woman": [
+"How much money have we got? Whisper it to me...",
+"I get muddled when the price gets big... mm...",
+"I don't think we've got what it wants...",
+"Bargaining makes my head swim... sit close, someone...",
+"If it goes quiet, I'll fill the quiet with coins..."
+]
+},
+"check/negotiation/worked": {
+"man": [
+"A deal... shake on it... long, drowsy shake... mm...",
+"I yawned, and the price came down... thank you...",
+"Mm... I waited. It got bored and said yes...",
+"That's a good price... I hardly had to talk...",
+"I asked nicely for less... and I got less..."
+],
+"woman": [
+"It said yes... I like it when they say yes...",
+"I talked it round... my mouth's so drowsy now...",
+"We've got a deal... I said please a lot... mm...",
+"I saved us money... mm... let's get thick blankets...",
+"I kept saying mm... it kept making the offer better..."
+]
+},
+"check/negotiation/failed": {
+"man": [
+"It said no... mm... that's such a cold word...",
+"I offered everything but my blanket... still no...",
+"I promised too much... and still got no deal...",
+"It named a price... I laughed... it wasn't joking...",
+"I hadn't enough to offer... only me... and snacks..."
+],
+"woman": [
+"I gave my best price at the start... silly...",
+"I took so long counting... now it won't trade... mm...",
+"I yawned at its price... I think that insulted it...",
+"Mm... it drove a hard bargain. I'm not hard...",
+"I leaned in to bargain... it leaned away... no deal..."
+]
+},
+"check/ranged/likely": {
+"man": [
+"One eye shut already... that's half of aiming...",
+"Mm... far away's fine... I needn't get up close...",
+"Let the wind drop... there... now I'll throw...",
+"I could hit that lying down... shall I?",
+"Don't lean on my throwing arm... the other one's yours..."
+],
+"woman": [
+"I breathe out... long... mm... then I let fly...",
+"Shh... I'm aiming... I go very still... it's easy...",
+"I never miss by much... and today I shan't...",
+"I put my candle out from bed... with one throw...",
+"Point me at it... there... I've got my mark..."
+]
+},
+"check/ranged/risky": {
+"man": [
+"Mm... it's so far off... my eyes are watering...",
+"My arm's all heavy... this throw may drop short...",
+"Everybody get down... I can't say where this'll land...",
+"If I yawn as I let go... mm... look out...",
+"It's all blurry past my own hand... where's the mark?"
+],
+"woman": [
+"I blink too long... and then I've lost my mark...",
+"I hit a weathercock once... I was aiming lower...",
+"Can't we get closer? I'm no good from here...",
+"I can't shut one eye to aim... they both go...",
+"I'm aiming... I'm aiming... mm... what was I aiming at?"
+]
+},
+"check/ranged/worked": {
+"man": [
+"I didn't have to walk over... I just hit it...",
+"Thunk... mm... I like that sound... that's a hit...",
+"Aim high, let it drop... mm... and it hit...",
+"I hit it... it left my hand so sweetly...",
+"Did the wind help? Thank you, wind... good shot..."
+],
+"woman": [
+"I aimed at it... and that's what I hit... oh...",
+"Good shot, me... somebody else fetch it back?",
+"A hit... you may close now... thank you, eyes...",
+"Hit it with one throw... I hadn't puff for two...",
+"Even my blurry side can aim... look, I hit it..."
+]
+},
+"check/ranged/failed": {
+"man": [
+"Missed... mm... I was aiming at the blurry one...",
+"Too high... it's in somebody's field by now...",
+"My eyelids dropped... so did my aim...",
+"I missed... come and point my arm for me...",
+"It curved away... I watched it go... quite far..."
+],
+"woman": [
+"It sailed past... so gently... mm... and missed...",
+"The wind puffed... and there goes my shot...",
+"That wasn't even close... don't tell me how far...",
+"I only hit the ground... poor ground... mm...",
+"My shot dropped halfway... it got weary, poor thing..."
+]
+},
+"check/roguery/likely": {
+"man": [
+"I've crept out of so many morning drills...",
+"Nobody suspects me... not when I'm yawning...",
+"Shh... sneaking's easy... I never make much noise...",
+"I'll pretend to doze... then my fingers go wandering...",
+"I tiptoe past the cook every night... this is easier..."
+],
+"woman": [
+"Quiet fingers... quiet feet... mm... off I creep...",
+"I fib so sweetly when I'm drowsy... listen...",
+"Floorboards never creak for me... I've made sure...",
+"Don't say my name while I'm sneaking... just think it...",
+"I used to pinch extra blankets... nobody ever knew..."
+]
+},
+"check/roguery/risky": {
+"man": [
+"I might yawn while I sneak... a loud one...",
+"My lies come out slurred... mm... will that do?",
+"If I have to hide for long, I'll start snoring...",
+"Mm... my fib needs a name in it... any name...",
+"Mm... my whisper's louder than I think, people say..."
+],
+"woman": [
+"I bump into things even when I'm not sneaking...",
+"I hate fibbing... I always end up telling...",
+"I go all giggly when I fib... don't look at me...",
+"I can't sneak... I'm only quiet lying down...",
+"I've got a trick... but I've mislaid the second half..."
+]
+},
+"check/roguery/worked": {
+"man": [
+"I crept so well... I nearly lost myself... mm...",
+"Click... mm... my trick came off...",
+"It never saw my hand... I hardly did...",
+"All that sneaking home at dawn... it paid off...",
+"Nobody noticed my sleight of hand... shall I show you?"
+],
+"woman": [
+"I fibbed and got away with it... I feel wicked...",
+"Shh... we're not caught... keep shushing... mm...",
+"My fingers were naughty... and nothing noticed...",
+"I tricked it with my droopiest voice... hee...",
+"It swallowed my story... even the silly part... mm..."
+]
+},
+"check/roguery/failed": {
+"man": [
+"It didn't believe my fib... I hardly finished it...",
+"My trick fell out of my fingers... oh dear...",
+"I hid... but my blanket was sticking out...",
+"It noticed my hand... I wasn't quick... I'm never quick...",
+"I sneezed... mm... you can't sneak with a sneeze..."
+],
+"woman": [
+"I hummed while I was creeping... I didn't notice...",
+"It guessed I was cheating... I do look guilty...",
+"I told the wrong lie... I'd saved a better one...",
+"I giggled... I'd nearly got away with it, too...",
+"I crept so carefully... then I said excuse me..."
+]
+},
+"check/smithing/likely": {
+"man": [
+"I like smithing... it's the cosiest job there is...",
+"Clang... mm... clang... it's like an old clock...",
+"File it a bit... yawn... file it some more...",
+"Metal bends if you're kind... and lean hard...",
+"Iron gets drowsy when it's hot... then it bends..."
+],
+"woman": [
+"Heat it till it glows like a bedside lamp...",
+"I'll oil the metal well... I can't bear squeaking...",
+"I know where metal gives... I press... mm... there...",
+"Small hammer... the big one gives me headaches...",
+"I've dozed by many a forge... I picked things up..."
+]
+},
+"check/smithing/risky": {
+"man": [
+"This hammer's loud... and I'm not very accurate...",
+"The metal's cold and stiff... like me at dawn...",
+"Sparks might singe my eyelashes... mm... I need those...",
+"I'm afraid I'll file straight through it...",
+"Mm... this hammer keeps nodding... or is that me?"
+],
+"woman": [
+"Mm... I can lift the hammer... once, maybe...",
+"I've only ever straightened a spoon... and badly...",
+"I don't like the creak this metal makes...",
+"One dozy tap and I'll dent it for good...",
+"Mm... my grip's so weak. The tongs could slip..."
+]
+},
+"check/smithing/worked": {
+"man": [
+"It bent just how I wanted... mm... obedient iron...",
+"The filing's done... that scratchy noise can stop...",
+"Last clang... I promise... the metal's behaving now...",
+"Hear my hammer? It rang like supper... no cracks...",
+"I bent it bit by bit... mm... it never snapped..."
+],
+"woman": [
+"Not one crack in it... I'll hum all evening...",
+"Good iron... you can cool down now... mm...",
+"I hit it just hard enough... feel my hammer arm...",
+"I deserve a bed by the forge for that...",
+"It's still ringing... mm... I made iron sing..."
+]
+},
+"check/smithing/failed": {
+"man": [
+"I bent it... then it bent back... stubborn... mm...",
+"I filed the wrong bit... for ages, too...",
+"All that clanging... my head hurts... and it's no better...",
+"I hammered it too thin... I got into a rhythm...",
+"The fire was too low... mm... the iron wouldn't listen..."
+],
+"woman": [
+"The hammer slid out of my fingers... clang... bother...",
+"This iron's too stiff for me... I give up...",
+"I let the metal cool... I was enjoying the glow...",
+"That dent in the metal's mine... I didn't mean it...",
+"The rivet popped out... it nearly got my nose..."
+]
+},
+"check/spirit/likely": {
+"man": [
+"I say my prayers lying down... they don't mind...",
+"Mm... the spirits visit me at night... I'll just ask...",
+"A short prayer... the gods like mine short...",
+"Hush... I hear the spirits best when I'm drowsy...",
+"I drift when I pray... that's where the spirits are..."
+],
+"woman": [
+"I'll pray for it... and for all of you, too...",
+"No bells... I call my spirits in whispers...",
+"They know me... I say goodnight to every spirit...",
+"Hands together... chin down... I'm good at praying...",
+"Spirits like my blanket... I always leave them a corner..."
+]
+},
+"check/spirit/risky": {
+"man": [
+"I keep dropping off ahead of the amen...",
+"I've missed so many morning prayers... they'll remember...",
+"Mm... do I ask the spirits aloud... or just think?",
+"Pray along with me... mine may not reach...",
+"Will the spirits mind if I'm sitting down?"
+],
+"woman": [
+"If I go quiet, I've stopped praying... nudge me...",
+"I don't know these spirits... what if they're cross?",
+"I mumble my prayers... will heaven make them out?",
+"Something cold might answer me... sit against my back?",
+"I get muddled with the holy words... I hum instead..."
+]
+},
+"check/spirit/worked": {
+"man": [
+"The spirits came... they stroked my hair, I think...",
+"I prayed so quietly... and still they answered...",
+"My prayer got there... I'll thank them properly tonight... mm...",
+"Mm... the spirits were kind. They smelled like rain...",
+"Something blessed us... I've gone all heavy and happy..."
+],
+"woman": [
+"Somebody up there likes me... I like them back...",
+"I felt the blessing... all down my back... mm...",
+"The spirits said yes... don't let go of me yet...",
+"I prayed right to the end... and they listened!",
+"Thank you, spirits... you can doze off again now..."
+]
+},
+"check/spirit/failed": {
+"man": [
+"Nobody answered my prayer... it's lonely, that...",
+"I nodded off on my knees... the gods noticed...",
+"The spirits hung about... then drifted away... mm...",
+"I listened and listened... not one holy whisper...",
+"Mm... heaven's not up yet... we'll get no help..."
+],
+"woman": [
+"I asked the gods so sweetly... and nothing...",
+"The spirits won't talk... I shan't pester them...",
+"No blessing... will one of you hug me instead?",
+"I forgot to say amen... mm... that's why, isn't it?",
+"I called the spirits... only a draught came... brr..."
+]
+},
+"check/survival/likely": {
+"man": [
+"I can nap up any tree... the wild's easy...",
+"Mm... I feel the weather on my nose... always...",
+"Nobody lights a fire faster than a chilly me...",
+"Birds go quiet ahead of rain... I lie and listen...",
+"Knots, bait, patience... mm... I've heaps of patience..."
+],
+"woman": [
+"I'll get a fire going... then we can huddle...",
+"My snares do the hunting... I only lie nearby...",
+"I can smell rain hours off... it makes me drowsy...",
+"I've dozed under hedges... I know what's out here...",
+"One good knot... the kind that keeps hammocks up..."
+]
+},
+"check/survival/risky": {
+"man": [
+"Which way's north? I only know where my bed is...",
+"I never learnt snares... I was having a lie down...",
+"I don't do well out in the wild... not alone...",
+"Mm... are these tracks, or just puddles?",
+"If the fire won't catch, we'll all be so cold..."
+],
+"woman": [
+"I can't light fires without singeing my blanket...",
+"Mm... are those tracks coming... or going?",
+"I don't like the wild... there's nowhere to lie...",
+"My snares come undone if you breathe on them...",
+"I'm slow with a flint... we could be here all night..."
+]
+},
+"check/survival/worked": {
+"man": [
+"My snare did it... I lay down throughout...",
+"I kept the tinder dry... feel... bone dry... it caught...",
+"Listen... my fire's crackling... I could listen for hours...",
+"My knot didn't slip... I could swing from it... mm...",
+"Mm... the wild and I get along... that went well..."
+],
+"woman": [
+"I knew those tracks... I tiptoed all the way...",
+"Mm... smell that smoke... I made that fire...",
+"The wild was kind to me today... thank you, wild...",
+"I made camp out of nothing... and one blanket... mm...",
+"I kept the embers going... I breathed on them, half dreaming..."
+]
+},
+"check/survival/failed": {
+"man": [
+"The fire's out... I only looked away for a bit...",
+"The snare's empty... even the bait's gone...",
+"My flint won't spark... I'm freezing... come closer...",
+"I misjudged the weather... my poor blanket...",
+"I tied the snare to my own ankle, I think..."
+],
+"woman": [
+"Those were my own footprints... I do shuffle...",
+"All smoke and no fire... my nose is running...",
+"My snare slid undone... I watched it go... mm...",
+"I'm no good at camping... I want to go home...",
+"The wind blew my fire out... I'd just got cosy..."
+]
+},
+"check/tailoring/likely": {
+"man": [
+"I sewed my own blanket... every single square...",
+"Over, under... mm... over, under... sewing's so soothing...",
+"Somebody thread the needle... I'll do the rest...",
+"Big loose stitches... no... small ones... I'll be good...",
+"Bring the cloth closer... on my lap... that's it..."
+],
+"woman": [
+"Smooth the cloth flat... mm... like making a bed...",
+"I brought my best thread... it's from an old quilt...",
+"Sit by me while I sew... you can keep the pins...",
+"Snip... there's no hurry with scissors... snip...",
+"I sew with my cheek nearly on the cloth... mm..."
+]
+},
+"check/tailoring/risky": {
+"man": [
+"I sewed myself to my blanket once... all night...",
+"I can hardly see the thread... is it even there?",
+"My stitches get bigger as I get drowsier...",
+"If I cut this badly, there's no more cloth...",
+"Mm... leather's so tough... my needle's going to bend..."
+],
+"woman": [
+"My seams come open overnight... I don't know why...",
+"I cut crooked when I'm drowsy... and I'm drowsy...",
+"What if the thread runs out at the last bit?",
+"This thread's thinner than a hair... I'll lose it...",
+"I only know one stitch... and it isn't a strong one..."
+]
+},
+"check/tailoring/worked": {
+"man": [
+"All sewn up... mm... I want it round my shoulders...",
+"All those stitches... and I didn't prick myself once...",
+"Last stitch... knot... mm... that's come together beautifully...",
+"I cut it straight... the cloth lay down for me...",
+"Mm... neat stitches... all lined up... like dozing sheep..."
+],
+"woman": [
+"My stitching's so snug... I want to climb in...",
+"Every stitch is even... I sewed those... me... awake...",
+"Mm... good needle... back in your cosy case...",
+"All those evenings quilting... and now my seam holds...",
+"Mm... no gaps. No draughts. That's good sewing..."
+]
+},
+"check/tailoring/failed": {
+"man": [
+"The thread's all in knots... so's my head... mm...",
+"The seam split... I heard it... such a sad noise...",
+"I snipped the good part... the scraps look better...",
+"I pricked my thumb and bled on it... it's spoiled...",
+"My stitches just fell out... one... by one..."
+],
+"woman": [
+"It's all puckered... like a crumpled bedsheet...",
+"I sewed for ages... the needle wasn't even threaded...",
+"Mm... that's not a hem... that's just a tangle...",
+"The scissors slid... and I cut clean through my stitches...",
+"I cut along the fold... oh... not that fold..."
+]
 }
 },
 "own": {

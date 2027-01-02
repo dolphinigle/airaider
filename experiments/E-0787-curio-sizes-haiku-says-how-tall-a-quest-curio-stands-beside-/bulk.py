@@ -5,9 +5,10 @@ bulk.py run all|crypts|things|persons|trial15|trial60|slanted30     asks what is
 bulk.py write                                 sizes.json from the answers there are
 bulk.py ask FOLDER                            the page "Which of these should be smaller?" (24 at three sizes)
 bulk.py show N FOLDER                         N by chance from what is done, as a page
+bulk.py things N FILE                         N by chance that are no walls and were on no page before, in one file with its pictures
 
-sizes.json: {curio id: {"height": cm of the whole BEFORE picture as the game shows it (shown()), "ground": {x, y, w, h, tilt?}, "stand": {y, skew}?}}. The ground is as E-0676 has it (fractions of the picture); its middle lies on the floor line.
-The ones drawn slantwise have "stand", and the few so large that their near foot would lie under the cards (skew 0): the point (ground.x, stand.y) lies on the floor line instead, and the picture is skewed by `skew` degrees about it (y += x * tan(skew): below nothing the left end comes down), so that both its ends are on the road."""
+sizes.json: {curio id: {"height": cm of the whole BEFORE picture as the game shows it (shown()), "ground": {x, y, w, h, tilt?}, "stand": {y, x?, skew: 0}?, "rooms"?}}. The ground is as E-0676 has it (fractions of the picture); its middle lies on the floor line.
+"stand": stand.y lies on the floor line instead, for the few so large that their near foot would lie under the cards, and for the walls (place.py, walls-stand.json; "rooms": how a wall stands in each of its rooms). Nothing is skewed."""
 import itertools, json, math, os, random, re, statistics as st, sys, threading, time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -154,7 +155,19 @@ def body(said):
 MAN_HEAD = 37.9  # cm, the merc's head from skull to chin: two readings of H in the trial
 
 
+# Without a usable answer at the end of the run: what its second way of reading said, or the size its like have.
+KIN = {'q128-c5-6-1': 173,    # the giant ant's shell: read 173 and 285; the other giant shells have 160 to 181
+       'q130-c6-11-2': 189,   # the bee with the flower: read 173 and 205
+       'q024-c7-9-1': 160,    # the silver dam under glass: read 89 and 103, so today's stays, as with all that is measured smaller
+       'q215-c1-4-2': 202,    # a cupboard: the middle one of the cupboards
+       'q248-o3-4-1': 222,    # a haystack: as the haystack bed
+       'q248-c9-11-2': 222,   # the winged wheel: as the great golden prayer wheel
+       'q226-c7-11-2': 261,   # a front door: as the doors and gates
+       'q080-c6-7-2': 178}    # two masks on a stand: as the other masks
+
+
 def settle(one, ask):
+    if one['id'] in KIN: return {'real': KIN[one['id']], 'sure': False, 'height': KIN[one['id']], 'measured': KIN[one['id']]}
     got = (person if one['is'] == 'person' else thing)(one, ask)
     return got and {**got, 'height': shown(one, got['real']), 'measured': round(min(got['real'], HIGHEST)), 'real': round(got['real'])}
 
@@ -245,7 +258,7 @@ def stands_of(out):
     return stands
 
 
-AS_SHOWN = {'q037-w13-1', 'q182-w10-1', 'q026-w10-1', 'q260-w12-1', 'q250-w10-1'}   # accepted from another size than the run's (place.py FULL, the mask gate's new drawing)
+AS_SHOWN = {'q128-w13-1', 'q037-w13-1', 'q182-w10-1', 'q026-w10-1', 'q260-w12-1', 'q250-w10-1'}   # accepted from another size than the run's (place.py FULL and NO_SIZE, the mask gate's new drawing)
 def walled(id, got, walls):
     """A wall as place.py lays it: in its first room, and in each of its rooms (height, y and x as in walls-stand.json)."""
     its = walls.get(id)
@@ -258,7 +271,7 @@ def write(what=None):
     """What has all its answers, and only that; a curio with half of them waits."""
     recall(); out = {}
     for one in rows():
-        if any(f'{way}1/{one["id"]}' in ANSWERS for way in 'KB'):
+        if one['id'] in KIN or any(f'{way}1/{one["id"]}' in ANSWERS for way in 'KB'):
             missing = []
             got = settle(with_wide(one), lambda o, w, t: kept(o, w, t) or missing.append(w))
             if got and not missing: out[one['id']] = got
@@ -337,5 +350,31 @@ def show(many, folder):
     (HERE / f'raw/files-{folder.name}.json').write_text(json.dumps(files)); print(len(files), 'files, listed in', HERE / f'raw/files-{folder.name}.json')
 
 
+def things(many, file):
+    """So many by chance of those that changed and are no walls, none that was on a page before: one file with its pictures inside (before and now beside the same merc; each pair has its own scale)."""
+    import base64, io
+    how, sizes, file = read(HERE / 'raw/how.json'), read(HERE / 'sizes.json'), Path(file); path = HERE / 'raw/things.json'
+    if not path.exists():
+        seen = {*WORD, *CHESTS, *THREE, *itertools.chain(*ASKED.values())}
+        for old in file.parent.parent.glob('curio-size-page*'):
+            for one in [*old.glob('*.html'), *old.glob('*.json')]: seen |= set(re.findall(r'q\d{3}-[cwo][\d-]+\d', one.read_text()))
+            seen |= {re.sub(r'^(wall|more)-|[ab]$', '', one.stem) for one in old.glob('img/*')}
+        every = [one for one in rows() if one['id'] in how and '-w' not in one['id'] and one['id'] not in seen and abs(how[one['id']]['height'] - S.now(with_wide(one))) > 9]
+        path.write_text(json.dumps([one['id'] for one in random.Random(5401).sample(sorted(every, key=lambda one: one['id']), many)])); print('by chance of', len(every), 'that changed;', len(seen), 'were on a page before')
+    every = {one['id']: one for one in rows()}; man, gap, broad, cards, css = S.MAN.height / S.PER_CM, 14, S.MAN.width / S.PER_CM, [], []
+    def inside(picture, name):
+        out = io.BytesIO(); S.fit(picture, min(picture.height, 640)).save(out, 'webp', quality=86, method=6); css.append(f'.{name} {{ background-image: url(data:image/webp;base64,{base64.b64encode(out.getvalue()).decode()}); aspect-ratio: {picture.width} / {picture.height}; }}')
+    inside(S.MAN, 'merc')
+    for n, id in enumerate(read(path), 1):
+        one = with_wide(every[id]); g = ground(id) or {'x': .5, 'y': 1}; inside(S.cut(id), f'c{n}'); pair = [(min(cm, S.WIDEST / one['wide']), y) for cm, y in ((S.now(one), g['y']), (how[id]['height'], (sizes[id].get('stand') or g)['y']))]
+        wide = max(broad + 3 * gap + max(cm for cm, _ in pair) * one['wide'], 300); under = 79 / 2.45; high = max(man, *(cm for cm, _ in pair)) + under + 12; share = lambda cm: f'{cm / wide * 100:.2f}cqw'; name = S.html.escape(one['name'])
+        scene = lambda cm, y, says: (f'<figure><div class="scene" role="img" aria-label="{name}, {says.lower()}" style="height:{share(high)};--road:{share(under + 203 / 2.45)}"><i class="merc" style="height:{share(man)};bottom:{share(under)};left:{share(gap)}"></i>'
+                                     f'<i class="c{n}" style="height:{share(cm)};bottom:{share(under - (1 - y) * cm)};left:{share(broad + 2 * gap)}"></i></div><figcaption>{says}: <b>{cm / CM:.2f}</b> of a merc</figcaption></figure>')
+        cards.append(f'<article><div class="two">{scene(*pair[0], "Before")}{scene(*pair[1], "Now")}</div><h2>{n}. {name}</h2></article>')
+    page = (HERE / 'page-bulk.html').read_text(); page = page.replace('height: {{high}}; ', '').replace('{{road}}', 'var(--road)').replace('</style>', '.scene i { position: absolute; background-size: 100% 100%; }\narticle h2 { margin-top: 8px; }\n' + '\n'.join(css) + '\n</style>', 1)
+    page = re.sub(r'<p>Quest curios.*?</p>', f'<p>Twenty quest curios by chance from those whose size changed, each beside the same merc: before, and now.</p>', page).replace('{{rows}}', '\n'.join(cards))
+    file.write_text(page); print(file, round(len(page) / 1e6, 1), 'MB', [every[id]['name'] for id in read(path)])
+
+
 if __name__ == '__main__':
-    {'run': lambda: run(sys.argv[2]), 'write': lambda: print(len(write())), 'ask': lambda: ask(sys.argv[2]), 'show': lambda: show(int(sys.argv[2]), sys.argv[3])}[sys.argv[1]]()
+    {'run': lambda: run(sys.argv[2]), 'write': lambda: print(len(write())), 'ask': lambda: ask(sys.argv[2]), 'show': lambda: show(int(sys.argv[2]), sys.argv[3]), 'things': lambda: things(int(sys.argv[2]), sys.argv[3])}[sys.argv[1]]()

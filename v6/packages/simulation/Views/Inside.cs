@@ -45,6 +45,10 @@ public sealed record InsideView(Key<BuildingKind> Building, Line Name, Line Abou
     public Goes? Leads { get; init; }
     /// <summary>None: no envoys come here.</summary>
     public EmbassyView? Embassy { get; init; }
+    /// <summary>None: its work earns no Prestige.</summary>
+    public FameView? Fame { get; init; }
+    /// <summary>The Gate's tiers, the lowest first. None: it gives no Prestige by standing there.</summary>
+    public Seq<GateTierView>? Gate { get; init; }
     /// <summary>None: nobody looks for people here.</summary>
     public SearchView? Search { get; init; }
 }
@@ -84,6 +88,8 @@ public static class InsideShown
             Arsenal = Has<OpensBattleItems>() ? reading.ArsenalView() : null,
             Contracts = Has<BringsSideQuests>() ? reading.ContractsView(building) : null,
             Embassy = Has<Factions.MeetsFactions>() ? reading.EmbassyView(building, coming) : null,
+            Fame = reading.FameView(building),
+            Gate = reading.GateView(building, upgrades),
             Search = reading.SearchView(building),
             Leads = Has<SellsGoods>() ? Goes.Market : null,
         };

@@ -4218,6 +4218,1350 @@
 "Come and pray with me, anybody! Even a short one.",
 "If god went silent, what would I do?"
 ]
+},
+"check/alchemy/likely": {
+"man": [
+"God made sulphur too. I know its uses.",
+"I pray over the powder first. Then I pour.",
+"Stand back, sinners. This part stinks of hell.",
+"Three drops, one for every morning prayer.",
+"When it bubbles, you'll all kneel!"
+],
+"woman": [
+"Is everyone praying? I'm about to mix.",
+"This bottle is blessed. I did it myself.",
+"I measure honestly. God checks the scales.",
+"They called my mixing witchcraft. Heretics!",
+"God, guide this acid."
+]
+},
+"check/alchemy/risky": {
+"man": [
+"If it explodes, die praying!",
+"This mixture smells wrong. It smells of heresy.",
+"God, is it the blue powder? Give me a sign!",
+"The label's worn off. God, what is this?",
+"Six drops or seven? Seven is the blessed number."
+],
+"woman": [
+"I've prayed twice, and this mixture still frightens me.",
+"Repent now, all of you. I'm uncorking it.",
+"I only ever mixed incense. This isn't incense.",
+"God knows the recipe. I don't.",
+"One wrong drop and we meet god today."
+]
+},
+"check/alchemy/worked": {
+"man": [
+"Praise god! The mixture did as he told it!",
+"Who doubted my powders? Confess!",
+"I felt god tip the bottle with me.",
+"Cork the rest. God's gift isn't for playing.",
+"Breathe in, sinners! Those are holy fumes!"
+],
+"woman": [
+"It fizzed, and I wept. Praise god!",
+"Now do you believe? It was one small bottle!",
+"God answered me in smoke!",
+"I want to mix another. Is that greed?",
+"My powders did that! Write and tell the bishop!"
+]
+},
+"check/alchemy/failed": {
+"man": [
+"I've sinned. I poured before I prayed.",
+"God turned my mixture sour. What have I done?",
+"Don't breathe the fumes! Breathe a prayer!",
+"Heretic powder! I'll never buy that again.",
+"I should have fasted before touching those bottles."
+],
+"woman": [
+"Repent with me. I mixed it wrong.",
+"I added a pinch for luck. Luck is for heathens!",
+"Wrong bottle! Satan must have swapped the labels!",
+"Throw out my bottles! All of them! They tempt me!",
+"Somebody gossiped while I was measuring. Gossip ruins powders!"
+]
+},
+"check/animal-handling/likely": {
+"man": [
+"Come, creature. I'll say grace, then you'll eat.",
+"I'll whisper it a psalm. They always like psalms.",
+"Kneel, all of you. It fears tall people.",
+"No sudden moves, sinners. Let it come to me.",
+"I'll bring it round like a shy convert. Crumbs first."
+],
+"woman": [
+"It has never told a lie. I like it already.",
+"Don't stare at it. Bow your heads and pray.",
+"I used to preach to goats. They listened.",
+"May I bless you? I'll start behind the ears.",
+"Hush now. I only shout at heretics, never at you."
+]
+},
+"check/animal-handling/risky": {
+"man": [
+"I shout when I preach. It won't like that.",
+"God, keep its mouth shut until I'm finished.",
+"Animals run from my sermons. Pray for me.",
+"Is it angry, or only godless? I can't tell.",
+"God, let it prefer the bread to me."
+],
+"woman": [
+"I was told to be gentle. I'm not gentle.",
+"If it kicks, I'll count it as penance.",
+"Stay calm, creature! Calm! Why am I shouting?",
+"It can smell sin, and I had honey today.",
+"I'd rather face ten heretics than stroke that."
+]
+},
+"check/animal-handling/worked": {
+"man": [
+"No whip, no rope. I only prayed beside it.",
+"Good creature. You'd put heretics to shame.",
+"I've stroked it. God, was that a pleasure?",
+"It took food from me and didn't bite. Mercy exists!",
+"I'd swap half my congregation for that gentle soul."
+],
+"woman": [
+"It calmed when I prayed. You never do.",
+"It sniffed me and found no sin!",
+"May I stay with it? It's so peaceful with god.",
+"I was gentle! Did you see, god? Gentle!",
+"Praise god, it isn't afraid of me!"
+]
+},
+"check/animal-handling/failed": {
+"man": [
+"It turned from me like a heretic!",
+"I preached at it. I should have fed it.",
+"Back away slowly, and keep praying.",
+"God, I frightened one of yours. Forgive me.",
+"What sin did it smell on me?"
+],
+"woman": [
+"I reached too fast. Patience is my weakest virtue.",
+"Even a goat stays for the whole prayer!",
+"It hates me. I only wanted to bless it.",
+"Stubborn creature! I'll pray for you anyway.",
+"Nobody touch it. Only god can calm it now."
+]
+},
+"check/artistry/likely": {
+"man": [
+"I know one hymn. It has forty verses.",
+"Cover your ears, sinners. I'm singing!",
+"Singing is allowed. Dancing is still a sin.",
+"I'll recite the Flood. I do all the thunder myself.",
+"My drumming has woken whole villages for dawn service."
+],
+"woman": [
+"My hymn has made hard men weep.",
+"Give me quiet. I start high and go higher.",
+"God gave me these lungs. Stand behind me.",
+"Painting is vanity, unless I'm painting god.",
+"I sing this every dawn. Listen, and repent!"
+]
+},
+"check/artistry/risky": {
+"man": [
+"My voice is for shouting at sinners, not singing.",
+"God loves my singing. Nobody else has.",
+"I must play a sinner. I don't know how.",
+"Is there a clean verse to this song?",
+"Dance? Me? God, look away!"
+],
+"woman": [
+"God, take the top note for me. I can't.",
+"I dance as if I'm stamping out a heresy.",
+"This tune wants sweetness. I was raised on damnation.",
+"Acting is only lying with gestures. I'll be dreadful.",
+"I painted an angel once. People thought it was Satan."
+]
+},
+"check/artistry/worked": {
+"man": [
+"That hymn has never failed. Repent and learn it!",
+"I enjoyed performing. I must fast for it.",
+"It was god singing. I only opened my mouth.",
+"Praise god, I remembered the second verse!",
+"My voice is gone, but it heard me!"
+],
+"woman": [
+"Join my choir! We start at dawn.",
+"That was acting, god, not lying. You know that.",
+"I danced a little, and the ground didn't open!",
+"That song's worth ten sermons. Don't tell the bishop.",
+"My song went in where my sermons never do!"
+]
+},
+"check/artistry/failed": {
+"man": [
+"Forty years of hymns, and I missed that note.",
+"It has no ear for god's music. Heretic!",
+"I bellowed. The hymn says softly.",
+"Vanity! I wanted it to admire my voice.",
+"Forgive me, god. That was your favourite song."
+],
+"woman": [
+"I should have sung it kneeling.",
+"Who hummed along? You put me off, sinner!",
+"I acted humble. It didn't believe me.",
+"I stopped mid song to scold someone. Now it's ruined.",
+"Who taught me that dreadful song? Surely some heathen!"
+]
+},
+"check/athletics/likely": {
+"man": [
+"God built this back for work. Stand clear.",
+"I've carried altar stones. I can do this.",
+"I kneel four hours a day. My legs are iron.",
+"Heave with me, god! Heave!",
+"Pray while I push. Loudly, so I keep time."
+],
+"woman": [
+"I climbed to the temple every morning. Barefoot.",
+"Dust on the palms. God made it for grip.",
+"Watch my feet, sinners, and learn balance.",
+"I haven't sweated for god yet today. Move!",
+"God is stronger than that, and he's with me."
+]
+},
+"check/athletics/risky": {
+"man": [
+"God, lend me your back. Mine's going.",
+"I fasted this week. My arms know it.",
+"Catch me if god doesn't.",
+"I can stand all night in vigil. Lifting's another matter.",
+"My back went on the last pilgrimage. It may go again."
+],
+"woman": [
+"Is it pride to try this? My legs are trembling.",
+"I may pull something. I'll offer up the pain.",
+"I'm going to slip. Repent quickly, feet!",
+"I've a martyr's will. My arms never took the vow.",
+"I never trained this body. I thought only souls mattered."
+]
+},
+"check/athletics/worked": {
+"man": [
+"My arms burn. It's a holy burn!",
+"Praise god, and praise my poor back!",
+"Who called me too old for this? Repent!",
+"I pushed, and god pushed harder.",
+"Let me kneel. I'm praying, not tired."
+],
+"woman": [
+"Did that look easy? It was god's strength!",
+"Tomorrow you'll all train with me, and pray.",
+"Everything aches! Oh, that's a good clean penance!",
+"Up at dawn, no pudding, cold water. That's how I'm strong!",
+"Did you see me go? Sloth will never catch me!"
+]
+},
+"check/athletics/failed": {
+"man": [
+"I let go. God, I let go.",
+"My back gave out halfway through the prayer.",
+"I ate pudding, and it slowed me. I repent.",
+"Too heavy for me. God, was that your hand?",
+"I'll carry stones until I'm worthy."
+],
+"woman": [
+"My legs shook. My faith didn't!",
+"I trusted my own muscles. That was the sin.",
+"God saw me stumble. Did you all look too?",
+"My arms gave out. Too much sitting in pews!",
+"Put stones in my pack tomorrow. This weakness must end!"
+]
+},
+"check/cooking/likely": {
+"man": [
+"Salt first, then grace, then more salt.",
+"I cooked for a hundred pilgrims. This is easy.",
+"God is in the broth. I'll taste for him.",
+"Plain food, well boiled. Spice leads to dancing.",
+"No tasting before grace, sinners!"
+],
+"woman": [
+"I can smell when it's done. God tells me.",
+"Nobody touch the pot. I'm blessing it.",
+"Bring me thyme. God grew it for this.",
+"I'll cook first. Full bellies listen to preaching.",
+"Beans, barley and no butter. Virtue tastes wonderful, you'll see."
+]
+},
+"check/cooking/risky": {
+"man": [
+"I boil everything. God never showed me another way.",
+"I fast too often to remember how to cook.",
+"Say grace twice over this one.",
+"Somebody else taste it. I'll pray for you.",
+"I might burn it. Hell's on my mind whenever I cook."
+],
+"woman": [
+"The recipe wants wine. God wants no wine. Now what?",
+"I forget the pot when I start praying.",
+"Pray for the stew. It needs it more than you.",
+"I oversalt. I can't do anything by halves for god.",
+"God can make a feast of this. I can't."
+]
+},
+"check/cooking/worked": {
+"man": [
+"It's too good. I only meant it to nourish.",
+"I took a second spoonful. I'm a sinner.",
+"Taste that, heretics, and tell me there's no god!",
+"That soup could convert a heathen! Bring me one!",
+"I cooked it without butter, and still enjoyed it. Shameful."
+],
+"woman": [
+"Bow your heads. That came out perfectly cooked.",
+"Who said I can't cook? Repent with your mouth full!",
+"Warm food, made with prayer. I'm so happy.",
+"Second helpings are gluttony. But it did turn out well!",
+"I've cooked something sinfully good. I blame the butter."
+]
+},
+"check/cooking/failed": {
+"man": [
+"Burnt. It smells like hell's own kitchen.",
+"I've wasted god's food. I won't eat today.",
+"I preached too long, and the pot boiled over.",
+"Swallow it, sinners. Call it penance.",
+"No salt! I forgot the salt! God forgive me!"
+],
+"woman": [
+"I'll scrub the pan and pray.",
+"The devil got into my seasoning!",
+"I was greedy with the pepper. I repent.",
+"I've burned it black! Even martyrs would send it back.",
+"So salty! Did I weep into the pot for your sins?"
+]
+},
+"check/crafting/likely": {
+"man": [
+"I built a chapel once. This is smaller work.",
+"One prayer for every nail. Hand them over.",
+"Bring the saw. God has shown me the line.",
+"Pull that rope tight. Loose knots are a sin.",
+"I plane with the grain, the way god grew it."
+],
+"woman": [
+"God loves a straight joint. So do I.",
+"Let me hammer! It's like preaching!",
+"I've mended many pews. I know wood.",
+"Give me glue, rope and a short psalm.",
+"Which of you heretics blunted my chisel?"
+]
+},
+"check/crafting/risky": {
+"man": [
+"God, keep this hammer off my thumb.",
+"Is this knot right? Only god knows.",
+"My last shelf fell on a priest. Pray.",
+"I've a hammer and god. I'd like a carpenter.",
+"The saint of carpenters has never once answered me."
+],
+"woman": [
+"I have the faith to mend it. Not the nails.",
+"The saw scares me. There, I've confessed.",
+"Dry quickly, glue, in god's name!",
+"I never saw straight. I get too fervent.",
+"I drive nails as if they'd blasphemed. They bend."
+]
+},
+"check/crafting/worked": {
+"man": [
+"Well nailed! Praise god and pass the hammer!",
+"Pull on that knot, doubter! Pull!",
+"I'll carve a prayer into it. A short one.",
+"I hit every nail, and I never cursed.",
+"God was a good carpenter's mate today."
+],
+"woman": [
+"My joints are sturdy enough to preach from!",
+"Smell that sawdust! It's like a new temple.",
+"I doubted my own hammer. I repent.",
+"Now give me wood for an altar. I'm ready!",
+"God guided the saw, and it cut straight!"
+]
+},
+"check/crafting/failed": {
+"man": [
+"The rope snapped. I blessed that rope!",
+"I cursed at a nail. God heard me.",
+"I was mean with the nails. Meanness is a sin.",
+"I bent nine nails. That's nine lines in my confession.",
+"I skimped on the pegs. Confession tonight, and a long one."
+],
+"woman": [
+"I split it. I was hammering at heretics again.",
+"God, you could have told me the wood was rotten!",
+"My mending won't hold. Trust god, not that.",
+"Take this hammer. I'm too angry to pray.",
+"The knot gave way! I tied it thinking of vengeance."
+]
+},
+"check/doctor/likely": {
+"man": [
+"Boil the needle. God hates dirt.",
+"Cold water, quickly! I'll drive this fever to hell.",
+"I nursed plague pilgrims. God never let me catch it.",
+"Amen first, then the bandage.",
+"I'll splint that bone as straight as a commandment."
+],
+"woman": [
+"My medicine is bitter. Sweet cures are for the wicked.",
+"I sew wounds like altar cloths. Tiny stitches.",
+"It'll sting. Offer it to god.",
+"Wash your hands! Dirty wounds are the devil's work!",
+"I sat with lepers at the abbey. Blood doesn't bother me."
+]
+},
+"check/doctor/risky": {
+"man": [
+"God, which side is the liver on?",
+"I can comfort a soul. Bones frighten me.",
+"They usually call me after the doctor has failed.",
+"Blessed water is all the medicine I've brought.",
+"If the fever wins, I'll blame my own sins."
+],
+"woman": [
+"My stitches wander. Heaven, hold this thread straight!",
+"I'm too rough for a nurse. God knows it.",
+"Is bleeding a cure or a heresy? I forget.",
+"Amen. Now, where does the splint go?",
+"I poke wounds the way I poke consciences. Too hard."
+]
+},
+"check/doctor/worked": {
+"man": [
+"I bandaged it, and I felt mercy. Strange thing.",
+"That bone's set. Tell the doubters in town!",
+"Wound's clean. Thank you, god. I'll manage the bandage.",
+"Healed! Now it has years left to be converted.",
+"I drew that fever out like a long confession."
+],
+"woman": [
+"It's healed! Who still dares say there's no god?",
+"Clean stitches, and nobody blasphemed. Well done, all.",
+"I could nurse the whole wicked world now!",
+"God let me heal something. I may cry.",
+"The bleeding's stopped! Come and look, you unbelievers!"
+]
+},
+"check/doctor/failed": {
+"man": [
+"My medicine failed. God, don't punish it for my sins.",
+"The wound won't close. What does god want from me?",
+"I bound it too tight. Too much zeal.",
+"Who brought me unblessed bandages?",
+"I treated the fever with fasting. It needed broth."
+],
+"woman": [
+"My stitches tore, and I blasphemed. Forgive me both.",
+"God, I begged you to heal it! I begged!",
+"Wrong herb. Heaven, be quicker than I am!",
+"That fever wouldn't obey me. It's a heathen fever.",
+"I saved its soul first. I should have stopped the bleeding."
+]
+},
+"check/intimidation/likely": {
+"man": [
+"I've frightened whole villages into virtue. Watch.",
+"Do you know how hot hell is? I do.",
+"Let me describe the flames to it. Slowly.",
+"This calls for my judgement day voice.",
+"I've made bishops weep. This won't take me long."
+],
+"woman": [
+"Tremble! God is behind me, and he's cross!",
+"I'll stare until it feels its sins.",
+"Step aside, or I'll read you the damnations!",
+"They called me a scold. Good. Now hear me scold.",
+"I only have to point. The guilty always flinch."
+]
+},
+"check/intimidation/risky": {
+"man": [
+"What if it has never heard of hell?",
+"My voice cracks when I thunder. God, not now.",
+"I can scare the guilty. What if it's innocent?",
+"I can frighten a congregation. They can't leave, though.",
+"What if it's wickeder than I am loud?"
+],
+"woman": [
+"I'll roar. If it laughs, that's blasphemy.",
+"God frightens me. I don't frighten anybody.",
+"Look terrible, all of you, like angels of wrath!",
+"My knees are knocking. Holy wrath, come and fill me!",
+"I'll shake my finger at it. That only works on novices."
+]
+},
+"check/intimidation/worked": {
+"man": [
+"See? Fear of god still works!",
+"Don't cower now. God forgives you. So do I.",
+"I frightened it. May I be forgiven the pleasure.",
+"Look, it's sorry! I do love a sudden conversion!",
+"I was terrible, wasn't I? The prophets were terrible, too."
+],
+"woman": [
+"One look, and its wickedness crumbled!",
+"Me, too shrill? That voice just won!",
+"It feared me. It should fear god. I'll explain.",
+"God lent me his anger. He can have it back.",
+"If only you lot feared me like that at temple!"
+]
+},
+"check/intimidation/failed": {
+"man": [
+"I promised it hellfire. It doesn't care!",
+"No shame, no fear. What a heathen!",
+"My best damnation, wasted!",
+"Has my wrath gone soft? It wasn't scared at all.",
+"Shouting louder didn't help. God, what does scare it?"
+],
+"woman": [
+"It defied me! Me, a servant of god!",
+"It's not afraid of hell. That frightens me.",
+"Not one tremble. I'll write it a sermon.",
+"It's braver than any martyr I've known. How annoying.",
+"It didn't tremble. In my village they hid from me."
+]
+},
+"check/leadership/likely": {
+"man": [
+"I've led a flock before. Walk where I walk.",
+"Two by two, like a temple procession. Follow me.",
+"Silence in the ranks! Idle talk is sinful.",
+"You, left. You, right. God takes the middle.",
+"Form a line, humblest first. I'll wait."
+],
+"woman": [
+"Follow me! I've marched pilgrims through worse.",
+"Listen to me as you'd listen to scripture.",
+"No grumbling at orders. Grumbling is a sin.",
+"When I raise my hand, go, and god be with you!",
+"I want this squad to move like one faithful soul."
+]
+},
+"check/leadership/risky": {
+"man": [
+"I lead people to heaven. Left and right confuse me.",
+"My last flock left me halfway up a mountain.",
+"I command like I preach. Half of you will doze.",
+"I've only ever ordered people to fast.",
+"If I lead you astray, denounce me loudly."
+],
+"woman": [
+"I'd follow god anywhere. Will you follow me?",
+"They say I drive people off. Stay with me.",
+"If I order a charge, ask whether god wants it.",
+"God, make me a calm captain. My blood is boiling.",
+"Do you trust my orders? Don't lie, it's a sin."
+]
+},
+"check/leadership/worked": {
+"man": [
+"You obeyed me! God, did you see them obey?",
+"That's how the faithful march. I'm proud of you.",
+"My orders came from above. Now they've come true.",
+"You followed me there. Follow me to temple, too.",
+"Not one straggler, not one sinner! You followed me beautifully!"
+],
+"woman": [
+"Nobody argued with my orders. It's a miracle!",
+"Now you've learned to obey, let's discuss your sins.",
+"I'm loud because god needs captains. Now you see!",
+"You followed me without a single sigh! Are you all converted?",
+"I commanded, and I didn't damn anybody. I've grown."
+]
+},
+"check/leadership/failed": {
+"man": [
+"I misled my flock. God will ask me why.",
+"You scattered like unbelievers! Didn't you hear my order?",
+"Choose another captain. I'm only fit to preach.",
+"Who doubted my command? I only want to know.",
+"I called the advance in mid sermon. Nobody noticed."
+],
+"woman": [
+"I shouted six orders at once. Heaven, teach me patience!",
+"You wouldn't follow me. Would you have followed a saint?",
+"I wanted to lead like a prophet. I only bellowed.",
+"Don't lose faith in god. My orders were the trouble.",
+"I ordered you about like sinners. I should have asked."
+]
+},
+"check/lore/likely": {
+"man": [
+"It's in the scriptures. Everything is in the scriptures.",
+"I've copied holy books for years. I'll read it.",
+"Book nine, the third plague. I know this one.",
+"The old saints wrote about this. So did their enemies.",
+"I read old temple script. Let me look closer."
+],
+"woman": [
+"I know the saints' lives by heart. Ask me.",
+"I've read the forbidden books. Somebody had to condemn them.",
+"I know that legend. The wicked burn at the end.",
+"I argued with seven scholars about this legend. They fled.",
+"That's from the Book of Wrath. My favourite chapter!"
+]
+},
+"check/lore/risky": {
+"man": [
+"I only ever read one book. Is this in it?",
+"The scholars were godless, so I skipped them. Now look.",
+"I'm poor at old script. God, light the page!",
+"I learned history from sermons. They left out plenty.",
+"If I misread a holy word, cover your ears."
+],
+"woman": [
+"Which saint was it? There are nine with that name.",
+"I tore that chapter out. It was indecent.",
+"What if the old legend is heathen, and right?",
+"I can recite scripture. Understanding it takes me longer.",
+"I don't know this tale. God, whisper me the ending."
+]
+},
+"check/lore/worked": {
+"man": [
+"Word for word, as the prophet wrote it!",
+"Those long nights with the scriptures paid off, god!",
+"The heathen book was right. I feel unwell.",
+"Now will you read the holy books I lend you?",
+"It was in the margins! Some blessed monk wrote notes!"
+],
+"woman": [
+"I remembered the old words. My heart's still pounding, god.",
+"See what scripture does? Read, all of you!",
+"Such old words, and still full of god! I read them!",
+"A thousand years of dust, and the prophecy still works!",
+"I copied that page as a punishment once. Bless that punishment!"
+]
+},
+"check/lore/failed": {
+"man": [
+"I knew that verse once. God, where's it gone?",
+"It isn't in the scriptures. How can it not be?",
+"I read the old words backwards. Was that blasphemy?",
+"That book lied to me. It goes on the fire!",
+"I quoted a footnote as scripture. Burn my notes."
+],
+"woman": [
+"The legend was false. Who wrote it, the devil?",
+"I recited it beautifully, and it was the wrong verse.",
+"I need more scripture. Tonight I read till dawn.",
+"I swore by that old tale. Swearing's a sin, too.",
+"Heaven knows what that old word meant. I don't."
+]
+},
+"check/magic/likely": {
+"man": [
+"It's a miracle, not magic. Mind your tongue.",
+"God permits me this spell. I asked.",
+"All my spells end in amen.",
+"I cast this at dawn service once. Nobody slept.",
+"I fasted three days for this spell. Stand back."
+],
+"woman": [
+"Doubters to the back. My magic needs believers.",
+"The spell burns on my tongue. God, it wants out!",
+"No candles, no chanting. Just me, god and a spell.",
+"This spell begins with a confession. Don't listen.",
+"Somebody blaspheme, quickly. I cast best when I'm angry."
+]
+},
+"check/magic/risky": {
+"man": [
+"What if this spell comes from the other place?",
+"I asked god for magic. He hasn't answered yet.",
+"Miracles can't be ordered. I'm ordering one anyway.",
+"If the spell has me speaking in tongues, don't answer.",
+"This spell failed me in front of a bishop."
+],
+"woman": [
+"This spell's stronger than my faith. I hate saying that.",
+"If my spell brings lightning, it's meant for me.",
+"I can feel the magic. I can't feel god in it.",
+"One small miracle, god. I can't cast it alone.",
+"Some angel usually helps me cast. I can't feel one."
+]
+},
+"check/magic/worked": {
+"man": [
+"A miracle! Write down the hour!",
+"That spell was holy. I checked it for devils.",
+"Explain that magic without god. Go on, try!",
+"My spell worked! My hands still tingle with heaven.",
+"A wonder, and I cast it! Ring something!"
+],
+"woman": [
+"That was no trick! Heaven moved when I called!",
+"Build a shrine here! I worked a wonder!",
+"That spell had angels in it. I felt feathers.",
+"Magic did that, and god did the magic. Simple.",
+"Did I glow? Saints glow when their spells work."
+]
+},
+"check/magic/failed": {
+"man": [
+"The spell died on my lips. I must be unclean.",
+"I raised my arms to heaven, and no magic came.",
+"God doesn't do tricks. I shouldn't have asked for magic.",
+"I said the spell without fear of god. Fool!",
+"The spell needed a pure heart. I had unkind thoughts."
+],
+"woman": [
+"Why did the magic leave me? I've been so good!",
+"I demanded a wonder. One doesn't demand.",
+"That magic felt wicked, and it didn't even work.",
+"Hush. God's explaining why my spell failed.",
+"I cast it with my whole soul! Is my soul too small?"
+]
+},
+"check/melee/likely": {
+"man": [
+"These fists have been blessed. Both of them.",
+"I forgive you. Now defend yourself!",
+"God struck down giants. I can fight this.",
+"One blow for each sin. I hope you've few.",
+"I wrestle the devil nightly. This is a rest."
+],
+"woman": [
+"Fists up! Judgement has arrived!",
+"I hit hardest on holy days. Is it one?",
+"I've plenty of holy anger. I'll hit it with that.",
+"I'll turn the other cheek after I've won.",
+"For heaven! I'm going in swinging!"
+]
+},
+"check/melee/risky": {
+"man": [
+"If it fells me, say I died a martyr.",
+"I swing too wide. God, shorten my arm.",
+"Angels, guard my ribs. I can't.",
+"It'll beat me, and I'll fight it anyway. Amen.",
+"God, my fighting arm is tired. Take a turn."
+],
+"woman": [
+"I've more courage than skill. God made me so.",
+"I close my eyes when I punch. Guide me, god!",
+"Losing a fight for god isn't losing, is it?",
+"God, it'll hit back. I always forget that.",
+"I've only ever fought drunkards. They fell over by themselves."
+]
+},
+"check/melee/worked": {
+"man": [
+"I hit it with all my faith. My knuckles ache.",
+"God fights on my side. You all saw it.",
+"That was for blasphemy. The last blow was for sloth.",
+"I fought it fasting! Imagine me after breakfast!",
+"These fists have never hit so righteously. I'm trembling."
+],
+"woman": [
+"Victory! Ring the temple bells for me!",
+"My fists did more than my sermons do. Troubling.",
+"I fought like an avenging angel! Didn't I?",
+"That last punch was for all the doubters.",
+"One blow for each commandment. It lasted until four."
+]
+},
+"check/melee/failed": {
+"man": [
+"It knocked the psalms right out of me.",
+"I fought for heaven, and heaven let me lose.",
+"Up, old bones! Losing a fight doesn't excuse sloth!",
+"I offered the other cheek. It hit that, too.",
+"It struck me down in the middle of a blessing!"
+],
+"woman": [
+"How can the wicked hit so hard?",
+"My fists were full of zeal and my feet were tangled.",
+"Is this how martyrs feel? It's mostly bruises.",
+"I need to sit down. Zeal doesn't soften punches.",
+"Help me up. No, leave me. I deserve the floor."
+]
+},
+"check/mining/likely": {
+"man": [
+"God laid this stone. He'll show me the seam.",
+"Deeper is nearer to hell, so I'll dig quickly.",
+"Stand clear of the chips, you unbelievers!",
+"Dig with me! Sweat drives out evil thoughts.",
+"Hand me the pick. I think about my sins while I dig."
+],
+"woman": [
+"I'll break this rock like a false idol!",
+"Tap first, then listen. God whispers in stone.",
+"I cut a hermit's cave with one pick. Watch me.",
+"Bless this shovel, god, and whoever sharpened it.",
+"Hard digging is good for the soul. I'll go first."
+]
+},
+"check/mining/risky": {
+"man": [
+"God made rock stubborn. He made my back old.",
+"Rock doesn't listen to sermons. I've tried.",
+"My pick's blunt, god. Soften the stone a little.",
+"If the earth swallows me, was I wicked?",
+"I always dig too fast. I imagine the devil's behind me."
+],
+"woman": [
+"I strike stone in a fury. God says that's wrong.",
+"If it caves in, I haven't confessed this week!",
+"Which crack do I strike? Show me, god!",
+"Saints split rocks with a stick. I've a pickaxe, and doubts.",
+"Faith moves mountains. I've never managed it with a shovel."
+]
+},
+"check/mining/worked": {
+"man": [
+"God packed that stone so well. I'm almost sorry.",
+"I'm full of stone dust and joy, god!",
+"Rubble! That's how I'd like to see every gambling den!",
+"I worked that shovel with joy. Digging can't be sinful!",
+"Nothing but a pickaxe and a clean conscience! It's done!"
+],
+"woman": [
+"Down came the stone, like the walls of the wicked!",
+"I could dig a whole crypt now. Who wants one?",
+"Blisters from the shovel. I'll offer them up gladly.",
+"Look at that gravel! I could pave the pilgrims' road!",
+"Find me a quarry and I'll build you a cathedral!"
+]
+},
+"check/mining/failed": {
+"man": [
+"The stone won. God must be fond of it.",
+"My pickaxe bounced. Is god refusing me?",
+"All that digging, and I'm only nearer to hell.",
+"I cursed that rock. Now I must bless it.",
+"I struck that rock forty times. Forty's supposed to work!"
+],
+"woman": [
+"I struck too hard, and the stone jammed. Wrath, again!",
+"Not a crack! That rock has a heathen's heart.",
+"God made the stone stronger than me. I'm ashamed.",
+"Somebody blunted my pickaxe. I want a confession!",
+"My pickaxe is stuck fast. Nobody laugh, laughing's a sin."
+]
+},
+"check/nature/likely": {
+"man": [
+"God planted a cure for everything. I'll find it.",
+"A bitter root, for bitter sins. Dig me one up.",
+"Sap rises when god says. I know the signs.",
+"Nettle leaves will do it. They sting the pride out, too.",
+"I fasted on roots for forty days. I know every one."
+],
+"woman": [
+"I know god's weeds from the devil's. By taste.",
+"Thorns, nettles, thistles. I've worn them all as penance.",
+"Let me feel the soil. God's been busy in it.",
+"Dig the root out gently. It's been a hermit for years.",
+"I rub garlic on doorposts against demons. It'll do here, too."
+]
+},
+"check/nature/risky": {
+"man": [
+"Two leaves alike, one deadly. God, why do that?",
+"I know psalms, not plants. Is this parsley?",
+"I only ever pulled weeds. I thought they were wicked.",
+"Pretty leaves are the devil's bait. I'll try an ugly one.",
+"It's either a cure or a temptation. Both smell sweet."
+],
+"woman": [
+"I chewed the wrong root once and saw angels.",
+"God, make this leaf a good one. I can't tell.",
+"Somebody else sniff the leaf. I only know incense.",
+"I once blessed a whole hedge of poison ivy.",
+"All roots look equally guilty to me."
+]
+},
+"check/nature/worked": {
+"man": [
+"That moss did well. Leave some for god.",
+"A little green leaf did what my sermons can't!",
+"I found the root on my knees. Best place to look!",
+"That bark is a wonder! Why does nobody preach on bark?",
+"I chewed that leaf first, in case it was sinful. It's good!"
+],
+"woman": [
+"Bless that ugly little root! Bless it!",
+"My nettles worked! I always said suffering was good for us.",
+"I admired a flower, and it helped. Is admiring allowed?",
+"My sour little berries did it! Sweetness is for sinners!",
+"I trusted a mushroom, and it was an honest one!"
+]
+},
+"check/nature/failed": {
+"man": [
+"God, I don't understand your plants at all.",
+"I took too many leaves. There's greed for you.",
+"Those leaves were false prophets, all of them!",
+"I mistook a weed for a wonder. I do that with people.",
+"Mushrooms grow in the dark. I knew I shouldn't trust them."
+],
+"woman": [
+"Wrong thistle. I'll sleep on it as penance.",
+"Those plants fought me. Don't we serve the same god?",
+"I should have asked god which leaf. I guessed.",
+"That root's a fraud! I'll denounce it by name!",
+"I shouted at the seedlings. They needed water, not shouting."
+]
+},
+"check/negotiation/likely": {
+"man": [
+"Everyone wants to be saved. I'll open with that.",
+"God hates a false price. I'll offer an honest one.",
+"I've begged alms from misers. I can bargain.",
+"Ten coins and your soul. I'll come down on the coins.",
+"Swear the deal by god, or there's no deal."
+],
+"woman": [
+"Let's bargain. God's watching your fingers, and mine.",
+"I filled a collection plate in a famine. Watch me.",
+"What do you want? Besides forgiveness, I mean.",
+"A tenth goes to god. The rest, we can discuss.",
+"I never take a first offer. Least of all the devil's."
+]
+},
+"check/negotiation/risky": {
+"man": [
+"I can't bargain with unbelievers. I start converting them.",
+"The poor have my purse. What can I offer?",
+"Is it wicked to hide our real price?",
+"Compromise? God never taught me how.",
+"It may want gold. I only brought blessings."
+],
+"woman": [
+"What if its terms are sinful, and rather good?",
+"I'll offend it and lose the deal. Truth offends everyone.",
+"I always say the true price first. Lying's a sin.",
+"If it flatters me, I'll agree to any price. Vanity, again.",
+"I never know what things cost. Money disgusts me."
+]
+},
+"check/negotiation/worked": {
+"man": [
+"I gave way on one point. God, was that weakness?",
+"Shake hands on the deal. Mine's been blessed.",
+"Done! And I threw in a blessing at no charge.",
+"I bargained with mercy and came out ahead! Is that allowed?",
+"It named a price, and I shamed it down."
+],
+"woman": [
+"Its price came down. There's charity in everyone!",
+"That deal is sealed before god. Break it and burn!",
+"I bargained, and I didn't lie once. Did you hear?",
+"We struck a deal, and the poor get a tenth!",
+"I got a good price and a clean conscience. Rare, that."
+]
+},
+"check/negotiation/failed": {
+"man": [
+"It wanted gold. I offered it eternity.",
+"No deal. I'll forgive it by supper time.",
+"I wouldn't bargain over god, so there's no bargain.",
+"I haggled like a miser. Shame on me.",
+"I asked for a tithe on top. That finished the talks."
+],
+"woman": [
+"I called it a heathen halfway through the haggling.",
+"My offer was fair! God knows it was fair!",
+"Talks are over. There's no reasoning with the godless.",
+"Why won't anyone accept my terms? God did.",
+"It wanted me to swear an oath on money. Never!"
+]
+},
+"check/ranged/likely": {
+"man": [
+"God sees the target. Now I do, too.",
+"I picture the devil there, and then I aim.",
+"Out of my line, doubters. This flies straight.",
+"One shot, one amen.",
+"I can hit a gambler's dice from the pulpit. Stand aside."
+],
+"woman": [
+"An angel carries it the last ten yards. You'll see.",
+"I have sharp eyes. I spot sin across a market.",
+"Far off? God threw the stars further. I'll manage.",
+"I'll aim low. Aiming high is vanity.",
+"Stand still, you doubters! I'm measuring the distance."
+]
+},
+"check/ranged/risky": {
+"man": [
+"That's a long throw. Faith won't lengthen my arm.",
+"God, catch it if it flies towards the squad!",
+"I see two of it. Which is the false one?",
+"I've only ever thrown stones at idols. Close up.",
+"The wind isn't with me. Whose side is it on?"
+],
+"woman": [
+"My aim pulls left. Left is the devil's side.",
+"I always loose too early. God, hold me back.",
+"If I miss, it's a judgement on me.",
+"So far away! Could you nudge it, god?",
+"Once I aimed at a crow and hit a saint's statue."
+]
+},
+"check/ranged/worked": {
+"man": [
+"A hit! Some angel has a very good eye.",
+"I hit it. I wanted to hit it. Is that wrath?",
+"It hit! I felt the whole choir of angels duck!",
+"I named a sin, let fly, and hit it!",
+"That's a shot for the parish records!"
+],
+"woman": [
+"It flew like a curse on the wicked!",
+"From that distance! Now call me blind with zeal!",
+"I aimed without hatred, and it flew true. Remarkable.",
+"That was a blessed shot. Fetch it, it's a relic.",
+"So far away, and justice still reached it!"
+]
+},
+"check/ranged/failed": {
+"man": [
+"God moved the mark. No, no... I missed.",
+"Missed! That's for showing off. Vanity, vanity!",
+"My shot's gone astray. I know how shepherds feel.",
+"I blinked. Even saints blink. Don't they?",
+"I aimed at evil, and hit somebody's field."
+],
+"woman": [
+"I missed! Who blasphemed while I was aiming?",
+"Too far left! I'll stand in ashes tonight.",
+"My aim was pure! My arm's the sinful part!",
+"It sailed past. God must have wanted it spared.",
+"I thanked the saints too soon. It missed."
+]
+},
+"check/roguery/likely": {
+"man": [
+"I'll lie this once, and confess it by supper.",
+"Tread softly. I learned to creep past sleeping monks.",
+"Turn around, all. I'm about to cheat for god.",
+"I'll tell it we're collecting for orphans. Look hungry.",
+"I've denounced every cheat's trick. Now I'll use one."
+],
+"woman": [
+"God sees me sneaking. It won't.",
+"I shall fib. One fib, small, with a clean heart.",
+"I'll say I'm a poor pilgrim. It's half true.",
+"I sneaked out of the convent often enough. To preach.",
+"I've a lie ready. It's as clean as I could make it."
+]
+},
+"check/roguery/risky": {
+"man": [
+"I can't whisper. I've preached too long.",
+"My fingers are for blessing, not for picking locks.",
+"Lying makes me sweat. God sees to that.",
+"How do the wicked sneak? My heart's thumping!",
+"I confess everything. It's a habit. I'll give us away."
+],
+"woman": [
+"I've never fibbed. I may shout the truth instead.",
+"I can't pick locks. I was always proud of that.",
+"If my trick fails, that's god putting a stop to it.",
+"Do I look guilty? I haven't even cheated yet!",
+"I sneak badly. I keep wanting to be seen doing good."
+]
+},
+"check/roguery/worked": {
+"man": [
+"The trick worked. I feel filthy. Let's leave.",
+"I crept by without a sound! Even the devil missed me!",
+"God, I lied so well. Where did I learn that?",
+"Take this lockpick from me before I like it.",
+"I cheated, and no lightning came. I'm almost disappointed."
+],
+"woman": [
+"It swallowed my lie! God, I'm sorry! And thank you!",
+"I sneaked like a serpent. I don't care for that.",
+"So that's how thieves feel! No wonder they're damned!",
+"My fingers sinned for the squad. You're all guilty now.",
+"Cheating worked. Don't you dare learn from me!"
+]
+},
+"check/roguery/failed": {
+"man": [
+"My lie failed. I'm relieved, god. Is that allowed?",
+"I stopped to confess before the trick was finished.",
+"I sneaked up and sneezed. Somebody blessed me.",
+"I posed as a gambler. I couldn't stop condemning it.",
+"It asked who I was. I told it, and my parish."
+],
+"woman": [
+"I shouted amen while sneaking. It just came out.",
+"My trick failed, and I sinned for nothing!",
+"It knew I was lying. Truth must shine out of me.",
+"Never ask me to cheat again. God's furious.",
+"My fib had too many saints in it."
+]
+},
+"check/smithing/likely": {
+"man": [
+"Heat it red as hell, then I'll bend it.",
+"I helped cast a chapel bell. I know metal.",
+"A file, some patience, and god beside me. Easy.",
+"Strike on the amen. That's how I time it.",
+"They chained me for preaching once. I learned filing."
+],
+"woman": [
+"Fire purifies! Bring me coals for this iron!",
+"I'll bend this metal as god bent me.",
+"Sparks don't scare me. They're tiny warnings from below.",
+"I find the weak spot in metal. In people, too.",
+"I sharpened swords for the faithful. Hand me the file."
+]
+},
+"check/smithing/risky": {
+"man": [
+"I've preached about furnaces. I've never worked at one.",
+"Is the metal hot enough? I only know hell's heat.",
+"If I burn my fingers, no blasphemy. Remind me.",
+"God, I can't tell good steel from the devil's tin.",
+"My bellows wheeze, and so do my psalms. This could fail."
+],
+"woman": [
+"I'll overheat the iron. I overheat everything, god knows.",
+"The tongs may slip. I only hold fast to god.",
+"Metal needs gentle taps. God left those out of me.",
+"Sparks near my eyes, and I volunteered. Zeal, again!",
+"How hot is cherry red? I gave up cherries."
+]
+},
+"check/smithing/worked": {
+"man": [
+"That metal rang like the bell on a feast day.",
+"I worked that iron and felt young. Thank you, god.",
+"The file did it. Slow and humble, like a monk.",
+"Glowing, then bent, then saved! I should preach on iron!",
+"I held those tongs and didn't waver once. That's faith!"
+],
+"woman": [
+"Fire and faith! That's all metal ever wanted!",
+"Look at that bend! I could melt down idols next!",
+"I could kiss that metal. That would be idolatry.",
+"Beautiful bend! That iron deserves a feast day!",
+"I put the fear of hell into that iron!"
+]
+},
+"check/smithing/failed": {
+"man": [
+"The metal wouldn't bend. I've met bishops like that.",
+"My file's worn flat, and for what? Vanity!",
+"No more smithing. Leave fire to god and the devil.",
+"The iron went brittle. Somebody quenched it without a blessing.",
+"I filed off the good and left the bad. Shameful."
+],
+"woman": [
+"Bad iron! There's wickedness in that ore!",
+"I scorched the metal black, like a soul in sin.",
+"The tongs slipped, and so did my language. Forgive me.",
+"I overheated it. Moderation's the one virtue I lack!",
+"I bent the iron wrong. But I was so certain!"
+]
+},
+"check/spirit/likely": {
+"man": [
+"Hush, all of you. I'm calling on god.",
+"God hears my prayers first. I start before sunrise.",
+"At last, something that only needs a prayer!",
+"Which psalm? The ninth. It has never let me down.",
+"I'm using the long prayer. Get comfortable."
+],
+"woman": [
+"I've waited all week for you to need a prayer!",
+"I'll bless it, whether it likes it or not.",
+"Out, evil spirits! I haven't even begun yet!",
+"God, it's me again. I'm asking for something small.",
+"I've a prayer for this. I've a prayer for soup, too."
+]
+},
+"check/spirit/risky": {
+"man": [
+"My prayers have gone unanswered all week. One more, then.",
+"What if I ask god, and he says no?",
+"I don't know these spirits. They may not know god.",
+"My last prayer asked for converts. I'm still waiting.",
+"The spirits here are old. My blessing's from this morning."
+],
+"woman": [
+"Answer this prayer, god. The doubters are watching me.",
+"My blessing might not take. I had proud thoughts at breakfast.",
+"If no angel comes, don't you dare lose faith!",
+"What if my prayer reaches an angel who dislikes me?",
+"I said my blessing in a temper. That may spoil it."
+]
+},
+"check/spirit/worked": {
+"man": [
+"Something listened, and it was god! I'd know him anywhere.",
+"That's a blessing, that is! Who's still unbaptised?",
+"I called on god, and he came. I'm not worthy.",
+"The blessing took! I'm giddy. Somebody hold my beads.",
+"The blessing's done. Nobody swear near it until sunset."
+],
+"woman": [
+"That blessing went through me like lightning!",
+"You felt that blessing, too. Don't deny it!",
+"Prayer did that. Not luck. Say it, not luck!",
+"The spirits bowed out! They know who they're dealing with!",
+"I'm crying. It's joy! Prayer does this to me!"
+]
+},
+"check/spirit/failed": {
+"man": [
+"My blessing slid off it like rain.",
+"I said amen, and nothing. I've never felt so alone.",
+"The spirits won't be blessed. Stubborn old sinners!",
+"I rushed the psalm. I was thinking about supper. Gluttony!",
+"I said the blessing for harvests. Wrong blessing. Wrong blessing!"
+],
+"woman": [
+"No answer? After all I've done for you, god?",
+"My prayer wasn't loud enough. That's all it was!",
+"The spirits ignored my psalm. Heathen spirits!",
+"God refused my prayer. He's allowed to. I'm not crying.",
+"Who kept their eyes open during my blessing?"
+]
+},
+"check/survival/likely": {
+"man": [
+"I lived as a hermit. Roots, rain and god.",
+"God sends the rain. I can tell when.",
+"Prophets lived in the desert on locusts. We'll manage.",
+"I can live on moss and psalms until spring.",
+"I tie snares with the knot from my prayer beads."
+],
+"woman": [
+"I crossed the wilds alone on pilgrimage. I know snares.",
+"I sleep on bare ground for god. The wild's no trouble.",
+"I'll tie this knot three times, once for each saint.",
+"They banished me to the woods twice. I know trails.",
+"I ate beetles in the wilderness and gave thanks. I'm ready."
+]
+},
+"check/survival/risky": {
+"man": [
+"Forty days in the wilderness? I managed four.",
+"What if I'm tracking the devil, and not it?",
+"My snares catch nothing. God warns the rabbits.",
+"I steer by god and the stars. Clouds confuse me.",
+"I find my way by church bells. There are none here."
+],
+"woman": [
+"I thought god would feed me. I never learned snares.",
+"Catch, you heathen spark! Oh, I fear it won't.",
+"My knots slip. I tie them while scolding people.",
+"I can set a crowd ablaze. Twigs just smoke at me.",
+"I always choose the hardest trail. It's usually the wrong one."
+]
+},
+"check/survival/worked": {
+"man": [
+"The tracks led true. I only lost faith once.",
+"Years in a hermit's hut, and I still know the wild!",
+"Nothing in my pack but flint and faith. See? Enough!",
+"Warm your hands, but don't enjoy my fire too much.",
+"The snare worked! We'll say thanks before anybody touches it."
+],
+"woman": [
+"Living off the wild, with only god! I could stay!",
+"Didn't I call that weather? God never lies to me.",
+"A snare, a fire and no luxuries! This is bliss!",
+"I tracked it like a sinner on market day! Easily!",
+"Let the rich have roofs! I made fire!"
+]
+},
+"check/survival/failed": {
+"man": [
+"Empty snare. Then we fast, and gladly.",
+"The wilderness beat me. It has beaten better prophets.",
+"Those were the wrong tracks. The devil walks in circles.",
+"Smoke and no flame. It's a hypocrite of a fire.",
+"I set the snare and caught my own foot. It's judgement."
+],
+"woman": [
+"My knot came undone! Who loosened it? The devil?",
+"I misjudged the weather. I spoke for god. Never again.",
+"Not one spark! Am I so cold inside?",
+"I trampled the tracks. I was marching for god!",
+"I'd make a poor hermit. I can't even light a fire."
+]
+},
+"check/tailoring/likely": {
+"man": [
+"I patched beggars' coats for charity. Bring the needle.",
+"I stitch as I count my beads. Slowly, in order.",
+"No frills. I'm sewing it for god, not for a ball.",
+"Pass the scissors. God forgives a careful cut.",
+"I've let out robes for many fat abbots. Scissors!"
+],
+"woman": [
+"I sewed shrouds for the poor. My seams last forever.",
+"They taught me needlework to quiet me. I learned the needlework.",
+"Thread, wax, thimble, and the fear of god. Ready!",
+"I'll sew a saint's medal into the lining. You'll thank me.",
+"Double seams! The devil gets in through loose ones."
+]
+},
+"check/tailoring/risky": {
+"man": [
+"My seams come out crooked, like the path of a sinner.",
+"I tear cloth when I mourn. I don't mend it.",
+"Must I cut? I can't uncut it, god.",
+"I can find sin in anybody, but not a needle's eye.",
+"My stitches wander. I learned to sew during sermons."
+],
+"woman": [
+"I stab when I sew. It's the fervour.",
+"The nuns gave up on my sewing. They were patient women.",
+"What if I sew it up with the devil inside?",
+"Thread tangles when I'm angry. I'm always angry, god.",
+"How can I think of stitches? I'm thinking of eternity!"
+]
+},
+"check/tailoring/worked": {
+"man": [
+"Well sewn! God can inspect it from any side.",
+"Not one crooked stitch! Vanity, vanity... but look at it!",
+"The needle knew the way. Thank the saint of tailors!",
+"My seam held! Bring me the beggars' coats next!",
+"Look, tight seams! I refused to sew on any bows."
+],
+"woman": [
+"That seam will last until judgement day!",
+"I sat still and sewed! God, that's the real miracle!",
+"The thread held! I had a curse ready for it!",
+"Mended! Buying new would have been vanity.",
+"I sewed it while listing your sins. It went quickly."
+]
+},
+"check/tailoring/failed": {
+"man": [
+"I sewed it inside out. God saw, and let me.",
+"The thread broke. I bought it from an unbeliever.",
+"I cut too deep. Good cloth, and I martyred it.",
+"I'll wear sackcloth. It's all I can sew.",
+"I knotted the thread in a rage. Wrath ruins needlework."
+],
+"woman": [
+"I ripped it! My hands are made for smiting!",
+"Nothing but knots and tangles! Is this purgatory?",
+"I blamed the needle. That's false witness. I did it.",
+"Ruined! God, some poor soul could have worn that cloth.",
+"Unpick it all. I'll fast until it's sewn properly."
+]
 }
 },
 "own": {

@@ -22,9 +22,10 @@ internal static class PictureId
     };
 
     /// <summary>Over the picture, if it is large enough.</summary>
-    public static void Write(CanvasItem on, string key, Vector2 size)
+    /// <param name="fromLeft">Something lies over its corner.</param>
+    public static void Write(CanvasItem on, string key, Vector2 size, float fromLeft = 0)
     {
-        if (Math.Min(size.X, size.Y) >= Least && Of(key) is { } id) Put(on, id, new(Edge, Edge));
+        if (Math.Min(size.X, size.Y) >= Least && Of(key) is { } id) Put(on, id, new(fromLeft + Edge, Edge));
     }
 
     /// <param name="at">Its upper left.</param>

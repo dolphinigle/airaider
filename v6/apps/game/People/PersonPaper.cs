@@ -317,6 +317,6 @@ internal abstract partial class PersonPaper : Pressable
 
     protected static float WidthAt(string text, int size, Weight weight = Weight.Heavy) => text == "" ? 0 : Type.Of(weight).GetStringSize(text, fontSize: size).X;
 
-    private static CarvingOf StripOf(Units.Standing standing, Star star) =>
+    internal static CarvingOf StripOf(Units.Standing standing, Star star) =>
         new($"carvings/units/{standing switch { Units.Standing.Merc => "merc", Units.Standing.Captive => "captive", _ => "thrall" }}-{Rarities[star.Whole - 1]}{(star.IsHalf ? "-half" : "")}");
 }

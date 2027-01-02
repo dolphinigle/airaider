@@ -20,7 +20,7 @@ internal sealed partial class FortPicture : Node2D
     {
         (_pictures, _drawing, Layout) = (pictures, drawing, drawing.Layout);
         AddChild(_sky = new(pictures, tables, drawing.View.Season));
-        AddChild(_land = new(pictures, tables, drawing.View, Layout.GateAt));
+        AddChild(_land = new(pictures, tables, drawing.View.Land, drawing.View.Season.Name, Layout.GateAt));
         AddChild(_fort);
     }
 

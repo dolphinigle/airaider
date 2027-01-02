@@ -72,7 +72,7 @@ Measure the things and animals with K, guarded by L. Leave persons at today's he
 
 ## Next
 
-The designer looks at the page; then the bulk on their word, with M's "natural_cm" asked as times an ordinary person, and a way for the quarter that stays unsure (the middle of all readings, or the designer's eye).
+Nothing here. The whole table is done ("Finished", at the end); folder 3 puts it into the game with `v6/tools/media/curio_sizes.py`.
 
 ## The bulk (1 January 2027)
 
@@ -164,3 +164,11 @@ They are on the page of the sizes as its first tab (`walls.py page`, folder `air
 - **Six without a size of their own** (five doors that Haiku took for persons and found nobody, an ant as big as a door): 261 cm, as most gates have (`NO_SIZE`).
 - **Two cut-outs seem to have a grey piece of their background left** (Haiku, in passing, not checked): `q161-w12-1` Pit under leaves, `q297-w10-1` Carpet-beating golem.
 - **The page's twenty by chance** are from the first 497 (`place.py more`). Before the foot went to 24 Haiku saw the far foot of 16 of them on the floor; three of the other four were moved by hand, the fourth (a wheelbarrow) has its tray in the air.
+
+## Finished (2 January 2027)
+
+**All 5,401 curios are in `sizes.json`:** 1,110 walls and 4,291 others. Of the others 2,935 stay as high as the game guessed, 1,145 are higher, 179 (food and drink) lower; the rest are the designer's own: 12 chests at .7 of a merc, nine others at three quarters (the tenth, `q341-w12-1`, is a wall), three named sizes; and eight without an answer.
+- **The eight without a usable answer** (`KIN` in `bulk.py`): two kept what the other way of reading said (the ant's shell 173, the bee with the flower 189); the silver dam, measured smaller, stays at 160; the other five have the size of their like: a cupboard 202, a haystack 222, a winged wheel 222, a front door 261, two masks on a stand 178. No new looks.
+- **Counted through, not looked at:** nothing skewed, every height from 5 to 261 cm, every ground and stand inside its picture, nothing but food, chests and the named ones under today's guess, no near foot of an uncut one under the cards, every wall as in `walls-stand.json`, in no room under half its size or cut by more than a third, every room's floor edge known. No fault in any of these.
+- **921 of the 4,291 are unsure:** their readings disagreed, and the middle one counts.
+- **Twenty by chance** of the 1,241 that changed by 10 cm or more, are no walls and were on no page before: `bulk.py things`, one file with its pictures inside, `airaider-data/curio-size-page-bulk/things.html`. Haiku looked once at each pair: all twenty whole and on the floor; the new size "fine" 7 times, "a bit large" 12 times, "absurd" once (the giant frog, which it also called absurd at its old size).

@@ -4218,6 +4218,1350 @@
 "Why does nobody hug back properly? Use both arms!",
 "I was going to... what was it? Oh. Hugs!"
 ]
+},
+"check/alchemy/likely": {
+"man": [
+"It smells of pears when it's right. Lean in, honey.",
+"No, that bottle's my wine. Hic. The other one.",
+"Powder first, then water. I never muddle that, you know.",
+"Hold my sleeve while it bubbles?",
+"I only mix when I love everybody. So, now."
+],
+"woman": [
+"Ooh, it'll go warm, honey! Like a hug in a bottle!",
+"Nobody drink this mixture. Not even me. Promise!",
+"Should I name the potion after you?",
+"I'm sober enough to measure. Ask me anything.",
+"My nose tingles. That means the powder's good!"
+]
+},
+"check/alchemy/risky": {
+"man": [
+"I love you all. I'm saying it before I pour.",
+"Was it the blue powder first? Hic. Or last?",
+"If it smokes, you run.",
+"I had better uncork this outdoors. We are? Oh, good.",
+"Sip nothing, sniff nothing. I'd miss you dreadfully."
+],
+"woman": [
+"There's two of every bottle. Which one's real, honey?",
+"Cover your mouths, loves. I'm not sure of this powder.",
+"I'd feel braver mixing it if you held my arm.",
+"Please don't blow up. I've so many hugs left.",
+"If it hisses, I got it wrong. Listen with me?"
+]
+},
+"check/alchemy/worked": {
+"man": [
+"I was frightened for you. The powder behaved.",
+"It turned clear! Clear as my conscience isn't!",
+"I measured with a thimble, and it came out perfect. Hic.",
+"That mixture's a success. I'm naming it after all of you.",
+"I did that? With acids? I only remember being happy."
+],
+"woman": [
+"See, honey? I do read the labels.",
+"I'm keeping the empty bottle. It's a happy one.",
+"Do I smell of sulphur? Hug me anyway.",
+"Every drop behaved! Even the hiccup one!",
+"Shaken, not spilt! I'm never this tidy at supper!"
+]
+},
+"check/alchemy/failed": {
+"man": [
+"I forgot the spoon. I just poured, honey.",
+"I shall not mix powders after wine again. Ahem.",
+"It smelled so right, you know. I believed it.",
+"Rinse your hands, dears. That mixture was a mistake.",
+"I corked it too early. I got excited for us."
+],
+"woman": [
+"I mixed up the bottles. Don't look at me.",
+"Did the fumes get you? Let me see your eyes.",
+"I lost count of the drops, thinking about you.",
+"I shook it! You don't shake that one! Now I know!",
+"It's gone to sludge. I talked to it so nicely, too."
+]
+},
+"check/animal-handling/likely": {
+"man": [
+"It can have my whole heart. And half my bread.",
+"Animals always sit on me when I've had a drink.",
+"Don't stare at it, loves. Blink slowly, like this.",
+"I'll go round where it can see me.",
+"Hello, you. I'm soft and slow and friendly. Hic."
+],
+"woman": [
+"Ooh, I'm going to cuddle it. Slowly! I know, slowly!",
+"Come and smell me, honey. I'm only a bit wine.",
+"Ears first, then chin, then it's mine.",
+"I'll whisper that I love it. Animals know, you know.",
+"I'll yawn at it. Yawning means we're friends. Aaah. Hic."
+]
+},
+"check/animal-handling/risky": {
+"man": [
+"Stay behind me. It hasn't decided about us yet.",
+"Hic. Sorry. Sorry! Did that startle it?",
+"If it charges, leave me and climb something.",
+"What if it won't let me stroke it? I'll cry.",
+"I don't know where it likes being scratched. That worries me."
+],
+"woman": [
+"I'm going to want to hug it. Stop me, honey.",
+"Please like me. I'd feed you every day.",
+"No sudden moves. I wobble, and it'll notice.",
+"A goat hated me once. I cried all night.",
+"What if it bolts, and it's lonely, and that's my doing?"
+]
+},
+"check/animal-handling/worked": {
+"man": [
+"Can it come home? It can have my blanket.",
+"Hush, loves. It's calm now. Keep your voices down.",
+"I think it likes the way I sway, honey.",
+"I talked nonsense to it, and it listened. Hic.",
+"It ate from my palm. I may never wash it. Hic."
+],
+"woman": [
+"We're friends now! I'm telling it all about you.",
+"It wasn't angry, honey. It was only frightened.",
+"You can come closer. Let it sniff you first.",
+"It's gone all gentle! I love it! Hic!",
+"I want to brush it and sing it to sleep."
+]
+},
+"check/animal-handling/failed": {
+"man": [
+"It doesn't want me near it. That stings, honey.",
+"Nobody shout at it. I came too close, that's all.",
+"I believe I tried to cuddle it. Oh dear.",
+"I came at it from behind. One never does that. Sorry.",
+"It flinched from me. I'd give anything to take that back."
+],
+"woman": [
+"It hates my hiccups! I can't help them, honey!",
+"I talked too much. Animals like quiet, don't they?",
+"Fine. Who else wants their ears scratched?",
+"Back away with me. Slowly. Don't turn round.",
+"I'd picked a pet name for it and everything."
+]
+},
+"check/artistry/likely": {
+"man": [
+"This one's a love song, honey. They all are.",
+"I sing best with my arm round somebody. You'll do.",
+"Clear a space. I feel a dance coming. Hic.",
+"I know every verse, even the ones that make me cry.",
+"Shall I sing the slow one? It makes people hold hands."
+],
+"woman": [
+"Everybody hum the low bit. I love when you hum.",
+"Should I dance first or sing first? Hic. Both!",
+"Sober, I'd never sing this. Quick, while I'm brave!",
+"Watch me, honey. I'm really singing it to you.",
+"I do a wonderful death scene! Somebody catch me at the end!"
+]
+},
+"check/artistry/risky": {
+"man": [
+"I know the tune. The words are swimming, honey.",
+"Sing with me? I can't do this one alone.",
+"Oh no. I'm sober. I can't sing sober.",
+"Too low? Too high? Hum me a note. Hic.",
+"I have a part to play, and I've drunk my lines."
+],
+"woman": [
+"I'll dance, but somebody be ready to catch me.",
+"Everyone's looking. I've forgotten how my song starts.",
+"I can't act cross, honey. I just start giggling.",
+"If my singing angers it, get behind me.",
+"What if I bow and topple off my own stage?"
+]
+},
+"check/artistry/worked": {
+"man": [
+"Are you crying? I'm crying. Oh, that last verse!",
+"I bowed. I actually bowed. Hic. It went beautifully.",
+"Come on, honey, dance the last bit with me!",
+"That was my best acting. The tears were real, though.",
+"It tapped along! Hic! I'd play until morning for that!"
+],
+"woman": [
+"My song did that! Mine! Hold me, I'm shaking!",
+"I only looked at you, and the tune came right.",
+"That's my tavern song, honey. It never fails. Hic.",
+"Phew. I can stop acting brave now.",
+"They should let me sing at every job!"
+]
+},
+"check/artistry/failed": {
+"man": [
+"Nobody liked my song? Not even the bit about love?",
+"We'll not speak of the dancing. Thank you.",
+"I played the jolly part twice. It wanted the other part.",
+"My fiddle strings snapped. I'd got to the tender bit.",
+"No applause. I'd settle for an arm about my shoulders."
+],
+"woman": [
+"I got the giggles, honey. Right in the tragic bit.",
+"I spun too much. Which way's the audience?",
+"I took my bow too early! And then too low!",
+"I painted us all in a row. It didn't care. Hic.",
+"That ballad's meant to have a tune. Mine went home early."
+]
+},
+"check/athletics/likely": {
+"man": [
+"I've carried tipsier friends than me uphill. This is easy.",
+"Up I go, honey. Blow me a kiss!",
+"My legs only wobble when I'm standing still.",
+"One good heave, and then I hug you. Hic.",
+"I can lift two of you at once. I've done it, apparently."
+],
+"woman": [
+"I'm stronger when you're watching. Watch me push, honey!",
+"Hold my cup. I need both arms for this.",
+"I hug hard, you know. That's all lifting is.",
+"Move your toes, loves. I'm about to heave.",
+"I could run it twice! Hic. Once. Once is plenty."
+]
+},
+"check/athletics/risky": {
+"man": [
+"The ground's swaying. Is it swaying for you, honey?",
+"If I lose my grip, I don't want you near.",
+"My arms are all soft. They're for cuddling.",
+"I shouldn't climb after two cups. I know. I know.",
+"I pulled a muscle hugging somebody once. This is far worse."
+],
+"woman": [
+"Catch me if I tumble, honey? I'd catch you.",
+"It's a big jump for somebody with hiccups.",
+"Kiss for luck? My legs need one each.",
+"I get dizzy just standing on a stool. Hic.",
+"My legs want to sit in your lap, not climb."
+]
+},
+"check/athletics/worked": {
+"man": [
+"I'm puffed out, honey. Can I lean on you?",
+"Did you see me? I didn't even wobble!",
+"Nobody else has to strain their back. I'm glad.",
+"My arms are trembling. Quick, somebody fill them.",
+"Up, over and standing! Hic! I amaze myself!"
+],
+"woman": [
+"I did it! Pick me up! No, I'll pick you up!",
+"I'm so sweaty, honey. You're getting a hug regardless.",
+"Who's strong? Me! Who do I love? You!",
+"All that heaving sobered me up. Oh. Hello, everyone.",
+"I love my legs! I love your legs! Hic!"
+]
+},
+"check/athletics/failed": {
+"man": [
+"Too heavy for me, honey. I'm only strong in hugs.",
+"I toppled. Did I knock into anybody?",
+"I'll just lie here and puff. Come and join me.",
+"I counted three steps. There were only two. Hic.",
+"I boasted about my muscles, didn't I? Aloud. Oh dear."
+],
+"woman": [
+"My knees went all giggly. Hic. Sorry.",
+"Don't you try pushing too! You'll hurt yourself.",
+"I pulled so hard, and all I got was dizzy.",
+"I climbed up, I waved to you, I came down. Bump.",
+"It didn't budge! I pushed until I squeaked!"
+]
+},
+"check/cooking/likely": {
+"man": [
+"Sit close, honey. I like company when I cook.",
+"There'll be seconds for everybody. I always make seconds.",
+"It wants garlic. Then we'll all smell the same.",
+"Will you taste it for salt? I love asking you.",
+"I may sway, but the spoon goes round nicely. Hic."
+],
+"woman": [
+"I never burn anything I'm cooking for you lot.",
+"Have you all eaten? Never mind. You're eating again.",
+"I'll stir it slowly. You deserve slow stirring.",
+"Warm bellies, then a cuddle. I've planned it all.",
+"I know who likes the crusty end. I've been watching you."
+]
+},
+"check/cooking/risky": {
+"man": [
+"Nobody eats until I've tried it. Nobody.",
+"Was that sugar or salt? Hic. It's white, anyway.",
+"If it tastes horrible, spit it out. I'll still love you.",
+"I usually cook this at midnight, and never remember how.",
+"I don't know how long to boil it, honey."
+],
+"woman": [
+"I do lovely toast, honey. This isn't toast.",
+"Somebody watch the pan. I'll start chatting and forget.",
+"What if my cooking makes you poorly? I couldn't bear it.",
+"It might stick. Hic. I always let it stick.",
+"Say it's tasty, even if you have to fib."
+]
+},
+"check/cooking/worked": {
+"man": [
+"It's good! Eat! I love watching you all eat!",
+"Hic. That's the garlic. Isn't it wonderful garlic?",
+"I should like to remember this recipe tomorrow.",
+"I want to feed you like this every night.",
+"Pass your bowls up. Nobody goes to bed hungry near me."
+],
+"woman": [
+"Mmm! Open your mouth, honey, you have to try this!",
+"Even sober me would ask for seconds.",
+"It smells like home, you know. I might cry.",
+"Lick the spoon with me. It's the best bit.",
+"Thick, creamy, perfect! I want to feed you with a spoon!"
+]
+},
+"check/cooking/failed": {
+"man": [
+"I was telling you I love you, and it burned.",
+"I salted it twice. I remember both times. Hic.",
+"Put your spoons down, dears. I won't have you poorly.",
+"I added the ale, then more ale. It's mostly ale now.",
+"I chopped it all with such tenderness. It's still inedible."
+],
+"woman": [
+"I'll share my bread with you, honey. Forget the pot.",
+"Oh, it's horrid! Hee! It's so horrid! Taste it!",
+"Somebody hug me. I've murdered a perfectly good onion.",
+"I forgot the salt, and then I cried in it. Still bland.",
+"The lumps have lumps! I named one after you! Hic!"
+]
+},
+"check/crafting/likely": {
+"man": [
+"I mend the chairs after parties. I know wood, honey.",
+"I love the smell of sawdust. Hic. I love you.",
+"Lend me your finger for this knot.",
+"Hammering's easy. Keeping my arm off your shoulder isn't.",
+"I sand the corners down. You lot bump into everything."
+],
+"woman": [
+"I'll hammer, you hum. We'll be done in no time.",
+"I'm carving our names in it after. All of them.",
+"One straight saw cut, then I can wobble again.",
+"Hic. There. I just hammer between hiccups.",
+"I'll peg it tight. Nothing's falling on you, honey."
+]
+},
+"check/crafting/risky": {
+"man": [
+"The nail keeps moving, honey. Tell it to stop.",
+"I never learned proper knots. I just tie bows.",
+"If my ropes give, you let go first. Understood?",
+"I measured with my arms open wide. That isn't a measure.",
+"Suppose my beam comes down on you? I'd never drink again."
+],
+"woman": [
+"Did I measure that in hands or feet? Hic.",
+"I've glued myself to things before. Nice things.",
+"It'll come out wonky. Love my woodwork anyway, honey?",
+"Not the saw. Please, not after two cups.",
+"I'm better at breaking chairs. I sit down too hard."
+]
+},
+"check/crafting/worked": {
+"man": [
+"Not one nail bent! I want a hug per nail.",
+"The rope's tight. Nothing can fall on you now.",
+"I built that, and I was tipsy! Hic!",
+"Pat it, honey. Tell it it's well made.",
+"I might just sit with my woodwork a while."
+],
+"woman": [
+"That knot's hugging as tight as I do!",
+"Who gave me a saw? Well, thank you. It worked.",
+"Look at my little pegs! I want to kiss each one.",
+"Next I'll build a bench we all fit on. Hic.",
+"I hammered it all in, and nobody had to kiss my thumb!"
+]
+},
+"check/crafting/failed": {
+"man": [
+"Drop the rope and come to me. It's giving way.",
+"I used the glue. Hic. That wasn't glue.",
+"That is dreadful carpentry. I take full blame. Ahem.",
+"It's come unglued. I shall be next, if you're kind.",
+"One plank left over. I believe it was an important one."
+],
+"woman": [
+"I loved that plank. I'd only just met it.",
+"My knot gave up. Will you tie it with me?",
+"Hee. My peg went crack. Hic. I'm sorry, it did.",
+"I wanted to build you something that stayed up.",
+"It fell over! I'd only just stepped back to admire it!"
+]
+},
+"check/doctor/likely": {
+"man": [
+"Give it my blanket. Warm patients mend quicker.",
+"My head's clear. Bandages, please, and some quiet.",
+"I've sat up with fevers. I never leave, you know.",
+"It gets medicine, then it gets a cuddle. Hic.",
+"Wash your hands before you help me. Properly."
+],
+"woman": [
+"Tell me where it hurts. I'm listening, I promise.",
+"I stop giggling when there's a wound. Watch.",
+"I'll bandage it snug, with a bow on top!",
+"This tonic's bitter. I'll pull a face with you.",
+"Somebody say kind things while I stitch."
+]
+},
+"check/doctor/risky": {
+"man": [
+"I want to help so badly. I don't know this fever.",
+"Stay close. I may need more bandages than we brought.",
+"Is that its pulse or mine? Mine's very loud.",
+"The needle won't thread. Hic. Will you try?",
+"My hands know bandages. My head's gone quiet with worry."
+],
+"woman": [
+"I've only ever cured hangovers, you know.",
+"I might cry on the bandages. Bring spare ones.",
+"Setting the bone could hurt it. I hate that.",
+"I'm not tipsy now. I'm just scared of this wound.",
+"My chin won't stop trembling. Keep passing me clean bandages."
+]
+},
+"check/doctor/worked": {
+"man": [
+"The bleeding's stopped. Now I can have my cry.",
+"Sleep now, dear patient. I'll tuck you in. Hic.",
+"You helped me heal it, just by standing near.",
+"Let me check all of you while the bandages are out.",
+"Breathing nicely. I'll count the breaths a little longer, you know."
+],
+"woman": [
+"It's going to get well! Oh, squeeze my hand!",
+"Plenty of water and early nights. Healer's orders. Hee!",
+"I was so serious, wasn't I? That's my healing face.",
+"Good strong pulse! I could listen to that all night!",
+"I bandaged it! And I didn't faint until now! Hic!"
+]
+},
+"check/doctor/failed": {
+"man": [
+"I gave it all my medicine. I wanted it well.",
+"The bandage won't stay on. Hic. Please stay.",
+"I can't mend it. So none of you get ill, please.",
+"I've failed my patient. May I be excused?",
+"I've done what I know. It wants better medicine than mine."
+],
+"woman": [
+"I was so kind to it. Kindness isn't medicine, is it?",
+"Don't tell me it's fine. It's still poorly.",
+"I kissed it better. It didn't get better. Hic.",
+"I'll learn bandaging properly. For all of you. Tomorrow.",
+"I put the bandage on too tight. I hug like that, too."
+]
+},
+"check/intimidation/likely": {
+"man": [
+"I'm only sweet to my friends. You're not one yet.",
+"Nobody threatens my friends. Now hear my other voice.",
+"I'll scowl now. I still adore you lot.",
+"Do you want to see me stop smiling?",
+"I've drunk enough to be brave and not enough to be nice."
+],
+"woman": [
+"Grr! No, wait, I can do it meaner. Grr!",
+"I'm a very cross woman. Hic. Move!",
+"Don't be scared, you lot. The shouting's not for you.",
+"I can be horrid, you know. I'd do it for you.",
+"One more step, and the giggling stops. Understand?"
+]
+},
+"check/intimidation/risky": {
+"man": [
+"I'll try to look cruel. Please don't believe it.",
+"Scary's hard. I keep wanting to ask how it is.",
+"Somebody glare with me. I'm too fond of everyone.",
+"My shouting may anger it. Stay well back.",
+"I called someone a brute once. I sent flowers the next day."
+],
+"woman": [
+"I can't frown. My face just goes friendly again.",
+"I'm going to shout at it. I'm already sorry.",
+"Do I wag my finger? Mean people wag, don't they?",
+"My fiercest stare makes folk offer me a chair.",
+"Grr. Was that a purr? Hic. I think that was a purr."
+]
+},
+"check/intimidation/worked": {
+"man": [
+"It's scared. Oh no. Can I comfort it now?",
+"That was my real angry voice. I don't like it.",
+"I was terrifying! Me! I kiss people's foreheads!",
+"It flinched! Hic! I nearly flinched with it!",
+"I used my sober voice. Nobody likes that one. It works."
+],
+"woman": [
+"It believed my growl! Hee! Did you believe it?",
+"That scared it. I can put my smile back on.",
+"I was so mean! Quick, somebody be nice to me!",
+"My growl worked! Now I'm thirsty and cuddly. Hic.",
+"I hissed like a goose, and off went its courage!"
+]
+},
+"check/intimidation/failed": {
+"man": [
+"I called it a rotter, and then I apologised.",
+"It knows I'm soft. Who told it? Was it you?",
+"I glowered, and it seemed to think I was sleepy.",
+"I said I'd break its bones, then asked if it was cold.",
+"I tried to loom. Hic. It's tricky to loom while leaning."
+],
+"woman": [
+"I winked! I meant to glare, and I winked!",
+"Not one bit frightened. And I stamped my foot!",
+"I can't be scary with you lot beaming at me.",
+"Grr? No? Would it like a hug instead?",
+"I said something beastly, and it didn't even work. Ugh."
+]
+},
+"check/leadership/likely": {
+"man": [
+"Arms linked, everybody. That's an order. A nice one.",
+"I've counted you all. Twice. Now we can begin.",
+"Listen to me, please. I want all of you home.",
+"You here, you there, and you next to me. Hic.",
+"I don't slur my orders. Ready? Quick and quiet."
+],
+"woman": [
+"I'm in charge! Hee! No, really, listen. Eyes on me.",
+"Big voice now. I've been saving it for you.",
+"When I whistle, you all come to me. Promise?",
+"Two at the front, two behind, and blow me a kiss!",
+"Chins up, my treasures! On my shout, we go together!"
+]
+},
+"check/leadership/risky": {
+"man": [
+"I can't order you about, honey. I like you too much.",
+"Would you mind following me? Was that an order?",
+"I've forgotten my own signal. Was it a wave?",
+"I can't send you forward. My mouth won't say it.",
+"I drew up the orders last night. They're mostly hearts. Hic."
+],
+"woman": [
+"I'll say left and point the other way. I always do.",
+"Do I sound bossy? I'm so nervous, giving orders.",
+"I have to choose who goes. I can't bear it.",
+"Left flank, right flank... which of you is my flank?",
+"I'd have to shout at you, and I never want to."
+]
+},
+"check/leadership/worked": {
+"man": [
+"I'd follow you lot anywhere, and today you followed me.",
+"It went just as I ordered. I'm so proud I'm dizzy.",
+"I said march, and you marched! You beautiful lot!",
+"Was I firm with you? I do hope I was polite.",
+"Hic. Stand easy. Stand easy and stand near me."
+],
+"woman": [
+"I was bossy, and you didn't mind! You darlings!",
+"I was so stern with you. Forgive me? It worked.",
+"Look at you, all listening. My heart's gone fizzy.",
+"Medals for all of you! They're kisses! Form a queue!",
+"You did just what I said! I've got a lump in my throat!"
+]
+},
+"check/leadership/failed": {
+"man": [
+"I withdraw my orders. All of them. Good day.",
+"Fall back, every one of you. That was a poor order.",
+"I shouted advance and then hugged the front row. Hic.",
+"I shall hand in my captaincy. And my cup, for today.",
+"My orders were all pet names. Nobody knew who was who."
+],
+"woman": [
+"I said charge, and I meant come here! Hic!",
+"Don't salute me. I got it wrong. Just stay near.",
+"Nobody listened! You were all chatting! So was I!",
+"That was a bad order. I'll cry about it quietly.",
+"I lost count of my own squad! Oh, there you all are!"
+]
+},
+"check/lore/likely": {
+"man": [
+"Sit by me. This legend has lovers in it.",
+"I cuddle up with old books, you know. I remember this.",
+"I read the old tongue better tipsy. Hic.",
+"Two scholars fell out over this. I'd have hugged both.",
+"I tell this old tale at closing time. Gather in."
+],
+"woman": [
+"Ooh, history! I know this one! Squeeze in, listen!",
+"There's a whole chapter on this. I adored that chapter.",
+"I whisper the old words. They like being whispered.",
+"I read in bed, you know. This was last winter's book.",
+"My favourite chronicle's all gravy stains. This is on page nine."
+]
+},
+"check/lore/risky": {
+"man": [
+"Old letters swim when I read. Lend me your eyes?",
+"I remember the kissing in that legend. Nothing else.",
+"Don't touch it yet. The old tales disagree.",
+"I learned this tale in a tavern. The ending kept changing.",
+"I know this legend as a drinking game. Only that way."
+],
+"woman": [
+"I only read the margins. People write such sweet things.",
+"I spilt wine on the page about this. I'm so sorry.",
+"I know a legend like this. Hic. A bit like.",
+"I never finished the chronicles, honey. I fibbed. Forgive me?",
+"I know how the legend starts. Then someone refilled my cup."
+]
+},
+"check/lore/worked": {
+"man": [
+"I remembered the whole legend! I can't remember last night!",
+"So my reading helped. I do read, you know. Quietly.",
+"It was all in my bedtime book. Borrow it. Please.",
+"I quoted a whole chapter. Aloud. I must have been merry.",
+"I recited that? From the chronicles? Without one hiccup?"
+],
+"woman": [
+"I read the old words and got them perfect! Kiss!",
+"Whoever wrote that chronicle, I want to thank them. Hic.",
+"So that legend ends happily. I'd always hoped so.",
+"My book had it! I'll read to you all tonight.",
+"The old words did it! I want them stitched on a pillow!"
+]
+},
+"check/lore/failed": {
+"man": [
+"I mixed history with a bedtime story. Hic. Apologies.",
+"Step away from it. I misread the old warning.",
+"I made the legend nicer. I always do. That's my mistake.",
+"I trusted that old book. We'd spent whole nights together.",
+"I quoted that chronicle so confidently. Kindly forget I did."
+],
+"woman": [
+"I turned two pages at once! They were stuck together!",
+"It wasn't in my book. I feel quite let down.",
+"Hic. That isn't how the verse goes, is it? No.",
+"I got the legend wrong. Will you read it with me?",
+"That isn't history, that's gossip! I muddled my shelves!"
+]
+},
+"check/magic/likely": {
+"man": [
+"I cast better with friends near. Closer. Closer still.",
+"Eyes shut, dears. Spells are bright, and I like your eyes.",
+"Three magic words, no hiccups. I can manage three.",
+"My magic's in a cuddly mood. Let me aim it.",
+"Nobody stand in front of my hands. I mean it, dears."
+],
+"woman": [
+"Make a wish while I cast. It's nicer with wishes.",
+"Ooh, my toes are buzzing! That's magic, not wine!",
+"I save this spell for people I adore.",
+"I'll say the spell softly, so nobody's startled.",
+"Come on, little spell. Come out and meet everyone!"
+]
+},
+"check/magic/risky": {
+"man": [
+"Magic and wine don't mix. I have mixed them.",
+"Get clear of me. This spell could go anywhere.",
+"I'm slurring, aren't I? Spells hate that.",
+"What if my spell lands on you? I couldn't bear that.",
+"I had the magic word a minute ago. Hic. Gone."
+],
+"woman": [
+"One hiccup, and the spell's ruined. Hic. Oh no.",
+"Last time I cast this, I woke up in a tree.",
+"Will you finish my spell for me, should I giggle?",
+"The magic's sulking today. Be sweet to it, everyone.",
+"Magic, please. Just this once. I'll be so grateful."
+]
+},
+"check/magic/worked": {
+"man": [
+"That spell went all through me. Did you feel it too?",
+"I cast it properly, didn't I? I'm quite overcome.",
+"Everyone still the same shape? Good. What a lovely spell!",
+"The magic came when I thought of you lot.",
+"I shall deny it tomorrow, but that was magic."
+],
+"woman": [
+"I did magic! Touch my hands, they're still warm!",
+"Thank you, magic! You're my favourite! Hic!",
+"It worked! Shall I cast one for each of you?",
+"I said the spell like a goodnight kiss. It listened.",
+"The charm caught! I squealed! Did you all squeal?"
+]
+},
+"check/magic/failed": {
+"man": [
+"Count yourselves. Did my spell touch anyone?",
+"I waved, and the magic didn't wave back.",
+"I think that was the spell for warm feet. Are they?",
+"The magic's gone off me. Don't you go too.",
+"I slurred the last magic word. Hic. The important one."
+],
+"woman": [
+"No spark at all. I feel silly. Come stand with me.",
+"Sorry, spell. I was thinking about supper and hugs.",
+"I broke my rule. No casting when tipsy. Hic.",
+"It went pop. Magic shouldn't go pop, should it?",
+"I waved my arms about, and all I made was a breeze!"
+]
+},
+"check/melee/likely": {
+"man": [
+"Stay back, dears. I don't giggle when I fight.",
+"I'd rather hug it, but my fists are ready.",
+"Take my cup, honey. I need both fists.",
+"Nobody hits my friends. I'll hit it before that.",
+"Feet planted. Chin down. I'll be back in your arms soon."
+],
+"woman": [
+"I sway, and punches miss me. It's lovely!",
+"Cheer my name when I swing! I adore that!",
+"My fists know the way. I'm just going along. Hic.",
+"Don't worry about me! I fight nicely when I'm merry!",
+"I'll fight it quickly. I want my arm back in yours."
+]
+},
+"check/melee/risky": {
+"man": [
+"I'll take the blows. Promise me you'll stay back.",
+"My swing's gone soft. Call out when I should duck.",
+"Say you're proud of me now, before it hits me.",
+"I don't want to fight. I want to sit with you.",
+"I punch like I'm patting a back. That won't do here."
+],
+"woman": [
+"Which foot goes forward in a fight? This one? Hic?",
+"Not my nose, please! I need it for nuzzling!",
+"I feel sick. I'm fighting it anyway, for you lot.",
+"I'll say sorry each time I hit it. That slows me down.",
+"I trip on my own feet in fights. They want to waltz."
+]
+},
+"check/melee/worked": {
+"man": [
+"That winning punch was for you lot. I'd throw another.",
+"One punch! Hic! I'd have bet on the other one!",
+"My fists are shaking. Would somebody take one each?",
+"I do beg its pardon. It was a very good punch, though.",
+"I hit it, and it stayed hit. Now, who wants carrying?"
+],
+"woman": [
+"One good thump did it! Hee! Who taught me that?",
+"I win! No hard feelings? I thump my friends too. Hic.",
+"Wham! Did you hear? I frightened myself!",
+"Nobody bullies my squad! Not while I've got elbows!",
+"I hit it mid giggle, and down it went! Giggle with me!"
+]
+},
+"check/melee/failed": {
+"man": [
+"I tried to punch it and ended up cuddling it.",
+"Where did that punch come from? Hic. I was smiling!",
+"It dodged. I'd put my whole heart behind that fist.",
+"I threw a punch and my shoulder left with it. Hic.",
+"I was told I'd fight better drunk. I was told wrongly."
+],
+"woman": [
+"I swung so hard I hugged the air.",
+"Don't you go fighting it for me! I need you whole.",
+"Ow, my pride. Ow, my bottom. Help me up?",
+"I'm seeing stars! They've all got your faces! Hic!",
+"I went in for a punch and came out on my back."
+]
+},
+"check/mining/likely": {
+"man": [
+"You tap stone, you listen, you tell it nice things.",
+"Let me dig. You've all got such tired arms.",
+"Helmets on. I'm fond of those heads.",
+"I'll dig slow and steady, and nobody's getting buried today.",
+"Tap the stone before you trust it. I've grown careful of you."
+],
+"woman": [
+"I'll dig, and you tell me all your secrets.",
+"Pickaxes make me giggle. It's the clang!",
+"Want a pretty pebble? I'll dig one out for you.",
+"Crumbly earth, happy me. Pass the shovel, darling.",
+"Show me the crack, and I'll give it a good tickle!"
+]
+},
+"check/mining/risky": {
+"man": [
+"Out of the way, everyone. I don't trust this rock.",
+"Suppose the earth slides? Have a rope ready for me.",
+"You'd dig me out, wouldn't you? All of you?",
+"I heard a creak. You heard it too? Then move back.",
+"I dig crooked. My tunnels always end up in the cellar."
+],
+"woman": [
+"Pickaxes always pull me over backwards. Stand behind me?",
+"I don't know which stone keeps the others up.",
+"What if I crack it and the road falls in?",
+"I'll get blisters and no hole, I just know it.",
+"Don't come near my digging. I couldn't forgive myself."
+]
+},
+"check/mining/worked": {
+"man": [
+"It cracked! Come here, you dusty, darling people!",
+"That stone was only lonely. It opened right up. Hic.",
+"The stones have settled. You can all walk past safely.",
+"I'm grey with dust, and I've never been so content. Hic.",
+"That's the stone dealt with. I'd dig to the sea for you."
+],
+"woman": [
+"Clink, clink, crack! Did you hear? That was me!",
+"My digging worked! I'm giving everybody a pebble!",
+"I beat the rock! Cuddle me, I'm all gritty!",
+"I hit the crack first time! Shake me, I'm dreaming! Hic!",
+"The rock's open! It sounded just like you lot snoring! Hic!"
+]
+},
+"check/mining/failed": {
+"man": [
+"Get away from those loose stones. Move. Now.",
+"I swung with all my heart and got a clink.",
+"I patted the earth down again. It seemed upset. Hic.",
+"It caved in. Stay with me. Nobody goes near that edge.",
+"I chipped it. One chip. I shall keep it by my bed."
+],
+"woman": [
+"The stone won. Somebody blow the grit out of my eye?",
+"Not a crack! Not a teeny one! How unfriendly!",
+"I wanted to dig you out a nice easy road.",
+"My pick went clunk. It's meant to go crack! Cheer me up!",
+"The pickaxe swung me! I went all the way round! Hic!"
+]
+},
+"check/nature/likely": {
+"man": [
+"Mint for bellies, moss for bruises. I look after you lot.",
+"Chamomile calms anybody. You should all carry some, dears.",
+"Nobody chew anything until I've checked the leaves.",
+"I grow thyme by my window. I know what soil likes.",
+"I know which leaf soothes and which one kills. Trust me."
+],
+"woman": [
+"Ooh, I know a plant for this! A sweet one!",
+"I chat to seedlings when you're all asleep. I've learned lots.",
+"Sap's rising, and so am I! Hic! Leave it to me!",
+"I can tell a good root by its squeak! Listen!",
+"Flowers open for me. I think it's the compliments. Hic."
+]
+},
+"check/nature/risky": {
+"man": [
+"Leaves all seem so friendly. Hic. Which one's poison?",
+"My own garden died. I did tell it I cared.",
+"It's late in the season. The good leaves have all gone.",
+"Nobody lick their fingers. I've handled something I don't know.",
+"Ivy clings to me. Nothing else green ever has. Hic."
+],
+"woman": [
+"Wrong season for this root. I'll try, but oh dear.",
+"These leaves might make us itch. I'll scratch your back.",
+"Nettle or mint? Hic. I'll rub it and find out.",
+"Will you grow for me, just a little? Plants never do.",
+"I overwater everything. I can't bear to think it's thirsty."
+]
+},
+"check/nature/worked": {
+"man": [
+"That root did it! I'm planting one for each of you!",
+"Moss under my nails, and it worked! I'm so happy. Hic.",
+"Good, quiet plants. They've looked after us today.",
+"Did I thank a shrub? Well. It had helped.",
+"Blessed little roots! I'll drink to the soil! Hic!"
+],
+"woman": [
+"See? I notice plants. I notice all of you, too.",
+"That's the best root I ever met! Everybody, say hello!",
+"Petals in, trouble over! I want to roll in a meadow!",
+"I smell of sage and victory! Come and sniff! Hic!",
+"It was the right root! I'm so glad I sniffed it twice!"
+]
+},
+"check/nature/failed": {
+"man": [
+"Don't touch those leaves. Wipe your hands, all of you.",
+"Wrong berry. Nobody copy me. Nobody taste it.",
+"I trusted the moss. We'd been getting along so well. Hic.",
+"I stood on the seedlings. I shall write them an apology.",
+"That plant wanted shade. I gave it my full attention."
+],
+"woman": [
+"Wrong season! Nobody told me! I'd have waited!",
+"I itch. Do you itch? Bad leaf. Bad, bad leaf.",
+"Can we plant something here, to make up for it?",
+"I pulled up the whole plant! I only wanted one leaf!",
+"I gave it sunshine and compliments! It wanted frost! Hic!"
+]
+},
+"check/negotiation/likely": {
+"man": [
+"Everyone wants something. I ask nicely, and they tell me.",
+"Shall we talk prices like old pals? Hic.",
+"I'll get us a bargain and buy you all supper.",
+"You're not for sale, dears. Anything else, I'll bargain with.",
+"I'll buy it a drink. Prices come down with the second cup."
+],
+"woman": [
+"I always get a discount. I squeeze the shopkeeper's hand.",
+"My final offer comes with a cuddle. Hee!",
+"I giggle, then I haggle. It works, you know.",
+"Half now, half later, and a hug on top! Who'd refuse?",
+"I'll haggle it down, then I'll spend the difference on you!"
+]
+},
+"check/negotiation/risky": {
+"man": [
+"I'd give it everything we own. Stop me at half.",
+"Would somebody else mind the purse? I'm far too generous.",
+"I may agree to something silly. Tug my sleeve.",
+"Numbers slide about when I haggle. Hic. How much?",
+"It won't take hugs, will it? Then I've little to offer."
+],
+"woman": [
+"I can't say no to anybody. This bargain will ruin us.",
+"What if it wants one of you? No deal. Never!",
+"I never haggle without giving a present. Is that bad?",
+"I'll offer too much. I only want it to be happy.",
+"I've already told it we're desperate, haven't I? With my face?"
+]
+},
+"check/negotiation/worked": {
+"man": [
+"I bargained well? And promised nothing foolish? Thank goodness.",
+"I kept our coins and all of you. Good trade.",
+"Done, and for less than my bar bill! Hic!",
+"It met my price. I nearly gave it a tip.",
+"I signed something? My name's spelt properly? Then we've a bargain."
+],
+"woman": [
+"Deal! Deal! Oh, I could shake everybody's hand!",
+"I'm inviting it to supper. That's how good the deal is!",
+"A bargain! And I only cried a little at the price! Hic!",
+"I saved us so many coins! I'm buying you all ribbons!",
+"We've got a bargain! Quick, before I give it more! Hic!"
+]
+},
+"check/negotiation/failed": {
+"man": [
+"My bad bargain. Keep your coins, I'll pay.",
+"I offered friendship. It wanted a better price.",
+"I raised our own price. Twice. I thought it was polite.",
+"No deal. Come away now, and don't turn your backs.",
+"I offered half, then I felt mean. It spotted that. Hic."
+],
+"woman": [
+"It said no to my offer! And I asked so sweetly!",
+"I offered it all my coins and a cuddle! Nothing!",
+"I told it how much we had. Hic. All of it.",
+"No bargain. I'd already planned us a party.",
+"I haggled so sweetly that I forgot what we wanted. Hic."
+]
+},
+"check/ranged/likely": {
+"man": [
+"Nobody in front of me. Nobody. Good. Now I'll aim.",
+"My eye goes clear when you're counting on me.",
+"I sway, but it flies straight. Don't ask me how. Hic.",
+"Kind breeze, kind company. I'll make this shot.",
+"Squeeze my shoulder when you want me to let fly."
+],
+"woman": [
+"Ooh, far away things! I'm good at hitting those!",
+"I whisper it a little goodbye, and off it flies.",
+"Bet me a cuddle I hit it! Bet me!",
+"One eye closed to aim. I'm not winking. Well, maybe.",
+"I throw rings at bottles on feast days. I win you presents!"
+]
+},
+"check/ranged/risky": {
+"man": [
+"Lie flat, everyone. I don't trust my aim.",
+"It's a long shot, and I'm a close sort of person.",
+"I'll miss. Will you still walk home with me, honey?",
+"Wind's turned. I want you all well behind me.",
+"I can't hit the washing basket from my bed. Hic."
+],
+"woman": [
+"Hic. That's what I'll do just as I let fly.",
+"My aim's lovely at parties. This isn't a party.",
+"Tell me when I'm pointing at it. Am I close?",
+"Throwing from here scares me. Where's everybody standing?",
+"Can't we go closer? I hate aiming at strangers."
+]
+},
+"check/ranged/worked": {
+"man": [
+"It hit! Throw your arms up! Throw them at me!",
+"My aim came through. I'd have wept otherwise.",
+"Did I make that shot? I'd like to sit down.",
+"It hit! Hic! I'd aimed at it, too!",
+"Kindly walk over and check. I don't believe my own shot."
+],
+"woman": [
+"I hit it! Did you see how far? I'm telling everybody!",
+"Good shot, me! Somebody squeeze me until I squeak!",
+"Whoosh, thud! Do the thud with me! Thud!",
+"My aim's true! I told you I was true! Hic!",
+"That's further than I can blow a kiss!"
+]
+},
+"check/ranged/failed": {
+"man": [
+"Missed. Is everybody on this side? Answer me.",
+"I shut the wrong eye. Hic. Then the other one.",
+"I missed. I'll fetch it myself. I need the walk.",
+"A dreadful shot. I'd be grateful for your silence.",
+"I overshot. My greetings are like that as well."
+],
+"woman": [
+"I missed! You distracted me by being so dear!",
+"Poor little shot. It's lost out there all alone.",
+"It landed over there! Hee! Why over there?",
+"Missed. I'm no good with anything I can't reach and pat.",
+"Missed by a hug's width! Look! This much!"
+]
+},
+"check/roguery/likely": {
+"man": [
+"I'll tell it one fib. I'd never fib to you.",
+"My fingers are nimble. I give things back, mostly. Hic.",
+"Wait here, quiet. I'll sneak past and come back for you.",
+"I've tiptoed past you all at dawn with my boots off.",
+"Keep it looking at you. Be charming. I'll be quick."
+],
+"woman": [
+"I'll trick it. I'll pretend I'm tipsy. Hee! Pretend!",
+"Locks adore me. I whisper, and they open up.",
+"Tiptoes, tiptoes! Don't make me giggle, you lot!",
+"I hug people, and their keys come with me. Hic.",
+"Hairpin, anybody? I'll pick it before you miss me."
+]
+},
+"check/roguery/risky": {
+"man": [
+"My lies never last. I own up straight away.",
+"I've never stolen anything but blankets. This worries me.",
+"I blush when I fib. I'm a dreadful cheat at cards.",
+"I once picked a pocket and put my own coins in.",
+"Sneaking needs two straight feet. I'm a foot short. Hic."
+],
+"woman": [
+"I'll giggle. The moment I'm hidden, I'll giggle.",
+"What if it catches my sly hand? I might squeeze back.",
+"Cheating makes my tummy ache. You'll rub it later, won't you?",
+"I'll tell one lie, then I'll want to explain it. Hic.",
+"I always whisper too loudly. You've all heard my whispers! Hic!"
+]
+},
+"check/roguery/worked": {
+"man": [
+"It swallowed my fib. Now let me tell you true things.",
+"I sneaked by without one hiccup! Hic! There it is.",
+"Click! Sweetest little lock I ever met.",
+"My trick worked. I'd rather you didn't tell people.",
+"It never heard me. Quick now, all of you, quietly."
+],
+"woman": [
+"I sneaked like a mouse! A warm, happy mouse!",
+"It worked. Check your pockets. I got carried away being sly.",
+"Not a creak! Not a squeak! Not even a hiccup! Hic!",
+"I was sly as anything! Now I need someone to be honest with!",
+"It never saw my hands move! You didn't either, did you?"
+]
+},
+"check/roguery/failed": {
+"man": [
+"I whispered. Hic. I'm told it wasn't a whisper.",
+"I hid behind you. You moved. I don't blame you.",
+"My disguise was very good. My hiccups gave their own name.",
+"I was sneaking so well that I bragged about it.",
+"I'd hidden perfectly, until I waved to you. Hic."
+],
+"woman": [
+"I giggled! I'd hidden so well, and I giggled!",
+"I told such a good lie, then I said just kidding!",
+"Tiptoe, tiptoe, crash. Did you hear me? Everybody did.",
+"My lie got so long that I got lost in it. Hic.",
+"I tripped on a twig! I said pardon to it! Loudly!"
+]
+},
+"check/smithing/likely": {
+"man": [
+"Warm the metal, then coax it. I'm good at coaxing.",
+"Fetch me the big hammer. And yourself. Hic.",
+"I'll file the edges down. Nobody's getting scratched.",
+"I know iron. Forges are where the warm people are.",
+"I made my own cup, you know. Beaten tin. It's never leaked."
+],
+"woman": [
+"Clang, clang! Come closer, it's toasty by hot iron!",
+"I bend metal gently, like tucking in a blanket.",
+"Ooh, I do adore a glowing bit of iron! Hic!",
+"Metal bends for me. I only have to ask twice.",
+"Pass me the file! I'll have those rough edges purring!"
+]
+},
+"check/smithing/risky": {
+"man": [
+"Hot metal, and I'm unsure of it. Keep your hands back.",
+"I'm all thumbs with tongs. May I have some help?",
+"I wish the smith were here. I'd just pump the bellows.",
+"Iron wants a cold heart. I haven't got one. Hic.",
+"I promised everyone rings once. I melted the lot. Hic."
+],
+"woman": [
+"Hot iron and tipsy fingers. Tell me not to.",
+"I always hit the anvil instead. It's used to me.",
+"Don't let me pat the hot bit! I always pat things!",
+"My filing's all squiggles. You'll say it's pretty, won't you?",
+"I jump at each clang! That's no good with a hammer!"
+]
+},
+"check/smithing/worked": {
+"man": [
+"It bent! So gently, too! I'm proud of that iron.",
+"Good metalwork, and no burns? Show me your fingers anyway.",
+"Apparently I can smith. I'd like that written down. Hic.",
+"It came off the anvil perfect. I came off it giddy.",
+"That's sound metal now. It won't cut anyone I care about."
+],
+"woman": [
+"Ding! Ding! It rang! Oh, let me hit it again!",
+"I bent metal! Squeeze my arm! Squeeze it!",
+"It worked! I'm making you all matching buckles! Hic!",
+"The hammer did it! I'm marrying the hammer! Come, everyone!",
+"I did all that hammering, and my ears are still singing! Hic!"
+]
+},
+"check/smithing/failed": {
+"man": [
+"One tap too many. I got affectionate with the hammer.",
+"The smith mustn't hear of this. I'd die of shame.",
+"I cooled it too soon. Hic. I thought it was thirsty.",
+"I hammered it thin as a wafer. I get carried away. Hic.",
+"That iron was sound until it met me. I do regret it."
+],
+"woman": [
+"Snap! Oh! That metal was meant to bend with me!",
+"I filed and filed. Hic. Now there's hardly any left!",
+"I dropped the hot bit! Has everybody still got their toes?",
+"I gave it such a dent. Poor metal. Poor me.",
+"Give me a hug, not a hammer. I've spoiled the iron."
+]
+},
+"check/spirit/likely": {
+"man": [
+"I pray for each of you at bedtime. Heaven knows me.",
+"Hands joined, all of us. Spirits like a full circle.",
+"Hic. Pardon me, spirits. Now, about my dear squad...",
+"I'll pray properly. Chin up, boots together, no giggling.",
+"Leave a gap in the circle. A spirit's coming to visit."
+],
+"woman": [
+"Yoo hoo, spirits! It's me again! Come and meet them!",
+"I always thank the gods for you lot. Now I'll ask.",
+"Squeeze my fingers when I say amen.",
+"Spirits get lonely, you know. They'll come for a chat.",
+"My prayers ramble, but heaven's ever so patient. Hic."
+]
+},
+"check/spirit/risky": {
+"man": [
+"I only pray with a sore head. They're tired of me.",
+"Should the wrong spirit answer, get behind me. All of you.",
+"Heaven, I know I'm a muddle. Listen for their sake.",
+"Which god was it? I've hugged so many shrines. Hic.",
+"I toast the gods more than I pray. They've surely noticed."
+],
+"woman": [
+"I start praying and end up gossiping. The gods hate that.",
+"Pray with me? My voice is too small by itself.",
+"Oh gods, ignore the hiccups. Hic. Listen in between.",
+"I promised heaven I'd behave. That was before supper.",
+"I close my eyes to pray, and the whole world spins."
+]
+},
+"check/spirit/worked": {
+"man": [
+"The gods answered! I want to hug the sky!",
+"Thank you, spirits. You're welcome at our table. Always.",
+"Heaven's so kind to us. I'm a bit weepy. Hic.",
+"I wept at prayers? Loudly? Well. It was answered.",
+"Somebody up there has a soft heart. I'd like to meet them."
+],
+"woman": [
+"The spirits came! I blew them all kisses!",
+"Somebody up in heaven likes us! I like them back!",
+"I asked the gods to mind you, and they said yes!",
+"Ooh, goosebumps! That's a blessing! Rub my arms!",
+"I said all your names in my prayer, and heaven listened!"
+]
+},
+"check/spirit/failed": {
+"man": [
+"I asked heaven nicely. I even stood up straight.",
+"My prayer's gone astray. Hic. Poor lost prayer.",
+"No answer. Perhaps the gods are asleep. Let them rest.",
+"I called heaven sweetheart. I fear that's why it refused.",
+"I lit a candle and it went out. Hic. That's fairly clear."
+],
+"woman": [
+"Nobody answered my prayer. Will you say hello instead?",
+"I nodded off before amen! Only for a blink!",
+"Fine, spirits, don't come! I'm still leaving you a cup!",
+"Did I pray too loudly? I get loud when I care.",
+"The gods said no. I'm going to sulk on your shoulder."
+]
+},
+"check/survival/likely": {
+"man": [
+"I'll get a fire going. You bring the blankets and yourselves.",
+"I know weather. It always makes me want to huddle.",
+"My knots don't slip, even when I do. Hic.",
+"I've slept in every hedge between two taverns. This is easy.",
+"My snares are kind and my fires are big. Sit back. Hic."
+],
+"woman": [
+"I get home tipsy by the stars. Trust me!",
+"Give me two sticks and room to giggle. Fire's coming!",
+"Ooh, tracks! Who've you been visiting? I'll find out!",
+"I set snares ever so gently. I wish them goodnight.",
+"Hush, hush, listen! I can find a stream by its giggle!"
+]
+},
+"check/survival/risky": {
+"man": [
+"I lose trails. Link arms, so I don't lose you.",
+"Bad camping, this. I can't promise you a dry bed.",
+"I know the way home from any tavern. This isn't a tavern.",
+"Save your water. I'm not certain I can find us more.",
+"I once made camp on an anthill. You've been warned, dears."
+],
+"woman": [
+"I can't light a fire without singeing my sleeves!",
+"These tracks go both ways. Which way would you go?",
+"I'm hopeless in the wild! There's nobody to gossip with!",
+"North, south, hic. Spin me until one seems familiar.",
+"I talk to the trail, but it never talks back! How do hunters cope?"
+]
+},
+"check/survival/worked": {
+"man": [
+"There, a proper blaze! Who's got cold hands? Give them here.",
+"My snare did its job. I'd like to hug it. Carefully.",
+"We'll be dry tonight, all of us. I saw to it.",
+"My shelter's standing! I leaned on it, and it's still standing!",
+"I outguessed the weather. I'd like a pat for that. Hic."
+],
+"woman": [
+"I beat the wild! Let's camp here forever, all of us!",
+"I said it'd stay dry, and it did! Clever clouds! Hic!",
+"I built us a shelter! It's tiny! We'll be so squashed! Hic!",
+"It's burning! Don't blow on it! Just admire it with me!",
+"I tied it, I tugged it, and it stayed! Clever knot! Hic!"
+]
+},
+"check/survival/failed": {
+"man": [
+"No spark. Lean in, then. I give off plenty of heat.",
+"I tied that knot fondly, not firmly. It came undone.",
+"Those tracks were mine. Hic. I do get about.",
+"My snare's empty. I'd told it all about us, too.",
+"I pitched our camp in a puddle. I thought it was moonlight."
+],
+"woman": [
+"I trod on the tracks! I got excited and skipped!",
+"I picked the cosiest path, not the right one!",
+"The smoke's gone in all your eyes! I meant it to go up!",
+"I walked us in a ring! Hic! A nice big wedding ring!",
+"My knot fell open the moment I praised it!"
+]
+},
+"check/tailoring/likely": {
+"man": [
+"I darn your socks while you sleep, you know. This is easy.",
+"A seam's just two edges hugging. I can do that.",
+"I'd stitch you all to my side. This will do. Hic.",
+"I've got your loose threads in my pocket. I'll match this.",
+"I could stitch this in the dark, with you asleep on me."
+],
+"woman": [
+"Snip, snip! Fingers back, darlings, I want the shears!",
+"I sew a little heart inside. Nobody ever finds it.",
+"Pick a thread colour! I want you in it with me!",
+"I hem better with my head on your shoulder.",
+"Tiny stitches, big hiccups. I sew in the gaps. Hic."
+]
+},
+"check/tailoring/risky": {
+"man": [
+"The thread keeps dodging the needle. Hic. Come here, you.",
+"Keep away from my elbow. These shears frighten me.",
+"I sew buttons on crooked. You've been kind about it.",
+"One tug and my seam will go. Don't let me tug.",
+"Leather's beyond me. I only hem hankies, for weepy nights."
+],
+"woman": [
+"I cut cloth by guessing! It's always a guess!",
+"Somebody count my stitches. I lose my place when I giggle.",
+"I'll stab myself with this needle. Get a hankie ready.",
+"My patches fall off. You lot keep handing them back!",
+"I once sewed two sleeves together. I liked them holding hands."
+]
+},
+"check/tailoring/worked": {
+"man": [
+"Tug that seam. See? That's how I hang on to you.",
+"All sewn up, and I've still got thread for your buttons.",
+"Did I embroider a heart on it? Oh. Neat work, though.",
+"My stitches stayed put. Pat me, I'm a tailor! Hic!",
+"It's mended. I could darn the whole squad with joy."
+],
+"woman": [
+"All stitched, and no pricked fingers! Count them with me!",
+"My stitches are straight! I'm not, but they are! Hic!",
+"I've sewn it so snug! Sleep tight, little seam!",
+"Poke my seam! Go on! Not one gap!",
+"Every stitch is touching the next one! Isn't that nice?"
+]
+},
+"check/tailoring/failed": {
+"man": [
+"It's torn worse. Watch your feet, I've dropped the needle.",
+"I'm a disgrace to the needle. Do take my thimble.",
+"The thread ran out. Hic. I'd only just got going.",
+"I've unpicked it twice. My patience is fine. The cloth isn't.",
+"I pricked my finger and dedicated it to you. Still, it tore."
+],
+"woman": [
+"It's all knots! I've sewn you a big ball of knots!",
+"Rip! Oh, that horrible rip! Cover my ears!",
+"My stitches came out. Don't you come undone too.",
+"I wanted a pretty hem for you. It's all puckers. Hic.",
+"I've sewn a pocket shut! Where will it keep its hands? Hic!"
+]
 }
 },
 "own": {

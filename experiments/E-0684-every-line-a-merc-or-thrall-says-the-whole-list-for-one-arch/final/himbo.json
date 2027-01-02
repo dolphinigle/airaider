@@ -2430,6 +2430,762 @@
 "A bee sat on me once. I stood still till it was done.",
 "I know everybody's name here! It took me ages!"
 ]
+},
+"check/alchemy/likely": {
+"man": [
+"Haha! I shake the bottle, then I pour! Easy!",
+"Can I pull the cork out now? I love corks!",
+"The powder goes in the water. I've remembered it all day!",
+"My potion smells of eggs. That means it's ready!",
+"Come and watch me mix! Haha!"
+]
+},
+"check/alchemy/risky": {
+"man": [
+"Get behind me, friends! This potion might go bang.",
+"There's a skull on my bottle. Is that bad?",
+"Haha! I've mixed up all the bottles!",
+"The recipe says stir gently. I've only got one kind of stirring.",
+"I sniffed the powder and forgot my name. Is it too strong?"
+]
+},
+"check/alchemy/worked": {
+"man": [
+"The powder did it! Well done, powder!",
+"I poured it slowly, like clever people do, and it worked!",
+"Haha! It fizzed and then it worked! I love fizzing!",
+"Does this make me an alchemist? My potion really worked!",
+"Good potion! I'm keeping the empty bottle for ever."
+]
+},
+"check/alchemy/failed": {
+"man": [
+"I put all the powder in. Was it meant to be a pinch?",
+"Haha! That potion did not do the thing!",
+"Anyone dizzy from the fumes? I'll carry you!",
+"I really wanted that potion to work for you.",
+"My potion's gone all lumpy. It was so runny this morning!"
+]
+},
+"check/animal-handling/likely": {
+"man": [
+"Hello, friend! Want a scratch? I give really good ones!",
+"Haha! Animals always pick me! Watch!",
+"I'll lie down first, so it knows I'm nice.",
+"Come and smell my hand! It's a friendly hand!",
+"You lot sit down. Animals like me better when it's quiet."
+]
+},
+"check/animal-handling/risky": {
+"man": [
+"It might kick me. That's fine, I get kicked loads!",
+"I've only ever tamed a hen. Will that help?",
+"Please don't bite, friend. You can have my apple!",
+"If it growls, is that happy? I never know.",
+"Haha! What if it doesn't want to be petted?"
+]
+},
+"check/animal-handling/worked": {
+"man": [
+"Haha! We're friends now! Who else wants to pet it?",
+"Back home I always got the grumpy bull. This was easier!",
+"It's stopped being scared of me! I could cry!",
+"You can have all my oats, friend. You were so good!",
+"It let me scratch the itchy spot! I found the itchy spot!"
+]
+},
+"check/animal-handling/failed": {
+"man": [
+"It doesn't want petting. That's all right, friend.",
+"Oh no. I was too loud for it, wasn't I?",
+"Haha! It didn't want my oats at all!",
+"I went in for the cuddle too soon. I always do.",
+"Did I upset it? I only wanted to give it a scratch."
+]
+},
+"check/artistry/likely": {
+"man": [
+"Haha! I know a song! It's got clapping in it!",
+"Shall I dance? People always cheer up when I dance!",
+"Everybody sing the la la bit with me!",
+"I'll do the song about the duck. Everyone likes the duck.",
+"This is my best tune. I've been saving it!"
+]
+},
+"check/artistry/risky": {
+"man": [
+"Painters just asked me to stand there. Now I'm the painter?",
+"I might sing it all wrong. Will you clap anyway?",
+"Haha! The tune's gone! I'll start anyway!",
+"I can juggle two. This trick needs three, doesn't it?",
+"I cry at the sad verse. I don't think I'll finish it."
+]
+},
+"check/artistry/worked": {
+"man": [
+"My dancing worked! I did the hips and everything!",
+"Haha! I sang all of it! Even the hard word!",
+"Was that good singing? It felt like good singing! It worked!",
+"Encore means again, doesn't it? I'd love to!",
+"My song did that! I'm singing to everybody from now on!"
+]
+},
+"check/artistry/failed": {
+"man": [
+"Sorry about the song. I got excited and shouted it.",
+"It didn't like my dance. I'll learn a nicer one.",
+"Haha! Wrong song! That one's for weddings!",
+"Was the poem meant to rhyme? I didn't know that.",
+"I bowed too early, and then I forgot the rest of the play."
+]
+},
+"check/athletics/likely": {
+"man": [
+"Let me do the pushing! I've been waiting all day!",
+"Legs, not back. I always remember that one!",
+"Hold my things, friend! I'm going to do a big heave!",
+"Count my squats, somebody! I'm warming up for this!",
+"Up we go! I climb everything! They used to fetch me off roofs!"
+]
+},
+"check/athletics/risky": {
+"man": [
+"I always say I can lift it. I'm not sure now.",
+"What if I can't push hard enough? You're counting on me.",
+"That's a long jump for me. Will you shout my name?",
+"Stand clear, friends! I might drop it!",
+"I skipped breakfast. I've never lifted anything without breakfast."
+]
+},
+"check/athletics/worked": {
+"man": [
+"Did everyone see my arms do that? Haha!",
+"I used my legs and it worked! Thank you, legs!",
+"That was fun! Is there any more to push?",
+"All those squats were for this! I knew it!",
+"I'm all sweaty and I helped! Best day!"
+]
+},
+"check/athletics/failed": {
+"man": [
+"Haha! I slipped! Was I nearly strong enough?",
+"But I'm the one who lifts things! What do I do now?",
+"My muscles didn't work! They worked this morning!",
+"I'm doing a hundred push-ups tonight. That was rubbish.",
+"Everyone bets on me for lifting. I've let you all down."
+]
+},
+"check/cooking/likely": {
+"man": [
+"I'm making soup! Everybody's nicer after soup!",
+"Haha! I'm putting cheese in! It'll be lovely!",
+"Who's hungry? I'm cooking enough for absolutely everyone!",
+"Eggs make you strong. I'm frying all of them!",
+"One pinch of salt. My big pinch, though!"
+]
+},
+"check/cooking/risky": {
+"man": [
+"How do I tell when dinner's done? Does somebody shout?",
+"This might taste horrible. I'll eat yours if it does.",
+"I can only boil eggs. I'll just pretend it's eggs.",
+"Haha! Was that sugar or salt? I've put loads in!",
+"I always burn the bottom. Please like the top bit!"
+]
+},
+"check/cooking/worked": {
+"man": [
+"Haha! It tastes good! I licked the spoon to check!",
+"I made it hot and it turned into dinner! Wow!",
+"Have the biggest bowl, friend! It came out really tasty!",
+"I followed the recipe! All of it! Even the boring bits!",
+"Mmm! Who made this? I made this! Pass the bread!"
+]
+},
+"check/cooking/failed": {
+"man": [
+"Is stew meant to crunch? Mine crunches. Sorry!",
+"I burnt it. I'll still eat it, so it's not sad.",
+"Haha! It's so salty! Who's got water?",
+"I kept lifting the lid to say hello. It never cooked.",
+"I wanted to feed everybody. Now it just smells bad."
+]
+},
+"check/crafting/likely": {
+"man": [
+"I'll hold the plank and hammer it! I've got two arms!",
+"Nails go in pointy end first. I'm ready!",
+"Let me mend it! I built a bench once!",
+"Show me where the rope goes and I'll pull it tight!",
+"Stand there and be my ruler! I'll saw where your elbow is!"
+]
+},
+"check/crafting/risky": {
+"man": [
+"I usually just carry the wood. Now I'm building with it?",
+"I always hit my thumb with the hammer. Here goes!",
+"I only know how to tie bows. What if it comes undone?",
+"Will you still like me if the planks fall off?",
+"I lean on things to test them. Carpenters hate that. Oh dear."
+]
+},
+"check/crafting/worked": {
+"man": [
+"Haha! I hammered it and it stayed! Hammers are brilliant!",
+"Look, my knot's holding! I want to tie another one!",
+"I used every nail! It's really, really mended now!",
+"Wait till the fort hears I can do carpentry!",
+"It doesn't wobble! I wobbled it to check!"
+]
+},
+"check/crafting/failed": {
+"man": [
+"Oh. I tugged the rope to test it and it broke.",
+"Haha! The hammer flew off! Has anybody seen it?",
+"I've got bits left over. Were those nails important?",
+"Everyone tells me, gently with the hammer. I forgot gently.",
+"I sat on it to test the joints. It hasn't got joints now."
+]
+},
+"check/doctor/likely": {
+"man": [
+"I brought the big bandage! Who's got the scissors?",
+"Medicine first, then a cuddle. That's how I do it!",
+"You just rest. I'll wrap you up lovely and snug.",
+"I washed my hands for doctoring! Both sides!",
+"Kissing it better comes last. I know all the steps!"
+]
+},
+"check/doctor/risky": {
+"man": [
+"Which side's the heart on? I need to know quickly.",
+"I do bandages too tight. Shout if I squeeze!",
+"Normally I carry people to the healer and wait outside.",
+"What if it's the wrong medicine? I'd feel awful.",
+"Be brave for me. I'm no good at stitches."
+]
+},
+"check/doctor/worked": {
+"man": [
+"I healed it! Me! With these silly hands!",
+"All mended! No running about until tomorrow, promise me?",
+"My bandage stayed on! It even looks like a bandage!",
+"Is this why healers smile so much? I feel wonderful!",
+"It's better! Can I be the doctor every time?"
+]
+},
+"check/doctor/failed": {
+"man": [
+"That's all my bandages gone, and it's still poorly.",
+"The medicine made it worse. I'd take it back if I could.",
+"I wrapped the wrong bit, didn't I? Sorry, you.",
+"Let's find it a proper healer. I'll do the carrying!",
+"I couldn't heal it. Now I've got a sad tummy."
+]
+},
+"check/intimidation/likely": {
+"man": [
+"Cover your ears! I'm doing my big roar!",
+"Are my eyebrows angry? Good! Here I go!",
+"I'll scare it first and say sorry after.",
+"People cross the road at night until I wave. No waving now!",
+"Boo first, then stomping. I've planned it all out!"
+]
+},
+"check/intimidation/risky": {
+"man": [
+"I can't stop smiling. How do you do scary?",
+"What do I growl about? Nothing's made me cross today.",
+"It'll find out I'm nice. Everybody does, so fast!",
+"Somebody tell me something sad, so I can frown properly.",
+"My scary voice comes out all cheerful. Is that bad?"
+]
+},
+"check/intimidation/worked": {
+"man": [
+"It got scared! Of me! Oh, I'm sorry! Well done, me!",
+"My roar did it! Now my throat's all scratchy.",
+"You can stop being frightened now. I was only pretending!",
+"Was that me being scary? I've got goosebumps!",
+"That was my meanest stare! You lot will never get it."
+]
+},
+"check/intimidation/failed": {
+"man": [
+"I roared my biggest roar and it didn't even mind.",
+"It isn't frightened. I'm a bit glad. Is that wrong?",
+"Was my growl too cuddly? It felt ever so growly.",
+"I said grrr and it just looked at me. Now I'm shy.",
+"I stamped my foot to scare it. Now my foot hurts."
+]
+},
+"check/leadership/likely": {
+"man": [
+"I'm in charge! You're all doing brilliantly already!",
+"Here's my order. We all do it together! Good, isn't it?",
+"I'll point and you go! I've got a great pointing arm!",
+"Do I give the orders? I've been practising please!",
+"Follow me, everybody! I'll shout so you don't get lost!"
+]
+},
+"check/leadership/risky": {
+"man": [
+"People see me in front and think I've got a plan.",
+"I can say follow me. What do I say after that?",
+"If my orders are silly, please don't do them.",
+"Who's in charge? Me? Oh no. Hello, everyone!",
+"I want to lead you properly. I'm scared I'll muddle it."
+]
+},
+"check/leadership/worked": {
+"man": [
+"I said go and everyone went! Did you feel that?",
+"You listened to me! I want to hug the whole squad!",
+"My plan had three bits and we did every one!",
+"I was the leader! Biscuits for everybody tonight!",
+"Is that all leading is? Being loud and believing in you?"
+]
+},
+"check/leadership/failed": {
+"man": [
+"I gave everybody the same job. Was that the problem?",
+"It didn't do what I said. I even said please!",
+"That was a bad order. You followed it beautifully, though!",
+"I was busy cheering you on. I forgot to lead.",
+"Can somebody else be in charge? I'll carry your bags."
+]
+},
+"check/lore/likely": {
+"man": [
+"This was in my bedtime book! I listened every night!",
+"Ooh, let me read it! I know all the letters!",
+"Get comfy, everyone. I'm going to do some history!",
+"Nobody ever asks me the book questions. Ask me! I know!",
+"I asked the librarian about this! They drew me a little map!"
+]
+},
+"check/lore/risky": {
+"man": [
+"Old writing's hard. Do I start on the left?",
+"Scholars get me to carry their books. I never looked inside.",
+"I forget who's the baddie in this legend. That's important, isn't it?",
+"What if I read it wrong and upset a ghost?",
+"I know how the legend starts. Then I always fell asleep."
+]
+},
+"check/lore/worked": {
+"man": [
+"I knew a book thing! Me! Ask me another!",
+"The legend was right! I'm so happy for it!",
+"I read every word with my finger, and I got it!",
+"History's useful! I'm going to get a second book!",
+"Was I clever just then? I knew the whole story!"
+]
+},
+"check/lore/failed": {
+"man": [
+"That was the wrong legend. It's still my favourite, though.",
+"I said the old name wrong. Sorry, whoever you were!",
+"My head's full, and none of it was the right history.",
+"Books don't like me much. I'll keep being nice to them.",
+"I told you the history of somewhere else. It was good, though!"
+]
+},
+"check/magic/likely": {
+"man": [
+"There's a spell in me! My tummy's all warm!",
+"Magic words, then wiggly fingers! I know how this goes!",
+"Pick a hand! I'll do the magic with that one!",
+"I'm going to magic it! Clap if you like it!",
+"This spell likes me. I talk to it at breakfast."
+]
+},
+"check/magic/risky": {
+"man": [
+"I can say the magic words. I don't know what they mean.",
+"What if the spell makes us tiny? I'd still carry you.",
+"My magic goes wherever it likes. Hold on to something!",
+"Is this spell one arm or both arms? Anybody?",
+"Magic needs a clear head. Mine's clear, but I'm still worried."
+]
+},
+"check/magic/worked": {
+"man": [
+"I did a magic! Did you see it come out?",
+"I did magic and nobody's a frog! I'm so happy!",
+"Can I hug someone? That spell made me feel all lovely!",
+"I said all the magic words in order! In order!",
+"My spell landed! I've still got sparkles up my nose!"
+]
+},
+"check/magic/failed": {
+"man": [
+"I said the magic word louder, and it still didn't help.",
+"Is everybody still the same shape? That spell went funny.",
+"I sneezed in the middle of my spell. Sorry!",
+"Wrong magic words. They all sound like soup to me.",
+"I waggled all my fingers, and the magic stayed inside."
+]
+},
+"check/melee/likely": {
+"man": [
+"Fists up! I'll be quick, and then we can hug!",
+"Left punch or right punch? You choose, they're both good!",
+"Let's have a nice clean fight! Shake hands after?",
+"I'm going to hit it right in the middle!",
+"I'll do the fighting. Somebody cheer, I fight better with cheering!"
+]
+},
+"check/melee/risky": {
+"man": [
+"What if it hits back? I never plan for that bit.",
+"I keep forgetting to duck. Somebody shout duck!",
+"I don't like hitting. I think I'll be bad at it.",
+"If I get knocked over, roll me somewhere soft.",
+"I've never won a fight without you lot helping."
+]
+},
+"check/melee/worked": {
+"man": [
+"I won the fight! Group hug! Mind my knuckles!",
+"One, two, bonk! That was my best bonk ever!",
+"I ducked! I ducked and then I won!",
+"Nobody hits my squad while I'm here! See? I won!",
+"I won! Tell it that was a very good punch it had!"
+]
+},
+"check/melee/failed": {
+"man": [
+"That was my best punch, and it didn't even notice!",
+"I lost, but I stayed in front of you. I promised.",
+"It's better at fighting than me. Good for it!",
+"Punching was the wrong idea. Can I say sorry to it?",
+"I stopped to ask if it was all right. Then I lost."
+]
+},
+"check/mining/likely": {
+"man": [
+"Pass me the pickaxe! I've missed it!",
+"Big rocks into little rocks! I could do this all day!",
+"I tap till it sounds hollow. Then I swing!",
+"The quarry lads saved the big stones for me. Stand back!",
+"Give me two shovels! I dig with both hands!"
+]
+},
+"check/mining/risky": {
+"man": [
+"If the rocks slide, get under me. I'll try to hold them.",
+"I dig fast, but I dig crooked. Will crooked do?",
+"This stone could be stronger than me. I don't like that.",
+"Someone clever, tell me where to dig! I'm only guessing!",
+"My pickaxe lands all over the place. Mind your toes!"
+]
+},
+"check/mining/worked": {
+"man": [
+"Crack! Did you hear that? My pickaxe did that!",
+"I dug it! Look how much digging I did!",
+"There's grit in my teeth and I'm so happy! Rock's broken!",
+"The stone gave up before I did! Good try, stone!",
+"We're through the rock! Can I keep a bit of it?"
+]
+},
+"check/mining/failed": {
+"man": [
+"I dug a lovely big hole. It's just no use to us.",
+"Rock, why won't you break? I hit you so hard!",
+"Oh no. I've dug all the dirt back on top.",
+"My pickaxe bounced off! My teeth are still buzzing!",
+"They told me strong was enough for mining. It isn't, is it?"
+]
+},
+"check/nature/likely": {
+"man": [
+"I know this leaf! It's the one that doesn't itch!",
+"Smell this mint! Now you smell it! It's going to help!",
+"Let me get my hands in the mud. I love mud!",
+"I tell my beans they're handsome, and they grow. Plants trust me!",
+"Roots at the bottom, leaves on top. I've got this!"
+]
+},
+"check/nature/risky": {
+"man": [
+"All the green ones look the same. Is this the herb?",
+"I sat in nettles once, thinking they were mint. Careful!",
+"Are these the sleepy berries or the tummy ache berries?",
+"I hug my plants and they droop. I'm worried about this one.",
+"Do I use the root or the flower? I can't remember!"
+]
+},
+"check/nature/worked": {
+"man": [
+"The leaf did it! A tiny leaf! Stronger than me!",
+"I picked the good mushroom! Not the bad one! The good one!",
+"Thank you, roots! I'm watering the whole garden tonight!",
+"Flowers are so clever! I want to grow a hundred!",
+"I got muddy and it helped! I love herbs!"
+]
+},
+"check/nature/failed": {
+"man": [
+"I squashed the herbs. I was only holding them!",
+"It wasn't mint, was it? My hands are all itchy.",
+"The berries weren't ripe. I got too excited to wait.",
+"Can we plant it back? The root didn't help at all.",
+"I rubbed moss on it, and now it's just mossy."
+]
+},
+"check/negotiation/likely": {
+"man": [
+"I'll ask what it wants and then we'll swap! Easy!",
+"Let me do the deal! I've got two coins and a bun!",
+"Leave the haggling to me! I'm going to say a number!",
+"It gets something, we get something, and then we all wave!",
+"I'll tell it our price and smile. The smile does the haggling!"
+]
+},
+"check/negotiation/risky": {
+"man": [
+"I like it already. That's bad for haggling, isn't it?",
+"Is ten a fair price? Somebody count for me.",
+"Stop me if I trade away our dinner.",
+"Traders smile at me, and then my purse is empty. Stay close.",
+"How do I bargain? I just want to give it things."
+]
+},
+"check/negotiation/worked": {
+"man": [
+"It said yes to my price! I'd have paid double!",
+"We've got a deal! Now can I hug it?",
+"They all said I'd get swindled. Look! A proper fair bargain!",
+"I said a number, and it was the good number!",
+"It took the offer! I didn't even have to add my lunch!"
+]
+},
+"check/negotiation/failed": {
+"man": [
+"It wants more than I've got. I checked both pockets.",
+"I offered a hug and two coins. No deal.",
+"No bargain. And I'd already planned the party!",
+"I think I talked the price up. Is up bad?",
+"It doesn't like my offer. Does it still like me?"
+]
+},
+"check/ranged/likely": {
+"man": [
+"I close one eye and use the good one!",
+"Throwing! I'm good at throwing! Give me some room!",
+"See that spot? I'm going to hit that exact spot!",
+"Point me at it and let go of my arm!",
+"Lick your thumb, hold it up, then throw! That's how I aim!"
+]
+},
+"check/ranged/risky": {
+"man": [
+"I throw far. I don't throw straight. Get low!",
+"Which eye do I close? I keep closing both.",
+"My arm's sure about this shot. My eyes aren't.",
+"Oh, I don't like aiming. I like being close to things!",
+"If I miss, will you help me look for it?"
+]
+},
+"check/ranged/worked": {
+"man": [
+"I hit it! I was pointing there and everything!",
+"Bullseye! Is that what it's called? Bullseye!",
+"It flew all that way by itself! I'm so proud of it!",
+"One throw and done! My arm wants a cuddle!",
+"At home I only threw hay bales. I can hit things, too!"
+]
+},
+"check/ranged/failed": {
+"man": [
+"I threw it as hard as I could. I forgot the aiming.",
+"Where's my shot? Has it come down yet?",
+"So close! Well, not close. But it went so high!",
+"I squinted and squinted, and I still missed it.",
+"My throw went backwards. How did it go backwards?"
+]
+},
+"check/roguery/likely": {
+"man": [
+"Shh! I'm being sneaky! Shh!",
+"Watch me tiptoe! I'm as quiet as a biscuit!",
+"They never suspect the handsome one. I'll just slip past!",
+"Give me the little lockpick. I'll tickle it till it clicks!",
+"I'll distract it with my smile, and my fingers do the sneaking!"
+]
+},
+"check/roguery/risky": {
+"man": [
+"Lockpicks are so tiny. I keep bending them.",
+"My tiptoes are loud. I don't know how they're loud.",
+"Do I have to cheat? My tummy hurts when I cheat.",
+"I can't fib if it looks at me. I just can't!",
+"I hide behind things, but I stick out both sides."
+]
+},
+"check/roguery/worked": {
+"man": [
+"I was sneaky! Me! I didn't say hello once!",
+"Click! The lockpick did a click! I love click!",
+"It believed my fib! I'll tell it the truth tomorrow.",
+"You all said I'm too loud to sneak. I was like snow!",
+"Can I stop whispering now? We did it! I was so sly!"
+]
+},
+"check/roguery/failed": {
+"man": [
+"I got excited and clapped. That's the end of the sneaking.",
+"The lockpick's in two bits. Is that still one lockpick?",
+"I tiptoed onto the only twig. There was only one!",
+"I started my fib and told the truth by accident.",
+"I'm not sly, am I? I wanted to be, just today."
+]
+},
+"check/smithing/likely": {
+"man": [
+"Metal bends if you hug it hard enough! Let me in!",
+"The smith lets me pump the bellows. I've learned loads!",
+"Get it hot, hit it, dip it! I love the hiss!",
+"File, file, file! I'll get this metal smooth as a plum!",
+"Where's the anvil? Never mind, I'll use my knee!"
+]
+},
+"check/smithing/risky": {
+"man": [
+"I bend spoons by accident. I'm scared for this metal.",
+"Is the iron hot yet? Last time I checked with my finger.",
+"Smiths know when to stop hitting. How do they know?",
+"Don't snap, iron. I'm trying to be gentle with you.",
+"I hit hot iron like I'm cracking nuts. It's going to crack."
+]
+},
+"check/smithing/worked": {
+"man": [
+"Clang! Clang! Done! Can I clang something else?",
+"Metal's so hard, and it still did what I wanted!",
+"I filed it and filed it, and now it fits! It fits!",
+"The iron's bent and my eyebrows are still on!",
+"I'm telling the smith! They said I'd only squash it!"
+]
+},
+"check/smithing/failed": {
+"man": [
+"I squashed it. The metal's gone flat like a pancake.",
+"Snap! Oh. Iron isn't meant to do snap.",
+"I bent it, then I unbent it, then it came off.",
+"I filed off too much. There's hardly any metal left!",
+"Poor iron. I got you all hot for nothing."
+]
+},
+"check/spirit/likely": {
+"man": [
+"Close your eyes, everyone! I'm about to pray!",
+"I pray loudly, so they can hear me up there!",
+"The spirits know me. I say goodnight to them.",
+"Shall I ask for anything else while I'm praying?",
+"I'll kneel, and you hum. The spirits come quicker for humming!"
+]
+},
+"check/spirit/risky": {
+"man": [
+"Who am I praying to? Do I start with hello?",
+"Spirits, are you busy? I can wait. I'm worried, though.",
+"The temple only asked me in to move benches. Will spirits listen?",
+"I haven't got a candle. Will the spirits mind?",
+"My prayers are mostly about pie. I'm nervous about this one."
+]
+},
+"check/spirit/worked": {
+"man": [
+"Somebody up there heard me! Hello! Thank you!",
+"Ooh, tingly! I think the spirits just cuddled me!",
+"I asked so politely, and the spirits said yes!",
+"The spirits did it! I'm saving them some supper!",
+"They answered my prayer! I'm going to tell them about you lot!"
+]
+},
+"check/spirit/failed": {
+"man": [
+"No answer. Are the spirits having a nap?",
+"I prayed with my eyes shut so tight. Nothing happened.",
+"Did I say amen too soon? I felt them leaving.",
+"I think I prayed for the opposite. I get muddled.",
+"I prayed for a sign. Was that it? That was just wind."
+]
+},
+"check/survival/likely": {
+"man": [
+"Rub two sticks together till they're cross! I'm good at this!",
+"Footprints! I follow the toes, and I get there!",
+"I've got string and a stick! That's a snare, that is!",
+"I've slept up trees and in bogs. The wild likes me!",
+"Wet finger up! There's the wind! Now I know what to do!"
+]
+},
+"check/survival/risky": {
+"man": [
+"These tracks could be coming or going. I can't tell which.",
+"My campfires go out when I cheer at them. No cheering!",
+"I get lost inside the fort. Are you sure about me tracking?",
+"I feel bad setting snares, so I tie them too loose.",
+"I ate all the bait for the snare. Will it still work?"
+]
+},
+"check/survival/worked": {
+"man": [
+"Fire! I made fire! Come and get warm, all of you!",
+"The footprints were telling the truth! I trusted them, and look!",
+"My snare did it! Just a bit of string and me!",
+"I could live in the woods! I'd miss you, but I could!",
+"I sniffed the wind and I was right! Good old nose!"
+]
+},
+"check/survival/failed": {
+"man": [
+"I blew on the spark too much. It's gone out.",
+"Those weren't tracks. They were puddles. I feel silly.",
+"My fire won't light. You can all huddle up to me.",
+"I tripped over my own snare. It was nearly ready, too!",
+"I looked at the sun to find north. Now I can't see."
+]
+},
+"check/tailoring/likely": {
+"man": [
+"Lend me a needle! The fat kind, so I don't lose it!",
+"In, out, in, out! Sewing's like press-ups for a needle!",
+"The seamstress says my stitches are lovely and big. Let me sew!",
+"I split my seams all the time, so I'm great at sewing!",
+"I've threaded it! In one go! Now watch me stitch!"
+]
+},
+"check/tailoring/risky": {
+"man": [
+"The thread won't go in the hole. I've asked it nicely.",
+"I sewed my sleeve to a curtain once. Watch your sleeves!",
+"I've only sewn buttons. Is this a lot more than a button?",
+"Do I cut before I measure? Quick, I've got the scissors!",
+"I'm scared I'll pull the thread and it'll all come off."
+]
+},
+"check/tailoring/worked": {
+"man": [
+"It's sewn! And I sat still for all of it!",
+"Look at my stitches! They're all holding on to each other!",
+"I only pricked myself nine times! And the seam's perfect!",
+"Such a tiny needle, and it fixed the whole thing!",
+"I did a patch! Next I'm making you all matching scarves!"
+]
+},
+"check/tailoring/failed": {
+"man": [
+"I've sewn it to myself. Could somebody cut me loose?",
+"I flexed, and all the stitches popped.",
+"The holes are bigger than before I sewed them.",
+"I forgot the knot at the end. The thread slid out.",
+"I sewed the front to the back. Nothing can get in now."
+]
 }
 },
 "own": {

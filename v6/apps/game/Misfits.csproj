@@ -20,6 +20,9 @@
     <ProjectReference Include="../../packages/simulation/Items/Items.csproj" />
     <ProjectReference Include="../../packages/simulation/Modules/Modules.csproj" />
     <ProjectReference Include="../../packages/simulation/Needs/Needs.csproj" />
+    <ProjectReference Include="../../packages/simulation/NewGame/NewGame.csproj" />
+    <ProjectReference Include="../../packages/simulation/Epithets/Epithets.csproj" />
+    <ProjectReference Include="../../packages/simulation/Prestige/Prestige.csproj" />
     <ProjectReference Include="../../packages/simulation/Quests/Quests.csproj" />
     <ProjectReference Include="../../packages/simulation/Events/Events.csproj" />
     <ProjectReference Include="../../packages/simulation/Records/Records.csproj" />

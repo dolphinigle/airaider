@@ -4218,6 +4218,1350 @@
 "The other girl broke our pact. I still keep my half.",
 "Somebody shared their bread with me. I've written it down."
 ]
+},
+"check/alchemy/likely": {
+"man": [
+"I promised the apothecary I'd never guess a dose.",
+"Stand back four paces. I'll answer for the fumes.",
+"This powder has never broken its word to me.",
+"You have my word, the smell will pass.",
+"I measure drop by drop. You're owed that."
+],
+"woman": [
+"I swore never to brew poison. This is not poison.",
+"May I pour? I'd like your leave first.",
+"If it smokes, I'll say so at once.",
+"The label makes a claim. I've tested it.",
+"Three drops, as written. I don't improve on instructions."
+]
+},
+"check/alchemy/risky": {
+"man": [
+"I can't swear to this mixture. I wish I could.",
+"If it boils over, I alone am responsible.",
+"An honest recipe would give the dose.",
+"Cover your noses. I can promise nothing.",
+"I vouch for the bottle, not the powder in it."
+],
+"woman": [
+"I said I'd try the powder. So I must.",
+"I must warn you, I've confused these salts before.",
+"Should it smell like this? Tell me honestly.",
+"I gave my word before I read the label.",
+"Release me from this brew, or stand well back."
+]
+},
+"check/alchemy/worked": {
+"man": [
+"I owe that apothecary a letter of thanks.",
+"There. I told you the fumes would clear.",
+"I'll replace every drop I used. You have my word.",
+"It worked. I'll enter the dose in the ledger tonight.",
+"So the old formula was truthful after all."
+],
+"woman": [
+"I doubted that bottle. I owe it an apology.",
+"Write down the mixture. I promised to share it.",
+"Did the smell trouble anyone? I'd want to know.",
+"It mixed properly. The apothecary can have their flask back.",
+"Not one drop over the agreed measure. It worked."
+]
+},
+"check/alchemy/failed": {
+"man": [
+"The dose was mine. Look at nobody else.",
+"I'll pay for the wasted powders myself.",
+"Open air, everyone. I owe you that much.",
+"I altered the formula. I had no permission to.",
+"The mixture curdled. I'll write the apothecary a full confession."
+],
+"woman": [
+"I misread the measure. I won't hide it.",
+"I said it wouldn't stink. I take that back.",
+"Pour the rest away. I can't stand behind it.",
+"I skipped a line of the formula. I admit it freely.",
+"Read the formula back to me. I missed something."
+]
+},
+"check/animal-handling/likely": {
+"man": [
+"If I hold out feed, it gets the feed.",
+"Let it come to me. I won't trick it.",
+"Lower your voices. I've promised it quiet.",
+"I'll stand where it can see both my hands.",
+"It shall have its feed at the hour I name."
+],
+"woman": [
+"I swore an oath to a goat once. I kept it.",
+"I ask it first. Then I touch it.",
+"Nobody shouts. I need your word on that.",
+"Gently now. I mean you no harm, I swear.",
+"I feed it, then I eat. That's the rule with animals."
+]
+},
+"check/animal-handling/risky": {
+"man": [
+"If it bites me, no one strikes it. Swear it.",
+"My voice is too stiff for calming beasts.",
+"I can't promise it I'm harmless. It would know.",
+"Animals hear my boots and leave. I must try.",
+"The stable master dismissed me. With good reason, I fear."
+],
+"woman": [
+"What does one swear to a beast? Food?",
+"I fed one faithfully once. It still bit me.",
+"It owes me nothing. It may well kick.",
+"I was told never to stare. I always stare.",
+"I said I'd calm it. I didn't say how."
+]
+},
+"check/animal-handling/worked": {
+"man": [
+"It took me at my word. I'm honoured.",
+"It's calm. Now I owe it a good feed.",
+"Nobody is to startle it. I gave my promise.",
+"No whip, no rope. I said so, didn't I?",
+"It came round. I'll see it isn't teased."
+],
+"woman": [
+"I'd like to come back and see it fed.",
+"Gently past it, please. We have an agreement.",
+"I spoke softly to it, and meant every word.",
+"Good beast. You kept your side.",
+"It settled for me. I feel I've been knighted."
+]
+},
+"check/animal-handling/failed": {
+"man": [
+"I reached out before it gave me leave.",
+"I said easy, and then I grabbed. Shameful.",
+"It refused me. The feed is still owed.",
+"I won't force it. I swore off whips long ago.",
+"I whistled at it like a servant. It took offence."
+],
+"woman": [
+"I broke its trust. I felt it happen.",
+"No shouting at it. It did nothing wrong.",
+"I called it, and it owed me no answer.",
+"How do I apologise to a beast? Tell me.",
+"I offered it friendship too soon. That was forward of me."
+]
+},
+"check/artistry/likely": {
+"man": [
+"I know every verse. I swore to learn them.",
+"Kindly don't laugh. I dance in earnest.",
+"Once I begin a tune, I'm bound to finish.",
+"I promised old comrades I'd keep this song alive.",
+"I'll play an honest soul. I've rehearsed."
+],
+"woman": [
+"They tease me for bowing before I sing. I still bow.",
+"This ballad is about an oath. I'll do it justice.",
+"Acting isn't lying. I asked a priest.",
+"Let me tune up first. You're owed a true note.",
+"I rehearse daily, even on holy days. Listen."
+]
+},
+"check/artistry/risky": {
+"man": [
+"I act badly. My face won't tell lies.",
+"I said I'd sing. I regret it already.",
+"I dance as I march. I apologise in advance.",
+"If I miss a verse, I must start over.",
+"Please don't clap from pity. Promise me."
+],
+"woman": [
+"I can't swear I'll reach the high note.",
+"Must I pretend to weep? It feels dishonest.",
+"I only know solemn hymns. Will that do?",
+"My fingers forget the tune. My promise stands.",
+"I know one dance, from my oath day. It's very slow."
+]
+},
+"check/artistry/worked": {
+"man": [
+"Every verse, as promised. My throat is dry.",
+"It heard my song out. I owe it a bow.",
+"I played a liar well. I ought to confess it.",
+"I swore I'd perform that again one day. I have.",
+"Was my singing truly good? Don't flatter me."
+],
+"woman": [
+"That song belongs to a friend. I'll tell them.",
+"I'll sing at the fort, too. You have my word.",
+"Whoever wrote that tune, I'm in your debt.",
+"That was my oath day hymn. It's never gone better.",
+"My acting passed. I'll not make a habit of pretending."
+]
+},
+"check/artistry/failed": {
+"man": [
+"I promised a song. That was not one.",
+"I owe that song's maker an apology.",
+"You were due some music. I'll make it good.",
+"I stumbled in the dance. My regiment would disown me.",
+"I lost the beat. A drummer would be dismissed for that."
+],
+"woman": [
+"It didn't believe my acting. Nor did I.",
+"I'll practise that tune nightly. That's an oath.",
+"Wrong note. I heard it. I won't deny it.",
+"Was I too stiff in the dance? Be honest.",
+"I've disgraced a perfectly decent ballad."
+]
+},
+"check/athletics/likely": {
+"man": [
+"If I take the weight, I keep the weight.",
+"Stand clear. Once I push, I don't stop.",
+"I ran all night once, to keep a promise.",
+"Say how high. I'll climb it.",
+"I'll lift with my legs. I swore to, years ago."
+],
+"woman": [
+"I'll climb first. I'd ask nobody else to.",
+"Trust my grip. I don't let go of things.",
+"Wait for my word, then give me room to run.",
+"I carried a wounded friend nine miles. I can lift this.",
+"I run the fort wall each morning. I never skip it."
+]
+},
+"check/athletics/risky": {
+"man": [
+"My knees have made me no promises.",
+"I'm not strong enough. I still said yes.",
+"Should I drop it, I'll answer for it.",
+"My back was excused from duty last year. Here goes.",
+"I volunteered to lift. I do that too quickly."
+],
+"woman": [
+"I owe this shoulder a rest. Not today.",
+"I was never the fast one. Only the one who came.",
+"My balance is poor. You deserve to know that.",
+"Don't cheer yet. I may not manage the weight.",
+"I've never climbed higher than an altar step."
+]
+},
+"check/athletics/worked": {
+"man": [
+"Legs, I owe you a long sit.",
+"I swore to keep fit for you. I have.",
+"Let me get my breath, then I'm yours again.",
+"I didn't let go. I'd told you I wouldn't.",
+"My knees did their duty. I'll thank them tonight."
+],
+"woman": [
+"My arms shook, but I'd given my word.",
+"Done, by honest muscle. I'm rather pleased.",
+"I'd have stood there straining until midnight. I'd promised.",
+"My brother bet against these arms. He owes me.",
+"Anyone need carrying? I have strength left. I mean it."
+]
+},
+"check/athletics/failed": {
+"man": [
+"My legs failed you. I'm ashamed of them.",
+"Let me breathe. I still owe you this.",
+"I boasted of these shoulders at the fort. I repent.",
+"My strength fell short of my duty.",
+"I let go. I have never let go of anything."
+],
+"woman": [
+"I pushed too early. I broke my own count.",
+"These arms used to keep their promises.",
+"Don't say I nearly had the strength. I hadn't.",
+"I couldn't lift my share. Give me double watch tonight.",
+"They passed me fit for climbing. I ought to hand that back."
+]
+},
+"check/cooking/likely": {
+"man": [
+"I taste first. If it's bad, I suffer it.",
+"Ask me what's in the pot. I'll tell you everything.",
+"I keep to the recipe. I gave the cook my word.",
+"The hungriest eats before I do. That's my rule.",
+"I serve supper at the hour I name. Always."
+],
+"woman": [
+"Low heat. I won't leave the pot for anything.",
+"If I call it supper, it'll be fit to eat.",
+"I swore never to serve anything burnt.",
+"Let it simmer. I promised myself not to hurry it.",
+"Does anyone fast today? I'll cook around your vows."
+]
+},
+"check/cooking/risky": {
+"man": [
+"You may refuse a spoonful. I'll take no offence.",
+"I was trusted with the porridge once. Only once.",
+"How does one know when it's cooked? Truthfully?",
+"If it burns, I'll eat the burnt part.",
+"My regiment voted to take the ladle from me."
+],
+"woman": [
+"I can't vouch for the taste. I'm sorry.",
+"How much salt? Don't say some. Say how much.",
+"The sauce may split. I wanted you forewarned.",
+"Nobody eats before me. It may not be safe.",
+"I've pledged you a supper. I'm afraid for you all."
+]
+},
+"check/cooking/worked": {
+"man": [
+"It's properly seasoned. I'd swear to it.",
+"Cooked as I said, and not a crumb burnt.",
+"I want that recipe written down truthfully.",
+"I feared for the sauce. It forgave me.",
+"Cooked as it should be. I'd serve my general that."
+],
+"woman": [
+"I put in the herbs I named, and nothing else.",
+"I promised a friend I'd learn that dish. I have.",
+"I watched that pot every moment, as I said.",
+"Too much pepper? Tell me truly. I can bear it.",
+"The flavour is right. I can hang up the ladle honourably."
+]
+},
+"check/cooking/failed": {
+"man": [
+"I promised supper and made smoke.",
+"I turned from the pot. I'd sworn I wouldn't.",
+"The salt was my decision. Blame nobody else.",
+"Don't eat it out of kindness. I forbid it.",
+"That dish is a breach of contract."
+],
+"woman": [
+"I'll go without supper. It's only just.",
+"It's burnt underneath. I won't pretend otherwise.",
+"I followed the recipe faithfully. It deceived me.",
+"I said it would be tender. I'm mortified.",
+"I'll wash the bowls for a week. That was inedible."
+]
+},
+"check/crafting/likely": {
+"man": [
+"When I tie a knot, it stays tied.",
+"I'll use sound timber, or I won't begin.",
+"If my repair breaks, I come back. That's my promise.",
+"I borrowed this hammer. It goes back tonight.",
+"No hidden cracks. I'll show you every joint."
+],
+"woman": [
+"I signed my name under every table I built.",
+"Glue needs its full hour. I won't cheat it.",
+"I wouldn't offer you a joint I'd not stand on.",
+"Mark the wood first. Then I'm bound to the line.",
+"I was paid to build a bridge. It's still up."
+]
+},
+"check/crafting/risky": {
+"man": [
+"I've promised carpentry, and I'm no carpenter.",
+"Don't trust this knot until I tell you.",
+"If I split the plank, I'll pay for it.",
+"Is this glue still good? I need the truth.",
+"My bench collapsed under a priest. I think of it often."
+],
+"woman": [
+"My last shelf fell down. You should know that.",
+"I gave my word on a chair once. It broke.",
+"This rope is old. I'd be lying to call it safe.",
+"Tell me if I saw crooked. Don't be polite.",
+"I vowed to learn joinery. I haven't yet."
+]
+},
+"check/crafting/worked": {
+"man": [
+"Test it. I stand by my nails.",
+"I've used some of your nails. I'll repay them.",
+"My old master made me swear to sand the edges.",
+"I don't boast, but that's an honest joint.",
+"The joint is tight. I'll inspect it on our way home."
+],
+"woman": [
+"Not one nail short of what I promised.",
+"I'd sign that woodwork gladly.",
+"If that knot slips, come and find me.",
+"I broke a good bench once. This makes amends.",
+"It's mended, and I used only what I was given."
+]
+},
+"check/crafting/failed": {
+"man": [
+"I said the nails would hold. They did not.",
+"I hurried the glue. That was dishonest of me.",
+"That knot was mine. I'll not deny it.",
+"I'll buy new timber from my own pay.",
+"Don't call it mended. I won't have that said."
+],
+"woman": [
+"I measured wrongly, and you trusted my measure.",
+"Leave me the hammer. I'm not released yet.",
+"The wood was sound. My work was not.",
+"May I keep the broken peg? It'll remind me.",
+"I owe you one straight cut. You'll get it."
+]
+},
+"check/doctor/likely": {
+"man": [
+"A healer's oath binds me. I'll treat friend or foe.",
+"This medicine is bitter. I won't call it sweet.",
+"Should a fever come, I'll sit up all night.",
+"I have never abandoned a patient. Bandages, please.",
+"I've sat by many sickbeds. I don't go home early."
+],
+"woman": [
+"May I see the wound? I always ask.",
+"I boiled the needle. It's my duty, not a fuss.",
+"No fee. My healing was pledged for free.",
+"Hands washed, bandage ready. Now I'm answerable.",
+"It gets the same medicine I'd give you."
+]
+},
+"check/doctor/risky": {
+"man": [
+"My stitches are crooked, but sincerely meant.",
+"Two cures come to mind. One is wrong.",
+"I know bandages. Beyond that, I'd be pretending.",
+"I've no licence to heal. You should all know that.",
+"These splints may hold. I wouldn't sign for them."
+],
+"woman": [
+"I'm bound to try, but I'm no surgeon.",
+"Does anybody here set bones? I'd gladly yield.",
+"The last splint I tied came off by noon.",
+"Forgive my needle. It has had little practice.",
+"Would the patient prefer somebody qualified? I would."
+]
+},
+"check/doctor/worked": {
+"man": [
+"The bandage holds. My duty's done here.",
+"No payment. Seeing it healed settles the matter.",
+"I vowed to learn medicine after the war. I'm glad.",
+"Change that dressing at dusk. I'm trusting you with it.",
+"Those stitches are sound. I'll come back to remove them."
+],
+"woman": [
+"The cure took. I feel ten years lighter.",
+"I'd pledged it my best medicine, and it worked.",
+"A field surgeon taught me that stitch. I must write.",
+"Healed, and fairly done. I'm thankful.",
+"I'm bound to check that good dressing again tomorrow."
+]
+},
+"check/doctor/failed": {
+"man": [
+"I offered healing and delivered none.",
+"The medicine was mine, and so is the failure.",
+"My bandage came loose. I had vouched for it.",
+"I wasn't equal to that wound.",
+"Take the bandages from me. I've no right to them."
+],
+"woman": [
+"Too little medicine. I answer for that.",
+"I had no right to call that healing.",
+"Wrong salve. I ought to have asked for help.",
+"I'll study bones this winter. That's a vow.",
+"My ointment did no good. I'd like to apologise to it."
+]
+},
+"check/intimidation/likely": {
+"man": [
+"This is fair warning. There won't be a second.",
+"I dislike frightening anyone. I'll be brief.",
+"Look me in the eye. Do I seem to bluff?",
+"One step nearer, then I name the consequences.",
+"I'll give it my sentry stare. Generals have stepped back."
+],
+"woman": [
+"My threats are like my vows. I carry them out.",
+"I shall count to ten. I never cheat the count.",
+"They call me stern. Today I'll make use of it.",
+"No false threats from me. It will hear the truth.",
+"I'm going to raise my voice. Pardon me for it."
+]
+},
+"check/intimidation/risky": {
+"man": [
+"My glare is mostly disappointment, I'm afraid.",
+"It may call my bluff. I'm a poor bluffer.",
+"I was always too polite to be feared.",
+"I was a sentry. I only ever shouted who goes there.",
+"Should it laugh at my glare, pretend you didn't hear."
+],
+"woman": [
+"I always apologise after shouting. It may notice.",
+"Frightening things is no skill of mine. Bear with me.",
+"My menacing voice is my praying voice. It's a worry.",
+"Would one of you growl with me? I'd feel less rude.",
+"What do I do after the glare? I've nothing prepared."
+]
+},
+"check/intimidation/worked": {
+"man": [
+"It yielded to a fair warning. I'm grateful.",
+"My voice did it. I'm glad it ended there.",
+"I feel I should apologise for that glare. It worked.",
+"One stern look sufficed. I had a second in reserve.",
+"It backed down. At ease, everyone. I include myself."
+],
+"woman": [
+"I can lower my voice now. Thank goodness.",
+"Did I frighten you as well? I didn't intend to.",
+"So that's what my disapproval can do.",
+"I raised my voice for a just cause. It listened.",
+"Enough glaring. It has conceded, and we have manners."
+]
+},
+"check/intimidation/failed": {
+"man": [
+"My warning was fair. It simply didn't care.",
+"Not a flinch. Was my glare too courteous?",
+"It didn't fear me. Perhaps it knows I'd apologise.",
+"I shook my fist at it in vain. That was undignified.",
+"It ignored three formal warnings. There is no fourth."
+],
+"woman": [
+"It stared back. I suppose that's its right.",
+"I was rude to it, and it did no good.",
+"I gave it until ten. I've reached fourteen.",
+"Somebody fiercer should take my place. I'm not too proud.",
+"I forbade it to stay. It stayed."
+]
+},
+"check/leadership/likely": {
+"man": [
+"Lend me the command. I'll return it undamaged.",
+"My orders will be few, and I'll mean them.",
+"When I raise my hand, move. When I lower it, halt.",
+"I brought my last squad home, all nine of them.",
+"Take your orders from me, and your blame to me."
+],
+"woman": [
+"Do you accept my command? Say aye.",
+"Take your places. I'm accountable for where I put you.",
+"I'll be at the front. A captain's bound to be.",
+"Nobody is abandoned under my command.",
+"I was sergeant to thirty. I knew all their names."
+]
+},
+"check/leadership/risky": {
+"man": [
+"I follow orders well. Giving them is another matter.",
+"Don't follow me out of courtesy. I may be wrong.",
+"I've only ever been somebody's second in command.",
+"What if I order wrongly? I'd never forgive myself.",
+"I led one parade. It went down the wrong road."
+],
+"woman": [
+"Did anyone vote for me to lead? I'd feel better.",
+"I'll command, but I won't claim to be certain.",
+"So many people to answer for. My orders may shake.",
+"I was offered a captaincy and declined. I had my reasons.",
+"I may freeze. Then the oldest soldier gives the orders."
+]
+},
+"check/leadership/worked": {
+"man": [
+"You trusted my orders. I don't take that lightly.",
+"It's done. The command is yours again, with thanks.",
+"I'll report how well you followed orders. In full.",
+"Dismissed, with honour. You followed splendidly.",
+"No one broke rank. I've waited years to see that."
+],
+"woman": [
+"You obeyed to the letter. I'm moved.",
+"Credit goes to those who followed me. I insist.",
+"That went as ordered. I'd lead you again gladly.",
+"So I can captain. I was denied it for years.",
+"My orders were obeyed, and they were good ones. I'm relieved."
+]
+},
+"check/leadership/failed": {
+"man": [
+"You did as ordered. The order was wrong.",
+"I hereby give up the command. Please accept it.",
+"Don't defend me. A leader answers for this.",
+"I called the advance too soon. I'm accountable.",
+"I ordered you forward, and it gained us nothing. I'm sorry."
+],
+"woman": [
+"You trusted my command. I've spent that trust badly.",
+"My orders quarrelled with each other. I'm ashamed.",
+"After that order, would you still follow me?",
+"I wanted to be worthy of leading you. I wasn't.",
+"Choose another captain. I'll be there to salute them."
+]
+},
+"check/lore/likely": {
+"man": [
+"I read old treaties for pleasure. That'll help here.",
+"I'll quote the chronicle exactly, commas and all.",
+"The old histories mention this. I'll cite the page.",
+"Ask me for dates. I don't round them.",
+"I learned the old script to read my own oath."
+],
+"woman": [
+"I vowed to finish a whole library. I nearly have.",
+"The legend gives a warning. We should honour it.",
+"You'll hear the old text as written, nothing added.",
+"I copied chronicles all winter to pay a debt.",
+"Three books agree on this. I checked a fourth."
+]
+},
+"check/lore/risky": {
+"man": [
+"My books disagree. I won't pretend they don't.",
+"I had the right book. I was obliged to return it.",
+"That's legend, not testimony. Don't rely on it.",
+"I know the old oaths. Little else of history.",
+"I swapped my history lessons for guard duty. I regret it."
+],
+"woman": [
+"I read that chapter half asleep. I confess it.",
+"My old tongue is poor. I could mistranslate a vow.",
+"Is a half remembered legend worse than none?",
+"I'd be guessing at the old script. I dislike guessing.",
+"Don't quote me on this history. I'm unsure."
+]
+},
+"check/lore/worked": {
+"man": [
+"The chronicler told the truth. I'm so glad.",
+"That legend deserved to be believed.",
+"I quoted it correctly. I was anxious about that.",
+"That author has my gratitude. I'd visit the grave.",
+"I had the date right. I'd have resigned over that date."
+],
+"woman": [
+"Reading was always a duty. Today it was a joy.",
+"I paid dearly for that book. Now I'm repaid.",
+"I'll teach you that legend tonight. It's only right.",
+"The footnotes were right. I always defend footnotes.",
+"My history was correct. Do check it yourselves."
+]
+},
+"check/lore/failed": {
+"man": [
+"I misquoted the chronicle. I withdraw it.",
+"The book was wrong, and I had vouched for it.",
+"I passed off a legend as fact. Pardon me.",
+"I must write to the library. That page is false.",
+"I've muddled two kings. Both deserve an apology."
+],
+"woman": [
+"I claimed to know that history. I didn't.",
+"I mistranslated. The old scribe did nothing wrong.",
+"Strike out my account of the legend. It was false.",
+"I trusted that author for twenty years.",
+"I named the wrong dynasty. I'd like that corrected."
+]
+},
+"check/magic/likely": {
+"man": [
+"A spell is an agreement. I honour my side.",
+"I ask the magic. I don't command it.",
+"I've paid for this spell already. Let it work.",
+"No trickery. You'll see the whole spell done.",
+"I'll pronounce the spell in full. No shortcuts."
+],
+"woman": [
+"I only cast what I'm willing to undo.",
+"My magic was lent to me. I use it respectfully.",
+"I bound myself to this charm at nineteen.",
+"Have I your consent to cast this spell?",
+"It's a small spell. We're on good terms."
+]
+},
+"check/magic/risky": {
+"man": [
+"This spell asks a price. I'm unsure of it.",
+"The magic may refuse me. That's its right.",
+"I learned this charm by ear. It may be false.",
+"Should the spell stray, I'll go and fetch it back.",
+"Magic has broken faith with me twice. I'll try again."
+],
+"woman": [
+"I don't know this charm's terms. That frightens me.",
+"One wrong syllable, and the spell's on my conscience.",
+"Please move back. My magic isn't dependable.",
+"Is it fair to cast when I'm this unsure?",
+"My spells often arrive late. I apologise for them."
+]
+},
+"check/magic/worked": {
+"man": [
+"The magic honoured our bargain.",
+"The spell cost what was agreed, and no more.",
+"Thank you. I was speaking to the magic.",
+"It answered my charm. I feel quite humbled.",
+"That spell was a debt of mine. It's cleared."
+],
+"woman": [
+"My magic came when it was due.",
+"I cast it openly, and it worked. No tricks.",
+"It worked! I feared the spell would ask more of me.",
+"I trusted the charm, and it was worthy.",
+"The spell did no more than I asked. Such good manners."
+]
+},
+"check/magic/failed": {
+"man": [
+"The magic withdrew from our agreement.",
+"I mispronounced it. The spell was blameless.",
+"The spell failed, though I'd paid in full.",
+"The spell slipped its leash. I was its keeper.",
+"My magic lapsed. I hadn't renewed my vows to it."
+],
+"woman": [
+"I must have offended the magic. How do I atone?",
+"My spell missed. I'm obliged to find where it landed.",
+"I rushed the incantation. That was disrespectful.",
+"That magic was lent to me, and I wasted it.",
+"I reached for my magic, and it declined me."
+]
+},
+"check/melee/likely": {
+"man": [
+"I'll offer it the chance to yield. Then I strike.",
+"No blows from behind. Those are my terms.",
+"Stay out of it. One against one is fair.",
+"I salute, then I fight. It's only proper.",
+"I bear it no hatred. I'll strike cleanly."
+],
+"woman": [
+"The moment it yields, I stop hitting.",
+"My guard is up. You may begin.",
+"Thirty fights, and never a low blow.",
+"I accepted this fight. I intend to finish it.",
+"I don't taunt. I'll only ask if it's ready."
+]
+},
+"check/melee/risky": {
+"man": [
+"I'm outmatched. I accepted the fight regardless.",
+"Don't avenge me. It would be beating me fairly.",
+"My guard drops when I tire. I admit it.",
+"I expect to be beaten. I'll be beaten facing it.",
+"Fighting fair will cost me this one, I think."
+],
+"woman": [
+"It may well beat me. I'll bear no grudge.",
+"My duty is to fight. Winning is less certain.",
+"I always salute too long. That's when they hit me.",
+"Stop the fight when I fall. I won't yield by myself.",
+"I lost my last duel, and paid what was wagered."
+]
+},
+"check/melee/worked": {
+"man": [
+"My blows were clean. I can rest easy.",
+"The duel is over. Honour's satisfied on my side.",
+"It went down, and I'd help it up again.",
+"Did I hit it after it gave in? Be truthful.",
+"Nine blows, and it yielded. I'll answer for all nine."
+],
+"woman": [
+"I had a lost duel to make up for. Now I have.",
+"Victory. I'd rather nobody cheered while it's down.",
+"It's down. I'll watch over it until it's fit to rise.",
+"Make no ballad of this. I hit it, and it fell.",
+"I'd have lost sooner than kick it. I didn't lose."
+]
+},
+"check/melee/failed": {
+"man": [
+"It won fairly. I demand nothing.",
+"I yield. Hear me? I yield properly.",
+"I warned it where I'd strike. It took note.",
+"I was knocked down in a just cause.",
+"It knocked me flat. I was still reciting the rules."
+],
+"woman": [
+"You were counting on my fists. I'm sorry.",
+"It bested me. I'd like to shake on it.",
+"I waited for it to be ready. It was.",
+"Down twice, and up twice. The third time I couldn't.",
+"I'm down. Carry on with the job without me."
+]
+},
+"check/mining/likely": {
+"man": [
+"I'll dig until it's done. I don't down tools early.",
+"I pledged a year to the mines. I served two.",
+"Any hole I dig, I fill in again.",
+"I shore up a tunnel properly, or I don't dig.",
+"Miners leave a crust for the mountain. I'll do likewise."
+],
+"woman": [
+"Helmets on, please. I'm answerable for falling stone.",
+"Rock shows its cracks openly. I respect that.",
+"I'll dig my share, and yours if you're tired.",
+"A miner saved my life. I learned the pick in return.",
+"I'll break the stone up small. Nobody should trip later."
+]
+},
+"check/mining/risky": {
+"man": [
+"Should the stone fall, don't come back for me.",
+"I agreed to dig without asking how deep.",
+"I may strike the wrong seam. I'd have to confess it.",
+"I paid a miner to do my share. I'm ashamed now.",
+"Rope my waist. I'd not have you dig for me."
+],
+"woman": [
+"I'm no miner, and I won't pose as one.",
+"Is this rock sound? I need a truthful answer.",
+"Loose earth has buried better diggers. I'm still obliged.",
+"Falling rock spares nobody. Please, move back.",
+"My last ditch collapsed. I refunded the digging."
+]
+},
+"check/mining/worked": {
+"man": [
+"The rock has yielded. I thank it.",
+"My pick did its duty. So did my back.",
+"That's the digging done, and done properly.",
+"The stone parted. I take my helmet off to it.",
+"Honest digging, and my back will testify to it."
+],
+"woman": [
+"Good digging. The miners' guild would have no complaint.",
+"No cave in. I had that on my conscience.",
+"The shovel served us well. I'll return it polished.",
+"It cracked at last. I've never quit on a rock.",
+"That's rubble now. I told the squad an hour, no more."
+]
+},
+"check/mining/failed": {
+"man": [
+"I was so sure of that rock. I misjudged it.",
+"The stone outlasted me. I concede.",
+"I've blunted a borrowed pickaxe for nothing. I'll replace it.",
+"I struck too near the edge. I'd been warned.",
+"The rock holds its ground. I can't reproach it."
+],
+"woman": [
+"I vouched for that rock. It crumbled.",
+"I ignored a crack I should have reported.",
+"I've let down the miners who trained me.",
+"My pickaxe glanced off. I felt rebuked.",
+"I've only made a mess of good earth. I'll rake it."
+]
+},
+"check/nature/likely": {
+"man": [
+"I take one root and plant two. It's an old vow.",
+"I ask a plant's pardon when I cut it.",
+"Autumn roots are strongest. I'll not give you less.",
+"A forester shared this knowledge with me. I use it carefully.",
+"Bitter leaf, then sweet root. I don't change the order."
+],
+"woman": [
+"Nothing poisonous leaves my hands unnamed.",
+"I'd know good bark blindfold. Test me, if you doubt it.",
+"Pull the root gently. I was raised to thank it.",
+"Nettle, dock, yarrow. I had to recite them nightly.",
+"I'll only cut the leaves. The root has to live."
+]
+},
+"check/nature/risky": {
+"man": [
+"I'd not serve you this berry in good conscience.",
+"I vowed to water a friend's roses. They died.",
+"Is this sage? I'd want a second opinion.",
+"I failed my gardener's oath. The cabbages suffered.",
+"This sap may sting. I'd rather you were warned."
+],
+"woman": [
+"I never learned the plants. That was negligent of me.",
+"May the bark forgive me. I'm cutting by guesswork.",
+"Let me taste the leaf. I'll not risk any of you.",
+"I was assured this root is harmless. By a stranger.",
+"I know six plants, truthfully. Not seven."
+]
+},
+"check/nature/worked": {
+"man": [
+"That root deserves my respect. It has it.",
+"I named that plant correctly. What a relief.",
+"The meadow served us. I'll repay it with seed.",
+"Good root. I'd name it in dispatches.",
+"It worked. I'll press a leaf in my oath book."
+],
+"woman": [
+"The leaves were all they claimed to be.",
+"An old herbalist chose to teach me. Today I earned it.",
+"It worked, and the plant will grow back. I made sure.",
+"I'm obliged to those berries. Truly.",
+"The root worked. I'd checked it twice to be certain."
+]
+},
+"check/nature/failed": {
+"man": [
+"The root was good. I dug it up too soon.",
+"No more cutting. The plant never agreed to this.",
+"I've stained my hands green, and helped nobody.",
+"Wrong soil, wrong month. I was told, and I forgot.",
+"I named the plant with such confidence. It was a weed."
+],
+"woman": [
+"I've wasted a living plant. That weighs on me.",
+"I named it sage. It was not sage.",
+"Blame my eyes, not the mushroom.",
+"The season was against us, and I knew it.",
+"I trusted the leaf's smell over my lessons. Inexcusable."
+]
+},
+"check/negotiation/likely": {
+"man": [
+"I name one price, and I don't move from it.",
+"Both sides should shake hands gladly. I'll see to it.",
+"I'll reveal our limit. Haggling needs no secrets.",
+"What does it want in return? I'll ask outright.",
+"My offer is good until sunset. I'll not withdraw it."
+],
+"woman": [
+"No clauses in small letters. I won't bargain that way.",
+"I have never gone back on a price.",
+"My handshake is my contract. It may ask anyone.",
+"I'll point out the faults in our goods myself.",
+"I'll count the coins out loud, so nobody need wonder."
+]
+},
+"check/negotiation/risky": {
+"man": [
+"I haggle poorly. I always admit the true price.",
+"It may ask for a vow. I'd have to give it.",
+"What if its terms are dishonourable? We'd have to refuse.",
+"My last bargain cost me seven years' service.",
+"I pity the other side. It ruins my bargaining."
+],
+"woman": [
+"I'm liable to agree too soon. Stop me.",
+"I have little to offer but my bond.",
+"It may ask more than I'm authorised to give.",
+"Bargaining feels like doubting somebody. I do it badly.",
+"Merchants rub their hands when I come to trade."
+]
+},
+"check/negotiation/worked": {
+"man": [
+"Shake on it. Now it's sacred.",
+"The deal is made. You'll all honour it, please.",
+"I asked a just price and got it.",
+"We shook hands. I'd walk back barefoot to honour that.",
+"We have a bargain. I'll carry the payment over myself."
+],
+"woman": [
+"It accepted my offer. We pay in full, today.",
+"That's a contract now. I'll guard it with my life.",
+"A bargain with no losers. I'm proud of that.",
+"The bargain's struck. I'll sleep with the contract under my pillow.",
+"A deal, and I raised neither my voice nor our price."
+]
+},
+"check/negotiation/failed": {
+"man": [
+"No agreement. I thank it for hearing my offer.",
+"I won't offer what isn't ours. So, no bargain.",
+"I showed it our whole purse. That was a mistake.",
+"The talks failed. I'll not cheat to mend that.",
+"Its terms would shame us. I had to refuse."
+],
+"woman": [
+"It doubted my offer was sincere. That stings.",
+"No handshake. I hate to part like that.",
+"I bargained openly, and it took advantage.",
+"I spoke for all of you, and got no deal.",
+"No deal. I gave away our price in my greeting."
+]
+},
+"check/ranged/likely": {
+"man": [
+"Nobody crosses my line until I've loosed. Agreed?",
+"I declare my target aloud. It's only right.",
+"I don't take a shot I'd be ashamed of.",
+"I vowed to hit a hundred in a row. I did.",
+"It should know I'm taking aim. Ho there!"
+],
+"woman": [
+"I can hit that from here, in good conscience.",
+"Check behind it. I won't risk a stray shot.",
+"I aim where I say I aim.",
+"I guarded a high wall for nine years. I shoot straight.",
+"I never shoot on a bet. For you, I'll shoot."
+]
+},
+"check/ranged/risky": {
+"man": [
+"It's beyond my range. I'd be boasting otherwise.",
+"Whatever I hit by mistake, I'll pay for.",
+"My eyes aren't what my oath requires.",
+"The wind makes no agreements with me.",
+"I dislike striking from afar. It spoils my aim."
+],
+"woman": [
+"Should I miss, I'm obliged to fetch it back.",
+"I'd rather walk up and face it. My aim's poor.",
+"Please don't wager on this shot. I'd feel responsible.",
+"Can you see the mark? Be truthful. I barely can.",
+"I missed at the summer fair. The prize was for charity."
+]
+},
+"check/ranged/worked": {
+"man": [
+"A true shot. I'm thankful.",
+"That hit settles an old miss of mine.",
+"On target. Now I'll collect what I loosed.",
+"I hit it, and I only claim the one.",
+"A hit. My old watch would have saluted it."
+],
+"woman": [
+"My aim was true, so my mind's at ease.",
+"Target practice was a duty. Today it paid.",
+"It hit. You put your faith in my eye. Thank you.",
+"I only asked for one shot. One was enough.",
+"It hit. I can put that down as duty done."
+]
+},
+"check/ranged/failed": {
+"man": [
+"I missed. I'll not blame the wind.",
+"That miss has my name on it. I'm ashamed.",
+"I declared my target and hit another. Inexcusable.",
+"I loosed too early, against my own rule.",
+"Past it, by a yard. I'll not call it close."
+],
+"woman": [
+"I assured you of my aim. I was too proud.",
+"I missed. A second shot wasn't agreed. May I?",
+"I'm going to fetch it. I don't abandon my misses.",
+"I misjudged the distance. You depended on my eye.",
+"I missed. Write it beside my name at the butts."
+]
+},
+"check/roguery/likely": {
+"man": [
+"I can pick a lock. I'd rather have the key.",
+"I shall steal nothing. This is only sneaking.",
+"A thief taught me this trick. I paid for lessons.",
+"My vows forbid stealing. They don't mention tiptoeing.",
+"It's a deceit, but a small one. I'll be quick."
+],
+"woman": [
+"I know how to cheat. I had to catch cheats.",
+"One small lie, and I'll confess it on holy day.",
+"I've asked my conscience. It allows one trick.",
+"They never suspect me of lying. It shames me.",
+"I'll sneak by it, and nod as I pass."
+]
+},
+"check/roguery/risky": {
+"man": [
+"Lies stick in my throat. It'll hear that.",
+"I have never picked a pocket. How does one begin?",
+"I may cough up the truth halfway through the trick.",
+"Must we sneak? I could simply ask.",
+"I knock from habit. That's no use to a burglar."
+],
+"woman": [
+"My face confesses while I'm still lying.",
+"I feel like a thief already. My fingers are shaking.",
+"Locks are there for a reason. That slows my hand.",
+"I don't sneak well. I always announce myself.",
+"I've been told I tiptoe like a procession."
+]
+},
+"check/roguery/worked": {
+"man": [
+"I deceived it. I'll do penance tonight.",
+"My sly trick worked. Please don't praise me for it.",
+"I sneaked, and I took nothing. Note that, please.",
+"It worked. I must return these lockpicks at once.",
+"I got by unseen. I'd rather have been announced."
+],
+"woman": [
+"The cheat succeeded. I'm sorry that I enjoyed it.",
+"So I can sneak. They'd be aghast at home.",
+"Quick fingers did it. I'll scrub them twice.",
+"Not a sound from me. I feel like a trespasser.",
+"The lie worked. I'd prefer not to repeat it aloud."
+]
+},
+"check/roguery/failed": {
+"man": [
+"I lied to it, and then I corrected myself.",
+"I lied so badly that I bowed afterwards.",
+"I cheated, badly. I'd like to be scolded.",
+"I tried to cheat, and my ears went hot.",
+"I was halfway through the lie and lost heart."
+],
+"woman": [
+"It saw the trick. I'd have been disappointed otherwise.",
+"I sneaked for you, and shamed us both.",
+"My fingers wouldn't steal. They were well brought up.",
+"I tried to steal. I never have, and I still haven't.",
+"I sneaked in step, as if on parade. I'm sorry."
+]
+},
+"check/smithing/likely": {
+"man": [
+"No sharp edge escapes my file. I'm strict about that.",
+"Good iron bends when asked properly.",
+"I served seven years at an anvil, as contracted.",
+"I put no maker's mark on poor metal.",
+"I'll beat it flat, then smooth. Half done isn't done."
+],
+"woman": [
+"I never hide a crack under polish.",
+"Cold iron is a risk. I won't pretend it's hot.",
+"My hammer was given to me for a vow fulfilled.",
+"I'll test the iron myself, so you needn't.",
+"Where this metal is weak, I'll show you openly."
+]
+},
+"check/smithing/risky": {
+"man": [
+"I was only ever allowed to hold the tongs.",
+"I ruined a friend's sword mending it. I still pay.",
+"My hammer blows are sincere, but not accurate.",
+"Iron or steel? I won't bluff. I don't know.",
+"I shod one horse. It limped home, and I followed, apologising."
+],
+"woman": [
+"I sharpen my own blade. My smithing ends there.",
+"The smith warned me off. I ought to have listened.",
+"I doubt this file. I doubt my hand more.",
+"I accepted the hammer. I should have declined.",
+"I was never apprenticed. The smiths' guild would object."
+]
+},
+"check/smithing/worked": {
+"man": [
+"That's sound metal. I'd set my mark on it.",
+"I meant each hammer blow. It shows.",
+"The smith may inspect my work. I hope they will.",
+"I dreaded working that metal. I'm at peace now.",
+"Good metal, and I treated it as it deserved."
+],
+"woman": [
+"It rang true. I've waited years to hear that.",
+"These tongs never slipped. I'm indebted to their maker.",
+"The iron took my hammer with good grace.",
+"I bent metal as agreed. Let the smith know.",
+"I hammered it true, even where nobody will look."
+]
+},
+"check/smithing/failed": {
+"man": [
+"I hurried the heating. The iron didn't deserve that.",
+"I bent it too far. I'd undo that gladly.",
+"I'll pay the smith to put my bungling right.",
+"I overheated it. A smith would have me expelled.",
+"My file slipped, and I said nothing until now."
+],
+"woman": [
+"I struck cold iron. I knew the rule.",
+"Botched. I won't have anyone call that smithing.",
+"I shall serve a month at the forge for this.",
+"I hit the iron in temper. That was beneath me.",
+"The rivet's crooked, and I won't cover it with paint."
+]
+},
+"check/spirit/likely": {
+"man": [
+"I pray at dawn and dusk. They know my voice.",
+"I'll ask the spirits plainly. I don't flatter them.",
+"Hats off for the prayer. It's only respectful.",
+"My vows were made at an altar. I'll remind them.",
+"Whatever I offer the gods, I deliver by nightfall."
+],
+"woman": [
+"I ask heaven for very little. I'll ask now.",
+"Will you join the prayer? Nobody's obliged to.",
+"I fasted for a vow last spring. The spirits remember.",
+"I'll thank the spirits now, and again afterwards.",
+"I've brought no gift. I'll offer the spirits my evening."
+]
+},
+"check/spirit/risky": {
+"man": [
+"I'm behind on my prayers. They may hold me to it.",
+"The gods have no duty to answer me.",
+"I'll pray, but don't rest your hopes on it.",
+"I broke a fast last week. The gods may object.",
+"I've forgotten the saint's proper title. That's a grave matter."
+],
+"woman": [
+"My faith has lapsed. I'd be ashamed to hide it.",
+"I don't know these spirits. I may address them rudely.",
+"Is it proper to beg heaven for this?",
+"I missed the last holy day. They'll have noticed.",
+"I fear my prayer will sound like a complaint."
+]
+},
+"check/spirit/worked": {
+"man": [
+"They answered me. I'll light a candle each night.",
+"The spirits were true to us. Bow with me.",
+"I asked heaven for one thing, and received it.",
+"Now I have a pilgrimage to make. Gladly.",
+"They listened. I'll have my sword blessed in thanks."
+],
+"woman": [
+"Blessed, and I didn't even finish kneeling.",
+"I'll carry an offering to the shrine myself.",
+"The spirits came when I asked. Such courtesy.",
+"I doubted them last winter. I take it back.",
+"The gods were gracious. I'll scrub the shrine steps."
+]
+},
+"check/spirit/failed": {
+"man": [
+"No answer. I'll go on praying all the same.",
+"I prayed with a divided heart. They noticed.",
+"Heaven is silent. Have I left a vow undone?",
+"I asked too much of the gods. I beg their pardon.",
+"My amen fell flat. I'll confess tonight and ask again."
+],
+"woman": [
+"My prayer went unanswered. I still mean it.",
+"I had assured you of a blessing. There is none.",
+"The spirits turned from me. I must make amends.",
+"I hold no grudge against heaven. I'm only sad.",
+"Not even a whisper from them. I'll fast tonight."
+]
+},
+"check/survival/likely": {
+"man": [
+"I'll put out any fire I light. Down to the embers.",
+"I check my snares hourly. Nothing should suffer in one.",
+"Tracks are a kind of testimony. I'll read them.",
+"I crossed the marshes to deliver one letter. This is easier.",
+"Rain by evening. I'd stake my honour on it."
+],
+"woman": [
+"Give me flint and tinder. You shall have fire.",
+"Walk in my tracks. I'm accountable for the path.",
+"We take what we need from the wild. Nothing more.",
+"I dig a proper fire pit. The forest deserves that.",
+"I shared my last biscuit in the snow. We lived."
+]
+},
+"check/survival/risky": {
+"man": [
+"I'm a gatehouse man. The wild never took my oath.",
+"Two trails, and I can't vouch for either.",
+"Was that north? I'd rather admit it than guess.",
+"I learned woodcraft from a borrowed book. I returned it early.",
+"The stars and I disagree on north."
+],
+"woman": [
+"I don't trust my snares. I'd hate to catch a friend.",
+"I can't read this sky. Don't plan by me.",
+"I know camp rules by heart. Camping, much less.",
+"I pitched our camp in a bog. They forgave me.",
+"I'd be a false guide. Does anyone else read tracks?"
+]
+},
+"check/survival/worked": {
+"man": [
+"The trail was true. I'm glad I didn't doubt it.",
+"The wild let us through. We'll leave it tidy.",
+"My father's flint still does its duty.",
+"Good tracking. I'll not pretend it was easy.",
+"We have the trail, and I can face the squad."
+],
+"woman": [
+"Those tracks led where I said they would.",
+"The snare worked. I'll take it down now, as one should.",
+"I learned woodcraft to find somebody. It served again today.",
+"We're not lost. I can look you in the face.",
+"My woodcraft was enough. I was afraid for you all."
+]
+},
+"check/survival/failed": {
+"man": [
+"The fire died on my watch. I answer for it.",
+"I misread the clouds. I had given you assurances.",
+"My snare failed. I'll remove it before we go.",
+"I've marched you after the wrong tracks. Forgive me.",
+"My shelter fell in. I'll sit up in the rain."
+],
+"woman": [
+"No fire. Take my blanket tonight, I insist.",
+"I was certain that was north. I withdraw it.",
+"The rain beat me. I make no complaint.",
+"I should have asked a real tracker. That was pride.",
+"I tied that rope myself. I'm sorry it slipped."
+]
+},
+"check/tailoring/likely": {
+"man": [
+"I sew as I was taught, twelve stitches to the inch.",
+"My own patches have lasted eleven winters. Needle, somebody.",
+"I'll unpick any stitch that isn't straight.",
+"I hemmed our regiment's banner. I can manage this.",
+"Good thread only. I won't sew with rotten stuff."
+],
+"woman": [
+"I'll return the thimble when the last stitch is in.",
+"I measure the cloth twice. It can't be uncut.",
+"A hidden seam should be as neat as the rest.",
+"I stitched my oath into my collar. I sew small.",
+"Whose scissors are these? I'd like permission to use them."
+]
+},
+"check/tailoring/risky": {
+"man": [
+"My seams come apart. I'd be deceiving you otherwise.",
+"I've agreed to sew, and I can't thread the needle.",
+"Should I spoil the cloth, take it from my wages.",
+"I mended a flag badly. They still saluted it.",
+"This leather is thick. My needle may not be equal to it."
+],
+"woman": [
+"I don't like to cut cloth I can't replace.",
+"My stitches wander. I do try to correct them.",
+"Would a tailor be offended by this? I fear so.",
+"Pins, thread, good intentions. I may need more than that.",
+"My darning has made grown soldiers limp."
+]
+},
+"check/tailoring/worked": {
+"man": [
+"The seam holds. I can put my name to it.",
+"Not a thread wasted. I'm accountable for the spool.",
+"I doubted my needle. I shan't again.",
+"It's sewn. Should it fray, bring it back to me.",
+"My stitches are even. The regimental tailor may inspect them."
+],
+"woman": [
+"Look at the inside, too. I hid nothing.",
+"That's how a seam ought to be. I'm content.",
+"My stitches held. I feel I've paid somebody back.",
+"The thread held. I'd refused to buy cheap.",
+"Each stitch is accounted for, and they're tight."
+]
+},
+"check/tailoring/failed": {
+"man": [
+"The stitches gave out. I had guaranteed them.",
+"I cut where I'd marked. I had marked it badly.",
+"I'll buy new cloth. The spoiled piece is my debt.",
+"My thread snapped. I knew it was weak. I'm to blame.",
+"I've dishonoured a perfectly good needle."
+],
+"woman": [
+"Don't call it a seam. It isn't one.",
+"I cut too deep. Cloth doesn't forgive that.",
+"I was lent good scissors and did poor work.",
+"It has come unstitched. I'm sorry, I did try.",
+"I sewed it inside out. I was so solemn about it."
+]
 }
 },
 "own": {

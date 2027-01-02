@@ -386,7 +386,7 @@ The quest's watched screen with its interface, for v6, accepted as the final con
 | `screens/midquest-1-fight.jpg` | The crypt melee fight: the layout, Maren boosted (Spirit), Tamsin hampered (Physical). |
 | `screens/midquest-2-curio-check.jpg` | A curio check: the same interface plus a see-through band in the sky with the merc and his skill against the check's, the roll running left to right past a line a third of the way along (a 68% pass), the stake at the right (pt 2117). |
 | `screens/midquest-3-boss-appears.jpg` | The boss's intro, as v5's: the stage dimmed, the boss's splash, his kind, name, ability with its rule, his mods with their effects; on Auto it moves on by itself, a gold line draining (pt 2122). The ability and mods are examples. |
-| `screens/midquest-4-boss-impact-freeze.jpg` | The boss's defeat: the killing blow held at the instant it lands, the scene stark black and red, only the strike in colour, speed lines (pt 2122). |
+| `screens/midquest-4-boss-impact-freeze.jpg` | (A normal fight's last blow is held too, once, for about a third of a second, in the scene's own colours: pt 4453.) The boss's defeat: the killing blow held at the instant it lands, the scene stark black and red, only the strike in colour, speed lines (pt 2122). |
 | `screens/midquest-5-boss-held-frame.jpg` | Just after, still held: the damage with CRIT, the boss bar shattering, the cut-in (pt 2122). |
 | `screens/midquest-6-move-cut-in.jpg` | The move cut-in on a big move, about a second: a diagonal band edged in the merc's rarity colour, the splash bursting out of it, the name and the move, the stage dimmed under it (pt 2124). |
 | `screens/midquest-7-merc-speaks.jpg` | A merc speaks at an important moment, here after a won fight in the robbers' woods with the fallen left lying: a plain cream parchment bubble over the speaker's head, its tail to him, above his health bar. Mercs speak after a fight, before a curio, never mid-strike (pt 2127). The woods squad: Nia (Epic, Weak: the bandits are weak to Fire), Oren, Torv. |
@@ -721,6 +721,8 @@ Playable: [The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7)
 
 ![The title screen](../img/concept-art/screens/title.jpg)
 
+**The painting itself is new (point 4480):** `screens/title-painting.jpg`, eighteen people, a man and a woman of each of the nine peoples; the boards lie where they were. The picture above still shows how the words stand on the boards.
+
 **No particles on the title screen or in the opening story:** art drawn on paper stays still (point 3822).
 
 | Picture | What it shows |
@@ -737,6 +739,7 @@ Playable: [The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7)
 - **The rules are in [new-company.md](new-company.md):** steps, then a last page to confirm (2941). The story's text stands there too.
 - **Creating from scratch: the mock decides** (the page's tab "Create: click it"; E-0694 `mock/`), the painting shows only the idea (2954: "create from scratch is whatever").
 - **People stand on cards with their own background,** never cut out (2941). **The player's own merc wears the ribbon "Your avatar"** (2943).
+- **As built in v6** (`apps/game/Screens/Start`): each page is its painting without words (assets `v6/start`, E-0799: 1920 x 1080 shown whole, the same picture dark round it in other window shapes), live words and buttons in its blank places. The map of the Home page is the real one behind the painted window; it can be dragged, because the card covers a quarter of it. In the opening story there is one traveller (4403).
 - **The opening story's three travellers are seen from behind,** so they fit whoever was rolled *(Claude's)*.
 
 ### The general dialog: notes for the v6 implementor

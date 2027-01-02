@@ -216,6 +216,10 @@ Nothing, when a weapon, the body or something still held strikes them.
 
 <!-- /flies -->
 
+**What the AI may choose** (D-1103 point 4470, the designer), when it makes up an attack for a person or an enemy in the game: the words above by name, and among the drawn things these: arrow, bolt, bullet, spear, knife, axe, hammer, star, disc, stone, card, bottle, bomb, net, hand, wolf, bird. **`thing` is not offered to it,** nor what stands for it: pan, apple, egg, boot, lantern, coins, plate. Those are for the sheets that are drawn already.
+
+**What goes through** (4469): `bullet` has no picture of its hit; it flies on through the one it strikes and out of the picture, with the effect of the blow where it passes.
+
 ### How it gets there
 
 <!-- paths -->

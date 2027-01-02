@@ -3,6 +3,7 @@ using Misfits.Content;
 using Misfits.Core;
 using Misfits.Events;
 using Misfits.Modules;
+using Misfits.NewGame;
 using Misfits.Session;
 using Misfits.TestCompany;
 using Misfits.Testing;
@@ -19,14 +20,14 @@ Rules rules = new(TestGame.Content, GameModules.All());
 foreach ((string name, Func<TestGame> make) in new (string, Func<TestGame>)[] { ("full", FullFort.New), ("old", FullFort.VeryOld), ("quest", () => FullFort.LeavingFor(new("the-captured-fort"), new("melee"), new("ranged"), new("magic"))),
     ("magic", () => FullFort.LeavingFor(new("the-captured-fort"), new("ranged"), new("magic"), new("spirit"))),
     ("crypt", () => FullFort.Packed(FullFort.Knowing(FullFort.LeavingFor(new("the-crypt"), new("melee"), new("ranged"), new("spirit"))))),
-    ("young", YoungCompany.New), ("fortune", FullOfFinds.New), ("envoys", Neighbours.New), ("papers", Papers), ("second-year", SecondYear), ("report", BusyWeek.New) })
+    ("young", YoungCompany.New), ("rising", RisingCompany.New), ("fortune", FullOfFinds.New), ("envoys", Neighbours.New), ("papers", Papers), ("second-year", SecondYear), ("report", BusyWeek.New) })
 {
     if (args is [_, var only] && only != name) continue;
     // Only what an earlier run of this wrote.
     string before = Path.Combine(folder, name);
     if (Directory.Exists(before)) Directory.Delete(before, recursive: true);
-    SessionPlace place = new(before, Path.Combine(folder, "reports"), "test", ContentFolder.Fingerprint(TestGame.Content), WeekOf: reading => reading.Week());
-    using GameSession game = new(rules, rules.Load(make().Saved()), name, new(), Profile.Open(Path.Combine(folder, "profile.json")), place);
+    SessionPlace place = new(before, Path.Combine(folder, "reports"), "test", ContentFolder.Fingerprint(TestGame.Content), reading => new(reading.CompanyName(), reading.Week()));
+    using GameSession game = new(rules, rules.Load(make().Saved()), new(), Profile.Open(Path.Combine(folder, "profile.json")), place);
 }
 foreach (string save in Directory.GetFiles(folder, "*.save", SearchOption.AllDirectories)) Console.WriteLine(save);
 return 0;

@@ -4218,6 +4218,1350 @@
 "I fear nothing! Could somebody leave a candle burning, though?",
 "Shouldn't chosen ones have a secret mark? I've checked everywhere."
 ]
+},
+"check/alchemy/likely": {
+"man": [
+"Secret Art, Crimson Mist! Somebody hold my corks, please.",
+"I've already named this mixture. It deserves a name.",
+"At last, a powder worthy of me!",
+"When it bubbles, shout my name. Loudly.",
+"Stand back! Destiny smells a bit like eggs."
+],
+"woman": [
+"Behold, the Elixir of Dawn! Has anyone got a spoon?",
+"I always knew my fate would come in a bottle.",
+"Fear not! I shook the bottle first.",
+"Purple smoke means it's working. I do hope for purple.",
+"Will you remember this mixture when they sing of me?"
+]
+},
+"check/alchemy/risky": {
+"man": [
+"If this bottle bursts, I'll shield you all!",
+"Forbidden Brew, Black Comet! Oh, what goes in second?",
+"Fate, let this be the right powder.",
+"Get behind me. I've never mixed this before.",
+"Scarlet Fizz of Ruin! Do I add the powder slowly?"
+],
+"woman": [
+"Doom Vapour! No, wait, which cork was that?",
+"I fear no dragon. I do fear this bottle.",
+"Tell them I was brave about the fumes.",
+"One wrong drop, and my legend ends here.",
+"Should it smell sweet? Heroes aren't told these things."
+]
+},
+"check/alchemy/worked": {
+"man": [
+"The mixture knew its master! I could weep.",
+"Dragon's Breath Tonic, complete! Now, where's the cork?",
+"Did you see it fizz? That was my power!",
+"So my alchemist's blood awakens at last!",
+"I mixed it, I believed, and it turned! I'm an alchemist!"
+],
+"woman": [
+"Moonlight Solvent, victorious! Oh, it's all over my thumb.",
+"Even the powders believe in me now.",
+"I measured every drop. Heroes can be careful too.",
+"That smell is triumph! Breathe through your mouth, though.",
+"Twin Comet Tincture, success! Now nobody lick the spoon."
+]
+},
+"check/alchemy/failed": {
+"man": [
+"My own elixir has betrayed me!",
+"Curse this powder! It was meant to be my moment.",
+"I shouted the name before I'd stirred it.",
+"The prophecy never mentioned this smell.",
+"Is everyone all right? I poured too boldly."
+],
+"woman": [
+"Phoenix Draught, failed! I'll go and rinse the bottle.",
+"These fumes! A dark power meddled with my mixture.",
+"No! It fizzed for me when I practised.",
+"Starlight Tonic, you've curdled! I even warmed the flask.",
+"Crystal Dew Elixir, clouded! Did I forget to rinse the flask?"
+]
+},
+"check/animal-handling/likely": {
+"man": [
+"Beast Heart Resonance! Has anyone got a crust?",
+"Fear not, noble one. I shall kneel first.",
+"It knows. They always sense the chosen one.",
+"I'll whisper my battle cry, so it won't startle.",
+"We're both wild at heart. I'll let it sniff me."
+],
+"woman": [
+"Soul Bond Technique! First, I hold out some food.",
+"I'll tell it my legend, in a very soft voice.",
+"Every hero needs a wild companion. Could you be mine?",
+"No sudden moves! I'll do my pose slowly.",
+"Come, be tamed by me! Take your time, though."
+]
+},
+"check/animal-handling/risky": {
+"man": [
+"Beast Taming Gaze! Oh no, you mustn't stare, must you?",
+"If it charges, I'm standing in front. That's settled.",
+"What if it can't sniff out my destiny?",
+"I only ever tamed a goose. It left me.",
+"Good hero! No, good beast! I'm nervous."
+],
+"woman": [
+"Spirit of the Wild, hear me! And please don't bite.",
+"It can smell fear. Mine smells heroic, I hope.",
+"My voice is too loud for taming. I know it is.",
+"Cats run from me. This could go badly.",
+"Gentle Paw Technique! I've only tried it on a cushion."
+]
+},
+"check/animal-handling/worked": {
+"man": [
+"Wild Heart Seal, complete! Now my hands smell of it.",
+"Can we keep it? I'd give it a mighty name.",
+"Rest now, wild one. You have a hero's friendship.",
+"Noble Companion Pact, sworn! I'll need to buy oats.",
+"I hummed it my theme tune, and it settled!"
+],
+"woman": [
+"Taming Light, success! I've still got crumbs in my hand.",
+"They teased me for talking to hens. Look at me now!",
+"Nobody startle it! Only I may shout, and I won't.",
+"It sniffed my hand and judged me worthy!",
+"Easy now, brave one. We're sworn comrades, you and I."
+]
+},
+"check/animal-handling/failed": {
+"man": [
+"I roared my name at it. That was a mistake.",
+"Beast Bond, broken! I even saved it my crust.",
+"I should've crouched. Heroes never think to crouch.",
+"Noble Companion Pact, refused! Who wants these oats?",
+"I'd already planned our adventures together. It won't come near me."
+],
+"woman": [
+"Why won't it be my loyal companion?",
+"I came at it from the front, like a hero. Wrong.",
+"Every legend has a faithful beast. Mine said no.",
+"Soothing Moon Whisper, failed! I whispered far too grandly.",
+"I tried to calm it, and I wasn't calm myself! Curses!"
+]
+},
+"check/artistry/likely": {
+"man": [
+"Hear me! The Ballad of Me, verse one!",
+"Stage of Destiny, open! Could you all shuffle back?",
+"I've practised this speech since I was nine.",
+"At last, an audience worthy of my high note!",
+"I'll do my death scene! It takes eleven minutes."
+],
+"woman": [
+"Dance of Falling Stars! Mind your toes, everyone.",
+"Someone hum a low note. I need thunder behind me.",
+"I'll sing it with my whole soul. And in tune.",
+"My dramatic pause is very long. Don't fill it.",
+"I can weep on command! Which eye would you like?"
+]
+},
+"check/artistry/risky": {
+"man": [
+"Song of Ten Thousand Souls! How does it start?",
+"I can only play heroes. What if it wants comedy?",
+"My voice cracks when I'm moved. I'm already moved.",
+"If there's booing, let it fall on me alone!",
+"I never learned the dance. I only learned the pose."
+],
+"woman": [
+"Courage, my voice! You've never reached that note before.",
+"Would you clap anyway? Even if it's bad?",
+"Spinning Crescent Dance! I get dizzy on the second spin.",
+"I can only paint one thing, and it's me.",
+"My tragic scenes make people laugh. Not this time, I beg you!"
+]
+},
+"check/artistry/worked": {
+"man": [
+"My song reached its heart! I knew it would!",
+"Encore! No? I have eleven more verses.",
+"I wasn't acting at the end. I meant it.",
+"Final Chorus, Blazing Heart! Ooh, I need some water.",
+"Now I take my bow. A long one."
+],
+"woman": [
+"Too dramatic, they always said. I was exactly dramatic enough!",
+"I hit the high note! Did the heavens hear?",
+"Curtain of Stars, fall! That means you can clap.",
+"That pose took me a whole winter to learn.",
+"Somebody remember that tune. I made up half of it."
+]
+},
+"check/artistry/failed": {
+"man": [
+"My finest verse, and it felt nothing!",
+"Too much pose, not enough tune. I see that now.",
+"Song of Glory, silenced! My throat's all scratchy.",
+"They'll understand my art in a hundred years.",
+"I took my bow, and there wasn't a single clap."
+],
+"woman": [
+"Was it the dance? Tell me it wasn't the dance.",
+"I gave it my tragic death scene! Nothing!",
+"Curse that high note! It's been my rival for years.",
+"Voice of Heaven, you squeaked! I'll have honey tonight.",
+"My grand finale, and I tripped over my own twirl!"
+]
+},
+"check/athletics/likely": {
+"man": [
+"Titan's Grip, awaken! Let me just wipe my palms.",
+"I've trained for this every morning, before breakfast.",
+"I don't need help. But do watch my arms.",
+"Hidden Strength, First Gate! I'll stretch my calves first.",
+"One great heave, and they'll build me a statue!"
+],
+"woman": [
+"Skyward Leap! Everybody back, I need a run up.",
+"I used to climb the bell tower to look dramatic.",
+"All those mornings running uphill were for this!",
+"Shall I do it one handed? I could.",
+"I'll lift with my legs, and roar while I do it."
+]
+},
+"check/athletics/risky": {
+"man": [
+"Mountain Breaker! My back's a bit stiff today.",
+"If I drop, I'll drop bravely. Move your feet.",
+"My hidden strength hasn't woken yet. It might not today.",
+"My arms aren't ready. Say something inspiring!",
+"I got stuck halfway up a rope once. Heroically stuck."
+],
+"woman": [
+"Wind, carry me! I haven't got the legs for this.",
+"I always get the landing wrong. Always.",
+"Feather Step! I do wobble on the left foot.",
+"Don't catch me! Well, do catch me.",
+"Cloud Vaulting Stride! I should've stretched. I always forget."
+]
+},
+"check/athletics/worked": {
+"man": [
+"Titan's Grip, triumphant! Now I can't open my fingers.",
+"Did the ground shake? I felt it shake.",
+"I told you I had hidden strength! I told everyone!",
+"Boulder Crushing Might! I could eat six dinners.",
+"All that running with buckets has made me mighty!"
+],
+"woman": [
+"I flew! You all saw me fly!",
+"So these are the mighty arms the prophecy meant!",
+"My brother always beat me at climbing. Not today!",
+"I did it with my back straight, like a statue!",
+"They said I'd never lift more than my own sword!"
+]
+},
+"check/athletics/failed": {
+"man": [
+"My hidden strength didn't come. I called it, too.",
+"I roared before I pushed. I'd no breath left.",
+"The ground wins this time! We shall meet again!",
+"Let me try again! My arms can still move!",
+"Boulder Crushing Might, crushed! My elbows simply folded."
+],
+"woman": [
+"I stopped to pose halfway. I shouldn't have.",
+"Do all heroes start out with arms this weak?",
+"Skyward Leap, grounded! I've got a stitch.",
+"I was so sure my legs would do it.",
+"From tomorrow, I train at dawn! Somebody wake me."
+]
+},
+"check/cooking/likely": {
+"man": [
+"Inferno Simmer! Low heat, though, or it sticks.",
+"One taste, and it'll know I'm the chosen one!",
+"When the fat's hot enough, it calls to me.",
+"The secret herb! Every hero carries one. Mine's thyme.",
+"I shall taste it first. That's a hero's duty."
+],
+"woman": [
+"Flavour, I summon you! And a little salt.",
+"Stand clear of the pan! I'll face the spitting fat.",
+"I fed a whole harvest crew once. They cheered me!",
+"Blade of a Thousand Slices! Thin ones, so they cook evenly.",
+"Soon the whole road will smell my cooking and tremble!"
+]
+},
+"check/cooking/risky": {
+"man": [
+"Dragon Flame Sear! I do tend to burn things.",
+"If I've cooked up poison, I'll swallow it first!",
+"Was it salt or sugar? Speak, my instincts!",
+"I only know one dish, and it's porridge.",
+"Nobody told me heroes had to make gravy."
+],
+"woman": [
+"I'd fight a dragon. I can't boil an egg.",
+"Be brave, everyone. It may be crunchy.",
+"Ancient Recipe, reveal yourself! How long do I boil it?",
+"I've never once got the salt right. Today, perhaps!",
+"My last soup made a mighty warrior weep."
+]
+},
+"check/cooking/worked": {
+"man": [
+"It's not burnt! The heavens are with me!",
+"Golden Crust, Final Form! Careful, it's hot.",
+"I seasoned it with my soul. And some pepper.",
+"I shall cook this again on my day of glory.",
+"Sizzling Comet Pan, victorious! Who's got the spoons?"
+],
+"woman": [
+"That's the very flavour I saw in my dream!",
+"Let every cook in the land hear of me!",
+"Supreme Flavour, complete! I've burnt my tongue, but complete!",
+"I never left the pot. Not even to pose.",
+"I've cooked something worthy of a coronation!"
+]
+},
+"check/cooking/failed": {
+"man": [
+"My flames were too mighty for supper.",
+"Eternal Stew, you have fallen! I'll scrape the pan.",
+"Don't eat it! I'll bear this one alone.",
+"I was posing, and it boiled over.",
+"So much salt. I thought it would be heroic."
+],
+"woman": [
+"Phoenix Roast, rise again! Please? You're only a bit black.",
+"I've ruined it. Have my bread, all of you.",
+"Forgive me, noble ingredients. You deserved a real cook.",
+"The pan has won. I'll be scrubbing until dawn.",
+"Supreme Flavour, curdled! I took my eyes off the milk."
+]
+},
+"check/crafting/likely": {
+"man": [
+"Hammer of Heaven, descend! Mind your fingers, everyone.",
+"This nail has waited its whole life for me.",
+"I built my own training dummy. It still stands!",
+"Bring me rope! I know the hero's knot!",
+"Nail by nail, I'll make it worthy of a castle!"
+],
+"woman": [
+"Thousand Nail Barrage! I've got six. Six will do.",
+"I made my first sword from a fence post.",
+"I know how the joints should go. I was born knowing!",
+"Would a hero use glue? This one does.",
+"Saw, be my sword today! And stay on the line."
+]
+},
+"check/crafting/risky": {
+"man": [
+"My wooden sword fell apart. I made that, too.",
+"I'm the chosen one, but not for carpentry.",
+"Stay back! My hammer's head is a bit loose.",
+"Timberwolf Saw Slash! It always goes crooked halfway.",
+"I built a throne, and it folded up with me in it."
+],
+"woman": [
+"Oh hammer, choose me! Just this once!",
+"I only know one knot, and it comes undone.",
+"Splinter Storm! No, that's what I don't want.",
+"I once sawed through the bench as well. Be warned.",
+"Is it still heroic if my joints are wonky?"
+]
+},
+"check/crafting/worked": {
+"man": [
+"Ultimate Knot, sealed! I don't know how to undo it.",
+"One day they'll bring visitors to see that joint.",
+"I felt the wood listen to me.",
+"Timberwolf Saw Slash, a triumph! There's sawdust up my nose.",
+"I planed it smooth! Go on, stroke my masterpiece!"
+],
+"woman": [
+"Hammer of Dawn, rest now. I'll oil you tonight.",
+"Go on, pull the rope. It will never yield!",
+"I sanded the edges. Only villains leave splinters.",
+"Sawn as straight as a hero's sword! Look!",
+"So it was a hammer I was meant to wield!"
+]
+},
+"check/crafting/failed": {
+"man": [
+"My hammer has lost its holy power!",
+"Iron Nail Judgement! It bent. They all bent.",
+"I forgot the pegs! How could I forget the pegs?",
+"Leave me with my shame. I'll sweep up the sawdust.",
+"Timberwolf Saw Slash, jammed! The saw's stuck fast."
+],
+"woman": [
+"The rope gave way, like a traitor!",
+"I named it before the glue was dry. That cursed it.",
+"Eternal Joint, undone! I knew it needed another peg.",
+"Give me more nails! This can't be how it ends!",
+"My planks have deserted me, one after another!"
+]
+},
+"check/doctor/likely": {
+"man": [
+"Healing Palm of the Sun! Let me warm my fingers.",
+"Bandages, to me! Your champion needs you!",
+"I count the pulse aloud. Please don't talk to me.",
+"I'd give up a dragon for one good cure.",
+"Breath of the Phoenix! It's mostly peppermint balm."
+],
+"woman": [
+"Holy Bandage Whirlwind! Round and round, not too tight.",
+"I learned splints for the day a comrade falls.",
+"Courage, patient! My stitches are small and mighty.",
+"Merciful Hand of Dawn! I'll warm the medicine up a little.",
+"Be still, brave patient. You're in a champion's care."
+]
+},
+"check/doctor/risky": {
+"man": [
+"Seal of Recovery! Which side of the plaster is sticky?",
+"I swore to save people. I never learned to stitch.",
+"Blood makes me dizzy. Tell nobody, and pass the bandage.",
+"Breath of the Phoenix! Does one rub it in or drink it?",
+"My bandages always fall off at the grandest moment."
+],
+"woman": [
+"Let the fever jump to me instead! I'm ready!",
+"I can't find a pulse. Has destiny hidden it?",
+"Angel's Needle! Oh dear, I can't get it threaded.",
+"I've only bandaged a broom. It was a noble broom.",
+"Merciful Hand of Dawn! Why won't my fingers stop shaking?"
+]
+},
+"check/doctor/worked": {
+"man": [
+"Live, and tell them who healed you!",
+"A cure! From these warrior's hands!",
+"I healed it. I really healed it. Give me a moment.",
+"Begone, evil fever! And you, drink plenty of water.",
+"I duelled a sickness, and I won!"
+],
+"woman": [
+"The pulse is strong! Strong as my destiny!",
+"So my hidden power was medicine all along!",
+"Miracle Bandage! Keep it dry for a week.",
+"I'd rather be sung of for healing than for battles.",
+"Do I get a healer's title now? Saint, perhaps?"
+]
+},
+"check/doctor/failed": {
+"man": [
+"Why won't my healing light come out?",
+"This sickness has beaten me. I demand a rematch!",
+"Miracle Salve, you were only goose fat.",
+"I wanted so much to be the one who cured it.",
+"I'd take its pain myself, if medicine worked that way."
+],
+"woman": [
+"My bandage came undone, and my vow with it.",
+"I'm going to study medicine tonight. All night!",
+"Merciful Hand of Dawn, you've failed! I'm out of bandages.",
+"The sickness laughed at my medicine! I heard it!",
+"I promised my patient a miracle. I shouldn't have promised."
+]
+},
+"check/intimidation/likely": {
+"man": [
+"Tremble! I've practised this glare in a bucket of water.",
+"Aura of Dread, unfold! Excuse me, coming through.",
+"I'll give it three seconds to surrender. Three!",
+"My evil laugh is ready. You may cover your ears.",
+"Do I start with the stare or the slow footsteps?"
+],
+"woman": [
+"Crimson Glare of Judgement! Nobody make me giggle.",
+"It's about to meet my dark side. I've got one!",
+"One step closer, then another. That's real menace.",
+"I'll frighten it gently. I'm on the side of good.",
+"Nightmare Stare, open! It works better if I don't blink."
+]
+},
+"check/intimidation/risky": {
+"man": [
+"I can't look wicked. I'm too pure for this!",
+"Dreadful Gaze of the Abyss! What if I blink?",
+"I sound so menacing in my head. Only in my head.",
+"My growl starts deep, then it wobbles.",
+"I've never frightened anything bigger than a pigeon."
+],
+"woman": [
+"What if it glares back? I haven't got a second glare.",
+"I fight for justice. Can I really do menacing?",
+"Glare of the Black Sun! Which eyebrow goes down?",
+"Menace, rise within me! It's usually asleep at this hour.",
+"Villains make looming look so easy! Do I lean forward?"
+]
+},
+"check/intimidation/worked": {
+"man": [
+"It saw the dragon inside me!",
+"It yielded! Mercy is granted! Freely granted!",
+"Dread Aura, sealed! Phew, frowning makes my head ache.",
+"Was I too frightening? I'd still like to be liked.",
+"Dreadful Gaze of the Abyss, close! It's safe to look now."
+],
+"woman": [
+"That glare took me years and a hand mirror.",
+"Fall back, darkness! I've finished scaring it.",
+"They called my scowl adorable. Ask it now!",
+"I didn't even need the evil laugh! I'd saved it up.",
+"Be at ease, frightened one. I only threaten for justice."
+]
+},
+"check/intimidation/failed": {
+"man": [
+"It didn't tremble. Not even a little tremble!",
+"Perhaps I'm just too noble to be scary.",
+"I said beware twice. Should I have said it thrice?",
+"I shook my fist so hard, and it simply waited.",
+"I gave it my darkest chuckle. It must've thought me friendly."
+],
+"woman": [
+"How dare it stay calm! I was being terrifying!",
+"So it doesn't dread me at all. A worthy rival!",
+"Nightmare Stare, broken! It outstared me!",
+"My menace needs work. I'll practise on a scarecrow.",
+"I said surrender, and it acted as if I'd said good morning!"
+]
+},
+"check/leadership/likely": {
+"man": [
+"Follow my finger! It points to glory, and slightly left.",
+"I've waited years to shout advance! May I?",
+"Formation of the Seven Comets! Just spread out a bit.",
+"Trust my orders, and I'll bring you all home.",
+"Thunder Vanguard, form up! Tallest at the back."
+],
+"woman": [
+"Comrades, your captain has awakened! Listen closely.",
+"I've drawn our formation in the dirt a hundred times.",
+"Wait for my signal! The signal is me shouting charge.",
+"You're the finest squad a legend ever led! Stand tall!",
+"Speak up if my order's unclear. Great commanders listen."
+]
+},
+"check/leadership/risky": {
+"man": [
+"Advance! Or wait. Which is the better order?",
+"Grand Strategy, Eagle's Wing! I forget who's the left wing.",
+"I've always been the lone wolf. Commanding is harder.",
+"What does a commander do if you all have better ideas?",
+"Generals sound so certain. How do they get so certain?"
+],
+"woman": [
+"I can shout charge. That's all the command I've got.",
+"Royal Command! Does anybody ever listen to me?",
+"What if I lead you wrong? I couldn't bear it.",
+"My orders rhyme when I'm nervous. Follow them anyway!",
+"Sunburst Formation! I've only tried it with acorns."
+]
+},
+"check/leadership/worked": {
+"man": [
+"So this is how a commander feels. I've gone all wobbly.",
+"Your captain salutes you! At ease, my brave ones.",
+"Thunder Vanguard, dismissed! Go and stretch your legs.",
+"We moved as one! I got a shiver down my back!",
+"You were all magnificent! I'm handing out medals tonight!"
+],
+"woman": [
+"They'll carve our formation on a palace wall!",
+"Not a single order wasted! I'm so proud of us!",
+"Royal Command, fulfilled! Now I'm terribly hoarse.",
+"I used to dream of fighting alone. Leading you is better.",
+"Sunburst Formation, glorious! Is everyone still here? One, two..."
+]
+},
+"check/leadership/failed": {
+"man": [
+"My orders were so grand that nobody could follow them.",
+"Retreat! I mean, regroup! Regroup sounds better.",
+"I said left and pointed right. Forgive your captain!",
+"I was commanding an army of thousands. I forgot it's us.",
+"Will you still follow me tomorrow? Please say yes."
+],
+"woman": [
+"Grand Strategy, collapsed! I talked too long, didn't I?",
+"Strip me of my command! Gently, though.",
+"You deserved a real general. You got my speech.",
+"Sunburst Formation, scattered! Come back, everyone!",
+"I wanted to lead us to triumph, not into this muddle!"
+]
+},
+"check/lore/likely": {
+"man": [
+"The ancient scrolls speak of this! Page nine, I think.",
+"Eye of Forgotten Ages, open! I do need more light.",
+"I've read this legend so often, the book fell apart.",
+"Old writings always hide a riddle. I was made for riddles!",
+"Archive of the Stars, unlock! It's under D, for doom."
+],
+"woman": [
+"Prophecies are my favourite reading. Leave this to me.",
+"Ancient Tongue, obey! I'll sound it out slowly.",
+"I check all the old books for mentions of me.",
+"Quiet, please! I'm calling up the third chapter.",
+"I read a little history each night. Destiny requires it."
+]
+},
+"check/lore/risky": {
+"man": [
+"Wisdom of the Ancients! It's on the tip of my tongue.",
+"Old letters resist me. I mix up half of them.",
+"What if the legend isn't about me at all?",
+"I'd give my supper to have finished that history book.",
+"Archive of the Stars! My history's all out of order."
+],
+"woman": [
+"Speak, dusty memory! I read that book half asleep.",
+"I may have invented this legend myself. I do that.",
+"The book said beware. Beware of what, though?",
+"I can only guess the old word. Guessing may doom us.",
+"Ancient sages, whisper louder! I can't recall the ending!"
+]
+},
+"check/lore/worked": {
+"man": [
+"It was all in the legend, and I remembered!",
+"All those nights with a candle and a history book! Worth it!",
+"Forbidden Knowledge, unlocked! Now I've got a headache.",
+"I understood the ancients! Me! A sage!",
+"Quick, write in the margin that I was right!"
+],
+"woman": [
+"Librarians of the realm, I'll return that book now!",
+"All Seeing Scholar, victorious! It was in the footnotes.",
+"They laughed at me for believing old stories. I still believe!",
+"Scroll of a Hundred Reigns, deciphered! My eyes need a rest.",
+"I read that chronicle nine times, for the battles! It paid!"
+]
+},
+"check/lore/failed": {
+"man": [
+"The legend lied to me! Or I skipped a line.",
+"Library of Eternity, closed! I can't remember another word.",
+"I was so sure the prophecy meant this.",
+"Archive of the Stars, collapsed! I muddled two dynasties.",
+"I quoted the ancients with such confidence. I was wrong."
+],
+"woman": [
+"Who writes a legend and leaves out the useful part?",
+"I confused history with my own daydreams again.",
+"I want my book back. I'll read it properly.",
+"Sacred Text, forgive me! I folded your corners, too.",
+"So much ancient wisdom, and I only remembered the pictures."
+]
+},
+"check/magic/likely": {
+"man": [
+"Power, rise! My ears always pop when it does.",
+"My sealed magic may come out now. Slowly, please.",
+"Stand where you can see my spell! It's a good one.",
+"Eternal Arcana, Gate Seven! I'll do the short chant.",
+"Crimson Sigil, awaken! Somebody count to ten for me."
+],
+"woman": [
+"Oh ancient power, it's me again! I've got a spell!",
+"Starfall Incantation! Mind your eyebrows, everyone.",
+"This spell took me three winters. It's going to be beautiful.",
+"You needn't chant along. You may, though.",
+"The seal on my left hand is tingling! It's time!"
+]
+},
+"check/magic/risky": {
+"man": [
+"Seal, release! It sometimes sticks, this seal.",
+"Will the magic answer, or did I imagine it?",
+"So much power! I can barely remember the chant!",
+"If dark magic takes me over, pinch me hard.",
+"Stay with me, magic! Don't run out halfway again."
+],
+"woman": [
+"Chant of the Void! It has nine lines. I have six.",
+"My spells come out sideways. Keep away from my sides.",
+"I believe in my magic! Would you believe in it, too?",
+"What if I'm ordinary, and the spell can tell?",
+"Arcane Tempest! Gosh, I hope it's a small one."
+]
+},
+"check/magic/worked": {
+"man": [
+"It's real! My magic is really real!",
+"Eternal Arcana, closed! My tongue's gone numb from chanting.",
+"Even I didn't expect the spell to be so good!",
+"I'll wrap up my spell hand tonight. It's too powerful.",
+"Crimson Sigil, sealed again! I'm tingling down to my toes."
+],
+"woman": [
+"All those years of chanting at the moon! It heard!",
+"Starfall Incantation, perfect! Are your ears ringing too?",
+"Did you feel my magic go by? Wasn't it lovely?",
+"Veil of Seven Moons, parted! I need a biscuit.",
+"My spell came out beautifully! It even had a flourish!"
+]
+},
+"check/magic/failed": {
+"man": [
+"My magic didn't answer. I called it so nicely.",
+"An enemy sorcerer must have blocked my spell!",
+"Arcana, hear me! Arcana? Hello?",
+"I chanted it backwards. I always mix up the middle.",
+"Leave me here with my spent magic. No, don't really."
+],
+"woman": [
+"The spell slipped away, just as I felt it coming.",
+"Void Chant, broken! I bit my tongue.",
+"Perhaps the stars are busy. They'd never refuse my spell.",
+"I still have magic! Tell me I still have magic!",
+"I waved too grandly, and the spell flew off."
+]
+},
+"check/melee/likely": {
+"man": [
+"Come, worthy foe! You may have the opening blow!",
+"Comet Crash Combo! I'll start from the left.",
+"I've been winning this duel in my head all morning.",
+"Stand aside, friends! A duel is one against one!",
+"I always bow to an opponent. Then I hit hard."
+],
+"woman": [
+"Have at you! I've got plenty of swings in me!",
+"Valkyrie's Wrath! Let me just crack my knuckles.",
+"Look at me, foe! I never strike from behind.",
+"This fight deserves music. Drum on something!",
+"I shout the attack, then I hit. It's only polite."
+]
+},
+"check/melee/risky": {
+"man": [
+"Comet Crash Combo! I only remember the opening blow.",
+"It may be the stronger fighter. Good. That's how legends go.",
+"I don't know how to block. I only learned attacks.",
+"Will you say I fought well? Even if I don't?",
+"Meteor Charge! I never know how to stop."
+],
+"woman": [
+"I want to run. I'm going to hit it instead.",
+"Valkyrie's Wrath! My elbow's still sore from practice.",
+"This could be my tragic defeat. Have a blanket ready.",
+"I've only beaten straw men. They were very tough straw men.",
+"Swing wide, miss, fall over. Please, not that again!"
+]
+},
+"check/melee/worked": {
+"man": [
+"Victory! And I shouted the attack at the right time!",
+"Let's be rivals forever! That was a glorious fight!",
+"Comet Crash Combo, flawless! Oof, my poor wrist.",
+"That blow has been waiting in me for years!",
+"I hit it! Did it sound as good over there?"
+],
+"woman": [
+"I struck for justice! And a little bit for me.",
+"I kept my eyes open when I struck! Both of them!",
+"Silver Tempest Strike! I put my back into that one.",
+"A clean blow, and with my best war cry!",
+"Yield with honour, brave foe! You made me sweat!"
+]
+},
+"check/melee/failed": {
+"man": [
+"Comet Crash Combo, countered! I hadn't finished shouting it.",
+"Defeat? Me? There must be a second round!",
+"Too much spinning, not enough hitting. I got dizzy.",
+"Meteor Charge, stopped! I ran straight past it.",
+"It knocked the battle cry clean out of me!"
+],
+"woman": [
+"Valkyrie's Wrath, spent! I want my blanket and some soup.",
+"Take this duel, foe. The next is mine!",
+"Why does losing a fight feel so small and ordinary?",
+"Silver Tempest Strike, blown out! I swung too early.",
+"I fought it with all my might. I need more might."
+]
+},
+"check/mining/likely": {
+"man": [
+"Earth Splitting Fang! I'll just spit on my palms.",
+"Tap, tap, listen. The stone is confessing its weakness.",
+"Rock, your thousand year sleep is over!",
+"I'll dig until I strike gold or glory!",
+"Bedrock Breaker! Let me find some good footing."
+],
+"woman": [
+"Deep Earth Drill! Cover your eyes, there'll be grit.",
+"I adore mining. You come out looking like a warrior.",
+"Should I shout timber for rocks? I'm going to.",
+"My shovel is a sacred blade! It's just a wide one.",
+"Canyon Carver, descend! Who wants to carry the rubble?"
+]
+},
+"check/mining/risky": {
+"man": [
+"Quake Fang! Do I use the flat end or the pointy?",
+"I've never broken a rock. I've only challenged them.",
+"Rock outlives kings. What chance has my pickaxe?",
+"Bedrock Breaker! The pickaxe always twists in my grip.",
+"What if the stone doesn't care who's chosen?"
+],
+"woman": [
+"Thunder Pick! It's heavier than I imagined.",
+"I never know which rock is holding up the rest.",
+"Props! Don't miners use props? Has anybody got props?",
+"Canyon Carver! My pickaxe got stuck last time.",
+"Should I dig down or sideways? A champion ought to know!"
+]
+},
+"check/mining/worked": {
+"man": [
+"The earth itself has surrendered to my pickaxe!",
+"Quake Fang, sheathed! I've got gravel in my ears.",
+"Did you hear that crack? Glorious! I want another!",
+"I'm keeping a pebble from this. For my museum.",
+"Bedrock Breaker, success! Mind the loose stones, comrades."
+],
+"woman": [
+"Rubble! I, alone, have made rubble!",
+"Deep Earth Drill, complete! Is there grit in my eyebrows?",
+"One mighty crack, and the stone knelt to me!",
+"I hit the weak spot! I really can see them!",
+"Call me Breaker of Mountains! At least until supper."
+]
+},
+"check/mining/failed": {
+"man": [
+"The stone mocks me! Not even a crack!",
+"Earth Splitting Fang, blunted! My teeth are still rattling.",
+"So rock is my one weakness. I did wonder.",
+"The earth won't open for me! It's jealous!",
+"Bedrock Breaker, broken! All I've made is dust."
+],
+"woman": [
+"My pickaxe bounced! It bounced off like a pea!",
+"I shouted at the rock, and only pebbles came.",
+"Thunder Pick, silenced! I've got a blister coming.",
+"I'll come back with a bigger shovel! I swear it!",
+"Canyon Carver, stuck! Help me pull the pickaxe out!"
+]
+},
+"check/nature/likely": {
+"man": [
+"Forest, lend me your strength! And a few leaves.",
+"Emerald Guardian, awaken! Mind the nettles, everyone.",
+"I talk to roots. They're excellent listeners.",
+"Moss grows where great warriors rest. I'll gather some.",
+"Breath of the Evergreen! I'll crush some pine needles."
+],
+"woman": [
+"Bloom at my command! Or in spring, whichever's sooner.",
+"Thorned Rose Technique! Who's got gloves?",
+"Flowers turn to me, not the sun! Watch them!",
+"I can taste the season in the soil. It's a gift.",
+"I press rare leaves under my mattress. I know my plants."
+]
+},
+"check/nature/risky": {
+"man": [
+"Speak to me, roots! Oh, they've gone quiet.",
+"I swore to protect a daisy. It wilted in a week.",
+"If I eat the wrong berry, carry me home nobly.",
+"Breath of the Evergreen! Is it even the season for it?",
+"I water my plants with such passion. They drown."
+],
+"woman": [
+"Thorned Rose Technique! It's the thorns I'm worried about.",
+"I don't know plants. I'm more of a winter warrior.",
+"The forest hasn't chosen me yet. I asked it twice.",
+"Garland of the Moon! I've only ever grown cress.",
+"I can't tell if a root's asleep or dead. Awaken, root!"
+]
+},
+"check/nature/worked": {
+"man": [
+"One humble root has saved us! I salute it!",
+"I trusted the leaves, and the leaves trusted me!",
+"Plant a tree here! An oak, for my greatness!",
+"Breath of the Evergreen! I'll smell of pine all week.",
+"I crushed those leaves for justice, and they answered!"
+],
+"woman": [
+"Crown me with ivy! I've mastered the green arts!",
+"The soil answered me! Ooh, it's under my nails.",
+"Thank you, small leaf. You fought like a giant.",
+"Garland of the Moon, complete! There's a petal in my ear.",
+"That root heard my plea! I'll plant two more in thanks."
+]
+},
+"check/nature/failed": {
+"man": [
+"Betrayed by a leaf! I thought we were allies!",
+"Oh, cruel roots! I dug you up so gently.",
+"That was parsley. I called upon the might of parsley.",
+"The forest spoke, and I misheard it.",
+"Breath of the Evergreen, stale! My pine needles were too dry."
+],
+"woman": [
+"I'll apologise to the roots. They weren't ready.",
+"Garland of the Moon, wilted! I squeezed the stems too hard.",
+"I commanded the roots to fight! They just stayed roots.",
+"Forest, have I offended you? I never step on daisies!",
+"Petal Storm, over! I've only made a mess of leaves."
+]
+},
+"check/negotiation/likely": {
+"man": [
+"Let us parley! I've rehearsed both sides of it.",
+"Golden Tongue, awaken! I'll open with a compliment.",
+"I'll offer my eternal friendship! That's worth plenty.",
+"What does it long for? Then I'll know my price.",
+"Handshake of Eternal Truce! Let me dry my palm."
+],
+"woman": [
+"Silver Tongue Barrage! Let me just count our coins.",
+"I bargain with honour, and a lot of pointing.",
+"Would a favour from the chosen one seal the bargain?",
+"I never haggle over justice. Anything else, I'll haggle.",
+"Scales of Justice, weigh our offer! I'll round it up."
+]
+},
+"check/negotiation/risky": {
+"man": [
+"I always offer too much. It feels so noble.",
+"Golden Tongue! It gets tied when there's money involved.",
+"What if my eternal friendship isn't worth anything?",
+"Someone kick me if I offer it all our gold.",
+"Can one bargain on one's knees? Gloriously, I mean?"
+],
+"woman": [
+"My terms are pure and noble. It'll never agree.",
+"Diplomat's Radiance! How much is too much for a bribe?",
+"I want to make peace, and I already feel like shouting.",
+"They always see how badly I want the bargain!",
+"Scales of Justice! I'm hopeless at sums."
+]
+},
+"check/negotiation/worked": {
+"man": [
+"Golden Tongue, rest! You've earned some jam.",
+"The pact is sealed! Ought we to swear on something?",
+"I talked the price down! Me, a simple champion!",
+"Handshake of Eternal Truce! My hand's gone all warm.",
+"I held out for one more coin, and I got it!"
+],
+"woman": [
+"A treaty! My own treaty! Who's got ink?",
+"Diplomat's Radiance, flawless! We can still afford buns.",
+"I haggled like a dragon guarding its gold!",
+"I want that bargain read aloud in the town square!",
+"Scales of Justice, balanced! Let me just count the change."
+]
+},
+"check/negotiation/failed": {
+"man": [
+"Golden Tongue, tarnished! I shouldn't have mentioned the money.",
+"I made a grand offer. It wanted a sensible one.",
+"How do kings bargain? I ran out of words!",
+"No deal, no treaty, no parade. I'm sorry, comrades.",
+"Handshake of Eternal Truce, ignored! I held my hand out and everything."
+],
+"woman": [
+"The talks have collapsed! I was going to be so gracious.",
+"I asked for the moon. I should've asked for half.",
+"Diplomat's Radiance, dimmed! My mouth's gone all dry.",
+"My honour wouldn't bend, and neither would its price.",
+"Scales of Justice, tipped over! I added it up wrong."
+]
+},
+"check/ranged/likely": {
+"man": [
+"Comet of Certain Doom! Which way's the wind blowing?",
+"I see the mark, and the mark sees its fate!",
+"One eye shut. This is my deadliest face.",
+"Distance means nothing to a falling star! Nor to me!",
+"Count the paces for me, comrade! I want to boast later."
+],
+"woman": [
+"Falcon's Judgement! Nobody bump my elbow.",
+"I can hit a plum off a wall at sunset.",
+"Wind, bow your head! I'm taking aim.",
+"Further back! A great shot needs some distance!",
+"I'll wait for the wind. Even lightning picks its moment."
+]
+},
+"check/ranged/risky": {
+"man": [
+"Fly true, I beg you! I'm a close combat champion!",
+"Comet of Certain Doom! Well, of possible doom.",
+"The wind's my sworn enemy. It's been waiting for this shot.",
+"I squint with the wrong eye. I can't help it.",
+"If I miss, act as if I meant to warn it."
+],
+"woman": [
+"Everyone get low! My shots have minds of their own.",
+"Falcon's Judgement! The falcon's a bit shortsighted.",
+"I hit a target at practice. It was my neighbour's.",
+"So far away! Stars, lend me your eyes!",
+"My fingers always let go too soon. Patience, fingers!"
+]
+},
+"check/ranged/worked": {
+"man": [
+"Bullseye! The heavens drew a line, and I followed it!",
+"The wind tried to stop my shot. The wind failed!",
+"I didn't shut my eyes and wish. I aimed!",
+"Skyline Piercer, struck home! My fingers are still humming.",
+"Not a finger's width off! I hope the stars were watching!"
+],
+"woman": [
+"Falcon's Judgement, delivered! My shoulder's complaining a bit.",
+"Measure that distance! I want it carved somewhere!",
+"I'm the Eye of the Distant Star! I never miss!",
+"It hit! It hit! Ahem. As I foresaw.",
+"Even from the horizon, I'd have hit it!"
+]
+},
+"check/ranged/failed": {
+"man": [
+"It sailed past in glory, but it did sail past.",
+"Comet of Certain Doom, lost! Now I've got to find it.",
+"I was picturing the cheering when I let go.",
+"The wind cheated! I demand a fair shot!",
+"I aimed for the stars. I should've aimed lower."
+],
+"woman": [
+"Missed! My eagle eye must be the other one.",
+"Falcon's Judgement, astray! I do hope nobody lives over there.",
+"So near! Another inch, and they'd have wept with joy!",
+"Bring me a thousand targets! I'll practise until moonrise!",
+"I aimed with my eyes closed. It always works in stories."
+]
+},
+"check/roguery/likely": {
+"man": [
+"I am the shadow of a shadow. Mind the twigs.",
+"For justice, I'll be sneaky. Only for justice!",
+"I've a false title ready for this. Three, actually.",
+"I can be silent. I've been saving it up.",
+"Veil of Midnight! Nobody sneeze while I'm sneaking."
+],
+"woman": [
+"Midnight Cat Step! Toe, heel, toe, heel.",
+"They'll call me the Velvet Phantom! Hush, I'm sneaking.",
+"This lie is so beautiful, I nearly believe it.",
+"I pick locks with a hairpin, like a masked countess.",
+"Distract it, comrades! Sing something! I'll slip by unseen."
+]
+},
+"check/roguery/risky": {
+"man": [
+"Shadow Step! My shoes squeak a little.",
+"I can't sneak without humming my own music.",
+"A champion, telling fibs? I'll trip over my tongue.",
+"Darkness, cloak me! I'm terrible at hiding.",
+"Veil of Midnight! I always get hiccups when I sneak."
+],
+"woman": [
+"Velvet Phantom, vanish! Am I still here? I am, aren't I?",
+"I whisper as loudly as I shout. Everybody says so.",
+"My conscience is too bright for cheating! It'll show!",
+"Do thieves need a secret knock? I haven't got one!",
+"I'm no good in disguise. I always want the credit."
+]
+},
+"check/roguery/worked": {
+"man": [
+"It never sensed me! I was one with the gloom!",
+"Phantom Fingers, vanish! I feel I owe it an apology.",
+"I lied for justice, and it worked! I'm sweating.",
+"I sneaked in silence! Now may I shout?",
+"Veil of Midnight, lifted! You can all breathe again."
+],
+"woman": [
+"The Velvet Phantom strikes! I should've dropped a rose.",
+"Midnight Cat Step, perfect! My toes are killing me.",
+"What a dark talent I have! I'll only cheat villains.",
+"Such sly fingers! Are these truly mine?",
+"A master of disguise walks among you! It's me!"
+]
+},
+"check/roguery/failed": {
+"man": [
+"It noticed me! I shine too brightly for sneaking.",
+"Shadow Step, exposed! It was my stomach rumbling.",
+"I sneaked up, then announced myself. Why did I do that?",
+"My lie had a dragon in it. That was too much.",
+"Veil of Midnight, torn! I trod on a twig."
+],
+"woman": [
+"Unmasked! The Velvet Phantom is undone!",
+"I whispered my secret plan too loudly.",
+"Sneaking is beneath me. Also, I'm bad at it.",
+"I told a splendid lie, then corrected it. Out of honour.",
+"Silk Shadow Swindle, foiled! My bootlace gave me away."
+]
+},
+"check/smithing/likely": {
+"man": [
+"Forge Fire, dance for me! Who's on bellows?",
+"Metal has a will. Mine is louder!",
+"Strike, turn, strike! Hammering is just like sword practice!",
+"I'll find where the metal's thin. Even iron has a weakness.",
+"I tried to forge my own sacred sword. I understand metal!"
+],
+"woman": [
+"Listen to the iron ring. It's humming my battle hymn!",
+"Would you like to see me bend iron? I'd like it, too!",
+"Steel only bends for the worthy. So, stand back!",
+"Three taps to wake the iron, then one mighty blow!",
+"I'll coax it with heat, then finish it with thunder!"
+]
+},
+"check/smithing/risky": {
+"man": [
+"Forge Fire! Will it melt or just get cross?",
+"I only know how to hit metal. Bending's another matter.",
+"My holy sword came out like a spoon. I forged it myself.",
+"How red is red hot? The smith despairs of me.",
+"Molten Fang! I've only ever hammered horseshoes. Flat ones."
+],
+"woman": [
+"Hammer, find the metal and not my thumb!",
+"Anvil of the Gods! I've only got a little file.",
+"Iron has more pride than I do. It won't bend.",
+"I flinch when sparks fly. A dragon slayer, flinching!",
+"I'm good with finished swords. Making metal behave is different."
+]
+},
+"check/smithing/worked": {
+"man": [
+"It bent! I was more stubborn than iron!",
+"I felt the steel say yes! Truly, I felt it!",
+"Now I'll forge that holy sword! Clear me an anvil!",
+"Molten Fang, tempered! My eyebrows feel a bit singed.",
+"The metal moved when I struck! It was like shaping lightning!"
+],
+"woman": [
+"Iron obeys me! Warn the blacksmiths!",
+"Dragonfire Anvil, triumphant! There's soot up my nose.",
+"My file sang, and the metal wept! It was beautiful!",
+"I struck while it glowed, just as the ballads say!",
+"Metalwork is thrilling! Has it always been this thrilling?"
+]
+},
+"check/smithing/failed": {
+"man": [
+"Forge Fire, out! I waited too long, and it went cold.",
+"I hammered to the beat of my own anthem. Wrong beat.",
+"The iron has won this round. I still respect it.",
+"Don't let the smith see this! They think I'm gifted.",
+"I bent it, and bent it back, and now it's sulking."
+],
+"woman": [
+"Too many sparks, too little sense. I got carried away.",
+"Dragonfire Anvil, cooled! I've worn my poor file smooth.",
+"I wanted a graceful curve. I hammered out a zigzag.",
+"Metal, why do you resist me? I believed in you!",
+"Crucible of Stars, gone cold! I forgot the bellows."
+]
+},
+"check/spirit/likely": {
+"man": [
+"Hear me, heavens! It's your champion, calling from the road!",
+"I pray loudly, so the gods needn't strain their ears.",
+"Ancestors, gather round! I want you to see this.",
+"I've written my own prayer. It has a chorus.",
+"Spirits of fallen warriors, march with me! I'm calling you!"
+],
+"woman": [
+"Seraph's Hymn, descend! Hats off for the prayer, everyone.",
+"The gods and I speak nightly. I do most of it.",
+"Come forth, kindly spirits! Only the kindly ones!",
+"I'll pray for it as I'd pray for a comrade.",
+"Can you feel that chill? My guardian spirit's listening."
+]
+},
+"check/spirit/risky": {
+"man": [
+"Gods, are you awake? Your champion's in a bit of trouble.",
+"Pillar of Sacred Light! It only flickered at the shrine.",
+"What if I call a spirit and the wrong one comes?",
+"I asked heaven for a sign yesterday. I'm still waiting.",
+"Bell of the Seventh Heaven! I haven't visited the shrine lately."
+],
+"woman": [
+"I always boast in my prayers. They'll never answer that.",
+"Seraph's Hymn! I only know the humming part.",
+"Guardian spirit, don't be shy! Not in front of everyone!",
+"Is it two bows and a clap, or two claps?",
+"I'm not holy. I'm only very, very sincere."
+]
+},
+"check/spirit/worked": {
+"man": [
+"The gods answered me! Me, by the roadside!",
+"Pillar of Sacred Light, it is done! My knees are numb.",
+"I prayed, and heaven said yes! I'm going to cry.",
+"Return to your rest, noble spirits! Thank you for coming!",
+"I felt a ghostly hand on my shoulder. It was proud!"
+],
+"woman": [
+"I've been blessed! Do I glow? Look closely!",
+"Seraph's Hymn, answered! I owe the shrine some cakes.",
+"My guardian spirit is real! I always saved it a seat.",
+"Ring a temple bell! Heaven has picked our side!",
+"Wings of Benediction! The little hairs on my neck stood up."
+]
+},
+"check/spirit/failed": {
+"man": [
+"Heaven, I'm your champion! Why won't you answer?",
+"Pillar of Sacred Light, gone out! I knelt for nothing.",
+"The spirits came, saw it was me, and went home.",
+"Perhaps I prayed to the god of something else.",
+"I'll sweep the shrine for a month! Forgive me, gods!"
+],
+"woman": [
+"Seraph's Hymn, unheard! Was I mumbling?",
+"Is it a test? Gods, is this silence a test?",
+"I demanded a miracle. One ought to ask nicely.",
+"My guardian spirit must be guarding somebody else.",
+"Wings of Benediction, folded! Did I forget the incense?"
+]
+},
+"check/survival/likely": {
+"man": [
+"I've slept on bare rock to toughen up. I'm ready.",
+"No tracks can hide from me! I'll crouch and squint.",
+"One spark, and I'll raise a fire worthy of a dragon!",
+"I tie my snares with a secret warrior's knot.",
+"Trail of the Lone Wolf! I'll check the mud for prints."
+],
+"woman": [
+"I wet my finger, I raise it, and the wind confesses!",
+"I practised surviving in the garden. Nine nights, no blanket!",
+"The trail calls to me! Walk behind, and don't scuff it.",
+"Clouds always show me their plans. I'm their chosen reader.",
+"Ember of the Frontier, catch! I'll shield it from the wind."
+]
+},
+"check/survival/risky": {
+"man": [
+"I vowed to live on roots and rain. I lasted until lunch.",
+"My campfires go out when I make speeches at them.",
+"I can track anything, if it walks through fresh snow.",
+"Trail of the Lone Wolf! I keep finding my own footprints.",
+"My tent fell on me once. I fought it until morning."
+],
+"woman": [
+"Stars, guide me! I only know the big one.",
+"Huntress of the Silver Moon! I've tangled my own snare.",
+"I can rub two sticks together. They just get warm.",
+"I'm brave in the wilderness until it gets dark.",
+"Is it red sky for storms, or for good weather?"
+]
+},
+"check/survival/worked": {
+"man": [
+"Behold my fire! Come and warm your mortal hands!",
+"The wilderness tested me, and I passed! Is there a badge?",
+"North was exactly where I pointed! I pointed so proudly!",
+"Let the wolves howl! I could camp anywhere now!",
+"Camp of the Undefeated, built! Who wants the dry side?"
+],
+"woman": [
+"The wilds have crowned me! I'd still like a bed tonight.",
+"Huntress of the Silver Moon, triumphant! I'm covered in burrs.",
+"Let me live in a cave for a year! I'm ready!",
+"Ember of the Frontier, blazing! Who's got something to toast?",
+"My snare worked, and I'm not the one in it!"
+]
+},
+"check/survival/failed": {
+"man": [
+"The wilderness has cast me out! I thought we were kin!",
+"Fire, why did you forsake me? I fed you my best twigs!",
+"I tied the snare backwards. The loop goes under. Under!",
+"I struck the flint like a sword, and now it's chipped.",
+"I said north with such authority. It was south."
+],
+"woman": [
+"How can I be a hermit? I can't light a fire!",
+"Teach me to track, somebody! I'll be a humble pupil!",
+"Ember of the Frontier, smothered! I piled on too many twigs.",
+"My snare caught my own foot! A worthy trap, at least.",
+"The wind betrayed me! It swore it was blowing east!"
+]
+},
+"check/tailoring/likely": {
+"man": [
+"Needle of Ten Thousand Stars! Somebody lick the thread for me.",
+"A needle's only a very small sword. I'm ready!",
+"I sewed my own battle banner. It only frayed a little.",
+"Double stitches! Nothing less is worthy of us!",
+"I'll hem it with gold thread! Or brown. I've got brown."
+],
+"woman": [
+"Weaver of Fates, begin! Who's sitting on my scissors?",
+"I embroider a tiny star on all my mending. It's my crest.",
+"Measure, chalk, cut! I don't rush a masterpiece.",
+"Leather fights the needle. Good! I like a struggle!",
+"Silken Comet Stitch! I'll thread it on the third try."
+]
+},
+"check/tailoring/risky": {
+"man": [
+"Needle, don't bend on me! We're in this together!",
+"Needle of Ten Thousand Stars! I've dropped it, haven't I?",
+"I can only sew capes. It's one straight line.",
+"I've cut cloth with a sword. Scissors are trickier.",
+"Thimble of Valour, protect me! It's a bit loose."
+],
+"woman": [
+"Weaver of Fates! My thread's in a terrible knot.",
+"I challenged a sewing basket in my youth. It won.",
+"My stitches start tiny, then turn into great big leaps.",
+"Cut on the chalk, or beside it? Kingdoms may depend on this!",
+"I embroidered a phoenix, and they all said nice chicken."
+]
+},
+"check/tailoring/worked": {
+"man": [
+"Not one stitch astray! I'm a swordsman of thread!",
+"Needle of Ten Thousand Stars, rest! Back in the pincushion.",
+"Tug that seam with all your might! It's a champion's seam!",
+"I can sew! I want to make us all matching capes!",
+"I pricked my thumb and sewed on! Bravely!"
+],
+"woman": [
+"See my stitches! An empress would beg for them!",
+"Weaver of Fates, finished! There's thread stuck to my lip.",
+"I saved that scrap of cloth for greatness. Its day came!",
+"My seam's so fine that moonlight can't get through!",
+"They'll hang my needle in the great hall!"
+]
+},
+"check/tailoring/failed": {
+"man": [
+"I sewed it to my own cuff! What sorcery is this?",
+"Needle of Ten Thousand Stars, blunt! My thumb's full of holes.",
+"I cut too boldly. Cloth isn't an enemy. I forgot.",
+"I ran out of thread at the moment of triumph!",
+"Seam, I trusted you! You swore to hold!"
+],
+"woman": [
+"Weaver of Fates, unravelled! I forgot to tie the knot.",
+"I wanted embroidery fit for a palace. It's a tangle.",
+"Scissors, you traitors! That was the good side of the cloth!",
+"Let me unpick it all! I can still redeem myself!",
+"I sewed it inside out. With such passion, too."
+]
 }
 },
 "own": {

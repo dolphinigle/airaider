@@ -31,6 +31,8 @@ public sealed record Order(Standing As, Line From)
     public bool WeKnowTheRest { get; init; }
     /// <summary>The AI isn't asked for their words yet: whoever makes them says when (AskWords).</summary>
     public bool AsksNothing { get; init; }
+    /// <summary>The player's own person.</summary>
+    public bool IsYou { get; init; }
     public Seq<Lean> Leans { get; init; } = [];
     public Taste Taste { get; init; } = Taste.None;
 }
@@ -43,6 +45,21 @@ public sealed record Inborn(
     ImmutableSortedDictionary<Key<AttributeKind>, Amount> Attributes,
     ImmutableSortedDictionary<Key<Skill>, Star> Skills,
     Seq<Key<Trait>> Traits);
+
+/// <summary>What they became, with what they were born with.</summary>
+internal sealed record Grown
+{
+    public required Key<Skill> Main { get; init; }
+    public required Key<Background> Background { get; init; }
+    public required Attack Attack { get; init; }
+    public required Key<Style>? OtherStyle { get; init; }
+    public required Key<Archetype> Archetype { get; init; }
+    public required Look Look { get; init; }
+    public required FullName Name { get; init; }
+    public required Key<NameList> NameList { get; init; }
+    /// <summary>Which of the stories written for people like them, from 0.</summary>
+    public required int Story { get; init; }
+}
 
 /// <summary>A child of two of ours: thrown at the birth, and made into a unit when they come home grown up.</summary>
 public sealed record Ticket(Inborn Inborn, FullName Name, Key<NameList> NameList);

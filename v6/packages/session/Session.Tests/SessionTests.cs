@@ -11,6 +11,7 @@ public sealed class SessionTests : IDisposable
     private readonly string _folder = Directory.CreateTempSubdirectory("misfits-session-").FullName;
     private readonly Clock _clock = new();
     private readonly Gate _gate = new();
+    private string _company = "The Mudlarks";
 
     private sealed class Clock : TimeProvider
     {
@@ -49,7 +50,7 @@ public sealed class SessionTests : IDisposable
         Directory.Delete(_folder, recursive: true);
     }
 
-    private SessionPlace Place => new(Path.Combine(_folder, "saves"), Path.Combine(_folder, "reports"), "0.6.0+test", "content-1", reading => reading.Of(WeekModule.Date).Week)
+    private SessionPlace Place => new(Path.Combine(_folder, "saves"), Path.Combine(_folder, "reports"), "0.6.0+test", "content-1", reading => new(_company, reading.Of(WeekModule.Date).Week) { Faces = ["ann"] })
     {
         Clock = _clock,
         ProfileRules = [ProfileRule.On<Made>((_, made) => [$"goods/{made.Good}"])],
@@ -60,8 +61,9 @@ public sealed class SessionTests : IDisposable
 
     private GameSession Begin(out Game game, string company = "The Mudlarks")
     {
+        _company = company;
         game = new(_gate);
-        GameSession session = new(game.Rules, game.State, company, new(), Profile.Open(ProfilePath), Place);
+        GameSession session = new(game.Rules, game.State, new(), Profile.Open(ProfilePath), Place);
         Assert.Null(session.Do(new GiveJob(Game.Ann, Game.Kitchen)).Refused);
         return session;
     }
@@ -163,8 +165,8 @@ public sealed class SessionTests : IDisposable
     {
         using (GameSession session = Begin(out _))
             for (int week = 1; week <= 5; week++) PlayWeek(session);
-        Assert.Equal([4, 5, 6], Saves.All().Where(save => save.About?.Kind == SaveKind.WeekStart).Select(save => save.About!.Week).Order());
-        Assert.Equal(6, SaveOf(SaveKind.Now).About?.Week);
+        Assert.Equal([4, 5, 6], Saves.All().Where(save => save.About?.Kind == SaveKind.WeekStart).Select(save => save.About!.Game.Week).Order());
+        Assert.Equal(6, SaveOf(SaveKind.Now).About?.Game.Week);
     }
 
     /// <summary>Whoever goes back to an older save goes on from there: what they play now is newer than what they left.</summary>
@@ -179,7 +181,7 @@ public sealed class SessionTests : IDisposable
         }
         using (GameSession again = GameSession.Open(game.Rules, SaveOf(SaveKind.Own).Path, Profile.Open(ProfilePath), Place))
             for (int week = 1; week <= 2; week++) PlayWeek(again);
-        Assert.Equal([2, 3, 6], Saves.All().Where(save => save.About?.Kind == SaveKind.WeekStart).Select(save => save.About!.Week).Order());
+        Assert.Equal([2, 3, 6], Saves.All().Where(save => save.About?.Kind == SaveKind.WeekStart).Select(save => save.About!.Game.Week).Order());
     }
 
     [Fact]
@@ -207,12 +209,25 @@ public sealed class SessionTests : IDisposable
         }
 
         FoundSave own = SaveOf(SaveKind.Own);
-        Assert.Equal(new AboutSave("0.6.0+test", "content-1", "The Mudlarks", own.About!.Number, "Before the raid / 1", 1, SaveKind.Own, _clock.Now), own.About);
+        Assert.Equivalent(new AboutSave("0.6.0+test", "content-1", new("The Mudlarks", 1) { Faces = ["ann"] }, own.About!.Number, "Before the raid / 1", SaveKind.Own, _clock.Now), own.About, strict: true);
         using GameSession again = GameSession.Open(game.Rules, own.Path, Profile.Open(ProfilePath), Place);
         Assert.Equal(3, again.Reading.Of(FortModule.Gold).Pieces);
         Assert.Equal([1, 3], again.Desk.Get<int[]>("market.tiers", []));
         Assert.Equal("cards", again.Desk.Get("market.tiers", "cards"));
         Assert.Equal("The Mudlarks", again.Company);
+    }
+
+    [Fact]
+    public void ACompanyWithAnotherNameKeepsItsFolder()
+    {
+        using (GameSession session = Begin(out _))
+        {
+            session.Save("Before");
+            _company = "The Iron Larks";
+            session.Save("After");
+        }
+        Assert.Single(Directory.GetDirectories(Place.SaveFolder));
+        Assert.Equal(["The Iron Larks", "The Iron Larks", "The Mudlarks"], Saves.All().Select(save => save.About!.Game.Company).Order(StringComparer.Ordinal));
     }
 
     [Fact]
@@ -279,7 +294,7 @@ public sealed class SessionTests : IDisposable
     {
         Rules poorer = new(Game.Files(("fort/buildings.json", """[{"key": "kitchen", "skill": "cooking", "seats": 2, "makes": "bread"}]""")), [new UnitsModule(), new FortModule(), new WorkModule(), new WeekModule(), new Gate()]);
         SessionPlace newer = Place with { Content = "content-2" };
-        using (GameSession session = new(poorer, poorer.Start(1), "The Mudlarks", new(), Profile.Open(ProfilePath), newer)) session.Save("Older");
+        using (GameSession session = new(poorer, poorer.Start(1), new(), Profile.Open(ProfilePath), newer)) session.Save("Older");
         string older = SaveOf(SaveKind.Own).Path, before = Path.Combine(_folder, "older");
         File.Move(older, before);
         using (GameSession session = Begin(out _)) session.Save("Mine");
@@ -341,7 +356,7 @@ public sealed class SessionTests : IDisposable
 
         ErrorReport report = ErrorReport.Read(session.Report(broken!));
         Assert.Contains("Broken on purpose.", report.Error);
-        Assert.Equal(2, report.About.Week);
+        Assert.Equal(2, report.About.Game.Week);
         Assert.Equal("Broken on purpose.", Assert.Throws<InvalidOperationException>(() => report.PlayAgain(game.Rules)).Message);
 
         // The game itself stands where it stood before the error.

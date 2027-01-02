@@ -3,6 +3,7 @@ using Misfits.Calendar;
 using Misfits.Content;
 using Misfits.Core;
 using Misfits.Game.Board;
+using Misfits.Game.Fame;
 using Misfits.Game.Fort;
 using Misfits.Game.Fort.Page;
 using Misfits.Game.Fort.Page.Held;
@@ -12,6 +13,7 @@ using Misfits.Game.Paper;
 using Misfits.Game.Paper.Year;
 using Misfits.Game.People;
 using Misfits.Game.Playback;
+using Misfits.Game.Screens.Start;
 using Misfits.Game.Sound;
 using Misfits.Media;
 using Misfits.Modules;
@@ -24,12 +26,12 @@ using Misfits.Week;
 namespace Misfits.Game.Screens;
 
 /// <summary>
-/// The game that is open, and the fort's page over it. Once a picture it takes in what the AI has answered; it looks at the game again only when something
+/// The title, or the game that is open and the fort's page over it. Once a picture it takes in what the AI has answered; it looks at the game again only when something
 /// has changed, and gives the page the whole new view.
 /// </summary>
 internal sealed partial class OpenGame : Node
 {
-    private const string Company = "Fort Misfits", Roster = "roster", Teaching = "teaching", Captives = "captives", MarketLeavesOut = "market-leaves-out";
+    private const string Roster = "roster", Teaching = "teaching", Captives = "captives", MarketLeavesOut = "market-leaves-out";
     /// <summary>So long the fort waits for names and words of people who have just come.</summary>
     private const double LongestWait = 4;
     private static readonly Key<Moment> PutToWork = new("skill/put-to-work");
@@ -40,6 +42,7 @@ internal sealed partial class OpenGame : Node
     private readonly Saves _saves;
     private readonly SaveBoxes _boxes;
     private readonly FortPage _page;
+    private readonly TitlePage _title;
     private readonly Playing _playing;
     private readonly List<Control> _pages = [];
     private PersonPopup? _person;
@@ -54,8 +57,10 @@ internal sealed partial class OpenGame : Node
     private readonly EnemyWords _enemies = new(ContentHere.Folder, "en");
     private readonly PaperTools _paper;
     private readonly WeekPlayback _playback;
+    private readonly Paintings _paintings;
     private MusicPlayer? _music;
     private SoundPlayer? _sounds;
+    private FortSounds? _fortSounds;
     private Heard? _heard;
     private GameSession? _game;
     private long _seen = -1;
@@ -68,10 +73,9 @@ internal sealed partial class OpenGame : Node
     public void Sounds(SoundPlayer sounds, IMediaSource files)
     {
         (_sounds, _heard) = (sounds, new(sounds, files));
-        FortSounds fort = new(sounds, files, _page.Stage);
-        AddChild(fort);
+        AddChild(_fortSounds = new(sounds, files, _page.Stage));
         AddChild(_music = new(files));
-        _playback.Sounds = new(sounds, _music, _heard, fort);
+        _playback.Sounds = new(sounds, _music, _heard, _fortSounds);
         _music.Changed += () => _page.Plays(_music.Piece is { } piece ? new(piece.Title, piece.Artist) : null);
     }
 
@@ -83,8 +87,9 @@ internal sealed partial class OpenGame : Node
         _rules = new(_files, GameModules.All());
         _profile = Profile.Open(Path.Combine(folder, "profile.json"));
         _playback = new(kit, open, _words);
+        _paintings = new(Path.Combine(folder, "paintings"), tier => _game?.Desk.Get(PaintingOf(tier), "") is { Length: > 0 } name ? name : null);
         _boxes = new(kit, open, saves, Load, TimeProvider.System);
-        _paper = new(() => _game?.Reading, new(ContentHere.Folder, "en", Teller.Of(ContentHere.Folder, "en")), _words, Company, Hear, ToBoard, year => OpenPage(() => new ChroniclePage(_kit, _open, _paper!, _open.CloseTop, year)));
+        _paper = new(() => _game?.Reading, new(ContentHere.Folder, "en", Teller.Of(ContentHere.Folder, "en")), _words, Hear, ToBoard, year => OpenPage(() => new ChroniclePage(_kit, _open, _paper!, _open.CloseTop, year)));
         _page = new(kit, Go);
         _page.SetAnchorsPreset(Control.LayoutPreset.FullRect);
         // While the week is being worked out nobody is moved: it goes on from the fort as it was.
@@ -98,11 +103,12 @@ internal sealed partial class OpenGame : Node
         (kit.Asks, kit.AsksFoe, kit.Meets) = (Ask, Meet, OpenPerson);
         _page.CanPlay(_playing);
         _page.Built += building => { if (_game is { } game) BuiltBox.Open(kit, open, game.Reading.Built(building), () => Inside(building)); };
-        ground.AddChild(_page);
+        _title = new(kit, new(Load, NewCompany, () => _boxes.OpenLoad(isInGame: false), () => OptionsBox.Open(kit, open), () => GetTree().Quit())) { Visible = false };
+        foreach (Control page in new Control[] { _page, _title }) ground.AddChild(page);
         open.EscapeOnGround += Escape;
     }
 
-    /// <summary>The game played last, or a new company if there is none that can be opened.</summary>
+    /// <summary>The game played last, or the title if there is none that can be opened.</summary>
     public void GoOn()
     {
         foreach (FoundSave save in _saves.All().Where(save => save.About is not null).OrderByDescending(save => save.About!.SavedAt))
@@ -114,7 +120,7 @@ internal sealed partial class OpenGame : Node
             }
             catch (UnreadableSave) { } // It stays where it is and says so in Load.
         }
-        Take(Founded());
+        ToTitle();
     }
 
     public override void _Process(double delta)
@@ -139,7 +145,7 @@ internal sealed partial class OpenGame : Node
         _music?.AtHome(view.Fort.Season.Name);
         if (!_hasCome) return;
         _hasCome = false;
-        OpenReport(Line.Of("report/next-week"), () => { _open.CloseTop(); OpenPaper(null); });
+        ShowWeek(game, view);
     }
 
     public override void _ExitTree() => Leave();
@@ -147,9 +153,14 @@ internal sealed partial class OpenGame : Node
     /// <summary>The game is saved and closed.</summary>
     public void Leave()
     {
-        _game?.Dispose();
-        _game = null;
+        Close();
         _open.EscapeOnGround -= Escape;
+    }
+
+    private void Close()
+    {
+        _game?.Dispose();
+        (_game, _view, _hasCome) = (null, null, false);
     }
 
     /// <summary>For tests: which week it is.</summary>
@@ -213,25 +224,24 @@ internal sealed partial class OpenGame : Node
 
     private void Escape()
     {
-        if (!_page.StepBack()) Menu();
+        if (_game is not null && !_page.StepBack()) Menu();
     }
 
-    // There is no title yet (7.1): leaving the game saves it and closes the program.
     private void Menu()
     {
-        if (_game is { } game) MenuBox.Open(_kit, _open, _boxes, new(game.Company, CanSave: !game.IsWeekPlaying, title => game.Save(title), () => GetTree().Quit()));
+        if (_game is { } game) MenuBox.Open(_kit, _open, _boxes, new(game.Company, game.Number, CanSave: !game.IsWeekPlaying, title => game.Save(title), ToTitle));
     }
 
     private void Load(FoundSave save)
     {
         // The open one is saved first; it may be the one that is wanted.
-        _game?.Dispose();
-        _game = null;
+        Close();
         try { Take(GameSession.Open(_rules, save.Path, _profile, Place())); }
         catch (UnreadableSave)
         {
+            ToTitle();
             _toasts.Say(_kit, Line.Of("saves/broken"), Tone.Bad);
-            GoOn();
+            return;
         }
         _open.CloseAll();
     }
@@ -239,16 +249,9 @@ internal sealed partial class OpenGame : Node
     private void Take(GameSession game)
     {
         (_game, _seen) = (game, -1);
+        (_page.Visible, _title.Visible) = (true, false);
+        _fortSounds?.IsQuiet = false;
         // What a place says takes longest the first time; so it is asked once before anybody is lifted.
         if (game.Reading.Roster() is [var first, ..] && game.Reading.JobPlates(coming: null) is [var any, ..]) game.Reading.PlaceFor(first.Unit, any.Building);
     }
-
-    private GameSession Founded()
-    {
-        Reading before = _rules.Read(_rules.Start((ulong)Random.Shared.NextInt64()));
-        Result begun = _rules.Apply(before, new BeginCompany());
-        return new(_rules, begun.State, Company, new Desk(), _profile, Place());
-    }
-
-    private SessionPlace Place() => new(_saves.Folder, Path.Combine(_folder, "reports"), BuildNumber.Full, ContentFolder.Fingerprint(_files), WeekOf: reading => reading.Week());
 }

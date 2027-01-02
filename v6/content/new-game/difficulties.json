@@ -1,0 +1,5 @@
+[
+  {"key": "easy", "order": 3, "bonuses": [{"stat": "ByDifficulty", "share": -50000}, {"stat": "Manpower", "plus": 200}]},
+  {"key": "hard", "order": 1, "isDefault": true, "bonuses": [{"stat": "ByDifficulty", "share": -5000}]},
+  {"key": "normal", "order": 2, "bonuses": [{"stat": "ByDifficulty", "share": -25000}, {"stat": "Manpower", "plus": 100}]}
+]

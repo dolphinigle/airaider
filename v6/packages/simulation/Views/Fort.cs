@@ -1,6 +1,9 @@
 using Misfits.Calendar;
 using Misfits.Core;
+using Misfits.Factions;
 using Misfits.Fort;
+using Misfits.NewGame;
+using Misfits.Quests;
 using Misfits.Units;
 
 namespace Misfits.Views;
@@ -34,9 +37,8 @@ public static class FortShown
     private static readonly Key<BuildingKind> Gate = new("gate");
     private static readonly Key<Season> Winter = new("winter");
 
-    // Until a company is founded with its own land and flag (NewGame, 7.1), every one has these.
-    private const string Land = "forest";
-    private static readonly FlagView Flag = new("sun-rays", "lark", "#2f6fc0", "#f0b52c", "#f7f2e6", 100);
+    /// <summary>The fort of a company that never chose a place, as in a test.</summary>
+    private static readonly Key<LandKind> AnyLand = new("plains");
 
     private static readonly Derived<Spot, RoomView> One = new("a room as it is seen", (reading, where) => new(where, reading.BuildingAt(where), reading.BuildingAt(where) is { } building ? reading.BuildingName(building) : null,
         reading.BuildingAt(where) is { } kind ? reading.Standing(kind)!.Tier : 1, reading.InRoom(where), reading.BuildingAt(where) is { } here ? reading.WhoComesBy(here) : [], reading.DecorationAt(new(where, IsWall: false)), reading.DecorationAt(new(where, IsWall: true)))
@@ -48,9 +50,12 @@ public static class FortShown
     {
         Key<Season> season = reading.SeasonOf(reading.Week()).Key;
         Seq<Spot> open = reading.OpenPlaces();
-        return new(reading.Standing(Gate)?.Tier ?? 1, Land, season, season == Winter, open.Select(where => reading.Get(One, where)).ToSeq(),
-            open.Select(where => where.Floor).Distinct().Select(floor => (Floor: floor, Along: reading.StairFrom(floor))).Where(stair => stair.Along is not null).Select(stair => new StairView(stair.Floor, stair.Along!.Value)).ToSeq(), Flag);
+        return new(reading.Standing(Gate)?.Tier ?? 1, (reading.HomeLand()?.Kind ?? AnyLand).Name, season, season == Winter, open.Select(where => reading.Get(One, where)).ToSeq(),
+            open.Select(where => where.Floor).Distinct().Select(floor => (Floor: floor, Along: reading.StairFrom(floor))).Where(stair => stair.Along is not null).Select(stair => new StairView(stair.Floor, stair.Along!.Value)).ToSeq(), reading.FlagView(reading.CompanyFlag()));
     });
 
     public static FortView FortView(this Reading reading) => reading.Get(Whole);
+
+    /// <summary>A flag that was chosen, or is being chosen.</summary>
+    public static FlagView FlagView(this Reading reading, Flag flag) => new(flag.Pattern.Name, flag.Emblem.Name, reading.Def(flag.Cloth).Code, reading.Def(flag.Second).Code, reading.Def(flag.EmblemColour).Code, flag.Size);
 }

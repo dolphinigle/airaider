@@ -2,6 +2,7 @@ using Godot;
 using Misfits.Core;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
+using Misfits.Game.Map;
 using Misfits.Quests;
 using Misfits.Units;
 using Misfits.Views;
@@ -100,10 +101,7 @@ internal sealed partial class WorldMap : Control
                 DrawCircle(at, 6, colour.Lightened(.35f), antialiased: true);
             }
             if (Home is not { } home) return;
-            DrawCircle(home, 26, Colours.Picked with { A = .3f }, antialiased: true);
-            DrawCircle(home, 17, Colours.Picked with { A = .5f }, antialiased: true);
-            DrawCircle(home, 9, Colours.Ink, antialiased: true);
-            DrawCircle(home, 7, Colours.Card, antialiased: true);
+            MapMarks.Home(this, home);
         }
 
         // Where the squad will walk.

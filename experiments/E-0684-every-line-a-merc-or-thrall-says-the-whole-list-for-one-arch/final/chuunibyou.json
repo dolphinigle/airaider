@@ -4218,6 +4218,1350 @@
 "They'll sing about me one day. I hope it's a slow one.",
 "I used to duel my shadow behind our barn. I miss that."
 ]
+},
+"check/alchemy/likely": {
+"man": [
+"My sealed arm stirs. The other one holds the bottle.",
+"Sulphur! The perfume of my homeland.",
+"Come, dark brew. Show them what we practised.",
+"May I name this potion before I pour it?",
+"They banned this mixture in nine kingdoms. I find it mild."
+],
+"woman": [
+"I shall read the bubbles with my evil eye.",
+"I've mixed this by candlelight so often. It behaves for me.",
+"Save me the cork. I collect them.",
+"Two drops of midnight. The label says vinegar.",
+"I grind my powders clockwise. The other way wakes things."
+]
+},
+"check/alchemy/risky": {
+"man": [
+"The forbidden recipe has a smudge right where it matters.",
+"Be still, sealed arm! You're shaking the flask.",
+"I only learned the powders' names. They're wonderful names.",
+"If this blows up, they'll see the smoke and find us.",
+"I bought this powder because the jar had a skull."
+],
+"woman": [
+"Please don't be the loud powder.",
+"I've only ever mixed this in my dreams.",
+"Is it bad if the bottle hisses at me?",
+"I wrote this recipe in secret runes. Now I can't read them.",
+"Guard my good eye. This may splash."
+]
+},
+"check/alchemy/worked": {
+"man": [
+"It worked, and my bandage isn't even singed.",
+"So that's what the grey powder does. I knew. Of course.",
+"Ah, rotten eggs. The smell of my triumph!",
+"It fizzed exactly as I'd drawn it in my notebook!",
+"It worked! I'm putting a skull on that bottle."
+],
+"woman": [
+"They'd give a kingdom for that recipe. I'd take cake.",
+"I was so afraid I'd poured in too much.",
+"Bow to the Witch of Seven Flasks!",
+"I'm keeping the last drop. I'll wear it round my neck.",
+"It changed colour! I've waited since childhood for something to change colour."
+]
+},
+"check/alchemy/failed": {
+"man": [
+"Not even a fizz. The darkness is embarrassed for me.",
+"They must have swapped my powders in the night.",
+"It needed moon salt. I used kitchen salt.",
+"I wanted purple smoke so badly.",
+"I poured too soon. The prophecy did say to wait."
+],
+"woman": [
+"I stirred with the wrong hand. Now the sealed one's sulking.",
+"Cork it, quickly. I can't look at my failure.",
+"Next time I'll use the measuring spoon. I was being grand.",
+"I stirred in a figure of eight. It looked so powerful.",
+"I was promised green flames. Who sold me this powder?"
+]
+},
+"check/animal-handling/likely": {
+"man": [
+"I'll cover the evil eye. Animals hate being stared at.",
+"Come, kindred soul. I've a crust in my pocket.",
+"The sealed arm stays behind my back. It makes animals nervous.",
+"Crouch, everyone. Tall shadows frighten it.",
+"I'll hum my battle hymn very softly. Animals find it soothing."
+],
+"woman": [
+"I speak the old tongue of beasts. It's mostly clicking.",
+"You may sniff the bandage, dark one.",
+"No sudden moves. I want it to choose me as its master.",
+"Let it come to me. The Mistress of Beasts can wait.",
+"I'll blink at it slowly. One eye is enough."
+]
+},
+"check/animal-handling/risky": {
+"man": [
+"What if it smells the darkness in me and bites?",
+"Cats leave the room when I enter. This worries me.",
+"Not the left hand, beast! You'd wake something worse.",
+"If it drags me off, say I tamed it first.",
+"I bow to animals. Some of them take it as a challenge."
+],
+"woman": [
+"My familiar was a hen. She never came when I called.",
+"I have a beast voice. It makes dogs howl.",
+"Please like me. I've already chosen your dark title.",
+"Have a treat ready. My aura isn't calming.",
+"I've never stroked anything but a crystal ball."
+]
+},
+"check/animal-handling/worked": {
+"man": [
+"It let me stroke it! Me, the Dread One!",
+"It calmed down once I stopped doing the voice.",
+"It sniffed the sealed arm and wasn't afraid. I'm rather moved.",
+"Tamed! I'd prepared for a longer struggle.",
+"It's calm now. I told it about my exile, and it understood."
+],
+"woman": [
+"Rest now, dark one. You were only frightened.",
+"It ate from my cursed hand! Nothing's ever done that.",
+"Good beast. I make you a duke of the underworld.",
+"It isn't scared of my patch. Most dogs are.",
+"I always dreamed of a familiar. Will it come if I whistle?"
+]
+},
+"check/animal-handling/failed": {
+"man": [
+"It growled at my aura. I can't take that off.",
+"I made the grand gesture. You mustn't wave at animals.",
+"It won't have me. I'd already planned its little collar.",
+"I offered it a biscuit and a prophecy. It wanted neither.",
+"I crouched, my knee cracked like thunder, and I'd lost it."
+],
+"woman": [
+"Back away slowly. It has refused the pact.",
+"I gave it the evil eye. Animals think that's rude.",
+"Hens, cats, now this one. No animal wants me.",
+"It flinched at my bandage. I'll wear a nicer one.",
+"I cooed. I never coo! And it still won't have me."
+]
+},
+"check/artistry/likely": {
+"man": [
+"I shall sing the Hymn of Endless Night. It's quite cheerful.",
+"I've practised this dark speech at the mirror for years.",
+"Somebody dim the sun. I'm about to perform.",
+"My left hand plays only funeral marches. I'll use the right.",
+"It shall have my ballad. All the sad parts, too."
+],
+"woman": [
+"The dance of the sealed arm has four steps. Watch.",
+"Quiet, please. The first note comes from the abyss.",
+"I'll paint its fate in black. I only brought black.",
+"Would you hum the low part? My other self's asleep.",
+"I'll act out my own downfall. I do all the voices."
+]
+},
+"check/artistry/risky": {
+"man": [
+"My singing voice is much higher than this one. Don't laugh.",
+"I wrote this ballad at fourteen. It rhymes doom with doom.",
+"What if it hates my poem? It's about me.",
+"I know one dance, and it's for summoning.",
+"With one eye covered, I fall over when I dance."
+],
+"woman": [
+"Last time I played the flute, they found me in minutes.",
+"I've only ever acted for my shadow.",
+"I must play somebody ordinary. I don't know how.",
+"If my voice cracks, say a demon got out.",
+"Don't let me do an encore. I always do an encore."
+]
+},
+"check/artistry/worked": {
+"man": [
+"Throw roses! Black ones, if you have them.",
+"My death scene won it over. I'm quite well, by the way.",
+"Nobody laughed at my slow verse. Thank you.",
+"I hit the low note! The underworld must have heard.",
+"I wept real tears in that scene, from both eyes! It worked!"
+],
+"woman": [
+"That was my own poem. It liked my own poem!",
+"At home I never got to play the villain. Fools!",
+"I danced, and my patch stayed on!",
+"Was my singing truly that good? Say it again.",
+"I want to sign this masterpiece with a claw mark."
+]
+},
+"check/artistry/failed": {
+"man": [
+"It sat through my lament unmoved. I made myself cry.",
+"I did the evil laugh too early. It spoils the whole scene.",
+"That song is cursed. I'm never singing it again.",
+"Seventeen verses of doom, and it wanted something jolly.",
+"They've stolen my high notes!"
+],
+"woman": [
+"Don't clap to be kind. I heard that note too.",
+"I can't do the spin with a patch on. I've learned that.",
+"It didn't believe my swoon. I've swooned for years!",
+"No more poems from me today. I mean it this time.",
+"I bowed after my song. Nothing. Should I bow again?"
+]
+},
+"check/athletics/likely": {
+"man": [
+"I'll lift with the right. The left might throw it too far.",
+"The arm can stay sealed. My legs will manage this.",
+"I run from them every night. My legs are ready.",
+"Count me in before I heave. Make it sound ominous.",
+"At home I climbed the bell tower to brood. I'm well trained."
+],
+"woman": [
+"Behold, the forbidden stance! It's kind to the back.",
+"I shall leap like a shadow.",
+"I walk along the fort wall at midnight. My balance is excellent.",
+"Let me stretch my cursed shoulder first. It gets stiff.",
+"Should I shout the name of the move while I push?"
+]
+},
+"check/athletics/risky": {
+"man": [
+"My arm holds terrible power. None of it's for lifting.",
+"I may pull something ancient. In my back.",
+"How far is the jump? Everything's flat with this patch on.",
+"They mustn't hear me puffing. I do puff rather loudly.",
+"If I climb and get stuck, pretend I'm keeping watch."
+],
+"woman": [
+"Wake up, sealed arm. Just this once, I need muscle.",
+"I brood. I don't climb. Somebody should have asked.",
+"I only run well when they're chasing me. Somebody chase me.",
+"If the bandage slips, so does my grip.",
+"My legs feel very mortal today."
+]
+},
+"check/athletics/worked": {
+"man": [
+"All that lifting, and the seal never broke!",
+"Did you hear me roar as I heaved? Was it frightening?",
+"That was pure muscle. I didn't know I had any.",
+"Let them hunt me! Did you see how fast I was?",
+"I was picked last for every race. I wish they'd seen that."
+],
+"woman": [
+"My left arm helped me lift! It's never helped before.",
+"I landed in the pose. Did you see the pose?",
+"I vaulted! The wind did something magnificent to my bandage!",
+"I was always too slow for them. I wasn't just now!",
+"I did it, and I'm sweating like a real warrior!"
+]
+},
+"check/athletics/failed": {
+"man": [
+"My strength is sealed away. I keep telling you.",
+"The evil eye said jump. It can't judge distance.",
+"I've pulled a muscle that isn't in the prophecy.",
+"I struck the pose before I'd landed. That was my mistake.",
+"Help me up. I'd rather brood standing."
+],
+"woman": [
+"I pushed with all my might. I thought I had more.",
+"They've cursed my ankles. Or I should have stretched.",
+"My arm went numb halfway. Not the dark kind of numb.",
+"Tonight I start training. With actual weights.",
+"I leapt, and I hung in the air. Very briefly."
+]
+},
+"check/cooking/likely": {
+"man": [
+"Cauldrons obey me. Have your bowls ready.",
+"I season with the left hand. It's generous with pepper.",
+"Salt keeps demons away. I'd put some in anyway, for flavour.",
+"Hand me the ladle of fate. Any ladle will do.",
+"It'll taste of smoke and sorrow. You'll want seconds."
+],
+"woman": [
+"I know a forbidden soup. People fought over the last bowl.",
+"With this patch on, onions only make me cry by half.",
+"They could poison us any day. So I learned to cook.",
+"I'll chant while it simmers. Somebody skim the fat.",
+"No eye of newt, I promise. Just thyme."
+]
+},
+"check/cooking/risky": {
+"man": [
+"I can summon flames. I can't turn them down.",
+"How long must I boil it before the evil leaves?",
+"I've only cooked for the dead. They left no word.",
+"My stew once threw them off my trail. Be warned.",
+"I'll taste it first. If I fall, don't have any."
+],
+"woman": [
+"The recipe says a pinch. Is a cursed pinch bigger?",
+"If it sticks to the pan, we'll call it a sacrifice.",
+"I've only mastered toast. Dark toast.",
+"Somebody smell it for me. Is that doom, or just onion?",
+"I stir with my eyes shut, to sense it. It sticks."
+]
+},
+"check/cooking/worked": {
+"man": [
+"One more pinch of salt. The darkness was right!",
+"Taste it! Then tell me I'm no sorcerer.",
+"Tender all the way through. I could weep into my bandage.",
+"I have summoned supper!",
+"They'll never get that recipe out of me. Never."
+],
+"woman": [
+"I didn't burn it! Ring the bells of the underworld!",
+"So that's what garlic does. I feel sorry for vampires.",
+"Call me the Dread Cook from now on. I'd like that.",
+"One spoonful, and even my sealed arm went quiet.",
+"It's delicious, and nobody had to be sacrificed."
+]
+},
+"check/cooking/failed": {
+"man": [
+"Burnt black. Even I don't like it this dark.",
+"I was gazing into the flames again. Now it's burnt.",
+"Don't eat that. I wouldn't even feed it to them.",
+"Sugar! I put in sugar! Useless evil eye!",
+"I seasoned it for immortals. Mortals will need a lot of water."
+],
+"woman": [
+"I said a pinch of doom. That was a handful of pepper.",
+"Bury it deep. Nobody lick the spoon.",
+"My brother said I'd burn water one day. It's today.",
+"It boiled over while I was chanting. I'm sorry.",
+"I'm so hungry, and I've cursed our supper."
+]
+},
+"check/crafting/likely": {
+"man": [
+"I carved my own coffin once. The joints were perfect.",
+"Bring me seven nails for the ritual. And one spare.",
+"I'll use the knot that keeps my arm sealed.",
+"Pass me the Hammer of Ruin. The small one.",
+"I know my joints. I built the stand for my crystal ball."
+],
+"woman": [
+"I'll carve a secret rune where the joint won't show.",
+"Silence. The wood is telling me where to saw.",
+"I built a gate to the underworld once. The hinges still work.",
+"Fetch the glue. I have a dark design.",
+"I never saw towards the sealed arm. Even I have rules."
+]
+},
+"check/crafting/risky": {
+"man": [
+"One eye covered, and I must hit a nail. Pray for me.",
+"If I saw through the bandage, flee.",
+"I only know the knot for binding demons. Will that do?",
+"I measure in shadows. It's never quite the same twice.",
+"I always build too tall. The grandeur makes it topple."
+],
+"woman": [
+"Which one's the chisel? Don't let them know I asked.",
+"The hammer is trembling. I think it's scared of me.",
+"I drew the plan at midnight. I forgot to put sizes.",
+"My nails always bend. Is that a power?",
+"I sawed my wand in half, making a box for it."
+]
+},
+"check/crafting/worked": {
+"man": [
+"I hammered with the cursed arm and missed my thumb!",
+"I'd like to carve my title on it. Just a small one.",
+"Touch that joint. Smooth as a vampire's cheek.",
+"I made something real, with real nails. I'm a little shaken.",
+"My joints fit! I'd pictured it all behind the patch."
+],
+"woman": [
+"All the pieces fit. Why do I want to cry?",
+"There's a splinter in the sealed hand. I'm keeping it.",
+"Kneel before the Carpenter of the Abyss!",
+"It's sturdy! I could stand on it and make a speech.",
+"I planed it smooth, and the arm didn't shake at all."
+]
+},
+"check/crafting/failed": {
+"man": [
+"The wood cracked. I felt it in my soul.",
+"They loosened my nails. I'm nearly sure of it.",
+"I've glued the bandage to my fingers. And nothing else.",
+"The hammer slipped. Dark lords do say ouch.",
+"It collapsed. I'd already thought of a motto for it."
+],
+"woman": [
+"My knot came undone. Is my seal tied like that too?",
+"I built it to last a thousand years. It's firewood.",
+"Too many runes, not enough nails. I see that now.",
+"Keep the broken bits. I'll mend them tonight, by one candle.",
+"I sawed with both eyes shut. I thought I'd feel the way."
+]
+},
+"check/doctor/likely": {
+"man": [
+"My own blood is black, but I know the common red kind.",
+"I wrap this arm every morning. I'm good with gauze.",
+"Fever, I command you to leave!",
+"This salve soothes my arm at full moon. It'll help here.",
+"I'll bandage it my way. Firm, neat and slightly mysterious."
+],
+"woman": [
+"I'll sew like a spider. Tiny stitches, I promise.",
+"Willow bark. Even vampires take it for headaches.",
+"Let me listen for a heartbeat. I'm fond of heartbeats.",
+"Healing isn't very sinister. I like it anyway.",
+"Nine turns of bandage. Nine keeps the bad things out."
+]
+},
+"check/doctor/risky": {
+"man": [
+"I could raise the dead, I think. Fevers are harder.",
+"If I go pale at the blood, it's my vampire side.",
+"I've dressed this arm for years. I've never treated a wound.",
+"Fate, please guide my needle.",
+"What if my medicine wakes something inside it?"
+],
+"woman": [
+"Where do I feel for a pulse? Mine comes and goes.",
+"I only know the bones by their secret names.",
+"Please don't get worse. I'd have to mourn you forever.",
+"This is a splint, isn't it? Not my wand?",
+"I faint at needles. I call it slipping into a trance."
+]
+},
+"check/doctor/worked": {
+"man": [
+"Death came for it, and I said no. With ointment.",
+"The fever fled from me! Did you feel the chill?",
+"That's a strong pulse. I nearly wept on it.",
+"Healed! Tell the ravens to go home.",
+"I always wanted to be feared. Healing feels nicer."
+],
+"woman": [
+"My stitches look like tiny bats. They're holding, too.",
+"The cure took! I think my aura's turned gold.",
+"Keep that wound dry. The High Priestess of Ointment commands it.",
+"I healed it! Now it owes me a life debt!",
+"So this is why healers cry. Give me a moment, shadows."
+]
+},
+"check/doctor/failed": {
+"man": [
+"I tied the splint in a mystic star. It should've been straight.",
+"They've watered down my medicine, the fiends!",
+"I wrapped it beautifully. Why isn't it better?",
+"Herbs, gauze, my best incantation. The wound wouldn't listen.",
+"I couldn't heal it. Wake up, arm, and help me!"
+],
+"woman": [
+"The stitches won't stay. Even my thread wants to flee.",
+"I chanted over the wound. I should have cleaned it.",
+"My poor useless salve. I'd blessed it under a blood moon.",
+"I held the wound shut and ordered it to close. It disobeyed.",
+"The splint slipped. I'd tied it with my ceremonial ribbon."
+]
+},
+"check/intimidation/likely": {
+"man": [
+"Tremble! I've been working on this stare all week.",
+"It must hear my full title. That usually causes terror.",
+"Flee, while the moon still allows it!",
+"I'll whisper the threat. Whispering is far worse.",
+"Stand behind me and scowl. You're my legion."
+],
+"woman": [
+"I want to be feared today. Watch my slow turn.",
+"Don't make me roll up this sleeve.",
+"I'll laugh, low and slow. It always clears a room.",
+"This glare frightened me in the mirror. It'll work.",
+"Step aside, or I'll tell you how you perish."
+]
+},
+"check/intimidation/risky": {
+"man": [
+"Please be afraid of me. People usually ask if I'm well.",
+"If my glare fails, somebody make thunder.",
+"What if it has a destiny too? I'd have to stop snarling.",
+"I'll glare, but the patch hides half of it.",
+"My menacing whisper mostly makes people say pardon."
+],
+"woman": [
+"I don't loom well. Should I stand on something?",
+"Back home, the whole street waved when I glowered.",
+"If it laughs at my snarl, I'll be sad all week.",
+"Do I hiss now, or later? I've forgotten how menace goes.",
+"It may have met a real fiend. Then my glare's useless."
+]
+},
+"check/intimidation/worked": {
+"man": [
+"It felt my killing aura! It really felt it!",
+"Yes, fear me. Thank you. That means a lot.",
+"So my terrible stare works outdoors too.",
+"I feel bad now. Was my snarl too much?",
+"I said beware, and it did! It bewared!"
+],
+"woman": [
+"It trembled at my power. You could all try that.",
+"Something fears me now. They'll hear of it, and worry.",
+"Years I've waited for something to flinch at my scowl.",
+"It's frightened! Should I comfort it, or cackle?",
+"It backed down! I must write down which eyebrow that was."
+]
+},
+"check/intimidation/failed": {
+"man": [
+"I told it my full title. It wasn't frightened at all.",
+"My aura must be facing the wrong way.",
+"Not one shiver? I even lowered my eyebrows.",
+"It has no fear. Perhaps it's one of them.",
+"I lifted the patch a little, for menace. It didn't care."
+],
+"woman": [
+"I glowered, and it felt sorry for me. I can tell.",
+"My menace needs more thunder behind it.",
+"Was it the cackle? I can do a deeper cackle.",
+"How dare it not tremble!",
+"It wasn't scared. Was I standing in the wrong light?"
+]
+},
+"check/leadership/likely": {
+"man": [
+"Legion of Shadows, form up! That's all of you.",
+"I've commanded ghosts. You're much better listeners.",
+"Advance on my signal. It'll be a raven's cry.",
+"Trust your captain. The stars picked me for this.",
+"Nobody in my legion gets hurt today. That's an order."
+],
+"woman": [
+"I need loyal followers. You'll do beautifully.",
+"No kneeling, please. Just go where I point.",
+"In another life I led armies. It's coming back to me.",
+"Gather round, chosen ones. I chose you just now.",
+"When I raise the bandaged arm, go. It looks better."
+]
+},
+"check/leadership/risky": {
+"man": [
+"I always walk alone. How do I lead?",
+"My orders sound like riddles. Ask if you're lost.",
+"Will you still follow me if I forget the battle cry?",
+"If they strike while I'm commanding, scatter. I'd hate to lose you.",
+"I only know the signals for commanding bats. Follow those."
+],
+"woman": [
+"I've only ever given orders to bats. They ignored me.",
+"I dreamed of commanding. In the dream, I knew what to say.",
+"If my order makes no sense, pretend it was code.",
+"Am I ready for minions? I forget people's birthdays.",
+"I can do the speech. It's the orders that frighten me."
+]
+},
+"check/leadership/worked": {
+"man": [
+"The stars chose your captain well, don't you think?",
+"Tonight I serve the soup to my loyal followers.",
+"Nobody questioned my orders. I'd prepared a thunderous reply.",
+"I was calm, wasn't I? A calm, terrible commander.",
+"Orders given, orders followed. The arm would like to salute you."
+],
+"woman": [
+"You listened to me! Back home, only the scarecrow did.",
+"I said advance, and people advanced. Let me savour that.",
+"I'd written a speech for our defeat. I'm glad it's wasted.",
+"Well followed, my brave ones! You're all in my prophecy now.",
+"You took my orders! I'm knighting all of you with a spoon."
+]
+},
+"check/leadership/failed": {
+"man": [
+"My command has failed you, my legion. I'm ashamed.",
+"No more orders in riddles. I'll speak plainly next time.",
+"You waited for my signal. I thought I'd given it. With my mind.",
+"I ordered a pincer attack. I only wanted to say pincer.",
+"I paused for effect. That's when you needed the order."
+],
+"woman": [
+"I told you to strike at the witching hour. I meant now.",
+"Was it my orders, or the stars? It was my orders.",
+"That order sounded better in my head, with the echo.",
+"I pointed with the wrapped arm. Nobody could see the finger.",
+"Forgive my orders. In my mind, you were ten thousand."
+]
+},
+"check/lore/likely": {
+"man": [
+"I've read the forbidden shelf. Twice, with biscuits.",
+"This is from the Age of Ash. I was there, I think.",
+"I keep my diary in old runes. I can read anything.",
+"Finally, somebody needs my nine books on curses!",
+"It's in the legends, near the part about me."
+],
+"woman": [
+"Hush. Ancient words need the proper accent.",
+"They burned that book. I'd already learned it by heart.",
+"Ask me for the legend! I do all the demons.",
+"The librarian feared me. I read everything about this.",
+"I copied out this chapter by candlelight, in red ink."
+]
+},
+"check/lore/risky": {
+"man": [
+"Somebody tore out the page I need. It was them.",
+"This ancient tongue... I may have made up half of it.",
+"I tell this tale so grandly, I forget what's true.",
+"I learned my history from ballads. They leave out the dates.",
+"I learned this saga by candlelight. The wax covered the ending."
+],
+"woman": [
+"If I misread the old words, something may answer.",
+"I skipped the history and read the prophecies. Forgive me.",
+"Third age or fourth? I've lived through both, and I can't tell.",
+"A scholar said my scrolls were forged. What if they are?",
+"In that old book, I mostly looked at the towers."
+]
+},
+"check/lore/worked": {
+"man": [
+"Nine years of forbidden books! Not wasted!",
+"Put me in the chronicles. Under S, for Shadow.",
+"I studied by one candle, with one eye. This is why!",
+"That's ancient history solved. Ask me about my own prophecy next.",
+"A dead language, and it still works for me!"
+],
+"woman": [
+"The old tale said so, and I believed it. I always do.",
+"Scholars laughed at my scrolls. Fetch me those scholars!",
+"I remembered the whole prophecy! Even the boring verse.",
+"I solved it with a footnote. A footnote of destiny!",
+"Page nine hundred! Everybody else gives up by page ten!"
+]
+},
+"check/lore/failed": {
+"man": [
+"I mistook a legend for a prophecy. It happens to seers.",
+"My ancient tome was wrong. Was it ever ancient?",
+"They've rewritten the histories! I had it perfect!",
+"I spoke the old tongue, and it came out as nonsense.",
+"It was the other ancient empire. I do like that one better."
+],
+"woman": [
+"Wrong century. I've been reborn so often, I lose count.",
+"I got the legend wrong. I thought the hero was me.",
+"I'll never trust a book for its black cover again.",
+"How could I forget that verse? I wept over it all winter.",
+"I added a vampire to that legend years ago. It confused me."
+]
+},
+"check/magic/likely": {
+"man": [
+"At long last, somebody needs a spell from me!",
+"The air's humming with magic. It knows its master.",
+"Stay outside the circle. I don't want to lose any of you.",
+"I say this spell in my sleep. I won't forget it.",
+"Magic, come forth! Gently, please."
+],
+"woman": [
+"I've forty spells, and this one likes me best.",
+"My arm prickles. The magic has heard me.",
+"I'll cast it softly, so they can't trace it.",
+"Cover your ears. This spell has to be shouted.",
+"I've waited all my life to cast this. May I pose?"
+]
+},
+"check/magic/risky": {
+"man": [
+"What if the spell only makes sparks again?",
+"Arm, we need magic now. Please. I've told everybody.",
+"This spell wants a blood moon. I haven't brought one.",
+"My magic has never come when called. Come, magic.",
+"I've mastered the gestures for this spell. I never got the words."
+],
+"woman": [
+"The spell has a word I can't pronounce. It's the big one.",
+"If casting this frees my true form, please don't scream.",
+"Is that magic rising, or do I need to sneeze?",
+"They'll sense this spell, even if it fails.",
+"What if I cast it and nothing happens? I'd feel so ordinary."
+]
+},
+"check/magic/worked": {
+"man": [
+"That was magic! You saw it! I'm not making it up!",
+"Are my fingers smoking? I do hope they're smoking.",
+"I cast that without the full chant. I'm getting stronger.",
+"They must have felt that spell nine valleys away.",
+"Did you see that spell? Did they see it? I hope so!"
+],
+"woman": [
+"I said the spell, and the world listened. I'm shaking.",
+"That was small magic. The great one's still asleep in my arm.",
+"Did my eyes turn violet? They're meant to, with that spell.",
+"Real magic! I'd like a moment alone with my arm.",
+"I only whispered that spell. What happens if I shout?"
+]
+},
+"check/magic/failed": {
+"man": [
+"They're blocking my spells. I can feel them doing it.",
+"I rolled the r too long. That's a different spell.",
+"The stars were wrong for casting. I should've looked up.",
+"Sleep on, then, mighty arm. No magic today.",
+"I drew a circle for my spell. It came out egg shaped."
+],
+"woman": [
+"Not even a spark. I told everybody there'd be lightning.",
+"My spell went off in another realm. I hope they're well.",
+"You still believe in my magic, don't you?",
+"Fizz? My great spell goes fizz?",
+"My magic is cross with me. I'll bring it some cheese."
+]
+},
+"check/melee/likely": {
+"man": [
+"I'll fight it at half power. I'm not a monster.",
+"Stay out of my battle circle. I swing wide.",
+"Crescent Moon Strike! I'm only warming up the name.",
+"I duel my own shadow every night. I'm ready.",
+"Have at you, my destined rival!"
+],
+"woman": [
+"Forgive me, worthy foe. I hit hard when I'm inspired.",
+"I'll duck, spin and strike. The spin isn't needed. I want it.",
+"The chosen one fights alone. Stay back, all of you.",
+"My blood is singing. Let's fight!",
+"They've sent worse than this to fight me."
+]
+},
+"check/melee/risky": {
+"man": [
+"I'm the chosen one. It'll still hit me, won't it?",
+"If it strikes me down, raise me again at midnight.",
+"One eye's covered. I won't see a punch from that side.",
+"My secret technique isn't finished. I only have the stance.",
+"Must I fight it with my power asleep?"
+],
+"woman": [
+"My finishing move takes a while. Will it wait?",
+"Arm, please wake up. I'm about to be hit.",
+"I've won every duel in my head. This one's outside.",
+"My fighting stance is all drama and no balance.",
+"I've sworn never to retreat. I wish I hadn't, looking at this fight."
+]
+},
+"check/melee/worked": {
+"man": [
+"The Crescent Moon Strike works! It really works!",
+"I fought, and I'm still standing. Tell the bards.",
+"Victory! I even remembered to turn my back afterwards.",
+"So I can fight! I'd only ever told people I could.",
+"Rest, beaten rival. You'll be in my memoirs."
+],
+"woman": [
+"My finishing move finished it! It's never finished anything.",
+"Was there a gust of wind when I struck? I felt one.",
+"Defeated! I should say something cold. I'm too happy.",
+"Let them send their champions. I'm warmed up now.",
+"It yielded to my blows! I'd like a rose to throw."
+]
+},
+"check/melee/failed": {
+"man": [
+"I shouted the name of my secret strike. So it dodged.",
+"Ow! Real fights have no pauses!",
+"It hit me in the middle of my speech! Has it no honour?",
+"It hits harder than they do in my visions.",
+"I circled it for ages. It only needed to hit me once."
+],
+"woman": [
+"That blow went through my aura like nothing.",
+"My back was wide open during the spin. It noticed.",
+"Why didn't you wake, arm? I was losing!",
+"I blocked it with my bandage. It's a bandage, not a shield.",
+"Again! I demand a duel with better lighting!"
+]
+},
+"check/mining/likely": {
+"man": [
+"The deep ones sleep below us. I'll dig quietly.",
+"I spent my boyhood digging for dragon bones. I know rock.",
+"Every rock has a fate line. I'll hit it there.",
+"Seven blows of the pick. The omens were quite clear.",
+"I put my ear to stone, and it confides in me."
+],
+"woman": [
+"I've always wanted a secret lair. I've practised digging.",
+"I can break any rock short of obsidian.",
+"Three knocks with the pick. Then the earth knows it's me.",
+"Cover your eyes! Stone shards obey nobody, not even me.",
+"Pass the shovel. I rose from the earth, I can open it."
+]
+},
+"check/mining/risky": {
+"man": [
+"What if my digging wakes the thing below?",
+"This pickaxe is rather heavy for a chosen one.",
+"If the earth swallows me, it was foretold. Dig anyway.",
+"Rock keeps its secrets, even from me. I'm guessing.",
+"My shovel has only ever buried treasure maps."
+],
+"woman": [
+"I fear no demon. Loose rock is another matter.",
+"Which cracks are omens, and which mean the rock's falling?",
+"I wanted to be a creature of the deep. I hate digging.",
+"If I dig badly, it's my tomb. I haven't chosen the words.",
+"If I'm buried, they'll never find me. I'd miss them."
+]
+},
+"check/mining/worked": {
+"man": [
+"The rock crumbled! And I only used my mortal strength.",
+"No ancient horror in the rubble. I did check.",
+"Keep a chip of that stone. One day it'll be a relic.",
+"Rubble! I made rubble! I've always wanted to stand on some.",
+"My pickaxe did it! Tonight it lies beside my grimoire."
+],
+"woman": [
+"I dig so well! I might make myself a crypt.",
+"Look, miner's blisters! The arm has earned them nobly.",
+"I hit the rock, and it listened! Rocks never listen!",
+"So that's how it sounds when stone gives up. Delicious.",
+"It cracked! I'd been whispering insults to that rock."
+]
+},
+"check/mining/failed": {
+"man": [
+"My pick did nothing. It must be enchanted rock.",
+"The pick bounced. Did you hear the stone laughing?",
+"I've no strength for stone. I hoped you'd never find out.",
+"My tunnel's collapsed. I was digging by my inner light.",
+"The pick's stuck in the stone. Only the worthy can free it."
+],
+"woman": [
+"I swung like a goddess and chipped off a crumb.",
+"All my digging slid back in. I could wail like a banshee.",
+"They've filled this ground with iron, just to shame me.",
+"My shovel's bent. It served me nobly.",
+"Stone, I'll remember this insult."
+]
+},
+"check/nature/likely": {
+"man": [
+"Nightshade and I respect each other. I'll be careful with it.",
+"Ravens showed me which berries are safe. I've trusted them since.",
+"I talk to my ferns at midnight. I know plants.",
+"Bring me wolfsbane! Or mint. Mint would do nicely.",
+"Roots grow towards me. I'll find the one we need."
+],
+"woman": [
+"I'm the Thorn Witch. I also water things on time.",
+"I know every deadly mushroom by its aura.",
+"This soil smells of old graves. That's excellent soil.",
+"Let me taste the leaf. Poison and I are old friends.",
+"I press poisonous flowers as a hobby. I'll spot the right one."
+]
+},
+"check/nature/risky": {
+"man": [
+"My only houseplant withered. I'd played it funeral songs.",
+"All roots look like tiny demons to me.",
+"I only know the plants that grow on graves.",
+"Which part's the root? I only ever draw the thorns.",
+"I chose this leaf because it looked lonely."
+],
+"woman": [
+"I can't always smell parsley from poison.",
+"What blooms this month? I only go out at night.",
+"My garden grew one thorn. I was proud of it.",
+"I'll test the leaf on myself. I may be immune.",
+"I gave my ivy wine instead of water. It didn't last."
+]
+},
+"check/nature/worked": {
+"man": [
+"That root did all I asked. I'll plant another in thanks.",
+"It was the bitter leaf! It's always the bitter leaf!",
+"That root worked. It goes in my pouch of sacred things.",
+"No chanting. Just a good plant, and it worked. How strange.",
+"Roots did that! I shall brood among vegetables from now on."
+],
+"woman": [
+"The Thorn Witch never doubted that leaf. I did, a little.",
+"I chose the right berry! The other one was so much prettier.",
+"So bark can do that. I've only been carving runes in it!",
+"The plants helped me! Should I thank each leaf? I think so.",
+"I trusted a dandelion with our fate. It was magnificent."
+]
+},
+"check/nature/failed": {
+"man": [
+"They've turned the very soil against me.",
+"I thought it was mandrake. It was a parsnip.",
+"I sang to the wrong bush.",
+"That was ordinary grass. It looked so ominous.",
+"The leaves crumbled to dust. I usually like it when things do."
+],
+"woman": [
+"Those petals should have worked. They were the colour of sorrow.",
+"An owl would have known that mushroom was useless.",
+"That leaf gave me a rash. It isn't even rune shaped.",
+"Farmers know these roots. I asked the fog instead.",
+"I crowned myself with that ivy. Now I itch, and it's useless."
+]
+},
+"check/negotiation/likely": {
+"man": [
+"I bargain with demons. This will be restful.",
+"Name your price. My vaults are vast, within reason.",
+"No signing in blood this time. A nod will do.",
+"I'll offer it protection from them. Everybody wants that.",
+"I'll stay silent and mysterious until the price falls."
+],
+"woman": [
+"A pact! I love a pact. Who's got parchment?",
+"I'll offer my second finest skull. The finest isn't for sale.",
+"I never haggle over souls. Coins are easier.",
+"I'll demand its throne, then settle for what we need.",
+"I'll whisper my price. People lean in, and then they agree."
+]
+},
+"check/negotiation/risky": {
+"man": [
+"What can I offer? My treasures are mostly interesting stones.",
+"I can't haggle and be sinister at the same time.",
+"If it wants my soul, how low should I go?",
+"It may want my real name in the bargain. Never!",
+"My eyes go wide when I hear a price. So unmysterious."
+],
+"woman": [
+"Demons have rules for bargaining. Do we have any?",
+"I pay too much for anything with a skull on it.",
+"My terms always sound like a curse. I'll try to soften them.",
+"I'd sign any contract with nice lettering. Watch me closely.",
+"I might offer it my bandage. I panic when I haggle."
+]
+},
+"check/negotiation/worked": {
+"man": [
+"The pact is struck! I didn't even lose my soul!",
+"Sing of this treaty, bards!",
+"We have a bargain! My signing arm trembled with power.",
+"We shook on it. I used the safe arm, don't worry.",
+"A deal! I swore to it on my eye. The good one."
+],
+"woman": [
+"My very own treaty! I'll hang it above my bed.",
+"It named a price, I sighed like a ghost, it came down.",
+"We have an accord. I've waited so long to say accord.",
+"I talked its price down, and I never raised the arm.",
+"It got its share, I got mine. No eternal servitude!"
+]
+},
+"check/negotiation/failed": {
+"man": [
+"It wouldn't agree. Did I say eternity too often?",
+"No pact. I'm a demon nobody wants to summon.",
+"They must have offered it more.",
+"I bid my whole fortune. It wanted a bigger fortune.",
+"It wants real coins. Mine have my face on them."
+],
+"woman": [
+"I offered it land in my kingdom. It wanted a real kingdom.",
+"Talks have failed. Let the violins weep.",
+"It wouldn't haggle with me. Not even a little hiss.",
+"I demanded tribute. I should have asked for a small discount.",
+"Was my offer too cryptic? I said three ravens' worth."
+]
+},
+"check/ranged/likely": {
+"man": [
+"One eye covered already. I was born to aim.",
+"Fly true, little comet!",
+"The wind's from the north. My north. I'll allow for it.",
+"From this far, it'll never learn who I was.",
+"Quiet for the Silent Hawk. I'm taking aim."
+],
+"woman": [
+"I practise throwing at my own portrait. I rarely miss me.",
+"I'm a phantom with good aim. We needn't go any closer.",
+"I always throw with a twirl. It flies straighter.",
+"Give me distance. I'm at my deadliest from far away.",
+"Should I say something chilling as I let fly?"
+]
+},
+"check/ranged/risky": {
+"man": [
+"It's so far off. I'd have to squint, and I never squint.",
+"My shots curve. It's destiny, and I can't steer it.",
+"Wind, I am your master. Be gentle with my aim.",
+"If I miss, keep it out of the chronicles.",
+"I know the pose for a long shot. Only the pose."
+],
+"woman": [
+"I only hit a target by aiming at the one beside it.",
+"What's behind the mark? I want no ghosts following me.",
+"My throws go high. They want to join the stars.",
+"Do I breathe out as I loose, or wail?",
+"They could hit this from here. I'm not sure I can."
+]
+},
+"check/ranged/worked": {
+"man": [
+"A hit! Hawks will speak of me!",
+"It struck home! Did it whistle as it flew?",
+"From that far! I am the Silent Hawk! I really am!",
+"The wind carried it there for me. Good wind. Loyal wind.",
+"One shot! I'd already written excuses for three."
+],
+"woman": [
+"It hit! I'd already turned away, to look cold about it.",
+"Carve a notch for the Phantom! That was a long shot.",
+"I saw its whole path glowing. Then it hit.",
+"A perfect throw. I'd whispered my title to it.",
+"It hit! I gave the wind an order, and the wind obeyed."
+]
+},
+"check/ranged/failed": {
+"man": [
+"I missed. The Silent Hawk needs a moment alone.",
+"It swerved! They've learned to bend the wind!",
+"I was imagining the applause, and my aim drifted.",
+"Somewhere, my shot is still flying. I like to think so.",
+"I announced my shot like a herald. Then I missed."
+],
+"woman": [
+"I hit its shadow. In some realms that counts.",
+"Can I have another shot? The stars weren't looking.",
+"I missed because I twirled. I shouldn't twirl.",
+"My aim was perfect in the vision.",
+"I closed my good eye by mistake. I missed by a mile."
+]
+},
+"check/roguery/likely": {
+"man": [
+"I have no footsteps. I gave them up long ago.",
+"Locks open for me. I also have a pin.",
+"Mist makes more noise than I do. Wait here.",
+"Running from them made me sly. I never thanked them.",
+"I'll sneak in sideways. Shadows are thinner that way."
+],
+"woman": [
+"I've escaped them by lying sweetly. I'll lie sweetly now.",
+"Nobody sneeze. I'm becoming one with the gloom.",
+"I've a false name ready. It's even grander than the true one.",
+"I'll look meek and harmless. It goes against my whole nature.",
+"I can cross gravel without a crunch. They made me learn."
+]
+},
+"check/roguery/risky": {
+"man": [
+"I can't sneak without whispering my own theme.",
+"A good lie is simple. Mine always have a dragon in them.",
+"What if I melt into the shadows and trip on something?",
+"If my cheating shows, I must vanish. I can't vanish yet.",
+"I sneak well until I think of my audience. Then I swish."
+],
+"woman": [
+"I need a false name. I've forgotten which one I use.",
+"Locks hate me. It's an ancient feud.",
+"I always bow after a trick. It gives me away.",
+"Even my tiptoeing has a flourish. Will it hear?",
+"My bandage snags on everything when I sneak. I won't remove it."
+]
+},
+"check/roguery/worked": {
+"man": [
+"I pretended to be nobody. It worked, and that stung.",
+"Not a sound! Cats will want lessons from me!",
+"I lied without one dragon in it, and it worked!",
+"I'm good at sneaking! They should be very worried!",
+"My lie worked! I said I was a clerk! Me!"
+],
+"woman": [
+"I deceived it. My shadow's proud, and I'm a bit ashamed.",
+"All that sneaking away from them has paid off!",
+"It never noticed my trick. I'm bursting to explain it.",
+"Swift fingers, silent feet, and I didn't giggle!",
+"I cheated with the bandaged arm. Who'd suspect a bandage?"
+]
+},
+"check/roguery/failed": {
+"man": [
+"I gave my false name, then my real title.",
+"I tried to melt into the gloom. I was perfectly visible.",
+"I crept in perfectly. Then I said behold.",
+"I hid behind my own arm. It's smaller than its legend.",
+"I tried to lie modestly. I lasted four words."
+],
+"woman": [
+"My lie grew a castle and two ghosts. It fell apart.",
+"Noticed! Me! A creature of mist!",
+"I tiptoed so slowly, I forgot I was hiding.",
+"My bandage came loose and trailed behind me. So much for stealth.",
+"I spoiled my lie with a wink. One eye can't wink."
+]
+},
+"check/smithing/likely": {
+"man": [
+"The forge fire bows to me. I still wear the apron.",
+"I'll need a hammer, a file and some ominous humming.",
+"This metal has a soul. I'll heat it slowly.",
+"I forged my own amulet. Bending this will be simpler.",
+"Stand clear of the sparks. They come to me like moths."
+],
+"woman": [
+"Iron burns demons, but it's always been kind to me.",
+"I was promised a legendary sword. I learned to make one instead.",
+"Quench it in water. We don't need dragon's blood for this.",
+"Hear it ring? The metal's whispering where it'll give.",
+"I file in time to my war chant. It comes out even."
+]
+},
+"check/smithing/risky": {
+"man": [
+"I can't tell cherry red from hellfire red. Iron minds that.",
+"I tried to forge a crown at home. It became a bucket.",
+"If I overheat it, the metal will weep itself into a puddle.",
+"Hammer, be faithful. Don't bounce at my face.",
+"What if the metal knows I'm no true smith?"
+],
+"woman": [
+"The arm dislikes forges. It keeps pulling away from the heat.",
+"I've only bent spoons. I said I did it by mind.",
+"Sparks love me too much. Have a bucket ready.",
+"Do I hammer it or file it? The visions don't say.",
+"I love to watch metal glow. I forget to hit it."
+]
+},
+"check/smithing/worked": {
+"man": [
+"The iron yielded! I'm keeping this soot as warpaint.",
+"It worked! Now I want to forge my own legendary blade.",
+"It worked! Hot iron shall be my incense from now on.",
+"That metal was stubborn. I hammered until it saw my point.",
+"Sparks flew, metal moved, and my bandage didn't catch fire!"
+],
+"woman": [
+"The steel trusted me. I whispered to it between blows.",
+"The metal obeyed! I want to forge us all matching amulets.",
+"The great smiths of old are nodding. I can sense it.",
+"I bent the iron and burnt my thumb. I'm proud of both.",
+"I struck the iron, and it obeyed me! Only me!"
+]
+},
+"check/smithing/failed": {
+"man": [
+"They make their iron strong. I'll need a heavier hammer.",
+"I've only dented it. Nobody writes legends about a dent.",
+"My tongs slipped. I was holding them like a sceptre.",
+"I filed and filed, and it's worse. This metal must serve them.",
+"I quenched the iron with a curse. It needed water."
+],
+"woman": [
+"My file's gone blunt, and my spirit with it.",
+"I hammered out my sorrows, and now it's far too thin.",
+"I bent it backwards. In a mirror realm, it's perfect.",
+"I cooled the iron too fast. I wanted to see the steam.",
+"I bent the metal, and it bent back. Such willpower!"
+]
+},
+"check/spirit/likely": {
+"man": [
+"Spirits of the abyss, it's me again. I need a favour.",
+"I pray at every crossroads. Somebody always answers.",
+"Light the black candle. A white one will also do.",
+"My ancestors were all sorcerers, probably. I'll call on them.",
+"Bow with me. It's lonely, praying to the void."
+],
+"woman": [
+"I know the spirits by their sighs. They'll come.",
+"Nine saints and a fallen angel look after me. I'll ask them.",
+"Ghosts adore me. I always leave a chair out.",
+"Press your palms together and think gloomy, holy thoughts.",
+"I'll pray with the arm held up. It's closer to heaven."
+]
+},
+"check/spirit/risky": {
+"man": [
+"My prayers are mostly about myself. Heaven may have noticed.",
+"If something else answers my prayer, don't invite it in.",
+"Would the gods listen to a vessel of chaos?",
+"I called to a ghost all winter. I only got a draught.",
+"I always end my prayers with a cackle. Is that bad?"
+],
+"woman": [
+"I told the gods I was their rival. Now I need them.",
+"Somebody holy should kneel with me, to balance me out.",
+"Incense makes me sneeze. Spirits take offence at that.",
+"Saints, I'm sorry about the horns I drew on you.",
+"I've rehearsed being possessed. I never rehearsed a prayer."
+]
+},
+"check/spirit/worked": {
+"man": [
+"The spirits came! They used my true title!",
+"A blessing! On me! Will the arm mind?",
+"My prayer pierced the heavens! I only mumbled it!",
+"Thank you, pale ones. I'll put out good bread tonight.",
+"The heavens answered me! I'll stop shaking my fist at them."
+],
+"woman": [
+"I prayed, and something warm touched the arm. I may cry.",
+"Heaven and hell both answered me. They were very polite.",
+"Light me a candle! I'm nearly a saint!",
+"I thought only shadows would have me. The gods answered, too!",
+"I prayed plainly, like anybody. And it worked. How odd."
+]
+},
+"check/spirit/failed": {
+"man": [
+"No spirit came. I'd saved my grandest prayer for this.",
+"Heaven has barred its gates to me. I suspected it would.",
+"I should have prayed in my ordinary tones.",
+"Amen? Hello? It's the chosen one.",
+"I listed all my titles. Perhaps the prayer ran out of room."
+],
+"woman": [
+"The spirits ignored me. I'll be in mourning until supper.",
+"That prayer went down instead of up. I heard it fall.",
+"Even ghosts find me a bit much.",
+"No answer. Ghosts are often late, aren't they?",
+"I prayed on both knees, even the proud one. No answer."
+]
+},
+"check/survival/likely": {
+"man": [
+"I've lived as a fugitive. In our garden, but in all weathers.",
+"Tracks can't hide from the Lone Wolf.",
+"I smell a storm coming, or my destiny. Tie everything down.",
+"Let me set the snare. I think like something hunted.",
+"I've slept in a crypt. A ditch and a campfire are luxury."
+],
+"woman": [
+"I used to set snares for assassins. I know the knots.",
+"The Huntress of Mist needs no map. I've got moss.",
+"Owls taught me to find my way. I never get lost.",
+"I'm hunted, so I know how tracks give you up.",
+"The arm aches when rain's coming. I'd trust it over clouds."
+]
+},
+"check/survival/risky": {
+"man": [
+"I look at tracks and see only omens.",
+"My snare may catch my own soul. Or my ankle.",
+"The Lone Wolf has never slept outdoors. There, I've said it.",
+"Do stars move? I've been steering by my favourite.",
+"I've fled through many forests. I never knew which ones."
+],
+"woman": [
+"Let me taste the wind. No, it's keeping its secrets.",
+"My snare knots are beautiful. I doubt they'll hold anything.",
+"I want my coffin and a blanket. I'm no good at camping.",
+"I've only lived wild in my imagination. There was a cook there.",
+"Every track looks like theirs to me."
+]
+},
+"check/survival/worked": {
+"man": [
+"Fire! I called it out of flint with my own claws!",
+"The trail ended just where the Lone Wolf said it would.",
+"My snare worked! Now I pity whoever hunts me.",
+"I smelled that weather coming. Call me the Stormcaller.",
+"I've mastered the wild! Now I only need a raven."
+],
+"woman": [
+"That knot would hold a werewolf. I'm terribly pleased.",
+"Who needs a castle? I've made fire!",
+"I knew that track. I've been drawing claw prints all my life.",
+"I judged the clouds properly! Usually I just see dragons.",
+"I made us a shelter! It's almost a lair."
+]
+},
+"check/survival/failed": {
+"man": [
+"The trail just stopped. Only a ghost walks like that.",
+"I struck the flint a hundred times. The flame fears me.",
+"My snare's empty. The Lone Wolf goes hungry.",
+"My little fire died young. Let me mourn it a moment.",
+"I sniffed the trail like a werewolf. I only smelled mud."
+],
+"woman": [
+"I said north. That was south. My inner compass is haunted.",
+"I was gliding so nobly, I trod on the tracks.",
+"The hunters would laugh at that snare. It caught nothing.",
+"The wild won't have me. I'd so hoped to be feral.",
+"The knot slipped. I'd tied it to look like a serpent."
+]
+},
+"check/tailoring/likely": {
+"man": [
+"I sewed my own villain's cape. I can manage a seam.",
+"Black thread, naturally. It goes with everything.",
+"Needle, my tiny sword, to battle!",
+"I'll stitch in a hidden pocket, for relics.",
+"Fate is a thread, and I've brought scissors."
+],
+"woman": [
+"The Weaver of Nightmares does lovely hems. Watch me.",
+"Give me leather and thread. I've stitched wings for myself.",
+"I always prick my finger first, as an offering. Then it goes well.",
+"Should the lining be blood red? I think so.",
+"Nobody sells proper robes for summoning. So I learned to sew."
+]
+},
+"check/tailoring/risky": {
+"man": [
+"I sew with one eye covered. Thread and needle rarely meet.",
+"If the seam splits, say it's battle damage.",
+"My stitches come out like runes. What if they mean something?",
+"I cut cloth the way I duel, with too much flourish.",
+"A tailor would weep at my hems. Fate may be kinder."
+],
+"woman": [
+"My last cape nearly strangled me. I'd measured it myself.",
+"I chose this thread for its gloom, not its strength.",
+"Don't let me sew spikes on. I'll want to.",
+"The scissors thirst. I fear I'll cut too much.",
+"Three sleeves again, I fear. My patterns come from dreams."
+]
+},
+"check/tailoring/worked": {
+"man": [
+"Tug that seam! It's as tight as a crypt!",
+"People laughed at my costumes. Now look at that stitching!",
+"Let it be known that the Shadow can sew.",
+"My needle stayed loyal to the end. It gets a velvet cushion.",
+"I learned that stitch mending the arm's old bandages. It never fails."
+],
+"woman": [
+"The cloth is whole again! I bring back the dead!",
+"Perfect stitching! It only needs a high collar now.",
+"I knotted the thread nine times. No demon will undo that.",
+"I mended it so neatly. My inner demon wants a waistcoat.",
+"Every stitch is even! I muttered a curse for each one."
+]
+},
+"check/tailoring/failed": {
+"man": [
+"The seam burst. No great power did that, only my sewing.",
+"It's no use, I've dropped my needle. Beware, it thirsts.",
+"Rags! I promised majesty, and I've made rags!",
+"The thread's tangled into a summoning circle. I'm frightened.",
+"I cut the cloth for a giant. I always imagine myself larger."
+],
+"woman": [
+"I cut along the shadow instead of the chalk.",
+"It's ripped again. Say it looks tragic and noble.",
+"The Weaver of Nightmares has sewn a real one.",
+"Out of thread at the final stitch! The fates are cruel.",
+"My poor cloth. You deserved a better sorceress."
+]
 }
 },
 "own": {

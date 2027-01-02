@@ -39,10 +39,10 @@ public sealed class TextGameTests : IDisposable
         Write("fort.json", """{"too-poor": "Not enough gold"}""");
         Write("work.json", """{"no-skill": "No {skill}", "full": "It is full"}""");
         Write("session.json", """{"week-is-playing": "Wait"}""");
-        SessionPlace place = new(Path.Combine(_folder, "saves"), Path.Combine(_folder, "reports"), "test", "test", reading => reading.Of(WeekModule.Date).Week);
+        SessionPlace place = new(Path.Combine(_folder, "saves"), Path.Combine(_folder, "reports"), "test", "test", reading => new("The Mudlarks", reading.Of(WeekModule.Date).Week));
         Profile profile = Profile.Open(Path.Combine(_folder, "profile.json"));
         TextGameParts parts = new(_world.Rules, new(Texts.Read(_folder, "en")), [Page.Of("fort", Fort), Page.Of("unit", Unit).Also("Luck", Luck)], typeof(EndWeek), profile, place);
-        _game = new(parts, new(_world.Rules, _world.State, "The Mudlarks", new(), profile, place));
+        _game = new(parts, new(_world.Rules, _world.State, new(), profile, place));
     }
 
     public void Dispose()

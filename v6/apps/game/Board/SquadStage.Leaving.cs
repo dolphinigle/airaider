@@ -13,8 +13,12 @@ internal sealed partial class SquadStage
     private Timeline? _leaving;
 
     /// <summary>All of them cheer, one shouts, and they walk out at the right, the foremost first.</summary>
-    public void Leave(Shout? shout, Action<Shout> hears, Action isGone)
+    /// <param name="ground">How steps sound there. None: as on stone.</param>
+    public void Leave(Shout? shout, string? ground, Action<Shout> hears, Action isGone)
     {
+        Footprints prints = new(_kit, ground);
+        AddChild(prints);
+        MoveChild(prints, _people.GetIndex());
         Timeline time = _leaving = new();
         Actor[] squad = [.. _stand.Values.OrderByDescending(one => one.Home.X)];
         foreach (Actor one in squad) one.Take("celebrate");
@@ -27,7 +31,11 @@ internal sealed partial class SquadStage
         {
             float far = Size.X - one.Leftmost - one.Home.X;
             double begins = goes + number * BetweenTwo, ends = time.Goes(one, one.Home, new(far, 0), begins);
-            if (number == 0) time.Heard(one, far, begins, ends, () => _kit.Sound("step-dirt"));
+            time.Steps(one, far, begins, ends, step =>
+            {
+                prints.Tread(step, one.Position, one.Centimetre);
+                if (number == 0) _kit.Sound(ground ?? "step-stone");
+            });
             last = Math.Max(last, ends);
         }
         time.At(last, isGone);

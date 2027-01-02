@@ -2430,6 +2430,762 @@
 "They hardly need my help lately. I'm proud, honest.",
 "If you two have quarrelled, make up before bed."
 ]
+},
+"check/alchemy/likely": {
+"man": [
+"Noses covered, everybody. Then I'll pour.",
+"Want to learn this, buddy? Water first, then powder.",
+"I tried this mixture on myself first. It's fine.",
+"You can pull the cork next time. Promise.",
+"Leave the mixing to your big brother."
+]
+},
+"check/alchemy/risky": {
+"man": [
+"Get behind me, buddy. This bottle might burst.",
+"Nobody sniffs this but me. It could turn nasty.",
+"Was it two drops or three? Be honest, buddy.",
+"I don't trust this mixture. Further back, please.",
+"Wrong powder, maybe. Don't copy me on this one."
+]
+},
+"check/alchemy/worked": {
+"man": [
+"See that, buddy? Slow drops, that's all it takes.",
+"The mixture worked! Come here, whose hair can I ruffle?",
+"Smelled right, worked right. I was worried for you all.",
+"I'll teach you that mixture tonight, if you like.",
+"Good powder, that. You carry the rest, buddy."
+]
+},
+"check/alchemy/failed": {
+"man": [
+"Eyes stinging, anyone? Come here, let me rinse them.",
+"Bad mix. My fault, buddy, not yours.",
+"I poured too fast. I'd have told you off.",
+"Leave the bottles to me. Go and get some air.",
+"Never guess with powders, buddy. I just did."
+]
+},
+"check/animal-handling/likely": {
+"man": [
+"Stand by me, buddy. Let it sniff you too.",
+"Easy now. Nobody here's going to pick on you.",
+"I'll go first. You can stroke it after.",
+"Talk low, move slow. Watch me, buddy.",
+"It wants somebody calm beside it. I can do that."
+]
+},
+"check/animal-handling/risky": {
+"man": [
+"If it has to bite somebody, let it be me.",
+"I can't read this one. Hands in your pockets, everybody.",
+"My brother's dog never listened to me either.",
+"It wants me gone, buddy. Don't come any closer.",
+"I think I've already upset it. Slow steps, buddy."
+]
+},
+"check/animal-handling/worked": {
+"man": [
+"It's calm now. Come and say hello, buddy.",
+"Who's a good one? You are. Yes, you.",
+"Did you hear how I kept my voice low?",
+"I'd feed that one every morning, if you'd let me.",
+"There, you. I'd never let them tease you."
+]
+},
+"check/animal-handling/failed": {
+"man": [
+"I spooked it. Everybody all right? Show me your hands.",
+"Sorry, you. I came on too strong.",
+"I reached out too quickly. Don't ever do that, buddy.",
+"Maybe it'll let one of you near. Not me.",
+"Back up slowly, everyone. It's had enough of my petting."
+]
+},
+"check/artistry/likely": {
+"man": [
+"Sing the chorus with me, buddy. You know it.",
+"Your big brother's going to sing now. No groaning.",
+"Budge up, I need room to dance.",
+"This tune works when you're all grumpy. Listen.",
+"Clap the beat for me, buddy. Not too fast."
+]
+},
+"check/artistry/risky": {
+"man": [
+"If they ask, buddy, I was singing alone.",
+"This song's too high for me. Somebody join in?",
+"Laugh at my dancing if you like. I'm still trying.",
+"I've only ever sung for you lot. This is different.",
+"I only remember the rude verses. Sorry, buddy."
+]
+},
+"check/artistry/worked": {
+"man": [
+"My song did that! I'll teach you it, buddy.",
+"Tonight we all sing that one together.",
+"You were humming along, buddy. I heard you.",
+"And you wanted me to stop practising that tune!",
+"I sang that one for all of you, really."
+]
+},
+"check/artistry/failed": {
+"man": [
+"Flat, all the way through. Sorry you heard that.",
+"You sing next time, buddy. I'll do the clapping.",
+"You still like my songs, don't you?",
+"I danced off the wrong foot. Don't learn that, buddy.",
+"That tune sounded so much better at the fort."
+]
+},
+"check/athletics/likely": {
+"man": [
+"Save your backs. I'll do the heavy part.",
+"Feet wide, buddy, then use your legs. Like this.",
+"When something needed lifting, they always shouted for me.",
+"One good heave and you can all relax.",
+"My shoulders are good for this. Yours next time."
+]
+},
+"check/athletics/risky": {
+"man": [
+"If I slip, buddy, don't try to catch me.",
+"This could wreck my shoulder. So you're not trying it.",
+"I may not be strong enough. Don't tell anyone, buddy.",
+"I haven't got the wind for this. Cheer anyway?",
+"My back says no. Better mine than yours."
+]
+},
+"check/athletics/worked": {
+"man": [
+"Ha! Feel that arm, buddy. Go on.",
+"My legs are jelly. At least yours aren't.",
+"Train with me tomorrow, buddy. You'll manage that too.",
+"Phew. Still the strongest, aren't I? Say yes.",
+"See? Those morning runs were good for something."
+]
+},
+"check/athletics/failed": {
+"man": [
+"I've pulled something. Don't you try it now, buddy.",
+"I should've warmed up. I always tell you to.",
+"Not strong enough. I hate you seeing that.",
+"Lend me your shoulder, buddy. My legs are done.",
+"Anyone could outrun me today. Go on, enjoy it."
+]
+},
+"check/cooking/likely": {
+"man": [
+"Pass the salt, buddy. I'll show you how much.",
+"I've cooked for you fussy lot. This is easy.",
+"Hungry, buddy? You can lick the spoon after.",
+"Let it simmer. You always take it off too early.",
+"Smell that? Now it needs pepper. Remember that."
+]
+},
+"check/cooking/risky": {
+"man": [
+"Nobody eats any until I've had some and lived.",
+"I only cook one dish well. This isn't it.",
+"It smells off to me. Spoons down, all of you.",
+"I'll probably burn it. Will you still eat with me?",
+"Shout if I reach for more salt, buddy."
+]
+},
+"check/cooking/worked": {
+"man": [
+"Just enough salt. I'm making you that tonight.",
+"Who said I could only boil eggs?",
+"It smelled like supper at home. I'm proud of that.",
+"That's how long you simmer it, buddy. Got it?",
+"Cooked right through! No bad bellies on my watch."
+]
+},
+"check/cooking/failed": {
+"man": [
+"Burnt. Don't eat it just to be nice, buddy.",
+"Too much salt. You'd have got an earful for that.",
+"Nobody swallow any. I got the herbs mixed up.",
+"I turned the heat up to show off. Stupid.",
+"I'll cook you something proper later. Forget this one."
+]
+},
+"check/crafting/likely": {
+"man": [
+"Hold the other end, buddy. I'll do the hammering.",
+"I like this bit. Want to knock a nail in?",
+"Mark it before you saw, buddy. See?",
+"I've mended worse after you lot. Hammer, please.",
+"Find me some wood, then have a rest."
+]
+},
+"check/crafting/risky": {
+"man": [
+"I bend every second nail. Don't pick up the habit.",
+"If the wood snaps, it snaps at me. Move back.",
+"This needs a real carpenter. You've got me, sorry.",
+"I don't trust this rope, buddy. Stay well clear.",
+"I never learned joints properly. Don't let me bluff."
+]
+},
+"check/crafting/worked": {
+"man": [
+"Solid joint, that. Give it a kick, buddy.",
+"The next one's yours. I'll hold the nails.",
+"Good tight rope. I'd trust any of you on that.",
+"I'd like to build us something next. A bench?",
+"Look at that join! I want to show the whole fort."
+]
+},
+"check/crafting/failed": {
+"man": [
+"Mind the nails, everybody. I've made a right mess.",
+"The rope slipped. Good thing it was me, not you.",
+"I hammered when I should've measured. Laugh, go on.",
+"I used short nails to save time. Never do that.",
+"Let me pull the nails out. Then you try, buddy."
+]
+},
+"check/doctor/likely": {
+"man": [
+"I'll wrap it gently. Be brave for me.",
+"Watch how I tie the bandage. You might need it.",
+"Clean hands first. Yes, even your big brother's.",
+"A bandage, some rest, and no arguing. Understood?",
+"I've patched up plenty of scraped knees. I can manage."
+]
+},
+"check/doctor/risky": {
+"man": [
+"I can bandage a scrape. This is a lot worse.",
+"Don't hate me if I can't cure it.",
+"This medicine may be too strong. I'm worried, honestly.",
+"What if I hurt it more than I heal it?",
+"Fetch a proper doctor if my stitches don't hold."
+]
+},
+"check/doctor/worked": {
+"man": [
+"The bandage is holding! Ha, come here, you.",
+"Healed doesn't mean you can run about. Rest.",
+"It's on the mend. I can stop pretending I'm calm.",
+"Did you watch my stitches? You'll be doing mine someday.",
+"That medicine tastes foul, but it works."
+]
+},
+"check/doctor/failed": {
+"man": [
+"The bandage won't stay on. I tied it badly.",
+"I couldn't heal it. Talk to me if you're upset.",
+"Wrong medicine. I should have asked one of you.",
+"Never let me do your stitches, buddy. Promise?",
+"I've only made it worse. We need a real doctor."
+]
+},
+"check/intimidation/likely": {
+"man": [
+"Stay behind me. I'm going to get loud.",
+"Bother my friends again and you'll answer to me.",
+"Don't be scared when I shout. It's not at you.",
+"You've got until three to clear off. One...",
+"I'll just walk up close and stare. Watch."
+]
+},
+"check/intimidation/risky": {
+"man": [
+"I'm trying to look mean. Nobody make me laugh.",
+"Would you be scared of me, buddy? Be honest.",
+"My angry voice never worked on you lot either.",
+"If I growl at it, it might only get angrier.",
+"I'm no good at threats. I like people too much."
+]
+},
+"check/intimidation/worked": {
+"man": [
+"One hard look! I learned that guarding my brother.",
+"I didn't like shouting like that. But it worked.",
+"Did I frighten you too? Come here, it's only me.",
+"I scared it off you. That's what I'm for.",
+"It's all right, I've stopped growling. You can laugh now."
+]
+},
+"check/intimidation/failed": {
+"man": [
+"It called my bluff. Stay close to me, all of you.",
+"My worst scowl, and it did nothing. Nothing!",
+"My voice cracked. Of all the moments to squeak.",
+"All that shouting, and I only scared you lot.",
+"Threats were a bad idea. Don't pick that up from me."
+]
+},
+"check/leadership/likely": {
+"man": [
+"Do as I say now, argue with me tonight.",
+"Somebody has to take charge. I'm used to it.",
+"Wait for my word, then go together. Nobody runs ahead.",
+"I'll tell it once, calmly, and it'll listen.",
+"Follow your big brother's orders and you'll be fine."
+]
+},
+"check/leadership/risky": {
+"man": [
+"I'm in charge, I think. Please don't all talk.",
+"What if I give the wrong order? You'd say, wouldn't you?",
+"You'd follow me anywhere. Today I wish you wouldn't.",
+"Giving orders feels wrong. I'd rather just ask you.",
+"If my plan's bad, forget it and look after yourselves."
+]
+},
+"check/leadership/worked": {
+"man": [
+"One clear order, no shouting. Try it that way, buddy.",
+"Good work following my lead. Hair ruffles all round!",
+"I liked being in charge. Don't let me get bossy.",
+"I was nervous giving that order. Did it show?",
+"It listened to me! My brother never once did."
+]
+},
+"check/leadership/failed": {
+"man": [
+"I gave three orders at once. No wonder it failed.",
+"Too bossy, was I? Tell me straight.",
+"I took charge too fast. You should've had a say.",
+"Bad order. You were good to stand by me.",
+"I was so busy giving orders, I forgot to listen."
+]
+},
+"check/lore/likely": {
+"man": [
+"I know this legend. I used to tell it at bedtime.",
+"I did listen in history lessons, you know.",
+"There's an old story about this. Gather round, you lot.",
+"Can't read the old letters? I'll teach you a few.",
+"It's all in my favourite book. You can borrow it."
+]
+},
+"check/lore/risky": {
+"man": [
+"I skipped that chapter. Don't you ever skip chapters.",
+"I only remember the legends with fights in them.",
+"Old writing gives me a headache. I'll try, for you.",
+"Did any of you read more than I did? Help me.",
+"If I read this wrong, stay close to me."
+]
+},
+"check/lore/worked": {
+"man": [
+"Just like in the legend! I wasn't making it up.",
+"See? Your big brother does read books.",
+"I read every word of that. Ruffle my hair, somebody.",
+"Borrow my history book. I'll help with the long words.",
+"That old legend was true! I'll tell you the rest tonight."
+]
+},
+"check/lore/failed": {
+"man": [
+"I mixed up two legends. Forget what I told you.",
+"The book was wrong. Or I was. Probably me.",
+"I pretended I could read that. I shouldn't have.",
+"My history's rusty. You're allowed to correct me, buddy.",
+"I wanted to be the clever one. Back to my books."
+]
+},
+"check/magic/likely": {
+"man": [
+"Stay behind me until the spell's finished.",
+"Want to see some magic? Stand where I can see you.",
+"This spell may tickle. It won't hurt you.",
+"I practised this magic away from you, to be safe.",
+"This spell's an easy one. You could learn it too."
+]
+},
+"check/magic/risky": {
+"man": [
+"This spell's bigger than me. Hold on to each other.",
+"I always stumble over the last word of this spell.",
+"Magic scares me a bit. You can know that.",
+"It's a risky spell. Don't ever try it alone, buddy.",
+"I've never got this spell to work on a job."
+]
+},
+"check/magic/worked": {
+"man": [
+"The spell's done. Nobody's singed? Good.",
+"I'll show you the magic words. Slowly, mind.",
+"That spell was for you, buddy. Did you like it?",
+"Phew, the spell held. I was worried about you all.",
+"Now do you believe your big brother can do magic?"
+]
+},
+"check/magic/failed": {
+"man": [
+"The spell got away from me. Are you all unhurt?",
+"That magic was meant to protect you. I feel awful.",
+"Nobody copy that spell. I mean it.",
+"My spell fizzled out. You can tease me, I'm ready.",
+"I rushed the spell because you were all looking at me."
+]
+},
+"check/melee/likely": {
+"man": [
+"I'll take this fight. You look after each other.",
+"Watch my feet when I swing. It all starts there.",
+"One good wallop should do. Stand back, I swing wide.",
+"I've taken harder punches from my friends. Come on, then.",
+"Go on, you hit first. I'm ready for you."
+]
+},
+"check/melee/risky": {
+"man": [
+"It'll hit harder than I can. Stay behind me.",
+"If I go down, don't fight it. Run.",
+"I've got one good swing in me. Maybe.",
+"I've only ever punched shoulders, buddy. This is different.",
+"I could lose this fight. Better me than you."
+]
+},
+"check/melee/worked": {
+"man": [
+"What a swing! Put your hips into it, like that.",
+"Fight's over. Nobody lays a finger on you lot.",
+"My arm's still ringing from that blow. I feel great.",
+"Come on, punch my shoulder. We won that one!",
+"I'll teach you that blow, but only for defending yourself."
+]
+},
+"check/melee/failed": {
+"man": [
+"I swung too wide. Keep your elbows in, buddy.",
+"Ow. Hitting it hurt me more than it.",
+"I lost that fight. Stay back, I can still stand.",
+"I charged straight in. Give me the earful, I deserve it.",
+"Missed! And I'm the one who teaches you to punch."
+]
+},
+"check/mining/likely": {
+"man": [
+"Turn your faces away. Stone chips go for the eyes.",
+"I'll do the digging. Save your arms.",
+"Tap the rock, listen, then swing. Hear that, buddy?",
+"I dug holes all summer as a boy. This is easy.",
+"Rock has a weak spot. I'll show you where."
+]
+},
+"check/mining/risky": {
+"man": [
+"Digging here could bring the lot down. Get well back.",
+"If the ground goes, grab each other, not me.",
+"I don't like how this rock sounds. Not one bit.",
+"My pick might just bounce off. Mind your heads.",
+"I'm not letting you dig this. It could cave in."
+]
+},
+"check/mining/worked": {
+"man": [
+"Clean break! Who wants a bit of stone to keep?",
+"Grit in my teeth, but the rock gave in. Ha!",
+"That's how you swing a pick! Did I look good?",
+"It's safe to walk here. I tested the ground myself.",
+"Lovely digging, that. Tomorrow you can hold the pick."
+]
+},
+"check/mining/failed": {
+"man": [
+"Too much dust! Call out, so I know you're safe.",
+"I hit the rock too hard. Showing off, as usual.",
+"The stone won, and my hands are numb.",
+"I dug too deep. You'd have got shouted at.",
+"Put the picks down. I don't want you digging here."
+]
+},
+"check/nature/likely": {
+"man": [
+"Don't touch any leaves until I've had a look.",
+"I know this root. My brother once ate one.",
+"Good soil, good season. You can all relax.",
+"Smell this herb, buddy. Now you'll know it without me.",
+"I know which plants sting. Walk where I've walked."
+]
+},
+"check/nature/risky": {
+"man": [
+"It's a bad season for this. I'm not hopeful.",
+"Two plants look alike, and one's poison. Hands off, please.",
+"I only know the berries I got sick from.",
+"Trees, I know. With roots I'm only guessing, buddy.",
+"These herbs could make us ill. I'll test them alone."
+]
+},
+"check/nature/worked": {
+"man": [
+"The herbs did it! Pick some for your pockets.",
+"See, I wasn't just napping in all those meadows.",
+"That root was just the thing. Remember the smell.",
+"I knew that leaf! Come walking in the woods with me.",
+"It only needed the proper plant. Clever, aren't I?"
+]
+},
+"check/nature/failed": {
+"man": [
+"Stinging leaves, and no use at all. Keep your hands clear.",
+"That plant did nothing. I was so sure, too.",
+"Those were the bad berries. Has anyone eaten any?",
+"I forgot what season it is. Go on, groan at me.",
+"I snapped the root. You have to dig round it, gently."
+]
+},
+"check/negotiation/likely": {
+"man": [
+"Nobody cheats my friends. I'll get us a fair price.",
+"I always split the cake fairly. I can bargain.",
+"What do you want for it? I'm listening, friend.",
+"Keep your purses shut. Your big brother's haggling.",
+"Never take the first offer, buddy. Listen to me haggle."
+]
+},
+"check/negotiation/risky": {
+"man": [
+"I always give in too soon. Kick me if I do.",
+"What if it asks for more than we can pay?",
+"Please take the offer. I've got people to look after.",
+"I'm too soft to haggle. You lot know that best.",
+"If it asks for one of you, there's no deal."
+]
+},
+"check/negotiation/worked": {
+"man": [
+"Deal! And I didn't have to trade any of you.",
+"Shake on it, then. No hard feelings, I hope.",
+"We met in the middle. That's how I settle your squabbles.",
+"Fair price, and we're still friends. I like that.",
+"I talked it round! You should hear me beg for seconds."
+]
+},
+"check/negotiation/failed": {
+"man": [
+"I offered too much too early. You'd have done better.",
+"It wouldn't budge on the price. Not even for a smile.",
+"I lost my temper over the price. Bad example, that.",
+"Should I have let you do the bargaining, buddy?",
+"I thought a joke would sweeten the deal. It didn't."
+]
+},
+"check/ranged/likely": {
+"man": [
+"Close one eye, breathe out, let go. Like so.",
+"I can hit that from here. Fancy a bet, buddy?",
+"I used to win prizes at the fair with this throw.",
+"Want to guess where I'll hit it? Go on.",
+"Elbow up, buddy, and follow through. That's a proper throw."
+]
+},
+"check/ranged/risky": {
+"man": [
+"It's too far for my arm. I'll throw anyway.",
+"If this shot only annoys it, let it chase me.",
+"I can't get a clear aim. Nobody move, please.",
+"You've got sharper eyes than me. Is my aim off?",
+"I might miss by a mile. Keep your heads low."
+]
+},
+"check/ranged/worked": {
+"man": [
+"I hit it! Slap my hand, come on!",
+"That shot was for all your teasing about my aim.",
+"Good throw, and none of you had to go near.",
+"Right where I aimed! Who doubted me? Own up.",
+"One shot, and you're all safe back here with me."
+]
+},
+"check/ranged/failed": {
+"man": [
+"Missed. Who's going to help me look for it?",
+"I aimed too low. Always pick a higher spot, buddy.",
+"My aim was terrible. One of you take the shots now.",
+"I was so busy minding you, I forgot the wind.",
+"That throw fell short. I'm getting old, aren't I?"
+]
+},
+"check/roguery/likely": {
+"man": [
+"Keep a lookout for me. One whistle means trouble.",
+"I've sneaked in past midnight for years. Not a creak.",
+"Pass the lockpick, and don't pick up my bad habits.",
+"I'll do the lying. You lot keep honest faces.",
+"Soft feet, buddy. Only step where I step."
+]
+},
+"check/roguery/risky": {
+"man": [
+"I go red when I lie. It'll notice.",
+"My fingers are too thick for locks and pockets. Hush, please.",
+"I'm a terrible sneak. You always hear me coming.",
+"We'll be in trouble if this trick fails. Blame me.",
+"I'm about to cheat. Don't think less of me, buddy."
+]
+},
+"check/roguery/worked": {
+"man": [
+"Fooled it! Don't you go trying that on me.",
+"Not a sound! I still know how to sneak.",
+"Light fingers, see? I only use them for good.",
+"It fell for my fib! I feel a bit guilty.",
+"That sly little trick is our secret, buddy. Promise me."
+]
+},
+"check/roguery/failed": {
+"man": [
+"Caught me. It was my idea, leave them out of it.",
+"So much for sneaking. I've got feet like buckets.",
+"My lie fell apart. Honestly, I'm a bit relieved.",
+"I bent the lockpick. You'd have more patience than me.",
+"Cheating got us nowhere. I shouldn't have shown you that."
+]
+},
+"check/smithing/likely": {
+"man": [
+"Mind the sparks. I don't want any of you burnt.",
+"Hand me the file. I'll take the sharp edges off.",
+"Metal bends if you're patient. So did you lot.",
+"Bring me the big hammer. No, the really big one.",
+"Leave the hammering to your big brother. Have a seat."
+]
+},
+"check/smithing/risky": {
+"man": [
+"This metal could snap. Cover your faces, all of you.",
+"I'm more use carrying the anvil than using it.",
+"It may be too brittle to hammer. I hate brittle.",
+"One bad blow and it'll crack. Talk to me, buddy.",
+"I've only ever bent spoons. Don't expect too much."
+]
+},
+"check/smithing/worked": {
+"man": [
+"Metal's still warm. Hands off until I say so.",
+"I love it when the hammer listens to me.",
+"Ha! Who called my hammering a racket?",
+"I filed it smooth, so none of you get cut.",
+"It bent just how I wanted! Want to learn that?"
+]
+},
+"check/smithing/failed": {
+"man": [
+"It cracked. I kept hammering when I should've stopped.",
+"Don't pick up the bits. That metal's sharp.",
+"I've bent it crooked. No, don't be kind about it.",
+"My hammer slipped. I'm glad you weren't any closer.",
+"Somebody take this hammer off me. I've done plenty."
+]
+},
+"check/spirit/likely": {
+"man": [
+"Hush a moment. I'm asking the spirits nicely.",
+"Don't be frightened. The spirits and I get along.",
+"Say the prayer with me? Only if you like.",
+"Your big brother's got a prayer for this.",
+"I'll ask the spirits to mind you too, buddy."
+]
+},
+"check/spirit/risky": {
+"man": [
+"If the spirits get angry, let it be at me.",
+"I mostly pray when I'm scared. Like now.",
+"What if nobody answers my prayer? I'd feel so silly.",
+"I've forgotten half the prayer. Does anyone know the rest?",
+"Spirits, leave my friends alone, whatever happens."
+]
+},
+"check/spirit/worked": {
+"man": [
+"Thank you, spirits. I'll look after this lot, I promise.",
+"I've got goose bumps. That prayer really reached somebody.",
+"Prayer answered! And you caught me being serious, buddy.",
+"The spirits helped us! I feel ten feet tall.",
+"They heard my prayer. I'm lighting them a candle tonight."
+]
+},
+"check/spirit/failed": {
+"man": [
+"I think I've offended the spirits. Come closer, all of you.",
+"Don't let this put you off praying. It's only me.",
+"The spirits won't have me. Would one of you try?",
+"I got cheeky with the spirits. I deserved that.",
+"The spirits went quiet on me. Did I say something rude?"
+]
+},
+"check/survival/likely": {
+"man": [
+"Here's a knot that won't slip, buddy. Look closely.",
+"I got my brother home through a snowstorm. Trust me.",
+"Wet a finger, find the wind. Now you try it.",
+"Somebody gather dry twigs. I'll get a fire going.",
+"One good snare and you can put your feet up."
+]
+},
+"check/survival/risky": {
+"man": [
+"I know camping. This is proper wilderness, buddy.",
+"If the weather turns on us, you're having my blanket.",
+"My fires go out when it matters. Huddle up, just in case.",
+"I don't trust this knot. Nobody put any weight on it.",
+"The trail's gone cold, I think. I'll try anyway, buddy."
+]
+},
+"check/survival/worked": {
+"man": [
+"My knot held! I'll tie you one for luck.",
+"That snare was all mine. Want to learn to set one?",
+"I could live out in the wild now. You'd visit, buddy?",
+"Found the trail! Come on, your big brother knows the way.",
+"One spark, buddy! Did you see it catch?"
+]
+},
+"check/survival/failed": {
+"man": [
+"All smoke, no fire. Take my blanket, I'll manage.",
+"I lost the trail because I was busy chatting to you.",
+"Granny knot. I know, I know. I showed you better.",
+"I set that snare in a hurry. Do it slowly, buddy.",
+"The fire went out on me. I wanted you warm."
+]
+},
+"check/tailoring/likely": {
+"man": [
+"I've stitched up all your blankets. This is no harder.",
+"Thread the needle for me? You've got younger eyes.",
+"Small stitches, no rushing. Sit here and learn.",
+"Mind the needle, it's sharp. I'll do the fiddly part.",
+"A knot at the end of the thread, buddy. Always."
+]
+},
+"check/tailoring/risky": {
+"man": [
+"I sew like I wrestle. This cloth might not survive.",
+"If the seam splits, don't you dare cheer.",
+"I may cut this crooked. Has anyone got a better eye?",
+"This is too tough for my needle, I think.",
+"My stitches barely last a day. I hate letting you down."
+]
+},
+"check/tailoring/worked": {
+"man": [
+"Tug that seam, buddy. It won't budge.",
+"Neat little stitches, and I did them. Me!",
+"Bring me all your torn things. I'm enjoying this needle.",
+"Lovely tight seam. I want you lot wrapped up that well.",
+"I pricked every finger, but that's sewn up tight."
+]
+},
+"check/tailoring/failed": {
+"man": [
+"The thread snapped. I pulled too hard, as always.",
+"It's all one big tangle of thread. Help me out?",
+"I cut before I measured. You can nag me for once.",
+"That seam's a disgrace. I'd never let you wear it.",
+"My seam's come apart already. I wanted to impress you."
+]
 }
 },
 "own": {
