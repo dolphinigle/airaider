@@ -5,16 +5,23 @@ os.makedirs('raw/die', exist_ok=True); SS = 2; PX = 400; N = 36; COL = 6; INK = 
 sheet = Image.open('raw/pics/faces.png').convert('RGBA'); T = []
 for x0, x1 in ((28, 510), (526, 1008), (1025, 1508)):
     f = sheet.crop((x0, 296, x1, 718)); f = f.resize((482, 422), Image.LANCZOS); b = Image.new('RGBA', f.size, (196, 140, 46, 255)); b.alpha_composite(f); T.append(b)
+def warm(f):
+    a = np.asarray(f).astype(float); r, gr, b = a[..., 0], a[..., 1], a[..., 2]; gold = (r > 150) & (gr > 95) & (b < r * .72); m = np.clip(~gold, 0, 1)[..., None]
+    lum = a[..., :3].mean(2, keepdims=True); mar = np.concatenate([lum * 1.62, lum * .62, lum * .78], 2); a[..., :3] = a[..., :3] * (1 - m * .8) + mar * m * .8; return Image.fromarray(a.clip(0, 255).astype('u1'))
+def larger(f, k=1.5):   # the emblem larger inside its face, the gold border kept
+    w, h = f.size; cx, cy = 241, 275; big = f.transform((w, h), Image.AFFINE, (1 / k, 0, cx - cx / k, 0, 1 / k, cy - cy / k), Image.BICUBIC)
+    m = Image.new('L', (w, h)); ImageDraw.Draw(m).polygon([(241, 74), (62, 388), (420, 388)], fill=255); o = f.copy(); o.paste(big, (0, 0), m.filter(ImageFilter.GaussianBlur(1.5))); return o
+T = [warm(larger(f)) for f in T]
 g = (1 + 5 ** .5) / 2; V = np.array([(-1, g, 0), (1, g, 0), (-1, -g, 0), (1, -g, 0), (0, -1, g), (0, 1, g), (0, -1, -g), (0, 1, -g), (g, 0, -1), (g, 0, 1), (-g, 0, -1), (-g, 0, 1)]) / np.hypot(1, g)
 F = [(0, 11, 5), (0, 5, 1), (0, 1, 7), (0, 7, 10), (0, 10, 11), (1, 5, 9), (5, 11, 4), (11, 10, 2), (10, 7, 6), (7, 1, 8), (3, 9, 4), (3, 4, 2), (3, 2, 6), (3, 6, 8), (3, 8, 9), (4, 9, 5), (2, 4, 11), (6, 2, 10), (8, 6, 7), (9, 8, 1)]
 def rot(ax, a):
     x, y, z = np.array(ax, float) / np.linalg.norm(ax); K = np.array([[0, -z, y], [z, 0, -x], [-y, x, 0]]); return np.eye(3) + np.sin(a) * K + (1 - np.cos(a)) * K @ K
 # at rest the first face looks at us, a little from above, its point up
-a, b, c = V[list(F[0])]; n = (a + b + c) / np.linalg.norm(a + b + c); up = a - n * (a @ n); up /= np.linalg.norm(up); R0 = rot((1, 0, 0), np.radians(8)) @ np.array([np.cross(up, n), up, n])
+a, b, c = V[list(F[0])]; n = (a + b + c) / np.linalg.norm(a + b + c); up = a - n * (a @ n); up /= np.linalg.norm(up); R0 = rot((0, 0, 1), np.radians(-9)) @ rot((1, 0, 0), np.radians(13)) @ rot((0, 1, 0), np.radians(-3)) @ np.array([np.cross(up, n), up, n])
 def sign(i): return 0 if i == 0 else (1 if i % 2 else 2)
 L = np.array((-.45, .75, .62)); L /= np.linalg.norm(L)
 def draw(R):
-    S = PX * SS; P = V @ R.T; o = Image.new('RGBA', (S, S)); d = ImageDraw.Draw(o); xy = [(S / 2 + p[0] * S * .46, S / 2 - p[1] * S * .46) for p in P]; seen = []
+    S = PX * SS; P = V @ R.T; o = Image.new('RGBA', (S, S)); d = ImageDraw.Draw(o); xy = [(S / 2 + p[0] * S * .445, S / 2 - p[1] * S * .445) for p in P]; seen = []
     for i, f in enumerate(F):
         m = P[list(f)].mean(0); m /= np.linalg.norm(m)
         if m[2] <= .02: continue
@@ -27,8 +34,9 @@ def draw(R):
     for f in seen:
         for u, v in ((0, 1), (1, 2), (2, 0)): e = tuple(sorted((f[u], f[v]))); E[e] = E.get(e, 0) + 1
     for (u, v), k in E.items():
-        w = (9 if k == 1 else 5) * SS // 2 * 2 // 1; d.line([xy[u], xy[v]], fill=INK, width=w); r = w / 2
-        for p in (xy[u], xy[v]): d.ellipse((p[0] - r, p[1] - r, p[0] + r, p[1] + r), fill=INK)
+        for w, col in (((21 if k == 1 else 18) * SS, INK), (13 * SS, (214, 152, 44, 255)), (5 * SS, (255, 214, 110, 255))):
+            d.line([xy[u], xy[v]], fill=col, width=w); r = w / 2
+            for p in (xy[u], xy[v]): d.ellipse((p[0] - r, p[1] - r, p[0] + r, p[1] + r), fill=col)
     return o.resize((PX, PX), Image.LANCZOS)
 fr = []; info = []; TIME = 1.25
 for i in range(N):
