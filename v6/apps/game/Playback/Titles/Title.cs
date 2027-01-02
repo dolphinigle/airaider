@@ -20,7 +20,7 @@ internal sealed partial class Title : CanvasGroup
     private readonly TitleRow _row;
     private readonly Sheet _sheet;
 
-    private Title(KitTools kit, string name, string says, IReadOnlyList<Under> under, IReadOnlyDictionary<string, string[]> own)
+    private Title(KitTools kit, string name, string says, IReadOnlyList<Under> under, IReadOnlyDictionary<string, Filled> own)
     {
         Dictionary<string, TitleRow> rows = kit.Tables.Read<Dictionary<string, TitleRow>>("quest-ui/titles");
         // One drawn for that country, or for any; nobody has drawn it yet: a plate with its words alone.
@@ -34,11 +34,11 @@ internal sealed partial class Title : CanvasGroup
 
     /// <summary>Lays it down on the clock, over the stage and under what is read.</summary>
     /// <param name="stays">How long it stands at least, if it doesn't end by itself: then it is there until its scene is over.</param>
-    /// <param name="own">What is there this time in place of what it deals: "hoard", "treasures/skull-island-1". If there are fewer than places, the others stay empty.</param>
+    /// <param name="own">What is there this time in place of what it deals, by the name of the deal: "hoard", "party".</param>
     /// <returns>When it has been seen: as it begins to fade, the next thing may begin.</returns>
-    public static double Play(PlayTools tools, Timeline time, Control front, double at, string name, string says, IReadOnlyList<Under>? under = null, double stays = 4.5, IReadOnlyDictionary<string, string[]>? own = null)
+    public static double Play(PlayTools tools, Timeline time, Control front, double at, string name, string says, IReadOnlyList<Under>? under = null, double stays = 4.5, IReadOnlyDictionary<string, Filled>? own = null)
     {
-        Title one = new(tools.Kit, name, says, under ?? [], own ?? new Dictionary<string, string[]>());
+        Title one = new(tools.Kit, name, says, under ?? [], own ?? new Dictionary<string, Filled>());
         TitleRow row = one._row;
         // It is there from the beginning, so that its pictures are open when it comes.
         front.AddChild(one);
@@ -82,12 +82,12 @@ internal sealed partial class Title : CanvasGroup
         private readonly Dictionary<string, Picture> _pictures = [];
         private readonly Dictionary<string, Lot[]> _dealt;
 
-        public Sheet(KitTools kit, TitleRow row, Plate plate, string says, IReadOnlyList<Under> under, IReadOnlyDictionary<string, string[]> own)
+        public Sheet(KitTools kit, TitleRow row, Plate plate, string says, IReadOnlyList<Under> under, IReadOnlyDictionary<string, Filled> own)
         {
             (_kit, _row, _plate, _says, _under, TextureFilter) = (kit, row, plate, says, under, TextureFilterEnum.LinearWithMipmaps);
             _dealt = (row.Deals ?? []).ToDictionary(deal => deal.Key, deal => deal.Value.Drawn(Random.Shared));
             // What flies out of it stays as it was dealt.
-            foreach ((string deal, string[] pictures) in own) _dealt[deal] = [.. pictures.Select((picture, number) => new Lot(picture, _dealt.GetValueOrDefault(deal)?.ElementAtOrDefault(number)?.Throws))];
+            foreach ((string deal, Filled by) in own) _dealt[deal] = [.. by.For(row.PlacesFor(deal), Random.Shared).Select((picture, number) => new Lot(picture, _dealt.GetValueOrDefault(deal)?.ElementAtOrDefault(number)?.Throws))];
             string[] all = [.. row.Pieces.Where(IsThere).Select(piece => NameOf(piece.Picture)), .. row.Pieces.Select(piece => piece.Or).OfType<string>(), .. (row.Throws ?? []).SelectMany(PicturesOf), _plate.Picture];
             foreach (string name in all.Distinct()) Hold(KeyOf(name));
             foreach (Under one in under) Hold($"icons/{one.Icon}");

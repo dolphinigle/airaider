@@ -29,6 +29,7 @@ public static class QuestShown
         {
             Envoy = left.Quest.Client is { } client ? Envoy(before, client) : null,
             Opinions = talk.SaidAt(SaidWhen.AsItStarts),
+            AllParties = before.Defs<Look>().Select(GoerView.PartyOf).Distinct().ToSeq(),
             Kind = place.Kind.Name,
             Route = left.Quest.Rooms.Select(room => QuestBoards.Stop(before, room)).ToSeq(),
             Prizes = left.Quest.Rooms.Index().SelectMany(room => Prizes(before, room.Item).Select(loot => new PrizeView(room.Index, loot))).ToSeq(),
