@@ -1,0 +1,228 @@
+{
+ "orc-man/two-handed-heavy-7": {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-7",
+  "name": "Orc battle-axe brawler",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A boisterous orc axeman who loves a good brawl and buys the losers a drink.",
+  "personality": "loud, hearty, brave, quick to laugh, loyal",
+  "expression": "wide tusked grin, eyes narrowed with laughter",
+  "face": "olive-green skin, a ruggedly handsome face with a broad jaw, a flat nose and laugh lines at the eyes, black-brown hair pulled up into a shaggy topknot, a short dark beard along the jaw, thick dark brows, warm brown eyes, strong upward tusks, plain bare pointed ears",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, olive-green skin",
+  "mark": "",
+  "heightCm": 198,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "short-sleeved chainmail shirt with riveted shoulder plates",
+  "clothes": "a short-sleeved silver-grey chainmail shirt shut over chest and belly, close over his massive pecs, riveted grey steel plates on both shoulders, one brown hide strap across the chest and a broad brown hide belt, each with a square brass buckle, brown hide bracers, fitted dark brown trousers, heavy brown boots",
+  "palette": [
+   [
+    "mail grey",
+    "#9aa3a8"
+   ],
+   [
+    "saddle brown",
+    "#7c4a26"
+   ],
+   [
+    "brass",
+    "#d6a43c"
+   ]
+  ],
+  "kit": "a great battle axe with a single broad crescent blade, its steel scratched from many fights, and a long haft wrapped in brown hide",
+  "variant": "great single-bladed battle axe",
+  "work": "Athletics: fells, chops and stacks heavy logs in the Work Yard"
+ },
+ "westerner-man/single-weapon-7": {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-7",
+  "name": "European arming-sword captain",
+  "archetypeFamily": "born leader",
+  "twist": "A cheerful European captain who goes in first with his sword high and brings everyone home.",
+  "personality": "brave, warm, confident, good-humoured, steady in danger",
+  "expression": "open, fearless grin",
+  "face": "a European face, light sun-warmed skin, short, tousled light brown hair with loose strands over the brow, clear blue eyes, straight full brows, a strong straight nose, short stubble on a strong jaw, small round human ears",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, light sun-warmed skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "worn steel breastplate with a captain's cloak, western dress",
+  "clothes": "worn, scratched steel breastplate shut over chest and belly, red cloak held by a round gold brooch, brown leather chest strap, cream sleeves rolled above brown leather bracers, gold-buckled brown belt, cream sash at one hip, slate-blue trousers, tall brown boots",
+  "palette": [
+   [
+    "worn steel",
+    "#a7b5b5"
+   ],
+   [
+    "cloak red",
+    "#af3021"
+   ],
+   [
+    "slate blue",
+    "#586f84"
+   ]
+  ],
+  "kit": "a plain knightly arming sword with a gold crossguard and a brown leather grip",
+  "variant": "knightly arming sword",
+  "work": "Leadership: drill trainer who teaches new recruits to hold a line and look after each other",
+  "heritage": "european",
+  "skin": "light, sun-warmed",
+  "dress": "western"
+ },
+ "wolfkin-man/two-handed-heavy-9": {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-9",
+  "name": "Wolfkin ale-loving greatsword fighter",
+  "archetypeFamily": "foodie",
+  "twist": "A jolly wolfkin greatsword fighter who never refuses a battle or a mug of ale.",
+  "personality": "jolly, thirsty, generous, easy-going, fearless",
+  "expression": "a broad, fanged laugh, eyes nearly shut",
+  "face": "a handsome, rugged adult grey wolf's face with thick grey fur, a lighter cream muzzle and throat, warm amber eyes creased nearly shut with laughter, thick dark grey brows, a black nose, clean white fangs, plain upright grey ears; shaggy grey neck fur, short fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, thick grey fur with a lighter cream furry chest and belly, a bushy grey tail",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crossed-strap harness over a bare torso, one-shouldered armour",
+  "clothes": "bare furry chest and belly, two crossed brown leather straps meeting at a large iron ring in the middle of the chest, one polished steel plate on one shoulder, brown leather bracers with brass buckles, a broad brown leather belt with pouches, fitted dark grey trousers, brown boots",
+  "palette": [
+   [
+    "strap brown",
+    "#84512b"
+   ],
+   [
+    "iron grey",
+    "#878f96"
+   ],
+   [
+    "ale gold",
+    "#dca032"
+   ]
+  ],
+  "kit": "a broad plain greatsword with a back scabbard, and an iron-banded wooden ale tankard",
+  "variant": "broad plain greatsword",
+  "work": "Cooking: taps the ale barrels and serves out hearty stew in the mess hall",
+  "mark": ""
+ },
+ "elf-woman/bow-7": {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-7",
+  "name": "Elf rooftop archer",
+  "archetypeFamily": "tomboy",
+  "twist": "An easy-going elf longbow archer who climbs anything for a better shot and laughs loudest.",
+  "personality": "sporty, cheerful, daring, frank, one of the lads",
+  "expression": "a big, open laugh with bright, merry eyes",
+  "face": "a striking adult elf face with pointed ears without any jewellery, fair peach skin, rounded cheeks, a small nose and a wide, generous mouth; long, loose, wavy golden-blonde hair falling past the shoulders; lively green eyes under soft golden brows",
+  "body": "toned",
+  "bodyText": "a toned build, the sporty girl archetype: slim, firm and fit, a flat stomach with only a hint of muscle, slim firm arms; smooth fair peach skin on her bare shoulders and upper arms",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "sleeveless fitted leather jerkin with trousers",
+  "clothes": "a sleeveless, close-fitting moss-green leather jerkin with a yellow trimmed neckline, closed over bust and belly and ending at the top of the thighs; a brown leather belt with a gold buckle, banded brown leather bracers on both bare arms, a long moss-green cloak with a yellow pattern along its edge, fitted dark brown trousers and tall brown buckled boots",
+  "palette": [
+   [
+    "moss green",
+    "#6d8136"
+   ],
+   [
+    "trim yellow",
+    "#e3bd45"
+   ],
+   [
+    "bark brown",
+    "#5c3a22"
+   ]
+  ],
+  "kit": "a tall orange-brown longbow with a brown leather grip, and a brown leather hip quiver of yellow-fletched arrows",
+  "variant": "tall orange-brown longbow",
+  "work": "Athletics: Work Yard hand who chops and saws timber, stacks logs and hauls water"
+ },
+ "southerner-woman/artistry-7": {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-7",
+  "name": "Indian veil dancer",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A fiery Indian veil dancer who throws her whole heart into every dance and laughs out loud.",
+  "personality": "fiery, joyful, generous, proud, tireless",
+  "expression": "a wide, delighted laugh, eyes shining",
+  "face": "an Indian face with warm brown skin, a smooth oval shape, large dark brown eyes under full black brows, a small straight nose, full lips, very long, full, wavy black-brown hair, loose over the shoulders and covering the ears",
+  "body": "toned",
+  "bodyText": "a toned build, the sporty girl archetype: slim, firm and fit, a flat stomach with only a hint of muscle, slim firm arms; warm brown skin over her bare midriff, shoulders and arms",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "a midriff top over a full-length wrap skirt",
+  "clothes": "a firmly covering red silk dancer's top edged with gold beads, bare midriff, a low gold-medallion hip belt, a long swirling red wrap skirt over ochre and cream layers with a beaded gold hem, gold bangles on both wrists and one upper arm, gold anklets, bare feet",
+  "palette": [
+   [
+    "dancer's red",
+    "#d12c18"
+   ],
+   [
+    "ochre",
+    "#e18735"
+   ],
+   [
+    "cream",
+    "#ece4b1"
+   ]
+  ],
+  "kit": "a long flowing veil of red silk",
+  "variant": "long flowing red silk veil",
+  "work": "Artistry: lively veil dances for the tavern crowd",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ "wolfkin-man/single-weapon-7": {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-7",
+  "name": "Wolfkin white-maned swordsman",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A fiery white wolfkin swordsman who is always first into the fight and howls for joy.",
+  "personality": "fiery, fearless, impatient, honest, protective",
+  "expression": "a wild, open-mouthed battle grin, eyes blazing",
+  "face": "a fierce, handsome adult white wolf's face with shaggy silver-white fur, a snow-white muzzle, a black nose, strong white fangs, pale ice-blue eyes under bold silver brows, and plain upright ears; a big, shaggy silver-white mane of hair growing out of his crown fur, swept back between and behind his clear ears",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist; a hunk furry build with shaggy silver-white fur, a snow-white furry chest, darker grey fur on the forearms and shins, and a bushy white tail",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "sleeveless leather jerkin over a short tunic",
+  "clothes": "a fitted sleeveless brown leather jerkin shut over chest and belly, a short grey-white linen tunic beneath, a gold-edged blue cloth band round one bare upper arm, gold-trimmed brown leather bracers, a brown leather belt with a gold buckle, fitted grey trousers, strapped dark brown boots with fur tops",
+  "palette": [
+   [
+    "jerkin brown",
+    "#63411f"
+   ],
+   [
+    "band blue",
+    "#4376b2"
+   ],
+   [
+    "linen white",
+    "#d4dbd7"
+   ]
+  ],
+  "kit": "a long, straight one-handed sword with a bright silver blade, a gold crossguard and a brown leather grip",
+  "variant": "long straight one-handed sword",
+  "work": "Athletics: chops timber and stacks logs at the Work Yard",
+  "mark": ""
+ }
+}

@@ -680,4 +680,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0802](E-0802-the-people-who-party-behind-quest-complete-one-drawing-for-e/) | The people who party behind Quest Complete: one drawing for each race, gender and fighting style or work skill | lab | running |  | 2027-01-02 |
 | [E-0803](E-0803-three-more-homes-for-each-of-the-nine-factions-so-that-the-e/) | Three more homes for each of the nine factions, so that the Embassy has four backdrops each | lab | running |  | 2027-01-02 |
 | [E-0804](E-0804-the-icon-and-the-logo-of-fort-misfits-as-coloured-woodcuts-i/) | The icon and the logo of Fort Misfits, as coloured woodcuts in the hand of the title screen | lab | running |  | 2027-01-02 |
+| [E-0806](E-0806-the-six-mercenaries-of-the-logo-and-the-title-screen-in-the-/) | the six mercenaries of the logo and the title screen, in the cast | lab | running |  | 2027-01-02 |
 <!-- index:end -->
