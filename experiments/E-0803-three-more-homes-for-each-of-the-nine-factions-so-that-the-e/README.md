@@ -69,10 +69,27 @@ On round 2 the designer accepted the audience hall, the imperial gardens and the
 - **Second tries:** the market (a small castle on a hill still stood behind the roofs: the common line "layer behind layer fades into haze" brought it in) and the forest (bare reddish trunks that looked like redwoods). `OWN` in `table.py` gives such a picture its own lines in place of the common ones.
 - **Doubtful:** the market is the least grand of the Kingdom's four; with an envoy in front (Haiku, on the page's samples) every envoy stands out clearly, but the envoy covers much of the gate's right king and, with the axe, the right part of the bonfire.
 
+## Result, round 4 (point 4581)
+
+The designer accepted the great market and the river gate ("the rest are fine") and sent four back, **painted anew from scratch, nothing attached**. Two takes each; the port and the orcs got a third, because Haiku still found the designer's own complaint in them. Eleven Codex calls (60 in all), one of them without a picture (my slip: the prompt file was missing). The week's limit went from 73% to 74%. On the page's first tab, waiting for the designer.
+
+| Picture | First on the page | Second | What Haiku found in the first |
+|---|---|---|---|
+| The great port | `isles-7c` | `isles-7a` | every ship in the water, also in enlarged pieces; no bridge; beauty 8, grandeur 9 |
+| The snowy pine forest | `tribes-8a` | `tribes-8b` | one hut, three wolfkin with wolf heads, one sun; beauty 8, grandeur 8; the two takes won once each |
+| The dragon's lair | `throne-7b` | `throne-7a` | majestic 8, two tiny dragonkin, no bones, treasure everywhere; beauty 8, grandeur 9; won both times |
+| The bonfire feast | `horde-8b` | `horde-8a`, then `horde-7b`, `-7c`, `-7a` | about fourteen large orcs in a loose ring, the nearest from behind, the ones across the fire laughing, no drum; near hands and limbs sound in enlarged pieces; beauty 7, grandeur 8 |
+
+- **Ships above stone:** a ship behind a pier, seen from above, seems to stand on it. What helped: piers seen end-on, the ships on our side of the quay, "nothing stands between us and any ship".
+- **The orcs, painted five times:** a crowd of small dancers gave plain faces and unclear hands every time (beauty 5 to 6). Two more takes (`horde-8`, the coordinator's order; 62 calls in all) with few, large orcs, the nearest seen from behind, came out at 7. Take `8a` has a drummer, which the designer does not want, so `8b` leads.
+- **Doubtful:** in `horde-8b` one bald orc across the fire has a rough, blocky face and a stiff hand, and the picture is a little less grand than the crowd of `7b`. In the lair a front leg and the tail cross at the lower left, and the jaw is open. In the forest the great tree by the hut looks more like a cedar than a pine.
+
+**In the assets:** the 23 accepted ones, `v6/faction-homes/<people>-2|3|4.webp` (`to_assets.py`), and in [concept-art.md](../../docs/design/concept-art.md).
+
 ## Verdict
 
 Waiting for the designer.
 
 ## Next
 
-On the yes: WebP into assets `v6/faction-homes/`, the pictures into concept-art.md, and folder 1 told that a faction has four.
+On the yes to round 4: its four into the assets as number 4 (`to_assets.py`) and into concept-art.md, and folder 1 told that a faction has four.

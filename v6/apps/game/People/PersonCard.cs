@@ -59,7 +59,8 @@ internal sealed partial class PersonCard : PersonPaper
         Skills(person, new(left, paper.Bottom - tiles, wide, tiles), 72);
     }
 
-    private static StyleBoxFlat Glow { get; } = MadeGlow();
+    /// <summary>Round the one that is picked.</summary>
+    internal static StyleBoxFlat Glow { get; } = MadeGlow();
 
     private void Photo(PersonView person, Rect2 photo)
     {
@@ -92,7 +93,7 @@ internal sealed partial class PersonCard : PersonPaper
         Spirits(person, new(where.Position.X, where.Position.Y + 73, where.Size.X, 30));
     }
 
-    private static Paper PaperOf(PersonView person) => person.Standing switch { Units.Standing.Merc => Form, Units.Standing.Captive => Writ, _ => WorkCard };
+    private static Paper PaperOf(PersonView person) => person.Standing switch { Units.Standing.Merc or Units.Standing.Retired => Form, Units.Standing.Captive => Writ, _ => WorkCard };
 
     private static StyleBoxFlat MadeGlow()
     {

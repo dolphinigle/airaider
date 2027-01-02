@@ -44,7 +44,7 @@ public static class BusyWeek
     }
 
     /// <summary>A full fort has hands from the script that the game itself doesn't give, and there its week wouldn't end.</summary>
-    private static void OnlyAsManyAsTheGameAllows(TestGame game, IEnumerable<Id<Unit>> idle)
+    public static void OnlyAsManyAsTheGameAllows(TestGame game, IEnumerable<Id<Unit>> idle)
     {
         foreach (Building building in game.Now.Buildings())
             if (game.Now.Refuse(new SetAuto(building.Kind, IsAuto: false)) is null) game.Must(new SetAuto(building.Kind, IsAuto: false));

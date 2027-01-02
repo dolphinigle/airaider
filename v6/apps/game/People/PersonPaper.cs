@@ -24,6 +24,7 @@ internal abstract partial class PersonPaper : Pressable
     private readonly Control _signs = new() { MouseFilter = MouseFilterEnum.Ignore };
     private readonly Carving _strip;
     private int _used;
+    private bool _isLaid;
 
     /// <param name="picture">What stands under the icons: a face, a room, a splash.</param>
     protected PersonPaper(KitTools kit, Control picture, Action<PersonView> picks) : base(kit, () => { })
@@ -32,6 +33,8 @@ internal abstract partial class PersonPaper : Pressable
         _strip = new(kit, StripOf(Units.Standing.Merc, Star.Lowest), StripWide, isMirrored: false);
         foreach (Control part in new[] { _strip, Under, picture, Between, _signs, Over }) AddChild(part);
         Resized += () => { if (Person is not null) Fill(); };
+        // Whoever got their size before they came in hears of no new one.
+        Ready += () => { if (!_isLaid) Again(); };
         this.Opens(kit, () => { if (Person is { } person) kit.Meets(person.Unit); });
     }
 
@@ -295,8 +298,19 @@ internal abstract partial class PersonPaper : Pressable
             StampKind.Busy => Line.Of("people/stamp/busy"),
             StampKind.Sold => Line.Of("people/stamp/sold"),
             StampKind.Leaves => Line.Of("people/stamp/leaves"),
+            StampKind.Retires => Line.Of("people/stamp/retires"),
             _ => Line.Of("people/stamp/away"),
         }), stamp.Weeks is { } weeks ? Say(Line.Of("people/stamp/weeks", ("weeks", Amount.Of(weeks)))) : null, picture);
+    }
+
+    /// <summary>Attributes, skills and traits, each with its bonus or its word.</summary>
+    protected void Facts(PersonView person, Rect2 where)
+    {
+        const float Points = 38, Tiles = 82, Apart = 10;
+        Attributes(person, new(where.Position, where.Size.X, Points), isTall: false, isExact: true);
+        Skills(person, new(where.Position.X, where.Position.Y + Points + Apart, where.Size.X, Tiles), 76, isExact: true);
+        float down = Points + Tiles + 2 * Apart;
+        Named(person, new(where.Position.X, where.Position.Y + down, where.Size.X, where.Size.Y - down), Under);
     }
 
     protected static string LevelOf(PersonView person) => Numbers.Rounded(Amount.Of(person.Level));
@@ -304,7 +318,7 @@ internal abstract partial class PersonPaper : Pressable
     private void Fill()
     {
         foreach (Printing printing in new[] { Under, Between, Over }) printing.Clear();
-        _used = 0;
+        (_used, _isLaid) = (0, true);
         Lay(Person!);
         for (int i = _used; i < _icons.Count; i++) _icons[i].Visible = false;
     }
@@ -322,5 +336,5 @@ internal abstract partial class PersonPaper : Pressable
     protected static float WidthAt(string text, int size, Weight weight = Weight.Heavy) => text == "" ? 0 : Type.Of(weight).GetStringSize(text, fontSize: size).X;
 
     internal static CarvingOf StripOf(Units.Standing standing, Star star) =>
-        new($"carvings/units/{standing switch { Units.Standing.Merc => "merc", Units.Standing.Captive => "captive", _ => "thrall" }}-{Rarities[star.Whole - 1]}{(star.IsHalf ? "-half" : "")}");
+        new($"carvings/units/{standing switch { Units.Standing.Merc or Units.Standing.Retired => "merc", Units.Standing.Captive => "captive", _ => "thrall" }}-{Rarities[star.Whole - 1]}{(star.IsHalf ? "-half" : "")}");
 }

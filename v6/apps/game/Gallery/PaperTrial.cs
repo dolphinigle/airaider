@@ -33,7 +33,7 @@ internal static class PaperTrial
         Reading game = SomeCompany.Of(parts.ElementAtOrDefault(3) ?? "papers");
         kit.Book.Game = game;
         string which = parts.ElementAtOrDefault(1) ?? "";
-        PaperTools tools = new(() => game, new(ContentHere.Folder, "en", Teller.Of(ContentHere.Folder, "en")), new(ContentHere.Folder, "en"), (_, _) => { }, _ => { }, _ => { });
+        PaperTools tools = ToolsOf(() => game);
         if (which == Chronicle)
         {
             ChroniclePage year = new(kit, open, tools, open.CloseTop, game.Year(game.Week()) - 1) { StartsAt = int.Parse(parts.ElementAtOrDefault(2) ?? "0", CultureInfo.InvariantCulture) / 100f };
@@ -57,6 +57,10 @@ internal static class PaperTrial
             page.Show(game.FortPageView(null), null);
         }
     }
+
+    /// <summary>What lies over a page isn't opened from it.</summary>
+    public static PaperTools ToolsOf(Func<Reading?> game) => new(game, new(ContentHere.Folder, "en", Teller.Of(ContentHere.Folder, "en")), new(ContentHere.Folder, "en"), (_, _) => { }, _ => { }, _ => { },
+        new(ContentHere.Folder, "en", Teller.Of(ContentHere.Folder, "en")), _ => { });
 
     /// <param name="view">"report", or "report:" and a company of tools/saves whose week is ended first.</param>
     public static void OpenReport(KitTools kit, OpenThings open, string view)

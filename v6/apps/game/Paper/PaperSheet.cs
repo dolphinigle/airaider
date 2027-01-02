@@ -1,6 +1,8 @@
 using Godot;
 using Misfits.Content;
+using Misfits.Core;
 using Misfits.Game.Kit;
+using Misfits.Game.Paper.Retired;
 using Misfits.Game.Paper.Year;
 using Misfits.Views;
 
@@ -27,12 +29,14 @@ internal sealed partial class PaperSheet : Control
         (Size, MouseFilter) = (size, MouseFilterEnum.Ignore);
         float news = MathF.Round(size.X * NewsEnds), right = MathF.Round(size.X * MiddleEnds), high = size.Y - Top - Edge;
         Rect2 middle = new(news + Gap / 2, Top, right - news - Gap, high);
-        FrontStory[] front = [.. paper.Front.Where(story => texts.Front.ContainsKey(story.Story.Id))];
+        FrontStory[] events = [.. paper.Front.Where(story => texts.Front.ContainsKey(story.Story.Id))];
+        // Who retired or is back takes the place of the week's event; only what could not wait stands beside them.
+        OnFront[] front = [.. paper.Retirement.Select(story => new OnFront(story.Star, size => RetirementParts.Of(kit, story, texts, size, does))), .. events.Select(story => new OnFront(story.Star, size => StoryParts.Of(kit, story, texts.Front[story.Story.Id], Said(story), size, does)))];
         // A year's first is about the year before: nothing takes all of its page.
-        bool isWholePage = front is [{ Star.Whole: 5 }] && paper.Edition is null;
+        bool isWholePage = paper.Retirement.Count == 0 && events is [{ Star.Whole: 5 }] && paper.Edition is null;
         if (isWholePage)
         {
-            AddChild(new WholePageStory(kit, front[0], texts.Front[front[0].Story.Id], Said(front[0]), news, does) { Position = new(0, Masthead.High), Size = new(right, size.Y - Masthead.High) });
+            AddChild(new WholePageStory(kit, events[0], texts.Front[events[0].Story.Id], Said(events[0]), news, does) { Position = new(0, Masthead.High), Size = new(right, size.Y - Masthead.High) });
             AddChild(new ColorRect { Color = Colours.Paper with { A = .84f }, Position = new(0, Masthead.High), Size = new(news, size.Y - Masthead.High), MouseFilter = MouseFilterEnum.Ignore });
         }
         else if (paper.Edition is { } year) OfTheYear(year, front, middle);
@@ -50,7 +54,7 @@ internal sealed partial class PaperSheet : Control
         foreach (float rule in _rules) DrawLine(new(rule, Top - 4), new(rule, Size.Y - Edge), Colours.Ink, 2);
     }
 
-    private void OfTheYear(EditionView year, FrontStory[] front, Rect2 room)
+    private void OfTheYear(EditionView year, OnFront[] front, Rect2 room)
     {
         if (front.Length == 0)
         {
@@ -61,27 +65,31 @@ internal sealed partial class PaperSheet : Control
         AddChild(new EditionBand(_kit, year, _does, room.Size.X) { Position = new(room.Position.X, room.End.Y - EditionBand.High) });
     }
 
-    private void Middle(FrontStory[] front, Rect2 room)
+    private void Middle(OnFront[] front, Rect2 room)
     {
-        float half = (room.Size.X - Gap) / 2;
         switch (front)
         {
             case []:
                 if (_paper.Middle is [var only, ..]) Engraved(only, room);
                 break;
-            case [var one, var two, ..]:
-                Tell(one, StorySize.Half, room with { Size = new(half, room.Size.Y) });
-                Tell(two, StorySize.Half, new(room.End.X - half, room.Position.Y, half, room.Size.Y));
-                _rules.Add(room.Position.X + half + Gap / 2);
-                break;
-            case [{ Star.Whole: 1 } one]: Beside(one, StorySize.Half, half, room); break;
+            case [{ Star.Whole: 1 } one]: Beside(one, StorySize.Half, (room.Size.X - Gap) / 2, room); break;
             case [{ Star.Whole: 2 } one]: Beside(one, StorySize.Wide, MathF.Round(room.Size.X * WideStory), room); break;
             case [var one]: Tell(one, one.Star.Whole >= 4 ? StorySize.Black : StorySize.Whole, room); break;
+            // Two share it. Three are as rare as can be: one left, one is back, and something could not wait.
+            default:
+                float each = (room.Size.X - Gap * (front.Length - 1)) / front.Length;
+                for (int i = 0; i < front.Length; i++)
+                {
+                    float left = room.Position.X + i * (each + Gap);
+                    Tell(front[i], StorySize.Half, new(left, room.Position.Y, each, room.Size.Y));
+                    if (i > 0) _rules.Add(left - Gap / 2);
+                }
+                break;
         }
     }
 
     /// <summary>A small story, and engravings that share the height beside it.</summary>
-    private void Beside(FrontStory story, StorySize as_, float wide, Rect2 room)
+    private void Beside(OnFront story, StorySize as_, float wide, Rect2 room)
     {
         Tell(story, as_, room with { Size = new(wide, room.Size.Y) });
         _rules.Add(room.Position.X + wide + Gap / 2);
@@ -89,9 +97,12 @@ internal sealed partial class PaperSheet : Control
         for (int i = 0; i < _paper.Middle.Count; i++) Engraved(_paper.Middle[i], new(left, room.Position.Y + i * (each + Edge), room.End.X - left, each));
     }
 
-    private void Tell(FrontStory story, StorySize as_, Rect2 at) => AddChild(new StoryView(_kit, story, _texts.Front[story.Story.Id], Said(story), as_, _does) { Position = at.Position, Size = at.Size });
+    private void Tell(OnFront story, StorySize as_, Rect2 at) => AddChild(new StoryView(_kit, story.As(as_), as_) { Position = at.Position, Size = at.Size });
 
     private void Engraved(EngravedView engraved, Rect2 at) => AddChild(new EngravingBox(_kit, engraved) { Position = at.Position, Size = at.Size });
 
     private SpokenLine? Said(FrontStory story) => story.Says is { } says ? _texts.Said.GetValueOrDefault(says.Remark) : null;
+
+    /// <summary>Something in the middle, which can be made as large as its stars ask for.</summary>
+    private sealed record OnFront(Star Star, Func<StorySize, StoryParts> As);
 }

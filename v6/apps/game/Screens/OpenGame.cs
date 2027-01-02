@@ -33,7 +33,7 @@ namespace Misfits.Game.Screens;
 /// </summary>
 internal sealed partial class OpenGame : Node
 {
-    private const string Roster = "roster", Teaching = "teaching", Captives = "captives", Journal = "journal", MarketLeavesOut = "market-leaves-out";
+    private const string Roster = "roster", Teaching = "teaching", Captives = "captives", Letters = "letters", Journal = "journal", MarketLeavesOut = "market-leaves-out";
     /// <summary>So long the fort waits for names and words of people who have just come.</summary>
     private const double LongestWait = 4;
     private static readonly Key<Moment> PutToWork = new("skill/put-to-work");
@@ -108,7 +108,7 @@ internal sealed partial class OpenGame : Node
         _kept.ApplyToWindow();
         _kept.Changed += _kept.ApplyToWindow;
         _stories = new(ContentHere.Folder, "en", Teller.Of(ContentHere.Folder, "en"));
-        _paper = new(() => _game?.Reading, _stories, _words, Hear, ToBoard, year => OpenPage(() => new ChroniclePage(_kit, _open, _paper!, _open.CloseTop, year)));
+        _paper = new(() => _game?.Reading, _stories, _words, Hear, ToBoard, year => OpenPage(() => new ChroniclePage(_kit, _open, _paper!, _open.CloseTop, year)), new(ContentHere.Folder, "en", Teller.Of(ContentHere.Folder, "en")), unit => OpenLetter(unit));
         _page = new(kit, Go);
         _page.SetAnchorsPreset(Control.LayoutPreset.FullRect);
         // While the week is being worked out nobody is moved: it goes on from the fort as it was.
@@ -152,6 +152,7 @@ internal sealed partial class OpenGame : Node
             ComeHome(game, delta);
             return;
         }
+        GreetWhoIsBack(game.Reading);
         if (game.Moment == _seen)
         {
             TellOfGoals(game, delta);

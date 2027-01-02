@@ -38,6 +38,9 @@ internal sealed record ToldWords(string Head, string? Under, string? Text)
             case ToldStory.OfNews { News.News: var news }:
                 Func<SmallNewsWords?> ofNews = words.NewsFor(reading, news);
                 return () => ofNews() is { } says ? new(says.Head, says.Title, says.Text) : null;
+            case ToldStory.OfRetirement { Story: var story }:
+                ToldWords said = new(book.Said(story.Title), null, book.Say(story.Below));
+                return () => said;
             case ToldStory.OfQuest quest:
                 ToldWords known = new(book.Say(quest.Name), book.Say(Line.Of("paper/against", ("enemy", quest.Against))), null);
                 return () => known;

@@ -47,6 +47,7 @@ public static class OldPapers
     private static string? MainPicture(Reading reading, int week)
     {
         if (reading.StoriesOf(week).FirstOrDefault() is { } first) return Newspapers.Picture(first.Event.Name, first.Story);
+        if (reading.RetirementIn(week) is [var retired, ..]) return retired.Life.Picture;
         if (reading.EditionOf(week) is { } edition) return edition.Seasons.Prepend(edition.Greatest).OfType<BestOfSeason>().Select(best => PictureOf(best.Story)).FirstOrDefault(picture => picture is not null);
         return reading.PaperOf(week)?.Middle is [var engraving, ..] ? Newspapers.Picture(engraving) : null;
     }
@@ -56,6 +57,7 @@ public static class OldPapers
     {
         ToldStory.OfEvent of => of.Story.Picture,
         ToldStory.OfNews of => of.News.Picture,
+        ToldStory.OfRetirement of => of.Story.Life.Picture,
         _ => null,
     };
 }

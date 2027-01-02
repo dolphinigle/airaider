@@ -2,7 +2,10 @@ using Misfits.Core;
 using Misfits.Game.Fort.Page.Held;
 using Misfits.Game.Gallery;
 using Misfits.Game.Kit.Layers;
+using Misfits.Game.Paper;
+using Misfits.Game.Paper.Retired;
 using Misfits.Game.People.Captives;
+using Misfits.Game.People.Letters;
 using Misfits.Game.People.Teaching;
 using Misfits.Game.Screens;
 using Misfits.Views;
@@ -59,10 +62,41 @@ internal sealed partial class LagTest
         });
     }
 
-    /// <summary>In the game the fort's page lies under every other and has always asked its own questions by then, so the step doesn't count them (agreed with folder 1).</summary>
-    private static Reading OnTheFort()
+    /// <summary>With a hundred letters, as many as it ever keeps. What a letter says comes from the disk.</summary>
+    private Step MailRoom()
     {
-        Reading game = SomeCompany.Of("full");
+        Reading? game = null;
+        // The open game has them from its beginning.
+        PaperTools tools = PaperTrial.ToolsOf(() => game);
+        return new("the Mail Room opens and scrolls, another letter is opened, and all of it", async () =>
+        {
+            open.CloseAll();
+            game = OnTheFort("old");
+            await Settled();
+        }, async () =>
+        {
+            MailRoomPage page = new(kit, open, Playing(() => game!), tools, MailRoomPage.AtFirst, _ => { }, _ => { }, _ => { }, () => { });
+            open.Open(page, Layer.Page);
+            page.Show(Full, null);
+            await Whole(page);
+            for (int frame = 0; frame < 40; frame++)
+            {
+                page.List.ScrollTo(frame * 45);
+                await Wait(1);
+            }
+            page.List.Pick(page.View!.Letters[^1].Who);
+            await Wait(20);
+            open.Open(new EpilogueSheet(kit, open, tools, page.View.Letters[0].Who.Unit, () => { }), Layer.Popup);
+            await Wait(40);
+            open.CloseTop();
+            await Wait(5);
+        });
+    }
+
+    /// <summary>In the game the fort's page lies under every other and has always asked its own questions by then, so the step doesn't count them (agreed with folder 1).</summary>
+    private static Reading OnTheFort(string company = "full")
+    {
+        Reading game = SomeCompany.Of(company);
         game.FortPageView(null);
         return game;
     }

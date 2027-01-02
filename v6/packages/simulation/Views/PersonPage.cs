@@ -78,10 +78,10 @@ public static class PersonPageShown
         // Whoever isn't one of us yet is shown as what they will be.
         bool isOurs = unit.Standing != Standing.Unmet;
         Standing standing = isOurs ? unit.Standing : unit.MadeAs;
-        bool isCaptive = standing == Standing.Captive;
+        bool isCaptive = standing == Standing.Captive, isRetired = standing == Standing.Retired;
         return new(reading.PersonView(id), reading.EpithetOf(id) is { } earned ? new OwnEpithet(id, earned.Epithet) : null,
-            standing == Standing.Merc ? reading.NameOf(unit.Archetypes[0]) : reading.NameOf(reading.DispositionOf(id)), isOurs ? Since(reading, unit) : null, unit.Height, reading.NameFor(unit.Body, unit.Gender),
-            isCaptive || !isOurs ? null : Spirits(reading, unit), isCaptive ? null : Attack(reading, id), isCaptive ? null : reading.FighterOf(id).MaxHp, reading.WageOf(id) is var wage && wage > Amount.Zero ? wage : null,
+            standing is Standing.Merc or Standing.Retired ? reading.NameOf(unit.Archetypes[0]) : reading.NameOf(reading.DispositionOf(id)), isOurs ? Since(reading, unit) : null, unit.Height, reading.NameFor(unit.Body, unit.Gender),
+            isCaptive || isRetired || !isOurs ? null : Spirits(reading, unit), isCaptive ? null : Attack(reading, id), isCaptive ? null : reading.FighterOf(id).MaxHp, reading.WageOf(id) is var wage && wage > Amount.Zero ? wage : null,
             reading.PersonView(id).Skills.Select(skill => Learned(reading, id, skill)).ToSeq(), reading.WoundsOf(id).Select(wound => new WoundLine(Wounds.NameOf(wound), wound.Star, new Topic.OfInjury(wound.Kind, wound.Star, wound.Name))).ToSeq(), Deeds(reading, id))
         {
             Colours = reading.ColoursOf(id).Select(colour => colour.Code).ToSeq(),

@@ -5,6 +5,7 @@ using Misfits.Core;
 using Misfits.Game.Board;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
+using Misfits.Game.Paper.Retired;
 using Misfits.Views;
 
 namespace Misfits.Game.Paper.Year;
@@ -15,6 +16,7 @@ internal static class ToldPicture
     public static bool HasPeople(ToldStory told) => told switch
     {
         ToldStory.OfEvent { Story.Cast.Count: 0 } or ToldStory.OfNews { News.Cast.Count: 0 } => false,
+        ToldStory.OfRetirement { Story.IsBack: false } => false,
         _ => true,
     };
 
@@ -23,6 +25,7 @@ internal static class ToldPicture
     {
         ToldStory.OfEvent { Story: var story } => new StoryPicture(kit, story.Picture, story.Cast, hasNames: false) { StaysInside = staysInside },
         ToldStory.OfNews { News: var news } => new StoryPicture(kit, news.Picture, news.Cast, hasNames: false) { StaysInside = staysInside },
+        ToldStory.OfRetirement { Story: var story } => new HomePicture(kit, story.Life, stepsOut: story.IsBack && !staysInside),
         ToldStory.OfQuest quest => new QuestPicture(kit, quest, season) { StaysInside = staysInside },
         _ => throw new UnreachableException($"Nobody says what {told} looks like."),
     };

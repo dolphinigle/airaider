@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Faction backdrops</title>
-<meta name="claude:search" content="A proposal of painted backdrops for the nine factions of the fantasy game Airaider. First round 3: six pictures painted anew, each with the old one beside it and a sample with an envoy. Below it the accepted pictures, by faction. Press a picture to see it large. A gallery of castles, halls, harbours and caves.">
+<meta name="claude:search" content="A proposal of painted backdrops for the nine factions of the fantasy game Airaider. The first tab, Round 4, has four pictures painted anew in two or more takes each, with the old one and a sample with an envoy beside them. Further tabs hold round 3 and all accepted pictures by faction.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grenze:wght@500;700&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#f4ead6,#17130f);--ink:light-dark(#2a1d12,#f1e6d0);--dim:light-dark(#5d4a37,#c3b295)}
@@ -11,10 +11,9 @@ body{margin:0;background:var(--bg);color:var(--ink);font:500 19px/1.45 Grenze,Ge
 header{padding:clamp(24px,4vw,52px) max(4vw,16px) 24px;max-width:1700px;margin:auto}
 h1{font-size:clamp(36px,5vw,56px);line-height:1.05;margin:0 0 12px;font-weight:700;text-wrap:balance}
 header p{max-width:66ch;margin:0 0 18px}
-nav{display:flex;flex-wrap:wrap;gap:8px}nav a{background:var(--c);color:var(--t);text-decoration:none;padding:0 14px;min-height:44px;display:flex;align-items:center;border-radius:3px;border:1px solid var(--dim)}
+nav{display:flex;flex-wrap:wrap;gap:8px}nav button{width:auto;background:none;color:var(--ink);font:700 24px/1 Grenze,Georgia,serif;padding:0 20px;min-height:48px;border:1px solid var(--dim);border-radius:3px;cursor:pointer}nav button[aria-selected=true]{background:var(--ink);color:var(--bg)}[hidden]{display:none!important}.two{display:grid;gap:26px}
 section h2{margin:0;background:var(--c);color:var(--t);font-size:clamp(30px,4vw,44px);line-height:1.1;font-weight:700;padding:16px max(4vw,16px)}
 .g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 20px;padding:22px max(4vw,16px) 56px;max-width:1700px;margin:auto}
-section.part h2{background:var(--bg);color:var(--ink);font-size:clamp(34px,4.6vw,52px);padding-top:36px;padding-bottom:20px}nav a.k{background:var(--bg);color:var(--ink)}
 .r{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,1fr);gap:20px;padding:22px max(4vw,16px) 30px;max-width:1700px;margin:auto}.side{display:grid;gap:18px;align-content:start}.side figcaption b{font-size:20px}.side figcaption p{display:none}
 figure{margin:0}.g .use{grid-column:1/-1;max-width:1156px;width:100%;margin-inline:auto}
 button{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;border-radius:4px;overflow:hidden}
@@ -29,11 +28,13 @@ dialog img{width:100%;height:100%;object-fit:contain;cursor:zoom-out}
 @media(max-width:620px){.g,.r{grid-template-columns:minmax(0,1fr)}.side{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
 </style></head><body>
 <header><h1>Four backdrops for each faction</h1>
-<p>Round 3 comes first: the six you asked for, painted anew, each with the old picture small beside it and a sample with an envoy. Below are the accepted ones, four for each faction when these six are in. Nothing is in the game yet. Press a picture to see it large.</p>
-<nav><!--NAV--></nav></header>
+<p>Round 4 has the four painted anew from scratch: the port, the snowy forest, the dragon’s lair and the orcs’ bonfire. The best take is on top, the others under it. The accepted ones have their own tab. Press a picture to see it large.</p>
+<nav role="tablist" aria-label="Rounds"><!--NAV--></nav></header>
 <!--BODY-->
 <dialog id="big" aria-label="Large picture"><div><span id="cap"></span><button type="button" class="x" id="close">Close</button></div><img id="pic" alt=""></dialog>
 <script>{const d=document.getElementById('big'),p=document.getElementById('pic'),c=document.getElementById('cap');
 document.querySelectorAll('figure button').forEach(b=>b.onclick=()=>{const i=b.querySelector('img');p.src=i.src;p.alt=i.alt;c.textContent=b.dataset.t;d.showModal()});
+const t=[...document.querySelectorAll('[role=tab]')],go=b=>t.forEach(x=>{const on=x===b;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on});
+t.forEach((b,i)=>{b.onclick=()=>go(b);b.onkeydown=e=>{const s={ArrowRight:1,ArrowLeft:-1}[e.key];if(s){const n=t[(i+s+t.length)%t.length];go(n);n.focus()}}});go(t[0]);
 document.getElementById('close').onclick=()=>d.close();p.onclick=()=>d.close()}</script>
 </body></html>

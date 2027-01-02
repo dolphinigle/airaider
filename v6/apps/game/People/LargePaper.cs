@@ -55,14 +55,4 @@ internal abstract partial class LargePaper : PersonPaper
         Between.Ruler(new(left, band.Position.Y + 101, splash.End.X - left - 28, 10), person.ToNext, Colours.Rarity(5));
         if (person.IsHurt) Sign(Signs.Is + "hurt", Line.Of("people/hurt"), new(splash.End.X - 62, band.Position.Y - 60, 50, 50));
     }
-
-    /// <summary>Attributes, skills and traits, each with its bonus or its word.</summary>
-    protected void Facts(PersonView person, Rect2 where)
-    {
-        const float Points = 38, Tiles = 82, Apart = 10;
-        Attributes(person, new(where.Position, where.Size.X, Points), isTall: false, isExact: true);
-        Skills(person, new(where.Position.X, where.Position.Y + Points + Apart, where.Size.X, Tiles), 76, isExact: true);
-        float down = Points + Tiles + 2 * Apart;
-        Named(person, new(where.Position.X, where.Position.Y + down, where.Size.X, where.Size.Y - down), Under);
-    }
 }

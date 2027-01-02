@@ -7,10 +7,10 @@ LANDS={'forest':{'SET':{'back':(150,145,1.45,.04,0),'bowl':(0,262,1.5,.09,0),'r3
 'MIST':{'back':(330,150,.5),'bowl':(420,170,.4),'r3':(480,120,.35),'r2':(560,110,.3),'r1':(640,100,.3),'woods':(760,90,.3)},'SMALL':.58},
 'jungle':{'SET':{'back':(.25,238,1.0,.04,1),'far':(.23,292,1.1,.07,1),'zig':(.38,324,1.1,.11,1),'river':(.39,362,1.05,.17,1),'ridge-b':(.46,404,.9,.25,1),'ridge':(.45,452,.62,.35,1),'near':(.56,505,.75,.5,1)},   # from the original concept picture (the designer: "original concept art is best"; the third layer "split to multiple layers"); the first number is a height in the picture
 'MIST':{'back':(330,150,.35),'far':(380,110,.3),'zig':(430,110,.25),'river':(480,100,.2),'ridge-b':(560,90,.2),'ridge':(620,80,.2),'near':(740,80,.2)},'ASIDE':{'zig':-150,'river':-120,'back':-60},'SMALL':.45},   # ASIDE: a layer moved along, so that the ziggurat stands in the Gate view
-'riverlands':{'SET':{'back':(.105,66,.95,.006,1),'falls':(.43,372,.81,.016,1),'ground':(.33,366,1.45,.016,0),'slope':(.68,572,.65,.45,1)},   # one leap into the river (riverlands-concept t1, chosen 2 January; the delta before it: raw/old/delta, its numbers in git)
+'riverlands':{'SET':{'back':(.3635,190,.95,.006,1),'falls':(.43,372,.81,.016,1),'ground':(.33,366,1.45,.016,0),'slope':(.68,572,.65,.45,1)},   # one leap into the river (riverlands-concept t1, chosen 2 January; the delta before it: raw/old/delta, its numbers in git)
 'MIST':{'back':(230,90,.35),'falls':(400,40,.2),'ground':(330,90,.25),'slope':(720,70,.2)},
-'SHORE':(.69,520,.38,.13,.20,.60),'LILIES':[(-760,486,0,190,0),(-560,462,3,118,1),(-430,498,5,88,0),(-120,440,4,84,0),(40,452,2,112,1),(170,470,0,158,1),(330,488,6,76,0),(420,462,7,58,1),(820,478,3,128,0),(930,494,1,188,0),(1120,470,5,78,1),(1560,452,2,104,0),(1700,474,1,172,1),(1880,490,4,120,0),(2040,462,7,60,0),(2420,484,0,186,1),(2640,464,3,112,0),(2760,492,6,80,1)],   # the clear shallows at our bank lie IN that ground and stretch with it (the designer: "probably stretch like plains"): the water's edge in the picture, its height on the screen at the Gate, size across and down, see-through at the one height of the picture and whole at the other
-'COUNTRY':('ground',366,1.45,1.0,.016,((690,.5),(777,.6))),   # its layer, the horizon's height on the screen at the Gate, its size across and down (a plain may lie flatter than painted; what stands on it keeps its shape), the horizon's factor, page rows and their factors
+   # the clear shallows at our bank lie IN that ground and stretch with it (the designer: "probably stretch like plains"): the water's edge in the picture, its height on the screen at the Gate, size across and down, see-through at the one height of the picture and whole at the other
+'COUNTRY':('ground',377,1.45,1.0,.016,((690,.5),(777,.6))),   # its layer, the horizon's height on the screen at the Gate, its size across and down (a plain may lie flatter than painted; what stands on it keeps its shape), the horizon's factor, page rows and their factors
 'SMALL':.45}}
 AIR=[[0,.26],[.04,.20],[.09,.13],[.16,.10],[.25,.07],[.36,.05],[.5,.03],[.62,.02]]   # lighter than elsewhere: the far forest must not go faint (the designer)
 def use(l):
@@ -22,14 +22,18 @@ def rim(c,a,z=1.):   # the painter's light edge goes. Two points off, then every
     t=c[m].mean(0); q=np.clip(np.ceil(d/z),0,13).astype(int); n=np.bincount(q.ravel(),minlength=14); g=np.ones((14,3),np.float32)
     for i in range(3): v=np.bincount(q.ravel(),c[...,i].ravel(),minlength=14)/np.maximum(n,1); g[:13,i]=np.minimum(1,t[i]/np.maximum(v[:13],.01))
     g[0]=g[1]; return c*g[q],a
+RAW=False
 TONE={}   # red, green, blue of the leaves, contrast, light: every layer richer than the one behind it (the designer: the layer before the mountains was "more subdued than the hills itself")
 GREEN={'bowl':np.array([1.3,1,.74],np.float32)}   # it was painted too blue; the air is the game's
 def tone(c,a,t):
     from scipy import ndimage as N
     r,g,b,k,l=t[:5]; leaf=((c[...,1]>c[...,0]*.98)&(c[...,1]>c[...,2]*(t[5] if len(t)>5 else 1.02))).astype(np.float32); leaf=N.gaussian_filter(leaf,2)[...,None]; w=np.maximum(N.gaussian_filter(a,30),.02); m=np.dstack([N.gaussian_filter(c[...,i]*a,30)/w for i in range(3)]); q=(m+(c-m)*k)*l*np.array([r,g,b],np.float32); return (c*(1-leaf)+q*leaf).clip(0,1)
+def deep(c,r):   # Riverlands' far hills behind the game's air: painted in the concept's colours they came out as pale as snow ("there shouldnt be an ICE mountain there"), so they are laid deeper, most at the top. r: each line's row in the painting
+    v=np.clip((r-430)/260,0,1)[:,None,None]; q=c*(np.array([.46,.72,.84],np.float32)*(1-v)+v); return q.clip(0,1)
 def load(k):
     c,a=join.split(B+k+'.png',*Image.open(B+k+'.png').size); c,a=rim(c,a)
     if (LAND,k) in TONE: c=tone(c,a,TONE[LAND,k])
+    if (LAND,k)==('riverlands','back') and not RAW: c=deep(c,np.arange(len(c)))
     return (np.dstack([c*(GREEN.get(k,1) if LAND=='forest' else 1),a]).clip(0,1)*255).round().astype('uint8')
 # ---- full size: each layer's part that can ever be seen (measured over all places of the camera) painted again in pieces, panorama-all/forest-hi
 #         rows of the picture, width of a piece, columns, rows of pieces, the size of things
@@ -47,55 +51,46 @@ HIS['jungle']={'back':(40,546,860,3,2,"The mountains are many kilometres away: t
 'ridge-b':(418,725,640,3,1,"The ridge is far off: each crown is a small tuft, about a twenty-fifth of this picture's height, all of one size."+J_),
 'ridge':(404,834,860,3,1,"Each plant is small, about a sixteenth of this picture's height, all of one size, in clear simple shapes; only here and there a palm top can just be told."),
 'near':(456,941,640,3,2,"Ferns, fan palms, banana leaves and flowers, low and some steps away: a large leaf is about a sixth of this picture's height. Single leaves can be seen, in clear clean shapes, never as a mass of tiny strokes.")}
-HIS['riverlands']={'back':(90,520,860,3,1,"The mountains are many kilometres away: each peak is a clear, noble shape with sunlit faces, calm blue shadows and a little snow; the woods at their feet are a soft blue-green fleece."),
+HIS['riverlands']={'back':(330,760,860,3,1,"These are soft, rounded, wooded hills many kilometres away, one range behind the other, each bluer and paler than the one before it: the woods on them are a faint, soft fleece, never single trees with leaves. Mild summer country: no snow, no ice, no rock, no peaks."),
 'falls':(6,450,640,4,2,"It is far away, across a wide river. The waterfall, where there is some of it, is drawn with long, fine, shining threads of falling water, brighter and darker ones side by side, and soft spray at its foot, never as one flat white strip. The rock is warm and sunlit, in clear faces with ledges; trees on it are dots, about a fortieth of this picture's height, hanging green like moss."),
 'slope':(560,942,764,3,1,"It is our own flowery river bank, a few steps away: grass and flowers in clear clean shapes, each flower drawn properly, never as a mass of tiny strokes.")}
 WATER="It is the open surface of a wide, calm river, seen from a low hill. Far out the glints are hair-thin level lines, nearer they are wider, soft, flat ripples; each is drawn in its natural proportion, level and calm. Where sand and pebbles shine through, each pebble is a whole, flat oval. Only water: no plant, no leaf, no rock above it."
 WORD={'forest':'the wide forest land','jungle':'the jungle land','riverlands':'the river land'}
 def tiles(k): r0,r1,cw,nx,ny,_=HI[k]; w=1671; ch=cw//2; return [(f'{k}-{i}-{j}',round(i*(w-cw)/max(1,nx-1)),r0+round(j*(r1-r0-ch)/max(1,ny-1)),cw) for i in range(nx) for j in range(ny)]
-def waterplan():   # page place of the river's four large pieces: (id, x, y, width) in page points
-    k,px,b,bd,f0,_=LANDS[LAND]['COUNTRY']; g=load('ground'); h0=float(np.median(top(g))); H,W=g.shape[:2]; jx=b*1672/W; j=bd*1672/W; y=(px-P(0,0,f0)[1])/sc(f0)-h0*j; x=836-W*jx/2; w=840; y0=y+h0*j-14
-    return [(f'water-{i}',x+i*(W*jx-w)/3,y0,w) for i in range(4)],(x,y,jx,j,g)
+SHOAL=(462,378.,1286/1672)   # the painting of the river (shoal.png) as seen from the Gate: its far edge's row, where that lies on the screen, points of the screen for one of its own
+SHOALS=[(f'shoal-{i}',round(i*(1672-640)/3),447) for i in range(4)]
 def watercut():
-    T,(x,y,jx,j,g)=waterplan(); im=Image.fromarray(g,'RGBA'); out=[]
-    for n,a,b,w in T:
-        c=im.transform((1774,887),Image.EXTENT,((a-x)/jx,(b-y)/j,(a+w-x)/jx,(b+w/2-y)/j),Image.BICUBIC); q=Image.new('RGBA',c.size,(255,0,255,255)); q.alpha_composite(c); q.convert('RGB').save(HD+f'ask/{n}.png'); out.append(n)
-        open(HD+f'prompts/{n}.txt','w').write(f"""The attached picture is a piece of our own painting, the river in {WORD[LAND]} of our own side-on fantasy game, in summer, enlarged and stretched so much that it is blurred.
+    im=Image.open(B+'shoal.png').convert('RGB').resize((1672,941)); out=[]
+    for n,x,y in SHOALS:
+        im.crop((x,y,x+640,y+320)).resize((1774,887),Image.BICUBIC).save(HD+f'ask/{n}.png'); out.append(n)
+        open(HD+f'prompts/{n}.txt','w').write("""The attached picture is a piece of our own painting, the river of the river land of our own side-on fantasy game, in summer, seen from a low hill and enlarged so much that it is blurred.
 
-Paint the same piece again as a sharp full-size final: the same colours in the same places, the same light and dark patches, the same level far edge at the same height where there is one, the same even daylight. What is stretched in it is set right: {WATER}
+Paint the same piece again as a sharp full-size final. Keep the layout exactly: the level far edge at the same height, the same bands of colour from deep blue to turquoise to golden shallows, the same net of light, every stone, the lace of foam, sand and grass in the same place, at the same size, in the same colours, in the same even daylight. What is cut off by the picture's edge stays cut off there. The flat magenta stays flat magenta.
 
-It lies behind brightly painted rooms, so it must be calm: clear simple shapes, soft contrast. The flat magenta, where there is some, stays flat magenta, with a clean level edge: no light rim, no outline. No people, no animals, no text.
-""")
+The water is the beauty of this land: clear, deep and alive. Far out it has fine level ripples with small soft sparkles; nearer the net of light on the bottom is drawn with thin, soft, flowing lines in natural proportions, with pebbles shining through. It lies behind brightly painted rooms, so it stays calm: soft contrast, no hard stripes. No plants in the water, no reflections of hills, no people, no animals, no text. Add nothing else.""")
     return out
-def sharp_water(O):   # the river's large pieces joined to one picture, laid over the stretched one; its own ends and lower edge fade into it
-    T,(x,y,jx,j,g)=waterplan()
-    if not all(os.path.exists(HD+f'raw/pics/{t[0]}.png') for t in T): return []
-    z=1774/T[0][3]; X0=T[0][1]; Y0=T[0][2]; w=round((T[-1][1]+T[-1][3]-X0)*z); h=887; o=np.zeros((h,w,3),np.float32); al=np.zeros((h,w),np.float32); n=np.zeros((h,w),np.float32); lap=round((T[0][3]-(T[1][1]-T[0][1]))*z)
-    G=g.astype(np.float32); want=np.asarray(Image.fromarray(g,'RGBA').transform((w,h),Image.EXTENT,((X0-x)/jx,(Y0-y)/j,(X0+w/z-x)/jx,(Y0+h/z-y)/j),Image.BICUBIC),np.float32)[...,:3]/255
+def river(rows,x,w):   # the painting, sharp, turned from what the Gate sees into the ground's own rows: every ripple keeps its true shape on the screen
     from scipy import ndimage as N
-    for i,(k,a,b,_) in enumerate(T):
-        c,m=join.split(HD+f'raw/pics/{k}.png',1774,887); e=round((a-X0)*z); ww=min(1774,w-e); c=c[:,:ww]; m=m[:,:ww]; t=want[:,e:e+ww]; s=(12,90,0); ok=N.gaussian_filter((m>.5).astype(np.float32),(12,90))[...,None]+1e-3; d=N.gaussian_filter((t-c)*(m>.5)[...,None],s)/ok; c=np.clip(c+d,0,1)   # every piece in the light of the painting, so that they meet
-        v=np.ones(ww,np.float32); r=np.linspace(0,1,lap); r=r*r*(3-2*r)
-        if i: v[:lap]=r
-        if i<len(T)-1: v[-lap:]=np.minimum(v[-lap:],r[::-1])
-        q=v[None]*np.ones((h,1),np.float32); o[:,e:e+ww]+=c*(q*(m>.02))[...,None]; al[:,e:e+ww]+=m*q; n[:,e:e+ww]+=q*(m>.02)
-    o/=np.maximum(n,1e-3)[...,None]; f=np.minimum(1,(h-1-np.arange(h))/120)[:,None]; out=(np.dstack([o,al*f]).clip(0,1)*255).round().astype('uint8'); L=[]
-    for i,tx in enumerate(range(0,w,2048)): t=out[:,tx:tx+2054]; Image.fromarray(t,'RGBA').save(O+f'river-{i}.webp',quality=90,method=4); L.append({'f':f'river-{i}.webp','at':[round(X0+tx/z,3),round(Y0,3)],'size':[round(t.shape[1]/z,3),round(h/z,3)]})
-    print('the river sharp',w,h); return L
-def lilies(rows):   # water lilies are pictures of their own, flat on the water, never stretched with it: (page x at the Gate's screen, screen height at the Gate, group, width on the screen, mirrored)
-    from scipy import ndimage as N
-    c,a=join.split(B+'lilies.png',*Image.open(B+'lilies.png').size); M,n=N.label(N.binary_dilation(a>.35,np.ones((25,25)))); q=[]
-    for i,sl in enumerate(N.find_objects(M),1):
-        m=(M[sl]==i)*a[sl]
-        if (m>.5).sum()<800: continue
-        im=Image.fromarray((np.dstack([c[sl],m]).clip(0,1)*255).round().astype('uint8'),'RGBA'); q.append((sl[0].start,sl[1].start,im.crop(im.getbbox())))
-    q.sort(key=lambda t:-t[2].width); print('lily groups',[t[2].size for t in q]); used={}; S=[]; rr=np.arange(rows['sea'][0]+2,777,.5); yy=np.array([P(0,v-47,see.share(rows,v))[1] for v in rr])
-    for sx,sy,g,w,m in LANDS[LAND]['LILIES']:
-        r=float(rr[np.argmin(abs(yy-sy))]); f=see.share(rows,r); px=(sx-P(0,0,f)[0])/sc(f); im=q[g%len(q)][2]; n_=f"lily-{g%len(q)}{'m' if m else ''}.webp"
-        if n_ not in used: used[n_]=1; (im.transpose(Image.FLIP_LEFT_RIGHT) if m else im).save(O+n_,quality=92,method=4)
-        W=w/sc(f); h=W*im.height/im.width; S.append({'f':n_,'s':[0,0,im.width,im.height],'at':[round(px-W/2,3),round(r-47-h*.8,3)],'size':[round(W,3),round(h,3)],'row':round(r,1)})
-    return sorted(S,key=lambda p:p['row'])
+    r0,y0,s=SHOAL; a=np.asarray(Image.open(B+'shoal.png').convert('RGB').resize((1672,941)),np.float32)/255; z=1774/640; top_=447
+    big=np.asarray(Image.fromarray((a[top_:]*255).astype('uint8')).resize((round(1672*z),round((941-top_)*z)),Image.BICUBIC),np.float32)/255
+    if all(os.path.exists(HD+f'raw/pics/{n}.png') for n,_,_ in SHOALS):
+        o=np.zeros((887,big.shape[1],3),np.float32); n_=np.zeros((887,big.shape[1],1),np.float32)
+        for i,(n,px,py) in enumerate(SHOALS):
+            c=np.asarray(Image.open(HD+f'raw/pics/{n}.png').convert('RGB').resize((1774,887)),np.float32)/255; e=round(px*z); e=min(e,big.shape[1]-1774); c=c+N.gaussian_filter(big[:887,e:e+1774]-c,(40,90,0)); lap=round((640-344)*z); v=np.ones(1774,np.float32); t=np.linspace(0,1,lap); t=t*t*(3-2*t)
+            if i: v[:lap]=t
+            if i<3: v[-lap:]=t[::-1]
+            v=v[None,:,None]+1e-4; o[:,e:e+1774]+=c*v; n_[:,e:e+1774]+=v
+        f=np.clip((887-np.arange(887))/90,0,1)[:,None,None]; big[:887]=o/n_*f+big[:887]*(1-f); print('the river: sharp')
+    q=2.2; W=round(w*q); R=np.arange(rows['sea'][0],777,1/q); F=np.array([see.share(rows,r) for r in R]); Y=np.array([P(0,r-47,f)[1] for r,f in zip(R,F)]); A=np.arange(W)/q+x; out=np.zeros((len(R),W,4),np.float32)
+    py=np.maximum(r0+3.5,(Y-y0)/s+r0); u=(960+np.array([sc(f) for f in F])[:,None]*(A[None]-836)-960)/s+836; u=np.abs((u+1672)%3344-1672); u=np.minimum(u,1671)   # beyond its sides the painting goes on mirrored
+    for i in range(3): out[...,i]=N.map_coordinates(big[...,i],[np.broadcast_to(((py-top_)*z)[:,None],u.shape),u*z],order=1,mode='nearest')
+    t=np.clip((Y-y0)/58,0,1); out[...,3]=(t*t*(3-2*t))[:,None]; L=[]   # its far edge fades in over the far shore's own painted water, so that the coast and what it mirrors are seen
+    out=(out.clip(0,1)*255).round().astype('uint8')
+    for i,tx in enumerate(range(0,W,2048)): t=out[:,tx:tx+2054].copy(); t[t[:,0,3]<255,2048:,3]=0; Image.fromarray(t,'RGBA').save(O+f'river-{i}.webp',quality=90,method=4); L.append({'f':f'river-{i}.webp','at':[round(x+tx/q,3),round(R[0]-47,3)],'size':[round(t.shape[1]/q,3),round(len(R)/q,3)]})
+    # (the strip that overlaps the next piece only where the water is solid: two half-clear ones over each other made a dark mark)
+    print('the river: rows',round(R[0]),'to 777, its far edge at',round(Y[0]),'on the screen'); return L
 def cut():
+    global RAW; RAW=True   # the pieces are painted from the painting as it is; deep() comes after
     for d in('ask','prompts','raw/pics','raw/logs','out'): os.makedirs(HD+d,exist_ok=True)
     todo=[]
     if LAND=='riverlands': todo+=watercut()
@@ -111,13 +106,17 @@ Paint the same piece again as a sharp full-size final. Keep the layout exactly: 
 
 It lies behind brightly painted rooms, so it must be calm: clear simple shapes, soft contrast, clear air. {HI[k][5]} The crowns along the upper line are as deep and green as those below them, with natural leafy edges against the magenta: no light rim, no white edge, no outline, no fringe of another colour. No mist, no path, no clearing. Add nothing else.""")
     open(HD+'todo.txt','w').write('\n'.join(todo)+'\n'); print(len(todo),'pictures')
+def whole(path,c,al):   # what was cut out INSIDE the land (purple lupins read as background) comes back as it was painted: background is only what hangs together with the picture's upper edge or is pure magenta
+    from scipy import ndimage as N
+    a=np.asarray(Image.open(path).convert('RGB').resize((al.shape[1],al.shape[0])),np.float32)/255; pure=(a[...,0]>.85)&(a[...,2]>.85)&(a[...,1]<.2); L,_=N.label(al<.6); up=np.unique(L[0]); size=np.bincount(L.ravel()); real=np.bincount(L.ravel(),pure.ravel())/np.maximum(size,1)
+    bg=(L>0)&(np.isin(L,up[up>0])|(real[L]>.6)); m=np.clip(N.gaussian_filter(N.binary_dilation(bg,iterations=14).astype(np.float32),2),0,1); return c*m[...,None]+a*(1-m[...,None]),np.maximum(al,1-m)
 def hi(k,x,y,u,f):   # a layer from its large pieces: [{f,at,size,share}], below them the small picture; None while pieces are missing
     if k not in HI: return None
     T=[t for t in tiles(k) if os.path.exists(HD+f'ask/{t[0]}.png')]
     if not T or not all(join.pic(HD+'raw/pics/'+t[0]) for t in T): return None
-    import functools; r0,r1,cw=HI[k][:3]; z=1774/cw; s=join.Job.__new__(join.Job); s.D=HD; s.notes=[]; s.piece=functools.lru_cache(maxsize=10)(s._piece); w=round(1671*z); h=round((r1-r0)*z); o=np.zeros((h,w,4),np.float32)
+    import functools; r0,r1,cw=HI[k][:3]; z=1774/cw; s=join.Job.__new__(join.Job); s.D=HD; s.notes=[]; s.piece=functools.lru_cache(maxsize=10)((lambda id:whole(join.pic(HD+'raw/pics/'+id),*s._piece(id))) if LAND=='riverlands' and k=='slope' else s._piece); w=round(1671*z); h=round((r1-r0)*z); o=np.zeros((h,w,4),np.float32)
     for g,tx,ty,tw,th in s.block([{'id':n,'x':a,'y':b} for n,a,b,_ in T],w,h,lambda p:(p['x']*z,(p['y']-r0)*z),None,k): o[ty:ty+th,tx:tx+tw]=np.asarray(Image.open(HD+'out/'+g).convert('RGBA'),np.float32)/255
-    c,a=rim(o[...,:3],o[...,3],z); o=(np.dstack([c,a]).clip(0,1)*255).round().astype('uint8'); L=[]
+    c,a=rim(o[...,:3],o[...,3],z); c=deep(c,np.arange(h)/z+r0) if (LAND,k)==('riverlands','back') else c; o=(np.dstack([c,a]).clip(0,1)*255).round().astype('uint8'); L=[]
     low=load(k)[r1-3:]
     if len(low)>8: Image.fromarray(low,'RGBA').save(O+f'n-{k}-low.webp',quality=90); L.append({'f':f'n-{k}-low.webp','at':[x,y+(r1-3)*u],'size':[low.shape[1]*u,low.shape[0]*u],'share':f})
     for i,tx in enumerate(range(0,w,2048)):
@@ -175,28 +174,42 @@ def country(L):   # a layer that has no end, the Plains way (the designer: "the 
             if c['row']>rows['sea'][0]+2 and (n==1 or under_(c)<.2): N_.append(c)
     print(len(S),'things are now',len(N_)); S=N_
     S.sort(key=lambda p:p['row']); print(len(S),'things stand on it, feet in water:',[(p['f'],round(p['at'][0]),p['row'],p['wet']) for p in S if p['wet']>.5]); [p.pop('wet') for p in S]
-    water=sharp_water(O) if LAND=='riverlands' else []
-    if LANDS[LAND].get('LILIES'): S=lilies(rows)
+    water=river(rows,x,W*jx) if LAND=='riverlands' else []
     extra=[]
     if 'SHORE' in LANDS[LAND]:
         e,py,bx,by,u0,u1=LANDS[LAND]['SHORE']; q=load('shore'); h,w=q.shape[:2]; v=np.clip((np.arange(h)/h-u0)/(u1-u0),0,1); q=q.copy(); q[...,3]=(q[...,3]*(v*v*(3-2*v))[:,None]).round().astype('uint8'); g_=q[int(h*.8):]; q=np.concatenate([q,g_[::-1],g_,g_[::-1],g_],0)   # its grass goes on down under the slope
         r=np.arange(rows['sea'][0],777,.5); edge=float(r[np.argmin([abs(P(0,v_-47,see.share(rows,v_))[1]-py) for v_ in r])]); sx=bx*1672/w; sy=by*1672/w; X=836-w*sx/2; Y=edge-47-e*h*sy; im=Image.fromarray(q,'RGBA'); im.save(O+'shore.webp',quality=92,method=4); im.transpose(Image.FLIP_LEFT_RIGHT).save(O+'shore-m.webp',quality=92,method=4)
         extra=[{'f':n_,'at':[round(X+d*w*sx,3),round(Y,3)],'size':[round(w*sx,3),round(len(q)*sy,3)]} for n_,d in(('shore.webp',0),('shore-m.webp',-1),('shore-m.webp',1))]; print('the shore: page rows',round(Y+47+u0*h*sy),round(edge),round(Y+47+len(q)*sy))
-    i=next(i for i,l in enumerate(L) if l.get('pieces') and l['pieces'][0]['f'].startswith(f'n-{k}')); L[i:i+1]=[{'name':'ground','rows':rows,'pieces':[{'f':'country.webp','at':[round(x,3),round(y,3)],'size':[round(W*jx,3),round(H*j,3)]},*water,*extra]},{'name':'standing','pieces':S}]
+    i=next(i for i,l in enumerate(L) if l.get('pieces') and l['pieces'][0]['f'].startswith(f'n-{k}')); L[i:i+1]=[{'name':'ground','rows':rows,'pieces':([] if water else [{'f':'country.webp','at':[round(x,3),round(y,3)],'size':[round(W*jx,3),round(H*j,3)]}])+[*water,*extra]},{'name':'standing','pieces':S}]
     return L
+def unpink(c,a,px=12):   # the background's magenta that hung in the leaves along the edge: they take the green of the leaves beside them; blue and violet blossom stays
+    from scipy import ndimage as N
+    r,g,b=c[...,0],c[...,1],c[...,2]; near=N.distance_transform_edt(a>.05)<=px; near&=N.maximum_filter((a<.05).astype('uint8'),2*px+1)>0
+    pink=np.clip((r-g*.98)/.10,0,1)*np.clip((b-g*.52)/.12,0,1)*(b<r*1.2)*near*np.clip((.97-c.min(2))/.2,0,1); green=(g>r*1.02)&(g>b*1.25)&(a>.6); sg=9 if px<30 else 40; w=N.gaussian_filter(green.astype(np.float32),sg)+1e-4; q=np.stack([N.gaussian_filter(c[...,i]*green,sg)/w for i in range(3)],2); l=c@np.array([.3,.59,.11],np.float32); q=q*(l/np.maximum(q@np.array([.3,.59,.11],np.float32),.05))[...,None].clip(.5,1.5); m=(N.gaussian_filter(pink.astype(np.float32),.7)*np.clip(w*20,0,1))[...,None]; return (c*(1-m)+q*m).clip(0,1).astype(np.float32)
+def ease(o,z,seam=1160,far=1900,base=1236):   # the hill before the fort comes down to the low ground beside it: it was simply torn off there (the designer: "a weird cut off purple land on both left and right"). o: the front, seen from the left (a view, changed in place); z: the side picture's columns
+    side=float(np.median([(z[900:base,x,3]>128).argmax()+900 for x in range(1190,1240)])); c=1440; n=c-1140; o[:base,1140:c]=o[:base,c:c+n][:,::-1]; old=o[:base].copy()
+    from scipy import ndimage as N
+    T=np.array([base-int((old[::-1,x,3]<128).argmax()) for x in range(1140,far)],np.float32); T=N.gaussian_filter1d(T,12)
+    for x in range(1140,far):
+        v=min(1,max(0,(x-seam-60)/(far-seam-60))); v=v*v*v*(v*(6*v-15)+10); top=T[x-1140]; new=side*(1-v)+top*v; y=np.arange(base); r=base-(base-y)*(base-top)/max(4,base-new); q=np.clip(r,0,base-1); a=np.floor(q).astype(int); f=(q-a)[:,None]; b=np.minimum(a+1,base-1); o[:base,x]=(old[a,x]*(1-f)+old[b,x]*f)*(r>=0)[:,None]
+    print('the hill comes down from',round(float(T[40])),'to',round(side))
 def wood(f):   # the two side pictures in place of the old tall trees, on the same ground: smaller, and a mirrored copy of the dense half fills the outer side
     o=np.asarray(f,np.float32).copy(); o[...,:3]*=o[...,3:]/255; w=o.shape[1]; n=round(1254*SMALL); line=1187
     for k,x0 in(('Ls',0),('Rs',w-1254)):
-        c,a=join.split(B+k+'.png',1254,1254); q=Image.fromarray((np.dstack([c*a[...,None],a]).clip(0,1)*255).round().astype('uint8'),'RGBA').resize((n,n),Image.LANCZOS); q=np.asarray(q,np.float32)
+        c,a=join.split(B+k+'.png',1254,1254); c=unpink(c,a) if LAND=='riverlands' else c; q=Image.fromarray((np.dstack([c*a[...,None],a]).clip(0,1)*255).round().astype('uint8'),'RGBA').resize((n,n),Image.LANCZOS); q=np.asarray(q,np.float32)
         if k=='Rs': q=q[:,::-1]
         d=q[:,1:round(n*.62)]; k_=0
         while q.shape[1]<1254: q=np.concatenate([d[:,::-1] if k_%2==0 else d,q],1); k_+=1   # dense at the seam, thin towards the fort
         q=q[:,-1254:]
         if k=='Rs': q=q[:,::-1]
         t=o[:1330,x0:x0+1254]; i=np.arange(1254); v=np.clip((1244-i)/90,0,1) if k=='Ls' else np.clip((i-10)/90,0,1); m=(v*v*(3-2*v))[None,:,None]
-        y0=60+line-round(line*SMALL); z=np.zeros_like(t); e=min(1330,y0+n); z[y0:e]=q[:e-y0]; y=np.clip((e-4-np.arange(1330))/24,0,1)[:,None,None]; z=z*y+t*(1-y); o[:1330,x0:x0+1254]=t*(1-m)+z*m
+        y0=60+line-round(line*SMALL); z=np.zeros_like(t); e=min(1330,y0+n); z[y0:e]=q[:e-y0]; y=np.clip((e-4-np.arange(1330))/24,0,1)[:,None,None]; z=z*y+t*(1-y)
+        if LAND=='riverlands': ease(o if k=='Ls' else o[:,::-1],z if k=='Ls' else z[:,::-1])
+        o[:1330,x0:x0+1254]=t*(1-m)+z*m
     if LAND!='forest':   # what was left of an old tall tree beyond the seam, a crown without a foot (the designer: "a ghost palm tree on the left")
         for x0,x1 in((1144,1420),(w-1420,w-1144)): o[:1120,x0:x1]=0
+    if LAND=='riverlands':   # a hairline of the old, higher ground hung in the air over the lowered hill
+        for x in range(1196,w-1196): n_=int((o[1236::-1,x,3]<110).argmax()); o[:max(0,1236-n_-3),x]=0
     o[...,:3]/=np.maximum(o[...,3:]/255,1/255); return Image.fromarray(o.clip(0,255).round().astype('uint8'),'RGBA')
 if __name__=='__main__':
     use(sys.argv[1])

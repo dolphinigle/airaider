@@ -35,6 +35,7 @@ internal static class KitGallery
             else if (view is "board" or "squad" or "items" or "send" or "send-soft" || view.StartsWith("side-", StringComparison.Ordinal)) isKnown = BoardTrial.Open(kit, open, view);
             else if (view.StartsWith("report", StringComparison.Ordinal)) PaperTrial.OpenReport(kit, open, view);
             else if (view.StartsWith("paper", StringComparison.Ordinal)) PaperTrial.Open(kit, open, view);
+            else if (view.StartsWith("retired", StringComparison.Ordinal)) RetiredTrial.Open(kit, open, view);
             else if (view.StartsWith("memories", StringComparison.Ordinal)) MemoriesTrial.Open(kit, open, view);
             else if (view.StartsWith("person", StringComparison.Ordinal)) PersonTrial.Open(kit, open, view);
             else if (view.StartsWith("inventory", StringComparison.Ordinal)) InventoryTrial.Open(kit, open, view);

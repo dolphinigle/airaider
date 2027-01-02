@@ -186,6 +186,7 @@ internal sealed partial class SmallRow : Pressable
             SmallTrouble.LessonWaits lesson => ("what-a-unit-is-or-does/teaching", lesson.Why),
             SmallTrouble.ThrallsSlip slip => ("company-numbers/control", Line.Of("end-week/slip", ("control", slip.Control), ("defiance", slip.Defiance))),
             SmallTrouble.WithoutACell cells => ("what-a-unit-is-or-does/captive", Line.Of("end-week/no-cell", ("many", Amount.Of(cells.HowMany)))),
+            SmallTrouble.IsOnTheWay back => ("what-a-unit-is-or-does/on-vacation", Line.Of("mail-room/who-comes", ("who", new Somebody(back.Who.Unit)))),
             SmallTrouble.SaysGoodbye bye => ("what-a-unit-is-or-does/leaves-this-week", Line.Of("end-week/goodbye", ("who", bye.Who.Name))),
             _ => ("what-a-unit-is-or-does/wanted-by-a-side-quest", Line.Of("end-week/side-quest")),
         };
@@ -231,6 +232,7 @@ internal sealed partial class SmallRow : Pressable
         SmallTrouble.LessonWaits => () => ways.Goes(Goes.Teaching),
         SmallTrouble.ThrallsSlip => () => ways.Goes(Goes.Terror),
         SmallTrouble.WithoutACell => () => ways.Goes(Goes.Captives),
+        SmallTrouble.IsOnTheWay => () => ways.Goes(Goes.MailRoom),
         SmallTrouble.SaysGoodbye bye => () => ways.Person(bye.Who.Unit),
         _ => null,
     };

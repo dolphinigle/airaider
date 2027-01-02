@@ -74,7 +74,7 @@ Everything is filled in when it opens; one click begins (2925).
 
 ### Difficulty
 
-- **Hard** (the default) 95% (975; it was 100%, 906), **Normal** 75%, **Easy** 50% of the goods Morale and Terror use up. Manpower: +1 on Normal, +2 on Easy (1212). Nothing else changes.
+- **Hard** (the default) 100% (4579; it was 95%, 975), **Normal** 75%, **Easy** 50% of the goods Morale and Terror use up. Manpower: +1 on Normal, +2 on Easy (1212). Nothing else changes. Chosen only on the last page, "Ready to go" (4579), written "Goods Consumption: 100%", each with whom it is recommended for: newcomers to management games, most players, veterans of management games (*the three lines are Claude's*).
 - Lowered in the settings at any time, never raised (906). The balance and the paper stay on Hard. Built in v5 (971).
 - Difficulty is one of the **settings**, which stand beside the scenario, not in it (910).
 

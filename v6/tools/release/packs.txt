@@ -11,8 +11,10 @@ fort/
 foyers/
 goals/
 prestige/
+homes/
 icons/
 land/
+letters/
 lodgings/
 map/
 music/
@@ -48,6 +50,5 @@ marks/sway/envoys/
 marks/edges
 marks/sizes
 
-# What stays out, said on purpose: the packer stops at a set nobody says anything about.
-# The painted pictures of events are 20 GB; they come as soon as this PC's disk has room for them.
-- events/
+# The painted pictures of events, 20 GB: in parts that are only added to, so they are fetched once.
+events/

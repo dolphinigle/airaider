@@ -70,7 +70,7 @@ internal sealed partial class OwnPaper : PersonPaper
         Attributes(person, new(_plan.Left, 18, _plan.MiddleWide, 84), isTall: true, isExact: true);
         for (int at = 0; at < page.Skills.Count; at++) Skill(page.Skills[at], at, page.Skills.Count);
         if (page.Attack is { } attack) Attack(attack);
-        if (IsNewcomer) return;
+        if (_plan.RightWide == 0) return;
         Health(page, person);
         if (page.Spirits is { } spirits) Spirits(spirits, person);
     }

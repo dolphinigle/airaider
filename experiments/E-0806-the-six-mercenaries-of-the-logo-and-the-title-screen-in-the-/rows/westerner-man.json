@@ -1,0 +1,42 @@
+{
+ "single-weapon-7": {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-7",
+  "name": "European arming-sword captain",
+  "archetypeFamily": "born leader",
+  "twist": "A cheerful European captain who goes in first with his sword high and brings everyone home.",
+  "personality": "brave, warm, confident, good-humoured, steady in danger",
+  "expression": "open, fearless grin",
+  "face": "a European face, light sun-warmed skin, short, tousled light brown hair with loose strands over the brow, clear blue eyes, straight full brows, a strong straight nose, short stubble on a strong jaw, small round human ears",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, light sun-warmed skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "worn steel breastplate with a captain's cloak, western dress",
+  "clothes": "worn, scratched steel breastplate shut over chest and belly, red cloak held by a round gold brooch, brown leather chest strap, cream sleeves rolled above brown leather bracers, gold-buckled brown belt, cream sash at one hip, slate-blue trousers, tall brown boots",
+  "palette": [
+   [
+    "worn steel",
+    "#a7b5b5"
+   ],
+   [
+    "cloak red",
+    "#af3021"
+   ],
+   [
+    "slate blue",
+    "#586f84"
+   ]
+  ],
+  "kit": "a plain knightly arming sword with a gold crossguard and a brown leather grip",
+  "variant": "knightly arming sword",
+  "work": "Leadership: drill trainer who teaches new recruits to hold a line and look after each other",
+  "heritage": "european",
+  "skin": "light, sun-warmed",
+  "dress": "western"
+ }
+}

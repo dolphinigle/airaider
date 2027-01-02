@@ -1,6 +1,6 @@
 namespace Misfits.Game.People;
 
-/// <summary>Where everything is on somebody's own paper. The same paper is their whole page, the popup of them, and what one sees of who isn't ours yet.</summary>
+/// <summary>Where everything is on somebody's own paper. The same paper is their whole page, the popup of them, and what one sees of who isn't ours yet or has retired.</summary>
 /// <param name="Splash">How wide the picture is. It is as high as the paper.</param>
 /// <param name="SkillsHigh">What the skills share; under them stands the attack.</param>
 /// <param name="Top">Where the right side begins.</param>
@@ -17,6 +17,11 @@ internal sealed record OwnPlan(float Splash, float Left, float MiddleWide, float
     /// <summary>Who stays: nothing at the right, for there is the list.</summary>
     public static readonly OwnPlan Newcomer = new(697, 772, 516, 0, 0, 430, Top: 0, Below: 0, Figure: 200);
 
+    /// <summary>Whoever retired, on the sheet of their new life: nothing at the right, for that is what only somebody here has.</summary>
+    public static readonly OwnPlan Retired = Newcomer with { Figure = 0 };
+
+    /// <summary>So wide it is without what stands at the right.</summary>
+    public float WithoutRight => Left + MiddleWide;
     public float AttackFrom => SkillsFrom + SkillsHigh + 22;
     /// <summary>Under the attack there is room for their life.</summary>
     public float LifeFrom => AttackFrom + 110;

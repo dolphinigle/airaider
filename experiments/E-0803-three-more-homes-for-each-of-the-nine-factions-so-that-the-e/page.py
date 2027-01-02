@@ -20,28 +20,29 @@ def envoy(k, n, who, title, tag=''):
     u = jpg(use(k, n, who), f'{k}-{n}-use.jpg')
     return f'<figure class="use"><button type="button" data-t="{e(title)}, with an envoy"><img src="{u}" alt="An envoy of the {T[k][0]} in front of {e(title)}" loading="lazy" width="1734" height="1206"></button><figcaption><b>{e(tag or title)}</b><p>With an envoy, standing where every envoy stands in the Embassy.</p></figcaption></figure>'
 def old(i): return Image.open(sorted((here / 'raw/old').glob(f'{i}-?.png'))[-1])
-# round 3 (points 4555, 4557): the envoy of each new one, the name of the one it takes the place of
-WHO2 = {'kingdom-6': 'kingdom-man4', 'kingdom-7': 'kingdom-man4', 'isles-6': 'isles-woman1', 'tribes-7': 'tribes-man4', 'throne-6': 'throne-man1', 'horde-6': 'horde-woman1'}
-OLD = {'kingdom-5': 'The royal city', 'kingdom-3': 'The river gate, first painting', 'isles-5': 'The great port without piers', 'tribes-5': 'The great forest with lodges', 'throne-5': 'The lair with the dragonkin', 'horde-5': 'The war drums'}
-NOTE = {'kingdom-7': 'The same place, with one sun low at the left, outside the picture.', 'throne-6': 'The same dragon, now with its treasure and nobody below it.'}
-body = '<section id="r3" class="part"><h2>Round 3: painted anew</h2></section>\n'
+def pic(i): f = here / f'raw/pics/{i}.png'; return Image.open(f) if f.exists() else old(i)
+def sec(k, inner, tab): return f'<section id="{tab}-{k}" style="--c:{COL[k][0]};--t:{COL[k][1]}"><h2>{T[k][0]}</h2>{inner}</section>\n'
+# round 4 (point 4581): the better take, its envoy, the one it takes the place of
+BEST = {'isles-7': ['isles-7c', 'isles-7a'], 'tribes-8': ['tribes-8a', 'tribes-8b'], 'throne-7': ['throne-7b', 'throne-7a'], 'horde-8': ['horde-8b', 'horde-8a', 'horde-7b', 'horde-7c', 'horde-7a']}   # the best take first
+WHO2 = {'isles-7': 'isles-woman1', 'tribes-8': 'tribes-man4', 'throne-7': 'throne-man1', 'horde-8': 'horde-woman1'}
+R3 = [('kingdom', 'kingdom-6', 'The great market', 1), ('kingdom', 'kingdom-7', 'The river gate', 1), ('isles', 'isles-6', 'The great port', 0), ('tribes', 'tribes-7', 'The snowy pine forest', 0), ('throne', 'throne-6', 'The dragon’s lair', 0), ('horde', 'horde-6', 'The great bonfire', 0)]
+tabs = {'r4': '', 'r3': '', 'ok': ''}
 for k, (name, R) in T.items():
-    s = ''
     for r in R:
         i = f'{k}-{r[0]}'
         if i not in NEW: continue
-        o = NEW[i]; t = r[1]; im = jpg(Image.open(here / f'raw/pics/{i}.png'), f'{i}.jpg')
-        if o[-1] != '1': jpg(old(o), f'{o}.jpg')
-        s += f'<div class="r">{fig(im, t, "New", r[2] + (" " + NOTE[i] if i in NOTE else ""), "new")}<div class="side">{fig(o + ".jpg", OLD[o], "Now" if o[-1] == "1" else "Old", "", "old")}{envoy(k, r[0], WHO2[i], t, "With an envoy")}</div></div>'
-    if s: body += f'<section id="{k}-new" style="--c:{COL[k][0]};--t:{COL[k][1]}"><h2>{name}</h2>{s}</section>\n'
-body += '<section id="kept" class="part"><h2>The accepted ones</h2></section>\n'
+        best, *more = BEST[i]; o = NEW[i]; jpg(pic(o), f'{o}.jpg')
+        big = fig(jpg(pic(best), f'{best}.jpg'), r[1], 'First choice', r[2], 'new') + ''.join(fig(jpg(pic(x), f'{x}.jpg'), f'{r[1]}, take {n}', 'Another take', 'Well drawn, but one orc beats a drum.' if x == 'horde-8a' else '', 'new') for n, x in enumerate(more, 2))
+        tabs['r4'] += sec(k, f'<div class="r"><div class="two">{big}</div><div class="side">{fig(o + ".jpg", r[1] + " of round 3", "Old", "", "old")}{envoy(k, best.split("-")[1], WHO2[i], r[1], "With an envoy")}</div></div>', 'r4')
+for k in dict.fromkeys(x[0] for x in R3): tabs['r3'] += sec(k, '<div class="g">' + ''.join(fig(jpg(pic(i), f'{i}.jpg'), t, 'Accepted' if good else 'Painted anew in round 4', '', 'now' if good else '') for f, i, t, good in R3 if f == k) + '</div>', 'r3')
 for k, (name, R) in T.items():
-    s = fig(jpg(Image.open(A / f'faction-homes/{NAME[k]}.webp'), f'{k}-1.jpg'), NOW[k], 'In the game now', 'The accepted picture.', 'now')
+    s = fig(jpg(Image.open(A / f'faction-homes/{NAME[k]}.webp'), f'{k}-1.jpg'), NOW[k], 'Accepted, in the game now', '', 'now')
     for r in R:
-        if f'{k}-{r[0]}' not in NEW: s += fig(jpg(Image.open(here / f'raw/pics/{k}-{r[0]}.png'), f'{k}-{r[0]}.jpg'), r[1], 'Accepted', r[2], 'new')
+        if f'{k}-{r[0]}' not in NEW: s += fig(jpg(pic(f'{k}-{r[0]}'), f'{k}-{r[0]}.jpg'), r[1], 'Accepted', r[2], 'now')
     if k in USE: s += envoy(k, *USE[k], next(r[1] for r in R if r[0] == USE[k][0]))
-    body += f'<section id="{k}" style="--c:{COL[k][0]};--t:{COL[k][1]}"><h2>{name}</h2><div class="g">{s}</div></section>\n'
-nav = ''.join(f'<a href="#{k}{"-new" if any(i.startswith(k) for i in NEW) else ""}" style="--c:{COL[k][0]};--t:{COL[k][1]}">{v[0]}</a>' for k, v in T.items()) + '<a href="#kept" class="k">The accepted ones</a>'
+    tabs['ok'] += sec(k, f'<div class="g">{s}</div>', 'ok')
+body = ''.join(f'<div role="tabpanel" id="{t}" aria-labelledby="t-{t}"{"" if t == "r4" else " hidden"}>{v}</div>\n' for t, v in tabs.items())
+nav = ''.join(f'<button type="button" role="tab" id="t-{t}" aria-controls="{t}" aria-selected="{str(t == "r4").lower()}">{n}</button>' for t, n in (('r4', 'Round 4'), ('r3', 'Round 3'), ('ok', 'Accepted')))
 for p in out.glob('*.jpg'):   # pictures no longer on the page
     if f'"{p.name}"' not in body: p.unlink()
 (out / 'index.html').write_text((here / 'page.html').read_text().replace('<!--NAV-->', nav).replace('<!--BODY-->', body)); print(len(list(out.glob('*'))), 'files', round(sum(f.stat().st_size for f in out.glob('*')) / 1e6, 1), 'MB')

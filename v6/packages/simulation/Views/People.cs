@@ -32,7 +32,7 @@ public sealed record PersonView(
     public StampView? Stamp { get; init; }
     /// <summary>Weeks until they have recovered from being won over or made a thrall.</summary>
     public int? Recovers { get; init; }
-    /// <summary>Morale or Terror. None: a captive has neither.</summary>
+    /// <summary>Morale or Terror. None: a captive has neither, nor has whoever isn't here.</summary>
     public Amount? Spirits { get; init; }
     public RelicView? Relic { get; init; }
     /// <summary>Only of a captive.</summary>
@@ -66,7 +66,7 @@ public sealed record SkillView(Key<Skill> Skill, int Own, Amount Now, Star Star,
 }
 
 /// <summary>The red stamp over the face of somebody who isn't to be had (3713, 3715).</summary>
-public enum StampKind { Away, Busy, Sold, Leaves }
+public enum StampKind { Away, Busy, Sold, Leaves, Retires }
 
 /// <param name="Weeks">Until they are back, with this one. None: nobody knows, or it is over with this week.</param>
 public sealed record StampView(StampKind Kind, Line Why, int? Weeks);
@@ -106,7 +106,7 @@ public static class PeopleShown
     {
         Unit unit = reading.Unit(id);
         // Whoever isn't one of us yet is shown as what they will be.
-        bool isOurs = unit.Standing != Standing.Unmet, isCaptive = unit.Standing == Standing.Captive;
+        bool isOurs = unit.Standing != Standing.Unmet, isCaptive = unit.Standing == Standing.Captive, isHere = unit.Standing is Standing.Merc or Standing.Thrall;
         OwnSkill best = reading.SkillsOf(id).Values.MaxBy(skill => (skill.Level, skill.Xp))!;
         Key<BuildingKind>? place = reading.SeatOf(id)?.Building;
         return new(id, isOurs ? unit.Standing : unit.MadeAs, unit.Name.Given, unit.People, unit.Gender, unit.Look, reading.StarOf(id), best.Level, (best.Xp / reading.XpToRise(best.Level)).AsShare(),
@@ -120,7 +120,7 @@ public static class PeopleShown
             IsHurt = reading.WoundsOf(id).Count > 0,
             Stamp = Stamp(reading, id),
             Recovers = reading.RecoveryOf(id)?.Left,
-            Spirits = isCaptive || !isOurs ? null : reading.SpiritsNow(id).Points,
+            Spirits = isHere ? reading.SpiritsNow(id).Points : null,
             Relic = reading.RelicOf(id) is { } relic ? new(relic.Id, relic.Thing, relic.Star) : null,
             Captive = isCaptive ? Captive(reading, id) : null,
         };
@@ -146,7 +146,7 @@ public static class PeopleShown
 
     private static StampView? Stamp(Reading reading, Id<Unit> unit)
     {
-        if (reading.LeavesBy(unit) is { } leaves) return new(leaves == Departure.Sold ? StampKind.Sold : StampKind.Leaves, Line.Of("people/leaves-this-week"), Weeks: null);
+        if (reading.LeavesBy(unit) is { } leaves) return new(leaves switch { Departure.Sold => StampKind.Sold, Departure.Retired => StampKind.Retires, _ => StampKind.Leaves }, Line.Of("people/leaves-this-week"), Weeks: null);
         if (reading.WaitingOf(unit) is { IsTurnedAway: true }) return new(StampKind.Leaves, Line.Of("people/leaves-this-week"), Weeks: null);
         if (reading.IsForSale(unit)) return new(StampKind.Sold, Line.Of("people/leaves-this-week"), Weeks: null);
         if (reading.DutyOf(unit) is not { IsAway: true } duty) return null;

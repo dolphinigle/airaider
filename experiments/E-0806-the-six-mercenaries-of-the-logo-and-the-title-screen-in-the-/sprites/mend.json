@@ -1,0 +1,43 @@
+{
+ "westerner-man/single-weapon-7": {
+  "a": "He lifts a full water bucket high, balanced on the flat of his outstretched sword, straining and grinning.",
+  "b": "He lowers the full water bucket to his knees, balanced on the flat of his outstretched sword, straining and grinning.",
+  "other": "",
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "cut",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "pouring water",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ "wolfkin-man/single-weapon-7": {
+  "a": "He slices a flying turnip in two high above his head with his sword, grinning eagerly.",
+  "b": "He slices a flying turnip in two down by his knees with his sword, grinning eagerly.",
+  "other": "",
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "cut",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "knife slicing something hard",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": "gears turning"
+  }
+ },
+ "wolfkin-man/two-handed-heavy-9": {
+  "leisure": "He blows a big puff of ale foam off his own muzzle, squinting at it, amused.",
+  "who": "Towering wolfkin man, massive chest and shoulders, thick grey fur, shaggy cream fur on muzzle, chest and belly, crossed leather straps, one steel shoulder plate, bushy grey tail",
+  "attack": "He swings the greatsword down far to the right with both hands at full reach, laughing wildly."
+ }
+}
