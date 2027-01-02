@@ -45,7 +45,7 @@ internal sealed partial class RouteRow : Control
     }
 
     /// <summary>Its picture, what it brings or threatens with, and both in words.</summary>
-    private static (string Icon, string? Outcome, Line Says) Looks(QuestNotice notice, StopOnNotice stop, Func<Key<Units.Skill>, Line> nameOf) => stop switch
+    internal static (string Icon, string? Outcome, Line Says) Looks(QuestNotice notice, StopOnNotice stop, Func<Key<Units.Skill>, Line> nameOf) => stop switch
     {
         StopOnNotice.Fight => ("types/" + notice.Enemy.Kind, null, notice.Enemy.Name),
         StopOnNotice.Check { Prize: { } prize } check => ("icons/" + Signs.Of(check.Skill), LootSigns.Of(prize), Line.Of("board/stop/prize", ("skill", nameOf(check.Skill)), ("prize", prize.Name))),

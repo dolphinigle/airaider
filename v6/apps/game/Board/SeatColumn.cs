@@ -12,7 +12,7 @@ namespace Misfits.Game.Board;
 internal sealed partial class SeatColumn : Control
 {
     public static readonly Vector2 Whole = new(262, 316);
-    private const float Edge = 12, Face = 104, ItemHigh = 74;
+    private const float Edge = 12, Face = 120, ItemHigh = 72, FaceHigh = 134;
     private readonly KitTools _kit;
     private readonly Action<int> _items;
     private readonly ItemHand _hand;
@@ -39,11 +39,15 @@ internal sealed partial class SeatColumn : Control
             AddChild(new Words(_kit, Line.Of("board/free-seat"), TextSize.Plain) { Ink = Colours.Faint, Align = HorizontalAlignment.Center, Wraps = true, Position = new(24, Whole.Y / 2 + 24), Size = new(Whole.X - 48, 70) });
             return;
         }
-        AddChild(new RarityFace(_kit, who.Look.Name, who.Star, new(Face, Face * 1.14f)) { Position = new(Edge, Edge) });
+        AddChild(new RarityFace(_kit, who.Look.Name, who.Star, new(Face, FaceHigh)) { Position = new(Edge, Edge) });
         float left = Edge + Face + 10, wide = Whole.X - left - Edge;
         AddChild(new Words(who.Name, TextSize.Strong, Weight.Heavy) { GivesWay = true, Position = new(left, Edge - 2), Size = new(wide, 34) });
-        Number("company-numbers/hp", Line.Of("board/hp"), Numbers.Rounded(who.Hp), Edge + 34, null, null);
-        Number("damage-types/" + who.Element, Line.Of("board/damage"), Numbers.Rounded(who.Damage), Edge + 70, who.Match switch { Fight.Match.Weak => true, Fight.Match.Resisted => false, _ => null }, new Topic.OfDamage(who.Element));
+        // All of it: nobody is hurt as they set out.
+        Plate hp = new(Colours.Good) { Position = new(left, Edge + 38), Size = new(wide, 34) };
+        hp.AddChild(new Icon(_kit, "company-numbers/hp", Line.Of("board/hp")) { CustomMinimumSize = Vector2.Zero, Position = new(6, 4), Size = new(26, 26) });
+        hp.AddChild(new Words(Numbers.Rounded(who.Hp), TextSize.Plain, Weight.Heavy) { Ink = Colours.Card, GivesWay = true, Position = new(36, 1), Size = new(wide - 42, 32) });
+        AddChild(hp);
+        Number("damage-types/" + who.Element, Line.Of("board/damage"), Numbers.Rounded(who.Damage), Edge + 84, who.Match switch { Fight.Match.Weak => true, Fight.Match.Resisted => false, _ => null }, new Topic.OfDamage(who.Element));
         Checks(who, nameOf);
         ItemChoice? carries = seat.Items.FirstOrDefault(item => item.Item == who.Item);
         ItemBox box = new(_kit, carries, () => _items(seat.Place)) { Position = new(Edge, Whole.Y - ItemHigh - Edge), Size = new(Whole.X - 2 * Edge, ItemHigh) };
@@ -54,7 +58,7 @@ internal sealed partial class SeatColumn : Control
         {
             Icon sign = new(_kit, icon, name) { CustomMinimumSize = Vector2.Zero, Position = new(left, top), Size = new(32, 32) };
             AddChild(thing is null ? sign : sign.Asking(_kit, thing, onLeft: true));
-            AddChild(new Words(says, TextSize.Strong, Weight.Heavy) { GivesWay = true, Position = new(left + 38, top - 1), Size = new(wide - 60, 34) });
+            AddChild(new Words(says, TextSize.Strong, Weight.Heavy) { GivesWay = true, Position = new(left + 36, top - 1), Size = new(wide - 54, 34) });
             if (match is { } isGood) AddChild(new UpOrDown(isGood) { Position = new(Whole.X - Edge - 20, top + 9), Size = new(17, 15) });
         }
     }
@@ -74,7 +78,7 @@ internal sealed partial class SeatColumn : Control
         const float Each = 79;
         foreach ((int number, CheckOfSeat check) in who.Checks.Take(6).Index())
         {
-            Vector2 at = new(Edge + number % 3 * Each, Edge + Face * 1.14f + 8 + number / 3 * 38);
+            Vector2 at = new(Edge + number % 3 * Each, Edge + FaceHigh + 6 + number / 3 * 36);
             AddChild(new Icon(_kit, Signs.Of(check.Skill), Line.Of("board/check", ("skill", nameOf(check.Skill)), ("level", check.Level))) { CustomMinimumSize = Vector2.Zero, Position = at, Size = new(32, 32) });
             AddChild(new Words(NoticeCard.Percent(check.Chance), TextSize.Small, Weight.Heavy) { GivesWay = true, Position = at + new Vector2(34, 2), Size = new(Each - 37, 28) });
         }

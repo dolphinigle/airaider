@@ -9,20 +9,22 @@ using Misfits.Views;
 
 namespace Misfits.Game.Screens.Start;
 
-/// <summary>The board in the middle of the page from scratch: the skills they have, or all there are to choose from, or all traits.</summary>
+/// <summary>The board in the middle of the page from scratch: on its two tabs the skills they have and the style they fight in (D-1103 point 4647); or all the skills or traits there are to choose from.</summary>
 internal sealed class MakeBoard
 {
-    internal enum Part { Theirs, Skills, Traits }
+    internal enum Part { Theirs, Style, Skills, Traits }
 
     private const float Unit = PaintedPage.Unit;
     private readonly StartTools _tools;
     private readonly Words _title;
-    private readonly PaintedButton _back;
+    private readonly PaintedButton _back, _skillsTab, _styleTab;
     private readonly ScrollList _theirs;
-    private readonly List<ChoiceTile> _skills = [], _traits = [];
-    private readonly Control _allSkills = new() { MouseFilter = Control.MouseFilterEnum.Ignore }, _allTraits = new() { MouseFilter = Control.MouseFilterEnum.Ignore };
+    private readonly List<ChoiceTile> _styles = [], _skills = [], _traits = [];
+    private readonly Control _allStyles = new() { MouseFilter = Control.MouseFilterEnum.Ignore }, _allSkills = new() { MouseFilter = Control.MouseFilterEnum.Ignore }, _allTraits = new() { MouseFilter = Control.MouseFilterEnum.Ignore };
+    private readonly Words _noStyle;
     private SkillForSale[] _has = [];
     private MakingView? _making;
+    private Seq<FreeChoice> _fightsIn = [];
     private Gender _gender;
     private Part _part;
 
@@ -32,8 +34,11 @@ internal sealed class MakeBoard
         _tools = tools;
         _title = on.Put(new Words("", TextSize.Strong, Weight.Heavy) { IsSign = true, Align = HorizontalAlignment.Center, GivesWay = true }, PaintedPage.At(125, -4, 258, 38));
         _back = on.Put(PaintedButton.Small(tools.Kit, Line.Of("start/back"), () => Open(Part.Theirs)), PaintedPage.At(0, -4, 120, 42));
+        _skillsTab = on.Put(PaintedButton.Small(tools.Kit, Line.Of("start/skills"), () => Open(Part.Theirs), TextSize.Strong), PaintedPage.At(0, -4, 250, 42));
+        _styleTab = on.Put(PaintedButton.Small(tools.Kit, Line.Of("start/style"), () => Open(Part.Style), TextSize.Strong), PaintedPage.At(258, -4, 250, 42));
+        _noStyle = on.Put(new Words(tools.Kit, Line.Of("start/no-style"), TextSize.Strong, Weight.Bold) { Wraps = true, Align = HorizontalAlignment.Center, Ink = Colours.Faint }, PaintedPage.At(54, 200, 400, 90));
         _theirs = on.Put(new ScrollList(tools.Kit, MathF.Round(70 * Unit), () => new SkillRow(tools, () => Open(Part.Skills)), (row, at) => ((SkillRow)row).Show(_has.ElementAtOrDefault(at), isMain: at == 0), Line.Of("start/no-skills")) { Gap = 7 * Unit }, PaintedPage.At(0, 38, 508, 462));
-        foreach (Control all in new[] { _allSkills, _allTraits }) on.Put(all, PaintedPage.At(0, 46, 508, 454));
+        foreach (Control all in new[] { _allStyles, _allSkills, _allTraits }) on.Put(all, PaintedPage.At(0, 46, 508, 454));
     }
 
     public void Open(Part part)
@@ -42,9 +47,10 @@ internal sealed class MakeBoard
         Lay();
     }
 
-    public void Show(MakingView making, Gender gender)
+    /// <param name="fightsIn">The styles that suit their skills.</param>
+    public void Show(MakingView making, Seq<FreeChoice> fightsIn, Gender gender)
     {
-        (_making, _gender) = (making, gender);
+        (_making, _fightsIn, _gender) = (making, fightsIn, gender);
         _has = [.. making.Skills.Where(skill => skill.Price > 0).OrderByDescending(skill => skill.Has)];
         Lay();
     }
@@ -52,12 +58,20 @@ internal sealed class MakeBoard
     private void Lay()
     {
         if (_making is not { } making) return;
-        (_theirs.Visible, _allSkills.Visible, _allTraits.Visible, _back.Visible) = (_part == Part.Theirs, _part == Part.Skills, _part == Part.Traits, _part != Part.Theirs);
-        _title.Text = _tools.Kit.Book.Say(_part switch { Part.Theirs => Line.Of("start/skills"), Part.Skills => Line.Of("start/choose-a-skill"), _ => Line.Of("start/choose-a-trait") });
+        bool isOnTabs = _part is Part.Theirs or Part.Style;
+        (_theirs.Visible, _allStyles.Visible, _allSkills.Visible, _allTraits.Visible) = (_part == Part.Theirs, _part == Part.Style, _part == Part.Skills, _part == Part.Traits);
+        (_skillsTab.Visible, _styleTab.Visible, _back.Visible, _title.Visible) = (isOnTabs, isOnTabs, !isOnTabs, !isOnTabs);
+        (_skillsTab.IsOn, _styleTab.IsOn) = (_part == Part.Theirs, _part == Part.Style);
+        _noStyle.Visible = _part == Part.Style && _fightsIn.Count == 0;
+        _title.Text = _tools.Kit.Book.Say(_part == Part.Traits ? Line.Of("start/choose-a-trait") : Line.Of("start/choose-a-skill"));
         switch (_part)
         {
             case Part.Theirs:
                 _theirs.Show(_has.Length + (_has.Length < making.Skills.Count ? 1 : 0));
+                break;
+            case Part.Style:
+                Tiles(_allStyles, _styles, _fightsIn.Count, columns: 6, new(85, 113), isWide: false, at => _tools.Does(_fightsIn[at].Does));
+                foreach ((FreeChoice style, ChoiceTile tile) in _fightsIn.Zip(_styles)) tile.Show(new(Signs.Of(style.Mark!, _gender), style.Name, null, style.IsPicked, [], new(style.Name)));
                 break;
             case Part.Skills:
                 Tiles(_allSkills, _skills, making.Skills.Count, columns: 6, new(85, 113), isWide: false, Take);
@@ -85,7 +99,7 @@ internal sealed class MakeBoard
         return new(Signs.Of(skill.Skill), skill.Name, first.Price, isTheirs, isTheirs ? [Line.Of("start/have-it")] : first.IsTooDear ? [Line.Of("start/too-dear")] : [], new(skill.Name));
     }
 
-    /// <summary>They are made when they are first looked at, and stay: what a press does is asked when it comes.</summary>
+    /// <summary>They are made when they are first looked at, and stay: what a press does is asked when it comes. There may be fewer the next time.</summary>
     private void Tiles(Control on, List<ChoiceTile> tiles, int many, int columns, Vector2 each, bool isWide, Action<int> does)
     {
         const float Gap = 3;
@@ -96,14 +110,15 @@ internal sealed class MakeBoard
             tiles.Add(tile);
             on.AddChild(tile);
         }
+        foreach ((int at, ChoiceTile tile) in tiles.Index()) tile.Visible = at < many;
     }
 }
 
-/// <param name="Price">Less than nothing is given back.</param>
+/// <param name="Price">Less than nothing is given back. None: it is free.</param>
 /// <param name="IsPicked">They have it.</param>
-internal sealed record ChoiceSays(string Sign, Line Name, int Price, bool IsPicked, Seq<Line> WhyNot, Tip Tip);
+internal sealed record ChoiceSays(string Sign, Line Name, int? Price, bool IsPicked, Seq<Line> WhyNot, Tip Tip);
 
-/// <summary>A skill or a trait to choose: its woodcut, its name, and what it costs or gives back.</summary>
+/// <summary>A skill, a style or a trait to choose: its woodcut, its name, and what it costs or gives back.</summary>
 internal sealed partial class ChoiceTile : Pressable
 {
     private const float PriceHigh = 18;
@@ -138,14 +153,14 @@ internal sealed partial class ChoiceTile : Pressable
             float left = Edge + Sign + 2;
             (_sign.Position, _sign.Size) = (new(Edge, (Size.Y - Sign) / 2), new(Sign, Sign));
             (_name.Position, _name.Size) = (new(left, 3), new(Size.X - left - 4, Size.Y - PriceHigh - 9));
-            _print.Price(says.Price, new(left, Size.Y - PriceHigh - 5, 44, PriceHigh));
+            if (says.Price is { } price) _print.Price(price, new(left, Size.Y - PriceHigh - 5, 44, PriceHigh));
         }
         else
         {
             const float Sign = 56, Top = 8;
             (_sign.Position, _sign.Size) = (new((Size.X - Sign) / 2, Top), new(Sign, Sign));
             (_name.Position, _name.Size) = (new(5, Top + Sign), new(Size.X - 10, Size.Y - Top - Sign - PriceHigh - 8));
-            if (!says.IsPicked) _print.Price(says.Price, new(0, Size.Y - PriceHigh - 8, Size.X, PriceHigh));
+            if (!says.IsPicked && says.Price is { } price) _print.Price(price, new(0, Size.Y - PriceHigh - 8, Size.X, PriceHigh));
         }
     }
 

@@ -94,7 +94,17 @@ internal sealed partial class PaintedButton : Pressable
     public static PaintedButton Small(KitTools kit, Line says, Action does, TextSize letters = TextSize.Plain) => new(kit, says, "cream-button", letters, Colours.Ink, does);
 
     /// <summary>What it is painted on.</summary>
-    internal string Piece { get; }
+    internal string Piece { get; private set; }
+
+    /// <summary>A tab: the one that is open.</summary>
+    public bool IsOn
+    {
+        set
+        {
+            (Piece, _words.Ink) = value ? ("company/button-main", Colours.OnDark) : ("company/cream-button", Colours.Ink);
+            QueueRedraw();
+        }
+    }
 
     protected override string PressSound => "confirm";
 
