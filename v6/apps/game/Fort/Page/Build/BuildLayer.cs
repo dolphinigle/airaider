@@ -4,6 +4,7 @@ using Misfits.Fort;
 using Misfits.Game.Fort.Page.Held;
 using Misfits.Game.Kit;
 using Misfits.Game.People;
+using Misfits.Trade;
 using Misfits.Views;
 
 namespace Misfits.Game.Fort.Page.Build;
@@ -102,7 +103,7 @@ internal sealed partial class BuildLayer : Control
         (_sign, _lifted, _asksAgain) = (_sign == building ? null : building, null, false);
         if (_view is not null) _shelf.GoTo(_view.Families.First(family => family.Signs.Any(sign => sign.Building == building)).Family);
         // The pressed place stays only if this can stand there.
-        if (_place is { } place && _sign is not null && (_view?.Sign(building).State != SignState.CanBuild || _playing?.Game()?.EmptyPlace(place).WhyNot.Any(no => no.Building == building) == true)) _place = null;
+        if (_place is { } place && _sign is not null && _playing?.Game()?.ToBuild(building).Places.Any(at => at.Where == place && at.Does is not null) != true) _place = null;
         Lay();
     }
 
@@ -159,7 +160,8 @@ internal sealed partial class BuildLayer : Control
     {
         if (_playing?.Does(does) != true) return;
         Drop();
-        if (does is Misfits.Fort.Build build) _coming.Begin(Coming.Building, build.Where, PictureOf?.Invoke(build.Building) ?? "", () => Built?.Invoke(build.Building));
+        // What was missing came with it.
+        if (((does as BuyMissing)?.For ?? does) is Misfits.Fort.Build build) _coming.Begin(Coming.Building, build.Where, PictureOf?.Invoke(build.Building) ?? "", () => Built?.Invoke(build.Building));
         else _kit.Sound(SoundOf(does));
     }
 

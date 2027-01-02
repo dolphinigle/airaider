@@ -2,7 +2,6 @@ using Misfits.Core;
 using Misfits.Fight;
 using Misfits.Items;
 using Misfits.Quests;
-using Misfits.Trade;
 using Misfits.Units;
 
 namespace Misfits.Views;
@@ -72,12 +71,11 @@ public static class SquadSheets
         Pack pack = new(goer.Unit, item.Key);
         bool hasIt = goer.Item == item.Key;
         Line? whyNot = hasIt ? null : reading.Refuse(pack)?.Why;
-        BuyMissing missing = new(pack);
         int carrier = plan.Squad.ToList().FindIndex(one => one.Item == item.Key);
         Key<FoeMod>? beats = item.Does.OfType<Answers>().FirstOrDefault()?.Mod;
         return new(item.Key, reading.NameOf(item.Key), item.Tier, item.OnlyFor is null, reading.AboutItem(item), BuildShown.Price(reading, new() { Pays = reading.ItemCost(quest, item.Key) }), beats is { } against ? new(against, reading.NameOf(against)) : null, beats is { } mod && HasIt(quest, mod),
             hasIt ? plan.Squad.ToList().IndexOf(goer) + 1 : carrier < 0 ? null : carrier + 1, whyNot, hasIt || whyNot is not null ? null : pack,
-            whyNot is not null && reading.Refuse(missing) is null ? new(missing, reading.StallPrice(reading.MissingFor(pack))) : null);
+            whyNot is null ? null : reading.BuysMissing(pack));
     }
 
     /// <summary>All of them have it, or one of them by itself.</summary>
