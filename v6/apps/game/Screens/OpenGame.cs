@@ -3,7 +3,6 @@ using Misfits.Calendar;
 using Misfits.Content;
 using Misfits.Core;
 using Misfits.Game.Board;
-using Misfits.Game.Fame;
 using Misfits.Game.Fort;
 using Misfits.Game.Fort.Page;
 using Misfits.Game.Fort.Page.Held;
@@ -22,7 +21,9 @@ using Misfits.Quests;
 using Misfits.Session;
 using Misfits.Units;
 using Misfits.Views;
+using Misfits.Work;
 using Misfits.Week;
+using Paintings = Misfits.Game.Fame.Paintings;
 
 namespace Misfits.Game.Screens;
 
@@ -236,16 +237,17 @@ internal sealed partial class OpenGame : Node
         return false;
     }
 
-    /// <summary>One of their lines to the work they have just been given, with their voice.</summary>
+    /// <summary>One of their lines to the work they have just been given, with their voice: about its skill or about the building, all in one draw (D-1103 point 4339).</summary>
     private async void SaysToWork(Id<Unit> unit, Key<Skill> skill, Action<string> says)
     {
         if (_game?.Reading is not { } reading) return;
         Moment moment = reading.Def(PutToWork);
-        Func<Seq<SpokenLine>> lines = _words.LinesFor(reading, unit, moment, skill.Name);
+        List<Func<Seq<SpokenLine>>> lines = [_words.LinesFor(reading, unit, moment, skill.Name)];
+        if (reading.SeatOf(unit) is { } seat && reading.Find(new Key<Moment>("building/" + seat.Building)) is { } building) lines.Add(_words.LinesFor(reading, unit, building));
         // They lie on the disk.
-        Seq<SpokenLine> all = await Task.Run(lines);
-        if (all.Count == 0 || !IsInstanceValid(this) || _game is null) return;
-        SpokenLine line = all[Random.Shared.Next(all.Count)];
+        SpokenLine[] all = await Task.Run(() => lines.SelectMany(some => some()).ToArray());
+        if (all.Length == 0 || !IsInstanceValid(this) || _game is null) return;
+        SpokenLine line = all[Random.Shared.Next(all.Length)];
         says(line.Says);
         if (reading.Unit(unit).Voice is { } voice && (moment.Clip ?? line.Expression) is { } clip) _sounds?.Say(voice.Name, clip.Name, cutsIn: true);
     }

@@ -23,6 +23,9 @@ BY_SKILL = {row["key"] for row in MOMENTS.values() if "by" in row}
 COMMON = set()  # those of them that have lines which fit whatever somebody can do, too
 GONE = {row["moment"] for row in ALL if "gone" in row}  # written, and no longer said
 
+# Their titles are their keys: a check by skill and how it stands, "check/cooking/likely"; what the quest has, "leave/mod/fast"; the building of a new job. And the clip they have.
+OWN_KEYS = {"check/": None, "leave/": None, "building/": "given-a-job"}
+
 read = lambda path: json.loads(Path(path).read_text())
 said = lambda line: line.replace("{n}", "{B}")
 
@@ -38,8 +41,9 @@ def row_of(voice, moment):
     if bare in BY_SKILL:
         COMMON.add(bare)
         return next(row for row in MOMENTS.values() if row["key"] == bare)
-    if moment.startswith("check/"):  # by skill and how it stands, "check/cooking/likely": its title is its key
-        return MOMENTS.setdefault(moment, {"moment": moment, "key": moment})
+    for kind, clip in OWN_KEYS.items():
+        if moment.startswith(kind):
+            return MOMENTS.setdefault(moment, {"moment": moment, "key": moment} | ({"clip": clip} if clip else {}))
     return MOMENTS.get(moment) or stop(f"{voice}: names/moments.json has no {moment}")
 
 

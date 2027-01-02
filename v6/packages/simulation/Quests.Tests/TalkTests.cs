@@ -79,11 +79,11 @@ public sealed class TalkTests : Going
     public void WhatIsSpecialAboutItOrThemCouldBeShouted()
     {
         Assert.Empty(_game.Now.ShoutsOf(_ann));
-        Picks(Of(Boss(1), Treasure(1)) with { Mods = [new("ironclad")], Odd = new(Share.All, Share.All) { Skill = new("ranged") } }, _ann, _bob, _cid);
+        Picks(Of(Boss(1), Treasure(1)) with { Mods = [new("ironclad")], Odd = new(Share.All, Share.All) { Skill = new("cooking") } }, _ann, _bob, _cid);
         foreach (Id<Unit> unit in new[] { _ann, _bob, _cid })
         {
             string[] could = Shouts(unit);
-            Assert.Superset(new HashSet<string> { "out/shout", "out/enemies-are-very-tough", unit == _bob ? "out/client-wants-my-skill" : "out/client-wants-a-skill-i-lack" }, could.ToHashSet());
+            Assert.Superset(new HashSet<string> { "out/shout", "out/enemies-are-very-tough", "leave/mod/ironclad", "leave/odd/cooking", unit == _cid ? "out/client-wants-my-skill" : "out/client-wants-a-skill-i-lack" }, could.ToHashSet());
             Assert.Equal(unit == _cid, could.Contains("out/i-am-no-fighter"));
             Assert.DoesNotContain("out/plain-job", could);
         }
@@ -93,7 +93,15 @@ public sealed class TalkTests : Going
     public void AJobLikeAnyOtherIsAPlainJob()
     {
         Picks(Of(Boss(1), Treasure(1)), _ann, _bob, _cid);
-        Assert.Equal(["out/shout", "out/plain-job"], Shouts(_ann));
+        string[] land = _game.Now.Def(_card.Place).Land is { } lies ? [$"leave/land/{_game.Now.Def(lies).Kind}"] : [];
+        Assert.Equal(["out/shout", "out/plain-job", .. land], Shouts(_ann));
+    }
+
+    [Fact]
+    public void AnEasierQuestIsNotSpokenOf()
+    {
+        Picks(Of(Boss(1), Treasure(1)) with { Mods = [new("weakened")] }, _ann, _bob, _cid);
+        Assert.DoesNotContain(Shouts(_ann), shout => shout.StartsWith("leave/mod/", StringComparison.Ordinal));
     }
 
     [Theory]

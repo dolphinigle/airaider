@@ -92,7 +92,7 @@ public static class Talks
         foreach (Country country in reading.Defs<Country>().Where(country => !talk.Envoys.ContainsKey(country.Key))) yield return $"nobody answers the envoy of {country.Key}.";
         IEnumerable<Key<Moment>> facing = reading.Defs<Fight.EnemyKind>().SelectMany(kind => new[] { Facing(kind.Key, isBoss: false), Facing(kind.Key, isBoss: true) });
         IEnumerable<Key<Moment>> trying = reading.Defs<Skill>().SelectMany(skill => Enum.GetValues<CheckWord>().Select(word => Trying(skill.Key, word)));
-        foreach (Key<Moment> missing in facing.Concat(trying).Where(moment => reading.Find(moment) is null)) yield return $"there is no moment {missing}.";
+        foreach (Key<Moment> missing in facing.Concat(trying).Concat(Leaving.CalledAfterIt(reading)).Where(moment => reading.Find(moment) is null)) yield return $"there is no moment {missing}.";
     }
 }
 
