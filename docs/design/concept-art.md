@@ -1517,7 +1517,7 @@ Accepted as working screens (D-1103 point 2403): open [the page](https://claude.
 | ![a major tier](../img/concept-art/prestige/tier-1.jpg) `prestige/tier-1.jpg` | A new tier; `tier-2-late.jpg` with 36 mercs |
 
 **The menu**
-- A place of its own, the oak gallery (`pieces/menu-gallery.webp`), never the dimmed fort (pt 2393).
+- A place of its own, the oak gallery, never the dimmed fort (pt 2393): since pt 4813 `pieces/menu-wall.webp` (in the game `prestige/menu-gallery`; `menu-6-wall.jpg` shows the menu on it, waits for the designer's look). The old `pieces/menu-gallery.webp` stays as the ground of other pages.
 - **Left:** the Prestige held and the week's change, which buildings earn it and how much, how much is in use and by which buildings, how much is free (pt 2391).
 - **Right:** one row a tier, scrolled up and down as in v5 (pts 2391, 2393): its painting, its name and level, its steps with their prizes on small loot cards. It opens at the tier held; **the list ends with the next tier, the ones after it are hidden (pt 4813)**; past tiers come with "Earlier", a pill leads back. The wall behind runs on to the lower edge, no floor (pt 4813).
 - **The painting is the player's own fort** as it stood when the tier was reached, a picture the game takes at that moment (pt 2394); a click opens it large with its week. **A tier not reached is fully draped** (`pieces/cloth.webp` over `pieces/frame.webp`; pt 2393).
