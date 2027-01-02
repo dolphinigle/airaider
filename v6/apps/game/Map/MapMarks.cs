@@ -14,11 +14,4 @@ internal static class MapMarks
         on.DrawCircle(at, 9, Colours.Ink, antialiased: true);
         on.DrawCircle(at, 7, Colours.Card, antialiased: true);
     }
-
-    /// <summary>A place one can choose.</summary>
-    public static void Spot(CanvasItem on, Vector2 at, bool isUnder)
-    {
-        on.DrawCircle(at, isUnder ? 9 : 5, Colours.Ink, antialiased: true);
-        on.DrawCircle(at, isUnder ? 7 : 3.5f, isUnder ? Colours.Picked : Colours.Card, antialiased: true);
-    }
 }

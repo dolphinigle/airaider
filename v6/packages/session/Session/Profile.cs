@@ -50,6 +50,13 @@ public sealed class Profile
         return profile;
     }
 
+    /// <summary>As on a computer where nobody has played. Only while no game is open: an open one writes the profile beside the screens.</summary>
+    public void Forget()
+    {
+        _all.Clear();
+        Write(Written());
+    }
+
     /// <summary>Whether it was new.</summary>
     internal bool Enter(ProfileEntry entry) => _all.TryAdd(entry.What, entry);
 
