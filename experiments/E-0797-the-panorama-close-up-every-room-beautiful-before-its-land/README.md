@@ -76,7 +76,7 @@ About 800 pictures a season, 3,200 in all, a minute each. Old faults mended on t
 
 ## Mended land by land after the designer's look (2 January 2027; point 4457): summer first
 
-**State (2 January, 18:15): all 14 summers are accepted in their look.** In full detail and joined: all; Riverlands ("one leap into the river", accepted as a demo) and the Desert's ground (no road, as the designer chose) were drawn large last and are on page 3, for a last look. Waterside's island is accepted.
+**State (2 January, 18:30): all 14 summers are accepted, Riverlands last ("good now, finally").** All are in full detail and joined. Waterside's island is accepted, the Desert has no road. Jungle's nearest leaves were cleaned of the key's pink afterwards (`unpink()`, reach 90).
 
 **Next:** (1) `moves.py` for the other lands: their old marks in assets `v6/land/effects.json` belong to the old pictures; a layer whose painting stayed keeps its marks, turned into page units; a new one (Jungle, Forest, Mountains, Hills, Savanna and others) gets its own. (2) The other three seasons of 13 lands (Taiga has all four), from the accepted summer. (3) `export.py`, all 56 in Chrome again, then tell folder 1.
 
