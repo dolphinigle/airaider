@@ -31,6 +31,8 @@ internal sealed partial class CurioPicture : Node2D
     private readonly Vector2 _size, _stands, _foot;
     private readonly Ground _ground;
     private readonly Marks.Curio? _marks;
+    // From top to bottom, in thousandths of its width; below 0 nothing is painted there.
+    private readonly int[] _edge;
     private readonly EffectPlayer _moves = new();
     private readonly CutOut _cutBefore = new(), _cutAfter = new();
     private float _done;
@@ -50,6 +52,7 @@ internal sealed partial class CurioPicture : Node2D
         // The lowest point of its picture, seen from the middle of its ground: what lies nearer than the line comes towards the player.
         (Position, _foot) = (_stands, _size * new Vector2(.5f - (here?.X ?? measured?.Stand?.X ?? _ground.X), 1 - (here?.Y ?? measured?.Stand?.Y ?? _ground.Y)));
         _marks = Marks.OfCurio(kit.Tables, curio);
+        _edge = kit.Tables.Find<Dictionary<string, int[]>>("places/quests/curio-edges")?.GetValueOrDefault(curio) ?? [0];
         LiesAcross = measured?.Feet is not null;
         if (measured?.Feet is [[var x, var y], [var toX, var toY]])
         {
@@ -68,12 +71,20 @@ internal sealed partial class CurioPicture : Node2D
         Picture Shown(string how) => kit.Pictures.Show($"curios/{curio}/{how}", sharpness);
     }
 
-    /// <summary>Where whoever tries it stands.</summary>
+    /// <summary>Of its picture, painted there or not.</summary>
     public float Left => _stands.X + _foot.X - _size.X / 2;
     /// <summary>From the back of the room to the front. Whoever tries it stays beside it, so that its far foot is seen.</summary>
     public bool LiesAcross { get; }
     public float Wide => _size.X;
     public float High => _size.Y;
+    /// <summary>Where its paint begins between these two heights of the stage. Nothing of it is that high: where it begins at all.</summary>
+    public float EdgeBetween(float top, float low)
+    {
+        float band = _size.Y / _edge.Length, above = _stands.Y + _foot.Y - _size.Y;
+        int[] all = [.. _edge.Where(at => at >= 0)], there = [.. _edge.Where((at, number) => at >= 0 && above + (number + 1) * band > top && above + number * band < low)];
+        return Left + _size.X * (there.Length > 0 ? there.Min() : all.Min()) / 1000f;
+    }
+
     /// <summary>Of it, on the stage.</summary>
     public Vector2 Middle => _stands + _foot - new Vector2(0, _size.Y * .5f);
     /// <summary>It trembles: how far it is beside its place.</summary>
