@@ -721,6 +721,8 @@ Playable: [The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7)
 
 ![The title screen](../img/concept-art/screens/title.jpg)
 
+**The painting itself is new (point 4480):** `screens/title-painting.jpg`, eighteen people, a man and a woman of each of the nine peoples; the boards lie where they were. The picture above still shows how the words stand on the boards.
+
 **No particles on the title screen or in the opening story:** art drawn on paper stays still (point 3822).
 
 | Picture | What it shows |

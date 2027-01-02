@@ -50,7 +50,7 @@ def b():
 if __name__ == '__main__':
     for k in sys.argv[1:]:
         im = {'b': b, 'c': c}[k](); im.save(f'raw/pics/live-{k}.png')
-        t = Image.open('raw/pics/title-mended.png').convert('RGB').resize((1920, 1080), Image.LANCZOS); x0, y0 = int(.64 * 1920), int(.20 * 1080); s = im.resize((1920 - x0, int(.36 * 1080)), Image.LANCZOS)
+        t = Image.open('raw/pics/title-final.png').convert('RGB').resize((1920, 1080), Image.LANCZOS); x0, y0 = int(.64 * 1920), int(.20 * 1080); s = im.resize((1920 - x0, int(.36 * 1080)), Image.LANCZOS)
         m = Image.new('L', s.size, 0); ImageDraw.Draw(m).rectangle([s.width * (.57 if k == 'c' else .2), 8, s.width, s.height * .745], fill=255); 
         if k == 'b': ImageDraw.Draw(m).rectangle([0, s.height * .2, s.width * .575, s.height], fill=0)
         t.paste(s, (x0, y0), m.filter(ImageFilter.GaussianBlur(4)))
