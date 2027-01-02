@@ -9370,4 +9370,4 @@ Next: the remaining concept art (concept-art.md section 7).
 
 4691. **The quest board's help popup is accepted** (2 January 2027, the designer, to folder 4, on the mock of 4680). Verbatim: "the help is very good." The picture: `docs/img/concept-art/screens/quest-10-help.jpg`.
 
-4692. **A click on the newspaper's main story opens a popup, like a click on a small news item** (2 January 2027, the designer, to folder 4, playing 0.6.5; for folder 1). Verbatim: "clicking on an MAJOR news in newspaper should open a similar popup like if yo click minor news".
+4692. **A click on the newspaper's main story opens a popup, like a click on a small news item** (2 January 2027, the designer, to folder 4, playing 0.6.5; for folder 1). Verbatim: "clicking on an MAJOR news in newspaper should open a similar popup like if yo click minor news"; "also in that popup if you click the image it should show the full sized image eg fullscreen". *Claude's:* in every story's popup; the whole picture as large as the screen allows, without anybody in front of it; a click or Escape leads back to the popup.
