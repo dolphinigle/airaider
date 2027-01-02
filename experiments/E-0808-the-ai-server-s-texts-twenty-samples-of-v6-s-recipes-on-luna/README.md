@@ -34,6 +34,16 @@ Run on 2 January 2027 with every recipe at version 1: 20 answers, $0.0063 in all
 
 The designer allowed real calls up to $1 in all (told by folder 4). After folder 4's reading the recipes were changed (card 3, nickname 2, quest-talk 2), and five cards, three nicknames and two quests were asked anew: 10 answers, $0.0035, every field good. Given, first and new answer side by side: [second/to-read.md](second/to-read.md). Spent so far: $0.0098.
 
+### After folder 4's second reading (2 January 2027)
+
+Runs `third` (six cases, $0.0028) and `fourth` (three, $0.0013); spent in all: $0.0140 of $1. Side by side: [to-read-mended.md](to-read-mended.md).
+
+- **Greetings** all began "I can": the recipe asked for "the work they can do". It now asks for what they want, have with them or see.
+- **The scholar** spoke only of books. A share ("one line in three") changed nothing; saying for each line what it is about did.
+- **How a foe was felled:** a sentence in the recipe changed nothing ("cut" for an archer). The input now says it ("shot both with her bow"): the game must send it so (S3; written in the contract).
+- **The twenty years' nickname:** the years stay out of the input, by the designer's rule (D-1103 point 3281: the core name, never from long service). What was missing was her life story; the contract says now that it has to be there.
+- Third run and fourth run both bear card 4: the card's recipe was changed again between them.
+
 ## Verdict
 
 Open: the designer reads them.
