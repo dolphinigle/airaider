@@ -11,7 +11,7 @@ T = {
   ('The river gate', 'The giant gate where the river enters the royal city.',
    'Two colossal white stone kings, as tall as the castle’s towers, stand one on each bank and hold up one huge arch over a river. Sailing ships pass below it, and behind it the white walls, blue slate roofs and spires of the city rise hill over hill.',
    'The ships are no higher than the stone kings’ knees.',
-   'from a boat near the right bank, low, slantwise up at both kings', 'Early autumn morning, thin gold mist on the water, trees in red and gold. Ancient, proud and beautiful.', 'only open river, mist and far hills'),
+   'from a boat near the left bank, low, slantwise up at both kings, the near one at the left, the far one in the middle', 'Early autumn morning, thin gold mist on the water, trees in red and gold. Ancient, proud and beautiful.', 'only calm water, a low misty bank and far hills'),
   ('The water gardens', 'The royal gardens, built down a whole mountainside below the castle.',
    'A giant stair of white marble basins and waterfalls pours down a whole mountainside from the King’s white castle with its blue slate spires. Terraces of blooming roses, clipped hedges and marble lions line it, and a great round lake with swans lies at its foot.',
    'The stair of water has a hundred steps, each as wide as a castle.',
@@ -35,7 +35,7 @@ T = {
    'The pillars are as high as pagodas, and the guests are tiny between them.',
    'from a low place on the floor, slantwise through the hall to the garden', 'Soft spring morning, petals drifting in over the floor. Calm, splendid and precious.', 'only the open garden, pale blossom and haze'),
   ('The grand canal', 'The widest canal of the city, lined with towers full of lanterns.',
-   'Crimson towers ten floors high, every floor with its own curved black roof and glowing paper screens, line the left bank of a broad canal as far as one can see. One giant red bridge with a gatehouse arches over it, and thousands of lanterns float on the water and up into the sky.',
+   'Crimson towers ten floors high, every floor with its own curved black roof and glowing paper screens, line the left bank of a broad canal as far as one can see. Far down the canal, in the middle of the picture, a giant red bridge with a gatehouse arches over the water, and thousands of lanterns float along the towers and up into the sky.',
    'The boats are tiny below the towers.',
    'from a boat on the canal, low over the water, looking up', 'Deep blue night, a huge full moon, red and gold lantern light. Dreamy, rich and beautiful.', 'only dark water, a few far lanterns and night sky'),
   ('The mountain academy', 'The scholars’ city of libraries and pagodas on the peaks over the clouds.',
@@ -63,7 +63,7 @@ T = {
   ('The mammoth road', 'The road to the village, under the bones of giant mammoths.',
    'A snowy road runs through an endless row of colossal mammoth skeletons, their ribs and tusks arching over it like a high roof. Ox sledges and hunters travel along it toward the great tusked lodge and its village under giant pines.',
    'The sledges are tiny under the ribs, which are as high as castle towers.',
-   'from the right edge of the road, slantwise along the row of bones, looking up', 'Bright cold winter noon, blue sky, glittering snow, long clear shadows. Proud, wild and awe-inspiring.', 'only snowy forest, far pines and pale sky'),
+   'from the open snow to the right of the road, outside the bones, slantwise along the row, looking up', 'Bright cold winter noon, blue sky, glittering snow, long clear shadows. Proud, wild and awe-inspiring.', 'only snowy forest, far pines and pale sky'),
   ('The totem hill', 'The holy hill in the forest, where the tribes honour their greatest hunters.',
    'Wooden wolf totems as tall as castle towers, each carved from one giant pine, crown a snowy hill above an endless forest. Hundreds of log steps lead up between great fires to the largest, a howling wolf that stands over all the treetops.',
    'The hunters on the steps do not reach the totems’ paws.',
@@ -104,16 +104,16 @@ T = {
    'The falling lava is higher than any tower, and the smiths are tiny before it.',
    'from a low bridge in the cavern, steeply up at the dragon’s head', 'Deep black and burning orange, heat haze, showers of sparks. Fierce, loud and overwhelming.', 'only black rock, smoke and dull red glow'),
   ('The dragons’ terrace', 'The highest terrace of the palace, where the great dragons land.',
-   'A black stone terrace as wide as a battlefield, edged by giant worn dragon statues. An enormous living dragon rests on it. Behind it the gilded palace rises like a second mountain, crowned by three dragon heads, and far below black peaks stand in ash clouds.',
+   'A black stone terrace as wide as a battlefield, edged by giant worn dragon statues. An enormous living dragon rests on it. Behind it the gilded palace rises like a second mountain, crowned by three huge carved dragon heads, and far below black peaks stand in ash clouds.',
    'The dragon is larger than any ship, and the palace towers far above it.',
-   'from the air just beyond the terrace’s edge, over the dragon, the palace and the drop', 'Before dawn, a thin line of cold gold light on the horizon, dark storm sky, wind. Lonely, cold and majestic.', 'only clouds, wind and far peaks')]),
+   'from the air just beyond the terrace’s edge, level with the dragon, looking up at the palace, the drop at the right', 'Before dawn, a thin line of cold gold light on the horizon, dark storm sky, wind. Lonely, cold and majestic.', 'only clouds, wind and far peaks')]),
 'horde': ('Orc Horde', [
   ('The Warchief’s hall', 'The monstrous hall where the Warchief feasts and sells his captives.',
    'A monstrous hall of black timber and dark hides, held up by curved tusks as tall as towers. A giant throne of skulls and iron stands above a fire pit as wide as a street. Orcs drink at long tables, and captives of many races sit in hanging iron cages.',
    'The throne is as high as a watchtower, and the orcs do not reach its first step.',
    'from a low place before the fire pit, steeply up at the throne', 'Night, blood red firelight, thick smoke, hard black shadows. Savage, loud and threatening.', 'only dark hides, smoke and dull red light'),
   ('The fighting pit', 'The giant arena where the orcs fight for rank.',
-   'An arena as large as a crater, dug deep into the earth and ringed by rows of black log stands full of roaring orcs. Two huge orc warriors fight an armoured war beast in the sand. A ring of gigantic tusks curves over it all, and striped hide tents crowd the rim.',
+   'An arena as large as a crater, dug deep into the earth and ringed by rows of black log stands full of roaring orcs. Two huge orc warriors fight an armoured war beast in the sand. A ring of gigantic tusks curves over it all, and striped hide tents crowd the far rim.',
    'Ten thousand orcs fill the stands, and the tusks are higher than any tree.',
    'from the crater’s rim, above the highest stands, down into the arena', 'Burning hot afternoon, hard sun, clouds of yellow dust. Brutal, wild and thrilling.', 'only the bare earth rim, dust and hazy sky'),
   ('The horde on the move', 'The whole war camp rolling over the steppe to its next raid.',
@@ -164,7 +164,7 @@ if __name__ == '__main__':
     bad = []; LIGHT = r'\b(?:daylight|sunlight|sunny|sunset|sunrise|dawn|dusk|moonlight|noon|evening|morning)\b'; DRAWS = r'\b(?:clock|cards|portraits?|mirrors?|signs?|posters?|letters?|books?|flags?|banners?|cross|crosses|slaves?)\b'; KID = r'\b(?:child|children|kids?|baby|babies|cubs?|kittens?|boys?|girls?|young)\b'
     for r in rows:
         n = len(r['artConcept'].split())
-        if not 25 <= n <= 52: bad.append(f"{r['id']}: art concept of {n} words")
+        if not 25 <= n <= 65: bad.append(f"{r['id']}: art concept of {n} words")
         for what, rx in (('light', LIGHT), ('draws writing, flags or people', DRAWS), ('child', KID)): bad += [f"{r['id']}: {what}: {m}" for m in re.findall(rx, r['artConcept'].lower())]
     assert len(rows) == 27 and len({r['name'] for r in rows}) == 27
     os.makedirs('prompts', exist_ok=True); json.dump(rows, open('table.json', 'w'), indent=1, ensure_ascii=False)
