@@ -1,10 +1,9 @@
 using Godot;
 using Misfits.Content;
-using Misfits.Core;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.Playback;
-using Misfits.Units;
+using Misfits.Views;
 
 namespace Misfits.Game.Paper;
 
@@ -20,10 +19,11 @@ internal sealed partial class RemarkBox : Control
 
     /// <param name="by">Whose face.</param>
     /// <param name="side">How large the face is.</param>
-    public RemarkBox(KitTools kit, Key<Look> by, SpokenLine line, float side, TextSize letters = TextSize.Plain)
+    /// <param name="onLeft">It stands on nothing that can be pressed: a press on the face opens their page.</param>
+    public RemarkBox(KitTools kit, RemarkView by, SpokenLine line, float side, TextSize letters = TextSize.Plain, bool onLeft = true)
     {
         (_side, MouseFilter) = (side, MouseFilterEnum.Ignore);
-        AddChild(_face = new(kit, Faces.Painted(by.Name, line.Expression?.Name), fills: true) { Size = new(side, side) });
+        AddChild(_face = new PictureBox(kit, Faces.Painted(by.Look.Name, line.Expression?.Name), fills: true) { Size = new(side, side) }.Meets(kit, by.Remark.By, onLeft));
         AddChild(_says = new(line.Says, letters, Weight.Bold) { Wraps = true });
         Resized += Place;
     }

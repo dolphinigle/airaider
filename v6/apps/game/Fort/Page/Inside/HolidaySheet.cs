@@ -144,6 +144,7 @@ internal sealed partial class GuestCard : Control
     {
         (_rarity, Size, MouseDefaultCursorShape) = (Colours.Rarity(of.Who.Star.Whole), size, CursorShape.PointingHand);
         this.Tells(kit, new(Line.Of("kit/name", ("name", of.Who.Name))));
+        this.Meets(kit, of.Who.Unit);
         Vector2 room = size - new Vector2(2 * Edge, 2 * Edge);
         float aspect = room.X / room.Y, tall = Math.Min(1 - Top, Shape / aspect), wide = Math.Min(1, aspect / Shape);
         Put(new PictureBox(kit, $"people/{of.Who.Look}/splash", fills: true) { Part = new((1 - wide) / 2, Top, wide, tall) }, new(Edge, Edge, room.X, room.Y));

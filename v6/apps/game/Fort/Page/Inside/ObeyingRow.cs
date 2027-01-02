@@ -14,7 +14,7 @@ internal sealed partial class ObeyingRow : Control
     private const float Turn = 38, Face = 72, Side = 54, Apart = 5;
     private readonly KitTools _kit;
     private readonly Action<Command> _does;
-    private readonly PictureBox _face;
+    private readonly FaceBox _face;
     private readonly Printing _print = new();
     private readonly Icon _glass, _coin, _tick;
     private readonly Toggle _first, _sells, _rests;
@@ -24,7 +24,7 @@ internal sealed partial class ObeyingRow : Control
     public ObeyingRow(KitTools kit, Action<Command> does)
     {
         (_kit, _does, MouseFilter) = (kit, does, MouseFilterEnum.Pass);
-        _face = new(kit, "icons/" + Signs.Is + "captive", fills: true) { Position = new(Turn, 3), Size = new(Face, Face) };
+        _face = new(kit) { Position = new(Turn, 3), Size = new(Face, Face) };
         _glass = Icon.OfPicture(kit, "icons/time/weeks-left", Line.Of("fort-page/inside/weeks-to-obey"), default);
         _coin = Icon.OfPicture(kit, "icons/" + Signs.Numbers + "gold", Line.Of("fort-page/inside/price"), default);
         _tick = Icon.OfPicture(kit, "icons/" + Signs.Is + "trained-captive", Line.Of("people/obeys"), default);
@@ -48,7 +48,7 @@ internal sealed partial class ObeyingRow : Control
     {
         if (_of is not { } of || Size.X <= 0) return;
         bool isTrained = of.IsTrained;
-        _face.Key = $"people/{of.Who.Look}/face-1";
+        _face.Show(of.Who.Unit, of.Who.Look);
         _print.Clear();
         _print.Frame(new Rect2(_face.Position, _face.Size).Grow(1), Colors.Transparent, Colours.Ink, 2, 4);
         float deeds = Size.X - 3 * Side - 2 * Apart, name = Turn + Face + 10, bar = deeds - 166, ruler = 96;

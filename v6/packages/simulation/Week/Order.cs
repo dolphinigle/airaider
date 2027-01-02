@@ -34,6 +34,8 @@ internal static class Order
 
     private static readonly Turn ForeseeSpirits = Home(new Step("spirits foreseen", change => change.ForeseeSpirits(change.Now.LevelsNextWeek())));
 
+    private static readonly Turn SetSpirits = Home(NeedsModule.SetSpirits);
+
     private static readonly Turn[] AfterForeseeing =
     [
         Hidden(AsksModule.RoundBegins),
@@ -54,7 +56,7 @@ internal static class Order
         Home(NeedsModule.Use),
         Home(NeedsModule.CountHunger),
         Hidden(RelationsModule.PeopleMeet),
-        Home(NeedsModule.SetSpirits),
+        SetSpirits,
         Home(NeedsModule.PayWages),
         Home(WorkModule.Learn),
         Home(TrainingModule.LessonsPay),
@@ -94,8 +96,8 @@ internal static class Order
 
     public static IEnumerable<Step> AtHome(Reading reading) => StepsOf(reading, [ForeseeSpirits, .. AfterForeseeing.Where(turn => turn.IsAtHome)]);
 
-    /// <summary>For working out what the first step of all wants to know.</summary>
-    public static IEnumerable<Step> AtHomeUnforeseen(Reading reading) => StepsOf(reading, AfterForeseeing.Where(turn => turn.IsAtHome));
+    /// <summary>For working out what the first step of all wants to know: up to where Morale and Terror are set, as nothing after that changes them.</summary>
+    public static IEnumerable<Step> UntilSpiritsAreSet(Reading reading) => StepsOf(reading, AfterForeseeing.TakeWhile(turn => turn != SetSpirits).Append(SetSpirits).Where(turn => turn.IsAtHome));
 
     private static IEnumerable<Step> StepsOf(Reading reading, IEnumerable<Turn> turns) => turns.SelectMany(turn => turn.Steps(reading));
 

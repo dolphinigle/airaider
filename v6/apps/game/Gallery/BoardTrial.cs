@@ -12,19 +12,20 @@ namespace Misfits.Game.Gallery;
 
 /// <summary>
 /// The quest board of the company "quest" (tools/saves), whose squad is picked for one of them; it can be played, and nothing of it is saved:
-/// <c>--kit=board</c>, <c>squad</c> for the squad's page, <c>items</c> with the battle items open, <c>side-merc</c>, <c>side-goods</c>, <c>side-captive</c> and
+/// <c>--kit=board</c>, <c>squad</c> for the squad's page, <c>items</c> with the battle items open, <c>send</c> for how it is sent, <c>side-merc</c>, <c>side-goods</c>, <c>side-captive</c> and
 /// <c>side-relic</c> with the drawer of such a side quest.
 /// </summary>
 internal sealed partial class BoardTrial : Node
 {
     private readonly GameSession _game = SomeCompany.SessionOf("quest");
     private readonly QuestsPage _page;
+    private const double UntilSent = 2;
     private long _seen = -1;
 
     private BoardTrial(KitTools kit, Action closes)
     {
         kit.Book.Game = _game.Reading;
-        _page = new(kit, new(() => _game.Reading, command => _game.Do(command).Refused is null, (_, _, _) => { }, _ => { }, _ => { }), new(quest => _game.Ask(Chances.OfCard, quest), quest => _game.Ask(Fitting.OfCard, quest)), _ => { }, closes);
+        _page = new(kit, new(() => _game.Reading, command => _game.Do(command).Refused is null, (_, _, _) => { }, _ => { }, _ => { }), new(quest => _game.Ask(Chances.OfCard, quest), quest => _game.Ask(Fitting.OfCard, quest), () => Shout.Of(_game.Reading, new(ContentHere.Folder, "en")), _ => { }), _ => { }, closes);
     }
 
     /// <returns>Whether every chance on it is worked out.</returns>
@@ -45,6 +46,7 @@ internal sealed partial class BoardTrial : Node
         }
         else if (view != "board" && trial._game.Reading.PlanNow().Quest is { } quest) trial._page.OpenSquad(quest);
         if (view == "items") trial._page.OpenItems(1);
+        if (view == "send") trial.GetTree().CreateTimer(UntilSent).Timeout += trial._page.Send;
         return () => trial._game.Reading.QuestBoardView().Notices.All(notice => trial._game.Ask(Chances.OfCard, notice.Id).IsKnown);
     }
 

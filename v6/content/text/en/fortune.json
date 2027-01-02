@@ -1,7 +1,7 @@
 {
   "captive": "A captive",
   "chest": "A treasure chest",
-  "from": "From {source}",
+  "from": "From: {source}",
   "from-prestige": "Prestige",
   "more": "+{many}",
   "open": "Open {many}",
@@ -10,6 +10,17 @@
   "promised": "{what}, {chance} sure",
   "recruit": "A recruit",
   "relic": "A relic",
+  "stays": {
+    "beds": "Beds taken",
+    "captives": "Captives",
+    "dismiss-all": "Dismiss all {many}",
+    "leaving": "Leaving",
+    "pens": "Pens taken",
+    "recruits": "Recruits",
+    "skill": "Skill",
+    "undo-all": "Keep all {many}",
+    "waits": "Waits for your answer. Weeks left: {weeks}"
+  },
   "title": "Fortune",
   "waiting": "{many} wait for your answer",
   "who-stays": "Who stays"

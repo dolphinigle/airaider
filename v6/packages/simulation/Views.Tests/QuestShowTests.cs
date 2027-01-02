@@ -97,9 +97,8 @@ public sealed class QuestShowTests
     public void EveryWordIsHeardOnce()
     {
         (QuestShow show, TestGame game, _) = Watched();
-        Spoken[] heard = [.. show.Leaving, .. show.Stops.SelectMany(stop => stop.Before.Concat(stop.After)), .. show.Home.Says];
+        Spoken[] heard = [.. show.Answers, .. show.Stops.SelectMany(stop => stop.Before.Concat(stop.After)), .. show.Home.Says];
         Assert.Equal(game.Now.TalkNow().Lines.Order(Comparer<Spoken>.Create((one, other) => string.CompareOrdinal($"{one}", $"{other}"))), heard.Order(Comparer<Spoken>.Create((one, other) => string.CompareOrdinal($"{one}", $"{other}"))));
-        Assert.Contains(show.Leaving, line => line.When == SaidWhen.Shout);
     }
 
     [Fact]

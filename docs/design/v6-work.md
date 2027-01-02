@@ -90,7 +90,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 3.17 | *Done, folder 5; but for the lag test, as 3.15. The sheets of later steps come with their rows; until then those buildings show what they are for, their sum and toggles.* **Screens C:** the buildings' pages with their right descriptions and workplace icons (C10, C22), the buttons to the building before and the next (4149), goods list and page, a good's popup | 3.15 | the same |
 | 3.18 | **Screens D:** Roster in cards and rows, a unit's page with its dates, Dismiss and later Retire, Morale, Terror, relics, Inventory, Character without drawing. *Done 2 January but for Character and what v6-screens.md "As built" names as missing* | 3.15 | the same |
 | 3.19 | **Screens E:** End the week? (with Week's `EndOfWeek`), a plain report. *Done 2 January* | 3.15 | weeks can be played by hand |
-| 3.20 | **Popups I** ([popups.md](popups.md)): the one component from a good's; a person, attribute, skill, trait, injury, mood; building, toggle, need; relic, item. Their few words are written with them | after 3.17, 3.18 | beside `popup-guide/`; every place of the table "Popup or page" that exists by then opens the right one; a thing pressed inside goes there and Back |
+| 3.20 | *Done.* **Popups I** ([popups.md](popups.md)): the one component from a good's; a person, attribute, skill, trait, injury, mood; building, toggle, need; relic, item. Their few words are written with them | after 3.17, 3.18 | beside `popup-guide/`; every place of the table "Popup or page" that exists by then opens the right one; a thing pressed inside goes there and Back |
 | S1 | **The AI server begins:** contracts, door, credit, one text (v6-ai.md part 7, A and B1) | all of step 3 | its proofs there |
 
 ## 4. Step 4: life in it
@@ -123,7 +123,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 5.8 | *In work, folder 3.* *The smithy and one fight are made and wait for the designer's yes: [the films](https://claude.ai/artifact/4GZFLFvGH2RX6AKcEW7Lz8).* **The effects** (v6-media.md part 6; the marks are made, the media tool packs them)**:** one player for all, first **one fight and one room for the designer's eye,** then the 59 kinds | after 5.3 | the designer's yes on the first; then the list of particles.md |
 | 5.9 | *Done.* **Playback:** leaving, rooms, fight with the gold bars and the blue shield (4151), homecoming, skipping, sound, music and its name, voices; what enemies cry and how they fall, the grunts at curios (4101, 4120) | after 5.6 | watched, skipped, or closed in the middle and played again: the same end |
 | 5.10 | *In work, folder 3.* **Screens:** quest board with the icons of enemy types and a quest's level (4135, 4149), squad with "buy and pack", battle items, mid-quest, with Skip battle and Skip quest and a check's XP; War Room, Arsenal | 5.9 | beside their pictures |
-| 5.11 | *In work, folder 1: Fortune and the reveal are in, left: who stays, and the two buildings.* **Screens:** Fortune, the reveal with its sounds by star (C26), chests, any other prize, who stays; Recruit building, Captive Market | after 5.4 | the same |
+| 5.11 | *Done.* **Screens:** Fortune, the reveal with its sounds by star (C26), chests, any other prize, who stays; Recruit building, Captive Market | after 5.4 | the same |
 | 5.12 | *In work, folder 3.* **Popups II:** an ability, a mod of an attack, a kind of damage, an enemy, an enemy type, a mod of an enemy, a battle item; the enemy's in place of a card | after 5.10 | as 3.20 |
 | S3 | The AI's quest lines, recruits and attacks join the game | | the game with the server pulled out in the middle of a week |
 
@@ -140,7 +140,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 6.6 | *Done.* **Events I:** the queue, the draw, the cast, `StillDue`; **II:** effects that last, raids, debts, escapes, the big disasters, recovery; **who retired or came back takes the event's place** | after 6.5 | a thousand years of events: shares by star and side as asked; nothing impossible shown; **the family's whole chain once more, now with the real events;** nobody who isn't here is ever cast, but the retired one of a home's event |
 | 6.7 | *Done, folder 1 (`packages/simulation/Records`; the paper and the chronicle are values, their screens are 6.8).* **Records I:** history with everybody's memories ([memories.md](memories.md)), report, the paper by stars, old papers, the year; **II:** goals, what goes to the Profile | after 6.6 | a paper of each star, a quiet week, a year's first week, somebody retired: alone, beside a raid, beside two MUST, beside a return, all of them in a year's first week; every kind of the 68 memories once, on both sides; the clearing out of who has no link left, once a year: its tests, and on the forty years old fort |
 | 6.8 | *In work, folder 1.* **Screens:** report, newspaper in all its forms, calendar, the page Memories (4166) | after 6.7 | beside their pictures |
-| 6.9 | **Screens:** Embassy, world map, Market; Contracts Office and side quests with NEW (4149): built by folder 3, 2 January; the envoys' greetings heard; `BuyMissing` (Trade's) put into the screens of step 3 that send it: Build, a building's page, End the week? | after 6.3 | the same |
+| 6.9 | *In work, folder 1: the Market is in.* **Screens:** Embassy, world map; Contracts Office and side quests with NEW (4149): built by folder 3, 2 January; the envoys' greetings heard; `BuyMissing` (Trade's) put into the screens of step 3 that send it: Build, a building's page, End the week? | after 6.3 | the same |
 | 6.10 | **Screens:** Prestige menu, a new tier, the Prestige buildings | after 6.5 | the same |
 | 6.11 | **Screens:** the Mail Room, a merc retires or comes back in the paper, the epilogue's sheet, Retire on a unit's page, "They're back!"; the envelope, letter paper and stamp drawn on Codex first (4216) | after 6.8 | beside `mail-room-2-letters`, `paper-8`, `paper-9`, `epilogue-1`, `-2`; with 100 retired |
 | 6.12 | **Popups III:** a faction, a condition on a quest, an epithet | after 6.9 | as 3.20 |
@@ -159,7 +159,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 7.3 | **Options** (orientations, men or women in the pictures, the AI's switches, the rooms' shading: C27, C48), saves, credits, the help of an error report | an error made on purpose is played again from its report |
 | 7.4 | **Drawing and voices** (S5: part 7, D, E, F): Character whole, AI credit | a look drawn, kept, thrown away, saved; a voice too |
 | 7.5 | **Weather, seasons, night, ships and birds (C21); decorations on the screen, Decorate and a decoration's popup (C41); animations (C12)** | beside their notes; no lag |
-| 7.5b | **The panorama redesigned (4387, 4413; accepted, pt 4433):** the new pictures are in assets `v6/land-near` as they are drawn (Taiga and Hills in summer first; the rest follows, [E-0797](../../experiments/E-0797-the-panorama-close-up-every-room-beautiful-before-its-land/README.md)). How to draw them, and the 270 test points for the parallax sideways and up and down: [land-and-sky.md](land-and-sky.md), "The land close up" | the pictures (folder 2) | a unit test holds `LandPlace` to `put-check.json`; the game's stills match `look/` |
+| 7.5b | **The panorama redesigned (4387, 4413; accepted, pt 4433):** all 56 lands and seasons are in assets `v6/land-near` since 2 January 2027, 738 MB ([E-0797](../../experiments/E-0797-the-panorama-close-up-every-room-beautiful-before-its-land/README.md)). How to draw them, and the 270 test points for the parallax sideways and up and down: [land-and-sky.md](land-and-sky.md), "The land close up" | the pictures (folder 2) | a unit test holds `LandPlace` to `put-check.json`; the game's stills match `look/` |
 | 7.6 | **Balance after play:** what the designer finds when they play; the pass itself is 6.13 (4243) | [balance.md](balance.md)'s own proofs |
 | 7.7 | **All content in:** what was still growing (converters run once more), every finished picture in its pack (C28), last words of the screens; `docs/v6-add-content.md` read once whole by somebody new | the check is green, no yellow without a reason |
 | 7.8 | **Older saves open; packs as Steam wants them** | a save of an older build; one changed picture sends under 5 MB |
@@ -182,9 +182,8 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 4363 | the splash on a sheet whole, 3:4, smaller where there is less height; captives and teaching too | |
 | 4366, 4370 | the new building's animation, then its popup with the tier picture | built, folder 3 |
 | 4368 | the order in which a room's places fill | folder 4 (`rooms.json`) |
-| 4369 | a right-click on anybody, everywhere, opens their page over what one was doing | with 3.18 |
+| 4369 | a right-click on anybody, everywhere, opens their page over what one was doing | done: `FaceBox`, `.Meets(kit, unit)`; left: our squad in a watched quest (folder 3) |
 | 4371, 4372 | some buildings open at a Prestige tier | the table from folder 4 |
-| 4373 | the building tree: a drawn banner in place of the pole | the picture from folder 4 |
 | 4376 | a switch says what it is when one hovers it; no padlock on a locked one | |
 | 4377 | the idle sign on a small card, where the workplace's is | |
 | 4378 | the tabs flat, as E-0675 mock/play/farm.html | *Done* (2 January) |
@@ -196,8 +195,6 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 4388 | the flag's pole and cloth drawn | the pictures from folder 4 |
 | 4390 | the quest screens as their concept pictures; a press on a quest opens its squad | folder 3, with 5.10 |
 | 4391, 4442 | one way back everywhere: on every full screen the same Back arrow at the top left (4442), on a popup or dialog the round cross at its own top right; a test that every page has it | |
-| 4446 | the building tree's details: "Who works here" (job, skill, places; the workers' faces, or the three best for it) and "What it gives" (goods by tier, or Morale, Prestige, its use) | |
-| 4447 | the building tree is the menu of all buildings: one that stands opens from there too (button, or double click on its sign), each of several Dormitories by itself | |
 
 ## 7a. Noted for later tasks
 

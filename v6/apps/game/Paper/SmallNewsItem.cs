@@ -26,7 +26,7 @@ internal sealed partial class SmallNewsItem : Pressable
         AddChild(_says = new($"{words.Head}: {words.Title}", TextSize.Plain, Weight.Heavy) { Wraps = true });
         CanShow = kit.Pictures.Has(news.Picture);
         AddChild(_picture = new(kit, StoryPicture.OrStandIn(kit, news.Picture), fills: true) { Visible = false });
-        if (news.Says is { } by && says is not null) AddChild(_remark = new(kit, by.Look, says, Face, TextSize.Small) { Visible = false });
+        if (news.Says is { } by && says is not null) AddChild(_remark = new(kit, by, says, Face, TextSize.Small, onLeft: false) { Visible = false });
     }
 
     /// <summary>Its picture is drawn.</summary>

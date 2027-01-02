@@ -13,21 +13,24 @@ using Misfits.Game.Kit.Layers;
 using Misfits.Units;
 using Misfits.Views;
 using Misfits.Week;
+using Misfits.Work;
 
 namespace Misfits.Game.Fort;
 
-/// <summary>The largest company's fort for the gallery: "fort", "fort-new" on a company's first day, and "fort-near", "fort-below", "fort-all", "fort-winter" in any season, "fort-taiga" on any land; "fort-jobs" the Jobs layer, "fort-toggles" the switches, each with "-room" and a room pressed, "fort-toggles-looks" every look of a switch, "fort-data" and "fort-data-gold" the data view; "fort-build" the Build layer (Build below); "fort-alljobs" the Jobs screen (AllJobs below); "fort-inside-smithy" a building (Inside below); "fort-goods", "fort-good-potion" (Goods below); "fort-held", "fort-refused", "fort-swap" with somebody in hand; with "-bare" the fort alone. After a colon the company (tools/saves), else "full".</summary>
+/// <summary>The largest company's fort for the gallery: "fort", "fort-new" on a company's first day, and "fort-near", "fort-below", "fort-all", "fort-winter" in any season, "fort-taiga" on any land; "fort-jobs" the Jobs layer, "fort-toggles" the switches, each with "-room" and a room pressed, "fort-toggles-looks" every look of a switch, "fort-data" and "fort-data-gold" the data view; "fort-build" the Build layer (Build below); "fort-alljobs" the Jobs screen (AllJobs below); "fort-inside-smithy" a building (Inside below); "fort-goods", "fort-good-potion" (Goods below); "fort-market" (MarketTrial); "fort-held", "fort-refused", "fort-swap" with somebody in hand; with "-bare" the fort alone. After a colon the company (tools/saves), else "full".</summary>
 internal static class FortTrial
 {
     public static Control Of(KitTools kit, string view, Action<Goes> goes)
     {
         Reading game = kit.Book.Game ?? (view.Contains("new") ? SomeCompany.New() : SomeCompany.Of(view.Split(':') is [_, var company] ? company : "full"));
+        view = view.Split(':')[0];
         FortPageView shown = game.FortPageView(coming: null);
         if (new[] { "spring", "summer", "autumn", "winter" }.FirstOrDefault(view.Contains) is { } season) shown = shown with { Fort = shown.Fort with { Season = new(season), HasSnow = season == "winter" } };
         if (LandTable.Of(kit.Tables).Lands.Keys.FirstOrDefault(land => view.Contains("-" + land)) is { } land) shown = shown with { Fort = shown.Fort with { Land = land } };
         if (view.Contains("looks")) shown = shown with { Toggles = Looks(shown.Toggles) };
         if (view.StartsWith("fort-alljobs", StringComparison.Ordinal)) return AllJobs(kit, game, shown, view, goes);
         if (view.StartsWith("fort-inside", StringComparison.Ordinal)) return Inside(kit, game, shown, view, goes);
+        if (view.StartsWith("fort-market", StringComparison.Ordinal)) return MarketTrial.Of(kit, game, view, goes);
         if (view.StartsWith("fort-good", StringComparison.Ordinal)) return Goods(kit, game, view, goes);
         if (view.StartsWith("fort-roster", StringComparison.Ordinal)) return Roster(kit, game, view, goes);
         Control page;
@@ -91,7 +94,7 @@ internal static class FortTrial
         return page;
     }
 
-    /// <summary>A building from inside: "fort-inside-smithy", any building's key; "-upgrades" its other page, "-beds" the Dormitory's rooms, "-brush" with a good in hand, "-plate" with who gets the first good, "-who" with a place pressed, "-taught" with a lesson in every place, "-swap" with somebody idle in hand over a guest.</summary>
+    /// <summary>A building from inside: "fort-inside-smithy", any building's key; "-upgrades" its other page, "-beds" the Dormitory's rooms, "-brush" with a good in hand, "-plate" with who gets the first good, "-who" with a place pressed, "-taught" with a lesson in every place, "-staffed" with somebody at its first job, "-swap" with somebody idle in hand over a guest.</summary>
     private static InsidePage Inside(KitTools kit, Reading game, FortPageView shown, string view, Action<Goes> goes)
     {
         Key<BuildingKind> building = game.Buildings().Select(one => one.Kind).Where(kind => view.Contains("-" + kind.Name)).OrderByDescending(kind => kind.Name.Length).First();
@@ -99,6 +102,14 @@ internal static class FortTrial
         {
             (Rules rules, game) = SomeCompany.ToPlay("full");
             foreach (Command start in TeachingTrial.Lessons(() => game)) game = rules.Read(rules.Apply(game, start).State);
+            (kit.Book.Game, shown) = (game, game.FortPageView(coming: null));
+        }
+        if (view.Contains("staffed"))
+        {
+            (Rules rules, game) = SomeCompany.ToPlay("full");
+            Seat seat = new(building, game.Def(building).Jobs[0].Name);
+            Command gives = game.Mercs().OrderBy(unit => game.SeatOf(unit) is null).Select(unit => new GiveJob(unit, seat)).First(give => game.Refuse(give) is null);
+            game = rules.Read(rules.Apply(game, gives).State);
             (kit.Book.Game, shown) = (game, game.FortPageView(coming: null));
         }
         InsidePage page = new(kit, new(new Control(), _ => { }), new(() => game, _ => false, (_, _, _) => { }, _ => { }, _ => { }), building, goes, _ => { }, () => { });
@@ -199,7 +210,7 @@ internal static class FortTrial
         for (int frame = 0; frame < 8; frame++) await page.ToSignal(page.GetTree(), SceneTree.SignalName.ProcessFrame);
         SignView[] signs = [.. game.BuildView().Families.SelectMany(family => family.Signs)];
         if (view.Contains("sign")) page.Build.Pick((signs.FirstOrDefault(sign => sign.State == SignState.CanBuild) ?? signs.First(sign => sign.State == SignState.Short)).Building);
-        if (view.Contains("tree")) page.ShowTree();
+        if (view.Split("-tree") is [_, var picked]) page.ShowTree(picked.Length > 1 ? new(picked[1..]) : null);
         if (view.Contains("locked")) page.Build.Pick(signs.Last(sign => sign.State == SignState.Locked).Building);
         if (view.Contains("place")) page.Build.Press(page.Build.Marks.First(mark => mark.Kind == PlaceKind.Empty).Where);
         if (view.Contains("lifted")) page.Build.Press(page.Build.Marks.Last(mark => mark.Kind == PlaceKind.Room).Where);

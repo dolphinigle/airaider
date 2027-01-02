@@ -17,6 +17,7 @@ if (args is not [var folder, ..])
 }
 Rules rules = new(TestGame.Content, GameModules.All());
 foreach ((string name, Func<TestGame> make) in new (string, Func<TestGame>)[] { ("full", FullFort.New), ("old", FullFort.VeryOld), ("quest", () => FullFort.LeavingFor(new("the-captured-fort"), new("melee"), new("ranged"), new("magic"))),
+    ("magic", () => FullFort.LeavingFor(new("the-captured-fort"), new("ranged"), new("magic"), new("spirit"))),
     ("crypt", () => FullFort.Packed(FullFort.Knowing(FullFort.LeavingFor(new("the-crypt"), new("melee"), new("ranged"), new("spirit"))))),
     ("young", YoungCompany.New), ("fortune", FullOfFinds.New), ("papers", Papers), ("second-year", SecondYear), ("report", BusyWeek.New) })
 {

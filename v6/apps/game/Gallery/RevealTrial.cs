@@ -11,7 +11,7 @@ namespace Misfits.Game.Gallery;
 
 /// <summary>
 /// The hall where finds are uncovered: <c>--kit=reveal</c>, after a colon how many seconds after "Open all" it stands still ("" : nothing is opened yet, "end": all is over), then from
-/// which find of Fortune on, and the company (tools/saves), else "fortune".
+/// which find of Fortune on, the company (tools/saves), else "fortune", and which of the six halls, else its own.
 /// </summary>
 internal static class RevealTrial
 {
@@ -25,6 +25,7 @@ internal static class RevealTrial
         FortuneView fortune = company.Game.FortuneView();
         company.Does(new OpenFinds(fortune.Finds.Skip(from).Take(fortune.AtOnce).Select(find => find.Id).ToSeq()));
         RevealView reveal = company.Game.RevealView(company.Told)!;
+        if (parts.ElementAtOrDefault(4) is { Length: > 0 } hall) reveal = reveal with { Hall = int.Parse(hall, System.Globalization.CultureInfo.InvariantCulture) };
         RevealPage page = new(kit, reveal, Greeting.Of(company.Game, new PeopleWords(ContentHere.Folder, "en"), reveal)(), heard: null, () => { });
         page.SetAnchorsPreset(Godot.Control.LayoutPreset.FullRect);
         open.Open(page, Layer.Page);

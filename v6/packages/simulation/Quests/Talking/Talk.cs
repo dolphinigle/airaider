@@ -8,8 +8,6 @@ public enum SaidWhen
 {
     /// <summary>To the envoy, who has just told them what it is about.</summary>
     ToEnvoy,
-    /// <summary>One of them, as they leave. Nobody answers.</summary>
-    Shout,
     BeforeRoom,
     AfterRoom,
     Home,
@@ -41,14 +39,9 @@ public static class Talks
 
     public static Seq<Spoken> SaidAt(this Talk talk, SaidWhen when, int? room = null) => talk.Lines.Where(line => line.When == when && line.Room == room).ToSeq();
 
-    /// <summary>
-    /// Whoever knows more about this quest than Quests does says that as they leave, instead of what was said: it is for somebody's own people,
-    /// or against them. Told once the squad has left.
-    /// </summary>
-    public static void HasSomethingToSay(this Change change, Id<Unit> unit, Key<Moment> moment) => change.Unseen(unseen =>
-    {
-        if (unseen.Now.WalkNow() is { End: null } walk && walk.Has(unit)) Leaving.SayInstead(unseen, walk, unit, moment);
-    });
+    /// <summary>The moments whose lines this one of the planned squad could shout if they left as they are now.</summary>
+    public static Seq<Key<Moment>> ShoutsOf(this Reading reading, Id<Unit> unit) =>
+        reading.PlannedQuest() is { } quest ? Leaving.Shouts(reading, reading.SetOut(quest, reading.AsTheyLeave(quest, reading.PlanNow().Squad)), unit) : [];
 
     internal static void Add(Registry to)
     {

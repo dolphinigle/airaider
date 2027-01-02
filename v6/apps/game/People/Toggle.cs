@@ -10,20 +10,23 @@ namespace Misfits.Game.People;
 internal sealed partial class Toggle : Pressable
 {
     private const float High = 46, Inside = 5;
+    private readonly float _high;
     private readonly Icon? _icon;
     private readonly string _name;
     private Icon? _beside;
     private bool _isLaid;
 
     /// <param name="sign">Null: only the word, or a drawn sign.</param>
-    public Toggle(KitTools kit, string? sign, Line name, Action does) : base(kit, does)
+    /// <param name="high">As wide as it is high, while it is only an icon.</param>
+    public Toggle(KitTools kit, string? sign, Line name, Action does, float high = High) : base(kit, does)
     {
+        _high = high;
         _name = kit.Book.Say(name);
         SizeFlagsVertical = SizeFlags.ShrinkCenter;
-        CustomMinimumSize = new(High, High);
+        CustomMinimumSize = new(_high, _high);
         Tip = new Tip(name);
         if (sign is null) return;
-        _icon = new(kit, sign, null) { CustomMinimumSize = Vector2.Zero, Position = new(Inside, Inside), Size = new(High - 2 * Inside, High - 2 * Inside) };
+        _icon = new(kit, sign, null) { CustomMinimumSize = Vector2.Zero, Position = new(Inside, Inside), Size = new(_high - 2 * Inside, _high - 2 * Inside) };
         AddChild(_icon);
     }
 
@@ -47,14 +50,14 @@ internal sealed partial class Toggle : Pressable
     {
         set
         {
-            CustomMinimumSize = new(value is null ? High : High * 1.75f, High);
+            CustomMinimumSize = new(value is null ? _high : _high * 1.75f, _high);
             if (value is null)
             {
                 _beside?.QueueFree();
                 _beside = null;
                 return;
             }
-            if (_beside is null) AddChild(_beside = new(Kit, value, null) { CustomMinimumSize = Vector2.Zero, Position = new(High - 4, 7), Size = new(High - 14, High - 14) });
+            if (_beside is null) AddChild(_beside = new(Kit, value, null) { CustomMinimumSize = Vector2.Zero, Position = new(_high - 4, 7), Size = new(_high - 14, _high - 14) });
             _beside.Key = "icons/" + value;
         }
     }
@@ -65,20 +68,20 @@ internal sealed partial class Toggle : Pressable
         _isLaid = true;
         if (Tier is { } tier)
         {
-            AddChild(new TierBanner(tier, 22) { Position = new((High - 22) / 2, 6) });
+            AddChild(new TierBanner(tier, 22) { Position = new((_high - 22) / 2, 6) });
             return;
         }
         if (Before is { } before)
         {
-            (before.CustomMinimumSize, before.Position, before.Size) = (Vector2.Zero, new(Inside, Inside), new(High - 2 * Inside, High - 2 * Inside));
+            (before.CustomMinimumSize, before.Position, before.Size) = (Vector2.Zero, new(Inside, Inside), new(_high - 2 * Inside, _high - 2 * Inside));
             AddChild(before);
         }
-        float from = _icon is null && Before is null ? 14 : High + 2, wide = Words.WidthOf(_name, TextSize.Small, Weight.Bold);
+        float from = _icon is null && Before is null ? 14 : _high + 2, wide = Words.WidthOf(_name, TextSize.Small, Weight.Bold);
         Words words = new(_name, TextSize.Small, Weight.Bold) { GivesWay = true, Position = new(from, 0), CustomMinimumSize = Vector2.Zero };
         words.SetAnchorsPreset(LayoutPreset.FullRect);
         (words.OffsetLeft, words.OffsetRight, words.OffsetTop, words.OffsetBottom) = (from, -8, 0, 0);
         AddChild(words);
-        CustomMinimumSize = new(_icon is null ? from + wide + 14 : 200, High);
+        CustomMinimumSize = new(_icon is null ? from + wide + 14 : 200, _high);
         Tip = null;
     }
 
@@ -87,7 +90,7 @@ internal sealed partial class Toggle : Pressable
         Print look = State switch { PressState.Under => Colours.Under, PressState.Pressed => Colours.Pressed, _ => Colours.Rest };
         bool isBare = HasName && !HasEdge && !IsOn;
         Framed.Card(this, new(Vector2.Zero, Size), IsOn ? Colours.Picked.Lerp(Colours.Card, .35f) : isBare && State == PressState.Rest ? Colors.Transparent : look.Ground, IsOn ? Colours.Ink : isBare ? Colors.Transparent : Colours.Ink.Lerp(Colours.Card, .45f));
-        if (DrawnSign is { } sign) Drawn.Of(sign).Stamp(this, new Rect2(0, 0, High, High).Grow(-11), Colours.Ink);
+        if (DrawnSign is { } sign) Drawn.Of(sign).Stamp(this, new Rect2(0, 0, _high, _high).Grow(-11), Colours.Ink);
         DrawFocus(new Rect2(Vector2.Zero, Size).Grow(-4));
     }
 

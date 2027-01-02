@@ -183,7 +183,7 @@ public sealed class DealsTests
     [InlineData("elf", "out/job-for-my-own-people")]
     [InlineData("orc", "out/job-for-my-peoples-enemies")]
     [InlineData("wolfkin", "out/taking-a-side-in-a-conflict")]
-    public void WhoeverItTouchesSaysSoAsTheyLeave(string people, string says)
+    public void WhoeverItTouchesSpeaksUpAsTheyAreSent(string people, string says)
     {
         _game.NextBoard();
         Id<Relation> war = _game.Between(Elves, Orcs, War);
@@ -192,9 +192,7 @@ public sealed class DealsTests
         Id<Unit>[] squad = [.. Enumerable.Range(1, quest.Size).Select(place => ComesFrom(place == 2 ? people : "wolfkin"))];
         _game.Must(new PickQuest(quest.Id));
         foreach (Id<Unit> unit in squad) _game.Must(new PutInSquad(unit, quest.Size));
-        _game.Do(QuestsModule.SquadLeaves);
-        Remark said = Assert.Single(_game.Now.TalkNow().SaidAt(SaidWhen.Shout)).Remark;
-        Assert.Equal((squad[people == "wolfkin" ? 0 : 1], says), (said.By, said.Moment.Name));
+        Assert.Equal((squad[people == "wolfkin" ? 0 : 1], new(says)), _game.Now.WhoSpeaksUp(quest.Id, squad.ToSeq()));
     }
 
     /// <summary>A merc of that people who does come from its faction.</summary>

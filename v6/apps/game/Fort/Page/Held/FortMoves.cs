@@ -19,8 +19,6 @@ public sealed record Playing(Func<Reading?> Game, Func<Command, bool> Does, Acti
 {
     /// <summary>Opens the teaching screen, with this lesson beside its list. None: whatever is best.</summary>
     public Action<LessonAsked?> Teaches { get; init; } = _ => { };
-    /// <summary>Opens the popup of something that was asked about.</summary>
-    public Action<Topic> AsksOf { get; init; } = _ => { };
     /// <summary>Opens the quest board with the drawer of this side quest.</summary>
     public Action<Id<SideQuest>> ToSide { get; init; } = _ => { };
 }
@@ -125,8 +123,6 @@ internal sealed class FortMoves(KitTools kit, FortPage page, FortStage stage, Un
     }
 
     public void Ask(PersonView who, Key<Skill> skill, Action<string> says) => moving.Says(who.Unit, skill, says);
-    public void Open(PersonView who) => page.GoTo(Goes.People);
-
     private void Tell()
     {
         if (_offers.HasNews()) layer.Say(_offers.Known);

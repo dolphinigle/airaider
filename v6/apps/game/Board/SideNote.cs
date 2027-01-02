@@ -126,7 +126,7 @@ internal sealed partial class SideNote : Pressable
             Ink = _paper.IsPale ? Colours.Ink : Colours.OnDark,
             GivesWay = !isLong,
             Wraps = isLong,
-            Position = new(from + Sign + Gap, _paper.Name - (isLong ? 22 : 14)),
+            Position = new(from + Sign + Gap, _paper.Name - (isLong ? 18 : 14)),
             Size = new(wide, isLong ? 44 : 28),
         });
     }

@@ -28,7 +28,7 @@ public static class Stars
     internal static T At<T>(Seq<T> byLevel, int level) => byLevel[Math.Clamp(level, 1, byLevel.Count) - 1];
 
     /// <summary>How surely each star comes. The throws need not be whole.</summary>
-    internal static Seq<(Star Star, Share Chance)> StarsFor(this Reading reading, Amount work)
+    public static Seq<(Star Star, Share Chance)> StarsFor(this Reading reading, Amount work)
     {
         Share throws = (Unrounded.Of(work) / Unrounded.Of(reading.OrdinaryWorkAt(1))).ToShare();
         if (throws < Share.All) throws = Share.All;

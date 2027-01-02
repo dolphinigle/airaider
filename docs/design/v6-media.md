@@ -424,7 +424,7 @@ The form is particles.md section 8. The game reads only that; the packer turns t
 | People | `W/airaider-sprites-v6/cast`, one file a sheet | **done** |
 | Enemies, envoys | `W/airaider-sprites-v6/enemy`, `envoy` | **done** |
 | What sways on people | `W/airaider-sprites-v6/sway` | **done** |
-| The reveal's hall | E-0744 `hall/hall.json` | by hand; six foyers |
+| The reveal's hall | `A/foyers/effects.json`, from E-0744 `hall/hall.json`; six foyers, 78 marks | **done** |
 
 - **The exporter** is E-0744 `export.py`, one more part a set; for people, enemies and envoys `unitgame.py`, for what sways `swaygame.py`.
 - **One data file a person or enemy:** boxes, height, pairs, body points, effects, attack, sounds. As JSON 18 KB; as a plain table of numbers perhaps a fifth *est.* Start with JSON *(Claude's)*.

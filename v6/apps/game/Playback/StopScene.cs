@@ -19,7 +19,7 @@ internal abstract partial class StopScene : Scene
     private readonly StopView? _next;
     private readonly int _foes;
 
-    protected StopScene(PlayTools tools, StopView stop, IReadOnlyList<StageFoe> foes) : base(tools, tools.PlaceOf(stop.Where), foes, StepOf(tools.Show.Quest, stop.Where))
+    protected StopScene(PlayTools tools, StopView stop, IReadOnlyList<string> foes) : base(tools, tools.PlaceOf(stop.Where), foes, StepOf(tools.Show.Quest, stop.Where))
     {
         (_foes, _stop, _next) = (foes.Count, stop, tools.Show.Stops.SkipWhile(one => one != stop).Skip(1).FirstOrDefault());
         Time.At(0, () => Tools.Heard?.At("room-changes"));
@@ -94,7 +94,7 @@ internal abstract partial class StopScene : Scene
         Stage.AddBehind(banner);
         Stage.Add(stands);
         Say(stands, opening, envoy.Voice, "talk", ribbon: (Tools.Kit.Book.Say(envoy.Of), new(envoy.Cloth)));
-        foreach (Spoken line in Tools.Show.Leaving.Where(line => line.When == SaidWhen.ToEnvoy)) Say(line);
+        foreach (Spoken line in Tools.Show.Answers.AsEnumerable()) Say(line);
         Time.Over(At, EnvoyGoes, share =>
         {
             stands.Modulate = banner.Modulate = new(1, 1, 1, 1 - share);

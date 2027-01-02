@@ -65,8 +65,6 @@ internal sealed class HolidayMoves(Control page, IdleStrip strip, Func<HolidaySh
 
     public void Ask(PersonView who, Key<Skill> skill, Action<string> says) { }
 
-    public void Open(PersonView who) { }
-
     private static PlaceSays Swaps(Line? whyNot, PersonView other, Func<Command> does) =>
         new(whyNot is null ? Welcome.Best : Welcome.Refused, [[new NoteFace($"{other.Look}"), new NoteArrow(), new NoteWords(other.Name)]], whyNot is null ? does() : null, other.Unit);
 

@@ -34,6 +34,14 @@ public static class Searching
     public static Key<Strength>? SuretyOf(this Reading reading, Key<BuildingKind> building) => reading.Able<AsksForPeople>().Where(able => able.Building.Kind == building)
         .Select(able => (Key<Strength>?)able.Ability.Surely).MaxBy(strength => reading.Def(strength!.Value).Chance);
 
+    /// <summary>What kind of people it looks for. None: for nobody.</summary>
+    public static FindKind? LooksFor(this Reading reading, Key<BuildingKind> building) => reading.Def(building).Can switch
+    {
+        var can when can.OfType<FindsRecruits>().Any() => FindKind.Recruit,
+        var can when can.OfType<FindsCaptives>().Any() => FindKind.Captive,
+        _ => null,
+    };
+
     /// <summary>The building that looks for people of this kind.</summary>
     internal static Key<BuildingKind>? SearcherFor(this Reading reading, FindKind kind) => kind switch
     {

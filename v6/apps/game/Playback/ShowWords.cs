@@ -18,7 +18,7 @@ internal sealed class ShowWords
     /// <param name="before">The game as the squad left: whoever is gone since still has a name there.</param>
     public static Task<ShowWords> Of(QuestShow show, Reading before, PeopleWords people, QuestWords quests, EnemyWords enemies)
     {
-        List<(Spoken Line, Func<SpokenLine?> Says)> asked = [.. show.Leaving.Concat(show.Stops.SelectMany(stop => stop.Before.Concat(stop.After))).Concat(show.Home.Says).Distinct().Select(line => (line, people.SaidFor(before, line.Remark)))];
+        List<(Spoken Line, Func<SpokenLine?> Says)> asked = [.. show.Answers.Concat(show.Stops.SelectMany(stop => stop.Before.Concat(stop.After))).Concat(show.Home.Says).Distinct().Select(line => (line, people.SaidFor(before, line.Remark)))];
         return Task.Run(() => new ShowWords(asked.Select(one => (one.Line, Says: one.Says())).Where(one => one.Says is not null).ToDictionary(one => one.Line, one => one.Says!), quests.OpeningOf(show.Quest),
             show.Stops.OfType<FightStop>().SelectMany(stop => stop.Foes).Distinct().Select(foe => (foe, Name: enemies.NameOf(before, foe.Drawn, foe.Naming))).Where(one => one.Name is not null)
                 .ToDictionary(one => one.foe, one => (one.Name!.Value.Name, one.Name.Value.Word is { } word ? before.NameOf(word) : (Line?)null))));

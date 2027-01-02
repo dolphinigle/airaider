@@ -25,6 +25,9 @@ public static class Casting
     public static IEnumerable<Cast> WhoeverFits(this Reading reading, Seq<Condition> all, Cast start)
     {
         if (WithWhoWasTold(all, start) is not { } filled) return [];
+        // What is about the fact alone comes first: mostly it isn't so, and then nobody has to be looked for.
+        foreach (Condition condition in all)
+            if (condition.IsAbout is not null && !condition.Roles.Any() && !HoldsOne(reading, condition, filled)) return [];
         Seq<IRole> open = all.SelectMany(condition => condition.Roles).Where(role => filled.Find(role) is null).DistinctBy(role => role.Name).ToSeq();
         if (open.Count > 0) return Fill(reading, [.. all.Where(condition => condition is not Told)], filled, open, 0);
         // Mostly the fact has named them all, and nobody has to be looked for.

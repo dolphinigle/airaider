@@ -85,6 +85,9 @@ None. The bonus follows the office's Effectiveness, which is Work's `Stat` *(Cla
 | `StallPrice(good, how many)` | rule 3 |
 | `MissingFor(command)`, `StoresFor(a week's use)` | the goods of `BuyMissing`, `StockUp` |
 | `StallShutsIn` | weeks until the Market shuts; none when that isn't within 3, or never |
+| `StallOpensIn` | weeks until it opens again, this one too; none when it is open |
+| `StallTimes` | how many times as dear as in the rest of the year |
+| `IsStocked(good)` | whether it is among its goods, be it shut or not |
 | `BonusNow` | the office's bonus now |
 | `PlacesOn(board)` | how many can hang there |
 | `SideQuests`, `SideQuestOf(unit or relic)`, `IsForSale(captive)` | what stands, what is promised |

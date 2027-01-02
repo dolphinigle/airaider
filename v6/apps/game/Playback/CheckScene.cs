@@ -27,7 +27,7 @@ internal sealed partial class CheckScene : StopScene
     public CheckScene(PlayTools tools, CheckStop stop, Line skill) : base(tools, stop, [])
     {
         (_stop, _by, _pieces, _heard) = (stop, tools.PlaceOf(stop.By), new(tools.Kit.Pictures, tools.Sharpness), tools.Heard is { } heard ? new(heard, stop) : null);
-        if (stop.Curio is { } picture) Stage.AddBehind(_curio = new(tools.Kit, picture, stop.About!.Is, stop.Prize is not null, tools.Sharpness));
+        if (stop.Curio is { } picture) Stage.AddBehind(_curio = new(tools.Kit, picture, stop.Where.Picture, stop.About!.Is, stop.Prize is not null, tools.Sharpness));
         if (stop.About?.Sounds.Waits is { } waits) Time.At(0, () => _waits = tools.Heard?.Run(waits, Hearing.Beside));
         LootTile? prize = stop.Prize is { } loot ? new(tools.Kit, loot) { Stands = PrizeStands.Won } : null;
         HazardTile? danger = stop.Hazard is { } hazard ? new(tools.Kit, hazard) : null;
@@ -43,7 +43,7 @@ internal sealed partial class CheckScene : StopScene
         (Vector2 At, string? Burst, Color? Colour)? hit = _curio?.HitOf(stop.Skill.Name);
         float reach = touches is { } hand ? by.From(Vector2.Zero, doing, hand).X : 0, edge = _curio is { } there ? there.Left + Math.Min(there.Wide * .16f, 70) : FarthestAlong + Beside;
         // As near to the marked place as leaves most of the thing in sight.
-        if (hit is { } marked && _curio is { } thing) edge = Math.Clamp(marked.At.X, edge, Math.Max(edge, thing.Left + thing.Wide * .4f));
+        if (hit is { } marked && _curio is { LiesAcross: false } thing) edge = Math.Clamp(marked.At.X, edge, Math.Max(edge, thing.Left + thing.Wide * .4f));
         float to = Math.Min(FarthestAlong, touches is null ? edge - Beside : edge - reach) - by.Home.X;
         // They go to it while it is talked about (D-1103 point 4350), but not past an envoy who stands there.
         bool isFree = stop.Number > 0 || tools.Show.Envoy is null;

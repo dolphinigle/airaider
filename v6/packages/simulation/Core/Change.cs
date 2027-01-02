@@ -23,10 +23,17 @@ public sealed class Change
     public Reading Now { get; }
     internal IReadOnlyList<Fact> Facts => _facts;
 
-    public void Set<T>(Pen<T> pen, T value) where T : class => Write(pen.Part, value);
+    public void Set<T>(Pen<T> pen, T value) where T : class
+    {
+        if (!value.Equals(Now.State.Get(pen.Part))) Write(pen.Part, value);
+    }
 
-    public void Put<TId, TRow>(TablePen<TId, TRow> pen, TId id, TRow row) where TId : notnull where TRow : class =>
-        Write(pen.Table, Now.State.Get(pen.Table).SetItem(id, row));
+    /// <summary>A row that is what it was before is left alone: then nothing worked out from it has to be looked at again.</summary>
+    public void Put<TId, TRow>(TablePen<TId, TRow> pen, TId id, TRow row) where TId : notnull where TRow : class
+    {
+        ImmutableSortedDictionary<TId, TRow> rows = Now.State.Get(pen.Table);
+        if (!row.Equals(rows.GetValueOrDefault(id))) Write(pen.Table, rows.SetItem(id, row));
+    }
 
     public void Drop<TId, TRow>(TablePen<TId, TRow> pen, TId id) where TId : notnull where TRow : class =>
         Write(pen.Table, Now.State.Get(pen.Table).Remove(id));

@@ -1,6 +1,5 @@
 using Godot;
 using Misfits.Core;
-using Misfits.Game.Fort.Page.Held;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.People;
@@ -14,12 +13,11 @@ internal sealed partial class ArsenalSheet : InsideSheet
 {
     private const float Gap = 10, HeadHigh = 52, SignsWide = 74, MostHigh = 142;
     private readonly KitTools _kit;
-    private readonly Playing _playing;
     private InsideView? _view;
 
-    public ArsenalSheet(KitTools kit, Playing playing)
+    public ArsenalSheet(KitTools kit)
     {
-        (_kit, _playing, MouseFilter) = (kit, playing, MouseFilterEnum.Ignore);
+        (_kit, MouseFilter) = (kit, MouseFilterEnum.Ignore);
         Resized += () => { if (_view is { } view) Lay(view); };
     }
 
@@ -60,7 +58,7 @@ internal sealed partial class ArsenalSheet : InsideSheet
             float wide = (Size.X - SignsWide - (row.Count() - 1) * Gap) / row.Count(), x = SignsWide;
             foreach (ArsenalItem item in row)
             {
-                ItemCard card = new(_kit, item, () => _playing.AsksOf(new Topic.OfBattleItem(item.Item)));
+                ItemCard card = new(_kit, item, () => _kit.Asks(new Topic.OfBattleItem(item.Item)));
                 AddChild(card);
                 Lie(card, new(x, y, wide, high));
                 x += wide + Gap;

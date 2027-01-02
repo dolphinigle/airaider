@@ -20,7 +20,7 @@ internal sealed partial class LearnedCard : Control
     {
         (_learned, Size, CustomMinimumSize, MouseFilter) = (learned, Whole, Whole, MouseFilterEnum.Ignore);
         float left = Face + 2 * Edge, wide = Whole.X - left - Edge;
-        AddChild(new PictureBox(kit, $"people/{who.Look}/face-1", fills: true) { Position = new(Edge, Edge), Size = new(Face, Face) });
+        AddChild(new FaceBox(kit, who.Unit, who.Look) { Position = new(Edge, Edge), Size = new(Face, Face) });
         AddChild(new Words(who.Name, TextSize.Strong, Weight.Heavy) { GivesWay = true, Position = new(left, 8), Size = new(wide - 130, 34) });
         AddChild(new Words($"{Numbers.Change(learned.Xp)} {kit.Book.Say(Line.Of("playback/xp"))}", TextSize.Plain, Weight.Bold) { Ink = Colours.Good, Align = HorizontalAlignment.Right, Position = new(Whole.X - Edge - 130, 10), Size = new(130, 30) });
         AddChild(new Icon(kit, Signs.Of(learned.Skill), null) { CustomMinimumSize = Vector2.Zero, Position = new(left, 44), Size = new(38, 38) });

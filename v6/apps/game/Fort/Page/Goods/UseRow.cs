@@ -36,8 +36,16 @@ internal sealed partial class UseRow : UseCard
 {
     private const float State = 66;
 
+    private bool _isUnder;
+
     public UseRow(KitTools kit, UseView use, Vector2 size) : base(size, use.State == UseState.NotYet)
     {
+        if (use.Is is { } thing)
+        {
+            this.Opens(kit, () => kit.Asks(thing), onLeft: true);
+            MouseEntered += () => Under(true);
+            MouseExited += () => Under(false);
+        }
         Color ink = IsToCome ? Colours.Faint : Colours.Ink;
         Put(new Icon(kit, use.Item is { } item ? "battle-items/" + item : Signs.Of(use.Where), null) { IsGrey = IsToCome }, new(6, 4, size.Y - 8, size.Y - 8));
         float from = size.Y + 6, right = size.X - 10 - (use.State == UseState.On ? 0 : State);
@@ -56,6 +64,14 @@ internal sealed partial class UseRow : UseCard
         Put(both, new(from, 0, right - from - 8, size.Y));
         if (IsToCome) Lock(kit, this, use.Tier, new(size.X - State, 8));
         else if (use.State == UseState.Off) Put(new Icon(kit, "states-of-things-and-buildings/switched-off", null), new(size.X - 46, (size.Y - 36) / 2, 36, 36));
+    }
+
+    public override void _Draw() => Ground(this, Size, IsToCome, _isUnder);
+
+    private void Under(bool isUnder)
+    {
+        _isUnder = isUnder;
+        QueueRedraw();
     }
 
     /// <summary>The tier it opens at and a lock.</summary>

@@ -27,7 +27,7 @@ internal sealed partial class EditionMiddle : Control
 
         float foot = size.Y - Foot;
         SpokenLine? line = edition.Says is { } by ? texts.Said.GetValueOrDefault(by.Remark) : null;
-        if (edition.Says is { } speaker && line is not null) AddChild(new RemarkBox(kit, speaker.Look, line, Face) { Position = new(0, foot), Size = new(size.X * SaysWide, Foot) });
+        if (edition.Says is { } speaker && line is not null) AddChild(new RemarkBox(kit, speaker, line, Face) { Position = new(0, foot), Size = new(size.X * SaysWide, Foot) });
         float more = size.X * (1 - SaysWide) - Gap;
         AddChild(new InkButton(kit, Line.Of("paper/read-more"), () => does.ToYear(edition.Year)) { Position = new(line is null ? (size.X - more) / 2 : size.X - more, foot + 8), Size = new(more, Foot - 16) });
 

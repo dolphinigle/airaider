@@ -14,6 +14,7 @@ namespace Misfits.Game.Board;
 internal sealed partial class NoticeSlot : Control
 {
     private const float Above = 12;
+    private static readonly Color Aside = new(.74f, .72f, .7f);
     public static readonly float High = NoticeCard.Whole.Y + Above;
 
     private readonly WordButton _callsBack;
@@ -34,8 +35,11 @@ internal sealed partial class NoticeSlot : Control
 
     public NoticeCard Card { get; }
 
-    public void Show(QuestNotice notice, Key<Season> season, QuestChance? chance, bool isPlanned, Func<Key<Units.Skill>, Line> nameOf, float sharpness)
+    public void Show(QuestNotice notice, Key<Season> season, QuestChance? chance, bool isPlanned, Func<Key<Units.Skill>, Line> nameOf, float sharpness, bool isOneSent)
     {
+        // Beside the one that is sent the others stand back.
+        Modulate = isOneSent && !notice.IsReady ? Aside : Colors.White;
+        Card.IsSent = notice.IsReady;
         _callsBack.Visible = notice.IsReady;
         Card.Show(notice, season, chance, isPlanned, nameOf, sharpness);
     }

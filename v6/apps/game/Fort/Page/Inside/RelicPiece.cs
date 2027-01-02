@@ -25,7 +25,7 @@ internal sealed partial class RelicPiece : Pressable
         if (relic.WhyNot is { } why) WhyNot = [why];
         float picture = Whole.Y - StarHigh - 14;
         AddChild(new PictureBox(kit, "relics/" + relic.Thing) { Position = new(7, 7), Size = new(Whole.X - 14, picture) });
-        if (relic.Holder is { } holder) AddChild(new PictureBox(kit, $"people/{holder.Look}/face-1", fills: true) { Position = new(Whole.X - 54, picture - 42), Size = new(48, 48) });
+        if (relic.Holder is { } holder) AddChild(new FaceBox(kit, holder.Unit, holder.Look) { Position = new(Whole.X - 54, picture - 42), Size = new(48, 48) });
     }
 
     public override void _Draw()

@@ -41,9 +41,13 @@ internal static class Hearing
     {
         Reading now = change.Now;
         string name = fact.GetType().Name;
+        Seq<(string Fact, News Row)> allNews = now.At(NewsOf, name);
+        Seq<(string Fact, Comment Row)> allComments = now.At(CommentsOn, name);
+        // Most facts are of this kind, hundreds in a week.
+        if (allNews.Count + allComments.Count == 0 && !IsForReport(fact)) return;
         Cast told = Cast.Of(fact);
-        Seq<FittingNews> news = now.At(NewsOf, name).Where(one => !now.IsUsedUp(one.Row)).SelectMany(one => now.WhoeverFits(one.Row.After, told).Take(1).Select(cast => new FittingNews(one.Row.Key, cast.Maybe(UnitsModule.A), cast.Maybe(UnitsModule.B)))).ToSeq();
-        Seq<FittingComment> comments = now.At(CommentsOn, name).SelectMany(one => Fitting(now, one.Row, told)).ToSeq();
+        Seq<FittingNews> news = allNews.Where(one => !now.IsUsedUp(one.Row)).SelectMany(one => now.WhoeverFits(one.Row.After, told).Take(1).Select(cast => new FittingNews(one.Row.Key, cast.Maybe(UnitsModule.A), cast.Maybe(UnitsModule.B)))).ToSeq();
+        Seq<FittingComment> comments = allComments.SelectMany(one => Fitting(now, one.Row, told)).ToSeq();
         if (news.Count + comments.Count == 0 && !IsForReport(fact)) return;
         change.Set(RecordState.Heard, new([.. now.HeardSoFar(), new(fact, news, comments)]));
     }

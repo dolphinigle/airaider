@@ -45,6 +45,8 @@ Not drawn: F5 21 (the Kit's `tab`), F1 7 (a glow, code), F1 9 (a dash, code).
 
 Haiku's faults, left: straight sides wobble a little (the woodcut's own way); the map's fort is busy at 52; `nail` looks like stone. Stretched far, the stitches of `card-stitched` and the notches of `notice` get long: repeat the middle instead of stretching it where a side is more than twice its drawn length.
 
+2 January 2027: one sign more, `bin` (throw away; the Market's basket), on a sheet of its own; the first, with hoops and a tilted lid, was too fine for 30 pixels.
+
 ## Next
 
 Folders 1 and 5 put them in after build 0.6.3.

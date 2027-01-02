@@ -13,12 +13,13 @@ namespace Misfits.Game.Board;
 internal sealed partial class NoticeCard : Pressable
 {
     public static readonly Vector2 Whole = new(376, 470);
-    private const float PictureEnds = 206, Seal = 78, Reward = PrizeTile.High, Pin = 34;
+    private const float PictureEnds = 206, StampWide = 190, Seal = 78, Reward = PrizeTile.High, Pin = 34;
     private readonly Action<Id<Quest>> _picks;
     private readonly Control _inside = new() { MouseFilter = MouseFilterEnum.Ignore };
     private readonly Words _win, _hurt;
     private QuestNotice? _notice;
     private GiverPaper _paper = null!;
+    private RedStamp? _stamp;
 
     public NoticeCard(KitTools kit, Action<Id<Quest>> picks) : base(kit, () => { })
     {
@@ -49,6 +50,29 @@ internal sealed partial class NoticeCard : Pressable
     protected override void Act()
     {
         if (_notice is { } notice) _picks(notice.Id);
+    }
+
+    /// <summary>Their squad leaves as the week ends.</summary>
+    public bool IsSent
+    {
+        get => _stamp is not null;
+        set
+        {
+            if (value == IsSent) return;
+            _stamp?.QueueFree();
+            _stamp = null;
+            if (!value) return;
+            AddChild(_stamp = new(Kit, Line.Of("board/sent"), StampWide, TextSize.Title));
+            _stamp.Position = new((Whole.X - StampWide) / 2 - 14, PictureEnds - _stamp.Size.Y - 16);
+        }
+    }
+
+    /// <summary>It is stamped now.</summary>
+    public void Send()
+    {
+        IsSent = true;
+        _stamp!.Land();
+        Kit.Sound("stamp");
     }
 
     /// <param name="chance">None: it isn't known yet, or nobody could go.</param>

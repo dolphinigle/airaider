@@ -16,7 +16,9 @@ namespace Misfits.Game.Board;
 /// <summary>What takes a moment to work out about a quest.</summary>
 /// <param name="Chance">With the squad that is planned for it, or the one that fits best.</param>
 /// <param name="Fits">That squad.</param>
-internal sealed record QuestAnswers(Func<Id<Quest>, Answer<QuestChance?>> Chance, Func<Id<Quest>, Answer<Seq<Goer>>> Fits);
+/// <param name="Shouts">What one of the planned squad shouts as it is sent. None: nothing.</param>
+/// <param name="Hears">Their voice with it.</param>
+internal sealed record QuestAnswers(Func<Id<Quest>, Answer<QuestChance?>> Chance, Func<Id<Quest>, Answer<Seq<Goer>>> Fits, Func<Task<Shout?>> Shouts, Action<Shout> Hears);
 
 /// <summary>The quest board, and over it the page of the squad for the quest that is picked.</summary>
 internal sealed partial class QuestsPage : Control, IOpenPage
@@ -32,7 +34,7 @@ internal sealed partial class QuestsPage : Control, IOpenPage
         _playing = playing;
         _bar = new(kit, goes);
         _board = new(kit, playing, answers, GoodOf, OpenSquad, closes);
-        _squad = new(kit, playing, answers, () => goes(Goes.People), () => ShowSquad(false)) { Visible = false };
+        _squad = new(kit, playing, answers, Sent, () => ShowSquad(false)) { Visible = false };
     }
 
     public override void _Ready()
@@ -76,6 +78,9 @@ internal sealed partial class QuestsPage : Control, IOpenPage
         ShowSquad(true);
     }
 
+    /// <summary>The squad is sent, as its button does.</summary>
+    internal void Send() => _squad.Send();
+
     /// <summary>What this one of the squad could carry.</summary>
     internal void OpenItems(int place) => _squad.OpenItems(place);
 
@@ -84,6 +89,12 @@ internal sealed partial class QuestsPage : Control, IOpenPage
         // What is covered isn't drawn.
         (_squad.Visible, _board.Visible) = (isOpen, !isOpen);
         ShowNow();
+    }
+
+    private void Sent(SquadSheet sheet)
+    {
+        ShowSquad(false);
+        _board.March(sheet);
     }
 
     private void ShowNow()

@@ -3,6 +3,7 @@ using Misfits.Core;
 using Misfits.Fight;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
+using Misfits.Units;
 using Misfits.Views;
 using Type = Misfits.Game.Kit.Type;
 
@@ -22,6 +23,8 @@ internal sealed partial class MercCard : Control
     private readonly Words _struck, _dealt, _wounds;
     private readonly Icon _hurt;
     private Counted? _stands;
+
+    public Id<Unit> Who => _who.Unit;
 
     public MercCard(KitTools kit, GoerView who)
     {

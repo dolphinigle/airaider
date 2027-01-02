@@ -26,7 +26,8 @@ internal sealed partial class WorkerCard : Pressable
         TextureFilter = TextureFilterEnum.LinearWithMipmaps;
         Tip = new(Line.Of("kit/name", ("name", who.Name)), says);
         if (isAway) Material = Colours.Locked;
-        Put(new PictureBox(kit, $"people/{who.Look}/face-1", fills: true), Portrait);
+        this.Meets(kit, who.Unit);
+        Put(new FaceBox(kit, who.Unit, who.Look), Portrait);
         if (at is { } works) Put(new Icon(kit, Signs.Of(works), null), new(Portrait.End - new Vector2(44, 44), new(44, 44)));
         AddChild(new LevelDisc(level is { } own ? (int)own.Hundredths / 100 : who.Level) { Position = new(2, 2), Scale = new(1.15f, 1.15f), UseParentMaterial = isAway });
         if (isAway) Put(new Icon(kit, Signs.Is + "on-a-quest", null), new(Number.GetCenter() - new Vector2(21, 21), new(42, 42)));

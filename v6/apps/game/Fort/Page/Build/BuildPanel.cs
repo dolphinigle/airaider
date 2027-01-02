@@ -8,18 +8,17 @@ using Misfits.Views;
 
 namespace Misfits.Game.Fort.Page.Build;
 
-/// <summary>What the picked building does, makes and costs, at the right side of the Build layer and of the building tree; its last line says what comes next.</summary>
+/// <summary>What the picked building does, makes and costs, at the right side of the Build layer; its last line says what comes next.</summary>
 internal sealed partial class BuildPanel : SidePanel
 {
     private const int Good = 40, GoodsInARow = 8;
 
     /// <param name="picture">Its room as it looks when it is new.</param>
     /// <param name="onPressedPlace">A place was pressed first: it is built there at once.</param>
-    /// <param name="isOnPaper">In the tree. Otherwise it lies dark over the fort.</param>
     /// <param name="does">Builds it there, goes to what has to stand first, or looks inside.</param>
-    public BuildPanel(KitTools kit, BuildingToBuildView view, Line? first, string picture, bool onPressedPlace, Action does, Action closes, bool isOnPaper = false) : base(kit, picture, Line.Of("fort-page/build/not-now"), closes, isOnPaper)
+    public BuildPanel(KitTools kit, BuildingToBuildView view, Line? first, string picture, bool onPressedPlace, Action does, Action closes) : base(kit, picture, Line.Of("fort-page/build/not-now"), closes)
     {
-        (Color ink, Color bad) = isOnPaper ? (Colours.Ink, Colours.Bad) : (Colours.OnDark, Colours.BadOnDark);
+        (Color ink, Color bad) = (Colours.OnDark, Colours.BadOnDark);
         Rows.AddChild(new Words(kit, view.Sign.Name, TextSize.Heading, Weight.Heavy) { Ink = ink, GivesWay = true });
         Rows.AddChild(new Words(kit, view.About, TextSize.Small, Weight.Plain) { Ink = ink, Wraps = true });
         foreach (Named<Units.Skill> skill in view.Skills)
@@ -30,7 +29,7 @@ internal sealed partial class BuildPanel : SidePanel
         }
         foreach (TierGoods tier in view.Goods) Rows.AddChild(Row(new TierBanner(tier.Tier, 30), GoodsOf(kit, tier)));
         Rows.AddChild(Room());
-        if (view.Sign.Price.Count > 0) Rows.AddChild(Prices.Large(kit, view.Sign.Price, isOnPaper));
+        if (view.Sign.Price.Count > 0) Rows.AddChild(Prices.Large(kit, view.Sign.Price));
         Rows.AddChild(Next(kit, view, first, onPressedPlace, does));
     }
 
@@ -39,10 +38,13 @@ internal sealed partial class BuildPanel : SidePanel
         SignState.Locked when view.Sign.Opens is { } opens => new WordButton(kit, opens, does, icon: "states-of-things-and-buildings/locked") { WhyNot = [opens] },
         SignState.Locked => new WordButton(kit, Line.Of("fort-page/build/first", ("building", first!)), does, icon: "states-of-things-and-buildings/locked"),
         SignState.Built => new WordButton(kit, Line.Of("fort-page/build/inside"), does),
-        SignState.Short => new WordButton(kit, Line.Of("fort-page/build/not-yet"), does, Deed.Main, icon: "buttons/build-here") { WhyNot = [Line.Of("stock/short-of", ("what", view.Sign.Price.Where(price => price.IsShort).Select(price => price.Name).Aggregate((one, next) => Line.Of("stock/and-also", ("first", one), ("next", next)))))] },
+        SignState.Short => new WordButton(kit, Line.Of("fort-page/build/not-yet"), does, Deed.Main, icon: "buttons/build-here") { WhyNot = [ShortOf(view.Sign)] },
         _ when onPressedPlace => new WordButton(kit, Line.Of(view.Sign.Tier is null ? "fort-page/build/build" : "fort-page/build/another"), does, Deed.Main, icon: "buttons/build-here"),
         _ => new PressGreen(kit),
     };
+
+    /// <summary>What there isn't enough of.</summary>
+    internal static Line ShortOf(SignView sign) => Line.Of("stock/short-of", ("what", sign.Price.Where(price => price.IsShort).Select(price => price.Name).Aggregate((one, next) => Line.Of("stock/and-also", ("first", one), ("next", next)))));
 
     private static GridContainer GoodsOf(KitTools kit, TierGoods tier)
     {

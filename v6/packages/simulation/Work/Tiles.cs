@@ -63,10 +63,19 @@ internal sealed class Shelf(Reading reading)
     }
 
     /// <summary>What it is made of and isn't there, or not enough to make anything.</summary>
-    public Seq<Key<Good>> Missing(Recipe recipe) => recipe.From.Where((good, one) => this[good] / recipe.Takes[one] <= Amount.Zero).ToSeq();
+    public Seq<Key<Good>> Missing(Recipe recipe)
+    {
+        List<Key<Good>>? missing = null;
+        for (int one = 0; one < recipe.From.Count; one++)
+            if (this[recipe.From[one]] / recipe.Takes[one] <= Amount.Zero) (missing ??= []).Add(recipe.From[one]);
+        return missing?.ToSeq() ?? [];
+    }
 }
 
-/// <summary>Who is there and what work each has left. The least able go first, so the best are left for what only they can do.</summary>
+/// <summary>
+/// Who is there and what work each has left. The least able go first, so the best are left for what only they can do. Asked several times for
+/// every tile of every building, so it goes straight through them.
+/// </summary>
 internal sealed class Hands
 {
     private readonly (Worker Who, Share Left)[] _hands;
@@ -76,9 +85,20 @@ internal sealed class Hands
     public bool AreHere => _hands.Length > 0;
     public Share Left => LeftFor(1);
 
-    public bool AnyoneFor(int level) => _hands.Any(hand => CanDo(hand.Who, level));
+    public bool AnyoneFor(int level)
+    {
+        foreach ((Worker who, _) in _hands)
+            if (CanDo(who, level)) return true;
+        return false;
+    }
 
-    public Share LeftFor(int level) => _hands.Where(hand => CanDo(hand.Who, level)).Aggregate(Share.None, (sum, hand) => sum + hand.Left);
+    public Share LeftFor(int level)
+    {
+        Share sum = Share.None;
+        foreach ((Worker who, Share left) in _hands)
+            if (CanDo(who, level)) sum += left;
+        return sum;
+    }
 
     public Seq<Id<Unit>> Take(Share work, int level)
     {

@@ -1,7 +1,6 @@
 using Godot;
 using Misfits.Core;
 using Misfits.Fort;
-using Misfits.Game.Fort.Page.Build;
 using Misfits.Game.Fort.Page.Held;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
@@ -10,12 +9,13 @@ using Misfits.Views;
 namespace Misfits.Game.Fort.Page.Tree;
 
 /// <summary>
-/// All buildings on one sheet of paper under the top bar, from the company's flag outwards (concept-art.md): in full colour what stands, brown what can be
-/// built, grey with a padlock what waits for another. The picked one tells about itself at the right.
+/// All buildings on one sheet of paper under the top bar, from the company's banner outwards (concept-art.md): in full colour what stands, with its tier, and
+/// what can be built; pale what is closed. The picked one tells about itself at the right.
 /// </summary>
 internal sealed partial class BuildingTree : Control
 {
-    private const float PanelWide = 414, Strip = 48;
+    internal const float PanelWide = 414;
+    private const float Strip = 48;
     private readonly KitTools _kit;
     private readonly FortStage _stage;
     private readonly RoomPictures _rooms;
@@ -25,11 +25,11 @@ internal sealed partial class BuildingTree : Control
     private readonly Dictionary<Key<BuildingKind>, TreeSign> _signs = [];
     private Playing? _playing;
     private BuildView? _view;
-    private TreeFlag? _flag;
+    private TreeBanner? _flag;
     private FlagView? _flagIs;
     private Key<BuildingKind>? _picked;
     private Carving? _carving;
-    private BuildPanel? _panel;
+    private TreePanel? _panel;
 
     /// <param name="builds">Goes to the fort with this sign in hand.</param>
     public BuildingTree(KitTools kit, FortStage stage, Action<Key<BuildingKind>> builds, Action closes)
@@ -58,6 +58,9 @@ internal sealed partial class BuildingTree : Control
         back?.Invoke();
     }
 
+    /// <summary>What is told at the right.</summary>
+    internal TreePanel? Panel => _panel;
+
     public void Play(Playing playing) => _playing = playing;
 
     /// <summary>What stayed the same isn't made anew. The rest is made in the pictures that follow, also while nobody sees it: so it opens at once.</summary>
@@ -84,6 +87,7 @@ internal sealed partial class BuildingTree : Control
         DrawRect(new(Vector2.Zero, Size), Colours.Paper);
         DrawSetTransform(_page.Position, 0, _page.Scale);
         foreach (TreeLine line in TreePlan.Lines) Line(line);
+        Stroke(TreePlan.Flag with { Y = TreePlan.PrestigeRail }, TreePlan.Flag, Colours.Family((int)BuildFamily.Prestige), isOpen: true);
         DrawSetTransform(Vector2.Zero);
     }
 
@@ -91,13 +95,13 @@ internal sealed partial class BuildingTree : Control
     private void LayGround(BuildView view)
     {
         foreach ((string woodcut, Rect2 where) in TreePlan.Woodcuts) _page.AddChild(new Woodcut(woodcut) { Position = where.Position, Size = where.Size });
-        foreach (FamilyView family in view.Families) _page.AddChild(new FamilyName(_kit, family) { Position = TreePlan.Names[family.Family] });
+        foreach (FamilyView family in view.Families) _page.AddChild(new FamilyName(_kit, family, TreePlan.Names[family.Family]));
     }
 
     private void Put(SignView sign)
     {
         if (_signs.Remove(sign.Building, out TreeSign? old)) old.QueueFree();
-        TreeSign node = new(_kit, sign, () => Pick(sign.Building)) { Position = TreePlan.At(sign.Building.Name) - TreeSign.Middle, IsPicked = sign.Building == _picked };
+        TreeSign node = new(_kit, sign, () => Pick(sign.Building), () => GoInside(sign.Building)) { Position = TreePlan.At(sign.Building.Name) - TreeSign.Middle, IsPicked = sign.Building == _picked };
         _signs.Add(sign.Building, node);
         _page.AddChild(node);
     }
@@ -108,10 +112,17 @@ internal sealed partial class BuildingTree : Control
         if (_stage.View?.Flag is { } flag && flag != _flagIs)
         {
             _flag?.QueueFree();
-            _page.AddChild(_flag = new(_kit, _flagIs = flag) { Position = TreePlan.Flag });
+            _page.AddChild(_flag = new(_kit, _flagIs = flag) { Position = TreePlan.Flag - TreeBanner.Whole / 2 });
         }
         // First the one that can be built first.
         Pick(_picked ?? (view.Families.SelectMany(family => family.Signs).FirstOrDefault(sign => sign.State == SignState.CanBuild) ?? view.Families[0].Signs[0]).Building);
+    }
+
+    // From there one comes back to the tree, and from the tree to the fort.
+    private void GoInside(Key<BuildingKind> building)
+    {
+        Back = null;
+        _playing?.Inside(building);
     }
 
     private void LayPanel()
@@ -120,16 +131,12 @@ internal sealed partial class BuildingTree : Control
         _carving?.QueueFree();
         (_panel, _carving) = (null, null);
         if (_picked is not { } picked || _playing?.Game() is not { } game) return;
-        BuildingToBuildView about = game.ToBuild(picked);
-        Key<BuildingKind>? first = about.Sign.First is [var one, ..] ? one : null;
-        string picture = _rooms.Of(picked, about.Sign.Tier ?? 1, isBelow: false, _stage.View!.Season).Key;
-        _panel = new(_kit, about, first is { } needed ? game.BuildingName(needed) : null, picture, onPressedPlace: true, () =>
-        {
-            if (first is { } before) Pick(before);
-            else if (about.Sign.State == SignState.CanBuild) _builds(picked);
-            else _playing.Inside(picked);
-        }, _closes, isOnPaper: true);
-        _carving = new(_kit, new($"carvings/buildings/{picked}", (about.Sign.Tier ?? 1) - 1, 6), Strip, isMirrored: false);
+        TreeDetailsView about = game.TreeDetails(picked);
+        SignView sign = about.Build.Sign;
+        Key<BuildingKind>? first = sign.First is [var one, ..] ? one : null;
+        string picture = _rooms.Of(picked, sign.Tier ?? 1, isBelow: false, _stage.View!.Season).Key;
+        _panel = new(_kit, about, first is { } needed ? game.BuildingName(needed) : null, picture, new(() => { if (first is { } before) Pick(before); else _builds(picked); }, () => GoInside(picked), _closes, _playing.ShowsGood));
+        _carving = new(_kit, new($"carvings/buildings/{picked}", (sign.Tier ?? 1) - 1, 6), Strip, isMirrored: false);
         AddChild(_carving);
         AddChild(_panel);
         Place();

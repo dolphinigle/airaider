@@ -122,13 +122,6 @@ internal sealed partial class Actor : Node2D
         return Math.Clamp(push, least, most);
     }
 
-    /// <summary>In centimetres, of somebody who isn't there yet.</summary>
-    public static float TallOf(Tables tables, string sheet)
-    {
-        Sheet marks = Battle.Sheet.Of(tables, sheet);
-        return (marks.Poses["idle"].Low * marks.Poses["idle"].Size[1] - Math.Max(0, marks.Point("idle", "crown")?.Y ?? 0)) / new Figures(tables).OnSheet(sheet, "idle").PerCentimetre;
-    }
-
     /// <summary>Just over their head as they stand at rest: there their bars are, whatever they do. A beast carries its head far before its feet.</summary>
     public Vector2 Above => Position + _body.Position + new Vector2(_ahead, -_high);
     /// <summary>So far beside their home their bars stand.</summary>

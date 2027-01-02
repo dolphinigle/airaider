@@ -2,6 +2,7 @@ using Godot;
 using Misfits.Calendar;
 using Misfits.Content;
 using Misfits.Core;
+using Misfits.Game.Board;
 using Misfits.Game.Fort;
 using Misfits.Game.Fort.Page;
 using Misfits.Game.Fort.Page.Held;
@@ -28,7 +29,7 @@ namespace Misfits.Game.Screens;
 /// </summary>
 internal sealed partial class OpenGame : Node
 {
-    private const string Company = "Fort Misfits", Roster = "roster", Teaching = "teaching", Captives = "captives";
+    private const string Company = "Fort Misfits", Roster = "roster", Teaching = "teaching", Captives = "captives", MarketLeavesOut = "market-leaves-out";
     /// <summary>So long the fort waits for names and words of people who have just come.</summary>
     private const double LongestWait = 4;
     private static readonly Key<Moment> PutToWork = new("skill/put-to-work");
@@ -86,8 +87,8 @@ internal sealed partial class OpenGame : Node
         _page = new(kit, Go);
         _page.SetAnchorsPreset(Control.LayoutPreset.FullRect);
         // While the week is being worked out nobody is moved: it goes on from the fort as it was.
-        _playing = new(() => _game is { IsWeekPlaying: false } game ? game.Reading : null, Do, SaysToWork, Inside, ShowGood) { Teaches = OpenTeaching, AsksOf = Ask, ToSide = ToSide };
-        (kit.Asks, kit.AsksFoe) = (Ask, Meet);
+        _playing = new(() => _game is { IsWeekPlaying: false } game ? game.Reading : null, Do, SaysToWork, Inside, ShowGood) { Teaches = OpenTeaching, ToSide = ToSide };
+        (kit.Asks, kit.AsksFoe, kit.Meets) = (Ask, Meet, OpenPerson);
         _page.CanPlay(_playing);
         _page.Built += building => { if (_game is { } game) BuiltBox.Open(kit, open, game.Reading.Built(building), () => Inside(building)); };
         ground.AddChild(_page);
@@ -191,6 +192,11 @@ internal sealed partial class OpenGame : Node
         SpokenLine line = all[Random.Shared.Next(all.Count)];
         says(line.Says);
         if (reading.Unit(unit).Voice is { } voice && (moment.Clip ?? line.Expression) is { } clip) _sounds?.Say(voice.Name, clip.Name, cutsIn: true);
+    }
+
+    private void Hear(Shout shout)
+    {
+        if (_game?.Reading.Unit(shout.By).Voice is { } voice && shout.Line.Expression is { } clip) _sounds?.Say(voice.Name, clip.Name, cutsIn: true);
     }
 
     private void Hear(RemarkView by, SpokenLine line)

@@ -80,7 +80,7 @@ internal sealed partial class Hand : Control
                 break;
             case InputEventMouseButton { ButtonIndex: MouseButton.Right, Pressed: true } button when _doing == Doing.Nothing && _ground.PersonAt(button.Position) is { } who:
                 GetViewport().SetInputAsHandled();
-                _ground.Open(who);
+                _kit.Meets(who.Unit);
                 break;
             default:
                 if (_doing != Doing.Holding || !happened.IsActionPressed("ui_cancel")) break;

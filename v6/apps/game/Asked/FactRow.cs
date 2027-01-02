@@ -70,7 +70,7 @@ internal sealed partial class HolderFace : Pressable
     {
         (CustomMinimumSize, Size) = (Whole, Whole);
         float left = (Whole.X - Side) / 2;
-        AddChild(new PictureBox(kit, $"people/{of.Who.Look}/face-1", fills: true) { Position = new(left + 3, 3), Size = new(Side - 6, Side - 6) });
+        AddChild(new FaceBox(kit, of.Who.Unit, of.Who.Look) { Position = new(left + 3, 3), Size = new(Side - 6, Side - 6) });
         if (of.Who.Place is { } works) AddChild(new Icon(kit, Signs.Of(works), null) { CustomMinimumSize = Vector2.Zero, Position = new(left + Side - 32, Side - 32), Size = new(36, 36), MouseFilter = MouseFilterEnum.Ignore });
         if (of.FightsWith is { } skill) AddChild(new Icon(kit, Signs.Of(skill), null) { CustomMinimumSize = Vector2.Zero, Position = new(left - 4, Side - 32), Size = new(36, 36), MouseFilter = MouseFilterEnum.Ignore });
         _makesDo = of.MakesDo;

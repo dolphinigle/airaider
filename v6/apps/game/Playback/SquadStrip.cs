@@ -3,6 +3,7 @@ using Misfits.Core;
 using Misfits.Game.Battle;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
+using Misfits.Units;
 using Misfits.Views;
 
 namespace Misfits.Game.Playback;
@@ -23,6 +24,10 @@ internal sealed partial class SquadStrip : Control
     private Amount _was;
     private readonly WinRing _ring;
     private readonly Control _right = new() { MouseFilter = MouseFilterEnum.Ignore };
+
+    /// <summary>Whose card is there.</summary>
+    /// <param name="at">On the screen.</param>
+    public Id<Unit>? GoerAt(Vector2 at) => IsVisibleInTree() ? _cards.FirstOrDefault(card => card.GetGlobalRect().HasPoint(at))?.Who : null;
 
     public SquadStrip(KitTools kit, QuestShow show, Tally tally, Action goesOn)
     {

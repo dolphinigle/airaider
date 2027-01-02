@@ -24,12 +24,12 @@ internal sealed partial class JobsPage : Screen<FortPageView>, IOpenPage
     /// <summary>What stands in the blank end of a family's row.</summary>
     private static readonly Dictionary<BuildFamily, string> Woodcuts = new()
     {
-        [BuildFamily.Farmland] = "tree-orchard",
+        [BuildFamily.Farmland] = "tree-windmill",
         [BuildFamily.Industry] = "tree-forge",
-        [BuildFamily.Morale] = "tree-washing",
+        [BuildFamily.Morale] = "tree-hearth",
         [BuildFamily.Prestige] = "tree-ship",
-        [BuildFamily.Thralls] = "tree-tower",
-        [BuildFamily.Others] = "tree-road",
+        [BuildFamily.Thralls] = "tree-dungeon",
+        [BuildFamily.Others] = "tree-wagon",
     };
 
     private readonly KitTools _kit;

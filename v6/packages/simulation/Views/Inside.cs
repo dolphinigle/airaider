@@ -41,6 +41,10 @@ public sealed record InsideView(Key<BuildingKind> Building, Line Name, Line Abou
     public ArsenalView? Arsenal { get; init; }
     /// <summary>None: nobody asks for anything here.</summary>
     public ContractsView? Contracts { get; init; }
+    /// <summary>The menu that holds what this building is there for; its own sheet has only the upgrades then.</summary>
+    public Goes? Leads { get; init; }
+    /// <summary>None: nobody looks for people here.</summary>
+    public SearchView? Search { get; init; }
 }
 
 /// <param name="Without">Of those who should have one.</param>
@@ -77,6 +81,8 @@ public static class InsideShown
             WarRoom = Has<OpensBoard>() ? reading.WarRoomView() : null,
             Arsenal = Has<OpensBattleItems>() ? reading.ArsenalView() : null,
             Contracts = Has<BringsSideQuests>() ? reading.ContractsView(building) : null,
+            Search = reading.SearchView(building),
+            Leads = Has<SellsGoods>() ? Goes.Market : null,
         };
 
         bool Has<T>() where T : Ability => reading.Def(building).Can.OfType<T>().Any();

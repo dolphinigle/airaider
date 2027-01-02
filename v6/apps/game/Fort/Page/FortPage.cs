@@ -79,7 +79,7 @@ public sealed partial class FortPage : Screen<FortPageView>
 
     public override void _Ready()
     {
-        foreach (Control part in new Control[] { _stage, _names, _jobs, _toggles, _data, _build, _music, _tray, _allJobs, _goods, _toggleGoods, _endWeek, new Chains(this), _menu }.Concat(_layers.Values).Concat([_tree, _bar])) AddChild(part);
+        foreach (Control part in new Control[] { _stage, _names, _jobs, _toggles, _data, _build, _music, _tray, _allJobs, _goods, _toggleGoods, _endWeek, new BoardChains(this), _menu }.Concat(_layers.Values).Concat([_tree, _bar])) AddChild(part);
         if (_hand is not null) AddChild(_hand);
         _tray.HeightChanged += Place;
         Resized += Place;
@@ -336,34 +336,18 @@ public sealed partial class FortPage : Screen<FortPageView>
 
     private static void Lie(Control part, Rect2 where) => (part.Position, part.Size) = (where.Position, where.Size);
 
-    /// <summary>The two short chains the board hangs from.</summary>
-    private sealed partial class Chains : Control
+    /// <summary>What the board hangs from.</summary>
+    private sealed partial class BoardChains : Control
     {
-        private const int Links = 4;
-        private const float LinkHigh = 15;
         private readonly FortPage _page;
 
-        public Chains(FortPage page)
+        public BoardChains(FortPage page)
         {
             (_page, MouseFilter, TextureFilter) = (page, MouseFilterEnum.Ignore, TextureFilterEnum.LinearWithMipmaps);
             page._endWeek.Resized += QueueRedraw;
         }
 
-        public override void _Draw()
-        {
-            Rect2 board = new(_page._endWeek.Position, _page._endWeek.Size);
-            foreach (Vector2 ring in new[] { WoodenBoard.LeftRing, WoodenBoard.RightRing })
-            {
-                float from = TopBar.High - 1, to = board.Position.Y + board.Size.Y * ring.Y;
-                for (int link = 0; link < Links; link++)
-                {
-                    // Every second link is seen from its side. The last one goes through the ring.
-                    Texture2D drawn = Printed.Of(link % 2 == 1 ? "link-side" : "link-front");
-                    Vector2 size = drawn.GetSize() * LinkHigh / drawn.GetHeight();
-                    DrawTextureRect(drawn, new(new Vector2(board.Position.X + board.Size.X * ring.X, Mathf.Lerp(from, to, (float)link / (Links - 1))) - size / 2, size), false);
-                }
-            }
-        }
+        public override void _Draw() => Chains.Draw(this, new(_page._endWeek.Position, _page._endWeek.Size), from: TopBar.High - 1);
     }
 
     /// <summary>What music is playing, above the cards at the right end: white with a dark edge, no box (point 4152).</summary>

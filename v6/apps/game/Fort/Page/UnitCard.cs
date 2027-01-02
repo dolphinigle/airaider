@@ -27,6 +27,7 @@ internal sealed partial class UnitCard : Pressable
         CustomMinimumSize = Size = new(side, side);
         (PivotOffset, TextureFilter) = (Size / 2, TextureFilterEnum.LinearWithMipmaps);
         if (card.IsHurt) Material = Colours.Locked;
+        this.Meets(kit, card.Unit);
 
         Rect2 face = new Rect2(Vector2.Zero, Size).Grow(-Edge), band = new(face.Position.X, face.End.Y - Line, face.Size.X, Line);
         string number = card.Lacks(sort) ? "-" : Numbers.Rounded(NumberFor(card, sort));
@@ -34,7 +35,7 @@ internal sealed partial class UnitCard : Pressable
         bool isOneLine = Words.WidthOf(card.Name, TextSize.Small, Weight.Heavy) * LeastOfName <= free;
         Rect2 over = isOneLine ? band : new(band.End.X - stat, band.Position.Y - Line, stat, Line);
 
-        Put(new PictureBox(kit, $"people/{card.Look}/face-1", fills: true), face);
+        Put(new FaceBox(kit, card.Unit, card.Look), face);
         Put(new ColorRect { Color = Colours.Shade with { A = .8f } }, band);
         if (!isOneLine) Put(new ColorRect { Color = Colours.Shade with { A = .8f } }, over);
         if (card.Place is { } works) Put(new Icon(kit, Signs.Of(works), null), new(band.Position - new Vector2(1, Works - 1), new(Works, Works)));

@@ -129,7 +129,7 @@ internal abstract partial class MemoryFrame : Pressable
         {
             MemoryShown.OfStory story => new PictureBox(Kit, StoryPicture.OrStandIn(Kit, story.Story.Picture), fills: true),
             MemoryShown.OfPlace place => new PictureBox(Kit, NoticePicture.RoomOf(Kit, place.Where, Memory.Season), fills: true),
-            MemoryShown.OfPerson person => new PictureBox(Kit, $"people/{person.Who.Look}/face-1", fills: true),
+            MemoryShown.OfPerson person => new FaceBox(Kit, person.Who.Unit, person.Who.Look),
             MemoryShown.OfAward won => new AwardFrame(Kit, won.Award, won.Who),
             MemoryShown.OfSkill skill => new Icon(Kit, Signs.Of(skill.Skill), null),
             MemoryShown.OfGood good => new Icon(Kit, "goods/" + good.Good, null),

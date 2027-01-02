@@ -47,6 +47,12 @@ public static class Colours
         Shader = new() { Code = "shader_type canvas_item; void fragment() { float grey = dot(COLOR.rgb, vec3(.3, .59, .11)); COLOR.rgb = mix(vec3(grey), vec3(.9, .85, .74), .35); }" },
     };
 
+    /// <summary>Lies over what can't be used for a while, and takes the colour and half the strength of all that is under it.</summary>
+    public static readonly ShaderMaterial Faded = new()
+    {
+        Shader = new() { Code = "shader_type canvas_item; uniform sampler2D under : hint_screen_texture, filter_nearest; void fragment() { vec3 seen = texture(under, SCREEN_UV).rgb; float grey = dot(seen, vec3(.3, .59, .11)); COLOR = vec4(mix(vec3(grey), vec3(.95, .9, .8), .42), 1.); }" },
+    };
+
     // The families of buildings, in their order on the shelf: lines and names on the paper of the tree.
     private static readonly Color[] Families = [Of(0x8a5a00), Of(0x3f6b26), Of(0x8a4320), Of(0x6d3c86), Of(0x2c568a), Of(0x7a2620), Of(0x3f3d42)];
 

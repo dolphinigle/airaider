@@ -65,7 +65,7 @@ internal sealed partial class StoryPopup : Control
         _stars = top - 6;
         top += StarSize + 4;
         Words? text = story.Words.Text is { } says ? new(says, TextSize.Strong) { Wraps = true, Align = HorizontalAlignment.Center } : null;
-        RemarkBox? remark = story is { By: { } by, Says: { } line } ? new(_kit, by.Look, line, Face) : null;
+        RemarkBox? remark = story is { By: { } by, Says: { } line } ? new(_kit, by, line, Face) : null;
         float people = story.HasPeople ? StoryPicture.Under : 0, below = Edge + people + (text is null ? 0 : text.HighAt(wide) + Gap) + (remark is null ? 0 : remark.HighAt(wide) + Gap);
         Under(story.Picture(), Math.Min(wide * PictureShape, High - top - below));
         top += people;

@@ -22,11 +22,12 @@ internal abstract class ContentKind(string path)
 
 internal sealed class ContentKind<TDef>(string path, bool isSingle = false) : ContentKind(path) where TDef : class, IRow<TDef>
 {
-    private const string KeyField = "key", WorthField = "worth";
+    private const string KeyField = "key", WorthField = "worth", Name = "name";
     private static readonly PropertyInfo[] FromBalance = [.. typeof(TDef).GetProperties().Where(field => field.IsDefined(typeof(FromBalanceAttribute)))];
     private readonly Dictionary<Key<TDef>, TDef> _byKey = [];
     private readonly SortedDictionary<Key<TDef>, Source> _sources = [];
     private readonly HashSet<string> _named = [];
+    private Dictionary<Key<TDef>, Line>? _names;
 
     public Seq<TDef> Rows { get; private set; } = [];
     public override Type Def => typeof(TDef);
@@ -34,6 +35,10 @@ internal sealed class ContentKind<TDef>(string path, bool isSingle = false) : Co
     public override bool Has(string key) => _named.Contains(key);
     public TDef Only => isSingle ? Rows[0] : throw new InvalidOperationException($"{Path} has many rows: it was added by Content, not by Numbers.");
     public TDef? Find(Key<TDef> key) => _byKey.GetValueOrDefault(key);
+
+    /// <summary>The text its name stands in. Asked for all the time, so each is made once; two threads that both make them make the same.</summary>
+    public Line NameOf(Key<TDef> key) => (_names ??= Rows.ToDictionary(row => row.Key, row => WordOf(row.Key, Name))).GetValueOrDefault(key) ?? WordOf(key, Name);
+    public Line WordOf(Key<TDef> key, string word) => Line.Of($"{Path}/{key}/{word}");
     public TDef Row(Key<TDef> key) => Find(key) ?? throw new InvalidOperationException($"There is no {Path}/{key}.");
 
     public override void Load(ContentFiles files, Balance balance, JsonSerializerOptions form, List<Fault> faults)

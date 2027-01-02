@@ -25,4 +25,19 @@ public sealed class FiguresTests
         Assert.Equal(down, frame.Neck.Y, .01f);
         Assert.True(frame.Neck.Y < frame.Chest.Y && frame.Chest.Y < frame.Waist.Y);
     }
+
+    private sealed class Sheets : IMediaSource
+    {
+        public MediaFile? Find(string key) => new(0, 0, () => Encoding.UTF8.GetBytes(key == "marks/sizes"
+            ? "{\"enemies/dragon-a\": 1.5}"
+            : "{\"poses\": {\"idle\": {\"box\": [0, 0, 200, 400], \"low\": 0.95, \"points\": {}}}}"));
+    }
+
+    [Fact]
+    public void AnEnemyIsAsLargeAsItsKindAndAnEnvoyAsDrawn()
+    {
+        Figures figures = new(new(new Sheets()));
+        Assert.Equal(1.5f, figures.OnSheet("enemies/dragon-a", "idle").PerCentimetre);
+        Assert.Equal(2.06f, figures.OnSheet("envoys/bazaar-man1", "idle").PerCentimetre);
+    }
 }

@@ -66,7 +66,7 @@ The Gate view has sizes of its own, below. The same numbers are in `lands.json`.
 
 ## The land close up: how v6 draws the new pictures (pt 4433)
 
-**The same land, sharp enough for one room over the whole screen.** Each land and season is its accepted painting, painted again piece by piece. What it is, where it lies and how it moves stay as they were; only the pictures are larger and come in pieces. Accepted on the Taiga in summer: [the page](https://claude.ai/artifact/SxSCTADm8ySXvx2AZrtvN6).
+**The same land, sharp enough for one room over the whole screen.** Each land and season is its accepted painting, painted again piece by piece. What it is, where it lies and how it moves stay as they were; only the pictures are larger and come in pieces. Accepted on the Taiga in summer: [the page](https://claude.ai/artifact/SxSCTADm8ySXvx2AZrtvN6). All 56 lands and seasons are drawn (2 January 2027): [all of them, with the fort](https://claude.ai/artifact/N4T54xrCCGLWPCVNdeZipp).
 
 **Files:** assets `v6/land-near/<land>-<season>/`: WebP pictures and **`near.json`, the only list the game reads for it.** A file named `land/...` there is one of the old pictures, in `v6/land`. They lie outside `v6/land` so that the packer leaves them out until the game draws them; it then needs a set for them (without `look/`), and the old pictures that no `near.json` names can go. `lands.json` keeps what is not about pictures (weathers, the Gate view, winter roofs).
 
@@ -97,7 +97,7 @@ The Gate view has sizes of its own, below. The same numbers are in `lands.json`.
 
 The hour, the weather and fog come after that, as now.
 
-**Memory:** a land and season is about 9 to 26 MB on the disk, but 400 to 550 MB once unpacked with mipmaps (a quarter of that in BC7). Load a piece when it comes into view, let it go a while after it has left, and give every picture mipmaps. At the widest view all pieces are in view at once: a half-size copy of each is enough there.
+**Memory:** a land and season is about 7 to 25 MB on the disk, all 56 are 738 MB, but 400 to 550 MB once unpacked with mipmaps (a quarter of that in BC7). Load a piece when it comes into view, let it go a while after it has left, and give every picture mipmaps. At the widest view all pieces are in view at once: a half-size copy of each is enough there.
 
 **Size:** behind the fort nothing grows past zoom 3, as the game has it; the pieces are drawn for that.
 

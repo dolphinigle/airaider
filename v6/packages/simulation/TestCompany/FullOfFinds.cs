@@ -17,6 +17,7 @@ public static class FullOfFinds
         TestGame game = YoungCompany.New();
         game.Do(change =>
         {
+            change.Build(new("inn"));
             Reading now = change.Now;
             Source quest = new(now.NameOf(now.Board()[0].Place), WeWereThere: true), inn = new(now.NameOf(new Key<BuildingKind>("inn")), WeWereThere: false) { Building = new("inn") },
                 elves = new(Line.Of("factions/gift", ("faction", now.NameOf(new Key<Factions.Faction>("elven-woods")))), WeWereThere: false) { Giver = "elven-woods" }, prestige = new(Line.Of("prestige/rung", ("at", Amount.Of(143))), WeWereThere: false);

@@ -50,6 +50,12 @@ internal sealed partial class BoardPage(KitTools kit, Playing playing, QuestAnsw
     /// <summary>The drawer of this side quest.</summary>
     public void OpenSide(Id<SideQuest> quest) => _sides.Open(quest);
 
+    /// <summary>The squad has just been sent: they walk to the quest on the map.</summary>
+    public void March(SquadSheet sheet)
+    {
+        if (sheet.Notice.Point is { } point) _map.March(sheet.Seats.Select(seat => seat.Who).OfType<SquadMember>().Select(who => who.Look), point, Sharpness);
+    }
+
     /// <summary>Escape: first the drawer.</summary>
     public bool StepBack() => _sides.Close();
 
@@ -62,11 +68,13 @@ internal sealed partial class BoardPage(KitTools kit, Playing playing, QuestAnsw
         if (before?.Planned != View.Planned && View.Notices.Index().FirstOrDefault(one => one.Item.Id == View.Planned) is { Item: not null } planned) _list?.Reveal(planned.Index);
     }
 
+    private float Sharpness => GetViewport().GetStretchTransform().Scale.X;
+
     private void Fill(Control row, int number)
     {
         if (!HasView || playing.Game() is not { } game) return;
         QuestNotice notice = View.Notices[number];
-        ((NoticeSlot)row).Show(notice, View.Season, answers.Chance(notice.Id).Last, View.Planned == notice.Id, skill => game.NameOf(skill), GetViewport().GetStretchTransform().Scale.X);
+        ((NoticeSlot)row).Show(notice, View.Season, answers.Chance(notice.Id).Last, View.Planned == notice.Id, skill => game.NameOf(skill), Sharpness, View.Notices.Any(one => one.IsReady));
     }
 
     private void Place()

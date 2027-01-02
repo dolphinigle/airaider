@@ -32,6 +32,7 @@ internal abstract partial class PersonPaper : Pressable
         _strip = new(kit, StripOf(Units.Standing.Merc, Star.Lowest), StripWide, isMirrored: false);
         foreach (Control part in new[] { _strip, Under, picture, Between, _signs, Over }) AddChild(part);
         Resized += () => { if (Person is not null) Fill(); };
+        this.Opens(kit, () => { if (Person is { } person) kit.Meets(person.Unit); });
     }
 
     protected internal PersonView? Person { get; private set; }

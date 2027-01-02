@@ -2,6 +2,7 @@ using Misfits.Calendar;
 using Misfits.Core;
 using Misfits.Epithets;
 using Misfits.Fight;
+using Misfits.Finds;
 using Misfits.Needs;
 using Misfits.Retirement;
 using Misfits.Stock;
@@ -12,14 +13,14 @@ namespace Misfits.Views;
 /// <summary>Everything about one person, for their own page (concept-art.md, "A unit's own page"). What stands in lists of them is in <see cref="Who"/>.</summary>
 /// <param name="Epithet">None: they have none.</param>
 /// <param name="Character">What they are like in a word or two: their archetype, of a thrall or captive how they bear it.</param>
-/// <param name="Since">When they came, were converted, enthralled or taken (4127).</param>
+/// <param name="Since">When they came, were converted, enthralled or taken (4127). None: they aren't ours yet.</param>
 /// <param name="Height">In centimetres.</param>
-/// <param name="Spirits">None: a captive has neither Morale nor Terror.</param>
+/// <param name="Spirits">None: a captive has neither Morale nor Terror, nor has who isn't ours yet.</param>
 /// <param name="Attack">None: a captive doesn't fight for us.</param>
 /// <param name="Wage">None: they get none.</param>
 /// <param name="Skills">As in <see cref="PersonView.Skills"/>, each with how far it is.</param>
 /// <param name="Deeds">What can be done with them, each with its reason where it can't.</param>
-public sealed record PersonPageView(PersonView Who, Said? Epithet, Line Character, Line Since, int Height, Line Body, SpiritsPageView? Spirits, AttackView? Attack, Amount? Hp, Amount? Wage, Seq<SkillLine> Skills, Seq<WoundLine> Wounds, Seq<PersonDeed> Deeds);
+public sealed record PersonPageView(PersonView Who, Said? Epithet, Line Character, Line? Since, int Height, Line Body, SpiritsPageView? Spirits, AttackView? Attack, Amount? Hp, Amount? Wage, Seq<SkillLine> Skills, Seq<WoundLine> Wounds, Seq<PersonDeed> Deeds);
 
 /// <summary>Morale or Terror with all that makes it.</summary>
 /// <param name="Needed">For the level they have. Less: they work below it.</param>
@@ -41,7 +42,7 @@ public sealed record SkillLine(SkillView Skill, Share ToNext, int? Cap);
 
 public sealed record WoundLine(Line Name, Star Star, Topic Is);
 
-public enum DeedKind { Leaves, GoesFree, Stays, Retires }
+public enum DeedKind { Leaves, GoesFree, Stays, Retires, Joins, IsCaptured, IsTurnedAway, IsAskedToWait }
 
 public sealed record PersonDeed(DeedKind Kind, Command Does, Line? WhyNot);
 
@@ -50,15 +51,21 @@ public static class PersonPageShown
     private const int MillisecondsInAHundredth = 10, MillisecondsInASecond = 1000;
     private static readonly Derived<Id<Unit>, PersonPageView> One = new("a person's page", View);
 
+    /// <summary>They are one of the company, or a captive of it.</summary>
+    public static bool HasPage(this Reading reading, Id<Unit> unit) => reading.Roster().Concat(reading.CaptiveList()).Any(one => one.Unit == unit);
+
     public static PersonPageView PersonPage(this Reading reading, Id<Unit> unit) => reading.Get(One, unit);
 
     private static PersonPageView View(Reading reading, Id<Unit> id)
     {
         Unit unit = reading.Unit(id);
-        bool isCaptive = unit.Standing == Standing.Captive;
+        // Whoever isn't one of us yet is shown as what they will be.
+        bool isOurs = unit.Standing != Standing.Unmet;
+        Standing standing = isOurs ? unit.Standing : unit.MadeAs;
+        bool isCaptive = standing == Standing.Captive;
         return new(reading.PersonView(id), reading.EpithetOf(id) is { } earned ? new OwnEpithet(id, earned.Epithet) : null,
-            unit.Standing == Standing.Merc ? reading.NameOf(unit.Archetypes[0]) : reading.NameOf(reading.DispositionOf(id)), Since(reading, unit), unit.Height, reading.NameFor(unit.Body, unit.Gender),
-            isCaptive ? null : Spirits(reading, unit), isCaptive ? null : Attack(reading, id), isCaptive ? null : reading.FighterOf(id).MaxHp, reading.WageOf(id) is var wage && wage > Amount.Zero ? wage : null,
+            standing == Standing.Merc ? reading.NameOf(unit.Archetypes[0]) : reading.NameOf(reading.DispositionOf(id)), isOurs ? Since(reading, unit) : null, unit.Height, reading.NameFor(unit.Body, unit.Gender),
+            isCaptive || !isOurs ? null : Spirits(reading, unit), isCaptive ? null : Attack(reading, id), isCaptive ? null : reading.FighterOf(id).MaxHp, reading.WageOf(id) is var wage && wage > Amount.Zero ? wage : null,
             reading.PersonView(id).Skills.Select(skill => Learned(reading, id, skill)).ToSeq(), reading.WoundsOf(id).Select(wound => new WoundLine(Wounds.NameOf(wound), wound.Star, new Topic.OfInjury(wound.Kind, wound.Star, wound.Name))).ToSeq(), Deeds(reading, id));
     }
 
@@ -111,8 +118,14 @@ public static class PersonPageShown
             Dismiss => new PersonDeed(DeedKind.Leaves, choice.Command, choice.Refused?.Why),
             LetGo => new PersonDeed(DeedKind.GoesFree, choice.Command, choice.Refused?.Why),
             Stay => new PersonDeed(DeedKind.Stays, choice.Command, choice.Refused?.Why),
+            Hire => new PersonDeed(DeedKind.Joins, choice.Command, choice.Refused?.Why),
+            Capture => new PersonDeed(DeedKind.IsCaptured, choice.Command, choice.Refused?.Why),
+            TurnAway => new PersonDeed(DeedKind.IsTurnedAway, choice.Command, choice.Refused?.Why),
+            UndoTurnAway => new PersonDeed(DeedKind.IsAskedToWait, choice.Command, choice.Refused?.Why),
             _ => null,
         }).OfType<PersonDeed>()];
+        // Whoever was turned away is taken in only once they are asked to wait after all.
+        if (all.Any(deed => deed.Kind == DeedKind.IsAskedToWait)) return all.Where(deed => deed.Kind == DeedKind.IsAskedToWait).ToSeq();
         bool canRetire = all.Any(deed => deed is { Kind: DeedKind.Retires, WhyNot: null });
         return all.Where(deed => deed.Kind != (canRetire ? DeedKind.Leaves : DeedKind.Retires)).ToSeq();
     }

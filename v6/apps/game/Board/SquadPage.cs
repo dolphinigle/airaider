@@ -20,12 +20,13 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
     private readonly KitTools _kit;
     private readonly Playing _playing;
     private readonly QuestAnswers _answers;
-    private readonly Action _people;
+    private readonly Action<SquadSheet> _sent;
     private readonly PictureBox _wood;
     private readonly Ornament _bar, _frame;
     private readonly SignButton _close;
     private readonly WordButton _clear, _auto, _send;
     private const int TabGap = 8;
+    private const double StampIsSeen = .6;
     private readonly HBoxContainer _tabs = new() { ClipContents = true, MouseFilter = MouseFilterEnum.Pass };
     private readonly NoticeCard _notice;
     private readonly Control _middle = new() { MouseFilter = MouseFilterEnum.Ignore };
@@ -33,38 +34,46 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
     private readonly SquadPicker _picker;
     private readonly ItemsPanel _items;
     private readonly Hand _hand;
+    private readonly ItemHand _itemHand;
     private readonly List<SeatColumn> _seats = [];
+    /// <summary>Over everything while they leave: a press anywhere ends it.</summary>
+    private readonly Control _skip = new() { Visible = false };
     private SquadStage? _stage;
     private RouteRow? _route;
 
-    public SquadPage(KitTools kit, Playing playing, QuestAnswers answers, Action people, Action back)
+    public SquadPage(KitTools kit, Playing playing, QuestAnswers answers, Action<SquadSheet> sent, Action back)
     {
-        (_kit, _playing, _answers, _people) = (kit, playing, answers, people);
+        (_kit, _playing, _answers, _sent) = (kit, playing, answers, sent);
         _wood = new(kit, BoardPage.Wood, fills: true);
         (_bar, _frame) = (new(kit, "seat-bar"), new(kit, "map-frame") { ZIndex = 1 });
         _close = new(kit, "cross", Line.Of("kit/close"), back);
         _clear = new(kit, Line.Of("board/clear"), () => playing.Does(new ClearSquad()));
         _auto = new(kit, Line.Of("board/auto-pick"), Fill);
-        _send = new(kit, Line.Of("board/send"), back, Deed.Main, ButtonSize.Large);
+        _send = new(kit, Line.Of("board/send"), Send, Deed.Main, ButtonSize.Large);
         _notice = new(kit, _ => { }) { HasChance = false };
         _win = new(kit, null, Line.Of("board/win"));
         _hurt = new(kit, "quest-and-route/injury-chance", Line.Of("board/injury"));
         _picker = new(kit, columns: 4);
-        _items = new(kit, playing, () => OpenItems(null)) { Visible = false };
+        _itemHand = new(kit, playing, Ask);
+        _items = new(kit, playing, _itemHand, () => OpenItems(null)) { Visible = false };
         _hand = new(kit, new SquadMoves(this, _picker, playing));
         _tabs.AddThemeConstantOverride("separation", TabGap);
     }
 
     public override void _Ready()
     {
-        foreach (Control part in new Control[] { _wood, _close, _tabs, _notice, _bar, _middle, _frame, _win, _hurt, _clear, _auto, _send, _picker, _items, _hand }) AddChild(part);
+        foreach (Control part in new Control[] { _wood, _close, _tabs, _notice, _bar, _middle, _frame, _win, _hurt, _clear, _auto, _send, _picker, _items, _hand, _skip }) AddChild(part);
+        _skip.GuiInput += happened =>
+        {
+            if (happened is InputEventMouseButton { Pressed: true }) Sent();
+        };
         Resized += Place;
         Place();
     }
 
     public void ShowNow(Reading game)
     {
-        if (game.SquadSheet() is not { } sheet) return;
+        if (IsLeaving || game.SquadSheet() is not { } sheet) return;
         if (!Show(sheet) && HasView) Place();
         Answer<QuestChance?> chance = _answers.Chance(sheet.Notice.Id);
         _win.Show(chance.Last?.Won, chance.IsKnown);
@@ -83,6 +92,11 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
     /// <summary>Escape: first the battle items.</summary>
     public bool StepBack()
     {
+        if (IsLeaving)
+        {
+            Sent();
+            return true;
+        }
         if (!_items.Visible) return false;
         OpenItems(null);
         return true;
@@ -95,7 +109,6 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
         if (place is { } seat) _items.For(seat);
     }
 
-    internal void GoToPeople() => _people();
     internal bool IsInSquad(Id<Unit> unit) => HasView && View.Notice.Squad.Contains(unit);
     /// <param name="at">On the screen.</param>
     internal SeatColumn? SeatAt(Vector2 at) => _seats.Find(seat => seat.GetGlobalRect().HasPoint(at));
@@ -105,6 +118,13 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
     internal void Ask(SeatColumn? over)
     {
         foreach (SeatColumn seat in _seats) seat.IsAsked = seat == over;
+    }
+
+    /// <summary>A battle item is held: whoever could take it glows.</summary>
+    private void Ask(Func<int, bool>? takes)
+    {
+        foreach (SeatColumn seat in _seats) seat.IsAsked = seat.Seat is { } of && takes?.Invoke(of.Place) == true;
+        _items.Ask(takes);
     }
 
     protected override void Lay(SquadSheet? before)
@@ -121,11 +141,40 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
         }
         while (_seats.Count < View.Seats.Count)
         {
-            SeatColumn seat = new(_kit, place => OpenItems(place));
+            SeatColumn seat = new(_kit, _itemHand, place => OpenItems(place));
             _seats.Add(seat);
             _middle.AddChild(seat);
         }
         Place();
+    }
+
+    private bool IsLeaving => _skip.Visible;
+
+    /// <summary>They cheer, one of them shouts, they walk out and the notice is stamped: about four seconds.</summary>
+    internal async void Send()
+    {
+        OpenItems(null);
+        _skip.Visible = true;
+        Shout? shout = await _answers.Shouts();
+        if (!IsInstanceValid(this) || !IsLeaving || _stage is not { } stage) return;
+        // The route makes room for what is said.
+        _route?.GetParent<Control>().Hide();
+        stage.Leave(shout, _answers.Hears, () =>
+        {
+            _notice.Send();
+            GetTree().CreateTimer(StampIsSeen).Timeout += () =>
+            {
+                if (IsInstanceValid(stage) && stage == _stage) Sent();
+            };
+        });
+    }
+
+    private void Sent()
+    {
+        (_skip.Visible, _notice.IsSent) = (false, false);
+        _stage?.QueueFree();
+        _stage = null;
+        _sent(View);
     }
 
     private void Fill()
@@ -146,7 +195,7 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
     {
         if (!IsInsideTree() || Size.X <= 0) return;
         float middle = Edge + NoticeCard.Whole.X + Gap, seats = 3 * SeatColumn.Whole.X + 2 * SeatGap, right = middle + seats + Gap, seatTop = Size.Y - BarHigh - SeatColumn.Whole.Y, stageHigh = seatTop - HeadHigh - 10;
-        _wood.Size = Size;
+        (_wood.Size, _skip.Size) = (Size, Size);
         (_bar.Position, _bar.Size) = (new(middle - 6, Size.Y - BarHigh + 2), new(seats + 12, BarHigh - 6));
         (_frame.Position, _frame.Size) = (new(middle, HeadHigh), new(seats, stageHigh));
         (_close.Position, _close.Size) = (new(Size.X - Edge - BoardPage.CloseSide, 3), new(BoardPage.CloseSide, BoardPage.CloseSide));

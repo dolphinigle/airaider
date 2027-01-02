@@ -7,8 +7,10 @@ using Misfits.Game.Board;
 using Misfits.Game.Fort.Page.AllJobs;
 using Misfits.Game.Fort.Page.Goods;
 using Misfits.Game.Fort.Page.Inside;
+using Misfits.Game.Fort.Page.Stall;
 using Misfits.Game.Fortune;
 using Misfits.Game.Fortune.Reveal;
+using Misfits.Game.Fortune.Stays;
 using Misfits.Game.Kit.Layers;
 using Misfits.Game.Paper;
 using Misfits.Game.Paper.Calendar;
@@ -64,24 +66,28 @@ internal sealed partial class OpenGame
             case Goes.Menu: Menu(); break;
             case Goes.Jobs: OpenPage(() => new JobsPage(_kit, _playing, Go, _open.CloseTop)); break;
             case Goes.Goods: OpenPage(() => new GoodsPage(_kit, _playing, Go, _open.CloseTop)); break;
-            case Goes.People: OpenPage(() => new RosterPage(_kit, _playing, game.Desk.Get(Roster, KeptList.From(PeopleListState.AtFirst)).State, left => game.Desk.Set(Roster, KeptList.From(left)), OpenPerson, Go, _open.CloseTop)); break;
+            case Goes.People: OpenPage(() => new RosterPage(_kit, _playing, game.Desk.Get(Roster, KeptList.From(PeopleListState.AtFirst)).State, left => game.Desk.Set(Roster, KeptList.From(left)), Meet, Go, _open.CloseTop)); break;
             case Goes.Teaching: OpenTeaching(null); break;
             case Goes.Relics: OpenPage(() => new RelicsPage(_kit, _open, _playing, (item, relic) => OpenPage(() => new InventoryPage(_kit, _open, _playing, Go, _open.CloseTop, (item, relic))), Go, _open.CloseTop)); break;
             case Goes.Inventory: OpenPage(() => new InventoryPage(_kit, _open, _playing, Go, _open.CloseTop)); break;
             case Goes.Morale: OpenSpirits(Units.Standing.Merc); break;
             case Goes.Terror: OpenSpirits(Units.Standing.Thrall); break;
             case Goes.Captives: OpenPage(() => new CaptivesPage(_kit, _playing, game.Desk.Get(Captives, KeptList.From(CaptivesPage.AtFirst)).State, left => game.Desk.Set(Captives, KeptList.From(left)), Go, _open.CloseTop)); break;
-            case Goes.Quests: OpenPage(() => new QuestsPage(_kit, _playing, new(quest => _game!.Ask(Chances.OfCard, quest), quest => _game!.Ask(Fitting.OfCard, quest)), Go, _open.CloseTop)); break;
+            case Goes.Quests: OpenPage(() => new QuestsPage(_kit, _playing, new(quest => _game!.Ask(Chances.OfCard, quest), quest => _game!.Ask(Fitting.OfCard, quest), () => Shout.Of(_game!.Reading, _words), Hear), Go, _open.CloseTop)); break;
             // Once a year lies in the cellar, all of them are there, this week's with them.
             case Goes.Newspaper when game.Reading.HasOldPapers(): OpenPage(() => new OldPapersPage(_kit, _paper, week => OpenPaper(week), _open.CloseTop)); break;
             case Goes.Newspaper: OpenPaper(null); break;
             case Goes.Calendar: OpenPage(() => new CalendarPage(_kit, _paper, week => OpenPaper(week), _open.CloseTop)); break;
             case Goes.WeekReport: OpenReport(Line.Of("report/back"), _open.CloseTop); break;
-            case Goes.EndWeek: OpenPage(() => new EndWeekPage(_kit, new(_playing, Go, OpenPerson), quest => _game!.Ask(Chances.OfCard, quest).Last, EndTheWeek, _open.CloseTop)); break;
-            case Goes.Fortune: OpenPage(() => new FortunePage(_kit, _playing, Uncover, NotYet, Go, _open.CloseTop)); break;
+            case Goes.EndWeek: OpenPage(() => new EndWeekPage(_kit, new(_playing, Go, Meet), quest => _game!.Ask(Chances.OfCard, quest).Last, EndTheWeek, _open.CloseTop)); break;
+            case Goes.Market when Beneath<MarketPage>() is not null: _open.CloseTop(); break;
+            case Goes.Market: OpenPage(() => new MarketPage(_kit, _playing, game.Desk.Get(MarketLeavesOut, Array.Empty<int>()).ToSeq(), tiers => game.Desk.Set(MarketLeavesOut, tiers.ToArray()), () => Inside(new("market")), Go, _open.CloseTop)); break;
+            case Goes.Fortune: OpenPage(() => new FortunePage(_kit, _playing, Uncover, WhoStays, Go, _open.CloseTop)); break;
             default: NotYet(); break;
         }
     }
+
+    private void WhoStays() => OpenPage(() => new WhoStaysPage(_kit, _playing, _words, (voice, clip) => _sounds?.Say(voice, clip, cutsIn: true), Go, _open.CloseTop));
 
     /// <summary>These finds are opened: the rules settle it at once, and the hall shows it.</summary>
     private async void Uncover(Seq<Id<Find>> finds)
@@ -118,7 +124,7 @@ internal sealed partial class OpenGame
             _pages.Remove(last);
             _open.CloseTop();
         }
-        OpenPage(() => new SpiritsPage(_kit, _playing, whose, OpenPerson, Go, _open.CloseTop));
+        OpenPage(() => new SpiritsPage(_kit, _playing, whose, Meet, Go, _open.CloseTop));
     }
 
     private void OpenTeaching(LessonAsked? asked)
@@ -136,12 +142,23 @@ internal sealed partial class OpenGame
     }
 
     /// <summary>Somebody's own page over whatever is open (4128, 4369); closed, everything is as it was. A right-click on any face, card, row or figure comes here.</summary>
-    internal void OpenPerson(Id<Unit> unit)
+    internal Control? OpenPerson(Id<Unit> unit)
     {
-        if (_game is null) return;
+        // Old papers also show who isn't here any more.
+        if (_game is not { } game || !game.Reading.HasPage(unit)) return null;
+        // Asked for on somebody's page, it shows the other one; it doesn't lie on itself.
+        if (_person is { } open && _open.IsOnTop(open))
+        {
+            open.Turn(unit);
+            return open;
+        }
         _person = new(_kit, _playing, _words, unit, _open.CloseTop);
         _open.Open(_person, Layer.Popup);
+        return _person;
     }
+
+    /// <summary>The same where nobody asks what was opened.</summary>
+    private void Meet(Id<Unit> unit) => OpenPerson(unit);
 
     private void NotYet() => _toasts.Say(_kit, Line.Of("fort-page/not-yet"), Tone.Plain);
 
@@ -149,6 +166,11 @@ internal sealed partial class OpenGame
     internal void Inside(Key<BuildingKind> building)
     {
         if (_pages is [.., InsidePage open] && IsInstanceValid(open) && open.IsInsideTree()) open.GoTo(building);
+        else if (Beneath<InsidePage>() is { } left)
+        {
+            left.GoTo(building);
+            _open.CloseTop();
+        }
         else OpenPage(() => new InsidePage(_kit, _open, _playing, building, Go, ToTree, _open.CloseTop));
     }
 
@@ -168,11 +190,14 @@ internal sealed partial class OpenGame
     private void Ask(Topic topic)
     {
         if (_game is not { } game) return;
-        TopicPopups.Open(_kit, _open, new(one => game.Reading.TopicView(one, game.Reading.FortPageView(_coming), _coming), OpenPerson, ShowGood, Inside, OpenSpirits, need => (game.Reading.BuildingFor(need), game.Reading.Def(need).Whose), one => game.Reading.Def(one), Go), topic);
+        TopicPopups.Open(_kit, _open, new(one => game.Reading.TopicView(one, game.Reading.FortPageView(_coming), _coming), Meet, ShowGood, Inside, OpenSpirits, need => (game.Reading.BuildingFor(need), game.Reading.Def(need).Whose), one => game.Reading.Def(one), Go), topic);
     }
 
     /// <summary>An enemy's own page, over the quest it waits on.</summary>
     private EnemyPopup? Meet(EnemyPageView enemy) => _game is { } game ? EnemyPopup.Open(_kit, _open, game.Reading, _enemies, enemy) : null;
+
+    /// <summary>The page that led to the one on top. Two that lead to each other go back instead of lying on each other again and again.</summary>
+    private TPage? Beneath<TPage>() where TPage : Control => _pages.Where(page => IsInstanceValid(page) && page.IsInsideTree()).SkipLast(1).LastOrDefault() as TPage;
 
     /// <summary>A page over the fort. It is opened once: asked for again from itself, it stays.</summary>
     private void OpenPage<TPage>(Func<TPage> make) where TPage : Control, IOpenPage

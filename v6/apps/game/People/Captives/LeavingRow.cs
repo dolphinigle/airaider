@@ -42,7 +42,7 @@ internal sealed partial class LeavingRow : Control
         // All of them: with many they stand closer, one over the other.
         float room = Size.X - GoldWide - 2 * Inside, step = Math.Min(face + Gap, (room - face) / Math.Max(1, of.Leaving.Count - 1));
         for (int i = 0; i < of.Leaving.Count; i++)
-            Put(new PictureBox(_kit, $"people/{of.Leaving[i].Look}/face-1", fills: true), new(Inside + i * step, top, face, face));
+            Put(new FaceBox(_kit, of.Leaving[i].Unit, of.Leaving[i].Look), new(Inside + i * step, top, face, face));
         if (of.Gold <= Amount.Zero) return;
         Put(Icon.OfPicture(_kit, "icons/" + Signs.Numbers + "gold", Line.Of("people/price"), default), new(Size.X - GoldWide, top + (face - 44) / 2, 44, 44));
         Put(new Words(Numbers.Change(of.Gold), TextSize.Heading, Weight.Heavy) { Ink = Colours.High, GivesWay = true }, new(Size.X - GoldWide + 52, top, GoldWide - 60, face));

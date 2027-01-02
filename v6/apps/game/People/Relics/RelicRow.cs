@@ -11,7 +11,8 @@ internal sealed partial class RelicRow : Pressable
 {
     private const float Left = 102;
     private const int MostEffects = 3;
-    private readonly PictureBox _picture, _holder;
+    private readonly PictureBox _picture;
+    private readonly FaceBox _holder;
     private readonly Printing _print = new();
     private readonly Icon[] _signs;
     private readonly Action<RelicCardView> _picks;
@@ -23,7 +24,7 @@ internal sealed partial class RelicRow : Pressable
     {
         _picks = picks;
         _picture = new(kit, "icons/menus-and-layers/relics") { Position = new(18, 4), Size = new(70, 70) };
-        _holder = new(kit, "icons/menus-and-layers/relics", fills: true) { Size = new(44, 44) };
+        _holder = new(kit) { Size = new(44, 44) };
         _signs = [.. Enumerable.Range(0, MostEffects).Select(_ => Icon.OfPicture(kit, "icons/menus-and-layers/relics", null, new(0, 0, 28, 28)))];
         foreach (Control part in new Control[] { _picture, _holder, _print }.Concat(_signs)) AddChild(part);
         Resized += Lay;
@@ -54,7 +55,8 @@ internal sealed partial class RelicRow : Pressable
         foreach ((int at, Icon sign) in _signs.Index()) sign.Visible = _whyNot is null && at < of.Effects.Count;
         _picture.Key = "relics/" + of.Thing;
         _holder.Visible = of.Holder is not null;
-        if (of.Holder is { } holder) (_holder.Key, _holder.Position) = ($"people/{holder.Look}/face-1", new(Size.X - 54, 6));
+        if (of.Holder is { } holder) _holder.Show(holder.Unit, holder.Look);
+        _holder.Position = new(Size.X - 54, 6);
         _print.Text(Kit.Book.Say(of.Name), new(Left, 5, Size.X - Left - 60, 32), 24, Colours.Ink);
         _print.Stars(new Vector2(Left, 45), 20, of.Star);
         float x = Left + Stars.Wide(of.Star, 20) + 16;

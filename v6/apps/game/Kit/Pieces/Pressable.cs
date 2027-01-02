@@ -55,6 +55,14 @@ public abstract partial class Pressable : Control
         Act();
     }
 
+    /// <summary>It was pressed, and is dragged now: letting go is no press any more.</summary>
+    public void LetGo()
+    {
+        _isDown = false;
+        Kit.Tips.Hide(this);
+        Changed();
+    }
+
     /// <summary>What a press does. A row that is filled anew does it with whatever is in it then.</summary>
     protected virtual void Act() => _does();
 

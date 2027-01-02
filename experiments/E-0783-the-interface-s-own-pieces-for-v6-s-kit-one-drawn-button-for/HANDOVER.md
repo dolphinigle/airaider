@@ -22,8 +22,9 @@ Folder 5 helps folder 1 build v6. Its session is called "V6 coordinator": find i
 ## Job 0b: a building's page and the tree (folder 1 gave it, 2 January 03:00)
 
 - **Done, on main:** the workers' frieze (4378; the flat tabs come with folder 1's push), 4367, 4379, 4380, 4382/4383/4394, 4400/4401, 4445. How it is built: v6-screens.md "A building from inside" and "Upgrades". Not seen yet: the large next tier and a sheet with price and Buy, as the gallery's company owns everything; look at them with folder 1's save "young" (`fort-inside-...:young`).
-- **Next, the building tree:** 4438 (closed = pale, no numbers, banners or padlocks; what it needs at the right), 4373 (the accepted banner in the middle), 4446 (who works there, what it gives), 4447 (a building that stands opens from there).
-- **Then a build for the designer,** when folder 1's push is in (they write). It needs `--grown sound,tables,paper`: the frieze is a new picture in the set "paper".
+- **The building tree: done, on main** (4438, 4373, 4446, 4447): v6-screens.md "Building tree", its woodcuts in E-0783 README.
+- **3.20 done:** `kit.Asks(topic)`, `kit.AsksFoe(enemy)`, `kit.Meets(unit)`; anything can be made to open one by `Askable.Opens` / `.Meets` (right button everywhere, left where it stands on nothing pressable).
+- **Build 0.6.4 for the designer** (folder 1 asked, 2 January 04:40): `release.sh --ready --grown sound,tables,paper`, then `--up`. Event pictures stay out: 20 GB, the disk has 20 GB free (told folder 1).
 
 ## Job 1b: the lag test
 

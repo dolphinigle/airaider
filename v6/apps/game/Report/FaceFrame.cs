@@ -20,6 +20,7 @@ internal sealed partial class FaceFrame : Control
     {
         (Size, MouseFilter) = (new(side, side), MouseFilterEnum.Pass);
         this.Tells(kit, new Tip(Line.Of("report/who", ("who", new Somebody(who.Unit)))));
+        this.Meets(kit, who.Unit, onLeft: true);
         AddChild(new RarityFace(kit, who.Look.Name, who.Star, Size) { IsHurt = isHurt });
     }
 
@@ -66,7 +67,7 @@ internal sealed partial class RiseCard : ReportPart
     {
         float of = wide / PaperWide;
         (Size, TextureFilter, _paper) = (new(wide, HighFor(wide)), TextureFilterEnum.LinearWithMipmaps, UnitCard.PaperOf(rose.Who.Star));
-        Put(new PictureBox(kit, $"people/{rose.Who.Look}/face-1", fills: true), Portrait.Position.X * of, Portrait.Position.Y * of, Portrait.Size.X * of, Portrait.Size.Y * of);
+        Put(new FaceBox(kit, rose.Who.Unit, rose.Who.Look), Portrait.Position.X * of, Portrait.Position.Y * of, Portrait.Size.X * of, Portrait.Size.Y * of);
         Write(rose.Who.Name, of > 1.7f ? TextSize.Heading : of > 1.3f ? TextSize.Strong : TextSize.Plain, new(7 * of, 94 * of, 94 * of, 22 * of), HorizontalAlignment.Center);
         Skills(rose, of);
         if (rose.Level is { } level) Put(new SmallDisc(34 * of, Numbers.Rounded(Amount.Of(level))), -1 * of, 66 * of, 34 * of, 34 * of);

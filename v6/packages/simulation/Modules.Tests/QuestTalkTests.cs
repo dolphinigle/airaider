@@ -21,6 +21,7 @@ public sealed class QuestTalkTests
         Id<Unit>[] squad = [game.JoinsPlain(Standing.Merc, "melee", 12), game.JoinsPlain(Standing.Merc, "spirit", 12), game.JoinsPlain(Standing.Thrall, "ranged", 12)];
         Key<Country>[] countries = [.. game.Now.Defs<Country>().Select(country => country.Key)];
         HashSet<SaidWhen> heard = [];
+        HashSet<(Id<Unit>, Key<Moment>)> shouts = [];
         for (int number = 0; number < 36; number++)
         {
             Id<Quest> id = default;
@@ -30,6 +31,10 @@ public sealed class QuestTalkTests
             foreach ((Id<Unit> unit, string skill) in squad.Zip(["melee", "spirit", "ranged"])) game.Knows(unit, skill, Math.Max(1, card.Level - 2 + number % 7));
             game.Must(new PickQuest(id));
             foreach (Id<Unit> unit in squad) game.Must(new PutInSquad(unit, 3));
+            foreach (Id<Unit> unit in squad)
+                foreach (Key<Moment> shout in game.Now.ShoutsOf(unit).Where(shout => shouts.Add((unit, shout))))
+                    Assert.All(people.LinesOf(game.Now, unit, game.Now.Def(shout)) is { Count: > 0 } lines ? lines : throw new InvalidOperationException($"{unit} shouts nothing at {shout}."),
+                        line => Assert.True(!string.IsNullOrWhiteSpace(line.Says) && !line.Says.Contains('{') && (line.Expression ?? game.Now.Def(shout).Clip) is not null, $"{shout}: {line.Says}"));
             game.Do(QuestsModule.SquadLeaves);
             foreach (Step room in QuestsModule.Rooms(game.Now).ToArray()) game.Do(room);
             game.Do(QuestsModule.SquadHome);

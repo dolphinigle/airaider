@@ -40,6 +40,15 @@ public partial class PictureBox : Control
     /// <summary>Where a picture that is seen whole lies if its place is higher: .5 in the middle, 1 on the ground.</summary>
     public float Down { get; init; } = .5f;
 
+    /// <summary>What it shows now. None: it isn't on the screen.</summary>
+    protected Picture? Shown => _picture;
+
+    /// <summary>Where the whole picture would lie, were nothing of it cut off.</summary>
+    protected Rect2 Lies => new((Size - (Vector2)_picture!.Size * Scaling()) / 2, (Vector2)_picture.Size * Scaling());
+
+    /// <summary>It has come, or has another place.</summary>
+    protected virtual void Placed() { }
+
     public override void _EnterTree() => Take();
     public override void _ExitTree() => LetGo();
 
@@ -79,6 +88,7 @@ public partial class PictureBox : Control
         if (_picture is null || Size.X <= 0 || Size.Y <= 0) return;
         _picture.Drawn = Scaling() * GetViewport().GetStretchTransform().Scale.X;
         QueueRedraw();
+        Placed();
     }
 
     private float Scaling()

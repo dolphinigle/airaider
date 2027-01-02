@@ -71,7 +71,7 @@ class Job:
             for b,m in enumerate(ms):
                 if b not in own: s.notes.append(f'empty: cut-out {m["cut"]} on w-{n}'); continue
                 z=np.isin(R,own[b]); z=G(z.astype(np.float32),1)>.05; ys,xs=np.where(z); y0,y1,x0,x1=int(ys.min()),int(ys.max())+1,int(xs.min()),int(xs.max())+1; t=a[y0:y1,x0:x1].copy(); t[...,3]*=z[y0:y1,x0:x1]; T.append((m,x0,y0,t))
-            if s.l=='waterside':   # one palm is painted turquoise: a mirrored one of its neighbours stands there
+            if s.l=='waterside' and s.s!='winter':   # one palm is painted turquoise (in winter all are good, only bluer): a mirrored one of its neighbours stands there
                 P_=[(b,np.median(t[3][t[3][...,3]>.8][:,:3],0)) for b,t in enumerate(T) if t[3].shape[0]>1.1*t[3].shape[1] and t[3].shape[0]*u>50]; P_=[(b,m[2]/m[1]) for b,m in P_ if m[1]>m[2]]; good=[b for b,r in P_ if r<.65]
                 for b,r in P_:
                     if r<.65 or not good: continue
@@ -108,7 +108,7 @@ class Job:
                 if s.F.get(n): L+=[{'name':n,'share':f,'under':files(n),'pieces':s.set_down(s.sheet(n,k,f,cw),n)},{'name':'mist','share':f,'foot':m[0],'high':m[1],'thick':m[2]}]
         d=v['deep']; d=d[s.s] if isinstance(d,dict) else d
         R={'land':s.l,'season':s.s,'look':{'sat':.86,'air':[[0,.30],[.12,.24],[.3,.12],[.5,.06],[.62,.03]],'haze':'cfe3f2' if mist['colour']=='dcecf6' else mist['colour'],'near':[.70,.70,.76],'mist':mist},'layers':L}
-        s.back=[1,1,1]; json.dump(R,open(s.D+'out/near.json','w')); s.back=s.meet()
+        s.back=[1,1,1]; json.dump(R,open(s.D+'out/near.json','w')); import under; s.notes+=filter(None,[under.go(s.l,s.s,s.D+'out/')]); s.back=s.meet()
         L+=[{'name':'front','share':1,'pieces':s.front()},{'name':'deep','share':1,'pieces':[{'f':'land/'+d,'at':[-325,805],'size':[2332,v['deep_height']],'share':1}]}]
         if s.glow:   # what glows by night: the old masks lie right, the layout is the same; each belongs to its own layer, under what stands before it
             g=s.F['glow']; c0=v['cutouts']; c0=c0[s.s] if isinstance(c0,dict) else c0; im=Image.open(A+g['cutouts']).convert('RGBA'); k=im.width/Image.open(A+s.F['cutouts']).width; u=2332/3840

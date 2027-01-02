@@ -16,8 +16,8 @@ namespace Misfits.Views;
 /// <param name="Called">What the quest is called; <paramref name="Place"/> is where it leads.</param>
 /// <param name="Picture">What the place's pictures begin with, and its music goes by: "q108".</param>
 /// <param name="Squad">Front to back, as everywhere here.</param>
-/// <param name="Leaving">To the envoy, the shout, and what they say as they go.</param>
-public sealed record QuestShow(Quest Quest, Line Called, Line Place, string Picture, Key<EnemyKind> Against, Seq<GoerView> Squad, Seq<Spoken> Leaving, Seq<StopView> Stops, HomeView Home)
+/// <param name="Answers">What is said to the envoy.</param>
+public sealed record QuestShow(Quest Quest, Line Called, Line Place, string Picture, Key<EnemyKind> Against, Seq<GoerView> Squad, Seq<Spoken> Answers, Seq<StopView> Stops, HomeView Home)
 {
     public bool IsAtHome => Quest.Origin == Origin.AtHome;
     /// <summary>Whoever asked for it and tells the squad what it is about. None: nobody did.</summary>

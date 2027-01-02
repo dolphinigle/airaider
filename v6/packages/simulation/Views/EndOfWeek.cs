@@ -125,13 +125,11 @@ public static class EndOfWeekShown
 
     private static MendView? Buys(Reading reading, Lacking[] lacking)
     {
-        Price[] basket = [.. lacking.Where(one => reading.WhyNotSold(one.Good) is null).Select(one => new Price(Holdings.Of(one.Good), Whole(one.Shown.Lack)))];
+        Price[] basket = [.. lacking.Where(one => reading.WhyNotSold(one.Good) is null).Select(one => new Price(Holdings.Of(one.Good), Amount.Of(Rounding.Wholes(one.Shown.Lack))))];
         if (basket.Length == 0) return null;
         BuyGoods buys = new(basket.ToSeq());
         return new(reading.Refuse(buys) is null ? buys : null, (int)basket.Sum(one => one.HowMuch.Hundredths / 100), BuildShown.Price(reading, reading.CostOf(buys))[0]);
     }
-
-    private static Amount Whole(Amount amount) => Amount.Of((amount.Hundredths + 99) / 100);
 
     // As everybody's portion is counted when they eat: the part that isn't there gives nothing.
     private static Amount MoraleLost(Reading reading, Forecast? coming)

@@ -39,7 +39,7 @@ A **room** has its room of the place and one of: a **fight** (its foes, HP facto
 
 **Part `Reach`:** yes once 5 manpower were in use; then easy quests take two for good (rule 4).
 
-**Part `Talk`:** all that is said on the last quest, in the order in which it is heard: when (to the envoy, the shout as they leave, before or after which room, at home), who, about whom, the moment, which of their lines, and the AI's own words if they came; what the AI calls the foes of each room. It stands until the next squad could leave. (rules 34, 34a)
+**Part `Talk`:** all that is said on the last quest, in the order in which it is heard: when (to the envoy, before or after which room, at home), who, about whom, the moment, which of their lines, and the AI's own words if they came; what the AI calls the foes of each room. It stands until the next squad could leave. (rules 34, 34a)
 
 **Part `Orders`:** next week's mix of difficulties; the kinds of loot targeted, any number; the one kind not wanted. They stand until changed.
 
@@ -64,7 +64,7 @@ A **room** has its room of the place and one of: a **fight** (its foes, HP facto
 
 The names are those of the code: `Seat` is Work's. *(Claude's)*
 
-- **There is no "go".** The green button "Send" (3324) changes nothing in the rules: it is when the squad's one shout is heard, in the fort (4348; no scene at the gate). The week's forecast throws the same dice, so the line is known then *(Claude's)*. End Week sends the squad if it is full and has at least one Merc (2200); else the week passes without a quest. ([Week.md](Week.md))
+- **There is no "go".** The green button "Send" (3324) changes nothing in the rules: it is when the squad's one shout is heard, in the fort (4348; no scene at the gate). The app picks who shouts and the line, from what `ShoutsOf(unit)` says fits; the game keeps nothing of it *(Claude's)*. End Week sends the squad if it is full and has at least one Merc (2200); else the week passes without a quest. ([Week.md](Week.md))
 - Thralls may go, with no penalty (1247, 1374).
 - Another quest picked: the squad stays, cut to the new size; items stay on their people.
 - **The squad never turns back** and nobody decides anything on the way. (D-0730)
@@ -143,7 +143,7 @@ The names are those of the code: `Seat` is Work's. *(Claude's)*
 | `OldCardsGo` | cards nobody went on and whose last week this was go, and `QuestGone` is told: in the old week, so that Events has next week's news in time | the squad is home; before the week is over | no | no |
 | `DealBoard` | conditions whose last week is over go; new cards come; `Walk` and `Wishes` emptied | the event, wars, wishes | yes | no |
 
-**The talk** *(Claude's)*: what is said as they leave is thrown in `SquadLeaves`, as an `Unseen` part of that home step; all the rest in `SquadHome`, once it is known how it went, and there Asks is asked once for all of it (4218). The player sees the first room only after the whole week is worked out, so nothing comes later for it. The card is gone before the player has seen the first room, so the talk is a part of its own; `SquadLeaves` empties it a week later. The answer goes into it (`IsKeptByAsker`), each line by itself: what is missing or bad stays as written.
+**The talk** *(Claude's)*: who answers the envoy is thrown in `SquadLeaves`, as an `Unseen` part of that home step; all the rest in `SquadHome`, once it is known how it went, and there Asks is asked once for all of it (4218). The player sees the first room only after the whole week is worked out, so nothing comes later for it. The card is gone before the player has seen the first room, so the talk is a part of its own; `SquadLeaves` empties it a week later. The answer goes into it (`IsKeptByAsker`), each line by itself: what is missing or bad stays as written.
 
 **Dice** *(Claude's)*: board: purpose `board`, subject week and card number. So another card's dice never move when one is added. A check: purpose `check`, subject quest and room. The talk has purposes of its own, so it moves nobody's luck *(tested)*.
 
@@ -265,7 +265,7 @@ Checks lie between fights, spread out, never after the boss. The treasure is las
 31. **Nobody dies.** (D-0305)
 32. **How bad a wound:** the highest star whose fee is at most two thirds × (1 − 1 ÷ mult) of the budget. (`dealtStar`) *Test:* 812, medium: two thirds × 0.592 = 39.5% = 320 gold; 3★ costs 280, 3½★ 543: 3★. Somebody with three wounds takes no more. (1422)
 33. **Home:** gold × `QuestGold`; loot to its owners; people at full HP, wounds stay. *Test:* Charisma 12, 10, 14 and one Greedy: + 6% + 5%: 487 → 541.
-34. **The envoy** speaks as the squad sets out and one merc of the squad answers, by their archetype; a quest from ordinary people has none. (3712, 3722) Which Merc answers is thrown *(Claude's)*. Envoy and faction come with the wish as data. **They speak one after the other, and each line is heard** (3891), the envoy's too, by its expression (FT-178, later than 3881; [voices.md](../voices.md) section 11). The shout as they leave (3324) and the words at the homecoming are the same kind of scene: who says what, with which expression.
+34. **The envoy** speaks as the squad sets out and one merc of the squad answers, by their archetype; a quest from ordinary people has none. (3712, 3722) Which Merc answers is thrown *(Claude's)*. Envoy and faction come with the wish as data. **They speak one after the other, and each line is heard** (3891), the envoy's too, by its expression (FT-178, later than 3881; [voices.md](../voices.md) section 11). The words at the homecoming are the same kind of scene: who says what, with which expression.
 34a. **Who speaks on the way, and about what** (v5 `quest/dialogue.ts`, `quest/moments.ts`; D-0358, 153, 312, 1072, 1155; flavor only). Which of several is said is thrown for show and moves no luck. The words: the archetype's lines of that moment (E-0684; the groups are `units/moments.json` in [v6-content.md](../v6-content.md)).
 
    | When | Who | What |
@@ -276,11 +276,11 @@ Checks lie between fights, spread out, never after the boss. The treasure is las
    | **At home** | each of the squad one line | group `home`, one of all that is true, by dice: no two on the same thing, one at most on the pay, nobody praises their own fighting |
 
    - **What is special as they leave:** the fort attacked, a hard or nightmare quest, Blood Moon, Dread Fog or a land in danger, foes with mods; an odd quest that asks for their skill or people, or for others; no fighter, a packed item, standing in the wrong place, good or bad against these foes. **The danger:** the quest is walked without luck, as for the chance (rule 41): somebody falls even against softer foes: *surely*; as it is: *likely*; only against harder ones: *could get rough*.
-   - **Own people, their enemies, a side in a conflict:** Factions knows that. It hears `SquadLeft` and calls `HasSomethingToSay(unit, moment)`: that one speaks then instead.
+   - **Own people, their enemies, a side in a conflict:** Factions knows that (`WhoSpeaksUp(quest, squad)`): that one shouts then instead (`Views/Shouter.cs` puts both together).
    - **The great moment** (`FightSummary.Great`), one a won fight, by weight: several felled with one blow 6, blocked for another 6, stands with under 5% 6, healed another who was about to fall 5, the last one felled with the last strength 4, a perfect blow that fells 3, three or more felled 3, a perfect blow 2, all struck 2, worn down by poison 2, a perfect blow taken 2, a huge blow taken 1.
    - **After a check** the archetypes have no lines yet; they come with those of the curios ([v6-todo.md](../../v6-todo.md) B17). Until then only a wound and a rope or map that helped are spoken of, and the AI isn't asked for more either *(Claude's)*.
    - **Nobody says the same line twice** on one quest, nor does another with the same archetype. **Stepping up to a curio** (2787) has two moments, one for a person and one for everything else, animals too, by the curio's `is`; 8 and 12 lines a voice. Whoever tries a second one speaks again.
-   - **A treasure** alone has no line. **The AI** writes the lines before and after the rooms and at home in its own words, for exactly these speakers and moments, and names the foes ([Asks.md](Asks.md)); what is said as they leave stays written.
+   - **A treasure** alone has no line. **The AI** writes the lines before and after the rooms and at home in its own words, for exactly these speakers and moments, and names the foes ([Asks.md](Asks.md)); the answer to the envoy and the shout stay written.
 
    *Test:* four rooms, checks in 1 and 3, the boss in 4: 1, 3 and 4 always speak, 2 in half of the walks. *Test:* 36 quests with the AI silent: everybody finds words, each with its expression. *Measured on 600 quests:* about ten lines a quest.
 35. **What they learn:** each skill used (fighting, checks) gets a share of what a week's work at its level gives: × mult ÷ easy's mult, × the share of rooms played (all if won), ÷ the number of skills used. The fallen too. (`weeklyXp`; [Units.md](Units.md)) *Test:* medium won, two skills: 2.45 ÷ 2.15 ÷ 2 = 57% of a week each.

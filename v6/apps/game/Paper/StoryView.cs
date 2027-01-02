@@ -46,7 +46,7 @@ internal sealed partial class StoryView : Control
         _picture = new(kit, story.Picture, story.Cast, story.IsBreaking);
         _did = new(kit, story.Did.Select(deed => PaperLine.Of(kit, deed)));
         foreach (Control part in new Control[] { _title, _picture, _text, _did }) AddChild(part);
-        if (story.Says is { } by && says is not null) AddChild(_says = new(kit, by.Look, says, size == StorySize.Half ? 84 : 96));
+        if (story.Says is { } by && says is not null) AddChild(_says = new(kit, by, says, size == StorySize.Half ? 84 : 96));
         if (story.Quest is { } quest) AddChild(_quest = new(kit, Line.Of("paper/quest"), () => does.ToQuest(quest), TextSize.Strong));
         Resized += Place;
     }

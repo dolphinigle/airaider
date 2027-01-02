@@ -56,30 +56,35 @@ public sealed class TalkTests : Going
     }
 
     [Fact]
-    public void OneOfThemSaysOneLineAsTheyLeave()
+    public void AMercAnswersTheEnvoy()
     {
-        HashSet<string> said = [];
-        HashSet<Id<Unit>> speakers = [];
-        foreach (Talk talk in Often(_card with { Client = new(new("elven-woods"), Gender.Woman), Mods = [new("ironclad")], Odd = new(Share.All, Share.All) { Skill = new("ranged") }, Rooms = [Boss(1), Treasure(1)] }))
+        foreach (Talk talk in Often(Of(Boss(1), Treasure(1)) with { Client = new(new("elven-woods"), Gender.Woman) }))
         {
-            (Id<Unit> envoys, string answer) = Assert.Single(Said(talk, SaidWhen.ToEnvoy));
-            Assert.Equal((Standing.Merc, "envoy/elven"), (_game.Now.Unit(envoys).Standing, answer));
-            (Id<Unit> by, string what) = Assert.Single(Said(talk, SaidWhen.Shout));
-            if (what == "out/client-wants-my-skill") Assert.Equal(_bob, by);
-            if (what == "out/i-am-no-fighter") Assert.Equal(_cid, by);
-            said.Add(what);
-            speakers.Add(by);
+            (Id<Unit> by, string what) = Assert.Single(Said(talk, SaidWhen.ToEnvoy));
+            Assert.Equal((Standing.Merc, "envoy/elven"), (_game.Now.Unit(by).Standing, what));
         }
-        Assert.Superset(new HashSet<string> { "out/shout", "out/client-wants-my-skill", "out/client-wants-a-skill-i-lack", "out/i-am-no-fighter", "out/enemies-are-very-tough" }, said);
-        Assert.DoesNotContain("out/plain-job", said);
-        Assert.Equal(3, speakers.Count);
+        Assert.All(Often(Boss(1), Treasure(1)), talk => Assert.Empty(Said(talk, SaidWhen.ToEnvoy)));
+    }
+
+    [Fact]
+    public void WhatIsSpecialAboutItOrThemCouldBeShouted()
+    {
+        Assert.Empty(_game.Now.ShoutsOf(_ann));
+        Picks(Of(Boss(1), Treasure(1)) with { Mods = [new("ironclad")], Odd = new(Share.All, Share.All) { Skill = new("ranged") } }, _ann, _bob, _cid);
+        foreach (Id<Unit> unit in new[] { _ann, _bob, _cid })
+        {
+            string[] could = Shouts(unit);
+            Assert.Superset(new HashSet<string> { "out/shout", "out/enemies-are-very-tough", unit == _bob ? "out/client-wants-my-skill" : "out/client-wants-a-skill-i-lack" }, could.ToHashSet());
+            Assert.Equal(unit == _cid, could.Contains("out/i-am-no-fighter"));
+            Assert.DoesNotContain("out/plain-job", could);
+        }
     }
 
     [Fact]
     public void AJobLikeAnyOtherIsAPlainJob()
     {
-        Assert.Contains(Often(Boss(1), Treasure(1)), talk => Said(talk, SaidWhen.Shout)[0].What == "out/plain-job");
-        Assert.All(Often(Boss(1), Treasure(1)), talk => Assert.Empty(Said(talk, SaidWhen.ToEnvoy)));
+        Picks(Of(Boss(1), Treasure(1)), _ann, _bob, _cid);
+        Assert.Equal(["out/shout", "out/plain-job"], Shouts(_ann));
     }
 
     [Theory]
@@ -88,16 +93,8 @@ public sealed class TalkTests : Going
     public void TheyKnowWhetherItIsDangerous(int strength, string? says)
     {
         string[] danger = ["out/could-get-rough", "out/somebody-will-likely-get-hurt", "out/somebody-will-surely-get-hurt"];
-        string[] said = [.. Often(Boss(strength), Treasure(1)).Select(talk => Said(talk, SaidWhen.Shout)[0].What).Where(what => danger.Contains(what)).Distinct()];
-        Assert.Equal(says is null ? [] : [says], said);
-    }
-
-    [Fact]
-    public void WhoeverKnowsMoreSpeaksInsteadOfTheOther()
-    {
-        Leaves(_card with { Rooms = [Boss(1), Treasure(1)] });
-        _game.Do(change => change.HasSomethingToSay(_bob, new("out/job-for-my-own-people")));
-        Assert.Equal((_bob, "out/job-for-my-own-people"), Assert.Single(Said(_game.Now.TalkNow(), SaidWhen.Shout)));
+        Picks(Of(Boss(strength), Treasure(1)), _ann, _bob, _cid);
+        Assert.Equal(says is null ? [] : [says], Shouts(_ann).Intersect(danger));
     }
 
     [Fact]
@@ -169,13 +166,14 @@ public sealed class TalkTests : Going
         Quest card = Of(Prize(Gold(1), "magic"), Fight(12), Boss(12), Treasure(1));
         TestGame quiet = _game.Copy();
         Goes(card);
-        quiet.Do(change => change.Put(QuestState.Board, card.Id, card));
+        // Somebody more has something to say there.
+        quiet.Do(change => change.Put(QuestState.Board, card.Id, card with { Client = new(new("elven-woods"), Gender.Woman) }));
         quiet.Must(new PickQuest(card.Id));
         foreach (Id<Unit> unit in new[] { _ann, _bob, _cid }) quiet.Must(new PutInSquad(unit, 3));
         quiet.Do(QuestsModule.SquadLeaves);
-        quiet.Do(change => change.HasSomethingToSay(_cid, new("out/job-for-my-own-people")));
         foreach (Step room in QuestsModule.Rooms(quiet.Now).ToArray()) quiet.Do(room);
-        Assert.Equal(_game.Now.WalkNow(), quiet.Now.WalkNow());
+        Assert.NotEqual(_game.Now.TalkNow().Lines.Count, quiet.Now.TalkNow().Lines.Count);
+        Assert.Equal(_game.Now.WalkNow(), quiet.Now.WalkNow()! with { Quest = card });
     }
 
     [Fact]
@@ -212,6 +210,8 @@ public sealed class TalkTests : Going
 
     /// <summary>One foe whose every blow is deadly, but who is too slow for many.</summary>
     private static FightRoom Deadly => new(Here, [Foe(5000) with { Hp = Amount.Of(500), Cooldown = Time.OfSeconds(8) }], Amount.Zero);
+
+    private string[] Shouts(Id<Unit> unit) => [.. _game.Now.ShoutsOf(unit).Select(moment => moment.Name)];
 
     private IEnumerable<Talk> Often(params QuestRoom[] rooms) => Often(Of(rooms));
 

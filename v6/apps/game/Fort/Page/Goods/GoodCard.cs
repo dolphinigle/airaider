@@ -96,7 +96,6 @@ internal sealed partial class GoodCard : Pressable
     /// <summary>Over the card's corner: out, short, or so few weeks left.</summary>
     private sealed partial class Marker : Control
     {
-        private const int FewWeeks = 3;
         private readonly GoodView _good;
 
         public Marker(GoodView good) => (_good, MouseFilter) = (good, MouseFilterEnum.Ignore);
@@ -105,7 +104,7 @@ internal sealed partial class GoodCard : Pressable
         {
             if (_good.IsOut) OnPaper.Out(this, new(6, 5));
             else if (_good.IsShort) OnPaper.Short(this, new(6, 5));
-            else if (_good.Weeks is { } weeks && weeks < FewWeeks) OnPaper.Weeks(this, new(-6, -8), weeks);
+            else if (_good is { RunsLow: true, Weeks: { } weeks }) OnPaper.Weeks(this, new(-6, -8), weeks);
         }
     }
 }

@@ -24,7 +24,7 @@
       { "folder": "work/airaider-sprites-v6/cast", "files": "(.+?)--(.+)\\.json", "key": "marks/people/$1/$2" },
       { "folder": "work/airaider-sprites-v6/enemy", "files": "(.+)\\.json", "key": "marks/enemies/$1" },
       { "folder": "work/airaider-sprites-v6/envoy", "files": "(.+)\\.json", "key": "marks/envoys/$1" },
-      { "folder": "assets/figures", "files": "(edges)\\.json", "key": "marks/$1" },
+      { "folder": "assets/figures", "files": "(edges|sizes)\\.json", "key": "marks/$1" },
       { "folder": "work/airaider-sprites-v6/sway", "files": "(.+?)--(.+)\\.json", "key": "marks/sway/people/$1/$2" },
       { "folder": "work/airaider-sprites-v6/sway", "files": "((?!.*--).+-(?:normal|elite|boss)-[a-z])\\.json", "key": "marks/sway/enemies/$1" },
       { "folder": "work/airaider-sprites-v6/sway", "files": "((?!.*--).+-(?:man|woman)\\d)\\.json", "key": "marks/sway/envoys/$1" }
@@ -64,6 +64,7 @@
       { "folder": "assets/fort", "files": "(t\\d|shared)/kit\\.json", "key": "places/fort/$1" },
       { "folder": "assets/fort/rooms", "files": "(rooms|effects)\\.json", "key": "places/fort/$1" },
       { "folder": "assets/quests", "files": "(effects|curio-sizes)\\.json", "key": "places/quests/$1" },
+      { "folder": "assets/foyers", "files": "(effects)\\.json", "key": "places/foyers/$1" },
       { "folder": "assets/decorations", "files": "(decorations)\\.json", "key": "places/$1" },
       { "folder": "assets/paper-screens/year", "files": "(frames)\\.json", "key": "places/paper/$1" },
       { "folder": "assets/flag", "files": "(flags)\\.json", "key": "places/$1" },
@@ -77,7 +78,7 @@
       { "folder": "assets/decorations", "files": "(.+)\\.webp", "key": "decorations/$1" }
     ] },
     { "set": "flag", "group": "fort", "from": [
-      { "folder": "assets/flag", "files": "(pole|(?:emblems|patterns)/.+)\\.webp", "key": "flag/$1" }
+      { "folder": "assets/flag", "files": "(pole|tree-banner|(?:emblems|patterns)/.+)\\.webp", "key": "flag/$1" }
     ] },
     { "set": "events", "group": "events", "from": [
       { "folder": "work/airaider-events/pics", "files": "([enp]\\d+[tb\\d]*-\\d+)\\.webp", "key": "events/$1" }
@@ -88,6 +89,7 @@
       { "folder": "assets/paper-screens", "files": "(.+)\\.webp", "key": "paper/screens/$1" },
       { "folder": "assets/building-woodcuts", "files": "$1.webp", "key": "paper/buildings/$1", "names": "names/building-woodcuts.json" },
       { "folder": "assets/building-woodcuts", "files": "workers-strip\\.webp", "key": "paper/workers" },
+      { "folder": "assets/building-woodcuts", "files": "(storehouse|stores-frieze)\\.webp", "key": "paper/$1" },
       { "folder": "assets/faction-woodcuts", "files": "(.+)\\.webp", "key": "paper/factions/$1" },
       { "folder": "repo/docs/img/concept-art/prestige/pieces", "files": "menu-gallery\\.webp", "key": "paper/gallery" },
       { "folder": "repo/docs/img/concept-art/prestige/papers", "files": "\\d\\d-(.+)\\.webp", "key": "paper/prestige/$1" }
