@@ -38,9 +38,7 @@ internal sealed partial class KitTrial
         await Click(Middle(Within<WordButton>()[0]));
         Must(game.Reading!.IsSquadReady(), "Auto-Pick fills the squad", Plan().Squad.Count);
         await AnItemInHand(page);
-        // Clear, Auto-Pick, Send.
-        await Click(Middle(Within<WordButton>()[2]));
-        Must(Within<BoardPage>().Count == 1, "Send goes back to the board");
+        await Sends(page, chosen);
         for (int press = 0; press < 5 && !open.IsGroundOnTop; press++) await Key(Godot.Key.Escape);
         Must(open.IsGroundOnTop, "Escape leads from the board to the fort");
 
@@ -73,6 +71,17 @@ internal sealed partial class KitTrial
             await Key(Godot.Key.Escape);
         }
 
-        List<T> Within<T>() where T : Control => [.. page.FindChildren("*", owned: false).OfType<T>().Where(one => one.IsVisibleInTree() && !one.IsQueuedForDeletion())];
+        List<T> Within<T>() where T : Control => SeenIn<T>(page);
     }
+
+    /// <summary>The last of Clear, Auto-Pick, Send.</summary>
+    private async Task Sends(QuestsPage page, Id<Quest>? quest)
+    {
+        await Click(Middle(SeenIn<WordButton>(page)[2]));
+        Must(SeenIn<SquadPage>(page).Count == 1, "Send first lets them shout and walk out");
+        await Click(Middle(page));
+        Must(SeenIn<BoardPage>(page).Count == 1 && SeenIn<NoticeCard>(page).Single(card => card.IsSent).Id == quest, "a press ends it: the board is back, with that notice stamped");
+    }
+
+    private static List<T> SeenIn<T>(Control page) where T : Control => [.. page.FindChildren("*", owned: false).OfType<T>().Where(one => one.IsVisibleInTree() && !one.IsQueuedForDeletion())];
 }

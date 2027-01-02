@@ -4,29 +4,25 @@ using Misfits.Units;
 
 namespace Misfits.Quests;
 
-/// <summary>What is said as they leave: an answer to the envoy, and one line by one of them (point 4339).</summary>
+/// <summary>What is said as they leave: an answer to the envoy. And what one of them could shout as the player sends them (D-1103 points 4339, 4348), which is only heard.</summary>
 internal static class Leaving
 {
     public static void Tell(Change change, Walk walk)
     {
         Reading now = change.Now;
         Dice dice = change.Dice("talk as they leave", walk.Quest.Id.Number);
-        QuestTalk talk = now.Telling();
         Telling telling = new(now, dice, new(walk.Quest.Id, []));
-        Seq<Id<Unit>> squad = walk.Squad.Select(walker => walker.Unit).ToSeq();
-        if (walk.Quest.Client is { } client) telling.Say(SaidWhen.ToEnvoy, dice.Pick(squad.Where(unit => now.Unit(unit).Standing == Standing.Merc).ToSeq()), talk.Envoys[client.Country]);
-        Id<Unit> speaks = dice.Pick(squad);
-        Key<Moment>[] about = [.. AboutIt(now, talk.Leaving, walk, speaks).Distinct()];
-        telling.Say(SaidWhen.Shout, speaks, dice.Pick<Key<Moment>>([talk.Leaving.Shout, .. about.Length == 0 ? [talk.Leaving.Plain] : about]));
+        if (walk.Quest.Client is { } client)
+            telling.Say(SaidWhen.ToEnvoy, dice.Pick(walk.Squad.Select(walker => walker.Unit).Where(unit => now.Unit(unit).Standing == Standing.Merc).ToSeq()), now.Telling().Envoys[client.Country]);
         change.Set(QuestState.Talk, telling.Told);
     }
 
-    public static void SayInstead(Change change, Walk walk, Id<Unit> unit, Key<Moment> moment)
+    /// <summary>A plain shout, or a word about the quest or about them on it.</summary>
+    public static Seq<Key<Moment>> Shouts(Reading now, Walk walk, Id<Unit> unit)
     {
-        Talk before = change.Now.TalkNow();
-        Telling telling = new(change.Now, change.Dice("talk as they leave", walk.Quest.Id.Number, unit.Number), before with { Lines = before.Lines.Where(line => line.When != SaidWhen.Shout).ToSeq() });
-        telling.Say(SaidWhen.Shout, unit, moment);
-        change.Set(QuestState.Talk, telling.Told);
+        LeavingMoments moments = now.Telling().Leaving;
+        Key<Moment>[] about = [.. AboutIt(now, moments, walk, unit).Distinct()];
+        return [moments.Shout, .. about.Length == 0 ? [moments.Plain] : about];
     }
 
     /// <summary>All that is worth a word about this quest or about them on it. Nothing: it is a plain job.</summary>

@@ -56,10 +56,6 @@ public static class TheirQuests
                 if (card.Wish is { } number && board.Wished.TryGetValue(number, out Deal? deal)) change.KeepDeal(card.Quest, deal);
             if (board.Wished.Count > 0) change.Set(FactionState.Board, board with { Wished = NextBoard.New.Wished });
         });
-        to.Hear<SquadLeft>((change, left) =>
-        {
-            if (change.Now.DealOf(left.Quest.Id) is { } deal && WhoSpeaksUp(change.Now, deal, left.Squad.Select(walker => walker.Unit).ToSeq()) is var (unit, says)) change.HasSomethingToSay(unit, says);
-        });
         to.Hear<QuestGone>((change, gone) =>
         {
             if (gone.How == Ending.Won) PayFor(change, gone.Quest);
@@ -68,8 +64,9 @@ public static class TheirQuests
     }
 
     /// <summary>The first whom it touches: it is for their own people or against them. Else the one in front, when it takes a side.</summary>
-    private static (Id<Unit> Unit, Key<Moment> Says)? WhoSpeaksUp(Reading reading, Deal deal, Seq<Id<Unit>> squad)
+    public static (Id<Unit> Unit, Key<Moment> Says)? WhoSpeaksUp(this Reading reading, Id<Quest> quest, Seq<Id<Unit>> squad)
     {
+        if (reading.DealOf(quest) is not { } deal) return null;
         TheirOwn says = reading.The<FactionNumbers>().Says;
         foreach (Id<Unit> unit in squad)
             if (reading.TieTo(unit, deal.Faction) is not Tie.None and var tie) return (unit, tie == Tie.Own ? says.OwnPeople : says.AtOdds);

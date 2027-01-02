@@ -73,7 +73,7 @@ internal sealed partial class OpenGame
             case Goes.Morale: OpenSpirits(Units.Standing.Merc); break;
             case Goes.Terror: OpenSpirits(Units.Standing.Thrall); break;
             case Goes.Captives: OpenPage(() => new CaptivesPage(_kit, _playing, game.Desk.Get(Captives, KeptList.From(CaptivesPage.AtFirst)).State, left => game.Desk.Set(Captives, KeptList.From(left)), Go, _open.CloseTop)); break;
-            case Goes.Quests: OpenPage(() => new QuestsPage(_kit, _playing, new(quest => _game!.Ask(Chances.OfCard, quest), quest => _game!.Ask(Fitting.OfCard, quest)), Go, _open.CloseTop)); break;
+            case Goes.Quests: OpenPage(() => new QuestsPage(_kit, _playing, new(quest => _game!.Ask(Chances.OfCard, quest), quest => _game!.Ask(Fitting.OfCard, quest), () => Shout.Of(_game!.Reading, _words), Hear), Go, _open.CloseTop)); break;
             // Once a year lies in the cellar, all of them are there, this week's with them.
             case Goes.Newspaper when game.Reading.HasOldPapers(): OpenPage(() => new OldPapersPage(_kit, _paper, week => OpenPaper(week), _open.CloseTop)); break;
             case Goes.Newspaper: OpenPaper(null); break;

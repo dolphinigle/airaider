@@ -28,7 +28,7 @@ internal static class QuestTrial
         ShowWords words = ShowWords.Of(show, before, new PeopleWords(ContentHere.Folder, "en"), new QuestWords(ContentHere.Folder, "en"), new EnemyWords(ContentHere.Folder, "en")).Result;
         GameSession beside = SomeCompany.SessionOf(company);
         // What the eye should see, to compare with the film: every line, how it is said, and the face that goes with it.
-        foreach (Spoken line in show.Leaving.Concat(show.Stops.SelectMany(stop => stop.Before.Concat(stop.After))).Concat(show.Home.Says))
+        foreach (Spoken line in show.Answers.Concat(show.Stops.SelectMany(stop => stop.Before.Concat(stop.After))).Concat(show.Home.Says))
             if (words[line] is { } said) Godot.GD.Print($"{line.When} {line.Remark.Moment} | {said.Says} | {said.Expression} -> {Faces.Of(said.Expression?.Name)}");
         IMediaSource files = MediaHere.Open(out _);
         SoundPlayer heard = new(files);

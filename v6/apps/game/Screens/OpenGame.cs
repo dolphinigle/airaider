@@ -2,6 +2,7 @@ using Godot;
 using Misfits.Calendar;
 using Misfits.Content;
 using Misfits.Core;
+using Misfits.Game.Board;
 using Misfits.Game.Fort;
 using Misfits.Game.Fort.Page;
 using Misfits.Game.Fort.Page.Held;
@@ -191,6 +192,11 @@ internal sealed partial class OpenGame : Node
         SpokenLine line = all[Random.Shared.Next(all.Count)];
         says(line.Says);
         if (reading.Unit(unit).Voice is { } voice && (moment.Clip ?? line.Expression) is { } clip) _sounds?.Say(voice.Name, clip.Name, cutsIn: true);
+    }
+
+    private void Hear(Shout shout)
+    {
+        if (_game?.Reading.Unit(shout.By).Voice is { } voice && shout.Line.Expression is { } clip) _sounds?.Say(voice.Name, clip.Name, cutsIn: true);
     }
 
     private void Hear(RemarkView by, SpokenLine line)

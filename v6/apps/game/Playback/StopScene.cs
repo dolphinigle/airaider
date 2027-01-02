@@ -94,7 +94,7 @@ internal abstract partial class StopScene : Scene
         Stage.AddBehind(banner);
         Stage.Add(stands);
         Say(stands, opening, envoy.Voice, "talk", ribbon: (Tools.Kit.Book.Say(envoy.Of), new(envoy.Cloth)));
-        foreach (Spoken line in Tools.Show.Leaving.Where(line => line.When == SaidWhen.ToEnvoy)) Say(line);
+        foreach (Spoken line in Tools.Show.Answers.AsEnumerable()) Say(line);
         Time.Over(At, EnvoyGoes, share =>
         {
             stands.Modulate = banner.Modulate = new(1, 1, 1, 1 - share);

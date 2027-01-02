@@ -1,11 +1,14 @@
 using Godot;
+using Misfits.Core;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
+using Misfits.Quests;
+using Misfits.Units;
 using Misfits.Views;
 
 namespace Misfits.Game.Board;
 
-/// <summary>The world under the board: where the fort stands, and each quest with a line to its place (docs/design/world-map.md). Nothing on it moves.</summary>
+/// <summary>The world under the board: where the fort stands, and each quest with a line to its place (docs/design/world-map.md). Nothing on it moves but a squad that has just been sent.</summary>
 internal sealed partial class WorldMap : Control
 {
     // The grid the map's table lies on.
@@ -13,6 +16,7 @@ internal sealed partial class WorldMap : Control
     private readonly KitTools _kit;
     private readonly Overlay _over = new();
     private QuestBoardView? _view;
+    private MapMarch? _march;
 
     public WorldMap(KitTools kit)
     {
@@ -32,7 +36,20 @@ internal sealed partial class WorldMap : Control
     {
         if (view.Equals(_view)) return;
         _view = view;
+        // Whoever is called back is on no road any more.
+        _march?.QueueFree();
+        _march = null;
         Place();
+    }
+
+    /// <summary>The squad walks from the fort to there.</summary>
+    /// <param name="squad">From the front.</param>
+    public void March(IEnumerable<Key<Look>> squad, MapPoint to, float sharpness)
+    {
+        if (_view?.Home is not { } home || Size.X <= 0) return;
+        float scale = Size.X / GridWide;
+        AddChild(_march = new(_kit, squad, new Vector2(home.X, home.Y) * scale, new Vector2(to.X, to.Y) * scale, Size, sharpness));
+        _march.TreeExited += () => _march = null;
     }
 
     private void Place()

@@ -45,6 +45,17 @@ public sealed class QuestBoardTests
     }
 
     [Fact]
+    public void AnybodyOfTheSquadCanBeTheOneWhoShouts()
+    {
+        TestGame game = FullFort.LeavingFor(new("the-captured-fort"), new("melee"), new("ranged"), new("magic"));
+        Seq<Id<Units.Unit>> squad = game.Now.PlanNow().Squad.Select(goer => goer.Unit).ToSeq();
+        Assert.Equal(squad, Enumerable.Range(0, squad.Count).Select(number => Shouter.Of(game.Now, number)!.By));
+        Assert.Equal(game.Now.ShoutsOf(squad[1]), Shouter.Of(game.Now, squad.Count + 1)!.Moments);
+        game.Must(new ClearSquad());
+        Assert.Null(Shouter.Of(game.Now, 0));
+    }
+
+    [Fact]
     public void TheSquadsSheetSaysWhoTriesWhatAndWhatTheyCanTake()
     {
         TestGame game = FullFort.LeavingFor(new("the-captured-fort"), new("melee"), new("ranged"), new("magic"));

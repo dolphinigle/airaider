@@ -58,6 +58,7 @@ internal sealed partial class SquadStage : Control
                 _rings.AddChild(_light[who.Unit] = new(_kit, "seat-ring") { Size = Ring, Dye = new(1, 1, 1, .3f), Material = new CanvasItemMaterial { BlendMode = CanvasItemMaterial.BlendModeEnum.Add } });
                 actor.CreateTween().TweenProperty(actor, "modulate", Colors.White, .2);
             }
+            actor.Home = at;
             _light[who.Unit].Position = at - Ring / 2;
             // They step into their place.
             if (actor.Position != at) actor.CreateTween().TweenProperty(actor, "position", at, .25).SetTrans(Tween.TransitionType.Cubic).SetEase(Tween.EaseType.Out);
