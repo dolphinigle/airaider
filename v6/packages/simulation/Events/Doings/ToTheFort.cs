@@ -71,7 +71,7 @@ internal static class ToTheFort
     public static Deed Lay(Doing doing, LaysOnQuests lays)
     {
         int weeks = doing.Size.OnQuests ?? throw new InvalidOperationException($"{doing.Row.Key} does what no event of its stars does.");
-        Key<Land>? land = lays.Land is { } kind ? doing.Dice.Pick([.. doing.Now.Defs<Land>().Where(one => one.Kind == kind && !one.IsCity)]).Key : null;
+        Key<Land>? land = lays.Land is { } kind ? doing.Dice.Pick([.. CanLieOn(doing.Now, kind)]).Key : null;
         if (land is { } picked) doing.Named.Add(new("land", doing.Now.NameOf(picked)));
         QuestCondition what = doing.Now.Def(lays.What);
         Amount favour = what.PaysFavour ? (doing.Worth<LaysOnQuests>(_ => true) / doing.Now.The<FactionNumbers>().WorkForFavour).ToWhole() : Amount.Zero;
@@ -80,6 +80,12 @@ internal static class ToTheFort
 
         Line On(Line where) => Line.Of("events/on-quests", ("what", doing.Now.NameOf(what.Key)), ("where", where));
     }
+
+    /// <summary>Whether quests lead yet to what it lies on (D-1103 point 4780).</summary>
+    public static bool IsTimeFor(Reading reading, LaysOnQuests lays) =>
+        (lays.Enemy is not { } enemy || reading.IsOpen(enemy)) && (lays.Land is not { } kind || CanLieOn(reading, kind).Any());
+
+    private static IEnumerable<Land> CanLieOn(Reading reading, Key<LandKind> kind) => reading.Defs<Land>().Where(land => land.Kind == kind && !land.IsCity && reading.IsOpen(land.Key));
 
     public static Deed Fill(Doing doing, FillsBoard fills)
     {

@@ -16,6 +16,12 @@ public static class Numbers
         return amount > Amount.Zero ? "<1" : "−<1";
     }
 
+    /// <summary>As a fight writes it: what would round to 0 reads 0 there (D-1103 point 4755).</summary>
+    public static string InFight(Amount amount) => InDigits(Rounding.Divide(amount.Hundredths, Whole));
+
+    /// <summary>The hit points of somebody in a fight: as long as they stand, at least 1.</summary>
+    public static string HpInFight(Amount hp) => hp > Amount.Zero && hp < Amount.Of(1) ? "1" : InFight(hp);
+
     /// <summary>With one place behind the point, where halves count: 9.2.</summary>
     public static string Fine(Amount amount) => WithMinus(((decimal)amount.Hundredths / Whole).ToString("#,0.#", CultureInfo.InvariantCulture));
 

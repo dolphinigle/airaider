@@ -98,9 +98,10 @@ public sealed class AutoTests : Going
     {
         Id<Unit>[] many = [.. Enumerable.Range(0, 7).Select(_ => Fighter("melee", 12))];
         Id<Unit> wizard = Fighter("magic", 11);
-        Key<DamageKind> weakTo = _game.Now.Def(_game.Now.EnemyOf(_card)).WeakTo!.Value;
+        Place place = _game.Now.Defs<Place>().First(place => _game.Now.Def(place.Enemy).WeakTo is not null);
+        Key<DamageKind> weakTo = _game.Now.Def(place.Enemy).WeakTo!.Value;
         _game.FightsWith(wizard, _game.Now.AttackOf(wizard) with { Element = weakTo }, "magic");
-        Assert.Contains(wizard, Chosen(Of(Fight(80), Treasure(50))));
+        Assert.Contains(wizard, Chosen(Of(Fight(80), Treasure(50)) with { Place = place.Key }));
     }
 
     private Id<Unit>[] Squad => [.. _game.Now.PlanNow().Squad.Select(goer => goer.Unit)];

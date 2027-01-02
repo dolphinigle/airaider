@@ -1,5 +1,6 @@
 using Misfits.Core;
 using Misfits.Fight;
+using Misfits.Finds;
 
 namespace Misfits.Quests;
 
@@ -43,7 +44,14 @@ internal sealed class Placing(Reading reading, IEnumerable<Key<Place>> taken)
         bool LiesOn(LyingOn one, Draft card) => reading.Touches(one, card.Place, card.Origin);
     }
 
-    private IEnumerable<Place> FreeFor(Draft card) => reading.Defs<Place>().Where(place => !_taken.Contains(place.Key) && place.Enemy != card.Wish.NeverAgainst && (card.Wish.Against is not { } against || place.Enemy == against));
+    /// <summary>What is open at the world's level. Who is wished for comes even before it is time, and then where it is soonest.</summary>
+    private IEnumerable<Place> FreeFor(Draft card)
+    {
+        Place[] free = [.. reading.Defs<Place>().Where(place => !_taken.Contains(place.Key) && place.Enemy != card.Wish.NeverAgainst && (card.Wish.Against is not { } against || place.Enemy == against))];
+        int level = reading.WorldLevel();
+        if (card.Wish.Against is not null && free.Length > 0) level = Math.Max(level, free.Min(place => place.From));
+        return free.Where(place => place.From <= level);
+    }
 
     /// <summary>The peoples of the map are seldom the enemy, unless somebody wants it so.</summary>
     private Share HowOften(EnemyKind kind) => reading.Find(new Key<Country>(kind.Key.Name)) is null ? Share.All : _numbers.PeoplesOften;

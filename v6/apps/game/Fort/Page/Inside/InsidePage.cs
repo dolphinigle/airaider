@@ -368,8 +368,8 @@ internal sealed partial class InsidePage : Control, IOpenPage
         Lie(_auto, new(Size.X - Edge - 160, TopBar.High + 8, 160, 48));
         Lie(_sheet, new(from, TopBar.High + Head + 6, wide, high - Head - Edge - 6));
         _opened?.Stand(left, Size.Y, _building);
-        // At the right, so that the room and its crew are still seen.
-        Lie(_chooser, new(Size.X - UnitSelector.Wide, TopBar.High, UnitSelector.Wide, high));
+        // Over the whole sheet; the room and its crew are still seen.
+        Lie(_chooser, new(left + Strip, TopBar.High, Size.X - left - Strip, high));
     }
 
     private static void Lie(Control? part, Rect2 where)

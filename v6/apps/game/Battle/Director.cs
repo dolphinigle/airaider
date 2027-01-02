@@ -23,7 +23,6 @@ internal sealed partial class Director
     // Degrees.
     private const float Lifts = 12;
     private const int MostAtOnce = 5;
-    private static readonly HashSet<string> FromAfar = ["shoot", "throw", "cast", "breathe", "sound", "creature"];
 
     private readonly BattleStage _stage;
     private readonly IReadOnlyList<string> _madeOf;
@@ -89,7 +88,7 @@ internal sealed partial class Director
         Who[] struck = [.. acted.Struck.Select(one => one.Who)];
         Element element = Element.Of(acted.Element?.Name);
         Sheet.Blow way = (by.Marks.Attack ?? new("strike", null, null)).With(element);
-        bool isShot = FromAfar.Contains(way.Way), isGreat = acted.Struck.Any(one => one.Force == Force.Big);
+        bool isShot = way.IsFromAfar, isGreat = acted.Struck.Any(one => one.Force == Force.Big);
         bool isKill = _moments?.IsKillOfBoss(acted) == true, isFall = _moments is not null && Moments.FellsOneOfOurs(acted);
         bool isWinning = !isKill && !isFall && _moments?.IsWinning(acted) == true;
         float held = isKill ? Moments.Kills : isFall ? Moments.Falls : isWinning ? Moments.Wins : isGreat ? HeldGreat : acted.Struck.Any(one => one.Force == Force.Medium) ? HeldMedium : HeldSmall;

@@ -49,10 +49,24 @@ public sealed class LyingTests
         Assert.Empty(game.Comes(Hard, origin: Origin.AtHome).Conditions);
     }
 
+    /// <summary>A bounty on vampires makes nobody go to them before it is time (D-1103 point 4780).</summary>
+    [Fact]
+    public void WhatIsNotOpenYetGetsNoSureCard()
+    {
+        TestGame game = Company.New();
+        Assert.False(game.Now.IsOpen(Vampires));
+        for (int week = 0; week < 30; week++)
+        {
+            game.Do(change => change.Lay(new(Bounty, change.Now.Week()) { Enemy = Vampires }));
+            Assert.DoesNotContain(game.DealBoard(), quest => game.Now.EnemyOf(quest) == Vampires);
+            game.NextWeek();
+        }
+    }
+
     [Fact]
     public void SomeCardAlwaysLiesThere()
     {
-        TestGame game = Company.New();
+        TestGame game = Company.With(new WorldOf(14));
         Land[] lands = [.. game.Now.Defs<Land>().Where(land => game.Now.Defs<Place>().Any(place => place.Land == land.Key))];
         for (int week = 0; week < 60; week++)
         {
@@ -76,7 +90,7 @@ public sealed class LyingTests
     [Fact]
     public void WhereNoneIsLeftTheYoungestGoesWithout()
     {
-        TestGame game = Company.New();
+        TestGame game = Company.With(new WorldOf(14));
         Key<EnemyKind>[] four = [Vampires, new("bandits"), new("greenskins"), new("zombies")];
         game.Do(change =>
         {
@@ -88,7 +102,7 @@ public sealed class LyingTests
     [Fact]
     public void AWarsQuestStaysWithItsEnemy()
     {
-        TestGame game = Company.New();
+        TestGame game = Company.With(new WorldOf(14));
         game.Do(change =>
         {
             for (int card = 0; card < 2; card++) change.Wish(card, QuestWish.None with { Against = new("bandits") });

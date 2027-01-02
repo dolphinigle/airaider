@@ -56,6 +56,7 @@ internal static class KitGallery
             else if (view.StartsWith("journal", StringComparison.Ordinal)) isKnown = JournalTrial.Open(kit, open, view);
             else if (view == "hits") open.Open(new HitsTrial(kit), Layer.Page);
             else if (view.Split('@') is ["battle", .. var room]) open.Open(BattleTrial.Of(kit, room.FirstOrDefault(), room.ElementAtOrDefault(1) ?? "quest", room.ElementAtOrDefault(2)), Layer.Page);
+            else if (view == "curio-places") open.Open(CurioMeasure.Of(kit), Layer.Page);
             else if (view.Split('@') is ["stages", var shown]) open.Open(new StageTrial(kit, shown), Layer.Page);
             else if (view == "coming") open.Open(new ComingTrial(kit), Layer.Page);
             else Show(kit, open, toasts, view);
