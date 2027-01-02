@@ -226,6 +226,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 7.4: S1, S2 | the AI server, then all its texts ([v6-ai.md](v6-ai.md) part 7); a stand-in answers in tests; about 20 samples with real calls are allowed (4635), their price goes to folder 4 first | folder 3, after 4594 |
 | 7.4: S3, S4 | the game asks the server, and goes on with the written words when no answer comes | folder 1, after 7.5 |
 | 4490, 4586, 4634 | a faction's home: one of its four by chance for each company, kept; pictures in the assets, `faction-homes/<people>.webp`, `-2` to `-4` | folder 1 |
+| 4647 | from scratch: a tab "Fighting style" beside "Skills"; free, only styles that suit the skills | **done, folder 1** |
 | 4640 | the options in tabs: Sound, Video, Game, People, AI, Credits ([v6-screens.md](v6-screens.md), "Options") | folder 1, with 7.3's rest |
 | 4641, 4642 | the banner of a new Prestige tier, its rewards on loot cards (also "8 → 9"); the moving "Smithy built!" | waits: folder 4 writes when rows, pictures and sounds are in the assets |
 | 4636 | the fort's weather each week by lot, with the land's weights ([land-and-sky.md](land-and-sky.md)) | folder 1, in 7.5 |

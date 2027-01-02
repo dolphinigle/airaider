@@ -62,7 +62,7 @@ Everything is filled in when it opens; one click begins (2925).
 ### Creating yourself from scratch (2925)
 
 - **Every flavor text of the avatar can be changed freely** (3996): background, name, sexual orientation, body type "etc". *Claude's reading:* title, voice and life story too; no points, no stats, and also after a roll ("you cannot roll then edit" is about the stats). Built: the box "Who you are" on both pages.
-- **Who you are is free:** gender, race (with its small plus and minus), voice (one of 165, E-0684), background, name and title. Fighting style and move are dealt by the best skill; since 4590 no page asks for them, and the attack's name can be written. **The face is only a picture and no part of this system** (2914).
+- **Who you are is free:** gender, race (with its small plus and minus), voice (one of 165, E-0684), background, name and title. The fighting style is picked on a tab of its own beside "Skills" (4647): free, and only styles that suit the best combat skill; the move is dealt, and the attack's name can be written. **The face is only a picture and no part of this system** (2914).
 - **What you can do costs points:** skills, attributes and traits, one pool, at the prices above.
 - Points not spent are lost; below zero the game can't begin.
 - **At most three traits of character, three of body, one mood.** Three of body is new and holds for every unit in v6 (2914; until now two); in rolls as rare as now, 0 to 3 at 70, 25, 4, 1% (Claude's numbers). The most one can get back is 66 points (56 with one attribute kept at 10).

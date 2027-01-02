@@ -95,6 +95,16 @@ internal sealed partial class KitTrial
         await Click(Middle(Buttons(isMore: true)[attribute]));
         await Settle();
         Must(founder.Reading.PointsLeft() == points, "one more takes them again", founder.Reading.PointsLeft());
+        All<MakePage>()[0].Open(MakeBoard.Part.Style);
+        await Settle();
+        if (founder.Reading.FlavorView().Styles is { Count: > 1 } styles)
+        {
+            int other = styles.ToList().FindIndex(style => !style.IsPicked);
+            await Click(Middle(All<ChoiceTile>()[other]));
+            await Settle();
+            Must(founder.Reading.FlavorView().Styles[other].IsPicked && founder.Reading.PointsLeft() == points, "another fighting style is free", styles[other].Name);
+        }
+        await Look("fighting-style");
         All<MakePage>()[0].Open(MakeBoard.Part.Traits);
         await Settle();
         Control trait = All<ChoiceTile>()[0];

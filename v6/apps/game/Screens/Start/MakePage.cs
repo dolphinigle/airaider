@@ -74,7 +74,7 @@ internal sealed partial class MakePage : StartPage
         LifeSheet.Lay(_life, _tools, textHigh: 100);
         Key<AttributeKind> main = reading.Def(who.Skills[0].Skill).Attribute;
         foreach ((AttributeForSale attribute, AttributeCard card) in making.Attributes.Zip(_attributes)) card.Show(attribute, attribute.Attribute == main);
-        _board.Show(making, choices.Gender);
+        _board.Show(making, reading.FlavorView().Styles, choices.Gender);
         _traits.Show(making, choices.Gender);
         _who.Show(choices.Gender, choices.People);
         _voice.Text = Kit.Book.Say(Voices.Now(reading).Name);

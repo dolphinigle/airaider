@@ -150,7 +150,9 @@ internal sealed partial class RevealPage : Control, IOpenPage
             double written = SpeechBubble.Grows + SpeechBubble.WritesFor(greeting.Says), at = _time.Now + .6 + number * .15;
             _time.At(at, () =>
             {
-                bubble.Stand(stand.Mouth!.Value + new Vector2(0, -4), new(x - EndStep / 2, 8, EndStep, EndFloor));
+                // Clear of the arrow back at the upper left.
+                float left = Math.Max(x - EndStep / 2, 84);
+                bubble.Stand(stand.Mouth!.Value + new Vector2(0, -4), new(left, 8, x + EndStep / 2 - left, EndFloor));
                 bubble.Visible = true;
             });
             _time.Over(at, written, share => bubble.Live(share * written));
