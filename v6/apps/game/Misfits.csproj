@@ -32,6 +32,7 @@
     <ProjectReference Include="../../packages/simulation/Units/Units.csproj" />
     <ProjectReference Include="../../packages/simulation/Views/Views.csproj" />
     <ProjectReference Include="../../packages/simulation/Week/Week.csproj" />
+    <ProjectReference Include="../../packages/simulation/Work/Work.csproj" />
     <ProjectReference Include="../../tools/media/Media/Media.csproj" />
   </ItemGroup>
   <ItemGroup>

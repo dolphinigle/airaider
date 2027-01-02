@@ -13,6 +13,7 @@ using Misfits.Game.Kit.Layers;
 using Misfits.Units;
 using Misfits.Views;
 using Misfits.Week;
+using Misfits.Work;
 
 namespace Misfits.Game.Fort;
 
@@ -92,7 +93,7 @@ internal static class FortTrial
         return page;
     }
 
-    /// <summary>A building from inside: "fort-inside-smithy", any building's key; "-upgrades" its other page, "-beds" the Dormitory's rooms, "-brush" with a good in hand, "-plate" with who gets the first good, "-who" with a place pressed, "-taught" with a lesson in every place, "-swap" with somebody idle in hand over a guest.</summary>
+    /// <summary>A building from inside: "fort-inside-smithy", any building's key; "-upgrades" its other page, "-beds" the Dormitory's rooms, "-brush" with a good in hand, "-plate" with who gets the first good, "-who" with a place pressed, "-taught" with a lesson in every place, "-staffed" with somebody at its first job, "-swap" with somebody idle in hand over a guest.</summary>
     private static InsidePage Inside(KitTools kit, Reading game, FortPageView shown, string view, Action<Goes> goes)
     {
         Key<BuildingKind> building = game.Buildings().Select(one => one.Kind).Where(kind => view.Contains("-" + kind.Name)).OrderByDescending(kind => kind.Name.Length).First();
@@ -100,6 +101,14 @@ internal static class FortTrial
         {
             (Rules rules, game) = SomeCompany.ToPlay("full");
             foreach (Command start in TeachingTrial.Lessons(() => game)) game = rules.Read(rules.Apply(game, start).State);
+            (kit.Book.Game, shown) = (game, game.FortPageView(coming: null));
+        }
+        if (view.Contains("staffed"))
+        {
+            (Rules rules, game) = SomeCompany.ToPlay("full");
+            Seat seat = new(building, game.Def(building).Jobs[0].Name);
+            Command gives = game.Mercs().OrderBy(unit => game.SeatOf(unit) is null).Select(unit => new GiveJob(unit, seat)).First(give => game.Refuse(give) is null);
+            game = rules.Read(rules.Apply(game, gives).State);
             (kit.Book.Game, shown) = (game, game.FortPageView(coming: null));
         }
         InsidePage page = new(kit, new(new Control(), _ => { }), new(() => game, _ => false, (_, _, _) => { }, _ => { }, _ => { }), building, goes, _ => { }, () => { });

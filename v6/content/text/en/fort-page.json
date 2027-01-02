@@ -306,6 +306,19 @@
     "request-pays": "New side quests pay {gold} gold extra",
     "requests": "Side quests: {now} / {most}"
   },
+  "search": {
+    "next-recruit": "Next recruit",
+    "next-captive": "Next captive",
+    "nobody-works": "Nobody works here, so nobody will come",
+    "no-pen": "No free cell, so no captive will come",
+    "skill": "Ask for a skill",
+    "people": "Ask for people",
+    "surely": "{chance} likely",
+    "needs": "Needs {upgrade}",
+    "all-recruits": "Ask this for all recruits, not only from here",
+    "all-captives": "Ask this for all captives, not only from here",
+    "found": "Found, not opened yet"
+  },
   "upgrade": {
     "new-good": "New good for the {building}",
     "toggle": "Toggle for the {building}",
