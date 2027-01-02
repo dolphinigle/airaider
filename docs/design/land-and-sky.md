@@ -87,6 +87,8 @@ The Gate view has sizes of its own, below. The same numbers are in `lands.json`.
 
 `glow` (the Volcanic land only) is what glows by night on that layer: the old masks, lying by the same formula; on `standing` a list of its own, each with its box `s`. Draw each right after its own layer, so that what stands before it covers it.
 
+**What moves** (point 4457: "that v6 animates the waterfall and water (like most others)"): a layer may have `effects`, the form of [particles.md](particles.md) section 8 with the same kinds (`flow`, `spray`, `mist`, `ripples`, `glint`), but lying as its pieces lie: `at` the upper left corner, `size` and `start` in the land's page units. A place on a layer with a share moves with that share; on a ground it has its `row` and the share of it. Where a land has such a list, it stands in place of that land's old marks in `v6/land/effects.json`, which belong to the old pictures. `flow` moves the painted water itself, straight down in a waterfall; `ripples` only breathe, they never carry the river sideways. Made by [moves.py](../../experiments/E-0797-the-panorama-close-up-every-room-beautiful-before-its-land/all/moves.py); so far the Riverlands have it.
+
 `under`, where a layer has it, is the strip below its painted edge, drawn before the layer's own pieces, as now.
 
 **The colours** (`look` in `near.json`; they make the fort stand out), for each point, in this order:
