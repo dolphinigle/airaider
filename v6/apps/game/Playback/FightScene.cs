@@ -60,7 +60,7 @@ internal sealed partial class FightScene : StopScene
         Time.Over(At + Lies, Vanishes, share => { foreach (Actor one in fallen) one.Modulate = new(1, 1, 1, 1 - Curves.Leaves(share)); });
         int[] standing = [.. Places.Where(CanMove)];
         if (standing.Length == 0) return;
-        Motes motes = new([.. fallen.Select(one => one.Home - new Vector2(0, 60))], [.. standing.Select(place => Ours(place).Home - new Vector2(0, 220))]);
+        Motes motes = Front.Later(new Motes([.. fallen.Select(one => one.Home - new Vector2(0, 60))], [.. standing.Select(place => Ours(place).Home - new Vector2(0, 220))]));
         double begins = At;
         Time.At(begins, () => Front.AddChild(motes));
         Time.Over(begins, Motes.All, share => motes.Now = share * Motes.All);

@@ -51,9 +51,9 @@ internal sealed partial class NewTierPage : Control, IOpenPage
         LayFacts();
         _sheet.AddChild(_facts);
         Lie(_name = new(kit.Book.Say(tier.Name)) { Modulate = Colors.Transparent }, new(0, NameTop, Wide, 190));
-        _on = new(kit, Line.Of("prestige/onward"), goesOn, Deed.Main, ButtonSize.Large) { Modulate = Colors.Transparent };
-        Vector2 least = _on.GetCombinedMinimumSize().Max(new Vector2(230, 0));
-        Lie(_on, new(Wide - 40 - least.X, High - 34 - least.Y, least.X, least.Y));
+        _on = Onward.Of(kit, Line.Of("prestige/onward"), goesOn);
+        _on.Modulate = Colors.Transparent;
+        Lie(_on, new(Onward.PlaceIn(new(Wide, High)), Onward.Whole));
         _petals = Petals();
     }
 

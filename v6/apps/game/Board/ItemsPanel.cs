@@ -30,7 +30,7 @@ internal sealed partial class ItemsPanel : Control
     {
         (_kit, _playing, _hand) = (kit, playing, hand);
         _close = new(kit, "cross", Line.Of("kit/close"), closes);
-        _title = new(kit, Line.Of("board/items"), TextSize.Heading, Weight.Heavy) { Position = new(Edge + 4, 20), Size = new(420, 42) };
+        _title = new(kit, Line.Of("board/items"), TextSize.Heading, Weight.Heavy) { IsSign = true, Position = new(Edge + 4, 20), Size = new(420, 42) };
         Ornament sheet = new(kit, "seat-paper") { Ends = .3f };
         foreach (Control part in new Control[] { sheet, _title, _close, _all }) AddChild(part);
         Resized += () =>

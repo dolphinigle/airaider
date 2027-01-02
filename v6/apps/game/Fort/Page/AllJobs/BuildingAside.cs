@@ -63,7 +63,7 @@ internal sealed partial class BuildingAside : Control
         (_inside.Position, _inside.Size) = (new(Size.X - 58 - inside.X, 1), inside);
         foreach (Node old in _head.GetChildren()) old.QueueFree();
         _head.AddChild(new TierBanner(_view.Tier, 30) { Position = new(4, 0) });
-        _head.AddChild(new Words(_kit, _view.Name, TextSize.Heading, Weight.Heavy) { GivesWay = true, Position = new(46, 0), Size = new(_inside.Position.X - 56, 46) });
+        _head.AddChild(new Words(_kit, _view.Name, TextSize.Heading, Weight.Heavy) { IsSign = true, GivesWay = true, Position = new(46, 0), Size = new(_inside.Position.X - 56, 46) });
 
         // All in one row, smaller if they have to be.
         float wide = _seats.Count * (SeatCard.Whole.X + Gap) - Gap, scale = Math.Min(1, Size.X / Math.Max(1, wide)), high = _seats.Count == 0 ? 0 : SeatCard.Whole.Y * scale;

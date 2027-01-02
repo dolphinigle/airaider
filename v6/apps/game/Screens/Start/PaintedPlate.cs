@@ -16,7 +16,7 @@ internal sealed partial class PaintedPlate : Pressable
     public PaintedPlate(KitTools kit, Line says, Action does, Rect2 room, Color ink, TextSize letters = TextSize.Title) : base(kit, does)
     {
         (_room, _ink) = (room, ink);
-        AddChild(_words = new(kit, says, letters, Weight.Heavy) { Align = HorizontalAlignment.Center, GivesWay = true });
+        AddChild(_words = new(kit, says, letters, Weight.Heavy) { IsSign = true, Align = HorizontalAlignment.Center, GivesWay = true });
     }
 
     protected override string PressSound => "confirm";

@@ -24,7 +24,7 @@ internal sealed partial class RelicSheet(KitTools kit, Action<Command> does, Act
         float wide = Size.X - 2 * Edge, y = 20;
         Put(new PictureBox(kit, "relics/" + card.Thing), new((Size.X - Picture) / 2, y, Picture, Picture));
         y += Picture + 6;
-        Put(new Words(kit, card.Name, TextSize.Title, Weight.Heavy) { Align = HorizontalAlignment.Center, GivesWay = true, Least = 20 }, new(Edge, y, wide, 50));
+        Put(new Words(kit, card.Name, TextSize.Title, Weight.Heavy) { IsSign = true, Align = HorizontalAlignment.Center, GivesWay = true, Least = 20 }, new(Edge, y, wide, 50));
         y += 50;
         Put(new Words(kit, of.Kind, TextSize.Plain, Weight.Bold) { Align = HorizontalAlignment.Center, GivesWay = true, Ink = Colours.Faint }, new(Edge, y, wide, 30));
         y += 34;

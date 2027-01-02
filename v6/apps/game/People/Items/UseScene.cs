@@ -17,7 +17,7 @@ internal sealed partial class ItemHead(KitTools kit) : Control
         foreach (Node old in GetChildren()) old.QueueFree();
         AddChild(ItemTile.Picture(kit, item, new(18, 14, 116, 116)));
         if (item.Star is { } star) Put(this, new StarRow(star) { IsCentred = true }, new(18, 138, 116, 22));
-        Put(this, new Words(kit, item.Name, TextSize.Heading, Weight.Heavy) { GivesWay = true }, new(152, 18, Size.X - 170, 44));
+        Put(this, new Words(kit, item.Name, TextSize.Heading, Weight.Heavy) { IsSign = true, GivesWay = true }, new(152, 18, Size.X - 170, 44));
         Put(this, new Words(kit, item.Does, TextSize.Plain) { Wraps = true }, new(152, 64, Size.X - 170, 98));
         QueueRedraw();
     }
@@ -40,7 +40,7 @@ internal sealed partial class UseScene : Control
     private const float Floor = 350, Centimetre = 1.62f, NameHigh = 44;
     private readonly KitTools _kit;
     private readonly Figure _figure;
-    private readonly Words _name = new("", TextSize.Heading, Weight.Heavy) { Align = HorizontalAlignment.Center, GivesWay = true };
+    private readonly Words _name = new("", TextSize.Heading, Weight.Heavy) { IsSign = true, Align = HorizontalAlignment.Center, GivesWay = true };
     private Control? _thing;
 
     public UseScene(KitTools kit)

@@ -14,7 +14,7 @@ internal sealed partial class OpenButton : Pressable
     public OpenButton(KitTools kit, Line says, Action does) : base(kit, does)
     {
         TextureFilter = TextureFilterEnum.LinearWithMipmaps;
-        AddChild(_words = new(kit, says, TextSize.Title, Weight.Heavy) { Align = HorizontalAlignment.Center, Ink = Colours.OnDark });
+        AddChild(_words = new(kit, says, TextSize.Title, Weight.Heavy) { IsSign = true, Align = HorizontalAlignment.Center, Ink = Colours.OnDark });
         Resized += Changed;
     }
 

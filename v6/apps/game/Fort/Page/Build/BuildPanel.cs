@@ -19,7 +19,7 @@ internal sealed partial class BuildPanel : SidePanel
     public BuildPanel(KitTools kit, BuildingToBuildView view, Line? first, string picture, bool onPressedPlace, Action does, Action closes) : base(kit, picture, Line.Of("fort-page/build/not-now"), closes)
     {
         (Color ink, Color bad) = (Colours.OnDark, Colours.BadOnDark);
-        Rows.AddChild(new Words(kit, view.Sign.Name, TextSize.Heading, Weight.Heavy) { Ink = ink, GivesWay = true });
+        Rows.AddChild(new Words(kit, view.Sign.Name, TextSize.Heading, Weight.Heavy) { IsSign = true, Ink = ink, GivesWay = true });
         Rows.AddChild(new Words(kit, view.About, TextSize.Small, Weight.Plain) { Ink = ink, Wraps = true });
         foreach (Named<Units.Skill> skill in view.Skills)
         {

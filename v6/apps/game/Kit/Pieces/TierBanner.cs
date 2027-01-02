@@ -19,7 +19,7 @@ public sealed partial class TierBanner : Control
         // Of its drawn shape in width; what it is longer, its plain sides are.
         Drawn cloth = Drawn.Of("tier-banner");
         cloth.Print(this, new(Vector2.Zero, Size), new(Colours.Tier(_tier), Colours.Gilt, default), Size.X / cloth.WidthAt(1));
-        Font font = Type.Of(Weight.Heavy);
+        Font font = Type.Sign();
         int letters = (int)(Size.X * .64f);
         DrawString(font, new(0, Size.Y * .38f + font.GetAscent(letters) * .42f), Numerals[_tier - 1], HorizontalAlignment.Center, Size.X, letters, Colours.OnDark);
     }

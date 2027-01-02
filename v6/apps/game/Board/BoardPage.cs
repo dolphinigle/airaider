@@ -25,7 +25,7 @@ internal sealed partial class BoardPage(KitTools kit, Playing playing, QuestAnsw
     internal const float CloseSide = 52;
     internal const string Wood = "quest-ui/board";
     private readonly WorldMap _map = new(kit);
-    private readonly Words _title = new(kit, Line.Of("board/board"), TextSize.Title, Weight.Heavy) { Ink = Colours.OnDark }, _week = new("", TextSize.Heading, Weight.Heavy) { Align = HorizontalAlignment.Center };
+    private readonly Words _title = new(kit, Line.Of("board/board"), TextSize.Title, Weight.Heavy) { IsSign = true, Ink = Colours.OnDark }, _week = new("", TextSize.Heading, Weight.Heavy) { Align = HorizontalAlignment.Center };
     private readonly SignButton _close = new(kit, "cross", Line.Of("kit/close"), closes);
     private readonly Ornament _plaque = new(kit, "week-plaque"), _frame = new(kit, "map-frame");
     private readonly PictureBox _wood = new(kit, Wood, fills: true);

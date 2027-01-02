@@ -17,7 +17,7 @@ internal static class BuiltBox
     {
         CarvedBox box = new(kit, Wide, new($"carvings/buildings/{built.Building}", built.Tier - 1, 6), 26, 30);
         box.Inside.AddThemeConstantOverride("separation", 16);
-        box.Inside.AddChild(new Words(kit, Line.Of("fort-page/built/title", ("building", built.Name)), TextSize.Title, Weight.Heavy) { Align = HorizontalAlignment.Center, GivesWay = true });
+        box.Inside.AddChild(new Words(kit, Line.Of("fort-page/built/title", ("building", built.Name)), TextSize.Title, Weight.Heavy) { IsSign = true, Align = HorizontalAlignment.Center, GivesWay = true });
 
         Control middle = new() { CustomMinimumSize = new(0, PictureHigh), MouseFilter = Control.MouseFilterEnum.Ignore };
         Woodcut left = new("cheer-left"), right = new("cheer-right");

@@ -61,12 +61,12 @@ internal sealed partial class InventoryPage : Control, IOpenPage
         _picker = new(kit, Picking.OfPupils, () => _all.Select(user => user.Who).ToSeq(), _sides, by => { _by = by; ShowUsers(); }, asCards: null) { IsNarrow = true };
         _people = new(kit, UserRow.High, () => new UserRow(kit, person => Pick(person.Unit)), (row, at) => ((UserRow)row).Show(_users[at], _users[at].Who.Unit == _who), Line.Of("inventory/nobody")) { Gap = 6 };
         _relics = new(kit, UserRow.High, () => new RelicRow(kit, relic => Pick(_forRelics.First(one => one.Relic == relic))), (row, at) => ((RelicRow)row).Show(_forRelics[at].Relic, _forRelics[at].Way.WhyNot, _forRelics[at] == _relic), Line.Of("inventory/no-relic")) { Gap = 6 };
-        _heading = new("", TextSize.Heading, Weight.Heavy) { GivesWay = true };
+        _heading = new("", TextSize.Heading, Weight.Heavy) { IsSign = true, GivesWay = true };
         _empty = new(kit, Line.Of("inventory/empty"), TextSize.Strong) { Wraps = true, Ink = Colours.Faint, Align = HorizontalAlignment.Center };
         (_head, _scene, _plate) = (new(kit), new(kit), new(kit, way => { _way = way; ShowWay(); }));
         _cover = new(GoOn) { Visible = false };
         Lie(_sides, new Icon(kit, "menus-and-layers/items", null), new(Left, Top, 52, 52));
-        Lie(_sides, new Words(kit, Line.Of("inventory/title"), TextSize.Title, Weight.Heavy), new(Left + 64, Top, 400, 52));
+        Lie(_sides, new Words(kit, Line.Of("inventory/title"), TextSize.Title, Weight.Heavy) { IsSign = true }, new(Left + 64, Top, 400, 52));
         Lie(_sides, _shelves, new(Left - 4, Top + 66, Middle - Left - 12, 1080 - Top - 66));
         Lie(_sides, _heading, new(Right, Top, RightWide - 70, 50));
         Lie(_sides, _picker, new(Right, Top + 58, RightWide, PickerBar.High));

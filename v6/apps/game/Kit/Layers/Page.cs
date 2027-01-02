@@ -31,7 +31,7 @@ public sealed partial class Page : Control
         HBoxContainer head = new();
         head.AddThemeConstantOverride("separation", 18);
         SignButton leave = new(kit, cameFrom ? "arrow" : "cross", Line.Of(cameFrom ? "kit/back" : "kit/close"), closes);
-        Words name = new(kit, title, TextSize.Title, Weight.Heavy) { SizeFlagsHorizontal = SizeFlags.ExpandFill, GivesWay = true };
+        Words name = new(kit, title, TextSize.Title, Weight.Heavy) { IsSign = true, SizeFlagsHorizontal = SizeFlags.ExpandFill, GivesWay = true };
         // Back stands where one came from, at the left; the cross in the corner, as on every box.
         foreach (Control part in cameFrom ? new Control[] { leave, name } : [name, leave]) head.AddChild(part);
         sheet.Inside.AddThemeConstantOverride("separation", 18);

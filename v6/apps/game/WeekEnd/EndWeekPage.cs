@@ -90,7 +90,7 @@ internal sealed partial class EndWeekPage : Control, IOpenPage
     private void LayLeft(EndOfWeekView view)
     {
         Clear(_left);
-        Lie(_left, new Words(_kit, Line.Of("end-week/title", ("week", Amount.Of(view.Week))), TextSize.Key, Weight.Heavy) { GivesWay = true, Least = 24 }, new(0, 22, LeftWide, 74));
+        Lie(_left, new Words(_kit, Line.Of("end-week/title", ("week", Amount.Of(view.Week))), TextSize.Key, Weight.Heavy) { IsSign = true, GivesWay = true, Least = 24 }, new(0, 22, LeftWide, 74));
         float y = RowsTop;
         foreach (BigTrouble what in view.Big)
         {
@@ -158,7 +158,7 @@ internal sealed partial class EndWeekPage : Control, IOpenPage
         NoticePicture picture = new(_kit, quest.Enemy.Where, quest.Enemy.Drawn, _season!.Value, new(RightWide, PictureHigh), GetViewportTransform().Scale.X);
         Lie(_right, picture, new(0, y, RightWide, PictureHigh), keepsLeast: true);
         Lie(_right, new ColorRect { Color = Colours.Shade with { A = .72f }, MouseFilter = MouseFilterEnum.Ignore }, new(0, y + PictureHigh - 52, RightWide, 52));
-        Lie(_right, new Words(_kit, quest.Called, TextSize.Heading, Weight.Heavy) { Ink = Colours.OnDark, GivesWay = true }, new(14, y + PictureHigh - 52, RightWide - Seal - 26, 52));
+        Lie(_right, new Words(_kit, quest.Called, TextSize.Heading, Weight.Heavy) { IsSign = true, Ink = Colours.OnDark, GivesWay = true }, new(14, y + PictureHigh - 52, RightWide - Seal - 26, 52));
         if (quest.IsReady)
         {
             Lie(_right, new Ornament(_kit, "win-seal"), new(RightWide - Seal + 8, y + PictureHigh - Seal * .72f, Seal, Seal));

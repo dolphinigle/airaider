@@ -72,7 +72,7 @@ internal abstract partial class Scene : Control
     protected PlayTools Tools { get; }
     protected BattleStage Stage { get; }
     /// <summary>What lies before everybody: words, cards.</summary>
-    protected Control Front { get; } = new() { MouseFilter = MouseFilterEnum.Ignore };
+    protected FrontLayer Front { get; } = new();
     /// <summary>One has come to that stop of the way, in the same room.</summary>
     public event Action<int>? Comes;
     protected void ComesTo(int stop) => Comes?.Invoke(stop);
@@ -241,6 +241,7 @@ internal abstract partial class Scene : Control
     /// <param name="sound">A row of content/sound/moments.json.</param>
     protected void Gain(int place, GainSlip slip, string sound, double at)
     {
+        Front.Later(slip);
         Time.At(at, () =>
         {
             Tools.Heard?.At(sound);

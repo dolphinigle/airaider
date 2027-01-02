@@ -18,7 +18,7 @@ public sealed partial class TierSeal : Control
     {
         float half = Size.X / 2;
         DrawTextureRect(Printed.Of("wax-pale"), new(Vector2.Zero, Size), false, Colours.Tier(_tier).Lightened(.25f));
-        Font font = Type.Of(Weight.Heavy);
+        Font font = Type.Sign();
         int letters = (int)(Size.X * .46f);
         DrawString(font, new(0, half + font.GetAscent(letters) * .36f), TierBanner.Numerals[_tier - 1], HorizontalAlignment.Center, Size.X, letters, Colours.Card);
     }

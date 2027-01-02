@@ -42,7 +42,7 @@ internal sealed partial class FortunePage : Control, IOpenPage
         Lie(new SignButton(kit, "arrow", Line.Of("kit/back"), closes, 56), new(Strip + 18, TopBar.High + 40, 56, 56));
         PrintedBox wheel = new("fortune-wheel", 116);
         Lie(wheel, new(new(162, TopBar.High + 12), wheel.CustomMinimumSize));
-        Lie(new Words(kit, Line.Of("fortune/title"), TextSize.Key, Weight.Heavy), new(280, TopBar.High + 32, 600, 76));
+        Lie(new Words(kit, Line.Of("fortune/title"), TextSize.Key, Weight.Heavy) { IsSign = true }, new(280, TopBar.High + 32, 600, 76));
         _sheet.AddChild(_finds);
     }
 

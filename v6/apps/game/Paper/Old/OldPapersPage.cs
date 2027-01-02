@@ -27,7 +27,7 @@ internal sealed partial class OldPapersPage : Control, IOpenPage
     private readonly Action<int> _opens;
     private readonly PictureBox _cellar;
     private readonly Control _lies = new() { MouseFilter = MouseFilterEnum.Ignore };
-    private readonly Words _title = new("", TextSize.Title, Weight.Heavy) { Align = HorizontalAlignment.Center, GivesWay = true };
+    private readonly Words _title = new("", TextSize.Title, Weight.Heavy) { IsSign = true, Align = HorizontalAlignment.Center, GivesWay = true };
     private readonly SignButton _before, _after, _close;
     private int? _year;
     private YearOfPapersView? _view;

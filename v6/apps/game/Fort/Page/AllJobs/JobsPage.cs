@@ -352,7 +352,7 @@ internal sealed partial class JobsPage : Screen<FortPageView>, IOpenPage
         Icon sign = new(_kit, FamilyTab.IconOf(family), null) { CustomMinimumSize = Vector2.Zero };
         _head.AddChild(sign);
         Lie(sign, new(0, 0, HeadHigh - 8, HeadHigh - 8));
-        Words name = new(_kit, NameOf(family), TextSize.Heading, Weight.Heavy) { Ink = Colours.Family((int)family) };
+        Words name = new(_kit, NameOf(family), TextSize.Heading, Weight.Heavy) { IsSign = true, Ink = Colours.Family((int)family) };
         _head.AddChild(name);
         Lie(name, new(HeadHigh, 0, 400, HeadHigh - 8));
     }

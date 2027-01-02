@@ -35,7 +35,7 @@ internal sealed partial class FactionPart : Control
         float wide = high / PictureShape, left = (Size.X - wide) / 2;
         Put(new PictureBox(_kit, FactionArt.Woodcut(faction.Key)) { Material = Woodcut.Ink }, new(left, 0, wide, high));
         const float Within = 10;
-        Words name = new(_kit, faction.Step, TextSize.Title, Weight.Heavy) { Ink = new(middle.Ink), Align = HorizontalAlignment.Center, Wraps = true };
+        Words name = new(_kit, faction.Step, TextSize.Title, Weight.Heavy) { IsSign = true, Ink = new(middle.Ink), Align = HorizontalAlignment.Center, Wraps = true };
         float room = wide * (middle.Right - middle.Left) - 2 * Within, says = name.HighAt(room);
         Put(name, new(left + wide * middle.Left + Within, Math.Max(0, (high * middle.Height - says) / 2), room, says));
         return high;

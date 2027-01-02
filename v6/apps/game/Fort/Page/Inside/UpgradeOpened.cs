@@ -92,7 +92,7 @@ internal sealed partial class UpgradeOpened : Control
         Put(new Icon(_kit, UpgradeSigns.Of(view.Upgrade, building), null), new(hasRight ? Edge + (LeftWide - Picture) / 2 : Edge, y, Picture, Picture));
         if (hasRight) y += Picture + 8;
         Put(new TierBanner(view.Tier, 40), new(from, y, 40, 56));
-        Put(new Words(_kit, view.Upgrade.Name, TextSize.Heading, Weight.Heavy) { GivesWay = true, Least = 20 }, new(from + 54, y + 2, text - 54, 44));
+        Put(new Words(_kit, view.Upgrade.Name, TextSize.Heading, Weight.Heavy) { IsSign = true, GivesWay = true, Least = 20 }, new(from + 54, y + 2, text - 54, 44));
         y += 46;
         Put(new Words(_kit, view.Is, TextSize.Small, Weight.Bold) { GivesWay = true, Ink = Colours.Faint }, new(from + 54, y, text - 54, 26));
         y += 36;

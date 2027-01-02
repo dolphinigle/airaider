@@ -49,7 +49,7 @@ internal sealed partial class RelicsPage : Control, IOpenPage
         _free = new(kit, null, Line.Of("relics-page/loose"), () => { _free!.IsOn = !_free.IsOn; ShowRelics(); }) { HasEdge = true };
         _empty = new(kit, Line.Of("relics-page/none"), TextSize.Strong) { Wraps = true, Ink = Colours.Faint, Align = HorizontalAlignment.Center };
         Lie(new Icon(kit, "menus-and-layers/relics", null), new(Left, Top, 52, 52));
-        Lie(new Words(kit, Line.Of("relics-page/title"), TextSize.Title, Weight.Heavy), new(Left + 64, Top, 260, 52));
+        Lie(new Words(kit, Line.Of("relics-page/title"), TextSize.Title, Weight.Heavy) { IsSign = true }, new(Left + 64, Top, 260, 52));
         Lie(_free, new(Left + LeftWide - 190, Top + 4, 180, 46));
         Lie(_list, new(Left, ListTop, LeftWide, 1080 - ListTop - 10));
         Lie(_sheet, new(Middle, Top + 4, MiddleWide, 1080 - Top - 18));

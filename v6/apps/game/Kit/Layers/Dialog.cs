@@ -34,7 +34,7 @@ public static class Dialog
         box.Inside.AddThemeConstantOverride("separation", 22);
         MarginContainer room = new(); // so that a long title doesn't run under the cross
         foreach (string side in new[] { "margin_left", "margin_right" }) room.AddThemeConstantOverride(side, 44);
-        room.AddChild(new Words(kit, title, TextSize.Title, Weight.Heavy) { Align = HorizontalAlignment.Center, GivesWay = true });
+        room.AddChild(new Words(kit, title, TextSize.Title, Weight.Heavy) { IsSign = true, Align = HorizontalAlignment.Center, GivesWay = true });
         box.Inside.AddChild(room);
         if (closes is not null) box.AddCorner(new(kit, "cross", Line.Of("kit/close"), closes), isLeft: false);
         return box;
