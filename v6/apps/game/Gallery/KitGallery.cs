@@ -50,6 +50,8 @@ internal static class KitGallery
             else if (view.StartsWith("start", StringComparison.Ordinal)) StartTrial.Open(kit, open, toasts, view);
             else if (view.StartsWith("goal", StringComparison.Ordinal)) GoalsTrial.Open(kit, open, view);
             else if (view.StartsWith("stays", StringComparison.Ordinal)) StaysTrial.Open(kit, open, view);
+            else if (view.StartsWith("journal", StringComparison.Ordinal)) isKnown = JournalTrial.Open(kit, open, view);
+            else if (view == "hits") open.Open(new HitsTrial(kit), Layer.Page);
             else if (view.Split('@') is ["battle", .. var room]) open.Open(BattleTrial.Of(kit, room.FirstOrDefault(), room.ElementAtOrDefault(1) ?? "quest", room.ElementAtOrDefault(2)), Layer.Page);
             else if (view.Split('@') is ["stages", var shown]) open.Open(new StageTrial(kit, shown), Layer.Page);
             else if (view == "coming") open.Open(new ComingTrial(kit), Layer.Page);

@@ -39,7 +39,7 @@ internal sealed partial class BattleStage : Control
     /// <summary>A painted room has its floor line here, as a share of its height.</summary>
     private const float RoomFloor = .93f, Edge = 56, Between = 110;
     /// <summary>A huge one stands so much nearer to us, and its foremost claw so far before the others' (D-1103 point 4356).</summary>
-    private const float Nearer = 30, ForwardMost = 85;
+    private const float Nearer = 30, ForwardMost = 85, HeadWide = 150;
 
     private readonly Picture _room;
     private readonly float _floor;
@@ -155,6 +155,8 @@ internal sealed partial class BattleStage : Control
     public float? FoesFrom => _actors.Where(one => one.Key.Side == Side.Foes && one.Value.Modulate.A > .5f && one.Value.Visible).Select(one => (float?)(one.Value.Position.X + one.Value.Leftmost)).Min();
 
     public Actor this[Who who] => _actors[who];
+    /// <summary>Everybody from the crown of their head down, as wide as a head, where they stand in the fight.</summary>
+    public IReadOnlyList<Rect2> Heads => [.. _actors.Values.Select(one => new Rect2(one.Home + new Vector2(one.Ahead - HeadWide / 2, -one.Tall * one.Centimetre), HeadWide, one.Tall * one.Centimetre))];
     public bool HasIds { set { foreach (Actor actor in _people.GetChildren().OfType<Actor>()) actor.HasId = value; } }
     public Vector2 Shake { set { _shake = value; See(); } }
 

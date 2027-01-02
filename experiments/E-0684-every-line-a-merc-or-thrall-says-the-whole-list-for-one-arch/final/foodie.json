@@ -289,7 +289,7 @@
 "An innkeeper said that to me once. Awful stew, though."
 ]
 },
-"out/The leader's shout | The front one, as they march": {
+"out/The shout as they leave | Anybody of the squad": {
 "man": [
 "Mmm, smell that air! March, you lot!",
 "Forward! If you smell frying, shout!",
@@ -3057,12 +3057,26 @@
 "man": [
 "Stronger! That'll be all those lentils.",
 "I'm like stew on its second day. Richer all through.",
-"I could walk to the coast for oysters now."
+"I could walk to the coast for oysters now.",
+"I carried two sacks of flour upstairs. Didn't even puff!",
+"Mmm! Getting stronger feels like hot broth going down.",
+"I want harder jobs now. And bigger breakfasts.",
+"Nobody will laugh at my second helpings now, I hope.",
+"I used to be finished by lunch. Not any more!",
+"Is it me, or do the big pans weigh less?",
+"I'm properly seasoned now."
 ],
 "woman": [
 "I can crack crab claws bare-handed now!",
 "They said I only cared about lunch. Look at me now.",
-"Mmm! I'm stronger, right down to the marrow."
+"Mmm! I'm stronger, right down to the marrow.",
+"I could whisk egg whites all day with this arm!",
+"I feel like dough that's finally risen.",
+"Pick me for something difficult. I'm ready, I've eaten.",
+"A full stockpot used to beat me. I'll carry two now.",
+"I'm this good now? I'm opening the expensive butter.",
+"Look how far I've come, and I never skipped a meal!",
+"Give me the big cleaver. I can manage it now."
 ]
 },
 "week/I could, but my heart isn't in it | Morale too low to level": {
@@ -3093,12 +3107,26 @@
 "man": [
 "Something was missing from my work. I've found it.",
 "Mmm, yes. That came out just right.",
-"I'm improving! This deserves a custard tart."
+"I'm improving! This deserves a custard tart.",
+"I stopped rushing the middle bit. It's the same with risotto.",
+"One small change, like a squeeze of lemon. That did it.",
+"I ruined it so many times. Now it's smooth as cream.",
+"Better than last week's! I'd put that on a menu.",
+"There's a trick to it. I'll swap it for a recipe.",
+"I felt it go right, like a crust crackling.",
+"I want to be as sure of it as an old baker."
 ],
 "woman": [
 "Watch me do it again. See? No lumps.",
 "I've stopped guessing. It's like salt, you learn how much.",
-"My hands know when it's done now."
+"My hands know when it's done now.",
+"Oh! You do it gently, like folding in eggs.",
+"I left out one silly step, and it's so much better.",
+"Don't praise me yet. It still needs a pinch of something.",
+"It's like pancakes. My first few never count.",
+"Who wants to see me do it? I'll bring biscuits.",
+"I used to copy others. Now I've got my own recipe.",
+"Getting better at it is like finding a new spice!"
 ]
 },
 "week/My training is done": {
@@ -3117,12 +3145,26 @@
 "man": [
 "I learn better with a pear in my hand.",
 "Lessons all week. Could we have one about mushrooms?",
-"I wrote my notes beside a list of pies."
+"I wrote my notes beside a list of pies.",
+"That was a good lesson. I wanted seconds.",
+"My head's as full as my belly after a feast.",
+"Show me, don't tell me! That's how I learnt omelettes.",
+"I brought my teacher walnuts. The lesson went much better.",
+"There's so much to learn. It's like my first spice market.",
+"They made me repeat it all week. Like peeling shallots.",
+"I'd study harder if the lessons came with soup."
 ],
 "woman": [
 "My teacher rushes. I need to simmer a while.",
 "That last lesson was tough. I'm still chewing it over.",
-"I asked about lunch once. Now I'm teased all lesson."
+"I asked about lunch once. Now I'm teased all lesson.",
+"I remember my lessons by turning them into recipes.",
+"I nodded at the hard bit. I hadn't digested it at all.",
+"My teacher never eats lunch! I'm teaching them that, at least.",
+"I chew my quill when I think. It's horrible.",
+"Smaller portions, teacher! I can't learn it all in one sitting.",
+"I got an answer right and treated myself to a plum.",
+"Would my teacher like soup? I want to thank them."
 ]
 },
 "week/I taught somebody": {
@@ -3141,60 +3183,130 @@
 "man": [
 "I've earned a pork pie this week. With jelly.",
 "Hard work gives me such a lovely appetite!",
-"I planned seven suppers while I worked. Want to hear?"
+"I planned seven suppers while I worked. Want to hear?",
+"My back's as stiff as old celery. Good week, though.",
+"I do like work. I like the first bite afterwards more.",
+"Did you notice? I never left before the dinner bell.",
+"I'm tired in a nice way, like after a wedding feast.",
+"The hours go quicker if I think about onions.",
+"Next week I'm packing a proper lunch. Cold beef, horseradish.",
+"Who else worked all week? Let's share a big paella."
 ],
 "woman": [
 "I've been busy for days. Tonight, leeks in cream.",
 "Did I do it right? I hate things half baked.",
-"I took proper care over it, same as with pastry."
+"I took proper care over it, same as with pastry.",
+"Is the week over? I only stopped for elevenses.",
+"I'm worn out. Feed me soup and don't talk.",
+"Working afternoons are long without a bit of seed cake.",
+"I'd like a thank you for this week. Or a tart.",
+"I kept going all week on apples and stubbornness.",
+"Tomorrow I'm sleeping late. Then eggs. Soft ones.",
+"I didn't miss a day, and I didn't burn a lunch."
 ]
 },
 "week/A week without a job": {
 "man": [
 "A week of nothing. I feel like leftovers.",
 "Send me to market, at least. I choose good melons.",
-"Dinner's no fun when I haven't earned it."
+"Dinner's no fun when I haven't earned it.",
+"All week, my longest walk was to the pantry.",
+"I had time to peel a grape. One single grape.",
+"I slept until lunch all week, and I'm ashamed of it.",
+"With nothing to do, dinner takes forever to come!",
+"I watched kettles all week. Put me on something!",
+"I wrote menus for a month. I was that bored.",
+"I could've cured a ham in all that time!"
 ],
 "woman": [
 "Don't leave me on the shelf. I'm not jam.",
 "Even shelling peas would do. Just give me a job.",
-"Did you think I'd rather eat than help? I wouldn't."
+"Did you think I'd rather eat than help? I wouldn't.",
+"What can I do next week? Anything but sit and snack.",
+"A week off sounded delicious. It was bland.",
+"I'm rattling like a pot lid. Give me a task!",
+"I invented a dish in my head. That was my week.",
+"Use me soon! I'm fresh now, but I won't keep.",
+"I stirred my tea for an hour. That was my busy day.",
+"I've written to four bakers about nothing. Please, find me work."
 ]
 },
 "week/A week in bed": {
 "man": [
 "Sickbed broth, all week. It wanted a bay leaf.",
 "I lay there dreaming of roast chestnuts.",
-"I'm up! Somebody walk me to the larder, slowly."
+"I'm up! Somebody walk me to the larder, slowly.",
+"Who boiled those carrots to death? I was too weak to complain.",
+"I could smell dinner from my sickbed. Pure cruelty.",
+"I missed seven dinners at the big table. I counted.",
+"Lying there, I forgave all bad cooks. Nearly all.",
+"Thank whoever put honey in that medicine.",
+"My legs are like wet noodles. Let me hold your arm.",
+"I want to eat sitting up, with a knife and fork."
 ],
 "woman": [
 "I'm out of bed! I want something that crunches.",
 "They fed me with a spoon. I can hold a spoon!",
-"Toast crumbs in my sheets for days. Never again."
+"Toast crumbs in my sheets for days. Never again.",
+"I asked for pepper. They said it would excite me.",
+"They let me sniff a lemon on day three. I wept.",
+"I didn't even want pudding. That's when I got frightened.",
+"I was so poorly, I planned the lunch for my funeral.",
+"Lukewarm tea, all week. Who does that to the sick?",
+"Everything was mashed. All week, mashed! I have teeth!",
+"Everything they brought me was beige. I want a tomato!"
 ]
 },
 "week/Came home hurt": {
 "man": [
 "It hurts so much I'm not even hungry.",
 "Gently! I'm not a joint of beef.",
-"It ached all the way home. I thought about gingerbread."
+"It ached all the way home. I thought about gingerbread.",
+"I got hurt before I'd finished my sandwich.",
+"Distract me from the pain. What goes with duck?",
+"I thought I'd never smell frying onions again.",
+"No fuss, please. Just bandages and something hot in a bowl.",
+"It throbs. Will it throb all through dinner?",
+"That job hurt me, and the food was dreadful too.",
+"Would someone carry my plate tonight? I'm too sore."
 ],
 "woman": [
 "Ow! Ginger tea and a chair, quickly.",
 "Will it heal by mushroom season? I can't miss that.",
-"I'm hurt, and all I want is rice pudding."
+"I'm hurt, and all I want is rice pudding.",
+"Don't prod me! I'm not a sponge cake.",
+"I was brave until I smelled the kitchen. Then I cried.",
+"Can I eat with a wound? Please say yes.",
+"I nearly died without trying truffles on eggs!",
+"It stings like lemon juice in a cut. Exactly like that.",
+"Would chocolate help the pain? I think chocolate would help.",
+"They hurt me and I dropped my lunch. I'm furious."
 ]
 },
 "week/Healed": {
 "man": [
 "All healed! I woke up wanting sausages.",
 "I'm mended. I can walk to market again.",
-"Whoever nursed me, do you like quince jam?"
+"Whoever nursed me, do you like quince jam?",
+"No more invalid food! Bring me something with a crust.",
+"I'm as good as new! Who wants to go for noodles?",
+"I stood up without groaning, and only for breakfast!",
+"Three cheers for the healer, and for marrow bones.",
+"It stopped hurting. I noticed halfway through my eggs.",
+"Now I can dance again when dinner's good.",
+"Better at last! I owe somebody a lot of soup."
 ],
 "woman": [
 "Mmm! I'm healed, and even plain toast is lovely.",
 "Healed at last! Now can I have hot peppers again?",
-"It doesn't hurt! I'm going out to pick blackberries."
+"It doesn't hurt! I'm going out to pick blackberries.",
+"I ate lunch standing up today, just because I could!",
+"I can knead again, I can stir, I can carry!",
+"I'm saving the bandage for straining yoghurt. Washed, of course!",
+"My appetite healed first. The rest of me followed.",
+"No pain at all! I slept right through breakfast.",
+"I promised myself apricot tart when it healed. It's healed!",
+"No more willow bark tea! Horrid stuff. It worked, though."
 ]
 },
 "week/Back from working for a client": {
@@ -3237,12 +3349,26 @@
 "man": [
 "Don't say the word gravy. I'm too hungry.",
 "They call me fussy. This week I'd eat turnip tops.",
-"I chewed every mouthful forty times. There weren't many."
+"I chewed every mouthful forty times. There weren't many.",
+"Who shares out the food? Let me talk to them, kindly.",
+"I licked the plate. I've never licked a plate before.",
+"I'd trade my good knife for a bowl of beans.",
+"A thin slice, a thin soup. What a miserable week.",
+"Please, buy food before anything else. I'm begging you.",
+"I keep opening the pantry, as if something's changed.",
+"Mmm... No. I was only remembering stew."
 ],
 "woman": [
 "People think I'm always eating. I've barely eaten!",
 "Could we buy barley? Barley goes far, and I'm starving.",
-"One egg. I'd make it last all evening."
+"One egg. I'd make it last all evening.",
+"I'm not asking for a feast. Plain potatoes would do.",
+"I've stopped reading recipes. It hurts.",
+"I shook the crumbs out of the bread bag. That was breakfast.",
+"Will there be enough next week? Tell me the truth.",
+"Even the smell of cooking makes me dizzy now.",
+"Let me plan the meals. I can stretch one hen for days.",
+"Soup shouldn't be see-through! I'm starving!"
 ]
 },
 "week/Nothing to drink": {
@@ -3429,24 +3555,52 @@
 "man": [
 "Don't buy the cheap sort just because we're short.",
 "Save the last for something special.",
-"I'll fetch more. I'm after leeks anyway."
+"I'll fetch more. I'm after leeks anyway.",
+"We're running short, and I feel it in my stomach.",
+"Look behind the big jars. I always find more there.",
+"Who's been pouring it out like gravy? Go easy!",
+"Short already? I plan my suppers better than that.",
+"I'd give up pudding for a week to fill that shelf.",
+"A little less each day, please. Stretch it like soup.",
+"My village ran out of everything one winter. I still hoard raisins."
 ],
 "woman": [
 "I can see the bottom. I hate seeing the bottom.",
 "Buy more early. The best always goes before noon.",
-"We're nearly out, and I'm already fretting about breakfast."
+"We're nearly out, and I'm already fretting about breakfast.",
+"It won't last. I did the sums twice, over porridge.",
+"Even I don't finish everything. Leave some for next week!",
+"How did it get so low? I check my pepper daily.",
+"I know a trader with plenty. Lovely dried figs, too.",
+"Running out is my worst dream. That and cold gravy.",
+"Can we make do? I did, with carob, when chocolate ran out.",
+"Order double! I always order double."
 ]
 },
 "week/A new building": {
 "man": [
 "Let's roast something whole to open it!",
 "I keep picturing one long table in there.",
-"Mmm, a new building! I watched it with a bag of hazelnuts."
+"Mmm, a new building! I watched it with a bag of hazelnuts.",
+"It smells so new in there. Let's fry some garlic.",
+"Who'll share the first picnic on the new floor?",
+"The fort's growing! We'll need a bigger stockpot.",
+"It's handsome. It just needs the smell of coffee.",
+"I'd have built a bigger chimney. I always would.",
+"Hang some garlic over the new door, for luck.",
+"More roof, more room, more friends at dinner. I'm delighted!"
 ],
 "woman": [
 "Where I'm from, you share a loaf in the doorway.",
 "Has it got a sunny wall? I want figs.",
-"The builders deserve a proper pie. Mutton and leek."
+"The builders deserve a proper pie. Mutton and leek.",
+"It's lovely! Like a cake nobody's cut yet.",
+"May I put a pot of basil on the new windowsill?",
+"I brought the builders buns. So it's partly mine.",
+"Let's have a party in there! I'll do the little tarts.",
+"Is there a corner for drying herbs? There's always a corner.",
+"The fort's turning into a town! Next, a pastry shop!",
+"I can't wait to hear it full of chatter and plates."
 ]
 },
 "week/A building got better": {
@@ -3465,12 +3619,26 @@
 "man": [
 "Come and see it while it's fresh!",
 "I let my soup go cold making that. Worth it.",
-"I didn't rush it. I never rush a sauce either."
+"I didn't rush it. I never rush a sauce either.",
+"Our first ever! I feel like I invented gravy.",
+"My first try was awful. Even pigs would've left it.",
+"Mmm! I could look at it all through dinner.",
+"I want to make another. Richer, this time.",
+"The idea woke me up. I thought I was hungry.",
+"I'm as nervous as when I serve a soufflé.",
+"My hands shook when I finished it. I needed a biscuit."
 ],
 "woman": [
 "Be honest with me. What's it missing?",
 "They said I only had patience for pastry. Look at this!",
-"I made that! I'm having a cream bun."
+"I made that! I'm having a cream bun.",
+"The fort's very first! I could frame it or butter it.",
+"I followed no recipe at all. Just my nose.",
+"Somebody say something nice! I skipped lunch for that.",
+"I kept peeking at it, like a sponge in the oven.",
+"Next I'd like to make it bigger. Feast size.",
+"I got through a bag of toffees making that.",
+"Let's make new things often! I hate the same old dinner."
 ]
 },
 "week/We finished somebody's order": {
@@ -6065,6 +6233,1278 @@
 "My stitches came out. I'm so cross I don't want cake.",
 "I tangled the thread. I was eating grapes while I sewed.",
 "I cut along the fold. That's only good for pancakes."
+]
+},
+"leave/mod/blood-moon": {
+"man": [
+"Not one hen lays properly under that red moon.",
+"Red moon pay! I'm buying saffron. Real saffron.",
+"That moon's put me right off beetroot."
+],
+"woman": [
+"Mmm! Doesn't that moon look like a blood orange?",
+"Port towns bake red moon buns. Too much clove.",
+"We used to bang saucepan lids at a red moon. Never helped."
+]
+},
+"leave/mod/bounty-on-an-enemy": {
+"man": [
+"A bounty! That's the good oysters, then.",
+"Spend your bounty on butter, friends. Salted butter.",
+"Whoever's paying this bounty, I hope they cook too."
+],
+"woman": [
+"Why the price on them? Did they burn a bakery?",
+"Mmm, bounty gold! I can taste the old cheese already.",
+"A price on their heads? I'm pricing up a pasta roller."
+]
+},
+"leave/mod/dread-fog": {
+"man": [
+"This fog tastes of old pennies. Mouths shut!",
+"Please don't call this fog pea soup. I love pea soup.",
+"Weak from the fog? I've packed cheese. Just ask."
+],
+"woman": [
+"I can't smell a thing in this dreadful fog!",
+"What does this fog like about us? The salt?",
+"Ugh, this fog's like breathing cold dishwater."
+]
+},
+"leave/mod/enemy-on-the-rise": {
+"man": [
+"I'll take the extra for these extra ones in pepper.",
+"If they keep spreading, the spice carts will stop coming.",
+"I miss when that road had more pancake stalls than enemies."
+],
+"woman": [
+"I used to picnic without meeting a single one of these.",
+"That many? I've packed the big flask of broth.",
+"There'll be more of them than dumplings at a wedding!"
+]
+},
+"leave/mod/faction-s-region": {
+"man": [
+"Nobody ask for salt in their country. It insults the cook.",
+"Learn to say delicious in their language! I've been practising.",
+"I've read about their noodles for years. I'm actually nervous."
+],
+"woman": [
+"I've only had their cooking abroad. Now, the real thing!",
+"What's breakfast in that country? Does anyone know?",
+"Once their land likes us, I'm asking for recipes."
+]
+},
+"leave/mod/land-in-danger": {
+"man": [
+"With danger all round them, who's bringing in the harvest?",
+"Hurry! Somebody there is too scared to light the oven.",
+"I can't bear it. Vineyards take thirty years to grow back."
+],
+"woman": [
+"I want those people eating outdoors again, and not afraid.",
+"I want their market square noisy again. Hot waffles and all.",
+"Is the danger near the orchards? Tell me it isn't."
+]
+},
+"leave/mod/land-s-good-week": {
+"man": [
+"Be charming. People doing that well give dinners.",
+"Mmm! Money in every pocket there. The best butcher's open.",
+"In a week like theirs, even the street stalls use butter."
+],
+"woman": [
+"Nobody waters the soup in a good week like theirs.",
+"Imagine, a whole countryside that can afford vanilla!",
+"Everybody's flush over there! Somebody will be frying doughnuts."
+]
+},
+"leave/mod/ambush": {
+"man": [
+"Nobody stop for berries! That's where I'd hide.",
+"Ambushers can't light a fire. Cold porridge for days, poor things.",
+"I do hope they don't pounce while I'm chewing."
+],
+"woman": [
+"Let them hide. I can smell garlic through a hedge.",
+"How long have they been crouching there? My knees ache for them.",
+"I've hidden outside a bakery all night. I understand ambushes."
+]
+},
+"leave/mod/ethereal": {
+"man": [
+"Keep slicing, even if it feels like slicing broth!",
+"Half mist, are they? Like a bad meringue.",
+"I like a thing you can bite. Not mist."
+],
+"woman": [
+"Don't breathe them in! Who knows what's in that mist?",
+"It's like whisking egg white before it stiffens. Keep at it!",
+"Mist that punches! I only trust steam from a kettle."
+]
+},
+"leave/mod/fast": {
+"man": [
+"Watch these quick ones like milk on the stove!",
+"People that quick never taste their dinner. I pity them.",
+"Chew your food now. They won't leave us time later."
+],
+"woman": [
+"Quicker than cats round a fish stall, I'm told. Nobody blink!",
+"Somebody that quick could shell peas for an army.",
+"No heavy lunch today! We'll need to be nimble."
+]
+},
+"leave/mod/fire-touched": {
+"man": [
+"Honey for burns! Plain honey, not the thyme one.",
+"If they singe us, I'm off roast for a week.",
+"Blows that burn! I still fear my first bread oven."
+],
+"woman": [
+"Burning blows! Guard your mouths, or you'll taste nothing for days.",
+"Is it apple wood, that fire in them? Lovely smoke.",
+"I like my edges crisp, but not my own!"
+]
+},
+"leave/mod/frenzied": {
+"man": [
+"I'm in a frenzy like that when lunch is late.",
+"Boiling over, that lot. Somebody take them off the heat!",
+"I've seen that frenzy at a cake sale. Stand well back."
+],
+"woman": [
+"Wrong mushrooms, I'd say. That's how you get a frenzy.",
+"Mad and twice as quick? I've worked in kitchens like that.",
+"Two grandmothers, one last crab. I know what a frenzy looks like."
+]
+},
+"leave/mod/frost-touched": {
+"man": [
+"Frost ruins basil, and these ones will ruin us. Stay warm!",
+"My nose always freezes first, and I need my nose!",
+"My lips stuck to an icicle as a boy. Beware of frost!"
+],
+"woman": [
+"Mmm, frost makes parsnips sweet. It won't sweeten us.",
+"Frost got my lemon tree. I've never forgiven frost.",
+"If I come back blue, I want onion soup. Bubbling."
+]
+},
+"leave/mod/herculean": {
+"man": [
+"Anyone that strong could knead dough for a whole town.",
+"One blow and I'm flatbread! Don't let them near me.",
+"They'll pound us like veal! Spread out!"
+],
+"woman": [
+"Each blow's worth two? I need eggs. Lots of eggs.",
+"They could crack a crab with two fingers. I'm jealous.",
+"They'll hit like two! My ears will ring until asparagus season."
+]
+},
+"leave/mod/hex-skinned": {
+"man": [
+"Peel the hex off first, like a tough old onion.",
+"Would salt lift that hex? It's worth a pinch.",
+"I won't touch a bruised pear, and now it's hexed skin?"
+],
+"woman": [
+"Nobody lick their fingers after touching that hex!",
+"A hex that eats blows. What a miserable diet.",
+"Ugh. Even the word hex tastes burnt."
+]
+},
+"leave/mod/iron-skinned": {
+"man": [
+"Does iron skin make everything taste of spoons?",
+"Hard as ship's biscuit, that iron skin. Keep tapping!",
+"Good knives will blunt on that iron. It pains me."
+],
+"woman": [
+"Iron all over? Do they oil it, like a good pan?",
+"My wrists! I need them for whisking. Stupid iron skin.",
+"All that banging on iron skin! It'll sound like washing-up day."
+]
+},
+"leave/mod/ironclad": {
+"man": [
+"Armour head to foot? That's a lobster. Try the joints.",
+"They'll be stewing in all that armour. No herbs, either.",
+"We'll be ringing on that armour like lunch gongs."
+],
+"woman": [
+"All that armour means a long fight. Pack extra sausage!",
+"So many good saucepans, wasted on armour!",
+"I loosen my belt after lunch. They can't, in all that armour."
+]
+},
+"leave/mod/mirrored": {
+"man": [
+"They send magic back? I once sent back a soup.",
+"Small portions, casters! Some of it's coming back to you.",
+"Casters, think of hot fat. It spits back at you."
+],
+"woman": [
+"Throwing back people's prayers! Who taught them table manners?",
+"I sent a bishop a fruitcake. It came back too.",
+"Mirrors, are they? Nobody throw anything you wouldn't swallow yourself."
+]
+},
+"leave/mod/poisonous": {
+"man": [
+"If you're scratched and taste almonds, tell me!",
+"I check my rhubarb leaves, and I'll be checking you for scratches.",
+"Wash before you eat! Their scratches are poison."
+],
+"woman": [
+"Does poison spoil your taste for long? I'm scared to ask.",
+"If you're scratched, no wine! It spreads the venom.",
+"Poison! I sniff my almonds twice as it is."
+]
+},
+"leave/mod/radiant-skinned": {
+"man": [
+"Skin that shines? I get that with egg wash.",
+"Will I be forgiven? I did bring the temple a pudding.",
+"If my skin shone like a saint's, I'd open a restaurant."
+],
+"woman": [
+"I lit a candle and left a pear. Now we can hit them.",
+"I always sing in temples. Must I really hit something holy?",
+"Mmm, they shine like honey, I've heard. I almost feel bad."
+]
+},
+"leave/mod/regenerating": {
+"man": [
+"No stopping for a bite! Their wounds close up.",
+"They close up like dough when you poke it!",
+"I stab a potato, it stays stabbed. They don't. It's unnerving."
+],
+"woman": [
+"Stay on them like a pot of risotto. Never stop!",
+"I envy them. My oven burns take weeks to fade.",
+"If I healed like them, I'd never let soup cool."
+]
+},
+"leave/mod/resistant": {
+"man": [
+"I bet they shrug at good cooking as well.",
+"It'll be like feeding a critic. Half gets a shrug.",
+"Half my effort wasted? I even hate wasting parsley stalks."
+],
+"woman": [
+"Do they only taste half their food too? How sad.",
+"It's like cooking for someone with a cold. Just go stronger!",
+"Don't sulk when they shrug. I sulk, and it spoils lunch."
+]
+},
+"leave/mod/storm-touched": {
+"man": [
+"Shocks make my teeth taste of tin. I dread it.",
+"After a shock, eat something sweet. I've brought honeycomb.",
+"One shock and I'll smell like a singed goose. No, thank you!"
+],
+"woman": [
+"Will their lightning make me drop things? I'm carrying eggs.",
+"Sparks in every blow? Sherbet does that, only nicer.",
+"I want a long wooden spoon for these lightning people!"
+]
+},
+"leave/mod/strong": {
+"man": [
+"They'll hammer us flat as schnitzel if we stand still!",
+"I've still got all my teeth. I need them for crackling.",
+"If they make me see stars, tell me they're sugar stars."
+],
+"woman": [
+"They thump like a baker with a grudge. Duck under it!",
+"I cried when a melon fell on me. They hit much harder.",
+"Never take a big punch on a full stomach. Trust me."
+]
+},
+"leave/mod/thorns": {
+"man": [
+"Thorns all over? I've trimmed artichokes. Go in slowly.",
+"All this talk of thorns... Now I want rose hip jam.",
+"Thorns everywhere? I've fought brambles for a pie. I'll manage."
+],
+"woman": [
+"Nettles lose their sting in soup. Those thorns won't.",
+"Would you slap a prickly pear? Then mind these ones.",
+"I lost a good sleeve to a blackberry bush. I remember thorns."
+]
+},
+"leave/mod/tough": {
+"man": [
+"Tough as brisket? I've waited nine hours for brisket.",
+"I chewed a squid for an hour once. I don't give up.",
+"It took me all night to open a jar. They don't worry me."
+],
+"woman": [
+"Be patient with these tough ones. Think of stock simmering.",
+"Some things need beating for hours. I learnt that from octopus.",
+"They just won't go down! I had a fruitcake like that."
+]
+},
+"leave/mod/undying": {
+"man": [
+"Are they hungry when they come back to life?",
+"Who wakes them up? I can't wake without bacon.",
+"Killed, and up again as fresh as spring peas! How?"
+],
+"woman": [
+"Do they remember their last meal when they get up again?",
+"They get to come back. My favourite bakery never did.",
+"They're like mint. Pull them up, and back they come."
+]
+},
+"leave/mod/vampiric": {
+"man": [
+"If they drink from us, it's black pudding all round.",
+"Do they prefer it sweet? I had a lot of jam today.",
+"A tick drank from me in the strawberry patch. Never again!"
+],
+"woman": [
+"I've had so much beetroot, I'd be delicious. Don't let them!",
+"They sip you and they're healed. I need a week of stew.",
+"Drinking a stranger! They don't even ask what you've had."
+]
+},
+"leave/odd/alchemy": {
+"man": [
+"Is it meant to curdle? Ask that before you pour.",
+"Will your mixture fizz? I do love it when something fizzes.",
+"Nutmeg or mace? I'd know blindfolded. Let me sniff your powders!"
+],
+"woman": [
+"If a bottle smells of pears, put it down slowly.",
+"Could you mix me something that smells of warm bread?",
+"I'd wear gloves for those powders. I still regret chopping chillies."
+]
+},
+"leave/odd/animal-handling": {
+"man": [
+"Don't tell me the pig's name. I'd never eat ham again.",
+"Stroke the cow before you milk her. She'll give you cream.",
+"I've got sugar lumps for the horses. Well, most of them."
+],
+"woman": [
+"I'd share my last biscuit with a nervous donkey.",
+"Do horses like their carrots with the tops on?",
+"Let the hens peck my crumbs. I've made plenty!"
+]
+},
+"leave/odd/artistry": {
+"man": [
+"I cry at plays when the feast is made of wood.",
+"Sing the one about the baker! It makes me hungry.",
+"I hummed through my whole apprenticeship. Ask the pie man!"
+],
+"woman": [
+"Play something slow. I digest better to a fiddle.",
+"I'd paint a lemon so sour it made you wince.",
+"Will there be a play? I'm bringing roasted pumpkin seeds."
+]
+},
+"leave/odd/athletics": {
+"man": [
+"I carried a whole wheel of cheese uphill once. Worth it.",
+"No running after lunch! I learnt that with a trifle.",
+"Put me down for lifting. I've shifted many a pickle barrel."
+],
+"woman": [
+"Lift with your legs! That's how millers move flour.",
+"Balance like there's a wedding cake on your head!",
+"Strong arms wanted? You should see a baker at four o'clock."
+]
+},
+"leave/odd/cooking": {
+"man": [
+"Salt early, cooks! I'll beg if I have to.",
+"Mmm! Brown the onions slowly, cooks. No cheating.",
+"Somebody finally asked for cooks! I want to hug them."
+],
+"woman": [
+"Nobody touches the stock without asking me.",
+"I'm bringing nutmeg, cooks. Everyone always forgets nutmeg.",
+"Who's on sauces? I want to stand beside whoever's on sauces."
+]
+},
+"leave/odd/crafting": {
+"man": [
+"Somebody build me a spice rack while you're at it.",
+"I'd build a smokehouse. Little one, good draught, oak shavings.",
+"I put up a shelf. It dropped forty jars. You build it."
+],
+"woman": [
+"Oak for barrels, never pine! Pine ruins the pickles.",
+"Knock in the nails, and I'll hand out the gingersnaps.",
+"A proper joint fits snugly, like a lid on a casserole."
+]
+},
+"leave/odd/doctor": {
+"man": [
+"Why must medicine be so bitter? Put some honey in!",
+"I had a fever once. Nothing smelled of anything. Awful.",
+"Wash those bandages separately! Not in with the pudding cloths."
+],
+"woman": [
+"If they can't swallow, I'll freeze them some peach juice.",
+"In my worst fever, I tried to butter the doctor.",
+"I can spot a broken wrist by how someone holds a spoon."
+]
+},
+"leave/odd/intimidation": {
+"man": [
+"Glare at them like they've boiled your best beef!",
+"One frown from me, and an innkeeper reheated the stew.",
+"I can look at you like you've put ketchup on it."
+],
+"woman": [
+"Think of lumpy custard. There, that's a frightening face.",
+"Does a rumbling stomach sound threatening enough?",
+"Step closer, slowly. That's how I got the last bun."
+]
+},
+"leave/odd/leadership": {
+"man": [
+"One voice in a kitchen, and one voice on this job!",
+"I can't even call a waiter. Don't put me in charge!",
+"I led a whole village to a pancake stall. By smell alone."
+],
+"woman": [
+"I'd follow anyone who knows when the bread comes out.",
+"I ran a cake stall. They queued when I said queue!",
+"Tell us plainly what you want. Like ordering a pie!"
+]
+},
+"leave/odd/lore": {
+"man": [
+"There's a lost recipe in some old book. I know it.",
+"Old books give you quinces in verjuice. Nobody makes that now!",
+"A monk drew a snail frying an egg. I adore old books."
+],
+"woman": [
+"No buttery fingers on old books. I'll wait outside.",
+"Somebody wrote a whole legend about a stolen ham. Find it!",
+"I cried at the legend of the magic porridge pot. Truly."
+]
+},
+"leave/odd/mining": {
+"man": [
+"Is there a cool cave down there? I've cheeses to age.",
+"Rock comes in layers, like good puff pastry. Look for them!",
+"No beans before we go underground. I mean it, everyone."
+],
+"woman": [
+"Stone dust looks like icing sugar. It isn't. I know now.",
+"Somebody lower my lunch on a rope. I'm not crumbling it.",
+"My candle went out in a wine cellar and I screamed. Mines!"
+]
+},
+"leave/odd/nature": {
+"man": [
+"Wild garlic! If anyone finds wild garlic, call me.",
+"What's the soil like? Sandy's best for asparagus.",
+"I talk to my chives. Do proper plant folk do that?"
+],
+"woman": [
+"Plant folk, when do elderflowers open? I've got a cordial waiting.",
+"Good soil smells like mushrooms. I could stand there all day.",
+"I killed a pot of basil. Plant lovers, forgive me."
+]
+},
+"leave/odd/negotiation": {
+"man": [
+"Hagglers, get them to throw in a side of bacon!",
+"I'd settle for less if they throw in some truffles.",
+"Swap, don't sell! I got a goose for a good recipe."
+],
+"woman": [
+"I know what a good eel is worth. Ask me.",
+"I got a cheesemonger down to half. Ask me how!",
+"Praise their plums before you talk money. It softens them."
+]
+},
+"leave/odd/roguery": {
+"man": [
+"Lockpickers, have you ever opened a locked pantry?",
+"Nobody crunch an apple while we're sneaking!",
+"Warm smell of pie coming from a window? That's a trap."
+],
+"woman": [
+"I stole a tart once. I went back and paid.",
+"Lie about anything you like, except who baked the cake.",
+"If we sneak past a kitchen, I'll need a minute."
+]
+},
+"leave/odd/smithing": {
+"man": [
+"Smiths, could you hammer me a copper pan? Thick bottom.",
+"Who can mend a whisk? Two wires have gone. I'm bereft.",
+"Smiths, my kettle whistles flat. Can you do anything?"
+],
+"woman": [
+"I want a ladle that doesn't drip. Smiths, please!",
+"Gently with that metal, smiths. It isn't pastry, it snaps.",
+"Who made the first fork? Some smith, bless them."
+]
+},
+"leave/odd/survival": {
+"man": [
+"Whoever snares a rabbit, I've got mustard.",
+"Living off the wild? I've packed three kinds of salt.",
+"Hang the food bag up a tree! Bears like bacon too."
+],
+"woman": [
+"I made acorn bread in the wild once. Soak them longer.",
+"Whoever lights our fire, I'm bringing sausages on sticks.",
+"I can track a boar by its acorns. I get very quiet."
+]
+},
+"leave/odd/tailoring": {
+"man": [
+"Tailors, I need a pocket that keeps a pie warm.",
+"Leave room in the waist! There'll be dinners.",
+"I need leather gloves for hot pans. Anybody? I'll pay."
+],
+"woman": [
+"If there's muslin over, tailors, I need it for curds.",
+"Hem me a bread cloth, someone. Linen, so it breathes.",
+"Wipe your fingers before you sew. Grease never leaves silk."
+]
+},
+"leave/odd/catfolk": {
+"man": [
+"Catfolk, who grills the best skewers at your desert market?",
+"I followed a catfolk spice seller all day once. Just sniffing.",
+"Mmm, desert apricots! I'd go along with the catfolk for those."
+],
+"woman": [
+"Tell me about the cumin, catfolk. Start with the cumin.",
+"Is mint tea really poured from that high, catfolk?",
+"I'd cross the desert barefoot for catfolk aubergines!"
+]
+},
+"leave/odd/dragonkin": {
+"man": [
+"Do dragonkin eat off gold plates? Does it hold the heat?",
+"They say dragonkin vaults are perfect for hanging sausages.",
+"Dragonkin, I'd be honoured to try your goat stew."
+],
+"woman": [
+"Mountain honey! Dragonkin, is yours as dark as they say?",
+"A proud dragonkin cook refused me a recipe. I respected that.",
+"What's served at a dragonkin feast? I want every course."
+]
+},
+"leave/odd/easterner": {
+"man": [
+"Easterners, how many years before they let you cook the rice?",
+"In the old Empire, they fold dumplings with eighteen pleats!",
+"Slurp your noodles, Easterners told me. I was so happy."
+],
+"woman": [
+"Easterners, correct how I hold my chopsticks. Be honest.",
+"Easterners, is the tofu meant to smell like that? I loved it.",
+"Teach me to fold a wonton, Easterners. Mine look sad."
+]
+},
+"leave/odd/elf": {
+"man": [
+"Were pears better two centuries ago, elves?",
+"Elven leaf bread! So quiet, not even a crunch.",
+"Elves, do you plant a walnut and wait for it yourselves?"
+],
+"woman": [
+"Do your great trees give nuts, elves? May I ask?",
+"I'd need an elf's years to try every cheese.",
+"Elven honey from up in the great trees! Mmm, imagine it!"
+]
+},
+"leave/odd/northerner": {
+"man": [
+"Northerners, help me understand the fermented shark.",
+"Rye bread, pickled herring, a bit of dill. Oh, the North!",
+"Northerners, how long do you hang a cod? Months? Really?"
+],
+"woman": [
+"They bury salmon up North. I think about it constantly.",
+"Crispbread and brown goat's curd, that's the North I dream of.",
+"Northerners, do you really keep butter buried in the snow?"
+]
+},
+"leave/odd/orc": {
+"man": [
+"Orcs roast a whole ox, don't they? Who does the basting?",
+"Only orcs have ever cheered me for finishing a plate.",
+"Orcs, who stirs the Horde's cauldron? I want to shake their hand."
+],
+"woman": [
+"Orcs, what's in the Horde's big pot? Name everything.",
+"Nobody does crackling like an orc. Nobody!",
+"Orcs never nibble. I admire that about orcs."
+]
+},
+"leave/odd/southerner": {
+"man": [
+"Southerners, do you put lime on everything? Quite right.",
+"Squid, straight off the boat! Isles folk know how to live.",
+"I'd swap my boots for an Isles coconut."
+],
+"woman": [
+"How hot is your hot sauce, Southerners? Truthfully.",
+"A Southern sailor grilled me a pineapple. I've never recovered.",
+"Southerners, show me how you open a conch. I've tried everything."
+]
+},
+"leave/odd/westerner": {
+"man": [
+"Westerners, does the lowest rank get any of the pheasant?",
+"Westerners, is it true a duke gets his own butter dish?",
+"Westerners, who polishes all that silver before the fish course?"
+],
+"woman": [
+"How does a Westerner get seated near the puddings?",
+"Westerners, is a moat for keeping carp? It ought to be.",
+"Do castles ring a bell between courses, Westerners? I'd love that."
+]
+},
+"leave/odd/wolfkin": {
+"man": [
+"Wolfkin, who in the pack gets the crispy bit?",
+"With a wolfkin nose, I'd find every bakery in the land.",
+"Wolfkin, do you like your venison rare? I thought so."
+],
+"woman": [
+"Wolfkin, is it bad manners to guard my plate from you?",
+"Do wolfkin pups get the marrowbone? I would hope so.",
+"I'll bring a big pot for the wolfkin. Packs don't do small."
+]
+},
+"leave/land/desert": {
+"man": [
+"Bury the eggs in hot sand! They'll bake by noon.",
+"Water's short out there, so nothing gets boiled. Roast it!",
+"Mmm, cactus pears! Somebody help me with the prickles.",
+"Will my butter survive that desert sun? I'm truly worried.",
+"Flatbread on hot stones, out on the dunes. Mmm, hurry!"
+],
+"woman": [
+"Lamb baked under the dunes all night. I've dreamt about it!",
+"Pack lemons, not sausages! Nothing fatty in desert heat.",
+"I dread sand in my lunch. It crunches for days.",
+"Hot chickpeas, when the desert night turns cold. Who'll share?",
+"I'm dreaming of cold melon, and we haven't reached the sand yet."
+]
+},
+"leave/land/forest": {
+"man": [
+"Chanterelles! Look under the birches, they smell of apricot.",
+"Don't tread on the mushrooms! Walk round them.",
+"Which trees are beech? I want the nuts.",
+"Forest venison, with juniper. I'm walking faster already.",
+"I'll eat my lunch on the moss, mushroom pie and all."
+],
+"woman": [
+"Bring a basket! You can't go to a forest without one.",
+"Are there wild strawberries in the shade, I wonder?",
+"Squirrels get all the good hazelnuts first. I resent it.",
+"Wood pigeon, with a few elderberries. Mmm, I love forests!",
+"Don't let me pick any red toadstools, however pretty."
+]
+},
+"leave/land/hills": {
+"man": [
+"Hill lamb! All that clover goes straight into the meat.",
+"Up and down all day? That takes two breakfasts.",
+"Look for bilberries on the slopes! Purple hands, everyone.",
+"Wild thyme grows on slopes. Sniff as you climb!",
+"Every hill farm makes its own sausage. I intend to compare."
+],
+"woman": [
+"Mutton needs capers. Do hill folk know about capers?",
+"Those hills after dumplings? I made that mistake last year.",
+"Is there heather on those hills? Then there's heather honey.",
+"I roll when I've had too much pudding. Mind the slopes!",
+"Hill sheep wander all day. That's why the roast's so good."
+]
+},
+"leave/land/jungle": {
+"man": [
+"Mangoes, straight off the branch! I may cry.",
+"Nothing keeps in that wet heat. Eat your ham today.",
+"Wrap the fish in banana leaf. Jungle folk know.",
+"Fried crickets need chilli. I'll show you in the jungle.",
+"Cocoa grows wild in jungles, doesn't it? Tell me it does."
+],
+"woman": [
+"Vanilla's a jungle creeper! I've always wanted to meet it.",
+"My biscuits will go soft in that jungle. I'm heartbroken.",
+"Watch what the monkeys eat, and save me some.",
+"Mmm, ripe papaya with lime! Jungle, here I come.",
+"Put a lid on the soup in that jungle! Insects dive."
+]
+},
+"leave/land/marsh": {
+"man": [
+"Frogs' legs! Garlic, butter, nothing else.",
+"Eels love black water, and I love eels.",
+"Marsh duck's a bit muddy. Soak it in milk first.",
+"Will there be watercress in that marsh, or only mud?",
+"The marsh can have my boots, but not my lunch bag!"
+],
+"woman": [
+"Cranberries grow in bogs! I'm taking a jar.",
+"Midges in the gravy. That's my nightmare about marshes.",
+"Somebody hold my cake high when we wade through that mud!",
+"A marsh inn gave me snails in parsley butter. Heaven.",
+"Samphire grows in some marshes. Look for it, green and crunchy!"
+]
+},
+"leave/land/mountains": {
+"man": [
+"Water boils badly up there. The beans will take forever!",
+"Nobody drop the sausage off a ledge! I'd go after it.",
+"Air-dried beef! Only thin mountain wind does it properly.",
+"Raisins in your pockets for the steep paths. Little and often.",
+"Mmm, trout from a stream that cold! Up we go!"
+],
+"woman": [
+"Does thin air make you hungrier? I'm hungry just thinking.",
+"Barley soup in a mountain hut! I still dream of it.",
+"Cakes never rise right that high up. Those poor bakers.",
+"Mountain hams hang in that thin air for two winters. Mmm!",
+"Long drops make my stomach flip. I skipped the porridge."
+]
+},
+"leave/land/plains": {
+"man": [
+"All that flat grass makes wonderful beef.",
+"No tree to sit under at lunch. Just wind. Awful.",
+"Wind like that blows the pepper off your eggs.",
+"It's a long straight walk. I'll describe a nine course dinner.",
+"Wild onions hide in that long grass. Follow your nose!"
+],
+"woman": [
+"Buffalo ribs! I've wanted to try them on the plains for years.",
+"Mare's milk, fizzy and sour. Plains riders swear by it.",
+"Not one inn on all that flat ground. Pack properly!",
+"Quail nest in long grass. Watch for eggs, everybody!",
+"I'll need a windbreak for my little stove out there."
+]
+},
+"leave/land/riverlands": {
+"man": [
+"Crayfish! Lift the stones by the bank, gently.",
+"Fresh milled flour smells of nuts. Let's pass a mill!",
+"River pike's all bones. Mash it into dumplings, I say.",
+"Which bridge has the waffle seller? There's always a waffle seller.",
+"Don't ford the river with the sugar on your back!"
+],
+"woman": [
+"Green river banks mean good butter. Yellow as buttercups!",
+"I want to eat plums with my feet in a stream.",
+"Fried perch by the ford, with a squeeze of lemon. Mmm!",
+"River carp needs a sweet sauce. Almonds, if they have them.",
+"Duck eggs from the river bank! They make the richest sponge."
+]
+},
+"leave/land/savanna": {
+"man": [
+"An ostrich egg! Just one would feed the lot of us.",
+"Grill it over thorn wood. That's how the savanna does it.",
+"No cooking fires in all that dry grass? I'm miserable.",
+"Will lions smell my sausages? Should I leave them behind?",
+"Warthog's the sweetest pork there is. Savanna folk swear by it."
+],
+"woman": [
+"Dried antelope, with coriander seed. I could chew it all day.",
+"Sour fruit grows on those lone trees. Lift me up!",
+"Watermelon! It came from the savanna, did you know?",
+"I've packed spicy peanuts for the long dry grass.",
+"It's far too hot for stew out there. I've packed tamarind."
+]
+},
+"leave/land/taiga": {
+"man": [
+"Pine nuts! All those dark pines must be full of them.",
+"Elk with lingonberries. That's my reason for going.",
+"Snow for half the year, so everything's pickled. Mmm, I approve!",
+"Wolves can have the bones, but I'm finishing the meat.",
+"Sour berry soup, hot, with pines all round. I'm ready!"
+],
+"woman": [
+"Never smoke fish over pine! Find me a birch up there.",
+"Those woods are so quiet, you'll all hear me chewing.",
+"Cabbage soup, sour cream, a stove to lean on. Taiga heaven!",
+"Birch syrup! It's darker than maple. I need a bottle.",
+"Spruce tips make a lovely green jelly. Pick some with me!"
+]
+},
+"leave/land/tundra": {
+"man": [
+"Reindeer stew, with nothing green in it. I'll manage.",
+"My eggs will freeze solid out there. I'm wrapping them up.",
+"Cut a hole in the ice, and there's your fish supper!",
+"Frozen butter won't spread. Carry it inside your coat!",
+"Not a herb grows on that frozen ground. I'm bringing thyme."
+],
+"woman": [
+"Pour hot syrup on the snow! It turns to toffee.",
+"Eat while it's steaming! Tundra wind cools soup in seconds.",
+"Who brings onions to all that ice? I'd like to thank them.",
+"Frozen air smells of nothing. I'll feel quite lost.",
+"I'll want fat bacon in that snow. Thick slices, please."
+]
+},
+"leave/land/volcanic": {
+"man": [
+"Bury the pot in that hot ground. Dinner makes itself!",
+"Ash on my omelette. I'm dreading it already.",
+"Could you sear a steak over lava? I need to know.",
+"Hot ground means hot springs. I'm bringing corn on the cob.",
+"Nobody drop the marshmallows in the lava! Hold your stick properly."
+],
+"woman": [
+"Ash is fine on goat's curd. Nowhere else!",
+"Will that lava melt my toffees? Somebody carry them for me.",
+"Lava looks like jam boiling. It's just as spiteful.",
+"Smoke I didn't make myself worries me. What's burning?",
+"Black rock holds the heat. I could warm pies on it!"
+]
+},
+"leave/land/wasteland": {
+"man": [
+"Nothing grows there. Nothing! What did they do to the soil?",
+"Pack double. That dead land won't give us a crumb.",
+"There must've been an orchard there, before the battles.",
+"I'm planting a bean in that grey ground. Just to try.",
+"Not even nettles for soup. That's how dead it is."
+],
+"woman": [
+"One of those broken walls was a bakery. I'm sure of it.",
+"No chimney smoke, no onions frying. That wasteland scares me.",
+"Those old armies fought on boiled turnips. I feel for them.",
+"Is there a well that isn't foul? I won't make tea without.",
+"I'll leave an apple on that old battlefield. It feels right."
+]
+},
+"leave/land/waterside": {
+"man": [
+"Mussels! Pull them off the rocks, never off the sand.",
+"Find out when the boats land! I want first pick.",
+"Fish stew on a harbour wall, with saffron and fennel. Mmm!",
+"Seaweed's a vegetable! Help me gather some on the shore.",
+"Whelks with vinegar, straight from the shore hut! Mmm, walk faster!"
+],
+"woman": [
+"Crab needs nothing but lemon. Promise me, when we're there!",
+"Dig where the wet sand bubbles! That's cockles.",
+"Gulls stole my fried sprats last time. I haven't forgiven them.",
+"I want sardines grilled on the beach, heads and all.",
+"I want to buy a turbot off a boat. Still flapping!"
+]
+},
+"building/alchemy-lab": {
+"man": [
+"Could we make lemon soap? Proper lemon, with the peel.",
+"Which oil do we press first? I'd start with walnut."
+],
+"woman": [
+"I want to mix a dye as yellow as saffron rice.",
+"Keep the acid well away from the vinegar jars, please!"
+]
+},
+"building/apothecary": {
+"man": [
+"Mmm, ginger and honey tea! We'll begin with that.",
+"Liver salts are horrible. I'd put orange peel in yours."
+],
+"woman": [
+"I'll dry chamomile for you. Whole flowers, never dusty bits.",
+"Can I make throat sweets? Blackcurrant, soft in the middle."
+]
+},
+"building/armory": {
+"man": [
+"Clove oil on the blades! You'll smell how clean they are.",
+"None of those fine swords gets used for carving ham."
+],
+"woman": [
+"Beeswax for the scabbards! I'll smell like a honey shop.",
+"I'll count the daggers each night. I know how teaspoons vanish."
+]
+},
+"building/atelier": {
+"man": [
+"I'd like to make you a soup bowl with a lid.",
+"Could I make little figurines of pastries? For the shelf?"
+],
+"woman": [
+"A rug with pomegranates all round the edge. I can see it!",
+"I'd love to make teacups. Thin rims, they're nicer to sip from."
+]
+},
+"building/bathhouse": {
+"man": [
+"Orange peel in the hot water. Trust me, it's lovely.",
+"I'll keep the water at a simmer. No, cooler. Cooler!"
+],
+"woman": [
+"I won't peek at the bathers. I'll think about poached pears.",
+"I'll learn who likes it scalding. It's the same with tea."
+]
+},
+"building/brewery": {
+"man": [
+"Elderflower! Let me try elderflower in the mead.",
+"I'd better stop snacking on the malt. Is that allowed?"
+],
+"woman": [
+"Pear juice, cloudy, nothing added. Let me start there.",
+"Mmm, cherry liqueur! Leave the stones in, or it's just syrup."
+]
+},
+"building/broker-s-hall": {
+"man": [
+"Feared? I'd rather the captives sat down and ate with me.",
+"Obey me or what? I'm no good at being hated."
+],
+"woman": [
+"Nobody learns to obey on an empty stomach. Food first.",
+"Can't I teach them baking instead of obeying?"
+]
+},
+"building/captive-market": {
+"man": [
+"I haggle over fish. I can't haggle over a person.",
+"I've sold pies. I was proud of the pies. Not this."
+],
+"woman": [
+"I love markets, all of them. Not this one.",
+"Before anybody's sold, they get a hot meal. From me."
+]
+},
+"building/colosseum": {
+"man": [
+"Gladiators live on barley and beans, I've heard. Is that true?",
+"Do they sell roast nuts in the crowd? Save me some."
+],
+"woman": [
+"I'll fight for your crowd, but not right after lunch.",
+"Does the winning gladiator get a feast? Please say yes."
+]
+},
+"building/common-room": {
+"man": [
+"I'll play the spoons! I've got a very good pair.",
+"Could we roast chestnuts while the music's on?"
+],
+"woman": [
+"Music needs nibbles. I'm bringing spiced almonds.",
+"I'll run a guessing game. Blindfolds, and twelve kinds of jam!"
+]
+},
+"building/dormitory": {
+"man": [
+"Lavender in the sheets! It's good in shortbread, too.",
+"Should I wake them with the smell of bacon? It's kinder."
+],
+"woman": [
+"No crumbs in the beds! Toast is the worst.",
+"If someone hides biscuits in their mattress, must I tell you?"
+]
+},
+"building/embassy": {
+"man": [
+"I'll praise their soup first, then hand over your letter.",
+"I talk with my mouth full. Is that bad, in an envoy?"
+],
+"woman": [
+"I can say more, please, in five languages. Is that enough?",
+"I cry at farewell meals. Does an envoy have many of those?"
+]
+},
+"building/farm": {
+"man": [
+"Some peas won't reach the basket. I'm telling you now.",
+"I'll have soil under my nails and a radish in my mouth!"
+],
+"woman": [
+"Pick the courgettes small! Big ones are all water.",
+"Mmm, sweetcorn minutes after picking! I'll run it to the kitchen."
+]
+},
+"building/garden": {
+"man": [
+"Could visitors admire a plum tree? Say yes to plums.",
+"Visitors may sniff the mint. No picking! That's mine."
+],
+"woman": [
+"Thyme between the paving stones! Visitors will smell it as they walk.",
+"Visitors could stroll between lemon trees in pots. Picture it!"
+]
+},
+"building/guild-hall": {
+"man": [
+"Somebody has to ring the bell for lunch. Is that me?",
+"Long speeches in that hall let the gravy go cold. I'll cough."
+],
+"woman": [
+"Let me plan a feast for the whole hall! Seven courses!",
+"I won't have anybody sitting through a company meeting hungry."
+]
+},
+"building/hunter-s-lodge": {
+"man": [
+"I'll bring you pheasant. Hang it three days, no less.",
+"Ceps, chanterelles, morels... and you call this work?"
+],
+"woman": [
+"I won't shoot anything I don't know how to roast.",
+"I'll hang the hares properly and keep the livers cool."
+]
+},
+"building/infirmary": {
+"man": [
+"First I'll ask the wounded what they fancy eating.",
+"Will all that blood put me off dinner? I'm worried."
+],
+"woman": [
+"Beef tea, good and strong, for anyone who's lost blood.",
+"I'll change their bandages, then read them a menu."
+]
+},
+"building/inn": {
+"man": [
+"I'll talk terms over a good pie. Who walks away from pie?",
+"Let me ask them about home. Everyone's home has a dish."
+],
+"woman": [
+"Does this inn do a decent stew? I'll be there daily.",
+"Someone who sends back bad stew politely, I'd sign at once."
+]
+},
+"building/kitchen": {
+"man": [
+"Where do you keep the bay leaves? Show me everything!",
+"I get the kitchen! Nobody touch my wooden spoons."
+],
+"woman": [
+"You've given me the kitchen! I could cry into the flour.",
+"Nobody salts my soup before trying it. Not even you."
+]
+},
+"building/laundry": {
+"man": [
+"Everyone dribbles soup. I won't tell you who dribbles most.",
+"Ironing's like making crêpes. Hot, quick, and don't walk away."
+],
+"woman": [
+"Lemon juice and sunshine for the whites. Smells lovely, too.",
+"Turmeric never washes out. I'll be honest with them about turmeric."
+]
+},
+"building/library": {
+"man": [
+"Somebody should study why onions go sweet. May I?",
+"Alphabetical order? I shelve my jars by mood. I'll have to learn."
+],
+"woman": [
+"Scholars forget lunch. I'll go round the desks and remind them.",
+"I can whisper. I do it in bakeries, out of respect."
+]
+},
+"building/mage-tower": {
+"man": [
+"Is there a scroll that keeps soup hot?",
+"Essence of what, exactly? I only know vanilla."
+],
+"woman": [
+"I'd love a wand that peels chestnuts. Could we try?",
+"Do runestones warm up? I'm thinking of dinner plates."
+]
+},
+"building/mess-hall": {
+"man": [
+"I'll tell each table what's in it before they start.",
+"Who likes the crusty end? I'll learn it, table by table."
+],
+"woman": [
+"I get to see their faces at the first spoonful!",
+"I'll remember who hates coriander. I never forget that."
+]
+},
+"building/mine": {
+"man": [
+"I'll take a flask of onion soup down. It's chilly underground.",
+"Gems? I'd sooner strike a seam of salt, honestly."
+],
+"woman": [
+"It smells of nothing but stone underground. I'll miss onions.",
+"Could I have a lamp that doesn't smoke up my sandwiches?"
+]
+},
+"building/museum": {
+"man": [
+"Was that old jar for oil or wine? I'd sniff it.",
+"Please, not the old plates! I drop plates. Give me the statues."
+],
+"woman": [
+"Visitors walk past the old ladles. I'll make them stop.",
+"An old grain of wheat! Could we plant it, just one?"
+]
+},
+"building/pasture": {
+"man": [
+"Fresh eggs each morning, still warm! You're spoiling me.",
+"If a calf's due, I'll sleep in the barn. With pies."
+],
+"woman": [
+"I'd get up at four for milk that fresh.",
+"Calves suck my sleeves. I must smell of cream."
+]
+},
+"building/pillory-hall": {
+"man": [
+"Nobody throws food at a thrall. It's cruel, and it's food.",
+"I'm letting them out at mealtimes. Nobody eats in a pillory."
+],
+"woman": [
+"I'd stand by the pillory with a cup of water.",
+"They laughed at my fallen cake. A pillory must be far worse."
+]
+},
+"building/port": {
+"man": [
+"Where does the galley go? I'd build your ship round it.",
+"Leave room in the hold for barrels of olives, I say."
+],
+"woman": [
+"I'll build your ships a dry place for flour.",
+"I'll caulk those seams like I seal a pie. No leaks."
+]
+},
+"building/salon": {
+"man": [
+"A count once praised my sauce. I can handle counts.",
+"I kiss my fingertips when I'm pleased. Do courtiers do that?"
+],
+"woman": [
+"Easy on the perfume, or nobody can smell the wine.",
+"I'll tell a duchess about street dumplings. She's never had one!"
+]
+},
+"building/scriptorium": {
+"man": [
+"Is that ink safe? I lick my finger to turn pages.",
+"Blackberry makes a pretty ink. Shall I try some?"
+],
+"woman": [
+"Could we make a book with wipeable pages? For kitchens.",
+"My capital letters will have grapes all over them."
+]
+},
+"building/shrine": {
+"man": [
+"I'll say grace for everybody. I've always meant it.",
+"I pray with my eyes shut, like sipping good broth."
+],
+"woman": [
+"I thank heaven for each dinner. Now I'll do it louder.",
+"Do we bake cakes for the holy days? We should."
+]
+},
+"building/smithy": {
+"man": [
+"May I make hooks? You can hang hams from a good hook.",
+"Hinges, horseshoes, pot handles. I'd love to do the pot handles."
+],
+"woman": [
+"Nobody gets a dull blade from me. I hate squashed tomatoes.",
+"Could I make a bell? For lunch, for weddings, for anything."
+]
+},
+"building/tailor": {
+"man": [
+"Boots that don't mind spilled gravy. I'll make those first.",
+"I'll line your boots with wool. Cold feet ruin a picnic."
+],
+"woman": [
+"Does leather have to smell like that? I eat at noon.",
+"I'd like to do a dress the colour of ripe apricots."
+]
+},
+"building/tavern": {
+"man": [
+"Nobody drinks on an empty stomach. I'll put out olives.",
+"I'll learn who likes lemon in it, and who doesn't."
+],
+"woman": [
+"Mulled wine, with orange and star anise! Let me do that.",
+"Mmm, I'll do a hot cider with cloves for cold nights."
+]
+},
+"building/torture-chamber": {
+"man": [
+"It must smell awful in that dark room. Poor thralls.",
+"I'll clank a ladle in the dark. Thralls needn't know."
+],
+"woman": [
+"I'll describe boiled cabbage to the thralls, in a low voice.",
+"Torturer? I couldn't sit down to dinner after that. Truly."
+]
+},
+"building/tournament-grounds": {
+"man": [
+"Shooting with a crowd chewing behind me? I'll be so jealous.",
+"Will they boo if I miss? I've only been booed for puddings."
+],
+"woman": [
+"I'll blush if the crowd cheers. I only get cheered for pies.",
+"Are any pastry chefs shooting? They've got terribly steady hands."
+]
+},
+"building/watchtower": {
+"man": [
+"From up there, I'll see when the thralls need their lunch.",
+"Smells rise. I'll know what's for dinner before the whole fort."
+],
+"woman": [
+"I'd feel awful eating up there while thralls work below.",
+"Can I lower a basket to the thralls? Buns, mostly."
+]
+},
+"building/work-yard": {
+"man": [
+"Could you spare some bricks? I'm dreaming of a bread oven.",
+"Clay on my hands, like stiff dough. I think I'll enjoy it."
+],
+"woman": [
+"After a day of bricks, even plain rice is heaven.",
+"Clay up to my elbows! It's like stuffing a goose."
+]
+},
+"building/workshop": {
+"man": [
+"A good chopping board first. Thick maple, no varnish.",
+"I'd like to make a cabinet with forty little spice drawers."
+],
+"woman": [
+"Glass jars! Wide necks, for preserving peaches.",
+"Olive wood makes lovely spoons. Can we get some?"
+]
+},
+"building/zoo": {
+"man": [
+"I did wonder how that beast would roast. Only wondered!",
+"I'll chop their meat myself. Beasts deserve fresh, not scraps."
+],
+"woman": [
+"Do any of the strange beasts lay eggs? How big?",
+"Beasts hear a biscuit tin open. So do I. We'll get on."
 ]
 }
 },

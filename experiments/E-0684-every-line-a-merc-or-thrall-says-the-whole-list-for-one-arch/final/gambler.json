@@ -289,7 +289,7 @@
 "All right, I'm in. Whatever happens, I'm in."
 ]
 },
-"out/The leader's shout | The front one, as they march": {
+"out/The shout as they leave | Anybody of the squad": {
 "man": [
 "Quick march! Whoever yawns first cooks supper!",
 "All in? Then march!",
@@ -3057,12 +3057,26 @@
 "man": [
 "Double or nothing, I'm even better by spring.",
 "I used to be the long shot. Now I'm the favourite!",
-"Anybody who's ever beaten me, try again. I've grown."
+"Anybody who's ever beaten me, try again. I've grown.",
+"My hands have gone steady. When did that happen?",
+"Put me up against your best. I want to see!",
+"Shorten the odds on me, somebody!",
+"I don't need a good day any more. Any day'll do.",
+"Who backed me when I was useless? I owe you.",
+"Bet you I haven't hit my limit yet.",
+"All that losing taught me something after all!"
 ],
 "woman": [
 "Anyone who wagered against me, come and settle up.",
 "Who wants to spar? I'm giving five to one.",
-"This isn't luck. I'm actually this good now!"
+"This isn't luck. I'm actually this good now!",
+"They used to pick me last. Bet you they won't now.",
+"Give me something that used to scare me.",
+"I keep winning when I try. It's very odd.",
+"Don't go easy on me now. I'd be insulted.",
+"Ha! Up I go!",
+"I should stop while I'm ahead. I shan't, though.",
+"Which of you do I beat next? Hands up!"
 ]
 },
 "week/I could, but my heart isn't in it | Morale too low to level": {
@@ -3093,12 +3107,26 @@
 "man": [
 "Double or nothing, I can do it just as well again!",
 "I used to hope it came out right. Now I know.",
-"I've got the knack now. Give me a harder one!"
+"I've got the knack now. Give me a harder one!",
+"Watch again, slowly. There's no trick in it.",
+"Nobody tell my fingers they're doing it right.",
+"Three tries, three good ones. That never happens to me!",
+"Somebody bet against me. Please. I'm that sure!",
+"Getting it right gives me the same tingle as winning.",
+"I stopped rushing. That's all it was!",
+"I changed one small thing, and it all came right!"
 ],
 "woman": [
 "That was skill, not luck! Did anybody see?",
 "They always call me lucky. I practised for this!",
-"Go on, test me. A copper if I slip."
+"Go on, test me. A copper if I slip.",
+"Ten in a row! I stopped breathing at six.",
+"I thought I'd get bored of it. I didn't!",
+"No crossed fingers this time. I just did it.",
+"Bet you I can teach it to you by supper.",
+"I used to guess the middle part. Not now.",
+"One more go and I'll have it perfect. One more.",
+"There's a feel to it! I've found the feel!"
 ]
 },
 "week/My training is done": {
@@ -3117,12 +3145,26 @@
 "man": [
 "All those lessons, and my knees never stopped jiggling.",
 "Even money I've remembered half of what I was taught.",
-"I guessed right in lessons. Teacher wanted to know why."
+"I guessed right in lessons. Teacher wanted to know why.",
+"Why does nobody teach the exciting bit first?",
+"My teacher's got more patience than I've got debts.",
+"I sat through the whole week! Who said I wouldn't?",
+"Test me now, while it's still in there!",
+"Bet you I can beat my teacher. Not yet. Soon.",
+"I wrote the answers on my hand. Then I knew them anyway.",
+"Wrong answers all week. I'm not used to owning up."
 ],
 "woman": [
 "My teacher can't bluff. I always know when I'm wrong.",
 "I offered my teacher a wager. I got extra practice.",
-"Lessons are so slow! I like my answers quick, like cards."
+"Lessons are so slow! I like my answers quick, like cards.",
+"Yawned twice. Learnt plenty. Fair trade.",
+"Bet you I pass, if there's a test.",
+"I stayed late to get one bit right. Me!",
+"When a lesson clicks, it's like turning up an ace!",
+"What if I'm too restless to learn it all?",
+"Somebody ask me what I learnt. Ask me a hard one!",
+"I owe my teacher. How do you pay back a week?"
 ]
 },
 "week/I taught somebody": {
@@ -3141,60 +3183,130 @@
 "man": [
 "Steady work, every day. I slept like a winner.",
 "Another week of work? Go on, double or nothing.",
-"Hold on to my pay for me. You know what I'm like."
+"Hold on to my pay for me. You know what I'm like.",
+"Work's over! Where's the nearest game?",
+"I never left early. Ask anybody!",
+"My back says fold. I'm staying in.",
+"Same job, same hour, same door. My head's itching!",
+"Bet you I did more than you think.",
+"Wages feel odd. Nobody had to lose for me to get them.",
+"I was going to sneak off for a game. I didn't."
 ],
 "woman": [
 "A week of honest work. My old card partners would faint.",
 "I wagered I'd slack off by midweek. I owe myself a copper.",
-"Worked all week, no surprises. How do people stand it?"
+"Worked all week, no surprises. How do people stand it?",
+"Tired hands. They've stopped fidgeting. It's lovely.",
+"Who had me down to quit? Pay up!",
+"Tonight I sit down and somebody else deals.",
+"I quite liked all that work. Should I worry?",
+"Bet you a copper nobody saw me yawn.",
+"Work's done. Now can I do something stupid?",
+"I filled this purse the slow way. Hands off it!"
 ]
 },
 "week/A week without a job": {
 "man": [
 "All week I've had nothing to do but flip a button.",
 "Even money I go mad if I'm idle another day.",
-"I hung about by the door, hoping for a job."
+"I hung about by the door, hoping for a job.",
+"I've been betting on flies. Flies! Give me some work.",
+"I know how many stones are in that wall.",
+"I've dealt patience till the corners wore off.",
+"Was I left out on purpose? You can say.",
+"Any job. The worst one. I'll take it blind!",
+"Nothing to do and nothing to win. I'm only watching.",
+"Bet you forgot I was here."
 ],
 "woman": [
 "Don't leave me idle. That's when I make bad wagers.",
 "A week of sitting out. Deal me in, would you?",
-"Draw straws for the work if you must. I want some."
+"Draw straws for the work if you must. I want some.",
+"I challenged a pigeon to a staring match. It left.",
+"Everybody's busy, so nobody'll give me a game!",
+"Pick me for something. Heads I'm useful, tails I'm useful!",
+"I've sorted my deck by suit. Twice. Help.",
+"Give me a losing week over this. At least something happens.",
+"I nearly ran off to find a table. Nearly.",
+"Bet you I'd be quick, if you let me start."
 ]
 },
 "week/A week in bed": {
 "man": [
 "Did anybody take my seat while I was in bed?",
 "Up tomorrow, or another day in bed? Toss you for it.",
-"Flat in bed with nothing to risk. I felt half dead."
+"Flat in bed with nothing to risk. I felt half dead.",
+"Who's got a game going? I can sit up now!",
+"I backed a spider to reach the corner. It stopped.",
+"Nobody would play me. They felt sorry for me.",
+"I lay there going over each bad hand I've ever played.",
+"Bet you I can get to the door and back.",
+"Don't let me up too early. I'll say I'm fine.",
+"Nobody bet on whether I'd wake up, did they?"
 ],
 "woman": [
 "Seven mornings I wagered I'd be up. Seven coppers gone.",
 "I hate lying still. It's like waiting on a card forever.",
-"All week in bed, right hand against left. Left cheats."
+"All week in bed, right hand against left. Left cheats.",
+"Somebody sat with me and lost on purpose. I noticed.",
+"I counted beams, then footsteps. Then I cried a bit.",
+"I've been in bed a week! Who owes who?",
+"Even the medicine was a gamble. That brown one!",
+"I was frightened I'd used up my luck.",
+"I promised to rest till tomorrow. Bet you I don't.",
+"I can't rush my own bones. I did try."
 ]
 },
 "week/Came home hurt": {
 "man": [
 "I saw the danger and went anyway. Now look at me.",
 "Halfway home, I'd have given you even money on me.",
-"Did anybody bet I'd come back whole? I'm sorry."
+"Did anybody bet I'd come back whole? I'm sorry.",
+"It could've gone either way. I keep thinking about that.",
+"It hurts. I've got no joke for it today.",
+"Bet you it looks worse than it is. Please look.",
+"I went left. I should've gone right.",
+"Did I at least earn us something?",
+"Somebody patch me up. I've got a game tonight.",
+"A bit worse, and you'd be sharing out my things."
 ],
 "woman": [
 "I pushed my luck out there. It pushed back.",
 "Go on, what are my chances? Tell me straight.",
-"Wounded, but home. I'd have taken that bet."
+"Wounded, but home. I'd have taken that bet.",
+"Ow. That one cost me.",
+"I didn't fold when I should have. I never do.",
+"I felt so sure. I always feel so sure.",
+"I kept saying, not today, not today. It worked!",
+"Bet you a copper I don't cry when they clean it.",
+"I still shake when I think how close it was.",
+"Let me sit out one round. Only one."
 ]
 },
 "week/Healed": {
 "man": [
 "Good as new! Double or nothing, I don't get another.",
 "That wound kept me awake. I can breathe again now.",
-"I'm mended. I'll be careful now. Ten days, maybe."
+"I'm mended. I'll be careful now. Ten days, maybe.",
+"Look, not a wince! Ha!",
+"I keep feeling for the sore spot. It's gone!",
+"Bet you I forget where it even was.",
+"I swore I'd quit taking chances. That was the pain talking.",
+"It itched, then it didn't. I kept waiting for bad news.",
+"The healer made me promise things. I'm free now, aren't I?",
+"Gone! And I'd just got people to carry my plate."
 ],
 "woman": [
 "All healed! Whoever wagered on a scar, come and look.",
 "My wound's gone. Quick, find me something risky.",
-"Healed up nicely. I owe my luck a candle."
+"Healed up nicely. I owe my luck a candle.",
+"Somebody chase me! I can run again!",
+"I got away with that one. I do know it.",
+"Who said I'd never mend in time? You owe me supper.",
+"That took a big piece of my luck. Worth it!",
+"Bet you I can turn a cartwheel now.",
+"I was scared it'd never close. I didn't tell you.",
+"I keep getting up too carefully. I don't have to any more!"
 ]
 },
 "week/Back from working for a client": {
@@ -3237,12 +3349,26 @@
 "man": [
 "Raise the portions, would you? I'm going to bed hungry.",
 "Who's dishing out supper? I want a fairer game.",
-"Small helpings again. My stomach growls and gives me away."
+"Small helpings again. My stomach growls and gives me away.",
+"I bet on seconds. There weren't any.",
+"Don't talk to me about pie. I mean it.",
+"I can't think about cards. I'm thinking about bread.",
+"I'll go and find food myself. Who'll back me?",
+"I dreamed I'd won a ham. Then I woke up.",
+"Who's got bread hidden? I'll trade you a favour. A big one.",
+"I make terrible decisions when I'm hungry. Feed me quickly."
 ],
 "woman": [
 "I've gone hungry over bad wagers. This one wasn't mine.",
 "I'd swap my lucky charm for a second helping.",
-"Shall we cut the cards for the crusts? I'm that hungry."
+"Shall we cut the cards for the crusts? I'm that hungry.",
+"I looked under the lid twice. Still nothing.",
+"I can be broke and cheerful. I can't be hungry and cheerful.",
+"Even my worst nights came with a bowl of soup.",
+"I'm too empty to sit still, too tired to get up.",
+"Don't gamble with supper. That's the one thing!",
+"Bet you I dream of roast potatoes again.",
+"Should I be worried about the larder? Be straight with me."
 ]
 },
 "week/Nothing to drink": {
@@ -3429,24 +3555,52 @@
 "man": [
 "Two more days, I'd say. Who'll take three?",
 "Buy some now. Don't leave it late, like I do.",
-"Draw straws for what's left? Long straw wins."
+"Draw straws for what's left? Long straw wins.",
+"That's too thin a stack for my liking.",
+"I know what nearly broke looks like. It looks like that.",
+"Who's in charge of counting it? Count again!",
+"We can't bluff our way through next week without it.",
+"Bet you it runs out on the worst day.",
+"One bad day and we're cleaned out.",
+"Why am I the nervous one? I'm never the nervous one!"
 ],
 "woman": [
 "Careful. That's the bottom of the pile.",
 "Let's not push it this time. Yes, I'm saying that!",
-"Are you hoping more turns up? I've tried that. It doesn't."
+"Are you hoping more turns up? I've tried that. It doesn't.",
+"Who's been taking two? I can read your faces!",
+"I like a close finish. Not with this.",
+"Get more while we can still argue about the price.",
+"My stomach drops when a pile gets that small.",
+"Bet you a copper nobody's ordered more.",
+"The last bit always goes quickest. Ask my purse.",
+"Swap for some! Borrow some! Do something!"
 ]
 },
 "week/A new building": {
 "man": [
 "I've won houses I never saw inside. Show me this one!",
 "Race you to the door! Loser sweeps it.",
-"How many steps, wall to wall? I say thirty."
+"How many steps, wall to wall? I say thirty.",
+"Will it stand a good storm? I'd put my boots on it.",
+"Nobody can take this one off us, can they?",
+"Put a copper under the doorstep. Quick, for luck!",
+"You could've gambled that gold. You built something. I'm impressed.",
+"Bet you I find the creaky spot by tonight.",
+"Our fort's on a winning streak!",
+"Don't let me stake it on a game. Ever."
 ],
 "woman": [
 "I had long odds on that roof ever going up!",
 "First one inside gets good fortune. Move!",
-"You really built it. I've only seen houses change hands."
+"You really built it. I've only seen houses change hands.",
+"Right foot in first, or it's bad luck!",
+"What'll you build next? I've got two guesses!",
+"All that building, and it came out right! What were the chances?",
+"Bet you somebody carves their name in there by tomorrow.",
+"Knock on the wall. Go on. It's solid!",
+"Would you let me run a small game in the corner?",
+"This company's a better bet each week. I'm staying in."
 ]
 },
 "week/A building got better": {
@@ -3465,12 +3619,26 @@
 "man": [
 "Twenty to one against me, and look! I made it!",
 "Everyone who doubted me, that's a copper each.",
-"Keep it off the dice table. I'm fond of this one."
+"Keep it off the dice table. I'm fond of this one.",
+"It could've been rubbish. It isn't! It isn't!",
+"Nobody shake it, nobody drop it!",
+"I only half knew what I was doing. Look, though!",
+"Bet you can't guess how long it took me.",
+"What'll somebody pay for that? Start high!",
+"My heart was going like the last card of the night.",
+"Can I try another? I've got a wilder idea!"
 ],
 "woman": [
 "See? These hands can do more than shuffle.",
 "First try! All right, fourth. I don't quit when I'm behind.",
-"Go on, pick it up. I won't breathe till you do."
+"Go on, pick it up. I won't breathe till you do.",
+"Ta-da! Well? Say something!",
+"I guessed at the last step. Don't tell the others.",
+"I staked a whole week on that. It came good!",
+"I made that. I keep checking it's still there.",
+"Would you have backed me? Honestly?",
+"Let me keep the next one. Please?",
+"I had a hunch, and it worked! Usually they don't!"
 ]
 },
 "week/We finished somebody's order": {
@@ -6065,6 +6233,1278 @@
 "I forgot to knot the end. All those stitches, gone!",
 "That's good cloth ruined. I'd rather have gambled it away.",
 "I sewed it inside out. Evens, and I picked inside out."
+]
+},
+"leave/mod/blood-moon": {
+"man": [
+"A red moon! I always play red!",
+"Who'll give me odds on us, under that moon?",
+"Better pay under this moon. I'd have gone for less."
+],
+"woman": [
+"Harder fights, fatter purse. That moon plays like me!",
+"I promised to pay up when this moon goes white. Stay red!",
+"Nobody bets against us till this moon's gone. Promise me."
+]
+},
+"leave/mod/bounty-on-an-enemy": {
+"man": [
+"Somebody's raised the stakes on this lot! I love them!",
+"Walk faster! Somebody else might be after that bounty!",
+"Split the bounty evenly, please. I argue when it's uneven."
+],
+"woman": [
+"That bounty clears my debts. Nearly. Don't let me near dice.",
+"I read that bounty notice three times. It's really that much!",
+"That lot annoyed somebody rich. Thank you for the bounty!"
+]
+},
+"leave/mod/dread-fog": {
+"man": [
+"Half our strength for twice the pay? Deal, fog!",
+"I've never felt unlucky before. It's this fog.",
+"Bet you this fog tires me out last."
+],
+"woman": [
+"Double or nothing, fog!",
+"If this fog slows my fingers, I'm finished at dice.",
+"Tell me if the fog's got you. I won't take bets."
+]
+},
+"leave/mod/enemy-on-the-rise": {
+"man": [
+"I bet on them dying out. That cost me a silver.",
+"I laughed when people said they'd spread. I owe some apologies.",
+"They were nobodies last month! I like a climb. Not theirs."
+],
+"woman": [
+"Bet you we're the ones who stop them spreading.",
+"More of them, more pay. I'd still like fewer.",
+"I should've backed them last month. I'd be rich. Awful thought."
+]
+},
+"leave/mod/faction-s-region": {
+"man": [
+"Do they play dice in that country? Please say yes.",
+"Let me win them over! I'll lose a few hands first.",
+"I've left debts in most countries. Let's be nice in this one."
+],
+"woman": [
+"No cheating over there. We want that country to like us.",
+"Whose head is on their coins over there?",
+"Bet you I make a friend there before any of you."
+]
+},
+"leave/mod/land-in-danger": {
+"man": [
+"Someone's taking bets on that land falling. I bet it stands.",
+"Bad odds over there, good pay. That's my kind of country!",
+"Nobody over there is sleeping, I'd guess. Let's turn their luck."
+],
+"woman": [
+"I know what losing everything's like. Let's get there for them.",
+"Straight into a land in danger! My heart's going like mad!",
+"Somebody should've sent us sooner. Danger like that only climbs."
+]
+},
+"leave/mod/land-s-good-week": {
+"man": [
+"A whole place on a lucky streak! Let me touch something!",
+"Tell them to keep that money. I never could.",
+"I know that feeling, when your purse is heavy. Good for them!"
+],
+"woman": [
+"Luck like theirs rubs off. I'm shaking every hand there.",
+"Somebody over there's giving it all away tonight. I always did.",
+"All that gold over there! Mend your roofs, I'll tell them."
+]
+},
+"leave/mod/ambush": {
+"man": [
+"Any rock could have them behind it. My neck's tingling!",
+"Talk loudly about the wrong road! Let them wait over there!",
+"Somebody's laid a trap for us, and I still want to see it."
+],
+"woman": [
+"Straight faces, you lot! They mustn't guess we know!",
+"Hidden enemies! I keep wanting to turn round and check.",
+"It'll be where the road gets narrow. That's where I'd rob me."
+]
+},
+"leave/mod/ethereal": {
+"man": [
+"Bet you a silver I hit the bit that isn't mist.",
+"Can you shake hands on a bet with mist?",
+"I'd feel a fool fighting mist. I'll do it anyway."
+],
+"woman": [
+"I can't stand missing. That mist is going to drive me mad.",
+"Don't lose heart if you hit mist. Go again!",
+"Half mist? How will I know if I got one?"
+]
+},
+"leave/mod/fast": {
+"man": [
+"Two goes to our one? That's cheating!",
+"They don't stop to think, that fast. Neither do I!",
+"I'm quick when I owe people. Are they quicker?"
+],
+"woman": [
+"Finally, somebody as fidgety as me!",
+"Bet you anyone that quick gets tired by the end.",
+"Moving that fast, when do they get to choose? Horrible."
+]
+},
+"leave/mod/fire-touched": {
+"man": [
+"Nobody let them near my cards. They'll burn!",
+"They burn? Then I'm standing next to whoever's got water.",
+"I've had hot streaks. I've never had to fight one."
+],
+"woman": [
+"I always did play with fire. Now it hits back!",
+"A silver to whoever comes home without a burn!",
+"Their blows burn, so don't get greedy. I'm telling myself too."
+]
+},
+"leave/mod/frenzied": {
+"man": [
+"That frenzy? I've seen it on people who've lost everything.",
+"Can anyone stay that mad all day? I'd take that bet.",
+"In a frenzy, are they? They won't know when to quit."
+],
+"woman": [
+"I've seen a whole table go mad like that. Over one copper.",
+"Who got them into such a frenzy? Somebody must have cheated!",
+"Don't look one of those mad ones in the eye. They'll choose you."
+]
+},
+"leave/mod/frost-touched": {
+"man": [
+"Put chilli in your boots! An old gambler swore by it against frost.",
+"I can't roll dice with frozen fingers. Mind my hands!",
+"Cold luck I know. Cold fists are new."
+],
+"woman": [
+"If one of them freezes you, stamp! Keep stamping!",
+"Hot coals in my pockets! Let them try freezing that!",
+"They freeze you, I hear. Nose or toes first? I say toes."
+]
+},
+"leave/mod/herculean": {
+"man": [
+"They hit double? I hope we're paid double.",
+"Monsters, all of them? I'm choosing the smallest!",
+"Somebody that strong must get careless. I'm counting on it!"
+],
+"woman": [
+"Every blow's a double with them. Let's make it nothing!",
+"One whack from them is two. Nobody wait for change!",
+"All that muscle! I'm betting they can't turn quickly."
+]
+},
+"leave/mod/hex-skinned": {
+"man": [
+"A dark hex? Now I wish I'd kept my lucky penny.",
+"I won't walk under a ladder. Now I've got to touch a hex?",
+"Who put a hex on them? I'd never sit across from that person."
+],
+"woman": [
+"How many blows to crack that hex? I say nine.",
+"It eats our blows, that hex? Greedy thing. Feed it!",
+"Turn your pockets out! That's what you do about a hex!"
+]
+},
+"leave/mod/iron-skinned": {
+"man": [
+"Iron skin! Can they even feel a coin in their palm?",
+"Keep knocking on that iron skin. Somebody has to answer!",
+"Iron skin! Do they clink when they shake on a deal?"
+],
+"woman": [
+"Who'll dent that iron skin first? Coppers in, everyone!",
+"Don't walk away from that iron one blow too soon!",
+"I'd love iron skin for one night. I'd dare anything."
+]
+},
+"leave/mod/ironclad": {
+"man": [
+"Armour like that costs a house! I could've had three.",
+"Armour halves every blow? Then I'm throwing twice as many.",
+"So much armour, and still a gap somewhere. I'm looking for gaps!"
+],
+"woman": [
+"Head to foot in steel? They never take a chance, do they?",
+"Let them chase us uphill in all that armour. I can wait.",
+"All that clanking! At least they can't creep off with the winnings."
+]
+},
+"leave/mod/mirrored": {
+"man": [
+"I shouted down a well and it swore at me. Careful with magic!",
+"Casters, don't stake more than you can take in the face!",
+"Magic comes straight back at you? What a rotten game!"
+],
+"woman": [
+"Spells at them come back. Bet you somebody forgets!",
+"Stand clear of anyone casting! I'm unlucky with things that bounce.",
+"Throw one small spell first. See what it costs you."
+]
+},
+"leave/mod/poisonous": {
+"man": [
+"One scratch and it keeps taking? Like my last card game.",
+"Poisonous, are they? What are my chances with one scratch?",
+"I pick at scabs. I'm the wrong person to poison."
+],
+"woman": [
+"One scratch, and then you wait to find out? I hate waiting!",
+"One scratch, and it nibbles at you all day? Like interest!",
+"I'll risk most things. I won't risk poison."
+]
+},
+"leave/mod/radiant-skinned": {
+"man": [
+"Is it bad luck to hit somebody holy?",
+"I swore in a temple and paid for it. Careful around holy light!",
+"I was an altar boy for a week. That holy light brings it back."
+],
+"woman": [
+"Moths! I bet they're covered in moths with that light.",
+"I've begged heaven for luck for years, and they get the glow!",
+"Did they earn that blessing, or did it just land on them?"
+]
+},
+"leave/mod/regenerating": {
+"man": [
+"They win back all the blood they lose? I want that!",
+"You think you're ahead, and they're whole again! It's maddening!",
+"Wounds that shut like that? I'll swear there's a trick to it."
+],
+"woman": [
+"I wish my purse filled up the way their wounds do.",
+"How often can one wound close? I'll say four times.",
+"Their bad luck never sticks! Not a scratch stays! I'm furious!"
+]
+},
+"leave/mod/resistant": {
+"man": [
+"Only half of it hurts them? Somebody's taking a cut!",
+"I've only got so much in me! Don't waste half of it!",
+"Half of it won't work? I'll need patience. I've got none."
+],
+"woman": [
+"Half might be bluff, you know. Watch them when they shrug.",
+"They shrug at pain. What do they flinch at? I'm curious!",
+"They shrug like my old landlord. I got round that one too."
+]
+},
+"leave/mod/storm-touched": {
+"man": [
+"Lightning never picks me. Bet you it starts today.",
+"I've always wondered what lightning feels like. Sort of.",
+"I stood out in the lightning on a dare. I learnt nothing."
+],
+"woman": [
+"They've got lightning in them! I'm wide awake now!",
+"If I'm twitching after a shock, take the dice off me.",
+"A silver says I don't yelp at the first shock."
+]
+},
+"leave/mod/strong": {
+"man": [
+"I'm worried. Anyone that strong doesn't need to be lucky.",
+"Who's fought somebody that strong? How did you get away?",
+"I've got a plan for the strong ones. It's mostly running."
+],
+"woman": [
+"I've annoyed strong people. You learn to stand near a door.",
+"I won a mule and it kicked me. They can't hit harder.",
+"Who's for letting them hit a tree first? I'd cheer!"
+]
+},
+"leave/mod/thorns": {
+"man": [
+"Every blow costs you a bit, with those thorns. I'll pay!",
+"You get hurt even shooting them? Those thorns cheat!",
+"I need these hands for tonight's game. Stupid thorns!"
+],
+"woman": [
+"How do they hold cards, covered in thorns?",
+"A copper for every thorn I bring home in me!",
+"Thorns? Then it's only about who gives up sooner. Not me!"
+]
+},
+"leave/mod/tough": {
+"man": [
+"Tough, are they? I once played cards three nights running.",
+"Let's guess how many blows each one takes. I say thirty.",
+"If they don't fall when they should, I'll start shouting at them."
+],
+"woman": [
+"They won't go down quickly? I brought a hunch, not patience.",
+"Somebody has to give up, us or them. They're tough. I'm tougher.",
+"I chopped one oak all day on a bet. I'm ready for them."
+]
+},
+"leave/mod/undying": {
+"man": [
+"If one of them gets up again, I'll swear. I'm warning you.",
+"I thought I'd buried a debt. It got up again too.",
+"We kill them and it's still not over? I'll need a minute."
+],
+"woman": [
+"Only one extra life each, I hear. Somebody keep a tally!",
+"One of us watches the bodies. Not me, I'd poke them.",
+"I danced on a grave for a dare. I do hope it's not them!"
+]
+},
+"leave/mod/vampiric": {
+"man": [
+"They drink your life and get better? That's robbery!",
+"Don't let them drink! A winner on a roll never stops.",
+"I've been bled dry by a moneylender. At least that was gold."
+],
+"woman": [
+"Garlic! I've eaten a whole string of it for less than this!",
+"I fainted when a leech bit me. Now they drink people?",
+"Don't let me nod off near that lot. I'd wake up empty."
+]
+},
+"leave/odd/alchemy": {
+"man": [
+"One wrong drop and bang? My palms are sweating. Lovely!",
+"Can you mix something that smells of winning? Coins and oranges, I think.",
+"Mixers, I'll wager it turns green!"
+],
+"woman": [
+"Nobody guess at the powders! Guessing's my job!",
+"You weigh powder to the last grain? I'd just throw it in.",
+"Don't leave me alone with a cork and a bubbling bottle."
+]
+},
+"leave/odd/animal-handling": {
+"man": [
+"Mostly, I know how to lose money on horses.",
+"I won a donkey in a raffle. It never forgave me.",
+"Animals always know when I'm nervous. How do they know?"
+],
+"woman": [
+"No racing the animals. Somebody make me promise.",
+"A cat sat on me and I won all night. Any cats?",
+"I'd open the stable just to see which animals stayed."
+]
+},
+"leave/odd/artistry": {
+"man": [
+"I only act when I'm holding bad cards.",
+"Give me a part where nobody knows I'm lying!",
+"Pipers, learn my lucky tune! I was whistling it when I won."
+],
+"woman": [
+"My stomach flips before a show. I love that!",
+"I sat for a portrait and moved. I've got two noses now.",
+"I was paid to clap in a theatre. I'll clap for you!"
+]
+},
+"leave/odd/athletics": {
+"man": [
+"Two coppers on whoever climbs highest!",
+"I can't watch anyone balance. My heart stops. Do it again!",
+"How far can you jump? Further? Show me, strong legs!"
+],
+"woman": [
+"If you're going to drop it, lifters, warn me before I bet.",
+"I ran from a debt once. Fastest I've ever been.",
+"Climb a greased pole for a ham? I've tried nine times."
+]
+},
+"leave/odd/cooking": {
+"man": [
+"Cooks, a pinch more salt! Take the risk!",
+"I bet a week's dinners once. Cooks, I was so hungry.",
+"Somebody else pick the mushrooms. I'd only flip a coin."
+],
+"woman": [
+"Don't let me season anything. I never stop at enough.",
+"I'd lift the lid to look. Cooks, slap my hand away.",
+"Cooks, surprise them! Put something strange in the pie!"
+]
+},
+"leave/odd/crafting": {
+"man": [
+"One nail or two? Two, please. I'll be standing under it.",
+"Somebody count the nails at the end! One left over frightens me.",
+"Builders, I've won houses. I've never seen one go up."
+],
+"woman": [
+"I want to build one thing I can't gamble away.",
+"Will it stay up? That's the whole fun of building, isn't it?",
+"One peg out and it all comes down? Don't show me which!"
+]
+},
+"leave/odd/doctor": {
+"man": [
+"I bet against myself once, with a fever. Glad I lost.",
+"I faint at needles. I'd still rather be there than wait.",
+"Healers, never tell the patient the odds."
+],
+"woman": [
+"Can you bandage a hand so it still shuffles?",
+"I'm lucky to sit next to. Put me by the sickbed!",
+"I sneaked out of a sickbed for a game. Don't let them!"
+]
+},
+"leave/odd/intimidation": {
+"man": [
+"Somebody glare at me! First to blink pays!",
+"Say you'll count to three, and only count to two.",
+"Frighten them quickly! I start feeling sorry for people."
+],
+"woman": [
+"Frighten them early and they'll fold. People do.",
+"One slow step at me and I fold. Try that on them.",
+"Tell them nothing, just crack your knuckles. I'd pay up!"
+]
+},
+"leave/odd/leadership": {
+"man": [
+"I'll follow anyone who sounds sure. It's cost me before.",
+"Don't put me in charge. I'd risk the lot of us.",
+"Somebody steady in charge, please. I'll shout the silly ideas."
+],
+"woman": [
+"Order me to stay put, and say it twice. I wander.",
+"I was captain of a raft for an hour. We sank.",
+"I followed a goose about on a bet. I can follow orders."
+]
+},
+"leave/odd/lore": {
+"man": [
+"Did anyone in a legend ever quit while they were ahead?",
+"A line scratched out in an old book? I won't sleep!",
+"Bet you half the legend's made up! Any takers?"
+],
+"woman": [
+"Do old books write down the losers too? I'd like that.",
+"I'd skip to the treasure. There's always treasure in a legend!",
+"I used an old book to prop up a table. Was it important?"
+]
+},
+"leave/odd/mining": {
+"man": [
+"I won a shovel. It's the only thing nobody's ever won back.",
+"I owned a pit pony for a day. It knew the way out.",
+"Gold or gravel? Dig, you lot, I can't stand it!"
+],
+"woman": [
+"I found a gold nugget as a girl. Been looking ever since.",
+"I kissed a lump of coal for luck. Nobody say a word.",
+"I went down a well for a hat. Mines can't be worse."
+]
+},
+"leave/odd/nature": {
+"man": [
+"Four-leaf clovers! Plant people, where do I look?",
+"Don't let me eat a strange berry on a dare.",
+"I grew one marrow and it beat the priest's. Growers, I understand!"
+],
+"woman": [
+"Growers bet on the rain each year. I wouldn't dare.",
+"Pull up a carrot and you never know! I love that!",
+"Frost comes early, and there goes your year? Growers, I'd weep."
+]
+},
+"leave/odd/negotiation": {
+"man": [
+"Ask for double! What's the worst they'll say?",
+"Stand up to leave! They always call you back. Mostly.",
+"Don't let me near the bargaining. I'd throw in my boots."
+],
+"woman": [
+"Ask them to flip a coin for the difference! Somebody ask!",
+"Who wants the deal more? Find that out and we've got them.",
+"Bargain as if we've got another offer. We haven't. Smile!"
+]
+},
+"leave/odd/roguery": {
+"man": [
+"Oh, that second before a lock clicks! I live for it!",
+"I whistle when I'm nervous. Tell me to shut up, sneaks.",
+"Locked means it's worth opening! Come on, quick fingers!"
+],
+"woman": [
+"Which of you sly ones palmed my lucky copper?",
+"Sneaks, five to one there's a dog behind the door.",
+"Somebody else do the lying. I always grin."
+]
+},
+"leave/odd/smithing": {
+"man": [
+"Smiths, will it snap or will it bend? I say bend!",
+"Smiths, make me a coin with two heads. I'm only asking.",
+"Bend metal too often and it breaks? I know the feeling."
+],
+"woman": [
+"I pawned a good anvil once. It wasn't mine. Sorry, smiths.",
+"Smiths, can you hear when metal's about to crack?",
+"One more tap might ruin it? Smiths, how do you stop?"
+]
+},
+"leave/odd/survival": {
+"man": [
+"Can anybody live off the wild on luck alone?",
+"One damp log and no supper! It's thrilling, living wild!",
+"If we lose the trail, I'll choose a star. You'd better object."
+],
+"woman": [
+"One spark, and the fire catches or it doesn't! Let me try!",
+"Follow the tracks, not my hunches!",
+"Out in the wild there's nobody to borrow from. Oh dear."
+]
+},
+"leave/odd/tailoring": {
+"man": [
+"I lost my shirt once. Properly lost it. Sew me another?",
+"Thread the needle first go and I'll pay you a copper!",
+"I've mostly worn what I won. Tailors, nothing ever fitted."
+],
+"woman": [
+"Sewing takes still hands. How do you keep yours still?",
+"Double knots, tailors! My buttons fly off when I'm winning!",
+"I see a loose thread and I have to pull it. Sorry, tailors."
+]
+},
+"leave/odd/catfolk": {
+"man": [
+"Catfolk, is it true about nine lives? I'd spend eight.",
+"I never know when catfolk are bluffing. Not a twitch!",
+"Catfolk, do you always knock things off tables? I'd understand!"
+],
+"woman": [
+"Catfolk, you always land on your feet? Always? Would you wager?",
+"Show me the desert market one day, catfolk. But hold my purse.",
+"Catfolk do the work today. The rest of us place our bets!"
+]
+},
+"leave/odd/dragonkin": {
+"man": [
+"Dragonkin, lend me a handful of that gold! Till next week!",
+"I'd love one night in a mountain vault. Only to look.",
+"I tried to pay a dragonkin in buttons. I'm still embarrassed."
+],
+"woman": [
+"Dragonkin, have you ever lost big? How did you stand it?",
+"Hold those horns high and ask for more, dragonkin!",
+"Dragonkin save gold, I lose it. We should talk."
+]
+},
+"leave/odd/easterner": {
+"man": [
+"How do you sit still for an hour, Easterners? I'd burst.",
+"I'd gamble away an Empire in a week. Well done, Easterners.",
+"What's a lucky number in the East? I've run out of mine."
+],
+"woman": [
+"An Easterner once beat me in nine moves. I want another game.",
+"Teach me patience, Easterners. Quickly, though.",
+"I tried sitting like an Easterner. My legs stayed asleep till supper."
+]
+},
+"leave/odd/elf": {
+"man": [
+"Elves, I owe one of you from years ago. Still waiting?",
+"If I had centuries like the elves, I'd win it all back.",
+"Elves, you've seen more bad luck than most. Does it pass?"
+],
+"woman": [
+"Do elves ever do anything without thinking? Try it today!",
+"I'll bet an elf anything, if it's settled this year.",
+"An elf told me to wait and see. I'm still annoyed."
+]
+},
+"leave/odd/northerner": {
+"man": [
+"Northerners, is it true you wager your longships?",
+"Sailing off with no map? Northerners, I'd have come with you!",
+"Would the ice hold me? I'd have to know, up North."
+],
+"woman": [
+"Northerners, what's there to bet on when you're snowed in?",
+"Northerners, I'll sit in snow longer than you! Any takers?",
+"Northerners, do you throw axes at a friend's hat? I'd stand there!"
+]
+},
+"leave/odd/orc": {
+"man": [
+"An orc paid me a debt once, and hugged me. Ow.",
+"Does the Horde bet on fights? Who holds the money?",
+"Orcs, if I win, do I still get to leave?"
+],
+"woman": [
+"I want orcs cheering for me when I win. So loud!",
+"Flip a card table with me, orcs! I've always wanted to!",
+"Orcs, loudest roar takes the pot! The rest of us chip in!"
+]
+},
+"leave/odd/southerner": {
+"man": [
+"Southerners, do you play for shells or for real money?",
+"You bet your life on the wind, Southerners. I only bet wages.",
+"Southerners, which island has the best gaming houses?"
+],
+"woman": [
+"A Southerner taught me to cheer when I lose. It helps.",
+"One day I'll win a boat, Southerners. Will you sail it?",
+"I owe a sailor from the Isles. Southerners, don't mention me."
+]
+},
+"leave/odd/westerner": {
+"man": [
+"At a joust I always back the wrong knight. Advise me, Westerners!",
+"Westerners, what happens to a knight who gambles the horse away?",
+"I bought a coat of arms off a stranger, Westerners. It's a duck."
+],
+"woman": [
+"I was a duchess for one night. It was a good bluff.",
+"Westerners, somebody won those castles to begin with. How?",
+"Can they strip you of a title, Westerners? I'd last a week."
+]
+},
+"leave/odd/wolfkin": {
+"man": [
+"Does a pack share its losses too? Wolfkin, take me in!",
+"Wolfkin, when you wrestle, is there a prize? I'd put one up!",
+"Wolfkin eat together, don't they? I usually eat standing up."
+],
+"woman": [
+"Do wolfkin ears twitch when you've got a good hand?",
+"Wolfkin, I'd challenge your leader on my first day. I know.",
+"I've left so many tables alone. Wolfkin never do, do they?"
+]
+},
+"leave/land/desert": {
+"man": [
+"A well or a mirage? I'll wager on a well!",
+"Nobody stake their water with me. I mean it.",
+"Which dune shifts tonight? I say the big one.",
+"Hot all day, freezing all night. The desert can't decide either!",
+"Somebody buried treasure in that sand. I can't stop thinking about it."
+],
+"woman": [
+"Desert mornings! Scorpion in your boot, or no scorpion?",
+"Two coppers says we see water that isn't there.",
+"Under those desert stars, I'll stay up counting the falling ones.",
+"I can go thirsty longer than any of you! Try me!",
+"I'd follow a mirage. I know I would. Watch me."
+]
+},
+"leave/land/forest": {
+"man": [
+"Pick a squirrel! Mine gets up the tree soonest!",
+"Left of the oak or right? Let me choose the path!",
+"Acorns make good stakes. Fill your pockets, we'll have a game!",
+"I get twitchy in deep woods. Nothing moves but leaves.",
+"I always say the path's that way. Don't trust me among trees."
+],
+"woman": [
+"If a cuckoo calls, count! I'm saying seven.",
+"Knock on a tree for luck, all of you! Plenty to choose from!",
+"Somebody told me there's treasure under an oak. Which oak, though?",
+"Three magpies in one tree means good luck. Eyes up!",
+"I hid from a debt in a wood. So quiet. Awful."
+]
+},
+"leave/land/hills": {
+"man": [
+"Roll a cheese down that hill and I'll back the cheese!",
+"Black sheep or white, over the next hill? I'll say black.",
+"I can never stop at one hill. What's behind the next?",
+"Somebody back me to run up the steep one!",
+"Up, down, up, down. These hills are just like my purse."
+],
+"woman": [
+"How many sheep on those slopes? Nearest guess wins a copper!",
+"Ten hills by dark, I reckon. Who says more?",
+"Sledging down grass on a tray! I'd risk my neck for that!",
+"My legs say stop, my head says one more hill.",
+"Two rams butting heads on a hillside! I'd pay to watch!"
+]
+},
+"leave/land/jungle": {
+"man": [
+"Strange noise in the jungle? Everybody guess, then we look!",
+"It's so damp in a jungle, my whole deck will curl.",
+"All those jungle insects, and the worst one always picks me.",
+"One creeper, one swing. Will it take my weight? Let me try!",
+"Monkeys steal, don't they? My winnings are going in my boot."
+],
+"woman": [
+"I raced two beetles for a week's wages. Jungle beetles are bigger!",
+"A jungle never sits still. Nor do I. We'll get on!",
+"Bright jungle flowers might be bluffing. Might not. Don't touch!",
+"Most insect bites by tonight takes the pot!",
+"A parrot that shouts the odds! Find me one in that jungle!"
+]
+},
+"leave/land/marsh": {
+"man": [
+"Solid ground or soup? Each step's a wager in a marsh!",
+"Frog race tonight! I'm choosing mine by the legs!",
+"I've been up to my neck in debt. Mud's new.",
+"If I say the mud looks safe, don't believe me.",
+"You can't rush a marsh. I rush, that's my trouble."
+],
+"woman": [
+"A copper to whoever crosses that marsh with dry feet!",
+"That marsh had my left boot last time. It owes me.",
+"Midges always find me. That's the one draw I win.",
+"Double or nothing, I can jump the next black puddle!",
+"I won a boat with no bottom. In a marsh, who'd notice?"
+]
+},
+"leave/land/mountains": {
+"man": [
+"Don't let me look over a cliff. I start wanting to.",
+"Drop a stone off the mountain and count! I say nine.",
+"The short way's the steep way, isn't it? Let's risk it!",
+"Thin air makes me giddy. I make worse wagers giddy.",
+"One loose rock up there decides it all. My palms are wet."
+],
+"woman": [
+"I'm careful about one thing only, and that's a cliff path.",
+"How high till our ears pop? I'm guessing halfway!",
+"Nobody dare me near a long drop. Promise. I'd do it.",
+"I want the very top, with nothing round me but a drop!",
+"Let's yell and see which mountain answers!"
+]
+},
+"leave/land/plains": {
+"man": [
+"Flat all the way? Give me a corner to wonder about!",
+"Horses ought to race on ground that flat. I'd back the grey!",
+"See a speck out on the plain? Person or bush? Call it!",
+"There's nowhere on a plain to hide from people I owe.",
+"You can see tomorrow coming on a plain. It spoils the surprise."
+],
+"woman": [
+"Which way will the wind turn on that plain? I'll say west.",
+"Talk to me all the way over that grass. Quiet makes me itch.",
+"Hares! Open grass means hares! Pick yours when they run!",
+"A copper to cross that plain with your eyes shut!",
+"One road over the plain and no turnings? I like choosing!"
+]
+},
+"leave/land/riverlands": {
+"man": [
+"Sticks off the bridge! Mine comes out ahead!",
+"The ford or the bridge? Ford! It might be deep!",
+"I won a watermill at a table. Gone again by breakfast.",
+"Stepping stones! I'm taking that river at a run!",
+"The river's deeper than it looks. Or it isn't. I'll jump!"
+],
+"woman": [
+"My winnings fell off a bridge. I still check the river.",
+"Two ducks, one stream, one finish line. I'm happy already!",
+"Somebody else test the ford. I've got a feeling about today.",
+"Tell me that river's too fast. Then watch me cross.",
+"Left or right, where the river splits? Let it choose!"
+]
+},
+"leave/land/savanna": {
+"man": [
+"Lion, or just grass moving? I'd guess grass. I'd still run!",
+"Zebra against antelope, over a mile. Who've you got?",
+"Does a lion ever bluff? I need to know.",
+"I want to see a cheetah run! I'd put my boots on it!",
+"Anthills as tall as a house in that grass! I'm climbing one!"
+],
+"woman": [
+"One spark in that dry grass? No. I won't risk that.",
+"Will the herd go left or right? I can't wait to call it!",
+"Tall grass, and no idea what's in it. My heart's racing already!",
+"Who'd win, a lion or a rhino? I need to know!",
+"One waterhole, all those herds. I'd watch who dares to drink!"
+]
+},
+"leave/land/taiga": {
+"man": [
+"Those pines all look alike. Even I wouldn't guess the way.",
+"Too quiet, those pine woods. I'll be tapping on trees.",
+"If there's snow on those pines, whose neck gets it? Mine.",
+"I spent a night up a pine with wolves below. Long night.",
+"I licked pine sap for a bet. My lips stuck for a day."
+],
+"woman": [
+"Out among those pines nobody can find me and say pay up!",
+"Pine cones, one stump, nearest throw wins! Who's in?",
+"I'll wager a copper those pines do end somewhere.",
+"Wolves follow losers, my brother said. Walk like winners!",
+"I'd throw a wolf my supper and see if it followed."
+]
+},
+"leave/land/tundra": {
+"man": [
+"Frozen all the way down? I'll jump on it and see!",
+"Nothing out there but snow. What do I wager on? Snow?",
+"Snowballs at thirty paces! I'll take on any of you!",
+"That tundra wind cleans you out. I've met kinder landlords.",
+"Who'll walk out on a frozen lake with me? Hear it creak!"
+],
+"woman": [
+"I'll stand barefoot in the snow for two coppers. One copper!",
+"If snow's covering a hole, I'm the one who finds it.",
+"Two coppers for the warmest spot on that frozen ground!",
+"In the far snow the sun stays up all night. More gaming!",
+"I want to leave wild tracks in all that snow. Confuse somebody!"
+]
+},
+"leave/land/volcanic": {
+"man": [
+"Hopping over lava! I know I shouldn't. I know.",
+"Hot ground suits me. I can't stand still anyway!",
+"Throw something in the lava for luck! Not my purse!",
+"Which crack smokes next? I'll take the left one!",
+"Eggs cook on that hot ground, I've heard. I'm trying it!"
+],
+"woman": [
+"Black rock, red cracks! Those are my colours! Come on!",
+"Lava, and I've got the fidgets. Tie me to somebody sensible.",
+"Somebody hid gold under all that ash. I'd have done it.",
+"Hot stones! Who can keep one in their hand longest?",
+"Hot ground like that melted my boots. I'd only just won them!"
+]
+},
+"leave/land/wasteland": {
+"man": [
+"Somebody wagered an army out there and went home without it.",
+"Old battlefields are full of dropped purses. Would that be wrong?",
+"What did they think their chances were, on that old battlefield?",
+"I always think there's one good sword left on an old battlefield.",
+"An old helmet with mice in it! That's all I found there."
+],
+"woman": [
+"I don't want luck from a dead soldier's pocket. Leave it there.",
+"Those broken walls have had a long run of luck. Don't lean!",
+"It's no fun wagering where nothing grows and nothing moves.",
+"Ghosts must be bored stiff on that battlefield. I'd deal them in.",
+"At a thousand to one, somebody walked off that battlefield. Good!"
+]
+},
+"leave/land/waterside": {
+"man": [
+"Crab race on the wet sand! Mine's the angry one!",
+"The seventh wave's the big one. Stand there and see!",
+"I've got a share in a ship. Shout if it's come in!",
+"Oysters! One in a thousand has a pearl. Open them all!",
+"Boats racing for the harbour! Let me pick one by its sail!"
+],
+"woman": [
+"How near the waves can you stand with dry boots? Nearer!",
+"A gull's going to rob one of us. I've got a hunch who.",
+"I'd get on any boat there without asking where it goes.",
+"Bottles wash up on shores. I want the one with a map!",
+"When a sail comes in, guess! Friend or pirate?"
+]
+},
+"building/alchemy-lab": {
+"man": [
+"Acid and bombs? Bet you I keep all ten fingers.",
+"Soap on one shelf, bombs on the next? I like it here!"
+],
+"woman": [
+"I'll follow the recipe. No guessing. Not with acid.",
+"That second while the flask decides! You're paying me for that?"
+]
+},
+"building/apothecary": {
+"man": [
+"I'll measure the drops twice. Somebody else's neck is on it.",
+"I've swallowed some daft cures. Bet you I can mix better."
+],
+"woman": [
+"Have you got a tea for hands that won't keep still?",
+"No pill of mine is a gamble. You have my word."
+]
+},
+"building/armory": {
+"man": [
+"You'd trust me with swords worth that much? Me?",
+"I've pawned a sword or two. These I'll leave hanging."
+],
+"woman": [
+"I spin knives when I'm bored. Not your good ones. Promise.",
+"I won a dagger that turned out to be tin. Yours are real!"
+]
+},
+"building/atelier": {
+"man": [
+"I'll paint you a deck of cards. You're the ace.",
+"I'll throw the paint and see what it turns into!"
+],
+"woman": [
+"I'll make jewellery and not wager it. That's a promise. Nearly.",
+"A rug with no plan at all! Let me try one!"
+]
+},
+"building/bathhouse": {
+"man": [
+"Nobody can bluff in a towel. I'll learn such a lot!",
+"I've been cleaned out often enough. Now I'll hand out the soap."
+],
+"woman": [
+"Hot water, soap, and nowhere to hide an ace. Honest work!",
+"Who stays under longest? I'll hand out towels and take wagers!"
+]
+},
+"building/brewery": {
+"man": [
+"Wine or vinegar, and weeks till we know! It's agony!",
+"I owe two brewers already. Maybe they'll forgive one of their own."
+],
+"woman": [
+"Bet you they empty my grog before your fine wine.",
+"I fell into a cider vat on a bet. Best jump ever."
+]
+},
+"building/broker-s-hall": {
+"man": [
+"I like people to have a chance. Captives haven't got one.",
+"Make captives afraid of me? I don't want to win that."
+],
+"woman": [
+"I've owed people who enjoyed being feared. Don't make me one.",
+"Teach captives to cower? I cheer when somebody talks back."
+]
+},
+"building/captive-market": {
+"man": [
+"I've staked my boots, never a person. You want them sold?",
+"Can a captive win their way out? Let me offer them that."
+],
+"woman": [
+"Somebody nearly sold me for a debt. Not this job. Please.",
+"A friend of mine was led off to be sold. I can't."
+]
+},
+"building/colosseum": {
+"man": [
+"What odds will the crowd give on their new gladiator?",
+"A whole arena roaring for me? I'm shaking! Good shaking!"
+],
+"woman": [
+"Put your purse on me! I'm your gladiator!",
+"I've shouted at gladiators from the cheap seats for years. My turn!"
+]
+},
+"building/common-room": {
+"man": [
+"I'll teach them the one with three cups and a pea.",
+"Nobody goes to bed broke on my evenings. I'll see to it."
+],
+"woman": [
+"You're paying me to start games after work? What's the catch?",
+"Who'll sulk and who'll dance on a chair tonight? I can't wait!"
+]
+},
+"building/dormitory": {
+"man": [
+"I'll make the beds and run a book on the snorers!",
+"I'll wake anybody who asks. I'm up all night anyway."
+],
+"woman": [
+"I never get to bed till dawn. Now I'm making them?",
+"Crisp sheets, straight beds. Bet you it lasts till noon."
+]
+},
+"building/embassy": {
+"man": [
+"I've never left a country by the front gate. An envoy! Me!",
+"I was mistaken for a count and stayed a week. I'm ready."
+],
+"woman": [
+"Their ambassador will smile at me. I'll smile back and raise.",
+"I'll learn ten words of each language. Nine will be polite."
+]
+},
+"building/farm": {
+"man": [
+"I'll want to dig the seeds up to check. Stop me!",
+"Biggest pumpkin at harvest wins! I'm starting now!"
+],
+"woman": [
+"I'll shout at the clouds till they rain on your barley!",
+"I'll sow when it's time, not when I feel lucky."
+]
+},
+"building/garden": {
+"man": [
+"Odd petals or even? You'll have no daisies left by tonight.",
+"Where will the moles pop up on your lawn? I'll be watching!"
+],
+"woman": [
+"Let me put one mystery seed in the middle of your flowerbed.",
+"I bet I can guess each visitor's favourite flower."
+]
+},
+"building/guild-hall": {
+"man": [
+"I've been thrown out of great halls. Now I run one!",
+"No games on the high table, I suppose? Not even small ones?"
+],
+"woman": [
+"Steward? Then nobody settles a wager in the hall without me.",
+"Keep the hall's purse in your own room. I'm asking you nicely."
+]
+},
+"building/hunter-s-lodge": {
+"man": [
+"Three snares out, and no idea which one's caught! Oh, I'm in!",
+"Some days it's a stag, some days it's wet feet. Suits me!"
+],
+"woman": [
+"Bet you I'm back with a hare by dark.",
+"If I'm late, I wanted one more fish. Come and fetch me."
+]
+},
+"building/infirmary": {
+"man": [
+"Doctor? That's the only stake that's ever frightened me.",
+"Must I tell the wounded their chances? I'd fib."
+],
+"woman": [
+"Whoever takes their medicine gets a game with me after.",
+"I've sat up all night for worse reasons than a fever."
+]
+},
+"building/inn": {
+"man": [
+"One card game each, then I'll know who to sign.",
+"Somebody signed me after I tipped soup on them. I'll be patient."
+],
+"woman": [
+"Most people at an inn want a fresh start. I always did.",
+"I can always spot who's on the run. Do we sign them?"
+]
+},
+"building/kitchen": {
+"man": [
+"I cook the way I gamble. Keep some plain bread handy.",
+"One dried bean in the cake, and whoever finds it wins!"
+],
+"woman": [
+"One pie in ten gets extra pepper. I won't say which!",
+"I've starved on a losing streak. Nobody will, with me cooking."
+]
+},
+"building/laundry": {
+"man": [
+"Soap bubbles! I'll be no use to you for an hour.",
+"I know how to leave by a window on a washing line."
+],
+"woman": [
+"Scrubbing sleeves? Now I'll know who hides an ace there!",
+"Will the red run? I want to find out. I won't."
+]
+},
+"building/library": {
+"man": [
+"One of those scholars is close to something. I can feel it!",
+"I'll sit by the scholars and try not to hum. Kick me."
+],
+"woman": [
+"What do people use for bookmarks? I've used a pawn ticket.",
+"Do scholars work out odds? Properly, on paper? Sit me near them!"
+]
+},
+"building/mage-tower": {
+"man": [
+"Bet you one of my wands does something nobody asked for.",
+"Read the scroll out loud and hope? I've trained for this!"
+],
+"woman": [
+"Don't let me enchant my own dice. Winning would be no fun.",
+"One wrong rune and there's a hole in the tower? I'm awake!"
+]
+},
+"building/mess-hall": {
+"man": [
+"Roast or stew? I'll make them guess under the lid!",
+"I can spot who's had a bad night. They get extra gravy."
+],
+"woman": [
+"I'll dish out the stew with my eyes shut. Fair shares!",
+"I'll tell them the stew's rabbit and watch who looks up."
+]
+},
+"building/mine": {
+"man": [
+"Gems down there? You'll never get me back up!",
+"I can stand a hundred carts of nothing for one ruby."
+],
+"woman": [
+"Whistling down a mine is bad luck. I'll hum.",
+"Send somebody down to fetch me. I won't notice it's night."
+]
+},
+"building/museum": {
+"man": [
+"Did they have dice in the old days? Show me! I'll be gentle.",
+"Has anybody shaken the old jars? There might be something inside!"
+],
+"woman": [
+"Some old king lost all this too. That makes me feel better.",
+"Old rubbish that turned into treasure! There's hope for my boots."
+]
+},
+"building/pasture": {
+"man": [
+"How many eggs tomorrow? I say eleven. What do you say?",
+"I'll learn to milk. My hands want something to do at dawn."
+],
+"woman": [
+"Is it a bull calf or a heifer? I'm not leaving till I know!",
+"I'll name the calves after horses that let me down."
+]
+},
+"building/pillory-hall": {
+"man": [
+"I stood in a pillory over a debt. Don't ask me.",
+"No crowd round the pillory, then. I won't have them cheering."
+],
+"woman": [
+"Can't a thrall have one more chance? I've had hundreds.",
+"People laid bets on who'd cry in a pillory. I walked off."
+]
+},
+"building/port": {
+"man": [
+"Name a ship after a win. Never after a person. Trust me.",
+"I hid in a ship's hold and woke up at sea. Good ship!"
+],
+"woman": [
+"A coin under the mast brings luck. I'm putting two.",
+"When a new ship slides into the water, I won't breathe!"
+]
+},
+"building/salon": {
+"man": [
+"Rich guests, soft chairs, and a game going? Pinch me!",
+"I wore a false title to a party like that. Lovely cheese."
+],
+"woman": [
+"A countess with a bad hand fans herself. I'll teach you the signs!",
+"Perfume, candles, soft voices. I'll have to sit on my hands."
+]
+},
+"building/scriptorium": {
+"man": [
+"Mostly I've written I owe you. Do books need other words?",
+"One blot on the last line and I start again? That's cruel!"
+],
+"woman": [
+"Inky thumbs will mark my cards. Nobody will trust me now!",
+"I'll try the ink with a bit more soot. Just one pot."
+]
+},
+"building/shrine": {
+"man": [
+"I've prayed at more tables than altars. Will that do?",
+"I slept on a shrine step when I was broke. They fed me."
+],
+"woman": [
+"I only pray when I'm behind. I'll have to learn the rest.",
+"Somebody up there's looked after me. I'll say thank you properly."
+]
+},
+"building/smithy": {
+"man": [
+"Horseshoes! The first one I make goes over my bed.",
+"I'll guess the heat by the colour. Then you'd better check."
+],
+"woman": [
+"If a blade comes out crooked, I'm keeping it. Poor thing.",
+"I swapped a gold ring for a horseshoe. I never regretted it."
+]
+},
+"building/tailor": {
+"man": [
+"I've seen people gamble away their boots. I'll make spares.",
+"I won my best boots. I'd like to make a pair."
+],
+"woman": [
+"I won a wedding dress at a fair. I'll use it for practice.",
+"I wear boots out with tapping. I'll make yours properly thick."
+]
+},
+"building/tavern": {
+"man": [
+"Drinks go on the slate? I know all about slates!",
+"Bet you I learn everybody's drink by the end of the week."
+],
+"woman": [
+"I know which stool's unlucky. I'll be moving that one.",
+"I still owe half the taverns in the country. You won't chase me?"
+]
+},
+"building/torture-chamber": {
+"man": [
+"So that dark room's only a bluff? Good. Bluffing, I can do.",
+"That dark room gives me shivers. Who'll bet I last an hour?"
+],
+"woman": [
+"I hate a room with no way out. Leave the thralls a candle.",
+"What if a thrall calls my bluff in there? I'd just let go."
+]
+},
+"building/tournament-grounds": {
+"man": [
+"Who's the favourite? I want to shoot next to them!",
+"I'll grin at the other archers. It puts people off."
+],
+"woman": [
+"I won a goose at a shooting stand. It bit the owner.",
+"I'll shoot in a red scarf. Let the back row see who to cheer!"
+]
+},
+"building/watchtower": {
+"man": [
+"If a thrall sneaks a rest, I was looking the other way.",
+"From up there I'd see my creditors coming. Must I watch thralls?"
+],
+"woman": [
+"They drew a bad hand, those thralls. I won't shout at them.",
+"Up a tower all day? I'll be racing clouds by noon."
+]
+},
+"building/work-yard": {
+"man": [
+"I carried a millstone round a village on a bet. Bricks? Easy!",
+"I dug clay to pay off a miller. I still whistle the tune."
+],
+"woman": [
+"Bet you a copper I fill the water barrels by breakfast.",
+"I chopped wood all winter for a widow I owed. I liked it."
+]
+},
+"building/workshop": {
+"man": [
+"Blow the glass a bit bigger, a bit bigger... I'll burst it!",
+"I built a stool with three legs. On purpose, I said."
+],
+"woman": [
+"Any rope I make, I'll test myself. Over a drop!",
+"I'll build you a door with a lucky number on it."
+]
+},
+"building/zoo": {
+"man": [
+"Has anybody put a hand through the bars? Would you stop me?",
+"A bear at a fair shook my hand. I've never forgotten it."
+],
+"woman": [
+"I'll know when a beast's about to pounce. Faces are faces.",
+"If a beast gets out, I'm the bait, aren't I? I'd be quick!"
 ]
 }
 },

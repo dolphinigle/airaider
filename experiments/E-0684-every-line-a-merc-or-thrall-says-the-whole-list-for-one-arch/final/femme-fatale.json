@@ -169,7 +169,7 @@
 "You've a lovely voice when you're being honest."
 ]
 },
-"out/The leader's shout | The front one, as they march": {
+"out/The shout as they leave | Anybody of the squad": {
 "woman": [
 "Come along, all of you. Eyes on the road, not me.",
 "Follow me, darlings. People generally do.",
@@ -1718,7 +1718,14 @@
 "woman": [
 "Somebody stronger costs more to keep, you know.",
 "Be honest, do I frighten you a little now?",
-"I could always charm them. Now I needn't."
+"I could always charm them. Now I needn't.",
+"I'm more dangerous than I was last week. Isn't it delicious?",
+"Keep this quiet. I'd like them to go on underestimating me.",
+"Who's going to rescue me now? I shall miss that.",
+"I needn't run from anyone this year. What a feeling.",
+"Would you still offer me your arm, strong as I am?",
+"I bent a poker this week. I was only thinking.",
+"If you've ever bet against me, darling, change it now."
 ]
 },
 "week/I could, but my heart isn't in it | Morale too low to level": {
@@ -1739,7 +1746,14 @@
 "woman": [
 "My hands did just as I asked. Lovely.",
 "And nobody had to do it for me.",
-"What will you give me, now I'm better at it?"
+"What will you give me, now I'm better at it?",
+"I shall pretend I'm still hopeless at it.",
+"Watch me do that again. Closely, this time.",
+"Somebody said a smile was all I had. Look now.",
+"It's a real talent, and nobody can steal it from me.",
+"I meant to hide how pleased I am. Did I manage?",
+"Who was better than me last week? Send them over.",
+"Praise me for this one, please. I earned it honestly."
 ]
 },
 "week/My training is done": {
@@ -1753,7 +1767,14 @@
 "woman": [
 "Let me have more lessons. You'll profit by it.",
 "Such a patient pupil, wasn't I? All week.",
-"A week of lessons, and my teacher still won't blush."
+"A week of lessons, and my teacher still won't blush.",
+"I know my teacher's secrets now. They don't know one of mine.",
+"I was told I was wrong, and I said thank you.",
+"The last teacher I had taught me to lie.",
+"I asked for one more lesson. I truly wanted it.",
+"What does my teacher say about me when I'm gone?",
+"I sat up straight and behaved all week. It was exhausting.",
+"I'll repay my teacher. I don't like owing."
 ]
 },
 "week/I taught somebody": {
@@ -1767,35 +1788,70 @@
 "woman": [
 "All week, with my own two hands. Imagine.",
 "What's a week of my work worth to you?",
-"A whole week's labour, and I didn't charm anyone into doing it."
+"A whole week's labour, and I didn't charm anyone into doing it.",
+"I ache in places nobody's ever written a poem about.",
+"Did you see me working, darling, or must I do it again?",
+"I rather liked being needed for something dull.",
+"Pay me in coin this time. Compliments don't keep.",
+"So tired... Talk to me softly until I fall asleep.",
+"There's a blister on my palm, and I'm oddly proud of it.",
+"Nobody carried a single thing for me this week. I managed."
 ]
 },
 "week/A week without a job": {
 "woman": [
 "A whole week, and you wanted nothing from me?",
 "I get nervous when I'm no use to anybody.",
-"Nothing to do, so I listened at a few doors."
+"Nothing to do, so I listened at a few doors.",
+"An idle week is when I start planning things. Be warned.",
+"I sharpened my knife all week. It didn't need it.",
+"I almost wrote to an old enemy, just for company.",
+"All week I watched who talks to whom. Ask me anything.",
+"Boredom doesn't suit me, darling.",
+"I was ready for trouble, darling, and none came all week.",
+"I wrote myself a letter from an admirer. It was rather good."
 ]
 },
 "week/A week in bed": {
 "woman": [
 "I hate being nursed when I can't repay it.",
 "Helpless for a week. I slept with one eye open.",
-"Nobody fears a woman in a sickbed. I missed being feared."
+"Nobody fears a woman in a sickbed. I missed being feared.",
+"I had some lovely last words ready. I'll save them.",
+"Somebody brought me broth and wanted nothing for it. Strange.",
+"I kept my knife under the sickbed pillow. Old habits.",
+"I've played ill for sympathy before. The real thing's horrid.",
+"How does one thank a nurse? I only know how to flirt.",
+"Did they whisper about me while I was lying there?",
+"Help me up. Slowly, so they all see."
 ]
 },
 "week/Came home hurt": {
 "woman": [
 "Will it scar? Tell me the truth, gently.",
 "I came home wounded for you. Bring me something nice.",
-"Hold my hand while they see to this wound."
+"Hold my hand while they see to this wound.",
+"I don't usually let anyone near enough to do that.",
+"I smiled, and they hit me anyway. Am I losing my touch?",
+"Whoever did this to me didn't even hesitate. I noticed.",
+"Say I was brave. I'd like to hear it.",
+"Would you have minded terribly if I hadn't come back?",
+"Somebody caught me off guard. I won't allow that again.",
+"Careful with me tonight, darling. I might be honest."
 ]
 },
 "week/Healed": {
 "woman": [
 "All healed. I'll rather miss the sympathy.",
 "Go on, touch where it hurt. I shan't flinch.",
-"It's mended. You still owe me for it."
+"It's mended. You still owe me for it.",
+"I'm whole again. Who's been saying I'd gone soft?",
+"I'll go on sighing a while. Nobody need know I'm healed.",
+"I promised the healer a favour. I do pay those.",
+"Now I can think about who gave it to me.",
+"Your arm, please. I don't need it now. I'd like it.",
+"Better. Put me back among the dangerous ones.",
+"No more of that bitter medicine. I poured half of it away."
 ]
 },
 "week/Back from working for a client": {
@@ -1823,7 +1879,14 @@
 "woman": [
 "Suppers were always bought for me. Now I go hungry?",
 "I can't be charming on so little food.",
-"Whoever brings me a full plate has my whole attention."
+"Whoever brings me a full plate has my whole attention.",
+"I've hidden my hunger at finer tables. I'm done hiding it.",
+"I'd betray somebody for a roast chicken. Nobody you like.",
+"Who ate well this week? I'd like their names.",
+"Feed me first and flatter me after.",
+"I left a count because he kept a mean table.",
+"I haven't stolen bread in years. Don't make me start.",
+"Did you forget me at supper, darling? I don't get forgotten."
 ]
 },
 "week/Nothing to drink": {
@@ -1935,14 +1998,28 @@
 "woman": [
 "Nearly out, are we? Send me to the merchant, alone.",
 "Buy more soon. I turn cruel when I go without.",
-"Running short again... I had a rich man for this."
+"Running short again... I had a rich man for this.",
+"I've hidden a little of it. Be very nice to me.",
+"Somebody's going to start a quarrel over the last of it.",
+"I've left lovely houses when the cupboards began to look like that.",
+"We're nearly out, and nobody wanted to say it. I will.",
+"Sell a bracelet of mine if we need more. I've several.",
+"When it's all gone, I'll be blamed. I usually am.",
+"In a siege I paid for that with kisses. Expensive stuff."
 ]
 },
 "week/A new building": {
 "woman": [
 "How many ways out does it have? I always ask.",
 "You had all that built? Power suits you, darling.",
-"New walls. I'll find the quiet corner by evening."
+"New walls. I'll find the quiet corner by evening.",
+"Which of those rooms may I be wicked in?",
+"Empty rooms have no gossip yet. Give me a week.",
+"Nobody's wept in there yet, or lied. It feels odd.",
+"I'd have put in a balcony.",
+"You keep building. You mean to stay, then?",
+"Walk me through it when everyone's gone to bed.",
+"Do the new floorboards creak? I'll learn which ones."
 ]
 },
 "week/A building got better": {
@@ -1956,7 +2033,14 @@
 "woman": [
 "All my life I was given things. This, I made.",
 "Nobody here had ever made one. What will you give me?",
-"Hands off, darling. That's my own work."
+"Hands off, darling. That's my own work.",
+"Look at it as long as you like. Then look at me.",
+"No, I didn't steal the idea. Why does everyone ask?",
+"I made it, and nobody got hurt. How unlike me.",
+"Only I know how it's done. That keeps me safe.",
+"I want it kept somewhere they'll all walk past.",
+"My name goes on it. One of my names.",
+"Say it's beautiful, darling, even if it's only useful."
 ]
 },
 "week/We finished somebody's order": {
@@ -3437,6 +3521,750 @@
 "It's come unstitched. Who distracted me? Was it you?",
 "The seam won't hold, and I've pricked my finger. Be nice to me.",
 "The hem's puckered, darling. I'd have dismissed a maid for that."
+]
+},
+"leave/mod/blood-moon": {
+"woman": [
+"Red moon, darlings. Agree the higher price before you smile.",
+"That red moon makes them so hard to kill. How tiresome.",
+"I broke a promise under a moon that red."
+]
+},
+"leave/mod/bounty-on-an-enemy": {
+"woman": [
+"I had a bounty on me once, darling. It was higher.",
+"Who carries the bounty home? I've such safe hands.",
+"I do hope it's nobody I've dined with. The bounty's lovely, though."
+]
+},
+"leave/mod/dread-fog": {
+"woman": [
+"This fog's taking all my strength, darling. Lend me your arm?",
+"I can't charm a fog. I hate that.",
+"I fainted for show for years. This fog does it properly."
+]
+},
+"leave/mod/enemy-on-the-rise": {
+"woman": [
+"With that many about, one of them will talk to me.",
+"I left them alone when they were few. I'm sorry now.",
+"I usually join whoever's on the rise. You lot have spoiled me."
+]
+},
+"leave/mod/faction-s-region": {
+"woman": [
+"Leave their important people to me. We need that land's favour.",
+"If anyone in that land knows me, I've never met them.",
+"I've practised their curtsey, darling. It's lower than ours."
+]
+},
+"leave/mod/land-in-danger": {
+"woman": [
+"People in danger tell me everything. I'll be gentle with them.",
+"Nobody came when my town called for help. We're going.",
+"Somebody there is bolting a door tonight. I know that sound."
+]
+},
+"leave/mod/land-s-good-week": {
+"woman": [
+"All that money, and nobody's helping them spend it?",
+"Money makes a whole town careless, darling. Button your own pockets.",
+"I'd like to be spoiled there, just for one evening."
+]
+},
+"leave/mod/ambush": {
+"woman": [
+"Who told them we were coming? Don't all look at me.",
+"Somebody planned this ambush carefully. I do admire the effort.",
+"Chatter as we walk, darlings. They mustn't guess we've been warned."
+]
+},
+"leave/mod/ethereal": {
+"woman": [
+"How do I take the arm of somebody made of mist?",
+"Half mist, darling? I've loved one or two like that.",
+"I'd take a perfume bottle to them. Mist belongs in one."
+]
+},
+"leave/mod/fast": {
+"woman": [
+"That quick? They won't even hear my first sentence.",
+"I've picked pockets with quick fingers. Theirs are quicker. I'm jealous.",
+"Somebody that quick has never been properly kissed."
+]
+},
+"leave/mod/fire-touched": {
+"woman": [
+"I carry letters that mustn't burn. Keep those fiery ones back.",
+"Fire in them already? I wanted to warm them up myself.",
+"Let the fire in them burn low first. I'm in no hurry."
+]
+},
+"leave/mod/frenzied": {
+"woman": [
+"You can't lie to somebody in a frenzy. They don't listen.",
+"Somebody that furious never looks behind them. Remember it.",
+"I wonder who broke their temper. I usually get the blame."
+]
+},
+"leave/mod/frost-touched": {
+"woman": [
+"Frost gets into old scars, darling. I've one I'd rather not wake.",
+"My old governess had a slap like frost. I outlived her.",
+"If one of them freezes me solid, choose me a flattering pose."
+]
+},
+"leave/mod/herculean": {
+"woman": [
+"Strong as two, darling? I want one on our side.",
+"Hands that strong, and nobody taught them to be careful.",
+"They could snap me like a fan, darling. I do know it."
+]
+},
+"leave/mod/hex-skinned": {
+"woman": [
+"There's a hex on them, darling. For once it isn't mine.",
+"Find out who sold them that hex. I'm buying.",
+"Who loved them enough to wrap them in a hex?"
+]
+},
+"leave/mod/iron-skinned": {
+"woman": [
+"Skin like iron, darling? Not even a shiver when I touch it?",
+"There's a soft spot under that iron. Find it for me.",
+"Iron skin? I've got through worse in one evening."
+]
+},
+"leave/mod/ironclad": {
+"woman": [
+"Go for the straps, darling. I know how armour comes off.",
+"Armour down to the toes? Whatever are they hiding in there?",
+"They can't turn quickly in all that armour. I can."
+]
+},
+"leave/mod/mirrored": {
+"woman": [
+"No magic today. You'll have to be rude to them by hand.",
+"At court I'd have paid dearly to throw curses back like that.",
+"Cast nothing while you're angry, darling. You'd be the one to suffer."
+]
+},
+"leave/mod/poisonous": {
+"woman": [
+"One scratch keeps on hurting. I've seen how that ends. Stay back.",
+"No kissing anyone who's touched their venom. Not even me.",
+"Burn your gloves afterwards, darling. Venom stays in the seams."
+]
+},
+"leave/mod/radiant-skinned": {
+"woman": [
+"I don't like that much light on me. Put it out.",
+"All that holiness on their skin, and still they pick fights.",
+"I'd give my best ring to see that holy light go out."
+]
+},
+"leave/mod/regenerating": {
+"woman": [
+"Their wounds close by themselves? I'd kill for that secret.",
+"Wounds gone in a moment? I'd have explained so much less.",
+"Finish them quickly. I hate watching a wound change its mind."
+]
+},
+"leave/mod/resistant": {
+"woman": [
+"I do hate a shrug. I'd rather be slapped.",
+"Shrug, will they? I know how to make a shoulder stiffen.",
+"They shrug at everything? They haven't heard what I know about them."
+]
+},
+"leave/mod/storm-touched": {
+"woman": [
+"Lightning in their fingers? I was told I had that.",
+"Lightning truly frightens me, darling. Stand between me and them?",
+"My heart skips enough already. I don't need their lightning."
+]
+},
+"leave/mod/strong": {
+"woman": [
+"They hit like a slammed door. I've had plenty slammed on me.",
+"Nobody that strong ever learns to listen. I'm counting on it.",
+"Hands like hammers, I'm told. Who does up their buttons?"
+]
+},
+"leave/mod/thorns": {
+"woman": [
+"Thorns all over? And they say I'm hard to hold.",
+"It hurts you to hurt them, darling. I've had that trouble.",
+"Please don't bleed on those thorns just to impress me."
+]
+},
+"leave/mod/tough": {
+"woman": [
+"Save your strength, darlings. These ones are slow to die.",
+"I've never fought one enemy for a whole afternoon. Must we?",
+"Take turns with the tough ones, darlings. I'd like a rest between."
+]
+},
+"leave/mod/undying": {
+"woman": [
+"When they get up again, let me be crying over them.",
+"Everyone I've buried stayed down, darling. I do prefer that.",
+"I wore black for somebody who came back. I was furious."
+]
+},
+"leave/mod/vampiric": {
+"woman": [
+"They drink people dry, darling? I only ever did that to purses.",
+"Who'd like to stand between them and my throat?",
+"Every drop they drink heals them. Don't be generous, darlings."
+]
+},
+"leave/odd/alchemy": {
+"woman": [
+"Make me a smoke that smells of roses. I like an exit.",
+"Blue smoke means leave. A dear old poisoner taught me that.",
+"I've ruined good gloves on a bad bottle. Pour slowly, darling."
+]
+},
+"leave/odd/animal-handling": {
+"woman": [
+"I had a falcon, darling. It's the only creature I never fooled.",
+"I wore a snake to a banquet. It behaved better than the guests.",
+"A parrot repeated what I'd whispered. I've been careful of birds since."
+]
+},
+"leave/odd/artistry": {
+"woman": [
+"I danced for a king on a broken toe. He never noticed.",
+"Play the tune slower, musicians. Make them wait for it.",
+"Somebody else may take the bow today. I prefer the curtain."
+]
+},
+"leave/odd/athletics": {
+"woman": [
+"All that lifting, darling? I'll watch, and be very encouraging.",
+"Who's strong enough to catch me if I jump?",
+"I only ever ran when there were dogs behind me."
+]
+},
+"leave/odd/cooking": {
+"woman": [
+"Cook them something rich, darling. Full people sign anything.",
+"I only ever burn letters, cooks. Dinner I leave to you.",
+"A good sauce once made me stay a whole week."
+]
+},
+"leave/odd/crafting": {
+"woman": [
+"Make the stairs creak, darling. I like to hear who's visiting.",
+"Build it so it can't be locked from outside. Please.",
+"Sand the handrail smooth, darling. I like to make an entrance."
+]
+},
+"leave/odd/doctor": {
+"woman": [
+"I talk in a fever, darling. So I never have one.",
+"I carry smelling salts, darling. Fainting's a useful habit.",
+"If somebody's dying, let me sit with them. I won't look away."
+]
+},
+"leave/odd/intimidation": {
+"woman": [
+"I never raise my voice, darling. That's what frightens them.",
+"Frighten them first, then let me come in and be kind.",
+"Stand behind me and crack your knuckles, darling. I'll do the smiling."
+]
+},
+"leave/odd/leadership": {
+"woman": [
+"Order me about, then. I'll decide whether I heard.",
+"I've ruined two commanders, darling. I'd like to keep this one.",
+"If you want them to follow your voice, use a low one."
+]
+},
+"leave/odd/lore": {
+"woman": [
+"Any love letters among those old papers, darling? I'll take those.",
+"Is there a legend where the temptress gets to grow old?",
+"Old maps, darling. Look for the roads somebody scratched out."
+]
+},
+"leave/odd/mining": {
+"woman": [
+"I've something buried, darling. If I say stop digging, stop.",
+"I can't talk a falling roof round. Mines do worry me.",
+"I'll keep you company from the top of the shaft."
+]
+},
+"leave/odd/nature": {
+"woman": [
+"What does it mean when somebody sends lilies, plant people?",
+"Must roses be cut back that hard? I feel for them.",
+"I kill every potted plant I'm given. It isn't on purpose."
+]
+},
+"leave/odd/negotiation": {
+"woman": [
+"Let them think they've won the bargain. I always do.",
+"Ask for something absurd first, darling. I always ask for the horse.",
+"If they say no, sigh and reach for your cloak."
+]
+},
+"leave/odd/roguery": {
+"woman": [
+"Lie about small things too, rogues. It keeps your hand in.",
+"Leave one thing out of place, rogues. I like them to wonder.",
+"I cheated a cheat at dice, darling. Sweetest evening of my life."
+]
+},
+"leave/odd/smithing": {
+"woman": [
+"I love to watch metal give way, darling. It's so slow.",
+"My knife was made by a smith who loved me. It shows.",
+"Mind the heat, smiths. I like those forearms as they are."
+]
+},
+"leave/odd/survival": {
+"woman": [
+"No doors to listen at? I'll hate it in the wild.",
+"I slept in a ditch for a week, in silk. Ask me anything.",
+"Which stars point to the nearest town? I'd like to remember them."
+]
+},
+"leave/odd/tailoring": {
+"woman": [
+"I only ever sew things into linings, darling. Never ask what.",
+"Make it easy to get out of in a hurry, tailors.",
+"I need a mourning gown, tailors. No, nobody's died yet."
+]
+},
+"leave/odd/catfolk": {
+"woman": [
+"A catfolk trader sold me my second name. Lovely quality.",
+"Never lie to catfolk, darling. They only lean in closer.",
+"I followed a catfolk thief across the market. They let me."
+]
+},
+"leave/odd/dragonkin": {
+"woman": [
+"I was let into a mountain vault once, dragonkin. Guess how.",
+"A dragonkin bowed to me, horns and all. I've never forgotten it.",
+"So proud, dragonkin. What makes you blush? Under the scales, I mean."
+]
+},
+"leave/odd/easterner": {
+"woman": [
+"So disciplined, you Easterners. What would it take, darling?",
+"Easterners, how do you say no so politely? I never learned.",
+"The old Empire has rules for everything. Is there one for me?"
+]
+},
+"leave/odd/elf": {
+"woman": [
+"Some elf is still waiting for my answer. They've got time.",
+"Elves go quiet, and I say too much. I don't like it.",
+"Elves, does a broken heart last the whole three centuries?"
+]
+},
+"leave/odd/northerner": {
+"woman": [
+"A Northerner gave me a longship once. I'd only admired it.",
+"Northerners say just what they mean, darling. It quite unsettles me.",
+"Northerners, do the women in your sagas ever get forgiven?"
+]
+},
+"leave/odd/orc": {
+"woman": [
+"Orcs, the Horde thinks I'm dead. Please don't correct them.",
+"Two orc chiefs fought over me once. I left with the horses.",
+"I can't tell an orc a secret, darling. Everyone hears the answer."
+]
+},
+"leave/odd/southerner": {
+"woman": [
+"Southerners, which of your captains takes passengers and asks no questions?",
+"I promised a sailor from the Isles I'd write. Is he well?",
+"I learned to swear from a Southern cook. Shall I?"
+]
+},
+"leave/odd/westerner": {
+"woman": [
+"Most castles have a back stair, Westerners. I could draw you yours.",
+"Westerners, does a lady outrank a knight if she has his sword?",
+"Westerners, does a lady still drop her glove, or simply ask?"
+]
+},
+"leave/odd/wolfkin": {
+"woman": [
+"Wolfkin tell their pack everything? I'd never sleep again.",
+"I want somebody to miss me the way wolfkin do, darling.",
+"I hunt alone, wolfkin. Don't look so sorry for me."
+]
+},
+"leave/land/desert": {
+"woman": [
+"The desert keeps no footprints. I've always been grateful for that.",
+"Share your water with me out there, and I'll remember you.",
+"Which of you stays warm when the sand goes cold?",
+"I sold a merchant an oasis. He may still be looking.",
+"No shadows at noon. Where am I to stand?"
+]
+},
+"leave/land/forest": {
+"woman": [
+"Such a good place to meet somebody in secret, a forest.",
+"Moss hides every footstep. Lovely stuff.",
+"Wild mushrooms, darling? Pick none without asking me first.",
+"Ivy kills the tree it hugs. We've always understood each other.",
+"Make me a bed of moss, darling, and I'll forgive the forest."
+]
+},
+"leave/land/hills": {
+"woman": [
+"Your arm for this hill. Somebody else's for the next.",
+"Must the whole world see us on those bare green slopes?",
+"Sheep trust anybody. It makes me uneasy.",
+"By the third hill I shall need flattering.",
+"There's a house behind those hills I'm not allowed back to."
+]
+},
+"leave/land/jungle": {
+"woman": [
+"Something in that jungle's more poisonous than me. I'm curious.",
+"Jungle heat makes everyone careless. I'm counting on it.",
+"If a creeper gets hold of me, unwind it slowly.",
+"Bring me a jungle orchid, and I'll tell you my real name.",
+"Those noises at night... promise me they're only birds."
+]
+},
+"leave/land/marsh": {
+"woman": [
+"Marshes never give anything back. I've relied on that.",
+"It's hard to be mysterious with wet feet.",
+"Midges kiss without asking. I slap for that.",
+"Mud up to the knee. I came from mud, you know.",
+"Black mud's good for the skin. They charge duchesses for it."
+]
+},
+"leave/land/mountains": {
+"woman": [
+"Walk on the outside, my sweet. I hate a long drop.",
+"Thin air leaves me breathless. Don't flatter yourselves.",
+"A count followed me up a mountain path. I came down alone.",
+"No secrets near the cliffs, please. They repeat everything.",
+"Hold on to me along those ledges. I mean it this time."
+]
+},
+"leave/land/plains": {
+"woman": [
+"Not one curtain on the whole plain. I feel quite exposed.",
+"A fast horse and open grass... that's how I usually leave.",
+"They'll see us coming all day. So much for my entrance.",
+"It's a long flat walk, darling. Tell me something private.",
+"Straight roads bore me terribly."
+]
+},
+"leave/land/riverlands": {
+"woman": [
+"Drop it off a bridge and nobody asks again. I've checked.",
+"Any ferryman will take me across for nothing. Watch.",
+"Which of you gentle souls would row me down the river?",
+"I swam a river at midnight with somebody's jewels. Cold work.",
+"I was kissed on one of those bridges. I forget which."
+]
+},
+"leave/land/savanna": {
+"woman": [
+"Tall grass, and something watching from it. I feel at home.",
+"Let the lions stare. I'm used to it.",
+"Hot grass, no breeze. Fan me and I'll be sweet to you.",
+"Watch the vultures, darling. They know things before we do.",
+"I was promised a lion skin by somebody. The lion won."
+]
+},
+"leave/land/taiga": {
+"woman": [
+"Snowed in for half the year, and with whom? That matters.",
+"Wolves follow for days before they choose. I know the type.",
+"Say something, somebody. Those quiet pines make me remember faces.",
+"Every pine looks like the last one. I could vanish up there.",
+"Six months of snow up there. Wrap me in furs, somebody."
+]
+},
+"leave/land/tundra": {
+"woman": [
+"I'll want somebody warm beside me on that ice. Make your offers.",
+"Tears freeze on the tundra. Such a waste of mine.",
+"They banished me to the snow. I was back by spring.",
+"Not a single bush to whisper behind.",
+"Rub my fingers if they freeze. I need them nimble."
+]
+},
+"leave/land/volcanic": {
+"woman": [
+"Drop a ring in lava and nobody can prove a thing.",
+"Lava light is kind to a face. Look at me then.",
+"A mountain that smokes and sulks. I've dined with worse.",
+"Have we quarrelled, you and I? Then stay back from the lava.",
+"Ground too hot to stand on? That's when I change my name."
+]
+},
+"leave/land/wasteland": {
+"woman": [
+"Both armies on that field wrote to me. Neither knew.",
+"Nobody left out there to smile at. I feel useless.",
+"Who ordered that dreadful battle? I may have known them.",
+"Grey dust and broken walls... somebody take me dancing after this.",
+"There was a ballroom behind one of those broken walls."
+]
+},
+"leave/land/waterside": {
+"woman": [
+"Is there a boat leaving tonight? I always like to know.",
+"Ask any sailor on that shore about me. Then don't believe them.",
+"If there's a ship with black sails in, I'm not here.",
+"I drowned on a beach like that, darling. Very convincing, too.",
+"Walk by the waves with me. Nobody can overhear us there."
+]
+},
+"building/alchemy-lab": {
+"woman": [
+"Acid, elixirs, and me behind a closed door? You're very trusting.",
+"Is there an elixir for staying angry? I keep forgiving somebody."
+]
+},
+"building/apothecary": {
+"woman": [
+"Sleeping potions too, darling? Tell me who needs the rest.",
+"I make a tea for broken hearts. It's mostly brandy."
+]
+},
+"building/armory": {
+"woman": [
+"Arms on the wall with nobody holding them. I sleep better already.",
+"I do like a room with a blade always within reach."
+]
+},
+"building/atelier": {
+"woman": [
+"I'll make a glass ruby, darling. Where's the real one?",
+"I'll make lockets, darling, with room for a very small note."
+]
+},
+"building/bathhouse": {
+"woman": [
+"Hot water whenever I like? What did I do right?",
+"Rose oil for my favourites. Plain soap for everybody else."
+]
+},
+"building/brewery": {
+"woman": [
+"The best liqueur stays hidden for the two of us, darling.",
+"Grog for the rest, darling, and something red for me."
+]
+},
+"building/broker-s-hall": {
+"woman": [
+"Why should captives fear me, darling? I'd rather they wondered.",
+"Captives say yes and mean something else. I'll always know."
+]
+},
+"building/captive-market": {
+"woman": [
+"That trade wants a hard heart, darling. I only ever pretended.",
+"I'll ask every captive who's missing them. Somebody might pay better."
+]
+},
+"building/colosseum": {
+"woman": [
+"A crowd cheering while I bleed? At least they'd be looking.",
+"I'll let them think I'm beaten. The crowd will adore that."
+]
+},
+"building/common-room": {
+"woman": [
+"Dim the lamps and let me start with a rumour.",
+"Check the legs of your tables. I may dance."
+]
+},
+"building/dormitory": {
+"woman": [
+"I'll know who isn't sleeping in their own bed.",
+"Me, smoothing sheets? Somebody's told you I'm harmless."
+]
+},
+"building/embassy": {
+"woman": [
+"I'll need three gowns, one good lie and a fast horse.",
+"Envoys never get searched, do they? Oh, I'll like this."
+]
+},
+"building/farm": {
+"woman": [
+"Dirt under my nails, darling? What did I do to you?",
+"I grew up hungry beside somebody else's wheat. Yes, I'll farm."
+]
+},
+"building/garden": {
+"woman": [
+"Visitors fall in love in gardens. I'll need a hidden corner.",
+"I'll teach jasmine to climb up to your window, darling."
+]
+},
+"building/guild-hall": {
+"woman": [
+"Every quarrel in the hall comes to me now? You spoil me.",
+"The whole hall will look up when I walk in. Wonderful."
+]
+},
+"building/hunter-s-lodge": {
+"woman": [
+"Something sweet, then you wait. I know how snares work.",
+"I'll bring you furs, darling. You needn't hear how."
+]
+},
+"building/infirmary": {
+"woman": [
+"They propose when they're feverish. I'll be gentle with my answers.",
+"No mirrors near the badly hurt ones, please. I'll say they're beautiful."
+]
+},
+"building/inn": {
+"woman": [
+"Give me a corner table at the inn, and one candle.",
+"I'll choose the ones who look back twice at the door."
+]
+},
+"building/kitchen": {
+"woman": [
+"I'll find out what everybody craves, darling. I'll begin with you.",
+"Give me butter, wine and a door that locks."
+]
+},
+"building/laundry": {
+"woman": [
+"Silk by hand, darling, and cold. I'll be strict about silk.",
+"Collars tell me who's been kissing whom. I accept."
+]
+},
+"building/library": {
+"woman": [
+"I'll need a ladder, darling, and somebody to hold it.",
+"I was seduced in a library, you know. It was the silence."
+]
+},
+"building/mage-tower": {
+"woman": [
+"Could I make a wand that warms when somebody lies to me?",
+"Essence of moonlight, please. I'd like to bottle that first."
+]
+},
+"building/mess-hall": {
+"woman": [
+"I'll walk in slowly with the roast. Let them suffer.",
+"Nobody eats alone on my evenings. I know what it's like."
+]
+},
+"building/mine": {
+"woman": [
+"Send me down for gems, darling. Somebody else can fetch the coal.",
+"There's only one way out of a mine. I prefer two."
+]
+},
+"building/museum": {
+"woman": [
+"May I try on the dead queen's necklace? Only to clean it.",
+"Dusty old treasures like me, darling. So did their owners."
+]
+},
+"building/pasture": {
+"woman": [
+"Milking needs warm hands and sweet words. I've both, darling.",
+"Fresh cream every morning, darling? I've stayed with dukes for less."
+]
+},
+"building/pillory-hall": {
+"woman": [
+"I've stood in a pillory. I still remember who laughed.",
+"Give me a quiet word with the thrall first. It may be enough."
+]
+},
+"building/port": {
+"woman": [
+"If I build you a ship, I want a cabin that locks.",
+"A hidden cave with ships in it. You do know me."
+]
+},
+"building/salon": {
+"woman": [
+"Let me choose the perfume. Your guests should remember it in bed.",
+"Don't seat me beside a poet, darling. They never recover."
+]
+},
+"building/scriptorium": {
+"woman": [
+"I'd like to make an ink that fades by morning.",
+"Black ink for the books. I'll keep the red for myself."
+]
+},
+"building/shrine": {
+"woman": [
+"Candles, whispers, confessions. Why did nobody offer me this sooner?",
+"If the roof falls in when I pray, you sent me."
+]
+},
+"building/smithy": {
+"woman": [
+"Show me how chains are made. I like knowing the weak link.",
+"Helmets first. I've seen what happens to lovely heads."
+]
+},
+"building/tailor": {
+"woman": [
+"Every pocket will be deep. I've needed deep pockets.",
+"Boots that don't squeak. I'll make those first."
+]
+},
+"building/tavern": {
+"woman": [
+"I've been thrown out of taverns. Now I choose who goes.",
+"Ask me for the usual, darling, and I'll pretend I forgot."
+]
+},
+"building/torture-chamber": {
+"woman": [
+"I don't care for dark rooms, darling. I've been kept in one.",
+"I'll hum in that dark room. You've no idea how awful that is."
+]
+},
+"building/tournament-grounds": {
+"woman": [
+"Who judges the shooting, darling? I ought to meet them first.",
+"I'll hit the middle, darling, and look terribly bored."
+]
+},
+"building/watchtower": {
+"woman": [
+"Cold stairs, long hours, a view of everyone's business. Yes.",
+"I'd rather watch the gate than those poor thralls, darling."
+]
+},
+"building/work-yard": {
+"woman": [
+"Bricks, darling? Take my hand and say that again.",
+"Sand in my shoes, brick dust everywhere. You'll owe me dinner."
+]
+},
+"building/workshop": {
+"woman": [
+"Let me make the rope. I know a knot that lets go.",
+"Let me make a mirror. I'd be kinder than most glass."
+]
+},
+"building/zoo": {
+"woman": [
+"Visitors will pay double to see the beast purr for me.",
+"Something dangerous behind bars... I'm on its side already."
 ]
 }
 },

@@ -43,7 +43,7 @@ internal sealed partial class CheckBand : Control
         foreach (float split in new[] { 432f, 1138f }) AddChild(new Ornament(kit, "divider") { Position = new(split, 22), Size = new(8, High - 44) });
         // The rod of iron lies in its frame, which is drawn around it.
         AddChild(new Ornament(kit, "iron") { Position = Rod.Around(Bar).Position, Size = Rod.Around(Bar).Size });
-        AddChild(new Words(kit, skill, TextSize.Title, Weight.Heavy) { Ink = Colours.OnDark, GivesWay = true, Position = new(196, 20), Size = new(228, 54) });
+        AddChild(new Words(kit, skill, TextSize.Title, Weight.Heavy) { IsSign = true, Ink = Colours.OnDark, GivesWay = true, Position = new(196, 20), Size = new(228, 54) });
         bool isBetter = stop.Level >= Amount.Of(stop.Against);
         string level = Numbers.Rounded(stop.Level), against = kit.Book.Say(Line.Of("playback/against")), other = $"{stop.Against}";
         float at = 204;

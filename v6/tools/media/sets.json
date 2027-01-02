@@ -34,7 +34,7 @@
     ] },
     { "set": "quest-ui", "group": "icons", "from": [
       { "folder": "assets/quest-ui", "files": "(.+)\\.webp", "key": "quest-ui/$1" },
-      { "folder": "assets/quest-ui", "files": "(pieces|titles|plates|places)\\.json", "key": "quest-ui/$1" }
+      { "folder": "assets/quest-ui", "files": "(pieces|titles|plates|places|boss/bars)\\.json", "key": "quest-ui/$1" }
     ] },
     { "set": "banners", "group": "paper", "from": [
       { "folder": "assets/banners", "files": "(.+)\\.webp", "key": "banners/$1" }
@@ -134,6 +134,9 @@
     ] },
     { "set": "foyers", "group": "fort", "from": [
       { "folder": "assets/foyers", "files": "(t\\d)\\.webp", "key": "foyers/$1" }
+    ] },
+    { "set": "journal", "group": "paper", "from": [
+      { "folder": "assets/journal", "files": "(.+)\\.webp", "key": "journal/$1" }
     ] },
     { "set": "start", "group": "paper", "from": [
       { "folder": "assets/start", "files": "(.+)\\.webp", "key": "start/$1" }

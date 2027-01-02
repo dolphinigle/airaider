@@ -13,6 +13,7 @@ using Misfits.Game.Fortune;
 using Misfits.Game.Fortune.Reveal;
 using Misfits.Game.Fortune.Stays;
 using Misfits.Game.Goals;
+using Misfits.Game.Journal;
 using Misfits.Game.Kit.Layers;
 using Misfits.Game.Paper;
 using Misfits.Game.Paper.Calendar;
@@ -29,6 +30,7 @@ using Misfits.Game.Report;
 using Misfits.Game.WeekEnd;
 using Misfits.Quests;
 using Misfits.Records;
+using Misfits.Session;
 using Misfits.Needs;
 using Misfits.Stock;
 using Misfits.Units;
@@ -89,6 +91,7 @@ internal sealed partial class OpenGame
             case Goes.Market: OpenPage(() => new MarketPage(_kit, _playing, game.Desk.Get(MarketLeavesOut, Array.Empty<int>()).ToSeq(), tiers => game.Desk.Set(MarketLeavesOut, tiers.ToArray()), () => Inside(new("market")), Go, _open.CloseTop)); break;
             case Goes.Goals: OpenPage(() => new GoalsPage(_kit, _playing, PointsForYourself, Lead, OpenGoal, Go, _open.CloseTop)); break;
             case Goes.Embassy: Inside(new("embassy")); break;
+            case Goes.Journal: OpenJournal(game); break;
             case Goes.Prestige: OpenPage(() => new PrestigeMenu(_kit, _playing, _paintings, Inside, Go, _open.CloseTop)); break;
             case Goes.Fortune: OpenPage(() => new FortunePage(_kit, _playing, Uncover, WhoStays, Go, _open.CloseTop)); break;
             default: NotYet(); break;
@@ -198,6 +201,16 @@ internal sealed partial class OpenGame
     {
         _open.CloseAll();
         _page.ShowTree(building, () => Inside(building));
+    }
+
+    /// <summary>The book of all that was ever found, in every game. It opens where it was closed.</summary>
+    private void OpenJournal(GameSession game)
+    {
+        JournalBook book = new(game.Reading, _profile, new(_kit, () => game.Reading, _stories, ContentHere.Folder, "en"), IsOpen, at => game.Desk.Set(Journal, at), game.Enter);
+        JournalChapter?[] open = [.. JournalChapters.All.Select(chapter => (JournalChapter?)chapter).Where(IsOpen)];
+        OpenPage(() => new JournalPage(_kit, book, game.Desk.Get(Journal, new JournalAt(open.FirstOrDefault())), _open.CloseTop));
+
+        bool IsOpen(JournalChapter? chapter) => game.Reading.Standing(JournalChapters.OpenedBy(chapter)) is not null;
     }
 
     private void ShowGood(Key<Good> good)

@@ -289,7 +289,7 @@
 "I'm glad you spoke. I was too nervous to."
 ]
 },
-"out/The leader's shout | The front one, as they march": {
+"out/The shout as they leave | Anybody of the squad": {
 "man": [
 "Follow me! Shout if I take a wrong turn!",
 "March! Am I going too fast for anybody?",
@@ -3057,12 +3057,26 @@
 "man": [
 "Wait, this is me now? Every day?",
 "I used to get picked last. Would I now?",
-"Can I still ask things, now I'm better at this?"
+"Can I still ask things, now I'm better at this?",
+"Stronger! Me! Are you sure it's me?",
+"I'm better at it, but still nervous. Is that allowed?",
+"My knees didn't shake this week. I checked.",
+"Did you notice it too, or do I just feel stronger?",
+"Don't expect too much yet! I've only just improved!",
+"I'm turning into a real mercenary!",
+"I managed it without a rest. Me!"
 ],
 "woman": [
 "They said I'd grow into it. Is this it?",
 "Could you test me? I don't quite trust it.",
-"I'm not the worst one here now, am I?"
+"I'm not the worst one here now, am I?",
+"What comes after better? Is there a next bit?",
+"Don't move me up too quickly, will you?",
+"I still say sorry a lot. But I'm stronger now!",
+"I fell over less this week. Much less.",
+"I hardly asked for help this week! That's new!",
+"Would you trust me with something bigger now?",
+"I thought everyone else was just born good at this!"
 ]
 },
 "week/I could, but my heart isn't in it | Morale too low to level": {
@@ -3093,12 +3107,26 @@
 "man": [
 "I did it without checking first. Did you see?",
 "Slow first, then firm. I finally understand it!",
-"Nobody had to correct me this week. Not even a bit."
+"Nobody had to correct me this week. Not even a bit.",
+"It went well twice! Twice isn't luck, is it?",
+"My hands knew what to do. I just watched them!",
+"I've stopped counting the steps out loud.",
+"I'm actually good at something!",
+"Yes! Got it! ...What if I forget it overnight?",
+"I used to hold my breath the whole time I did it.",
+"Sorry about my early tries. I'm much better now!"
 ],
 "woman": [
 "Oh! So that's how you do it!",
 "Can I show you? I've got good at it.",
-"I could do it with you watching now."
+"I could do it with you watching now.",
+"I was making it harder than it is!",
+"It was my elbow all along! Nobody mentioned elbows.",
+"I didn't say oops all week!",
+"Practise a bit each day, they said. It works!",
+"I got quicker, and nothing broke!",
+"Is it showing off if I do it again?",
+"I'd like to be really good at this one day."
 ]
 },
 "week/My training is done": {
@@ -3117,12 +3145,26 @@
 "man": [
 "Watch, try, watch again. Did I get that?",
 "Could we go over the first day again?",
-"I nodded at one bit. I didn't understand it."
+"I nodded at one bit. I didn't understand it.",
+"Is there a test? Nobody's mentioned a test.",
+"My teacher never sighed. Not out loud, anyway.",
+"Yes! Again! From the top! I liked that bit.",
+"Do I bring my teacher something? An apple?",
+"I learn better when I can ask. So I asked!",
+"They said I'm improving. Do they say that to everyone?",
+"There's so much more to learn than I thought!"
 ],
 "woman": [
 "I say my lessons over in bed. Quietly.",
 "Is it cheating if I write it on my hand?",
-"I've learnt such a lot. I hope it stays in."
+"I've learnt such a lot. I hope it stays in.",
+"I filled a whole notebook! Some of it's drawings.",
+"Can I have more lessons, or is it someone else's turn?",
+"I finally got an answer without guessing!",
+"Sorry I was slow. I do understand it now!",
+"Will you quiz me? Start with something easy!",
+"I was so scared of looking silly in lessons.",
+"Now I've got to do it alone. Alone? Yes. Alone."
 ]
 },
 "week/I taught somebody": {
@@ -3141,60 +3183,130 @@
 "man": [
 "I finished it, then I checked it twice.",
 "Nobody shouted at me all week. That's good, isn't it?",
-"Was that a normal week's work? I'm worn out."
+"Was that a normal week's work? I'm worn out.",
+"I found a quicker way. Was I meant to?",
+"I worked through all the breaks. Were there breaks?",
+"My back aches. That means I did it properly, doesn't it?",
+"Who looks over my work, at the end of the week?",
+"I didn't lose a single tool!",
+"Sorry about the second day. The others went well!",
+"I even dream about work now. Is that usual?"
 ],
 "woman": [
 "Put it back, wipe it down, shut the door. Done!",
 "I know where things go now. Mostly.",
-"Was I in the way at all, while I worked?"
+"Was I in the way at all, while I worked?",
+"All my jobs are done! Were those all my jobs?",
+"I only asked eleven questions all week! I think eleven.",
+"I was early every morning. Too early, some mornings.",
+"I hope my work holds. I'll check on it tomorrow.",
+"It's nice, being needed somewhere all week.",
+"Did I work too slowly? I was being careful.",
+"Tired, but useful!"
 ]
 },
 "week/A week without a job": {
 "man": [
 "Was there a list? Was I on it?",
 "I can sweep. I can carry. Just point.",
-"I got up early every day, just in case."
+"I got up early every day, just in case.",
+"Nobody needed me all week. Is that bad?",
+"I've made my bed nine times.",
+"Yes! I'm free! Whatever it is, I'm free!",
+"I didn't like to ask for work. I'm asking now.",
+"Is waiting the job? I waited really well.",
+"I walked round the fort until I knew every door.",
+"Somebody must be short of a helper. Anybody?"
 ],
 "woman": [
 "Is this a rest? How long is a rest?",
 "I followed the busy ones about. I think they noticed.",
-"I'd like some work. I'm not fussy."
+"I'd like some work. I'm not fussy.",
+"Did you forget I was here? It's fine if you did!",
+"I signed up to help. I haven't helped all week.",
+"How do you all sit still without feeling guilty?",
+"Was I supposed to choose some work myself?",
+"I've been standing about, looking ready.",
+"Is this a test? Is that why there's no work?",
+"I've had enough rest now, thank you!"
 ]
 },
 "week/A week in bed": {
 "man": [
 "Lie flat, don't scratch. I did it all week.",
 "Does a week in bed come out of my pay?",
-"I didn't know if I could turn over. So I didn't."
+"I didn't know if I could turn over. So I didn't.",
+"Sorry I was no use all week!",
+"I counted all the ceiling boards. Does anyone need to know?",
+"Somebody left me soup. Who do I thank?",
+"I drank all the medicine! Even the brown one!",
+"It's lonely, hearing everyone else go to work.",
+"I stayed in bed the whole time. Honestly, I did!",
+"Is it normal to miss work this much, lying in bed?"
 ],
 "woman": [
 "I practised all your names while I was in bed.",
 "I was in bed for days. What did I miss?",
-"Did I lose my spot, lying there so long?"
+"Did I lose my spot, lying there so long?",
+"Do I change the sheets myself when I leave the sickbed?",
+"Nobody thinks I was pretending, do they?",
+"I listened to the fort all week. It's so noisy!",
+"Staying in bed was harder than working!",
+"I asked to get up every morning. Every morning, no.",
+"I'm a whole week behind! Where do I start?",
+"Yes, I rested! I rested so thoroughly!"
 ]
 },
 "week/Came home hurt": {
 "man": [
 "Who do I show this wound to?",
 "Keep it clean, keep it dry. Was there a third thing?",
-"I ducked. I think I ducked the wrong way."
+"I ducked. I think I ducked the wrong way.",
+"Does a wound go in a report? Who writes it?",
+"I got home! Hurt, but I got home!",
+"Sorry if I dripped on anything!",
+"Did I do it badly, or does everyone get hurt?",
+"I'm fine! I'm fine. Can I sit down?",
+"It didn't hurt until I saw it.",
+"Next job, I'll listen when somebody shouts duck!"
 ],
 "woman": [
 "I'm wounded. Do I still unpack?",
 "I didn't cry until we got home. Was that all right?",
-"Press here, don't look. I looked."
+"Press here, don't look. I looked.",
+"Is this a small wound or a big one?",
+"Yes, it's my blood. I did wonder.",
+"Don't take me off the next job! I can still go!",
+"Does the shaking stop by itself?",
+"How long do wounds take? Roughly? Till tomorrow?",
+"Should I have said something sooner? It really stings.",
+"I'm hurt, but I didn't drop anything!"
 ]
 },
 "week/Healed": {
 "man": [
 "So I can use it again? Normally?",
 "It's healed! Do I give the bandage back?",
-"Rest it, keep it clean. I did, and it worked!"
+"Rest it, keep it clean. I did, and it worked!",
+"Yes! Ready! All healed! Where do you want me?",
+"Should I report that I'm healed, or do they just know?",
+"I was so careful with that wound. You'd have been proud.",
+"Is it as strong as it was, or should I be gentle?",
+"No more being excused from things! Good!",
+"I didn't pick at it. Not even at night.",
+"Next time I'll jump out of the way sooner."
 ],
 "woman": [
 "All mended! Am I back on the list?",
 "Can I run on it? Can I jump? Nobody's said.",
-"So that's healing. Does it always itch?"
+"So that's healing. Does it always itch?",
+"I forgot which side it was on! That's good, isn't it?",
+"Was that quick, for a wound? It felt long.",
+"I was so worried it wouldn't heal properly!",
+"Thank you for not laughing when I fussed over it.",
+"Now I know what healing feels like. That's useful!",
+"Must I finish the medicine, now I'm better?",
+"Would somebody say it out loud? Say I'm healed!"
 ]
 },
 "week/Back from working for a client": {
@@ -3237,12 +3349,26 @@
 "man": [
 "Did I miss a meal bell? I'm starving.",
 "How many meals a day is it meant to be?",
-"I took a small helping to be polite. I regret it."
+"I took a small helping to be polite. I regret it.",
+"Is everyone this hungry, or did I do something wrong?",
+"Where do I queue for food? I'll queue now!",
+"Are we allowed to ask the cook for more bread?",
+"I can't concentrate. I just think about potatoes.",
+"Yes, I ate! A bit. Not much.",
+"Do mercenaries always eat this little?",
+"Could I have a bigger bowl, next week?"
 ],
 "woman": [
 "Is it bad manners to want seconds? I'm hungry.",
 "I was promised meals, wasn't I? I'm so hungry.",
-"My stomach's growling. Sorry! Was that loud?"
+"My stomach's growling. Sorry! Was that loud?",
+"Do newcomers eat last? Is that the rule?",
+"I'd eat anything. Even the burnt bit.",
+"Drink water, they said, it fills you up. It doesn't.",
+"Was I meant to bring my own food?",
+"I licked the bowl. I hope nobody saw.",
+"Somebody miscounted the plates. Was it me they missed?",
+"I'm trying to be brave about it, but I'm hungry!"
 ]
 },
 "week/Nothing to drink": {
@@ -3429,24 +3555,52 @@
 "man": [
 "Who do we tell? Or do they know already?",
 "I'll leave the last bit. Who's it for?",
-"There was more of that last week, wasn't there?"
+"There was more of that last week, wasn't there?",
+"I'll go and fetch more! Where does it come from?",
+"Is somebody in charge of this, or is it everybody?",
+"I should've spoken up when I noticed. Sorry!",
+"I can do without. I think I can do without.",
+"Do we buy it or make it? I never asked.",
+"Nobody else looks worried. Should I be worried?",
+"Should we hide the last of it, or share it out?"
 ],
 "woman": [
 "Should I stop using it, or just use less?",
 "Half of what I usually take. Half. I'll remember.",
-"That's low, isn't it? Or is that normal?"
+"That's low, isn't it? Or is that normal?",
+"I'd feel dreadful if I used the last of it.",
+"At home we borrowed from next door. Who's next door?",
+"I thought forts never ran out of things!",
+"I'll make a note! Running low. Underlined!",
+"Is there more in some cupboard I don't know about?",
+"Somebody's already ordered more. Haven't they?",
+"I'll measure it from now on. No guessing!"
 ]
 },
 "week/A new building": {
 "man": [
 "That wasn't there when I came!",
 "What's it called? I'll need it for directions.",
-"Is it finished? Is it safe to lean on?"
+"Is it finished? Is it safe to lean on?",
+"Can I go in? Is there a queue?",
+"It's so clean! I'm afraid to step inside.",
+"Who do I ask about working in there?",
+"I'm not the newest thing here any more!",
+"Do we clap when a building's done?",
+"Yes! A new building! ...What does it do?",
+"Nobody knows it better than me! We're all new there!"
 ],
 "woman": [
 "I'd only just learned my way round!",
 "Do I knock, or does everybody just walk in?",
-"Are we all allowed in, or only some of us?"
+"Are we all allowed in, or only some of us?",
+"Wipe my feet, close the door, touch nothing. Is that it?",
+"It went up so fast! How do they do that?",
+"Do new buildings get a party?",
+"I hope they'll let me help out in there.",
+"Could somebody show me round it? Slowly?",
+"Which door's the proper door?",
+"I can say I was here when they built it!"
 ]
 },
 "week/A building got better": {
@@ -3465,12 +3619,26 @@
 "man": [
 "There was nobody to ask. I just... tried it!",
 "Does it look how it's meant to? Honestly?",
-"It hasn't fallen apart yet. Is that good?"
+"It hasn't fallen apart yet. Is that good?",
+"Nobody's made one here yet? Really? I'm the first?",
+"Should I have asked permission? It's finished now.",
+"I can make another! I think. I hope.",
+"I wrote down how I did it, in case it's good.",
+"Yes, I made it! No, I can't explain how!",
+"Who gets to try it? I can't look.",
+"I've still got all my failed tries. Should I throw them out?"
 ],
 "woman": [
 "I did each step twice, just to be sure.",
 "Somebody check it before anybody uses it!",
-"What do we call it? Am I supposed to name it?"
+"What do we call it? Am I supposed to name it?",
+"It turned out well! Somebody come and look!",
+"There weren't any instructions! I looked everywhere.",
+"Can I show everyone? Or is that boasting?",
+"If it's no good, I'll start again. I don't mind.",
+"It's not perfect. Was it meant to be perfect straight away?",
+"My idea! They let me try my idea!",
+"Does this make me the expert? Already?"
 ]
 },
 "week/We finished somebody's order": {
@@ -6065,6 +6233,1278 @@
 "I sewed both sides together. It was meant to open.",
 "Now the cloth's too short. I only trimmed it to be neat!",
 "The needle went through, and the thread stayed behind."
+]
+},
+"leave/mod/blood-moon": {
+"man": [
+"Is the moon always red on jobs?",
+"Sorry! I keep staring at that red moon.",
+"Red moon, tougher enemies, better pay. Did I get that right?"
+],
+"woman": [
+"Is a red moon bad luck, or just harder work?",
+"I'd hoped to start under a normal moon.",
+"Everyone's so calm about the red moon. I'm copying you!"
+]
+},
+"leave/mod/bounty-on-an-enemy": {
+"man": [
+"Yes! A bounty! ...Who do we collect it from?",
+"Do the bounty people want proof? What sort of proof?",
+"I've never earned a bounty before!"
+],
+"woman": [
+"Does the bounty still count if I only helped?",
+"Are we sure they're the ones with the bounty?",
+"I want to earn my bounty share properly."
+]
+},
+"leave/mod/dread-fog": {
+"man": [
+"Do I hold my breath in the fog?",
+"Half my strength gone? I've only just got some!",
+"Has anyone walked into that fog and come out fine?"
+],
+"woman": [
+"Somebody call my name in that fog, please! I'll answer!",
+"How will I know if it's the fog or just nerves?",
+"Fog takes half, pay's double. Yes! Understood!"
+]
+},
+"leave/mod/enemy-on-the-rise": {
+"man": [
+"Were there this many of them when you started?",
+"More of them, and stronger? I only practised for one!",
+"If I lose count of them, do I start again?"
+],
+"woman": [
+"Why are there suddenly more of them? Did we miss some?",
+"They're getting stronger. I'm trying to, as well!",
+"So many now! Which one's mine?"
+]
+},
+"leave/mod/faction-s-region": {
+"man": [
+"Do I bow to everyone there, or only important people?",
+"Please don't let me insult a whole country!",
+"I've practised saying we're pleased to visit their homeland!"
+],
+"woman": [
+"A great land! Should I have read about it first?",
+"If their people ask who we are, what do I say?",
+"Will that whole land judge the company by me?"
+]
+},
+"leave/mod/land-in-danger": {
+"man": [
+"Folk in danger are counting on us? Me as well?",
+"I've never helped a place in danger. I really want to.",
+"Do we tell the people there it'll be all right?"
+],
+"woman": [
+"It's worse than usual out there? I don't know usual yet!",
+"A land in danger, and they're getting me? I hope that's enough.",
+"I'd be scared, living there just now. I'm scared visiting!"
+]
+},
+"leave/mod/land-s-good-week": {
+"man": [
+"They're doing so well there! Do I congratulate them?",
+"If rich people tip me, can I keep it?",
+"Everybody's got money there? I hope we look worth it."
+],
+"woman": [
+"So much gold, just because they've had a good week?",
+"I hope their good luck's catching. I could use some!",
+"Will they still thank us, when they're paying that much?"
+]
+},
+"leave/mod/ambush": {
+"man": [
+"An ambush! Do we pretend we don't know?",
+"If I hear a twig snap, do I shout?",
+"I'll jump at everything until that ambush is over. Sorry!"
+],
+"woman": [
+"Is there a signal for an ambush? What's the signal?",
+"Tell me where you'd hide, and I'll look there!",
+"I want to spot that ambush first. Just once!"
+]
+},
+"leave/mod/ethereal": {
+"man": [
+"Half mist? Aim for the other half. Yes!",
+"If I swing right through them, will I hit you?",
+"I trained on a straw dummy. It wasn't made of mist!"
+],
+"woman": [
+"How do I know I've hit somebody made of mist?",
+"Please don't let a misty one drift through me!",
+"Everybody misses the misty ones, right? Not just me?"
+]
+},
+"leave/mod/fast": {
+"man": [
+"Two blows each? When do I get my turn?",
+"They're that quick? I'm still learning slow!",
+"Can somebody shout when the quick ones swing at me?"
+],
+"woman": [
+"Block, block, then hit. Is that right for fast ones?",
+"I wish we'd practised with somebody quick.",
+"Could one of you slow them down for me? Just slightly?"
+]
+},
+"leave/mod/fire-touched": {
+"man": [
+"If I catch fire, I roll, yes? Which way?",
+"Should I soak a blanket for those burning ones?",
+"I burnt my fingers on porridge once. This'll be worse."
+],
+"woman": [
+"Can I block a blow that's on fire?",
+"Pat the flames, don't wave your arms. Pat, don't wave! Yes!",
+"Is a burn from them worse than a burn from a stove?"
+]
+},
+"leave/mod/frenzied": {
+"man": [
+"Do they ever get tired, being that frenzied?",
+"Breathe in, breathe out, then fight the raving ones. Yes?",
+"When mad people scream at me, I forget left and right!"
+],
+"woman": [
+"What made them so mad? It wasn't us, was it?",
+"Nobody told me enemies could be in a frenzy!",
+"If they come raving, I'll stand my ground. I'll try!"
+]
+},
+"leave/mod/frost-touched": {
+"man": [
+"If I freeze solid, please don't leave me there!",
+"Do I rub a frozen arm, or leave it alone?",
+"I'll shout if I'm frozen! Unless my mouth's frozen."
+],
+"woman": [
+"Is it still frostbite if an enemy did it?",
+"Stamp our feet when the frosty ones come! Right?",
+"Will my fingers still open after a freezing blow?"
+]
+},
+"leave/mod/herculean": {
+"man": [
+"Monstrously strong? I've only done a week of press-ups!",
+"Their blows count double? Do I block with both arms?",
+"Please don't let one of those brutes pick me up!"
+],
+"woman": [
+"How do you stop somebody that strong? Do you stop them?",
+"One blow counts double, so I mustn't get any. Understood!",
+"Brutes like that... I've been practising my dodging!"
+]
+},
+"leave/mod/hex-skinned": {
+"man": [
+"Is the hex catching? Should I wash after?",
+"Break the hex first, then them. Yes! Got it!",
+"Does a hex make a noise when it breaks?"
+],
+"woman": [
+"I break things by accident! Would that work on a hex?",
+"Where does the blow go, when a hex swallows it?",
+"We mustn't whistle near a hex! Or is that something else?"
+]
+},
+"leave/mod/iron-skinned": {
+"man": [
+"Will it ring when I hit that iron skin?",
+"What do we do if our weapons bend on all that iron?",
+"Somebody show me where you'd start on a body like iron!"
+],
+"woman": [
+"I've only hit sacks of straw. Iron won't give like straw!",
+"Are they iron all over? Even the eyelids?",
+"I dented a kettle by accident. Can I dent them on purpose?"
+]
+},
+"leave/mod/ironclad": {
+"man": [
+"Where do I aim, if it's all armour?",
+"Who helps them into all that armour? Their rookie?",
+"Half my blow's hardly anything against armour. Sorry!"
+],
+"woman": [
+"All that armour! Will we hear them clanking first?",
+"Look for the buckles. Somebody told me that about armour!",
+"Heavy armour makes me feel tiny. Is that normal?"
+]
+},
+"leave/mod/mirrored": {
+"man": [
+"If a spell bounces back, which way do I duck?",
+"I've already prayed about them! Will that come back?",
+"Nobody cast anything in a hurry! It comes straight back! Yes?"
+],
+"woman": [
+"So a spell comes back, but a stone doesn't?",
+"Even healing prayers? Do those bounce off them too?",
+"Magic bounces back? Then where's the safe place to stand?"
+]
+},
+"leave/mod/poisonous": {
+"man": [
+"What does being poisoned feel like? So I'll know.",
+"We don't suck the poison out. That's just stories, right?",
+"Nobody hide a scratch to be brave! It could be poisoned!"
+],
+"woman": [
+"Poison! Who carries the cure? Do we have a cure?",
+"One scratch keeps on hurting? I'll be very, very careful.",
+"Can you wash poison off, or is it too late by then?"
+]
+},
+"leave/mod/radiant-skinned": {
+"man": [
+"Are we the bad ones, if they've got holy light?",
+"Squint, then strike. Is that how you fight glowing ones?",
+"Should I say a prayer before I hit somebody who's glowing?"
+],
+"woman": [
+"I hope whoever blessed them isn't watching me.",
+"They shine? Then at least I'll see what I'm hitting!",
+"I'd love a holy glow too. Who do you ask?"
+]
+},
+"leave/mod/regenerating": {
+"man": [
+"If the cut closes again, did I still do it right?",
+"Don't stop hitting, or they mend. Don't stop! Yes!",
+"I finally land a blow, and it heals? That's not fair!"
+],
+"woman": [
+"How do we win, if their wounds keep closing?",
+"Watch mine for me, please, in case it heals!",
+"No stopping to admire my work! It'll heal up! Understood!"
+]
+},
+"leave/mod/resistant": {
+"man": [
+"If they shrug me off, I'll think it's my fault.",
+"Half of it does nothing? So I do everything twice?",
+"They shrug things off? Then how can I tell it's working?"
+],
+"woman": [
+"Has anybody beaten ones that shrug it off? How?",
+"My best blow, and they'll only half notice!",
+"Is it still a good hit if they shrug it off?"
+]
+},
+"leave/mod/storm-touched": {
+"man": [
+"Lightning! Should I empty the metal out of my pockets?",
+"I jump at tiny sparks. These ones are all lightning!",
+"Thunder used to send me under the bed. Now I'm fighting it!"
+],
+"woman": [
+"If one shocks me, will I still remember my orders?",
+"Can lightning go through me into you? Stand apart!",
+"I want to be brave about lightning this time."
+]
+},
+"leave/mod/strong": {
+"man": [
+"They hit hard, so bend my knees. Bend my knees!",
+"How hard do they hit? Harder than in training?",
+"If one knocks me over, please say I did well."
+],
+"woman": [
+"Hard hitters! Do I step back or step in?",
+"They hit hard and I bruise easily. Still coming, though!",
+"I've never been hit properly. These ones hit properly, don't they?"
+]
+},
+"leave/mod/thorns": {
+"man": [
+"Thorns! I knew I should've asked about tweezers!",
+"Hit between the thorns. Between them! Is there a between?",
+"The thorns prick whoever hits them? Even from far away?"
+],
+"woman": [
+"Hitting them hurts me? Is that allowed?",
+"I fell in brambles once. Now the brambles hit back?",
+"I'll try not to yelp at the first thorn!"
+]
+},
+"leave/mod/tough": {
+"man": [
+"Do we get a rest halfway, if they're that tough?",
+"Twice as long? I usually forget the plan by then!",
+"Will somebody say when we're winning? It'll take so long!"
+],
+"woman": [
+"How long does a normal one take? These take double!",
+"Slow and steady with the tough ones. Yes! Slow and steady!",
+"If one takes ages to drop, I'm not quitting!"
+]
+},
+"leave/mod/undying": {
+"man": [
+"They only get up again once, yes? Only once?",
+"Should I wait by the dead one till it gets up?",
+"Sorry now, for screaming when the dead ones get up."
+],
+"woman": [
+"Killed, then up again, then killed. Is that the order?",
+"I have to kill the same one twice? Properly, both times?",
+"How long do they stay dead? Long enough to sit down?"
+]
+},
+"leave/mod/vampiric": {
+"man": [
+"They drink life? How much can a person spare?",
+"We get hurt, and they get better? So don't get hurt. Yes!",
+"Do they ever get full, feeding on us?"
+],
+"woman": [
+"Does your life grow back, when they've drunk some?",
+"Which of us would they rather feed on? Not beginners, surely?",
+"Somebody pull me away if one starts draining me! Straight away!"
+]
+},
+"leave/odd/alchemy": {
+"man": [
+"Blue powder into red, or red into blue? Somebody check!",
+"I'll label every bottle. Neatly!",
+"Which smell means run?"
+],
+"woman": [
+"Mixers, tell me what not to touch! I'll write it down!",
+"Is a potion supposed to bubble, or is that bad?",
+"Yes! Stir slowly, never sniff! Stir slowly, never sniff!"
+]
+},
+"leave/odd/animal-handling": {
+"man": [
+"Which end of the animal do I stand at?",
+"Can animals tell I'm new?",
+"Yes! Quiet voice, slow hands, no sudden sneezing!"
+],
+"woman": [
+"I'll carry the feed! What does it eat? Not fingers?",
+"Animals get nervous too? Good. We'll have that in common.",
+"Somebody show me how to lead an animal! Loose or tight?"
+]
+},
+"leave/odd/artistry": {
+"man": [
+"Is there a rehearsal? Tell me there's a rehearsal!",
+"When the song ends, do we bow or just leave?",
+"I'd love to be a tree. Every play needs a tree."
+],
+"woman": [
+"They want performers? My knees are shaking already!",
+"Which foot does the dance start on?",
+"I'll hold the paints and not touch the picture. Promise!"
+]
+},
+"leave/odd/athletics": {
+"man": [
+"Do we stretch before the climbing, or after?",
+"Somebody count before we lift! Is it lift on three?",
+"Yes! Running! ...Where to?"
+],
+"woman": [
+"Don't look down when climbing. Don't look down. Got it!",
+"I ate a big breakfast for all that lifting!",
+"Who's lifting with me? I'll match your steps exactly!"
+]
+},
+"leave/odd/cooking": {
+"man": [
+"Yes, chef! Is it chef? Who's chef?",
+"I'll taste everything! Unless tasting's not allowed.",
+"One spoon for tasting, one for stirring. Two spoons! Yes!"
+],
+"woman": [
+"Will they send the food back if it's burnt?",
+"Stir, taste, salt. Or is it salt, taste, stir?",
+"I wrote the recipe on my arm! Was it two eggs?"
+]
+},
+"leave/odd/crafting": {
+"man": [
+"Who's got the nails? Was it me? I'll check!",
+"Can a bent nail be used again? Just asking!",
+"Builders, I'll hold the planks still! How still is still?"
+],
+"woman": [
+"Builders, shout for a tool and I'll come running!",
+"What if we build it and there's a piece left over?",
+"My last shelf leaned. This job has to stand straight!"
+]
+},
+"leave/odd/doctor": {
+"man": [
+"Healers, what should I do if I faint?",
+"Wash hands, then bandage. Wash hands. Yes!",
+"Is a fever meant to go up before it goes down?"
+],
+"woman": [
+"Should the patient know I'm new?",
+"I tied a bandage last night! On a chair leg!",
+"I'm practising a calm face for the patients!"
+]
+},
+"leave/odd/intimidation": {
+"man": [
+"Will they still be scared if my voice squeaks?",
+"Growl, step closer, say nothing. Say nothing? Yes!",
+"After we've scared them, do we say thank you?"
+],
+"woman": [
+"Who'll teach me to glare before we get there?",
+"I scared a goose off last week! Does that count?",
+"Frightening them is the whole job? Nothing to carry?"
+]
+},
+"leave/odd/leadership": {
+"man": [
+"Somebody has to take charge? Not me, surely? Is it me?",
+"Say the order slowly, leaders, and I'll say it back!",
+"What does a person in charge do with their hands?"
+],
+"woman": [
+"Everyone listens to whoever leads? Even if they're new?",
+"I'd follow a calm voice anywhere. Who's got one?",
+"One day I'll give orders and not ask permission!"
+]
+},
+"leave/odd/lore": {
+"man": [
+"Are we allowed to touch the old books?",
+"Scholars, can I ask you about every long word?",
+"What happens if we read a legend wrong?"
+],
+"woman": [
+"Is there any hurry with old writing? I read slowly.",
+"Clean hands before the old pages! Someone check mine!",
+"Are the legends true, or is that a silly question?"
+]
+},
+"leave/odd/mining": {
+"man": [
+"Digging! Yes! ...Which rocks are we keeping?",
+"Swing the pick, stop, listen. Stop and listen! Yes!",
+"Who decides when we've dug deep enough?"
+],
+"woman": [
+"I can carry rubble all day! Where does rubble go?",
+"What does stone sound like before it falls?",
+"Miners, tap my shoulder if I'm digging the wrong wall!"
+]
+},
+"leave/odd/nature": {
+"man": [
+"Suppose I pull up the wrong root. Can it go back?",
+"Leaves of three... leave it? Eat it? Somebody?",
+"I watered my last plant to death. I still feel awful."
+],
+"woman": [
+"I'll carry the herb basket! Which basket? Any basket?",
+"Do seeds mind being in my pocket?",
+"I'll draw every leaf you show me, so I remember!"
+]
+},
+"leave/odd/negotiation": {
+"man": [
+"Name a price, then be quiet. Be quiet! Yes!",
+"Say they agree straight away. Was our price too low?",
+"I'm too polite to haggle. Will that cost us?"
+],
+"woman": [
+"You can haggle? I've always paid what they asked!",
+"Who talks when the bargaining goes quiet? Not me?",
+"What if I look too pleased and the price goes up?"
+]
+},
+"leave/odd/roguery": {
+"man": [
+"Is it still stealing if it's the job?",
+"Are we tiptoeing already, or only when we're there?",
+"Will I get a false name? Can I choose it?"
+],
+"woman": [
+"My ears go hot when I lie. Is that a problem?",
+"After we pick a lock, do we lock it again?",
+"Who do we say we are, if somebody catches us sneaking?"
+]
+},
+"leave/odd/smithing": {
+"man": [
+"Can you tell hot iron from cold just by looking?",
+"Does everyone blink when the hammer comes down, or just me?",
+"Tongs! Always tongs! I'll remember the tongs this time!"
+],
+"woman": [
+"Smiths, I'll work the bellows! Fast or slow?",
+"Can metal be unbent, if somebody bends it wrong?",
+"Count me in for filing! Which side gets smooth?"
+]
+},
+"leave/odd/survival": {
+"man": [
+"Did anyone say how many nights we're sleeping wild?",
+"I know four knots! Well, three. The other's a tangle.",
+"What if the tracks we're following are ours?"
+],
+"woman": [
+"Whose turn is it to watch the campfire? Mine?",
+"Sticks, dry moss, spark. Sticks, dry moss, spark! Yes!",
+"Every noise in the wild sounds like it's about me."
+]
+},
+"leave/odd/tailoring": {
+"man": [
+"Is it measure the cloth, or measure the person?",
+"What if I sew myself to it? Has that happened?",
+"Which stitch is the strong one? I'll only use that!"
+],
+"woman": [
+"Tie a knot before sewing. That's where I went wrong!",
+"Can stitches be undone? Tell me stitches can be undone!",
+"I'll hold the cloth flat while you cut! Flat as anything!"
+]
+},
+"leave/odd/catfolk": {
+"man": [
+"The client wants catfolk! Does the client know I'm coming?",
+"Catfolk, should I walk quieter? I can walk quieter!",
+"Is it rude to ask catfolk about the desert market?"
+],
+"woman": [
+"Did they ask for certain catfolk, or just any catfolk?",
+"Catfolk get picked today! What does everybody else do? Clap?",
+"Quick and sly, like catfolk. I'm still working on sly!"
+]
+},
+"leave/odd/dragonkin": {
+"man": [
+"Dragonkin, is there a proper greeting? I'd hate to guess!",
+"Dragonkin by request! Should somebody announce them?",
+"Is the client's door big enough? They asked for dragonkin!"
+],
+"woman": [
+"Chin up, shoulders back! It's a dragonkin job!",
+"Dragonkin, are there rules for visiting a mountain vault?",
+"Should I look a dragonkin in the eye, or is that cheeky?"
+]
+},
+"leave/odd/easterner": {
+"man": [
+"Easterners, would you test me on the rules? Any rules!",
+"Is everyone from the old Empire always on time?",
+"Straight backs! Straight lines! The client wanted Easterners!"
+],
+"woman": [
+"Easterners, is there an exam for this sort of job?",
+"I wish I were as disciplined as they say Easterners are.",
+"They asked for Easterners! I tidied my pack specially!"
+]
+},
+"leave/odd/elf": {
+"man": [
+"Do elves remember their beginner mistakes for centuries?",
+"The client wants elves. Should I whisper?",
+"Elves, how many years before a person stops being new?"
+],
+"woman": [
+"Will elves mind if I ask lots of questions quickly?",
+"It's an elf job! Nobody rush! Are we rushing?",
+"Elves hear everything, don't they? Even my stomach?"
+]
+},
+"leave/odd/northerner": {
+"man": [
+"Northerners, is there an oath for jobs like this?",
+"They asked for Northerners! Should we be singing or scowling?",
+"Do Northerners let newcomers row, or only bail?"
+],
+"woman": [
+"Tough, like Northerners! I'm being tough! Is it working?",
+"Northerners, what do you say for luck before a job?",
+"Nobody complain about cold feet near a Northerner, yes?"
+]
+},
+"leave/odd/orc": {
+"man": [
+"Orcs, how loud is loud enough?",
+"An orc job! Will somebody teach me the Horde's war cry?",
+"Who do orcs salute? Each other? The client?"
+],
+"woman": [
+"Is a slap on the back a good sign from orcs?",
+"Orcs, tell me when I'm in the way! Just shout!",
+"The client asked for orcs! I've eaten extra to keep up!"
+]
+},
+"leave/odd/southerner": {
+"man": [
+"Port is left, isn't it? The client wants Southerners!",
+"Southerners, what should I shout back when you shout ahoy?",
+"Southerners, I tied a sailor's knot and can't undo it!"
+],
+"woman": [
+"Am I meant to sing along with Southerners, or just listen?",
+"A job for Isles sailors! Will there be a boat?",
+"Southerners are never shy. Could somebody teach me that?"
+]
+},
+"leave/odd/westerner": {
+"man": [
+"Westerners, what rank comes below squire? I'll be that!",
+"Kneel, then speak? Or speak, then kneel? It's a Westerner job!",
+"They asked for Westerners! Who remembers all the titles?"
+],
+"woman": [
+"Westerners, do knights start out as nervous as this?",
+"Castle manners today! I walk behind whoever outranks me, yes?",
+"Westerners, stop me before I call a baron the wrong thing!"
+]
+},
+"leave/odd/wolfkin": {
+"man": [
+"Wolfkin, what does the newest member of a pack do?",
+"When wolfkin howl, should everybody join in, or wait?",
+"Wolfkin, may I walk with you, or is that too forward?"
+],
+"woman": [
+"Would a wolfkin tell me if I smelled nervous?",
+"Is there a wolfkin word for thank you?",
+"Wolfkin hear whispers, don't they? I take back my whispering!"
+]
+},
+"leave/land/desert": {
+"man": [
+"How big is a sip, when it's desert water?",
+"Yes! The desert! ...Which way is it?",
+"Does the sand get in the bread too?",
+"I packed a thick blanket for the desert. Was that silly?",
+"Small sips, long walk. Small sips. Understood!"
+],
+"woman": [
+"Can you drink from a cactus, or is that a story?",
+"When sand covers our footprints, how do we get back?",
+"I've only met sand in a bucket. Is a desert different?",
+"Somebody teach me to walk on dunes! Heels or toes?",
+"Scorpions in the desert? How big? Show me with your hands!"
+]
+},
+"leave/land/forest": {
+"man": [
+"Is there a path through the forest, or do we make one?",
+"I'll look out for roots! And branches! And roots!",
+"What do we do when a tree falls? Move, I suppose?",
+"I brought chalk to mark the trees. Is that allowed?",
+"Do bears live in the forest, or only in stories?"
+],
+"woman": [
+"Which bird calls are birds, and which are signals?",
+"I climbed a big tree once and had to be fetched.",
+"Could we agree on a whistle, in case the forest splits us?",
+"Lost in the woods means stay put. Stay put! Yes!",
+"It's only trees. I can manage trees!"
+]
+},
+"leave/land/hills": {
+"man": [
+"How many hills is it? Nobody will say!",
+"I ran up and down steps all week, ready for hills!",
+"Do we walk round the sheep, or through them?",
+"My legs are ready for uphill! Nobody warned them about downhill!",
+"Is it bad manners to puff on a hill?"
+],
+"woman": [
+"Can I wave from the hilltop, or does that give us away?",
+"Close the gate behind us. Sheep! I'll remember the gate!",
+"Who gets a rest at the top? Everyone, or just veterans?",
+"I'd love to spot our fort from a hilltop.",
+"Lean forward going uphill, lean back going down. Yes?"
+]
+},
+"leave/land/jungle": {
+"man": [
+"Is there anything in the jungle that doesn't bite?",
+"Creeper or snake? Somebody show me the difference!",
+"Don't touch the bright frogs. Or was it the dull frogs?",
+"Jungle leeches! Do we pull them off, or wait?",
+"Does it rain in the jungle, or does it just drip?"
+],
+"woman": [
+"How will I hear orders over all those jungle noises?",
+"Who chops the creepers? May I have a turn?",
+"Insects bigger than my hand? You're teasing me, aren't you?",
+"Jungle ointment, packed! Was it for bites or for rashes?",
+"I promise I won't scream in the jungle. I might squeak."
+]
+},
+"leave/land/marsh": {
+"man": [
+"Black water! How can you see where it's deep?",
+"I'll step exactly where you step in that marsh! Exactly!",
+"I lose boots in puddles, and now it's a marsh!",
+"Do midges like new blood best?",
+"Is there a proper way to fall in a bog?"
+],
+"woman": [
+"Are frogs a good sign in a marsh, or a bad sign?",
+"Arms out flat if I sink in the mud. Arms flat!",
+"Four pairs of socks! Is four enough for a marsh?",
+"When something goes plop in the reeds, is that us?",
+"I won't be the one stuck in the mud! I've decided!"
+]
+},
+"leave/land/mountains": {
+"man": [
+"How long are the drops up there? No, don't say!",
+"Is everyone dizzy in thin air, or will it be me?",
+"I said I like heights. I may have been too eager.",
+"Hands on the rock, eyes on the path. Hands, eyes! Yes!",
+"Do we whisper in the mountains? I heard noise brings rocks down."
+],
+"woman": [
+"Is the top the top, or is there another behind it?",
+"Breathe slowly in thin air. Slowly! I'm already too fast!",
+"Will the mountains echo all my questions back at me?",
+"Steep paths? I'll crawl, if that's allowed!",
+"Who's climbed mountains already? Can I walk behind you?"
+]
+},
+"leave/land/plains": {
+"man": [
+"Straight on across the grass? Just straight on? I can do that!",
+"No bushes on the plains? What if I need a bush?",
+"Finally, somewhere too flat to get lost! Can I still get lost?",
+"We'll see trouble miles off. When should I start worrying?",
+"Does all that grass have an edge? I'd like to see it."
+],
+"woman": [
+"How can you be sure you've moved, when it's all grass?",
+"Nothing to trip over on the plains! I'm so relieved!",
+"A long straight walk! Good! I can practise marching in step!",
+"Both hands on the map in that plains wind. Both hands!",
+"With that much sky, I'd feel watched. Is that silly?"
+]
+},
+"leave/land/riverlands": {
+"man": [
+"A ford's the shallow bit, isn't it? How shallow?",
+"Who pays the toll at the bridge? Not me, I hope?",
+"I can swim a river! Well, I can float!",
+"Boots on or boots off, for crossing streams?",
+"Do we stop the river boats, or wave at them?"
+],
+"woman": [
+"How many of us can stand on one bridge?",
+"I learnt all the river names! Now I've mixed them up!",
+"Packs up high at the ford. Up high! Yes!",
+"Is river water fine to drink, or will I regret it?",
+"I'll go round the wheat fields this time! I promise!"
+]
+},
+"leave/land/savanna": {
+"man": [
+"Stand still for a lion. Or is that bears?",
+"Does a lion pick the slowest of us, or the newest?",
+"Which herds are friendly? Is there a list?",
+"I'll watch the tall grass! What am I watching for?",
+"Can lions climb? I was planning on a tree."
+],
+"woman": [
+"What do you do when a whole herd runs at you?",
+"I'd love to see a giraffe. Is that unprofessional?",
+"Lions at night... who's on watch? It's me, isn't it?",
+"Look big if there's a lion! I've been practising looking big!",
+"Do we walk round the elephants, or wait for them?"
+]
+},
+"leave/land/taiga": {
+"man": [
+"Wolves are more scared of us? Who checked?",
+"Those pines all look the same. I'm bringing ribbons!",
+"It's so quiet in the taiga. Will my questions annoy everyone?",
+"Pine sap never comes off, I've heard. So, touch nothing!",
+"Has the taiga snow ever swallowed a recruit?"
+],
+"woman": [
+"Back to back if the wolves come. Whose back is mine?",
+"Dark pines on all sides! Then which side is north?",
+"Can you eat pine needles, or just make tea?",
+"Shake the snowy branch, then walk under it. Is that the trick?",
+"My teeth chatter when I'm nervous. Let's say it's the snow."
+]
+},
+"leave/land/tundra": {
+"man": [
+"Will tent pegs go into frozen ground? I've packed the mallet!",
+"Toes, nose, ears. I'll keep checking for frostbite! Toes, nose, ears!",
+"No trees in the tundra? Then what do we burn?",
+"I licked an icicle and got stuck. I've learnt since!",
+"Will my eyelashes freeze? Somebody said eyelashes freeze!"
+],
+"woman": [
+"Can you go snow blind in one day? Should I squint?",
+"Did I pack enough for the tundra? I packed everything!",
+"Stand still and you freeze. So, keep moving! Yes! Moving!",
+"Does anything live out on that ice? Anything big?",
+"I said I'd love to see snow. I meant a little!"
+]
+},
+"leave/land/volcanic": {
+"man": [
+"Is the volcano finished, or is it still going?",
+"Red rock means hot. Does black rock mean cool? Somebody?",
+"How close to lava is too close? In steps?",
+"Keep off anything that glows. Anything that glows! Yes!",
+"Does lava warn you, or does it just come?"
+],
+"woman": [
+"Can we run faster than lava? Has somebody tried?",
+"They trust me near a volcano? Already?",
+"Smoke is normal there? How much smoke is normal?",
+"No sitting on warm rocks, even when I'm tired. Got it!",
+"I drop things when I'm nervous. Not near the lava, hands!"
+]
+},
+"leave/land/wasteland": {
+"man": [
+"Those old battlefields... were any of the soldiers new, like me?",
+"Where should I put my feet, on an old battlefield?",
+"What killed the ground there? Is it still about?",
+"Should we take our hats off at the old battlefields?",
+"Old swords lying about in the wasteland... do we hand those in?"
+],
+"woman": [
+"Nothing grows there? Did we pack enough to eat?",
+"I won't pick anything up in the wasteland. Not even buttons!",
+"It's only grey ground. I can be brave about grey!",
+"Who lived in the wasteland, when it still had gardens?",
+"Will we camp inside those broken walls? Will they hold?"
+]
+},
+"leave/land/waterside": {
+"man": [
+"Is the tide in or out today? Who decides?",
+"Do gulls go for your eyes, or just your bread?",
+"I've been seasick on a pond. We're staying ashore, aren't we?",
+"Pull the boat up past the wet sand. Past it! Yes!",
+"Which boat is ours? Do we even have a boat?"
+],
+"woman": [
+"Is seawater really no good to drink? Not even a little?",
+"Could I put my feet in the sea, if there's time?",
+"Can a crab really take a toe off?",
+"When will we smell the sea? I keep sniffing!",
+"A boat! Which way do you face when you row?"
+]
+},
+"building/alchemy-lab": {
+"man": [
+"Yes! Alchemist! ...Where do I run if it fizzes?",
+"Soap on this shelf, bombs on that shelf. Never mixed up!"
+],
+"woman": [
+"Who should I fetch if the acid eats the table?",
+"Acid, oil, elixir... and they all look like water? Oh dear."
+]
+},
+"building/apothecary": {
+"man": [
+"Salve goes on, potion goes in. On, in. Got it!",
+"Three drops or three spoons? I'll always check the medicine!"
+],
+"woman": [
+"Should I try the medicine myself, to be sure?",
+"Me, with everybody's medicine? You're certain? Thank you!"
+]
+},
+"building/armory": {
+"man": [
+"Every blade back on its own hook. Its own hook! Yes!",
+"You're trusting me with our finest axes? Me? Thank you!"
+],
+"woman": [
+"Quartermaster! Should I salute when someone takes a sword?",
+"Soft cloth for the fine blades, yes? Not the scratchy one?"
+]
+},
+"building/atelier": {
+"man": [
+"An artist? Me? What if nobody can tell it's a horse?",
+"Does paint go on before the pot's baked, or after?"
+],
+"woman": [
+"Is there a rule for how a painting should look?",
+"I'll weave a rug! How will I know it's finished?"
+]
+},
+"building/bathhouse": {
+"man": [
+"How hot should a bath be? I'll test with my elbow!",
+"Knock, wait, then bring the towels in. Always knock! Yes!"
+],
+"woman": [
+"Do I look at the ceiling when I bring the soap?",
+"One towel each, or two? I don't want to be unfair."
+]
+},
+"building/brewery": {
+"man": [
+"How long till it's wine? Should I wait beside it?",
+"Is a beer barrel supposed to hiss? I'll come and ask!"
+],
+"woman": [
+"Brewer! Do I have to taste it all? Even the grog?",
+"Yes! Juice is quick, wine is slow. Is that the idea?"
+]
+},
+"building/broker-s-hall": {
+"man": [
+"Captives have to obey me? I've only ever done the obeying!",
+"They're meant to fear me? I don't know how that's done."
+],
+"woman": [
+"Must I shout at the captives? I hate being shouted at.",
+"What if a captive asks me why? What do I say?"
+]
+},
+"building/captive-market": {
+"man": [
+"Selling captives? I... yes. Is this what everyone starts with?",
+"Must I name the price while the captive's listening?"
+],
+"woman": [
+"You said market. I didn't know you meant captives.",
+"Can I refuse a buyer, if the captive's frightened?"
+]
+},
+"building/colosseum": {
+"man": [
+"Gladiator? With everyone watching? What if I trip coming in?",
+"Do I wave to the crowd, or look fierce?"
+],
+"woman": [
+"How will I know the fight's over? Is there a bell?",
+"Me, in the arena? Yes! Do they cheer for beginners?"
+]
+},
+"building/common-room": {
+"man": [
+"Entertainer! What happens if nobody laughs?",
+"Something jolly or something quiet, when everyone's tired from work?"
+],
+"woman": [
+"I know one and a half songs! I'll learn more!",
+"Can I join in the games, or do I just deal?"
+]
+},
+"building/dormitory": {
+"man": [
+"Beds! Do you tuck the sheets under or leave them loose?",
+"I'll sweep under the beds too, even if nobody checks."
+],
+"woman": [
+"What do I do if someone's still in the bed?",
+"Fresh sheets for everyone! Is it all right if mine's last?"
+]
+},
+"building/embassy": {
+"man": [
+"Envoy? What if I sneeze and it means war?",
+"Bow, gift, then talk. Bow, gift, talk. Yes! I'm ready!"
+],
+"woman": [
+"You're sending me to the great lands? Alone? With a map?",
+"If a king asks me something, can I say I'll check?"
+]
+},
+"building/farm": {
+"man": [
+"Which way up does a seed go?",
+"Yes! Farmer! Do I still water them if it rains?"
+],
+"woman": [
+"Carrot tops and weeds look alike! May I ask you?",
+"I'll check the cabbages every hour! Is that too often?"
+]
+},
+"building/garden": {
+"man": [
+"If visitors ask a flower's name, can I make one up?",
+"Where do I cut a rose? Above the leaf? Below?"
+],
+"woman": [
+"Visitors will be looking? I'll rake those paths perfectly straight!",
+"Could I practise on a small hedge before the big ones?"
+]
+},
+"building/guild-hall": {
+"man": [
+"Steward? I've only just learnt where the hall is!",
+"So I run the great hall... and everybody knows about this?"
+],
+"woman": [
+"How do I quiet a whole hall? Bang a spoon?",
+"Steward! Do I welcome everyone in, or just open the doors?"
+]
+},
+"building/hunter-s-lodge": {
+"man": [
+"Hunter! What should I do if the deer looks at me?",
+"Brown mushrooms yes, red mushrooms no. I'll ask about spotty ones!"
+],
+"woman": [
+"Stay downwind of the deer. Downwind! ...Which side is that?",
+"What if I only catch a mushroom? Does that count?"
+]
+},
+"building/infirmary": {
+"man": [
+"Doctor? What do I say when they ask if it's bad?",
+"The wounded will trust me? Then I'd better look sure."
+],
+"woman": [
+"Do I warn the patient it'll hurt, or just do it?",
+"Is it all right to hold my breath while I'm stitching?"
+]
+},
+"building/inn": {
+"man": [
+"Recruiter? But I'm still a recruit! Yes! I'll do it!",
+"What do I ask newcomers? The same things you asked me?"
+],
+"woman": [
+"If they're nervous about signing, I'll say I was too.",
+"Sign newcomers, yes! But must I turn anyone down?"
+]
+},
+"building/kitchen": {
+"man": [
+"How do I know the bread's done? Do I knock on it?",
+"Yes! Soup! For how many? All of them?"
+],
+"woman": [
+"If the cheese goes blue, is that me or the cheese?",
+"I'll watch the soup! I won't even blink at the soup!"
+]
+},
+"building/laundry": {
+"man": [
+"Whites with whites! I've learnt my lesson about red socks.",
+"Whose is a sock with no name? Do I ask everybody?"
+],
+"woman": [
+"Does wool always shrink in the wash, or was that me?",
+"I'll fold the shirts your way! In three, or in four?"
+]
+},
+"building/library": {
+"man": [
+"Librarian! Do I have to shush people who outrank me?",
+"So many books! Should I have read them by tomorrow?"
+],
+"woman": [
+"Library rules... no talking, no crumbs. Is whispering talking?",
+"Books by title, or by colour? I'll ask before I move any!"
+]
+},
+"building/mage-tower": {
+"man": [
+"Which end of a wand is the dangerous end?",
+"Can I check a scroll without setting it off?"
+],
+"woman": [
+"Which words are magic? I don't want to say one accidentally!",
+"Copy the rune exactly. Exactly! ...What happens if I don't?"
+]
+},
+"building/mess-hall": {
+"man": [
+"Who gets their soup first? You, or whoever's hungriest?",
+"How do you carry soup without staring at it?"
+],
+"woman": [
+"I won't spill the soup! I've practised with bowls of water!",
+"Should I eat before I serve, or when they've all finished?"
+]
+},
+"building/mine": {
+"man": [
+"Mine carts! Do I push or pull?",
+"How can I tell a gem from a nice stone?"
+],
+"woman": [
+"Down the mine? Yes! Which way's out, just so I know?",
+"Lamp, rope, pick. Lamp, rope, pick. Was there a fourth thing?"
+]
+},
+"building/museum": {
+"man": [
+"If an old pot's already cracked, will you believe me?",
+"Do I clean the dirt off, or is the dirt old too?"
+],
+"woman": [
+"What if museum visitors ask how old it is? Should I guess?",
+"One brush, one old bone at a time. No hurrying! Yes!"
+]
+},
+"building/pasture": {
+"man": [
+"Where do I sit to milk a cow? Which side?",
+"Do the hens mind when you take their eggs?"
+],
+"woman": [
+"Gate shut, count the sheep, gate shut again. Yes!",
+"What if the goats can tell I'm not really in charge?"
+]
+},
+"building/pillory-hall": {
+"man": [
+"I break rules by accident too. Would I go in the pillory?",
+"The pillory? Do I have to stand there and look stern?"
+],
+"woman": [
+"How long is long enough in the pillory? Who decides? Me?",
+"Can I explain the rule again, before anyone's put in the pillory?"
+]
+},
+"building/port": {
+"man": [
+"Which is the front of a ship? The pointy end?",
+"Does a ship get its name now, or when it floats?"
+],
+"woman": [
+"How do you get a whole ship out of a cave?",
+"You'd sail in something I built? Really? I'll hammer carefully!"
+]
+},
+"building/salon": {
+"man": [
+"Which nobles are my lord, and which are your grace?",
+"What do nobles chat about? I've got one story ready!"
+],
+"woman": [
+"Courtier! How much perfume is polite? A drop? A cloud?",
+"I curtsey, then pour the wine. Or pour, then curtsey?"
+]
+},
+"building/scriptorium": {
+"man": [
+"If I misspell something, do I start the whole page again?",
+"Yes! Scribe! Do I copy the mistakes as well?"
+],
+"woman": [
+"Does ink ever come off your fingers? Just so I know.",
+"I'll write small, to save parchment! Or is big better?"
+]
+},
+"building/shrine": {
+"man": [
+"Priest? Should I know all the gods by name already?",
+"What do I say if somebody's prayer doesn't work?"
+],
+"woman": [
+"Is holy water just water until I do something?",
+"Do I light the incense before they pray, or during?"
+]
+},
+"building/smithy": {
+"man": [
+"Which glow means the iron's ready? Red, orange or yellow?",
+"Smith! Yes! How near the forge is too near?"
+],
+"woman": [
+"One hand holds, one hand hammers. Never swap! Understood!",
+"Somebody will trust a sword I made? I'd better ask everything!"
+]
+},
+"building/tailor": {
+"man": [
+"Tailor! If one sleeve's too long, do I lengthen the other?",
+"I'll measure three times before I cut any cloth! Four, even!"
+],
+"woman": [
+"A left boot and a right boot. One of each! Yes!",
+"May I practise on scraps before I cut good leather?"
+]
+},
+"building/tavern": {
+"man": [
+"Barkeep! When they say the usual, how will I know?",
+"How much foam should a beer have? One finger? Two?"
+],
+"woman": [
+"Who do I fetch if there's a fight at the bar?",
+"Do they pay when I pour, or when they've drunk it?"
+]
+},
+"building/torture-chamber": {
+"man": [
+"Torturer? I... is there any other job going? Sorry.",
+"I only have to look frightening in there? Nothing else? Promise?"
+],
+"woman": [
+"That dark room? Yes... can the door stay open?",
+"Should I feel this bad about scaring thralls? Do you?"
+]
+},
+"building/tournament-grounds": {
+"man": [
+"Does it count if I hit the target next to mine?",
+"Breathe out, then shoot. With a crowd watching? Yes! Breathe out!"
+],
+"woman": [
+"Does a marksman still bow to the crowd after missing?",
+"What happens if I win a prize? Nobody's explained that part!"
+]
+},
+"building/watchtower": {
+"man": [
+"Overseer? I watch the thralls... and then what?",
+"How high is the tower? I'm going! I'm only asking!"
+],
+"woman": [
+"If a thrall sits down for a moment, must I report it?",
+"May I take a stool up the tower, or is that slacking?"
+]
+},
+"building/work-yard": {
+"man": [
+"Where would you like the bricks? I'd hate to move them twice!",
+"Yes! Sand here, clay there! Or clay here, sand there?"
+],
+"woman": [
+"How full is a full bucket? I always spill the top.",
+"I'll stack the bricks in fives! Is fives how you do it?"
+]
+},
+"building/workshop": {
+"man": [
+"Saw the plank on the line, or just beside it?",
+"I'll test every chair I make before you sit down!"
+],
+"woman": [
+"Does hot glass look hot? I'd better know before I start!",
+"One table leg always comes out short. How do you stop that?"
+]
+},
+"building/zoo": {
+"man": [
+"Bolt the beast's pen, check the bolt, check it again. Yes!",
+"Should I knock before I go in with a beast?"
+],
+"woman": [
+"What do strange beasts eat? Not keepers, I hope?",
+"Are visitors allowed to feed the beasts? I'll say no, then!"
 ]
 }
 },

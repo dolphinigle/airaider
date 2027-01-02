@@ -6,7 +6,7 @@ from look_names import NAME
 from table import T
 NOW = dict(kingdom='The white castle', jarldom='The city on the fjord', empire='The palace from the sky', isles='The harbour city', tribes='The great village', bazaar='The golden dome', woods='The city in the trees', throne='The great stairs', horde='The war camp')
 COL = dict(jarldom=('#9ec7dc', '#10243f'), kingdom=('#233468', '#fbf3df'), empire=('#af3328', '#fff3dc'), isles=('#f3a310', '#2c1b08'), tribes=('#775441', '#fff4dc'), bazaar=('#704063', '#fff0d2'), woods=('#deebc8', '#1b3a18'), throne=('#2c2828', '#f6c266'), horde=('#1e4a2c', '#f5e6c0'))
-USE = dict(kingdom=(2, 'kingdom-man4'), jarldom=(3, 'jarldom-man1'), empire=(3, 'empire-woman1'), isles=(3, 'isles-woman1'), tribes=(4, 'tribes-man4'), bazaar=(4, 'bazaar-woman2'), woods=(3, 'woods-woman3'), throne=(4, 'throne-man1'), horde=(2, 'horde-woman1'))   # which new one, which envoy
+USE = dict(kingdom=(2, 'kingdom-man4'), jarldom=(4, 'jarldom-man1'), empire=(3, 'empire-woman1'), isles=(4, 'isles-woman1'), tribes=(3, 'tribes-man4'), bazaar=(2, 'bazaar-woman2'), woods=(3, 'woods-woman3'), throne=(2, 'throne-man1'), horde=(4, 'horde-woman1'))   # which new one, which envoy
 E = json.load(open(A / 'envoys/envoys.json'))['envoys']; e = html.escape
 def jpg(im, name):
     p = out / name

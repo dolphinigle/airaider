@@ -24,5 +24,5 @@ def deal():
     for n, x in enumerate(S, 1): os.makedirs(f'{R.D}h{n:02}', exist_ok=True); json.dump(x, open(f'{R.D}h{n:02}/ids.json', 'w'))
     print(len(L), 'stories', len(ev), 'events', [len(x) for x in S])
 def one(n):
-    R.PT = 4205; R.WORDS = "you should draw them. theyre planned just need drawn right"; R.one(n)
+    R.PT = 4457; R.WORDS = "you should draw them. theyre planned just need drawn right"; R.one(n)
 if __name__ == '__main__': globals()[sys.argv[1]](*sys.argv[2:])

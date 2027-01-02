@@ -1,0 +1,117 @@
+{
+ "orc-man/two-handed-heavy-7": {
+  "id": "two-handed-heavy-7",
+  "plan": "Laughing axeman bursts shoulder-first through the alehouse door",
+  "kind": "movement",
+  "shape": "thrust",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He smashes shoulder-first through a thick oak door, battle axe in hand, splinters flying, laughing wide, his face turned to the viewer, eyes on the viewer",
+  "place": "On a frosty, moonlit night, outside a stone alehouse at a lonely crossroads, warm firelight behind him.",
+  "out": "a short-sleeved silver-grey chainmail shirt shut over chest and belly, riveted grey steel shoulder plates, one brown hide chest strap and broad brown hide belt with square brass buckles, brown hide bracers, fitted dark brown trousers, heavy brown boots",
+  "kit": "a great battle axe, one scratched crescent blade, hide-wrapped haft",
+  "look": "olive-green skin, black-brown hair in a shaggy topknot, short dark jaw beard, thick brows, warm brown eyes, strong upward tusks, laugh lines",
+  "faces": [
+   "an easy, tusky half-grin",
+   "roaring laugh, eyes squeezed narrow",
+   "bared tusks, still half grinning",
+   "brows up, delighted open-mouthed gape"
+  ]
+ },
+ "westerner-man/single-weapon-7": {
+  "id": "single-weapon-7",
+  "plan": "First over the barricade, sword high, grinning at you",
+  "kind": "movement",
+  "shape": "leap",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He leaps over the enemy barricade, sword raised high, his face turned to the viewer with a fearless grin, eyes on the viewer.",
+  "place": "On a clear, cool morning, at a barricade of overturned carts in a narrow stone town street.",
+  "out": "a worn steel breastplate shut over chest and belly, red cloak with round gold brooch, brown leather chest strap, rolled cream sleeves, brown leather bracers, gold-buckled belt, cream hip sash, slate-blue trousers, tall brown boots",
+  "kit": "a plain knightly arming sword with a gold crossguard",
+  "look": "light sun-warmed skin, short, tousled light brown hair with loose strands over the brow, clear blue eyes, straight full brows, short stubble",
+  "faces": [
+   "a warm, steady half-smile",
+   "an open, fearless grin",
+   "a set jaw, protective glare",
+   "raised brows, a startled laugh"
+  ]
+ },
+ "wolfkin-man/two-handed-heavy-9": {
+  "id": "two-handed-heavy-9",
+  "plan": "Sweeping greatsword one-handed, saving his brimming ale",
+  "kind": "movement",
+  "shape": "side swing",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He swings his greatsword in a huge wide sweep while holding his foaming tankard safe, laughing, his face turned to the viewer, eyes on the viewer.",
+  "place": "At golden sunset, under clear skies, in a trampled barley field beside a timber alehouse.",
+  "out": "two brown leather straps crossed over his bare furry chest at a large iron ring, one polished steel shoulder plate, brown leather bracers, broad brown belt with pouches, fitted dark grey trousers, brown boots",
+  "kit": "a broad plain greatsword, an empty back scabbard and an iron-banded wooden ale tankard",
+  "look": "thick grey fur, lighter cream muzzle, throat, chest and belly, shaggy grey neck fur, dark grey brows, warm amber eyes, black nose, bushy grey tail",
+  "faces": [
+   "an easy, thirsty half-smile",
+   "a fanged laugh, eyes creased",
+   "a spilled-ale snarl, ears flat",
+   "jaw dropped, tongue out, ears up"
+  ]
+ },
+ "elf-woman/bow-7": {
+  "id": "bow-7",
+  "plan": "swinging one-handed off a weathercock, roaring with laughter",
+  "kind": "movement",
+  "shape": "lean",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She swings far out from a tall iron weathercock by one hand, longbow flung wide, laughing loudly, face and eyes on the viewer",
+  "place": "On a bright, gusty morning, atop a steep slate rooftop above a walled town.",
+  "out": "a sleeveless moss-green leather jerkin with yellow neckline trim, closed over bust and belly, gold-buckled brown belt, brown leather bracers, a long moss-green cloak patterned in yellow, fitted dark brown trousers, tall brown buckled boots",
+  "kit": "a tall orange-brown longbow, a hip quiver of yellow-fletched arrows",
+  "look": "fair peach skin, rounded cheeks, a wide, generous mouth, long, loose, wavy golden-blonde hair past the shoulders, lively green eyes, soft golden brows",
+  "ears": "pointed ear tips peeking out of the hair",
+  "faces": [
+   "an easy, open half-grin",
+   "head-back laugh, eyes squeezed merry",
+   "puffed cheeks, blunt green glare",
+   "whooping open mouth, sparkling eyes"
+  ]
+ },
+ "southerner-woman/artistry-7": {
+  "id": "artistry-7",
+  "plan": "Stamping on the tavern table so hard the cups jump",
+  "kind": "movement",
+  "shape": "side swing",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She dances on a tavern table, cups jumping, sweeping her red veil wide, laughing out loud, face and eyes on the viewer",
+  "place": "On a warm evening, in a riverside brick tavern yard under a banyan tree hung with clay lamps.",
+  "out": "a firmly covering red silk dancer's top edged with gold beads, a low gold-medallion hip belt, a long red wrap skirt over ochre and cream layers, gold bangles, gold anklets, bare feet",
+  "kit": "a long flowing veil of red silk",
+  "look": "warm brown skin, very long, full, wavy black-brown hair loose over the shoulders and ears, large dark brown eyes, full black brows, full lips",
+  "faces": [
+   "a proud, warm, glowing smile",
+   "a wide, head-back, shining-eyed laugh",
+   "blazing eyes, chin high, lips pressed",
+   "huge eyes, a delighted open-mouthed gasp"
+  ]
+ },
+ "wolfkin-man/single-weapon-7": {
+  "id": "single-weapon-7",
+  "plan": "Charging up the snowy rubble, sword swept back",
+  "kind": "movement",
+  "shape": "walk or stride",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He charges low up a snowy slope of rubble, his sword swept back behind him, with a wild open-mouthed battle grin, his face turned to the viewer, eyes on the viewer.",
+  "place": "At sunrise, in blowing snow, at the broken stone wall of a hill fort.",
+  "out": "a fitted sleeveless brown leather jerkin shut over chest and belly, a short grey-white linen tunic beneath, a gold-edged blue cloth band round one bare upper arm, gold-trimmed brown leather bracers, a gold-buckled brown belt, fitted grey trousers, strapped dark brown fur-topped boots",
+  "kit": "a long, straight silver sword with a gold crossguard",
+  "look": "shaggy silver-white fur, snow-white muzzle and chest, darker grey forearms, a big swept-back silver-white mane, bushy white tail, pale ice-blue eyes, bold silver brows",
+  "faces": [
+   "an impatient, fang-tipped half-grin",
+   "head back, howling for joy",
+   "blazing eyes, full-fanged snarl",
+   "ears shot up, jaw dropped"
+  ]
+ }
+}

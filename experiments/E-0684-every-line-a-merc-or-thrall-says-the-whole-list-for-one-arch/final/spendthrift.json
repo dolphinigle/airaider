@@ -289,7 +289,7 @@
 "You need a day at the market with me."
 ]
 },
-"out/The leader's shout | The front one, as they march": {
+"out/The shout as they leave | Anybody of the squad": {
 "man": [
 "This way! First round's on me tonight!",
 "Come along, my big spenders!",
@@ -3057,12 +3057,26 @@
 "man": [
 "Look at me! I'm worth double my wages!",
 "This calls for a party, and I'm treating!",
-"Do I deserve a gold medal? I know who makes them."
+"Do I deserve a gold medal? I know who makes them.",
+"Stronger already? And I didn't order it from anywhere!",
+"Raise my pay! It'll be round town by evening!",
+"Feel that arm! No, I won't charge you!",
+"My creditors had better be polite now!",
+"Better than last week! Somebody engrave the date!",
+"This is the first thing I've ever saved up!",
+"I could open a dozen jars! Bring me pickles!"
 ],
 "woman": [
 "I'm stronger! I'm getting a new belt to celebrate.",
 "Is this really me? I'd have paid extra!",
-"Who needs something carried? I'm ever so strong now!"
+"Who needs something carried? I'm ever so strong now!",
+"Finally, something of mine nobody can repossess!",
+"Toast me! Use the good glasses!",
+"My brother said I'd fritter my life away. Look at me!",
+"Strong, and it doesn't even need dusting!",
+"I spent all that effort on me, for a change!",
+"I'm so pleased I could tip the entire fort!",
+"Is there a fancier title? I'd wear it daily!"
 ]
 },
 "week/I could, but my heart isn't in it | Morale too low to level": {
@@ -3093,12 +3107,26 @@
 "man": [
 "Did you see that? I'd pay to watch that!",
 "I've improved! Who wants a favour? Ask me, ask me!",
-"All those lessons I bought, and practice did it!"
+"All those lessons I bought, and practice did it!",
+"I waste less of it these days. Me! Wasting less!",
+"Could I charge for this now? I wouldn't, but could I?",
+"Last year I'd have hired somebody to do that.",
+"Somebody order something from me! Anything!",
+"I gave up the flute and chess. Not this!",
+"Tell my old teacher! Send flowers too!",
+"Look how neat! They charge extra for neat!"
 ],
 "woman": [
 "My own hands did that! Not a hired pair!",
 "I've got better! Now I must have proper tools.",
-"They said I'd never stick at it. I'm good now!"
+"They said I'd never stick at it. I'm good now!",
+"I want a little sign with my name on!",
+"I'm so quick at it now! What'll I do with the time?",
+"Of all my hobbies, this one's paid me back!",
+"I practised instead of browsing! Look what happened!",
+"It finally looks like the dear sort!",
+"Better and better! Will I get expensive?",
+"Somebody brag about me, please! I'll do you after!"
 ]
 },
 "week/My training is done": {
@@ -3117,12 +3145,26 @@
 "man": [
 "Lessons all week! I've filled my fancy new notebook!",
 "My teacher deserves a treat. Do they like toffee?",
-"What does a lesson cost? I'd take ten more."
+"What does a lesson cost? I'd take ten more.",
+"I sat still for a week! Does that earn a prize?",
+"I've signed up for the next lesson, and the one after!",
+"My head's full! Nothing of mine stays full!",
+"My teacher said waste nothing. I wrote it down twice!",
+"So much homework! Can I hire someone? No? Fine!",
+"I've never spent a week better! Or cheaper!",
+"I got an answer right! I'd like it framed!"
 ],
 "woman": [
 "More lessons tomorrow? I've sharpened six pencils!",
 "I used to skip lessons for the market. Not these!",
-"Ask me a hard one! I've learnt heaps!"
+"Ask me a hard one! I've learnt heaps!",
+"My teacher's so patient! I'd have charged me double!",
+"I took so many notes, I need a new satchel!",
+"Finally I've picked up something that doesn't need a shelf!",
+"Teacher says slow down. Nobody's ever managed that!",
+"Will I use it all? I never use all of anything!",
+"I took buns to my lessons. We learnt beautifully!",
+"Shall I tell you what I learnt? It's free!"
 ]
 },
 "week/I taught somebody": {
@@ -3141,60 +3183,130 @@
 "man": [
 "All week working! When's payday?",
 "I've spent this week's wages already. Worth it!",
-"I kept at it all week! Cakes for everyone, on me!"
+"I kept at it all week! Cakes for everyone, on me!",
+"My poor hands! Who sells almond cream?",
+"I worked, I slept, I spent nothing! How strange!",
+"I'm having the best chair tonight, and a footstool!",
+"A full week done! I'm ordering the big pudding!",
+"Pay me in small coins! It feels like more!",
+"I nearly sneaked off to the shops six times!",
+"I was good value this week, wasn't I? Say yes!"
 ],
 "woman": [
 "I earned this money myself. Nobody can scold me for it.",
 "I've worked so hard! I'm having the good cheese tonight.",
-"All week I worked, and not one shop! Be proud."
+"All week I worked, and not one shop! Be proud.",
+"I want a hot bath with the expensive salts!",
+"My feet! I'm hiring somebody to carry me!",
+"I turned up on time all week! I'm rather thrilled!",
+"I took biscuits to work daily. We got through heaps!",
+"Can I have a bit of next week's pay too?",
+"Somebody asked me to lunch, and I said I was working! Me!",
+"I wore out two pairs of gloves working! Such good gloves!"
 ]
 },
 "week/A week without a job": {
 "man": [
 "No work? But I've promised people a feast!",
 "A whole week free, and I've seen every shop twice.",
-"Give me a job, please. The toffee seller's stopped smiling."
+"Give me a job, please. The toffee seller's stopped smiling.",
+"I tidied my wardrobe. I own nine of the same shirt!",
+"Nothing to do but browse! Don't let it happen again!",
+"I learnt three card games. I lost at them all!",
+"Is anyone hiring? I'm cheerful, and I bring cake!",
+"I'm so bored, I've started giving my furniture away!",
+"I had breakfast out twice a day. Help!",
+"I owe more than I did last week. Resting's dear!"
 ],
 "woman": [
 "I'm no good idle. I start ordering things.",
 "Have you any work? My purse is getting thin.",
-"Find me a job, please. I'm only daydreaming about ribbons."
+"Find me a job, please. I'm only daydreaming about ribbons.",
+"I've redone my corner four times! Stop me!",
+"No work all week! My pockets have gone so quiet.",
+"I wrapped presents for nobody in particular. Want one?",
+"I miss payday! It's my favourite day!",
+"I counted my savings. It took no time at all.",
+"Could you use me somewhere? I don't mind where!",
+"All I did was look in windows! It's agony!"
 ]
 },
 "week/A week in bed": {
 "man": [
 "What did I miss in bed? Any pedlars?",
 "Those sickbeds need feather pillows. I'll see to it!",
-"Whoever nursed me is getting something really nice."
+"Whoever nursed me is getting something really nice.",
+"Did any parcels come while I was in bed?",
+"A week in the same nightshirt! I own eleven!",
+"I lay there and planned my spending! I've got pages!",
+"Thank you for visiting me! Even without grapes!",
+"Sickbed soup! I dreamt about proper pastries!",
+"I kept tipping the healer. I think it helped!",
+"Did the fashions change while I was lying there?"
 ],
 "woman": [
 "Can I keep the sickbed blanket? I'll pay for it.",
 "I'm up! Oh, I've missed haggling. I'm terrible at it.",
-"Lying in bed is so dull. Tell me what's new!"
+"Lying in bed is so dull. Tell me what's new!",
+"I'm up! Take me somewhere with cake!",
+"They wouldn't let me order anything to my sickbed!",
+"I was a brave patient, wasn't I? I'd like a treat.",
+"I gave my get-well sweets to the other beds!",
+"Did you miss me? The baker must have!",
+"Healing's so slow! Can't I pay for the quick kind?",
+"Fresh air! I'd forgotten they give it away!"
 ]
 },
 "week/Came home hurt": {
 "man": [
 "I'm hurt. Use the expensive bandages!",
 "That lucky charm cost a fortune! Look at me!",
-"Stay with me? I'll get us both something hot."
+"Stay with me? I'll get us both something hot.",
+"Ouch! Show me something pretty, quick!",
+"That job didn't pay nearly enough for this!",
+"Fetch the best healer! Never mind the sensible one!",
+"I skimped on my armour. Never again!",
+"It hurts! Am I allowed pudding first?",
+"There goes my pay, all on stitches!",
+"My poor tailor! Blood all over that lovely stitching!"
 ],
 "woman": [
 "I came home bleeding, and with no presents. Sorry!",
 "Does the healer take credit? I'm hurt, and I'm broke.",
-"I'm wounded. Would you fetch my softest cushion?"
+"I'm wounded. Would you fetch my softest cushion?",
+"Careful! I'm damaged goods!",
+"It really hurts. I don't even feel like shopping.",
+"My best brooch to whoever makes it stop!",
+"They hit me, and I'd been in such a good mood!",
+"Blood's so hard to get out of velvet!",
+"Ow! I'm taking tomorrow off! And the day after!",
+"Could I have a bow on the bandage? It'd help."
 ]
 },
 "week/Healed": {
 "man": [
 "All healed! Who's coming out? I'm treating!",
 "Good as new! And I know what new costs!",
-"Whoever healed me, what's your favourite cake?"
+"Whoever healed me, what's your favourite cake?",
+"It's mended! Let's not ask what it came to!",
+"I can carry parcels again! Load me up!",
+"Not even sore! That salve was worth the silly price!",
+"I've got so many missed treats to catch up on!",
+"Healed! Have my leftover salve! It's the good one!",
+"I feel brand new! I love brand new!",
+"Who wants to go dancing? I'm mended!"
 ],
 "woman": [
 "I swore I'd save money if I healed. Oh dear.",
 "Healed! Who needs bandages? I've got dozens left.",
-"I promised myself earrings once it healed. It's healed!"
+"I promised myself earrings once it healed. It's healed!",
+"It doesn't hurt! I could hug a tax collector!",
+"No more pain! I'm sending the healers flowers!",
+"I was so careful while it healed. That's over!",
+"Mended! And I've still got coins! How did that happen?",
+"Somebody take me out! I've been sensible for ages!",
+"I'd have paid double to heal this fast!",
+"All closed up! Neater than my last pair of boots!"
 ]
 },
 "week/Back from working for a client": {
@@ -3237,12 +3349,26 @@
 "man": [
 "I'd swap a silver spoon for a pie!",
 "Such pretty plates I've got. Where's the food?",
-"Buy more food! I'll chip in, I'm that hungry!"
+"Buy more food! I'll chip in, I'm that hungry!",
+"Did we spend the food on something? Was it nice?",
+"I keep reading old menus! It's torture!",
+"Tiny portions all week! It felt like being fined!",
+"Who gets the food? I'll lend them whatever they need!",
+"I don't mind being poor. I do mind being hungry!",
+"I dreamt about gravy! A bucket of it!",
+"Can't we run up a bill at the baker's?"
 ],
 "woman": [
 "Could we order a ham? Two hams! I'm so hungry.",
 "Don't scrimp on food, please. My stomach hurts.",
-"Money in my purse and no dinner! How does that happen?"
+"Money in my purse and no dinner! How does that happen?",
+"Let's spend more on supper! I'll go without ribbons!",
+"I licked an empty jam jar. The expensive jam!",
+"I'd given all my biscuits away! Now I'm starving!",
+"I've been eating the peppermints from my coat! For dinner!",
+"Please fill the larder! I'd give up puddings! Well, one pudding!",
+"I chewed a ribbon. It was strawberry coloured.",
+"I smelt somebody's toast and followed them! I'm that hungry!"
 ]
 },
 "week/Nothing to drink": {
@@ -3429,24 +3555,52 @@
 "man": [
 "That's all? It looked endless a few days ago!",
 "I'll try using half. I've never managed half before.",
-"Order more today. I always wait too long."
+"Order more today. I always wait too long.",
+"Let me do the ordering! I never come back short!",
+"Was it me? I do help myself rather freely.",
+"We can afford more, can't we? Can't we?",
+"I'll go and get more! Don't trust me with change!",
+"Let's get the bigger size this time!",
+"Running low? That's me by the third of the month!",
+"Who's counting what we use? It shouldn't be me!"
 ],
 "woman": [
 "Stock up now, before the price jumps!",
 "Nearly out? Who's got credit at the shop?",
-"I've been too generous with it, haven't I?"
+"I've been too generous with it, haven't I?",
+"Quick, get more! Get far too much!",
+"Do we have to be careful now? I hate being careful!",
+"Let me ask the pedlar! We're great friends!",
+"We'll run out, won't we? I always do.",
+"Nobody told me there was only so much of it!",
+"I'll chip in! Ask me now, before I've spent it!",
+"Is there a dearer kind that lasts? Let's try that!"
 ]
 },
 "week/A new building": {
 "man": [
 "And it's all paid for? Really? All of it?",
 "Let's throw it a party! I'll hire a fiddler!",
-"Can it have a brass knocker? I know a man!"
+"Can it have a brass knocker? I know a man!",
+"Who'd like to help me choose a rug for it?",
+"I must get it a housewarming present!",
+"Now that's how to spend a fortune!",
+"Paint the door red! I'll get the paint!",
+"Is there room in there for a few of my chairs?",
+"You spent all that and didn't take me along?",
+"I've been in and out nine times! I love it!"
 ],
 "woman": [
 "A brand new building! Can I choose the curtains?",
 "It even smells new! Breathe in!",
-"What did the builders charge? Go on, whisper it."
+"What did the builders charge? Go on, whisper it.",
+"You splashed out! I'm so proud of you!",
+"It needs a weathervane! A gold cockerel!",
+"I'm getting it a plant! New buildings like a plant!",
+"Hardly a scratch on it! I can't stop staring!",
+"Where's the next one going? I've got ideas!",
+"I'd have picked the dearer roof. But it's lovely!",
+"Let's invite the neighbours! I'll see to the cakes!"
 ]
 },
 "week/A building got better": {
@@ -3465,12 +3619,26 @@
 "man": [
 "I'll never haggle with a craftsman again. That was hard!",
 "I want to make ten more. Who's got a birthday?",
-"Did I use too much on it? I wanted it nice."
+"Did I use too much on it? I wanted it nice.",
+"It's the first one we've had! That makes it priceless!",
+"It didn't come from a shop! It came from me!",
+"Should it come in a box? I think a nice box!",
+"What would you pay for it? No, don't say! Tell me!",
+"I meant to keep it secret. I've told the baker!",
+"It came out a bit odd. I adore it!",
+"I forgot lunch, making that! Me, forget lunch!"
 ],
 "woman": [
 "I made one! Who wants the next?",
 "So that's why the shops charge so much!",
-"I could sell these. No, I'd give them all away."
+"I could sell these. No, I'd give them all away.",
+"I'd queue for one of those! In the rain!",
+"Can I do a fancier one next?",
+"I've promised seven of them already! Was that wrong?",
+"Made it myself! I keep waiting for the bill!",
+"Usually I'm last to get the new thing. I made it!",
+"Let's give it a name that sounds expensive!",
+"I've had such fun! Do I really get paid as well?"
 ]
 },
 "week/We finished somebody's order": {
@@ -6065,6 +6233,1278 @@
 "I snipped one thread, and it all unravelled. Like my savings.",
 "I fussed over the trimming and forgot the seam.",
 "Ruined! I'll order fresh cloth, any colour you fancy."
+]
+},
+"leave/mod/blood-moon": {
+"man": [
+"Better pay all week! I've spent mine already.",
+"Ooh, red moon! I bought the expensive bandages!",
+"Who sells red lanterns? I want to match the moon!"
+],
+"woman": [
+"That moon's the exact red I want my curtains!",
+"Moon money! Who needs anything?",
+"Can't we pay someone to paint that moon white?"
+]
+},
+"leave/mod/bounty-on-an-enemy": {
+"man": [
+"A bounty! I've already ordered the saddle.",
+"Nobody save a penny of this bounty!",
+"A bounty! Let's have a slap-up breakfast on the strength of it!"
+],
+"woman": [
+"Say the bounty again, slowly.",
+"Want some of my bounty? Of course! Just ask!",
+"Is there a bounty on them? Oh, I've just thought of a harp!"
+]
+},
+"leave/mod/dread-fog": {
+"man": [
+"Somebody sold me a fog charm. It isn't working!",
+"Rotten fog! I'd just bought myself a tonic!",
+"This fog's eaten half of me! Does it do refunds?"
+],
+"woman": [
+"I've got sweets for the fog! Take two each!",
+"Half my strength gone, and nothing to show for it!",
+"Whoever's wobbling from this fog, lean on my trunk!"
+]
+},
+"leave/mod/enemy-on-the-rise": {
+"man": [
+"More of them, more money! How much more?",
+"So many now! I should've bought more bandages.",
+"Stronger ones, and more! I want a better helmet, quick!"
+],
+"woman": [
+"More of them? Then we need more of everything!",
+"So many lately! They'll be in the shops next!",
+"Bigger pay for the extra ones? I've made a list!"
+]
+},
+"leave/mod/faction-s-region": {
+"man": [
+"What do they make over there? I want one!",
+"I've learnt to say how lovely in their language!",
+"Tell that land I'm their most devoted customer!"
+],
+"woman": [
+"I've cleared a shelf for their country! A big one!",
+"I've learnt their anthem! Even the high bit!",
+"Their country made my favourite teapot! I must say thank you!"
+]
+},
+"leave/mod/land-in-danger": {
+"man": [
+"Are the shops still open, with all that danger?",
+"Somebody's little bakery is in danger out there! Hurry!",
+"In danger, and they still found our fee? That's brave!"
+],
+"woman": [
+"That land mustn't fall! Somebody there makes lovely things!",
+"I can't enjoy a thing while that land's in danger!",
+"I can't bear a street with its shutters down! Let's save them!"
+]
+},
+"leave/mod/land-s-good-week": {
+"man": [
+"Everybody there has money? My kind of people!",
+"I want to shake hands with a town that's doing well!",
+"Somebody over there is getting their first real silk this week!"
+],
+"woman": [
+"Ooh, a place where nobody's counting coppers! Heaven!",
+"Good for them! I hope they blow the lot!",
+"In a week that good, even their dogs get beef!"
+]
+},
+"leave/mod/ambush": {
+"man": [
+"I bought a whistle! I'll blow it if they pounce!",
+"An ambush! I've walked into worse, with a salesman smiling!",
+"Find hidden enemies? I can't find my own gloves!"
+],
+"woman": [
+"My nerves! Could we hire somebody to walk ahead?",
+"I peek at presents! I'd make a terrible ambusher!",
+"If they leap out, I might shout thank you! Habit!"
+]
+},
+"leave/mod/ethereal": {
+"man": [
+"Does anyone sell something for hitting mist?",
+"I've a box of mist from a pedlar! Perhaps it's related!",
+"Can't hit them, can't hug them! What's mist for?"
+],
+"woman": [
+"Straight through them, like wages through me!",
+"Half there, half not! Like my savings!",
+"Half mist? How do they ever hold a teacup?"
+]
+},
+"leave/mod/fast": {
+"man": [
+"I need faster shoes! Is there time to buy some?",
+"Two punches before I've opened my mouth? How rude!",
+"I'd like to order a slower enemy, please!"
+],
+"woman": [
+"I can empty a purse faster than they can punch!",
+"Why hit so quickly? They can't be enjoying it!",
+"So fast! I haven't even decided where to stand!"
+]
+},
+"leave/mod/fire-touched": {
+"man": [
+"I bought us a bucket each! For the burning!",
+"Burn cream! I'll take the whole tray!",
+"Will my coins melt if one of them burns me?"
+],
+"woman": [
+"Everything I own is new! Don't let them burn it!",
+"Imagine what they save on firewood!",
+"Fire people! Can we get one for the fort?"
+]
+},
+"leave/mod/frenzied": {
+"man": [
+"I've been in a frenzy. The shop was closing!",
+"A frenzy! They want a warm bath and a new hobby!",
+"Mad as that, they won't even notice my boots!"
+],
+"woman": [
+"I bought little bells, to soothe the mad ones!",
+"Mad and twice as fast? I'd like my wages now!",
+"In a frenzy! I hope nobody's left out any good china!"
+]
+},
+"leave/mod/frost-touched": {
+"man": [
+"I bought hot bricks! One each, against the frost!",
+"Frost killed both my lemon trees overnight! What about us?",
+"Frosty fists? Fur mittens for everyone! I'm paying!"
+],
+"woman": [
+"Frost burst all my scent bottles! Now it's coming for me!",
+"I spent the firewood money on a fan! I know frost!",
+"Frozen fingers can't count change! Look after yours!"
+]
+},
+"leave/mod/herculean": {
+"man": [
+"As strong as two? They could carry my shopping!",
+"If they flatten me, spend my money nicely!",
+"Strong as two? Then I hope we're charging for two!"
+],
+"woman": [
+"Double blows! I should've bought the thicker padding.",
+"That strong? But I've packed breakables!",
+"One of their blows is two of anyone's! That's just greedy!"
+]
+},
+"leave/mod/hex-skinned": {
+"man": [
+"Where do you even buy a dark hex?",
+"Crack that hex and I'll throw you a party!",
+"I don't want a hex! Not even a free one!"
+],
+"woman": [
+"A hex on my skin? I'd want my money back!",
+"I love unwrapping things! Let me at that hex!",
+"I bought hex powder! The seller swore by it!"
+]
+},
+"leave/mod/iron-skinned": {
+"man": [
+"Skin of solid iron? That must've cost a fortune!",
+"What's iron fetching these days? They're covered in it!",
+"Iron skin! Did nobody offer them silver?"
+],
+"woman": [
+"Poor things, you can't feel silk through iron!",
+"Iron skin! And I've just bought my hands nice cream!",
+"We'll need sharper blades for that iron! Dearer ones!"
+]
+},
+"leave/mod/ironclad": {
+"man": [
+"I know what armour costs. I've bought three!",
+"I bet all that armour isn't even paid for!",
+"Armour to the toes! What a squeak! Somebody gift them oil!"
+],
+"woman": [
+"All armour and no pockets? How awful!",
+"Steel from head to foot, and not one feather on it!",
+"They must be boiling in there! I'd want a fan!"
+]
+},
+"leave/mod/mirrored": {
+"man": [
+"Cast something pretty at them! We'll get some of it back!",
+"Who casts at a mirror? I only ever wink at one!",
+"Spells come back? Nothing I spend ever does!"
+],
+"woman": [
+"Who hands back a perfectly good prayer?",
+"Do they throw money back too? I'll test it!",
+"Careful, casters! New eyebrows cost a fortune!"
+]
+},
+"leave/mod/poisonous": {
+"man": [
+"A scratch that keeps hurting? Get me the dear ointment!",
+"I've got antidotes in cherry and in mint! Help yourselves!",
+"My green wallpaper was poisonous! I'd done the ceiling too!"
+],
+"woman": [
+"I had bad oysters once. Expensive ones! Poison's awful.",
+"Poison frightens me! Quick, somebody talk about shops!",
+"If I'm poisoned, tell them I want the private room!"
+]
+},
+"leave/mod/radiant-skinned": {
+"man": [
+"They're all lit up like a feast day! And we're hitting them?",
+"Holy light! I've suddenly remembered all my promises!",
+"I hired a halo for a party! Theirs are real!"
+],
+"woman": [
+"Hitting holy light? I'm leaving the temple something after.",
+"I look awful in bright light! Put it out quickly!",
+"If they're holy, what does that make us? I don't like it!"
+]
+},
+"leave/mod/regenerating": {
+"man": [
+"They close up again? That's what my debts do!",
+"Keep going till they're done! No stopping for a browse!",
+"Wounds that close early! Like the bank, when I'm running!"
+],
+"woman": [
+"Don't give them a minute! They'll be good as new!",
+"My hems come undone by themselves! Their wounds do up! Unfair!",
+"If everything heals, how do they wear earrings?"
+]
+},
+"leave/mod/resistant": {
+"man": [
+"Half of it's wasted on them? I'll just give more!",
+"I hate a shrug! They could say ouch, to be polite!",
+"They only half notice us? I'll wear louder socks!"
+],
+"woman": [
+"I'd love to shrug off half my bills like that!",
+"I serenaded a tax clerk for an hour! I know shrugs!",
+"I had a cat like that! Salmon, cushions, just a shrug!"
+]
+},
+"leave/mod/storm-touched": {
+"man": [
+"Does lightning like coins? I'm carrying all of mine!",
+"Every blow's a shock? So was my last bill!",
+"My hair's just been done! Keep that lightning away!"
+],
+"woman": [
+"I paid to touch a lightning eel once. Horrible!",
+"No shocks, please! I've spent a fortune on my nerves!",
+"If lightning knocks me silly, hide my purse!"
+]
+},
+"leave/mod/strong": {
+"man": [
+"I paid for one boxing lesson. Should've paid for two!",
+"I'd rather be hit by a bill! A big one!",
+"I cried when a hat box fell on me! These hit harder!"
+],
+"woman": [
+"Nobody thump my left pocket! It's full of glass beads!",
+"I've ordered a beefsteak for my eye already!",
+"Will they stop if I offer them my bracelet?"
+]
+},
+"leave/mod/thorns": {
+"man": [
+"Every hit costs me something? I'm used to that!",
+"Covered in thorns! How do they carry anything nice?",
+"Ow, thorns! I like my roses from a florist!"
+],
+"woman": [
+"Those thorns will snag everything I've ever bought!",
+"If I get stuck to those thorns, unpick me gently!",
+"I can't wrap a present without bleeding! And now thorns!"
+]
+},
+"leave/mod/tough": {
+"man": [
+"Twice as long? The market will be shut by then!",
+"I wish my things lasted as long as they do!",
+"Tough ones? I'd better cancel my dinner booking!"
+],
+"woman": [
+"I'm no good at waiting! I open presents early!",
+"I fidget through a short play! How tough are these?",
+"I love a quick yes! These ones say no for hours!"
+]
+},
+"leave/mod/undying": {
+"man": [
+"If I got up again, I'd go straight to the shops!",
+"Two goes at living! I'd spend the first one in silk!",
+"Somebody stop me cheering the first time they drop!"
+],
+"woman": [
+"Don't order the coffins yet! They get up again!",
+"They just come back? Like the rent collector!",
+"I'd want a fresh outfit if I rose again!"
+]
+},
+"leave/mod/vampiric": {
+"man": [
+"They drink life? There are perfectly good taverns!",
+"Don't let them drink me! I've a party to give!",
+"A leech seller talked me into a dozen! Now bigger ones!"
+],
+"woman": [
+"Let them drink somebody thriftier!",
+"Garlic necklaces for all! Nobody's drinking my friends!",
+"Drink a whole person at once? Even I'd save some!"
+]
+},
+"leave/odd/alchemy": {
+"man": [
+"Who can mix me a scent? Name your price!",
+"I want something that smokes green! For parties!",
+"Mix it in the crystal bowl! Make an occasion of it!"
+],
+"woman": [
+"I'd sniff the lot and order the strongest!",
+"Fireworks! Say you can mix us fireworks!",
+"I shook a bottle to hear it fizz! Never let me!"
+]
+},
+"leave/odd/animal-handling": {
+"man": [
+"I once came home from market with eleven geese.",
+"I've owned a pony, a parrot and a very rude swan!",
+"Does a tame bear eat much? I'm only wondering!"
+],
+"woman": [
+"What do you feed a donkey you can't afford?",
+"Can we keep one of the animals? I'll pay for hay!",
+"I spoil animals rotten! Will that help or not?"
+]
+},
+"leave/odd/artistry": {
+"man": [
+"Four lutes, and I can't play one! Borrow them!",
+"Sing something long! I've got coins to throw!",
+"Who's painting? Be lavish with the blue!"
+],
+"woman": [
+"Front row seats for everyone! On me!",
+"I cry at every play, then I buy the costume.",
+"I want to sit in a box and weep! Give us a tragedy!"
+]
+},
+"leave/odd/athletics": {
+"man": [
+"Can I hire someone to do my lifting?",
+"Climbing? My pockets are far too full for that!",
+"Lift with your knees! I'll hold the cold drinks!"
+],
+"woman": [
+"Strong arms! How many parcels can you manage?",
+"Don't wobble, balancers! I've bet on you!",
+"I get puffed trying on boots! You do the running!"
+]
+},
+"leave/odd/cooking": {
+"man": [
+"Cooks, use the saffron! All of it!",
+"Who needs a taster with expensive tastes?",
+"Fresh butter, cooks! None of that thrifty dripping!"
+],
+"woman": [
+"If the dish burns, I'll treat us all to pies!",
+"My copper pans are finally going to meet a real cook!",
+"How much pepper would a week's wages get me?"
+]
+},
+"leave/odd/crafting": {
+"man": [
+"Use brass nails! They're so much prettier!",
+"Need wood? Don't ask me to choose! I'll pick the ebony!",
+"Carpenters, I need more shelves! Talk to me after!"
+],
+"woman": [
+"Mending! So that's what people do instead of buying another!",
+"Build it with a balcony! Always a balcony!",
+"Nail it up well, please! My last shed fell on my hats!"
+]
+},
+"leave/odd/doctor": {
+"man": [
+"I paid a quack for months. Such a lovely waiting room!",
+"Don't be stingy with the medicine! An extra spoonful of syrup!",
+"Grapes for every patient! Big ones!"
+],
+"woman": [
+"Blood's fine. It's the doctor's bill that makes me faint!",
+"Flowers by the sickbed! Lilies? No, too gloomy! Tulips!",
+"Don't tell the sick what the medicine costs!"
+]
+},
+"leave/odd/intimidation": {
+"man": [
+"Scowl like my old landlord on rent day!",
+"I can't frighten anyone! I always end up tipping them!",
+"Just whisper that the bill's come! That always frightens me!"
+],
+"woman": [
+"One stern look and I hand over my purse. Teach me!",
+"Frighten them, then somebody let me give them a biscuit!",
+"I tried to look fierce at a tailor! I left with two coats!"
+]
+},
+"leave/odd/leadership": {
+"man": [
+"Put me in charge and everybody gets the afternoon off!",
+"I'd follow anyone who shouts next round's on me!",
+"Somebody decide for me! I've been choosing socks since dawn!"
+],
+"woman": [
+"They put me in charge of supplies once. One morning!",
+"Would you follow me? We'd mostly go to market.",
+"Put me in command and there'll be bunting!"
+]
+},
+"leave/odd/lore": {
+"man": [
+"Old books cost the earth! Turn the pages gently!",
+"I've a whole wall of old books. I love the covers!",
+"I adore old legends! Get me the one with pictures!"
+],
+"woman": [
+"I'm on page four of a very expensive history.",
+"Do the old writings say what a cake cost?",
+"Did queens in the old books really bathe in milk?"
+]
+},
+"leave/odd/mining": {
+"man": [
+"All that digging, and not one stall down there!",
+"What if there's silver down there? I'd have to sit down!",
+"I tap melons before I choose! Is that how rocks work?"
+],
+"woman": [
+"Who wants a silver shovel? I've got a spare!",
+"I want a lump of something sparkly for my windowsill!",
+"I dug for treasure with a pedlar's map! Six holes!"
+]
+},
+"leave/odd/nature": {
+"man": [
+"I paid gold for a tulip bulb. One!",
+"Plant people, what do you do when orchids sulk?",
+"My cactus drowned! I was too generous!"
+],
+"woman": [
+"My plants cost a fortune, and they're all dying. Help!",
+"Gardeners, I've got a gold watering can! Borrow it!",
+"I talk to my ferns! I tell them what I've spent!"
+]
+},
+"leave/odd/negotiation": {
+"man": [
+"Keep me away from that bargaining table! I'll throw in extras!",
+"I shake on it before I've heard it! Please go first!",
+"I bargained for a rug and came home owing two!"
+],
+"woman": [
+"Let me bargain first! They'll think we're all fools!",
+"If they throw in a free gift, take the deal!",
+"I paid extra because it was raining! Somebody else bargain!"
+]
+},
+"leave/odd/roguery": {
+"man": [
+"Pickpockets, you'd be so disappointed in my purse!",
+"Sneak in by the kitchen! I'll leave a thank you note!",
+"Cheat at cards? I lose so nicely without it!"
+],
+"woman": [
+"Teach me a charming lie! It's for my creditors!",
+"Can I have a velvet mask for the sneaking? Please?",
+"I can't sneak! I say good morning to everybody!"
+]
+},
+"leave/odd/smithing": {
+"man": [
+"Put a curl on the end, smiths! I'll pay extra!",
+"Gold bends best, I've heard. Shall we use gold?",
+"Hammer me a garden gate, smiths! Small, but grand!"
+],
+"woman": [
+"Nine pairs of candlesticks, smiths! When can you start?",
+"What does a good anvil cost? I suddenly want one!",
+"Melt my old bracelets if you run short of metal!"
+]
+},
+"leave/odd/survival": {
+"man": [
+"Live off the wild? You just... take it?",
+"Somebody teach me to make a fire! I've always hired one!",
+"I've got a wonderful knife for the wild! It does nine jobs!"
+],
+"woman": [
+"Out in the wild, who do I even tip?",
+"No room service in the wild? Who brings the tea?",
+"I packed for two nights out there! It's four trunks!"
+]
+},
+"leave/odd/tailoring": {
+"man": [
+"Line it with silk, tailors! Nobody'll know but us!",
+"Bigger sleeves! You can't have too much sleeve!",
+"Every tailor in town knows me. I owe most of them!"
+],
+"woman": [
+"Embroider the lining too! Spoil them!",
+"Tailors, help me choose a velvet! I always take six!",
+"Tailors, put a big sash on it! A sash saves anything!"
+]
+},
+"leave/odd/catfolk": {
+"man": [
+"The catfolk market emptied my purse in an hour!",
+"Catfolk, who sells the best lamps in the desert?",
+"Do catfolk like tail rings? I've got a boxful!"
+],
+"woman": [
+"Catfolk prices go up when I smile. Every time!",
+"Oh, that desert market! Catfolk, remember the spices?",
+"Catfolk, you could sell me my own shoes!"
+]
+},
+"leave/odd/dragonkin": {
+"man": [
+"I'd last one day guarding a dragonkin vault!",
+"Do dragonkin ever treat themselves? Just a little?",
+"Dragonkin, could you teach me to keep hold of a coin?"
+],
+"woman": [
+"Gold caps for your horns, dragonkin! Think about it!",
+"Dragonkin, what would you save up for, if not hats?",
+"Would a dragonkin mind my coins for me? I can't!"
+]
+},
+"leave/odd/easterner": {
+"man": [
+"Easterners, how do you walk past a sweet shop?",
+"Nobody makes paper like the Easterners! I've got heaps!",
+"Easterners, do you ever have second helpings? Just for fun?"
+],
+"woman": [
+"Easterners, you'd faint if you saw my accounts!",
+"I do so admire Easterners! They plan past Friday!",
+"An Easterner taught me sums. I still overspend, but neatly!"
+]
+},
+"leave/odd/elf": {
+"man": [
+"Elves, what did honey cake cost three centuries ago?",
+"Hundreds of years of paydays! Lucky elves!",
+"What do you give an elf who's had everything?"
+],
+"woman": [
+"Do elves wait a century before buying a chair?",
+"An elf I met saved ninety years for one flute. Ninety!",
+"If I lived as long as elves, I'd owe everybody!"
+]
+},
+"leave/odd/northerner": {
+"man": [
+"Northerners, how much for a longship? A little one?",
+"I ordered Northern furs in midsummer. Couldn't wait!",
+"What do Northerners spend their pay on, up there?"
+],
+"woman": [
+"Amber! Northerners, tell me you've got amber!",
+"Northerners, are there shops under all that snow?",
+"I'd put cushions in a longship. Lots!"
+]
+},
+"leave/odd/orc": {
+"man": [
+"Do orcs have a market? I bet it's deafening!",
+"An orc broke my best chair once. We laughed for hours!",
+"Orcs, a barrel of cider for your loudest song!"
+],
+"woman": [
+"What size do presents for orcs come in?",
+"An orc had to carry me out of an auction once.",
+"A feast for the whole Horde! What would that cost?"
+]
+},
+"leave/odd/southerner": {
+"man": [
+"My parrot from the Isles cost a month's wages!",
+"Pineapples, Southerners! I'll take a crate!",
+"Southerners, I've got a shirt with parrots on! For you!"
+],
+"woman": [
+"I want a shell from every one of the Isles!",
+"Southerners spend it all the first night ashore! I adore them!",
+"Teach me a sea song, Southerners! I'll pay by the verse!"
+]
+},
+"leave/odd/westerner": {
+"man": [
+"I hired a knight's horse for a day. Glorious!",
+"Westerners, where does one get a moat?",
+"Do knights polish all that themselves, Westerners?"
+],
+"woman": [
+"I ordered myself a coat of arms. It has swans!",
+"I want to be announced, Westerners! With trumpets!",
+"Westerners, do your ladies wear the jewels to breakfast?"
+]
+},
+"leave/odd/wolfkin": {
+"man": [
+"Does a wolfkin pack share its debts too?",
+"Wolfkin, tell me honestly, is this scent too much?",
+"Wolfkin, is the full moon like payday for you?"
+],
+"woman": [
+"Silver combs for every wolfkin tail!",
+"Wolfkin, can you sniff out a good cheese shop?",
+"Wolfkin, never let me hold the pack's purse!"
+]
+},
+"leave/land/desert": {
+"man": [
+"I've ordered us a parasol each! Striped ones!",
+"Do they rent out shade in the desert?",
+"Thirsty out there? I'm buying the water!",
+"Sand in my coin pouch! I'll never get it out!",
+"Cold lemon tea! I've packed a crate for the dunes!"
+],
+"woman": [
+"Dates! Sticky desert dates! Boxes of them!",
+"Nothing for sale but dunes! I'll go mad!",
+"I want a bottle of sand in three colours!",
+"Hot days and freezing nights? That's two outfits, at least!",
+"I'd swap my best earrings for an oasis."
+]
+},
+"leave/land/forest": {
+"man": [
+"A treehouse! Who'll go halves with me?",
+"Find me a walnut tree! I'm ordering a table!",
+"Picnic under the oaks! I've brought the good hamper!",
+"No spending till we're out of the trees? Oh dear!",
+"All that birdsong, and no ticket? I feel guilty!"
+],
+"woman": [
+"Forests have woodcarvers! Find me a woodcarver!",
+"Moss is softer than my dearest carpet! It isn't fair!",
+"Let's leave the squirrels something nice!",
+"Stop me if I fill my bag with pretty leaves!",
+"I've a weakness for acorns with little faces on."
+]
+},
+"leave/land/hills": {
+"man": [
+"I'm hiring a donkey at the first slope!",
+"Hill cheese! Three wheels of it, please!",
+"One fine view and I start pricing cottages.",
+"A toffee each at the top of any hill!",
+"I'll race you down that hill for a silver button!"
+],
+"woman": [
+"Kites! It's hilly! We all need kites!",
+"I own half a sheep up in some hills. The front!",
+"Which sheep makes the softest shawl? I'll have that one!",
+"My new walking shoes finally get a hill!",
+"I rolled down a hill in new lace! I'd do it again!"
+]
+},
+"leave/land/jungle": {
+"man": [
+"If a monkey wants my coins, it can have them!",
+"Mosquito nets! I got the embroidered ones!",
+"Doesn't cocoa grow in the jungle? Oh, hurry up!",
+"I'd love a jungle plant as big as my room!",
+"Paper fans, one each, against that jungle heat!"
+],
+"woman": [
+"Jungle feathers! The blue ones! I need a dozen!",
+"Nobody let me bring home a tiger! I'd try!",
+"My insect cream smells of custard! It was terribly dear!",
+"My sweets will melt in that jungle! Eat up!",
+"Those creepers would look lovely on my ceiling!"
+]
+},
+"leave/land/marsh": {
+"man": [
+"I've got new boots! Who picked a marsh?",
+"Bathhouses charge a fortune for mud like that!",
+"I'd pay a boatman double to skip that mud!",
+"If I drop a coin in the marsh, let it go!",
+"Frogs' legs in butter! That's fine dining!"
+],
+"woman": [
+"Who'll rent me a pair of stilts for that mud?",
+"Lavender oil for the midges! I've got the big bottle!",
+"Marsh reeds make charming baskets. I only need six!",
+"Wet feet all day? Hot baths after, and I'm treating!",
+"I put a deposit on a marsh cottage. It sank!"
+]
+},
+"leave/land/mountains": {
+"man": [
+"Could we hire a mountain guide? One with a horn?",
+"Thin air? I'll have the thick kind, whatever the price!",
+"New climbing ropes for us all! I chose the red!",
+"I dropped my savings off a cliff last time. They sparkled!",
+"Mountain huts do melted cheese! I'm ordering for us all!"
+],
+"woman": [
+"Carved walking sticks! We can't climb without carved walking sticks!",
+"Would a pedlar really climb all that? I hope so!",
+"Nobody lend me anything precious near a steep drop!",
+"I've packed too much for a mountain. Who wants some?",
+"I'd open an inn on the peak and go broke smiling!"
+]
+},
+"leave/land/plains": {
+"man": [
+"All that flat grass! I'd build a racecourse!",
+"Hire us a carriage! It's flat all the way!",
+"Somebody make a bet with me! It's a very flat walk!",
+"Not one shop window, just grass! How do they manage?",
+"Flat all the way! At last, a road for new boots!"
+],
+"woman": [
+"Somebody sold me a field on the plains. Which one?",
+"Plains wind, take my bills! All of them!",
+"I've brought folding chairs! There's room for them out there!",
+"With that much wind, I need a really big flag!",
+"Hold on to your hats! That wind owes me three!"
+]
+},
+"leave/land/riverlands": {
+"man": [
+"Let me pay the bridge tolls! I love tolls!",
+"Throw a coin off the bridge! I've got plenty!",
+"A little rowing boat with my name on! Imagine!",
+"Smoked trout! The riverlands do the best smoked trout!",
+"Warm flour from the mill! Who'll bake me ten loaves?"
+],
+"woman": [
+"I nearly signed for a watermill. Somebody held my arms!",
+"Let's hire a river barge, with musicians!",
+"How do I tip a ferryman without dropping it in?",
+"Swans! Would a swan come and live with me?",
+"I've lost three rings in rivers. Don't let me wave!"
+]
+},
+"leave/land/savanna": {
+"man": [
+"Lions! Would they take steak? I've brought the good steak!",
+"Where does anyone get ice in the savanna?",
+"I ordered a spyglass just for the giraffes!",
+"Lions! I want a door knocker just like that!",
+"I've got a sun hat for each of us! Savanna sun's fierce!"
+],
+"woman": [
+"I'd never outrun a lion with all my luggage!",
+"Ostrich eggs! Imagine the omelette! Six spoons, please!",
+"Grass that tall? I'll lose all my parcels!",
+"I want the herds painted! Big as a wall!",
+"All that dry grass! Somebody weave me a hammock!"
+]
+},
+"leave/land/taiga": {
+"man": [
+"A sleigh with bells! Say we're getting a sleigh!",
+"Dark pines? I've brought scented candles! Forty!",
+"Pine honey! Somebody told me there's pine honey!",
+"A gold piece for a pastry stall among those pines!",
+"Pine trees and snow! It's like gift season! Who's on my list?"
+],
+"woman": [
+"I want a log cabin with seven fireplaces!",
+"Pick me a pine for the hall! The tallest!",
+"Snow half the year? I'd order so many slippers!",
+"Wolves sing for nothing! Somebody ought to book them!",
+"Those dark woods need lanterns. Hundreds! Send me the bill!"
+]
+},
+"leave/land/tundra": {
+"man": [
+"Skates! We should all have skates! I'll see to it!",
+"Nothing but snow? Where do they spend their payday?",
+"My coins will freeze to my fingers out there!",
+"Who'll sell me a sledge and six dogs?",
+"My savings for a hot chocolate in all that snow!"
+],
+"woman": [
+"I ordered a fur tent! It comes with a porch!",
+"Somebody should open a soup stall in all that snow!",
+"Tundra wind, and I'm out of the good face cream!",
+"Hot water bottles! Two each! Don't argue, it's frozen there!",
+"Snow for miles! I'm having my boots lined!"
+]
+},
+"leave/land/volcanic": {
+"man": [
+"Toast over lava! I've brought the fancy bread!",
+"Hot ground? But my soles are only a week old!",
+"If it erupts, save my parcels! No, save me!",
+"Hot ground at last! I'll save on slippers!",
+"Glowing rivers! I'd hire a balcony just to watch lava!"
+],
+"woman": [
+"Lava's such a gorgeous orange! I want lamps like that!",
+"I'd throw a coin in the lava. Just a small one!",
+"All that smoke! Scented handkerchiefs! Take one, take five!",
+"My parasol's silk! Will it catch fire from the sparks?",
+"I cried when a candle dripped on my rug! Now lava!"
+]
+},
+"leave/land/wasteland": {
+"man": [
+"Nobody selling so much as a bun out there!",
+"I'd plant a hundred roses in that grey place tomorrow!",
+"I collect buttons off old battlefields! Look out for brass!",
+"Was there a town there? I hope it had a toyshop.",
+"What good's a full pocket in a wasteland? I feel lost!"
+],
+"woman": [
+"Those broken walls just want some yellow paint!",
+"It's so dreary there! I've packed the gold tablecloth!",
+"Flowers for the old soldiers! Proper ones! I'll pay.",
+"Grey places make me want to spend! Somebody distract me!",
+"No flowers, no colours, no cake! Poor wasteland!"
+]
+},
+"leave/land/waterside": {
+"man": [
+"Crab for us all! With the little forks!",
+"Let's hire a boat! One with a striped sail!",
+"Seaside trips always end with a ship in a bottle!",
+"Gulls, I've brought cake specially!",
+"I'd rent a beach hut all year and go twice!"
+],
+"woman": [
+"Fried fish by the waves! Extra vinegar! Who's hungry?",
+"Salt air makes me want to buy a boat!",
+"Somebody find me a pearl diver!",
+"Build me a sandcastle! With a treasury!",
+"Where do the ships unload? I want first pick!"
+]
+},
+"building/alchemy-lab": {
+"man": [
+"Soap shaped like little shells! Can I?",
+"Does the gold dye use real gold? Please say yes!"
+],
+"woman": [
+"I'd make six bath oils and keep five!",
+"Acid sounds cheap. Can I start on the dear elixirs?"
+]
+},
+"building/apothecary": {
+"man": [
+"So I'll finally learn what's in those pricey salves!",
+"Let me tie the tea in muslin! With a tiny bow!"
+],
+"woman": [
+"Medicine works better from pretty jars! I'll order some!",
+"They can have bandages free, can't they? I couldn't charge!"
+]
+},
+"building/armory": {
+"man": [
+"I'll polish them all! Then can we get more?",
+"A whetstone! I've always wanted a reason to own a whetstone!"
+],
+"woman": [
+"I'll show the armour to anyone who knocks! With a speech!",
+"I polish when I'm broke! Your breastplates will be dazzling!"
+]
+},
+"building/atelier": {
+"man": [
+"I'll only end up buying my own paintings!",
+"Rugs! Let me put gold thread in the rugs!"
+],
+"woman": [
+"I'll make a vase, then a table for the vase!",
+"Tiny figurines! I'll want the full set of my own!"
+]
+},
+"building/bathhouse": {
+"man": [
+"The water stays hot! Hang the firewood!",
+"Somebody has to test the bathwater! I'm free all afternoon!"
+],
+"woman": [
+"Fresh soap for each bather! None of those sad slivers!",
+"I've spent fortunes in bathhouses. Now you'll pay me?"
+]
+},
+"building/brewery": {
+"man": [
+"Do brewers get free samples? They must!",
+"Could our wine have a ribbon round its neck?"
+],
+"woman": [
+"Cherry liqueur with gold flakes! Oh, let me try!",
+"Brewer! Do I get to name the wines? I've got names!"
+]
+},
+"building/broker-s-hall": {
+"man": [
+"I never obeyed a budget. How would I teach captives?",
+"Me, feared? I apologise to doors! Ask the captives!"
+],
+"woman": [
+"Those captives had favourite bakers too. I hate this.",
+"Couldn't you hire somebody else for the captives? I'll chip in!"
+]
+},
+"building/captive-market": {
+"man": [
+"I'd buy those captives and let them go! You know that!",
+"I've seen debtors sold. I still walk the long way round."
+],
+"woman": [
+"Captives aren't goods! I know goods!",
+"I owed a man a fortune. He could've sold me here."
+]
+},
+"building/colosseum": {
+"man": [
+"I'll need a cape for the arena! A swirly one!",
+"Do gladiators get a share of the tickets?"
+],
+"woman": [
+"I'll hire someone to throw me roses from the crowd!",
+"Sequins for the arena! They'll see me from the back row!"
+]
+},
+"building/common-room": {
+"man": [
+"I'll tell them all about my worst bargains! That's an evening!",
+"A puppet show! I've already got the puppets!"
+],
+"woman": [
+"Let's hire a band for the evenings! Oh. I'm the band?",
+"I'll run the raffle! I love giving prizes!"
+]
+},
+"building/dormitory": {
+"man": [
+"Goose down! Nobody's sleeping on straw now!",
+"Fresh sheets daily! I know it's extravagant!"
+],
+"woman": [
+"Lace pillowcases! They'll grumble, then they'll sleep like dukes!",
+"Lavender bags in with the sheets! I'll make a hundred!"
+]
+},
+"building/embassy": {
+"man": [
+"Do envoys get a budget for presents? Say they do!",
+"An envoy needs a good trunk! Mine's got brass corners!"
+],
+"woman": [
+"An envoy! I'll come home with nine new accents!",
+"An envoy gets asked to balls! I'll need dancing lessons! Tomorrow!"
+]
+},
+"building/farm": {
+"man": [
+"A farmer! I'll need the straw hat and the big boots!",
+"Farmers get up at dawn? I've only met it going home!"
+],
+"woman": [
+"Can we grow strawberries? I always overpay for strawberries!",
+"Let me choose the seeds! I'll get all the colours!"
+]
+},
+"building/garden": {
+"man": [
+"A fountain! A garden's nothing without a fountain!",
+"Would visitors like a gnome? A gold one?"
+],
+"woman": [
+"Visitors love a peacock! Two, or he'll be lonely!",
+"Benches, lanterns, a little bridge! Your garden needs the lot!"
+]
+},
+"building/guild-hall": {
+"man": [
+"Steward? You're trusting me with the candle budget?",
+"Banners for the hall! I know a wonderful weaver!"
+],
+"woman": [
+"I'll throw such parties in that hall! Hide the accounts!",
+"Does the steward hold the keys to the silver? Me?"
+]
+},
+"building/hunter-s-lodge": {
+"man": [
+"Fishing! I own eleven rods and I've never been!",
+"A hunter! Do I get a horn? I'd love a horn!"
+],
+"woman": [
+"Mushrooms are so dear! And they just sit there?",
+"All those lovely furs! Must I hand them in?"
+]
+},
+"building/infirmary": {
+"man": [
+"Fresh flowers by each sickbed! Take it from my pay!",
+"Soft slippers for the wounded! I can't heal you in clogs!"
+],
+"woman": [
+"No bills for the wounded! I couldn't bear it!",
+"I'll need a proper doctor's bag! With a brass clasp!"
+]
+},
+"building/inn": {
+"man": [
+"I'll stand the room a round, then get them signing!",
+"I'll sign them up over pancakes! Nobody regrets pancakes!"
+],
+"woman": [
+"I make friends at inns! I buy the room supper!",
+"I'll hire the first one who makes me laugh! And the second!"
+]
+},
+"building/kitchen": {
+"man": [
+"Butter on both sides! That's how I'll cook!",
+"Where are the dear spices? Locked up? From me?"
+],
+"woman": [
+"No leftover soup from me! Fresh cream or nothing!",
+"Ooh, I can finally use my pastry cutters! All sixty!"
+]
+},
+"building/laundry": {
+"man": [
+"Starch! Lavender! The good soap! I have a list!",
+"Suds up to my elbows! Nobody told me washing was fun!"
+],
+"woman": [
+"Wash it, mend it, wear it again? Who knew?",
+"Silk goes in cool water! I learnt that expensively!"
+]
+},
+"building/library": {
+"man": [
+"I'll order bookmarks! Silk ones, with tassels!",
+"I joined four libraries for the stamps! Do we do stamps?"
+],
+"woman": [
+"Scholars need good lamps and biscuits! I'll arrange it!",
+"Scholars invent the new things I end up wanting! Let me help!"
+]
+},
+"building/mage-tower": {
+"man": [
+"I'll make you a wand with a little tassel!",
+"Is there a scroll that fills a coin pouch?"
+],
+"woman": [
+"Runestones make gorgeous necklaces! Am I allowed?",
+"Wand sellers always tell me not to touch. Now I can!"
+]
+},
+"building/mess-hall": {
+"man": [
+"I always tip the server. Do I tip myself now?",
+"Big helpings! I won't be counting anyone's sausages!"
+],
+"woman": [
+"Proper napkins in the mess hall! Folded into swans!",
+"Tell me who likes the crusty end! I'll see they get it!"
+]
+},
+"building/mine": {
+"man": [
+"If I find a ruby, may I hold it overnight?",
+"Down a mine, nobody can sell me anything! I might get rich!"
+],
+"woman": [
+"Digging up gems and handing them over? Oh, that'll hurt!",
+"I've worn plenty of gems! Now I'll meet them at home!"
+]
+},
+"building/museum": {
+"man": [
+"Does the museum have a little gift stall? It must!",
+"I never throw old things out, I lose them! Is that archaeology?"
+],
+"woman": [
+"I'll tell visitors who wore it, and who was jealous!",
+"I bid on a mummy! I was only waving to a friend!"
+]
+},
+"building/pasture": {
+"man": [
+"Fresh eggs each morning, and nobody charges me? I feel rich!",
+"Clotted cream! You've put me next to the clotted cream!"
+],
+"woman": [
+"Shearing day! Oh, think of all the shawls!",
+"Milk before breakfast, still warm! The dairy's been fibbing to me!"
+]
+},
+"building/pillory-hall": {
+"man": [
+"Couldn't the thralls just pay a fine? I'll lend it!",
+"If overspending broke the rules, I'd live in that pillory!"
+],
+"woman": [
+"Creditors shouted at me in the street. I hate that pillory.",
+"At least let me put a cushion on that pillory!"
+]
+},
+"building/port": {
+"man": [
+"Gold leaf on the prow! Ships deserve gold leaf!",
+"Ships bring all the best cargo! I'll build you ten!"
+],
+"woman": [
+"Can I choose the figurehead? I've seen a beautiful mermaid!",
+"A ship's cabin needs a wardrobe. Two wardrobes!"
+]
+},
+"building/salon": {
+"man": [
+"More wine for the baron! More cake for the baron's dog!",
+"I fell into a countess's fountain! She still invites me!"
+],
+"woman": [
+"Crystal glasses! You can't give a countess a mug!",
+"You'll pay me to gossip with duchesses? In good chairs?"
+]
+},
+"building/scriptorium": {
+"man": [
+"Thick parchment! The kind you feel guilty writing on!",
+"I'll get ink on my cuffs! I'll look so clever!"
+],
+"woman": [
+"Purple ink! Who do I see about purple ink?",
+"My spelling's lavish! I always put extra letters in!"
+]
+},
+"building/shrine": {
+"man": [
+"I always overfill the offering bowl. Ask any priest!",
+"I've prayed before each payday! I'm practically trained!"
+],
+"woman": [
+"Can I give the holy charms away? They're so sweet!",
+"I'll ring the bell, hug them and give them honey!"
+]
+},
+"building/smithy": {
+"man": [
+"Fancy hinges! Nobody ever treats themselves to fancy hinges!",
+"Good steel only! I've been sold the bad kind!"
+],
+"woman": [
+"Engraving! Let me put swirls on the breastplates!",
+"Is there a prettier apron for a smith? I'll order one!"
+]
+},
+"building/tailor": {
+"man": [
+"Me, in a room full of cloth? Oh, you're brave!",
+"Silver buttons on the work shirts! Who'd say no?"
+],
+"woman": [
+"New boots all round! I'll start cutting the leather!",
+"Nobody's leaving my shop in beige!"
+]
+},
+"building/tavern": {
+"man": [
+"Barkeep? Then the next round's on the house!",
+"Must I write down who owes what? I'd rather not!"
+],
+"woman": [
+"Olives! Little dishes of nuts! What a tavern we'll have!",
+"Am I in charge of my own tab now?"
+]
+},
+"building/torture-chamber": {
+"man": [
+"That dark room wants a lamp and a rug, not me!",
+"A torturer? I can't even send back cold soup!"
+],
+"woman": [
+"Spend it on soup for the thralls, not a scary room!",
+"I won't do it! Not for a mountain of hats!"
+]
+},
+"building/tournament-grounds": {
+"man": [
+"Prizes! I've already decided where the cup goes!",
+"I've got the archer's hat already! Green, with a plume!"
+],
+"woman": [
+"I won a goldfish at a fair! I'm practically a marksman!",
+"I'll curtsey to the crowd even if I miss! Especially then!"
+]
+},
+"building/watchtower": {
+"man": [
+"Can I send lemonade down to the thralls from up there?",
+"Me, overseer? I'd give the thralls holidays!"
+],
+"woman": [
+"Thralls work all day and never see a payday? That's awful.",
+"Watch the thralls from up there? I'd be watching the sunset!"
+]
+},
+"building/work-yard": {
+"man": [
+"I've never carried a brick! Do they come in blue?",
+"A tower of bricks! Who'll bet I can't build one?"
+],
+"woman": [
+"I always tip the porter. Now I'm the porter!",
+"I might make one little sand pie when you're not looking!"
+]
+},
+"building/workshop": {
+"man": [
+"No more plain stools! I'm giving them lions' feet!",
+"Coloured glass! Say I can make coloured glass!"
+],
+"woman": [
+"I'll build a cabinet with secret drawers! Then I'll fill it!",
+"Wood shavings! I'm keeping the curly ones!"
+]
+},
+"building/zoo": {
+"man": [
+"I'd pay to see strange beasts, and you're paying me?",
+"Only the best fish for the beasts! I know a fishmonger!"
+],
+"woman": [
+"Woolly toy beasts for the visitors! We'd sell hundreds!",
+"Do the beasts get birthday presents? They will now!"
 ]
 }
 },

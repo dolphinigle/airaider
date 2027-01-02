@@ -20,14 +20,21 @@ public sealed class Inlay : IDisposable
     /// <param name="name">"ribbon-small": a row of quest-ui/pieces.json.</param>
     /// <param name="changed">It is there, or sharper: draw it again.</param>
     /// <param name="large">How many points of the page one of the picture has.</param>
-    public Inlay(KitTools kit, string name, Action changed, float large = .6f)
+    public Inlay(KitTools kit, string name, Action changed, float large = .6f) : this(kit, name, CutOf(kit, name).Size is [var wide, var high] ? new(wide, high) : default, changed, large)
     {
-        Cut cut = kit.Tables.Read<Dictionary<string, Cut>>("quest-ui/pieces")[name];
-        (Whole, _changed) = (new(cut.Size[0], cut.Size[1]), changed);
-        if (cut.Stretch is [var left, var top, var right, var bottom]) (_left, _top, _right, _bottom) = (left, top, right, bottom);
+        if (CutOf(kit, name).Stretch is [var left, var top, var right, var bottom]) (_left, _top, _right, _bottom) = (left, top, right, bottom);
+    }
+
+    /// <summary>A piece of a table of its own, which is never stretched.</summary>
+    /// <param name="whole">How large its picture is.</param>
+    public Inlay(KitTools kit, string name, Vector2 whole, Action changed, float large = .6f)
+    {
+        (Whole, _changed) = (whole, changed);
         _picture = kit.Pictures.Show($"quest-ui/{name}", large);
         _picture.Changed += changed;
     }
+
+    private static Cut CutOf(KitTools kit, string name) => kit.Tables.Read<Dictionary<string, Cut>>("quest-ui/pieces")[name];
 
     /// <summary>How large the picture is.</summary>
     public Vector2 Whole { get; }

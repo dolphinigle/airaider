@@ -1,0 +1,167 @@
+{
+  "after": "The next one",
+  "all": "All",
+  "before": "The one before",
+  "build-first": "Build the {building} to open these pages",
+  "buildings": "Buildings",
+  "chapters": {
+    "buildings": "Buildings",
+    "curios": "Curios",
+    "enemies": "Enemies",
+    "events": "Events",
+    "goods": "Goods",
+    "items": "Items",
+    "map": "Map",
+    "people": "Portraits",
+    "places": "Places",
+    "relics": "Relics",
+    "traits": "Traits"
+  },
+  "events": {
+    "backgrounds": "Backgrounds",
+    "buildings": "Buildings and work",
+    "characters": "Characters",
+    "company": "The company",
+    "enemies": "Enemies and raids",
+    "factions": "Factions",
+    "families": "Families",
+    "goods": "Goods",
+    "huge": "Once in a lifetime",
+    "peoples": "Peoples and bodies",
+    "places": "Places",
+    "quests": "On a quest",
+    "seasons": "Seasons and lands",
+    "thralls": "Thralls",
+    "ties": "Friends and rivals"
+  },
+  "farther": "Farther",
+  "first-page": "This is the first page",
+  "found": "{found} found",
+  "found-of": "{found} / {all}",
+  "holds": {
+    "captive": "A captive",
+    "chest": "A chest",
+    "gate": "A dead end",
+    "gold": "Gold",
+    "goods": "Goods",
+    "healing": "Healing",
+    "hurt": "Everyone hurt",
+    "item": "An item",
+    "recruit": "A recruit",
+    "relic": "A relic",
+    "strength": "An easier fight",
+    "weakness": "A harder fight",
+    "wound": "An injury"
+  },
+  "items": "Items",
+  "large": "See it large",
+  "last-page": "This is the last page",
+  "merc": "Merc",
+  "mercs": "Mercs",
+  "nearer": "Nearer",
+  "newest": "Newest",
+  "one-skill": {
+    "book-of-skill": {
+      "does": "Trains the skill it is about.",
+      "name": "Skill book"
+    },
+    "raise-skill": {
+      "does": "Adds half a star to the skill it is for, up to {star}.",
+      "name": "Raise a skill"
+    }
+  },
+  "page-back": "Page back",
+  "page-next": "Next page",
+  "people": {
+    "catfolk-woman": "Catfolk women",
+    "catfolk-man": "Catfolk men",
+    "dragonkin-woman": "Dragonkin women",
+    "dragonkin-man": "Dragonkin men",
+    "easterner-woman": "Eastern women",
+    "easterner-man": "Eastern men",
+    "elf-woman": "Elf women",
+    "elf-man": "Elf men",
+    "northerner-woman": "Northern women",
+    "northerner-man": "Northern men",
+    "orc-woman": "Orc women",
+    "orc-man": "Orc men",
+    "southerner-woman": "Southern women",
+    "southerner-man": "Southern men",
+    "westerner-woman": "Western women",
+    "westerner-man": "Western men",
+    "wolfkin-woman": "Wolfkin women",
+    "wolfkin-man": "Wolfkin men"
+  },
+  "rank": {
+    "boss": "Boss",
+    "elite": "Elite"
+  },
+  "thrall": "Thrall",
+  "thralls": "Thralls",
+  "tier": "Tier {tier}",
+  "told-ways": "Told {many} ways",
+  "topics": {
+    "families": {
+      "wedding": "Weddings",
+      "expecting": "A child is coming",
+      "birth": "Births",
+      "birthday": "First birthdays",
+      "return": "Grown and home again",
+      "ownbirth": "Your own child"
+    },
+    "huge": {
+      "good": "Good fortune",
+      "bad": "Disasters",
+      "wonder": "Wonders"
+    },
+    "enemies": {
+      "raids": "Raids"
+    },
+    "factions": {
+      "conflicts": "Conflicts and alliances",
+      "favour": "Favour"
+    },
+    "ties": {
+      "friends": "Friends",
+      "bestfriends": "Best friends",
+      "rivals": "Rivals",
+      "swornenemies": "Sworn enemies",
+      "lovers": "Lovers",
+      "engaged": "Engaged",
+      "married": "Married",
+      "formercouple": "Former couples",
+      "siblings": "Siblings",
+      "parentandchild": "Parent and child"
+    },
+    "goods": {
+      "used": "In use",
+      "stores": "In the stores",
+      "made": "What we make"
+    },
+    "thralls": {
+      "all": "All of them"
+    },
+    "buildings": {
+      "the-fort": "The fort"
+    },
+    "quests": {
+      "how-it-went": "How it went"
+    },
+    "company": {
+      "any-week": "Any week",
+      "fame": "Our fame",
+      "epithets": "Epithets",
+      "trouble": "Trouble",
+      "needs": "Needs"
+    }
+  },
+  "traits": {
+    "body": "Body",
+    "height": "Height",
+    "looks": "Looks",
+    "mark": "Marks",
+    "mood": "Mood",
+    "orientation": "Who they love",
+    "personality": "Personality"
+  }
+}

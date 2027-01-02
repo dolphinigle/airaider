@@ -37,7 +37,7 @@ internal sealed partial class KitTrial(Node on, KitTools kit, OpenThings open, s
     private async Task All()
     {
         string[] only = OS.GetCmdlineUserArgs();
-        Func<Task>[] parts = [Buttons, Lists, Tooltips, SavingAndLoading, PopupGoesBack, Start, AGame, AYoungFort, Goals, Fortune, Market, Embassy, MailRoom, SomebodyComesBack, ANewTier, Fame, Vacation, AQuest, AChosenQuest];
+        Func<Task>[] parts = [Buttons, Lists, Tooltips, SavingAndLoading, PopupGoesBack, Start, AGame, AYoungFort, Goals, Journal, Fortune, Market, Embassy, MailRoom, SomebodyComesBack, ANewTier, Fame, Vacation, AQuest, AChosenQuest];
         // Behind --try the parts that are wanted, or all of them.
         foreach (Func<Task> part in parts.Where(part => !parts.Any(one => only.Contains(one.Method.Name)) || only.Contains(part.Method.Name)))
         {

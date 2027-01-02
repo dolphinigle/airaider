@@ -277,7 +277,7 @@
 "Thank you for telling me. Few do."
 ]
 },
-"out/The leader's shout | The front one, as they march": {
+"out/The shout as they leave | Anybody of the squad": {
 "man": [
 "Form up behind me! At once!",
 "Keep my pace! It does not change!",
@@ -2937,24 +2937,52 @@
 "man": [
 "Test me, master. I exceed my old mark.",
 "The old steward would approve of me now.",
-"Heavier duties, at once. I can bear them."
+"Heavier duties, at once. I can bear them.",
+"My limits have moved. I have noted where.",
+"Kindly raise the standard. I have reached it.",
+"Strength, yes. I still close doors gently.",
+"Twelve years of drill, and today I feel it.",
+"Who here is better? I wish to learn from them.",
+"I am quicker, steadier and no less polite.",
+"Pride is permitted for one evening. This evening."
 ],
 "woman": [
 "The drills have become too easy. Add ten more.",
 "I was praised as graceful. Now I am strong.",
-"They said I had reached my limit. Incorrect."
+"They said I had reached my limit. Incorrect.",
+"I no longer shake at the end of the day.",
+"Something in me has settled into place.",
+"Nobody corrected me all week. Not one word.",
+"My old teachers ranked me fourth. They should look again.",
+"Stronger. I checked three times to be certain.",
+"Ask me for something difficult. I would like that.",
+"I do not boast. I merely inform you."
 ]
 },
 "week/I got better at my skill": {
 "man": [
 "My work is cleaner now. Inspect it.",
 "One fault fewer. It had troubled me for years.",
-"Better. Not yet perfect."
+"Better. Not yet perfect.",
+"Progress. Small, but I will take it.",
+"I found the error. It was in my wrist.",
+"Watch closely. There is no hesitation any more.",
+"Might somebody confirm it? I do not trust praise from myself.",
+"It used to take me all morning. No longer.",
+"I am improving, and I intend to continue.",
+"Allow me to do it again. I enjoy it now."
 ],
 "woman": [
 "No wasted movement now. I counted.",
 "May I demonstrate? I have improved.",
-"I repeated it until the mistakes stopped."
+"I repeated it until the mistakes stopped.",
+"There. That is how it was always meant to look.",
+"My teacher used to sigh at this. Not today.",
+"Do you see the difference? I do.",
+"A little better each day. I keep a record.",
+"I went to bed satisfied. That is rare.",
+"Even the difficult part went smoothly.",
+"I have earned a harder exercise, I believe."
 ]
 },
 "week/My training is done": {
@@ -2973,12 +3001,26 @@
 "man": [
 "All lessons attended. I was early.",
 "They say my shoulders are stiff. I practise loosening them.",
-"I recite the week's lessons before I sleep."
+"I recite the week's lessons before I sleep.",
+"I sharpened two pencils. One was for my teacher.",
+"I sat in front, with my hands folded.",
+"How I have missed being corrected.",
+"I have copied out my notes in a fair hand.",
+"There was no homework. I requested some.",
+"Test me on any of it. In any sequence.",
+"I rose whenever my teacher entered. They found it strange."
 ],
 "woman": [
 "May I practise after dark? I will be silent.",
 "One mistake, on the second day. I still blush.",
-"How pleasant to be drilled again."
+"How pleasant to be drilled again.",
+"I did not understand one part. I lay awake over it.",
+"I was the quietest pupil they ever had.",
+"May the lessons continue? I was just improving.",
+"I repeat it while I walk. Forgive the muttering.",
+"I never looked out of the window. Not one time.",
+"They let me ask why. Nobody used to allow that.",
+"Learning is permitted here. I am still surprised."
 ]
 },
 "week/I taught somebody": {
@@ -2997,60 +3039,130 @@
 "man": [
 "The week's work is done. Inspect any corner.",
 "Was it satisfactory, master?",
-"Nothing is left undone. I may sleep now."
+"Nothing is left undone. I may sleep now.",
+"Finished on the last day, at the last bell. Exactly.",
+"I have already laid out my things for Monday.",
+"Routine suits me. This was a good week.",
+"I did the dull parts as carefully as the rest.",
+"You were not disturbed all week. That was my doing.",
+"I find I am tired. It is a correct sort of tired.",
+"Nobody saw me hurry this week. That took some effort."
 ],
 "woman": [
 "All tasks complete. I await the next list.",
 "Was I late at all this week? I believe not.",
-"Did anyone notice? I should like to know."
+"Did anyone notice? I should like to know.",
+"The week is closed. I have written it up.",
+"I rested for nine minutes on Thursday. I confess it.",
+"A nod would be enough. I do not need more.",
+"What may I improve next week? Be frank.",
+"I liked this week. Is that proper to say?",
+"Even on the sixth day, my hands kept their pace.",
+"I thought of a better method. May I use it?"
 ]
 },
 "week/A week without a job": {
 "man": [
 "No duties all week. Did I displease you?",
 "I stood by the door all week. Nobody called.",
-"Please, give me a list. A short one."
+"Please, give me a list. A short one.",
+"My hands are clean. I am ashamed of them.",
+"I inspected things. Nobody had asked for an inspection.",
+"Idle... I do not know where to put my arms.",
+"I kept myself ready all week, in case.",
+"Is there truly nothing to carry? Anything at all?",
+"I caught myself yawning at noon. Disgraceful.",
+"Next week, call me first. I beg of you."
 ],
 "woman": [
 "I have folded my blanket nine times.",
 "I rose at four daily. There was nothing to do.",
-"Somebody told me to enjoy it. How is that done?"
+"Somebody told me to enjoy it. How is that done?",
+"Was my name left off the list by mistake?",
+"I sat down in daylight. It felt like stealing.",
+"I am losing my edge. I can feel it.",
+"Everybody was busy. I kept out of their way.",
+"I counted the hours. There were far too many.",
+"Even my sleep is untidy, after such idle days.",
+"Ring for me. For anything. Even for the window."
 ]
 },
 "week/A week in bed": {
 "man": [
 "Others waited on me. It was unbearable.",
 "I lay straight, master. The sheets are barely creased.",
-"Who did my duties? Were they done properly?"
+"Who did my duties? Were they done properly?",
+"I thanked them for each spoonful. In writing.",
+"I apologise to whoever had to lift me.",
+"The bed is made. I made it from inside.",
+"I healed as instructed. To the letter.",
+"I called out the hours, so as to be useful.",
+"I had not lain down by daylight since childhood.",
+"My legs have forgotten their pace. I will remind them."
 ],
 "woman": [
 "Seven mornings I failed to rise.",
 "I asked to sit up. They refused.",
-"I am a week behind. I will recover it."
+"I am a week behind. I will recover it.",
+"I took my medicine on the hour. All of it.",
+"Being ill is so very disorderly.",
+"The healer called me a good patient. I treasure that.",
+"I dreamt that the bell rang and I lay there.",
+"Forgive my voice. I hardly used it all week.",
+"I learned where each healer's floorboard creaks.",
+"Did anybody need me this week? Tell me truthfully."
 ]
 },
 "week/Came home hurt": {
 "man": [
 "Wounded, master. My duties will not suffer.",
 "I kept my face still. It hurt badly.",
-"The fault was mine. I dropped my guard."
+"The fault was mine. I dropped my guard.",
+"I did not bleed on anything of yours.",
+"One moment of carelessness. I go over it nightly.",
+"Kindly do not stare at it. I am still presentable.",
+"The job was finished first. Then I sat down.",
+"I was taught to fall. Nobody taught me this.",
+"I can still bow. I have tested it.",
+"Use me gently for a few days. I ask reluctantly."
 ],
 "woman": [
 "I returned upright. I insisted on that.",
 "Will it scar? I was always warned against scars.",
-"I reported the wound late. That was wrong of me."
+"I reported the wound late. That was wrong of me.",
+"I did not cry out. Somebody can confirm it.",
+"It is only pain. I have a method for pain.",
+"Please do not think less of me for it.",
+"I cleaned the wound myself, as I was shown.",
+"I was a hair too slow. Just a hair.",
+"Must I be excused from duties? I would rather not.",
+"I said sorry to the one who hit me. Habit."
 ]
 },
 "week/Healed": {
 "man": [
 "The wound is closed. Return me to duty.",
 "I no longer wince. It was unsightly.",
-"It hurt more than I reported. It is healed."
+"It hurt more than I reported. It is healed.",
+"I am whole again. Where am I needed?",
+"You will see no difference in me. I checked.",
+"No more special treatment. It made me uneasy.",
+"I have added what went wrong to my drill.",
+"Mended, and not one duty forgotten. I recited them in bed.",
+"I was afraid you would replace me. I am healed.",
+"The healer found nothing left to treat. I am proud."
 ],
 "woman": [
 "Fully mended. I apologise for the delay.",
 "Excuse me from nothing now, master. I am well.",
-"They advised more rest. I respectfully declined."
+"They advised more rest. I respectfully declined.",
+"It closed evenly. I am rather pleased.",
+"I followed the healer's instructions. All fourteen.",
+"My curtsy is back to its full depth.",
+"I was afraid it would never mend. I hid that.",
+"Is there a form to sign? I am fit.",
+"I owe this company several days. I kept count.",
+"How light I feel. I had grown used to hurting."
 ]
 },
 "week/A better mood | A thrall's fear went down": {
@@ -3081,12 +3193,26 @@
 "man": [
 "My portion was short, master. I only report it.",
 "A little more bread? I ask with shame.",
-"Forgive my stomach. It is not usually heard."
+"Forgive my stomach. It is not usually heard.",
+"I divided my bread into seven. It was not enough.",
+"I smelled the kitchen and walked faster.",
+"An empty stomach must not affect the posture.",
+"Is the larder low, or did I displease the cook?",
+"My hands shook on Friday. That cannot happen again.",
+"I did not touch what was not given to me.",
+"I looked at a crumb for too long today."
 ],
 "woman": [
 "My plate was clean in four bites.",
 "Will there be more next week? I must plan.",
-"I am hungry, master. I apologise for saying so."
+"I am hungry, master. I apologise for saying so.",
+"I made one meal look like two.",
+"My dreams were all of bread, neatly sliced.",
+"I never ask for seconds. This week I nearly did.",
+"I felt faint, and sat down without permission.",
+"Did everybody go short? Then I will not mention it.",
+"I serve better when I am fed. It is simply so.",
+"I tightened my belt by one hole. Neatly."
 ]
 },
 "week/Nothing for their wellbeing | The goods ran out": {
@@ -3165,24 +3291,52 @@
 "man": [
 "We are running short, master. I await orders.",
 "Permit me to keep the count from now on.",
-"The old steward would have noticed this sooner."
+"The old steward would have noticed this sooner.",
+"I have moved what remains to the front.",
+"At this rate, I can name the day it ends.",
+"Take less, all of you. I will start.",
+"A good house never runs out. I was taught that.",
+"Who took the last but one and said nothing?",
+"I check the store each night. Tonight I disliked it.",
+"I would gladly go short, so that you do not."
 ],
 "woman": [
 "I report a shortage. It is not yet serious.",
 "Whom do I inform? I can run there now.",
-"Running out would be my disgrace."
+"Running out would be my disgrace.",
+"I measured what is left. Then I measured it again.",
+"Shelves ought to be refilled at two thirds. Always.",
+"I have stopped using any. That helps a little.",
+"An empty jar makes my stomach turn.",
+"I saw it dwindling. I should have spoken on Tuesday.",
+"How was it allowed to get this low?",
+"No guest must ever notice that we are short."
 ]
 },
 "week/A new building": {
 "man": [
 "I have added the new building to my rounds.",
 "Nobody has ever made a mistake in there. Imagine.",
-"Those new doors will never creak. I promise it."
+"Those new doors will never creak. I promise it.",
+"Who holds the key? It ought to have a hook.",
+"The corners are true. I tested them with a string.",
+"So much space, and no habits in it yet.",
+"May I be the first to sweep it?",
+"I bowed at the threshold. It seemed right.",
+"Somebody built that well. I would like to thank them.",
+"A new building needs a schedule. I have drafted one."
 ],
 "woman": [
 "Which rules apply inside? I wish to learn them.",
 "I can already cross it in the dark.",
-"No scuffs on that new floor, anyone."
+"No scuffs on that new floor, anyone.",
+"It has no dust yet. I intend to keep it so.",
+"I learned the number of windows. All latch firmly.",
+"I felt nervous going in. Everything was so perfect.",
+"Is there a servants' entrance? I looked for one.",
+"The fort grows. I must learn a longer round.",
+"I lay awake, thinking where everything should go.",
+"How proud you must be. Allow me to be, too."
 ]
 },
 "week/A building got better": {
@@ -3201,12 +3355,26 @@
 "man": [
 "The second one will be identical. You have my word.",
 "I wrote down every step, so it can be repeated.",
-"Nobody else here can make it yet. Only I."
+"Nobody else here can make it yet. Only I.",
+"I did not sleep until it was right.",
+"It has no faults. I looked for an hour.",
+"There was no pattern to follow. So I became careful.",
+"Let nobody touch it until you have seen it.",
+"I was trained to copy. This time I began something.",
+"The first attempt went in the fire. Nobody saw it.",
+"My hands did it. My head is still catching up."
 ],
 "woman": [
 "It is done. The first ever made here.",
 "Inspect it, master. Be strict.",
-"I had no instructions. That was frightening."
+"I had no instructions. That was frightening.",
+"What is it to be called? I would not presume.",
+"It matches nothing we have. That worries me slightly.",
+"Whoever makes the next one may ask me how.",
+"To make something new felt almost disobedient.",
+"Do use it. I made it to be used.",
+"I made it from nothing but an idea. Is that allowed?",
+"You have the first one. I wanted you to have it."
 ]
 },
 "week/We finished somebody's order": {
@@ -5729,6 +5897,1218 @@
 "I spoiled good cloth. I will answer for it.",
 "I cut the cloth too short. I wanted to cry.",
 "The thread broke at the last stitch. The very last."
+]
+},
+"leave/mod/blood-moon": {
+"man": [
+"That red moon changes nothing, master. I remain exact.",
+"Red moon. Drills begin an hour earlier.",
+"They are harder to kill under this moon. Concentrate."
+],
+"woman": [
+"Eyes off that red moon. Eyes forward.",
+"That moon is the wrong colour, master. I apologise.",
+"I could not sleep for that red moonlight. Forgive me."
+]
+},
+"leave/mod/bounty-on-an-enemy": {
+"man": [
+"Every bounty coin will reach your hand, master.",
+"A bounty demands clean work.",
+"Is there a receipt for the bounty? There ought to be."
+],
+"woman": [
+"Bounty noted, master.",
+"Who posted the bounty? They must be thanked properly.",
+"They are paying extra for these. Let us deserve it."
+]
+},
+"leave/mod/dread-fog": {
+"man": [
+"Straight backs in the fog, please.",
+"This fog weakens me, master. I am ashamed.",
+"Fog may take my strength. Never my posture."
+],
+"woman": [
+"What the fog leaves of me is yours, master.",
+"I dread this fog. My step will not show it.",
+"Number off in the fog. Nobody is to go missing."
+]
+},
+"leave/mod/enemy-on-the-rise": {
+"man": [
+"They grow stronger. I have doubled my drills.",
+"Such growth is disorderly. We shall correct it.",
+"Their numbers have risen, master. I am prepared."
+],
+"woman": [
+"Who let them multiply? I would be ashamed.",
+"There are more of them now. Leave none out.",
+"More enemies than usual, master. You will not see me tire."
+]
+},
+"leave/mod/faction-s-region": {
+"man": [
+"In their land, let me announce you, master.",
+"We are guests in their homeland. Stand straight.",
+"I hope their great houses notice our manners."
+],
+"woman": [
+"One rude word over there shames the company.",
+"May I rehearse the local manners on you?",
+"I worry that my accent will offend them over there."
+]
+},
+"leave/mod/land-in-danger": {
+"man": [
+"People in danger must not be kept waiting.",
+"Trouble in that countryside, master. I slept fully dressed.",
+"Their trouble came unannounced. Our help will not."
+],
+"woman": [
+"That countryside needs order, master. We shall restore it.",
+"I fear for those villages, master. My hands are steady.",
+"Whoever guards that countryside must be exhausted. We relieve them."
+]
+},
+"leave/mod/land-s-good-week": {
+"man": [
+"They are prosperous there. Be gracious about it.",
+"They pay handsomely this week. Serve them handsomely.",
+"Good fortune made them generous. Our manners must match it."
+],
+"woman": [
+"Wealthy people notice everything. So do I.",
+"No one is to touch their fine things.",
+"In a rich town, nobody forgives a sloppy bow."
+]
+},
+"leave/mod/ambush": {
+"man": [
+"They hope to surprise us. I am never unprepared.",
+"Hidden enemies fidget. Listen for it.",
+"An ambush will find me exactly where I should be."
+],
+"woman": [
+"Silence in the line. They are listening for us.",
+"Should they spring out, master, stand behind me.",
+"Expect the ambush at any step. I do."
+]
+},
+"leave/mod/ethereal": {
+"man": [
+"Mist cannot stand to attention. It offends me.",
+"How firmly does one hit mist? I need a figure.",
+"To hit an enemy and feel nothing... That unsettles me."
+],
+"woman": [
+"Do misty people knock, or drift through doors?",
+"I cannot abide enemies with blurred edges.",
+"If you strike only mist, repeat the stroke."
+]
+},
+"leave/mod/fast": {
+"man": [
+"Such speed. I wonder who trained them.",
+"Quick hands make untidy blows. Watch for the untidy one.",
+"I was timed with a sandglass. Let them be quick."
+],
+"woman": [
+"They are fast. Are they accurate?",
+"Begin before they do. They are very quick.",
+"Nobody has ever called me slow. They shall not."
+]
+},
+"leave/mod/fire-touched": {
+"man": [
+"If I burn, master, I will not cry out.",
+"Scorch marks are a disgrace. Avoid their fists.",
+"Wet your sleeves thoroughly. Their fists carry fire."
+],
+"woman": [
+"Fire in them? It ought to be put out.",
+"Report every burn to me at once.",
+"I have carried hot dishes bare-handed. Let them burn me."
+]
+},
+"leave/mod/frenzied": {
+"man": [
+"Did nobody teach them to stand still?",
+"Frenzy is bad training, master.",
+"They will rave at us. Do not answer them."
+],
+"woman": [
+"Their blows come wildly. Ours come in order.",
+"Such frenzy. I was sent out for less.",
+"I was taught to count to ten. Were they not?"
+]
+},
+"leave/mod/frost-touched": {
+"man": [
+"Exercise your fingers now. Their touch freezes.",
+"Frozen or not, master, my grip will hold.",
+"Frost in their fists? Bow, do not shake hands."
+],
+"woman": [
+"Frozen hands drop things. Mine must not.",
+"Hot bricks for everybody tonight, after all that frost.",
+"I have stood all night in frost. Let them strike."
+]
+},
+"leave/mod/herculean": {
+"man": [
+"So strong, and surely never taught to be gentle.",
+"Might I study how they lift? It must be remarkable.",
+"Giants' strength, and I wager not one can pour tea."
+],
+"woman": [
+"Do not meet that strength. Step aside neatly.",
+"Their strength frightens me, master. It will not show.",
+"They lift carts, I am told. Kindly stay out of reach."
+]
+},
+"leave/mod/hex-skinned": {
+"man": [
+"Wash before supper. Their skin is hexed.",
+"A dark hex, master. It will be removed.",
+"May I see the hex lifted? I like things clean."
+],
+"woman": [
+"I have removed worse stains than a hex.",
+"Dark hexes make me uneasy. I shall proceed.",
+"Should that hex rub off on me, report it immediately."
+]
+},
+"leave/mod/iron-skinned": {
+"man": [
+"Strike the same spot of iron. Exactly the same.",
+"Has anybody checked their iron skin for rust?",
+"Iron skin, master. I will not stop until it breaks."
+],
+"woman": [
+"I envy them that iron skin. Nothing shows.",
+"Iron skin dents. I intend to leave mine in rows.",
+"Keep count of your blows. Iron gives way by numbers."
+]
+},
+"leave/mod/ironclad": {
+"man": [
+"Somebody polishes all that armour. I respect them.",
+"Armoured head to foot. At least they dress properly.",
+"Half our blows are lost on plate. Strike on."
+],
+"woman": [
+"I can unfasten a breastplate in the dark, master.",
+"Armour worn correctly has no gaps. Inspect theirs.",
+"So much steel. Nobody is to rush."
+]
+},
+"leave/mod/mirrored": {
+"man": [
+"No spells without permission. They come back.",
+"They throw back prayers? That is unforgivably rude.",
+"If your spell returns, master, I will step before it."
+],
+"woman": [
+"Whoever casts, announce it. It may return.",
+"Your own magic may strike you. Stand ready.",
+"Healers, pray facing away from them. They send it back."
+]
+},
+"leave/mod/poisonous": {
+"man": [
+"Gloves stay on until the last poisoner is down.",
+"Venom on your blade? Hand it to me by the handle.",
+"If the venom makes me slur, I apologise in advance."
+],
+"woman": [
+"I have memorised the antidotes, master.",
+"If you feel the venom, tell me. Do not be brave.",
+"Who carries the antidote? I want it within reach."
+]
+},
+"leave/mod/radiant-skinned": {
+"man": [
+"They shine beautifully. It must still be broken.",
+"Who polished them to such a shine? I am impressed.",
+"They wear a holy light. I feel underdressed."
+],
+"woman": [
+"Do not squint at their light. Stand properly.",
+"I have never struck anything holy. Forgive me.",
+"A blessing on our enemies? There must be some mistake."
+]
+},
+"leave/mod/regenerating": {
+"man": [
+"Their wounds close, master. I will reopen them.",
+"They undo our work as we finish it. Intolerable.",
+"If only I recovered as promptly as their wounds do."
+],
+"woman": [
+"Finish each one completely. They heal.",
+"No admiring your own blow. The cut is already closing.",
+"They close up like a good seam. I am envious."
+]
+},
+"leave/mod/resistant": {
+"man": [
+"They shrug at a blow? I was punished for shrugging.",
+"They barely feel us. Kindly insist.",
+"Half my effort, wasted on them. I shall double it."
+],
+"woman": [
+"Only half will reach them. Make it perfect.",
+"Half of every blow fails, master. Please do not blame me.",
+"My best work, and they will hardly feel it."
+]
+},
+"leave/mod/storm-touched": {
+"man": [
+"A shock may make me twitch. Forgive me, master.",
+"Lightning in them. Grip whatever you carry.",
+"Struck by lightning, I would still stand straight."
+],
+"woman": [
+"Not even lightning makes me drop a tray.",
+"I was trained through thunderstorms. Nobody covered their ears.",
+"Lightning is so sudden. I prefer to be notified."
+]
+},
+"leave/mod/strong": {
+"man": [
+"I was chosen for my balance. They will test it.",
+"Heavy hitters tire early. I was trained for late hours.",
+"Should they dent my posture, kindly tell me."
+],
+"woman": [
+"All bruises will be seen to tonight, master.",
+"So much force, and no finish. I expect better blows.",
+"I was praised for taking a fall. Today may require it."
+]
+},
+"leave/mod/thorns": {
+"man": [
+"Somebody should have pruned them long ago.",
+"They are all thorns, master. My hands are yours.",
+"How does one approach a thorny enemy? I was never taught."
+],
+"woman": [
+"I arranged roses daily. Thorns do not trouble me.",
+"Tweezers will be ready tonight. For the thorns.",
+"One does not embrace a guest like that. Thorns everywhere."
+]
+},
+"leave/mod/tough": {
+"man": [
+"Tough enemies. I can stand until dawn.",
+"Twice the usual time, master. I have adjusted the schedule.",
+"They will not fall quickly. Breathe evenly."
+],
+"woman": [
+"Slow to fall, are they? I never leave early.",
+"Supper will be late, master. They are tough. Forgive me.",
+"Nobody sighs when they refuse to fall. I will hear."
+]
+},
+"leave/mod/undying": {
+"man": [
+"Dead, and on their feet again? Most irregular.",
+"When they rise again, master, I will be waiting.",
+"Having to kill them again suggests we were careless."
+],
+"woman": [
+"It is not done until they die twice.",
+"Stay in formation after they fall. They get up.",
+"They rise as good as new? I envy them."
+]
+},
+"leave/mod/vampiric": {
+"man": [
+"Do they wipe their mouths after drinking blood?",
+"Refuse them politely, then firmly. Not one drop.",
+"I was bled by a doctor. I did not fidget."
+],
+"woman": [
+"Drinking from people's necks. Who raised them?",
+"Drained or not, I report for duty at dawn.",
+"Being drunk from frightens me. I will manage."
+]
+},
+"leave/odd/alchemy": {
+"man": [
+"Measure twice, alchemists. A drop is a drop.",
+"Powders are to be poured, never tipped.",
+"Write the name on it, alchemists, then fill the bottle."
+],
+"woman": [
+"No bubbling without supervision, please.",
+"Call out the ingredients. I will repeat them exactly.",
+"A wrong powder once cost me a week's sleep."
+]
+},
+"leave/odd/animal-handling": {
+"man": [
+"Even a horse deserves a proper good morning.",
+"Animals sense nerves. Mine are in order.",
+"Teach the beast one command. Then repeat it daily."
+],
+"woman": [
+"Feed the beasts on the hour, handlers.",
+"Geese never once obeyed me. It still hurts.",
+"I envy a well-trained dog. So sure of itself."
+]
+},
+"leave/odd/artistry": {
+"man": [
+"Dancers, be on the beat. Not near it.",
+"I can turn pages for the musicians. Silently.",
+"They taught me one waltz. I know it perfectly."
+],
+"woman": [
+"Tune your strings in private, musicians.",
+"Have the actors learned their lines? All of them?",
+"Dancers, point your toes until it hurts. Then smile."
+]
+},
+"leave/odd/athletics": {
+"man": [
+"Runners, arrive with your breath under control.",
+"Lift with a straight back. Lower without a sound.",
+"I climbed servants' stairs all day. I can climb."
+],
+"woman": [
+"Nothing heavy is to be dragged. Lift it.",
+"Am I permitted to run? Indoors I never was.",
+"Climbers, test your grip now. Nobody dangles on my watch."
+]
+},
+"leave/odd/cooking": {
+"man": [
+"Taste first, cooks. Only then the salt.",
+"Serve it hot or do not serve it.",
+"One cold soup still haunts me. Warm the plates."
+],
+"woman": [
+"Cooks, tell me the minute it is ready.",
+"A sauce once curdled in my care. Never again.",
+"Let me carry the dishes. They will arrive perfect."
+]
+},
+"leave/odd/crafting": {
+"man": [
+"Hand me the nails. I sort them by length.",
+"A crooked shelf kept me awake once. Build straight.",
+"Sand the underside too, carpenters. I always look there."
+],
+"woman": [
+"No door we hang will squeak. I promise.",
+"Sweep up your sawdust as you go, builders.",
+"Name the plank you need. I will fetch exactly that."
+]
+},
+"leave/odd/doctor": {
+"man": [
+"The sick should never have to ring twice.",
+"Doctors, your instruments will be laid out in order.",
+"Bitter medicine is swallowed first and discussed later."
+],
+"woman": [
+"Bandages are to be folded, not stuffed.",
+"Close doors softly around the sick, please.",
+"I can change a sickbed with the patient in it."
+]
+},
+"leave/odd/intimidation": {
+"man": [
+"Frighten them quietly, please. Shouting is untidy.",
+"Am I to scowl, or only to look disappointed?",
+"One raised eyebrow from my old steward emptied rooms."
+],
+"woman": [
+"Practise the cold stare. Do not blink.",
+"I can say good evening so that people leave.",
+"Raising my voice feels wrong. Must I frighten people?"
+]
+},
+"leave/odd/leadership": {
+"man": [
+"Me, give the orders? The thought makes me dizzy.",
+"Whoever commands today, I answer to you at once.",
+"Clear orders, please. I carry them out as spoken."
+],
+"woman": [
+"Leaders, lower your voices. People will lean in.",
+"Who leads, and who is second? I like it settled.",
+"To be commanded well is a pleasure. Somebody lead."
+]
+},
+"leave/odd/lore": {
+"man": [
+"Turn old pages from the corner. Never lick them.",
+"Was the book of household rules ever as old as these?",
+"Somebody wrote those legends by candle. Not one blot. Magnificent."
+],
+"woman": [
+"I can recite forty kings in order. Test me.",
+"Do the old histories mention who served the kings?",
+"Which king dismissed his servants? I skip that chapter."
+]
+},
+"leave/odd/mining": {
+"man": [
+"Give me a spade and a measurement.",
+"Dig the tunnel straight, or dig it again.",
+"Wipe your feet, even coming out of a mine."
+],
+"woman": [
+"Stack the broken stone neatly, miners.",
+"Earth under my nails all day... I must bear it.",
+"Underground nobody sees good work. I do it anyway."
+]
+},
+"leave/odd/nature": {
+"man": [
+"Plant in rows, please. Seeds deserve order.",
+"Which root is which? I refuse to guess.",
+"Weeds do as they please. I cannot understand them."
+],
+"woman": [
+"Cut the stems at an angle, gatherers.",
+"One fern was mine to water. It never drooped.",
+"Shake the soil off before you bring me roots."
+]
+},
+"leave/odd/negotiation": {
+"man": [
+"Bargain politely. We can refuse politely, too.",
+"Let me pour while you bargain. It softens people.",
+"I was bargained over once. I kept my chin up."
+],
+"woman": [
+"To name a price aloud... I would blush.",
+"Tell me your lowest price. I will keep silent.",
+"Never show them you want it, bargainers. I never do."
+]
+},
+"leave/odd/roguery": {
+"man": [
+"I know how floorboards creak. Follow me, thieves.",
+"Locks should be left as they were found, thieves.",
+"Oil the lock first, thieves. A squeak is unforgivable."
+],
+"woman": [
+"Servants pass unnoticed. Walk like one, thieves.",
+"Stealing shames me. I will do it neatly.",
+"Thieves, put back whatever you move. People notice."
+]
+},
+"leave/odd/smithing": {
+"man": [
+"Hammer evenly, smiths. I will keep count.",
+"One bent spoon ruins a set. Straighten it, smiths.",
+"Metal that gives in the wrong place... I shudder."
+],
+"woman": [
+"Will you sign your work, smiths? I would.",
+"Rather a blistered hand than a crooked hinge.",
+"File it until silk glides over without catching."
+]
+},
+"leave/odd/survival": {
+"man": [
+"Even in the wild, we rise at five.",
+"Rain is due, trackers? At what hour exactly?",
+"A tent can have neat corners. Leave it to me."
+],
+"woman": [
+"No bell to wake us in the wild. I worry.",
+"Show me the snare knot once. Once is enough.",
+"Mud, leaves, and nobody to announce us. Dreadful."
+]
+},
+"leave/odd/tailoring": {
+"man": [
+"Twelve stitches to the inch, tailors. No fewer.",
+"Loose threads are to be cut, never pulled.",
+"A missing button kept me in disgrace all winter."
+],
+"woman": [
+"Measure the sleeve again. Somebody must wear it.",
+"I thread a needle in the dark. First try.",
+"Tailors, make the inside as neat as the outside."
+]
+},
+"leave/odd/catfolk": {
+"man": [
+"Be on time, catfolk. I beg you.",
+"The client said catfolk. Catfolk it will be.",
+"Catfolk are born silent. Mine took years of practice."
+],
+"woman": [
+"Do catfolk ever come when called? Extraordinary.",
+"Catfolk do as they like. It makes me nervous.",
+"May I ask a catfolk how they enter a room unheard?"
+]
+},
+"leave/odd/dragonkin": {
+"man": [
+"Dragonkin, how are your vaults dusted?",
+"How does one announce a dragonkin? Loudly?",
+"Dragonkin pride I understand. Mine is simply quieter."
+],
+"woman": [
+"Enter first, dragonkin. I will hold the door.",
+"I would be proud to carry a dragonkin's cloak. Properly lifted.",
+"One does not hurry dragonkin. One clears the path."
+]
+},
+"leave/odd/easterner": {
+"man": [
+"Easterners, who corrects your teachers?",
+"At last, Easterners. People who fold things properly.",
+"I would have loved an Eastern school. Such rules."
+],
+"woman": [
+"Easterners, may I watch your drill? Only watch.",
+"Easterners wake before me. I find that hard.",
+"Does the old Empire have a rule for sneezing?"
+]
+},
+"leave/odd/elf": {
+"man": [
+"Elves speak so little. I find it restful.",
+"Will the elves tell me if I bow too fast?",
+"A servant to elves would never finish training. How wonderful."
+],
+"woman": [
+"Do not hurry the elves. Announce them.",
+"An elf's silence I can answer correctly. With silence.",
+"Do centuries cure a person of mistakes, elves?"
+]
+},
+"leave/odd/northerner": {
+"man": [
+"Who sets the table on a longship?",
+"Northerners, do you row in time? I could count.",
+"Winter taught you, Northerners. I had a steward."
+],
+"woman": [
+"Nobody complains in the North, I hear. Excellent.",
+"A handshake, Northerners. No clapping on the back.",
+"Northerners drink from horns. However does one put them down?"
+]
+},
+"leave/odd/orc": {
+"man": [
+"How does the Horde line up? By size?",
+"Orcs, knock before you enter. A small knock.",
+"So loud, the orcs, and never scolded. Imagine."
+],
+"woman": [
+"I was trained to whisper. Orcs alarm me.",
+"Tell me the proper greeting for an orc chief.",
+"Orcs slam doors, I hear. I will be at the hinges."
+]
+},
+"leave/odd/southerner": {
+"man": [
+"Southerners, noon means noon to the client.",
+"Islanders embrace strangers. Where do I put my arms?",
+"Decks scrubbed at dawn. Southerners, I approve."
+],
+"woman": [
+"Speak one after another, Southerners. Please.",
+"Southerners laugh with their mouths open. I never dared.",
+"Southerners, is it rude to refuse a dance? I must know."
+]
+},
+"leave/odd/westerner": {
+"man": [
+"Seat Westerners by rank. I know the order.",
+"Your titles in full, knights. I will announce them.",
+"A Western squire sleeps across the door. I approve."
+],
+"woman": [
+"A duke before a count, Westerners. Am I right?",
+"My curtsy was learned for Western courts. At last.",
+"Western butlers are the ones I measure myself against."
+]
+},
+"leave/odd/wolfkin": {
+"man": [
+"Wolfkin follow the pack without a word. Beautiful.",
+"Who eats first in a wolfkin pack? Tell me.",
+"A wolfkin hears the whistle first. I come a close second."
+],
+"woman": [
+"Walk in order of rank, wolfkin. You know how.",
+"Ears up, wolfkin. Good posture begins there.",
+"Wolfkin, who corrects the young ones? Kindly, I hope."
+]
+},
+"leave/land/desert": {
+"man": [
+"Water at noon and at dusk. Not between.",
+"Sand in the salt cellar... I dread it already.",
+"I can go a day unwatered. I was timed.",
+"Do we greet other caravans first, or wait?",
+"A dry throat is no excuse for croaking, desert or not."
+],
+"woman": [
+"Rake a dune and the wind ruins it. Heartbreaking.",
+"My portion of water is yours, master.",
+"Even footprints, all of you. Sand records everything.",
+"Will the desert sun forgive long sleeves?",
+"Cold nights, those dunes. I will warm your blanket."
+]
+},
+"leave/land/forest": {
+"man": [
+"Do not snap twigs. It sounds careless.",
+"All those fallen leaves, and nobody appointed to sweep.",
+"Birds begin at four. I approve of birds.",
+"Trees growing anywhere at all. Who allowed it?",
+"I will memorise each tree we turn at."
+],
+"woman": [
+"Does any forest bird sing on the hour?",
+"Brush the moss off when we arrive.",
+"Duck under the branches. Never break them.",
+"Roots across a path would not pass inspection.",
+"Burrs, sap, cobwebs. The forest has no regard for anyone."
+]
+},
+"leave/land/hills": {
+"man": [
+"Nobody puffs at the hilltop. We arrive composed.",
+"Sheep keep a better line than we do.",
+"Uphill or down, my pace is the same.",
+"Up, down, up again. Like answering bells.",
+"From the highest hill, I will check our route."
+],
+"woman": [
+"A shepherd whistles, and they come. I understand them.",
+"Green slopes make me want to run. I will not.",
+"Grass stains on the first slope? Unthinkable.",
+"Equal distances, uphill and down. No bunching.",
+"Close the gates behind us. Those hills are full of sheep."
+]
+},
+"leave/land/jungle": {
+"man": [
+"Insects may land on me. I will not slap.",
+"Something shrieks there all night. Has nobody complained?",
+"Hold the creepers aside for whoever follows.",
+"Jungle damp ruins paper. Give me your letters.",
+"A jungle has never been trimmed. I feel faint."
+],
+"woman": [
+"In that wet heat, sit, and I will fan you.",
+"I jump at insects. Kindly do not look.",
+"Sweat quietly, all of you. It is only a jungle.",
+"Spiders in the bedding? I will check it twice.",
+"Wring out your socks at noon. Jungles rot them."
+]
+},
+"leave/land/marsh": {
+"man": [
+"Mud to the knees, and still we keep formation.",
+"If I sink, I will report it calmly.",
+"Frogs all night, and no two in time.",
+"Midges do not excuse scratching in company.",
+"Lay reeds over the mud for the master."
+],
+"woman": [
+"Lift your feet cleanly. No squelching.",
+"Black water. How does one tell if it is clean?",
+"Losing a shoe in the mud would finish me.",
+"I was sent to cut reeds at dawn. Use me.",
+"Who will forgive our muddy footprints afterwards?"
+]
+},
+"leave/land/mountains": {
+"man": [
+"Drop nothing up there. It falls a long way.",
+"In thin air, keep your replies short.",
+"On a narrow ledge, who gives way to whom?",
+"I was told never to look down. I never do.",
+"Snow on the peaks, never swept. It must be magnificent."
+],
+"woman": [
+"Rope knots will be checked by me. Twice.",
+"Heights make my knees tremble. My face will not.",
+"Mountain echoes answer back. I never did.",
+"Even breathless up there, I will say yes, master.",
+"Even goats place their feet with care up there. Observe them."
+]
+},
+"leave/land/plains": {
+"man": [
+"On the plains we are seen for miles. Look tidy.",
+"A thousand paces of grass, then a thousand more. I count.",
+"No corner for miles to hide a yawn. Good.",
+"No hedge, no wall, no door to hold for anyone.",
+"Grass to the horizon, all one height. Who keeps it?"
+],
+"woman": [
+"Nowhere to withdraw to on a plain. I feel exposed.",
+"Call me from any distance. Flat ground carries sound.",
+"The wind combs that grass one way. I like it.",
+"No trees to count. I will count the clouds.",
+"With nothing to hide behind, one must simply behave."
+]
+},
+"leave/land/riverlands": {
+"man": [
+"Cross the bridges in pairs. No dawdling.",
+"At the ford, I will carry you across, master.",
+"Is river water fit for tea? I will test it.",
+"Bid the millers good day. All of them.",
+"Wring yourselves out after the ford. Nobody marches dripping."
+],
+"woman": [
+"Fields in neat strips. My heart lifts.",
+"Does one bow to a miller? I was never told.",
+"I can cross a ford with a full jug.",
+"All those streams. I keep listening for something spilt.",
+"Let the ferryman finish speaking. Then we board, in pairs."
+]
+},
+"leave/land/savanna": {
+"man": [
+"Do lions keep regular hours?",
+"Herds drink in turn, I hear. Quite correct.",
+"Dust from the herds. Swallow, then speak clearly.",
+"Lions eat in order of rank. I find that reassuring.",
+"Dry grass burns. I will carry the embers covered."
+],
+"woman": [
+"Tall grass hides lions. I will walk ahead of you.",
+"Elephants never forget an instruction. Nor do I.",
+"I long to see a herd turn all together.",
+"No fanning yourselves out there. Bear the heat gracefully.",
+"Zebras, and no two striped alike. It troubles me."
+]
+},
+"leave/land/taiga": {
+"man": [
+"Endless pines, all dressed alike. It calms me.",
+"Will somebody have swept the snow from the path?",
+"Pine needles catch quickly. I need one spark only.",
+"So quiet, those pines. Even my breathing must be softer.",
+"Wolves may wait outside the firelight. No nearer."
+],
+"woman": [
+"The dark between pines frightens me. I will go anyway.",
+"Fresh snow under the pines. It seems rude to tread there.",
+"Lower your voices among the pines. Snow falls at a shout.",
+"I would sweep the taiga, if somebody showed me its edge.",
+"Pine resin never washes out. Touch nothing, lean on nothing."
+]
+},
+"leave/land/tundra": {
+"man": [
+"White to the horizon. One crumb would be noticed.",
+"I will walk on your windward side, master.",
+"Cold toes are no excuse for stamping.",
+"Ice in the washbasin. We wash regardless.",
+"Nothing on the tundra to tidy. What will I do?"
+],
+"woman": [
+"Snow laid smooth as a tablecloth. I long for it.",
+"Teeth are not to chatter. Close your mouths.",
+"Tea freezes on the tundra. I will pour faster.",
+"Tent pegs in frozen ground? I have been practising.",
+"That wind will howl. I will still hear you."
+]
+},
+"leave/land/volcanic": {
+"man": [
+"Does a volcano give notice? It ought to.",
+"Ash falls, I sweep, ash falls. I am prepared.",
+"Hot ground. Nobody is to hop.",
+"Let me test the hot rock with my own foot.",
+"Smoke makes my eyes water. I am not crying."
+],
+"woman": [
+"Ash on white linen... I dreamt of it.",
+"Lava keeps its own pace. I find it dignified.",
+"Turn aside to cough when the smoke comes.",
+"I was punished for one cinder. Now a whole volcano.",
+"Nothing of yours will fall in the lava. I promise."
+]
+},
+"leave/land/wasteland": {
+"man": [
+"Salute the old battlefield as we pass.",
+"Whoever held those broken walls did their duty.",
+"Grey dust on grey dust. Where would one begin?",
+"No birds, no bells. How will I tell the hour?",
+"Give me a year and a broom out there."
+],
+"woman": [
+"Did anybody call the roll after that old battle?",
+"I fear a dead land. Nobody there needs anything.",
+"Speak low among the ruins. Somebody served there.",
+"I would plant one row in that grey ground. Neatly.",
+"Nobody has said good morning there in years. I might."
+]
+},
+"leave/land/waterside": {
+"man": [
+"High tide keeps a fixed hour. How sensible.",
+"Gulls steal from plates. Not from one I carry.",
+"Coil the ropes on any boat we board.",
+"Salt air tarnishes buttons by evening. I came prepared.",
+"Boats make me ill. Nobody is to know."
+],
+"woman": [
+"May I look at the waves for one minute?",
+"Shake the beach off your boots outside the tent.",
+"Gulls scream like guests kept waiting.",
+"Arrange your shells by size, if you must collect them.",
+"The sea wipes the shore clean twice daily. Perfect."
+]
+},
+"building/alchemy-lab": {
+"man": [
+"The laboratory, master? Labels will face the front.",
+"How long does soap cure? I want the exact day."
+],
+"woman": [
+"At once, master. Acid on the lowest shelf, always.",
+"I will record each elixir, the failures too."
+]
+},
+"building/apothecary": {
+"man": [
+"Yes, master. Salves sealed, dated and listed by ailment.",
+"A wrong dose is unforgivable. I will weigh each potion thrice."
+],
+"woman": [
+"Medicine tea steeps nine minutes. I need no clock.",
+"Nobody will ever wait for a bandage again, master."
+]
+},
+"building/armory": {
+"man": [
+"Quartermaster... You trust me with the finest blades. Thank you.",
+"Each spear at the same angle, master. Consider it done."
+],
+"woman": [
+"No fingerprints on the shields. Not even yours, master.",
+"Rust begins at the hilt. I will begin there, too."
+]
+},
+"building/atelier": {
+"man": [
+"Tell me the pattern, master. The rug will match it.",
+"To invent a picture myself? Nobody ever asked that of me."
+],
+"woman": [
+"May an artist sign a figurine? I would not presume.",
+"Clay remembers a thumb. I will wear no rings."
+]
+},
+"building/bathhouse": {
+"man": [
+"Towels warmed, soap cut square, eyes lowered. Yes, master.",
+"The bathwater will be the same heat at any hour."
+],
+"woman": [
+"What is said in the bath, I never heard.",
+"How hot do you take your bath? To the degree."
+]
+},
+"building/brewery": {
+"man": [
+"Mead cannot be hurried. Neither can I, where it matters.",
+"Yes, master. The casks will be turned at six daily."
+],
+"woman": [
+"I will know your wine by its scent, master.",
+"One dirty barrel spoils a brewing. Mine will gleam."
+]
+},
+"building/colosseum": {
+"man": [
+"A gladiator salutes first. I will salute perfectly.",
+"Do you wish a quick victory, master, or an elegant one?"
+],
+"woman": [
+"I was raised to go unnoticed. Now a crowd will cheer.",
+"If I fall in the arena, I will fall correctly."
+]
+},
+"building/common-room": {
+"man": [
+"Entertain them? Is there a list of approved jokes?",
+"Their pipes lit, their cushions turned. Then music, master."
+],
+"woman": [
+"I know eleven card games and all their rules.",
+"Laughter cannot be drilled. I worry about this post, master."
+]
+},
+"building/dormitory": {
+"man": [
+"Forty beds by nine o'clock? I prefer eight.",
+"Snoring will be turned gently onto its side."
+],
+"woman": [
+"Somebody dropped crumbs in a bed? I will not ask who.",
+"A bed should be warm by ten. I have bricks."
+]
+},
+"building/embassy": {
+"man": [
+"Foreign lords will hear your words, and nothing of mine.",
+"May an envoy sit, if the prince insists? Advise me."
+],
+"woman": [
+"Which lands dislike which? I must never seat them together.",
+"Your letters will arrive sealed, dry and uncreased."
+]
+},
+"building/farm": {
+"man": [
+"Do carrots come in one size? They ought to.",
+"Beans climb to the left. I will see they all do."
+],
+"woman": [
+"I will wake the field hands. No, I will wake earlier.",
+"Flax, grain, fruit. Ripe is a date, not a guess."
+]
+},
+"building/garden": {
+"man": [
+"I will rake the gravel again after each guest.",
+"Tulips at attention by spring. You have my word."
+],
+"woman": [
+"Roses open when they like. I must learn to forgive that.",
+"The lawn edge will be cut with scissors. I insist."
+]
+},
+"building/guild-hall": {
+"man": [
+"Give me the keys to the hall. Nothing will go missing.",
+"Torches lit by dusk, benches in line. The hall is ready."
+],
+"woman": [
+"I know where each of them prefers to sit, master.",
+"A hall runs well when nobody notices the steward."
+]
+},
+"building/hunter-s-lodge": {
+"man": [
+"How many mushrooms, exactly? I dislike bringing nearly enough.",
+"I know how to wait unseen. The deer will not know."
+],
+"woman": [
+"A hunter sits motionless for hours. So does a good maid.",
+"No torn hides, master. One clean shot or none."
+]
+},
+"building/infirmary": {
+"man": [
+"Your wounded will lie in clean beds tonight, master.",
+"Hot water, clean linen, a low voice. The wounded need little."
+],
+"woman": [
+"I will check the wounded hourly. Sleep is not required.",
+"A crooked scar would be my fault. I will stitch evenly."
+]
+},
+"building/kitchen": {
+"man": [
+"Soup is skimmed until it is clear. No exceptions.",
+"Knives sharpened, pots scoured, apron tied. What is for dinner?"
+],
+"woman": [
+"The bread will be sliced to one thickness, master.",
+"Who likes onions, who does not? I will learn everybody's taste."
+]
+},
+"building/laundry": {
+"man": [
+"Shirts returned by evening, master. To the right owner.",
+"A scorched shirt would haunt me. I will test the heat first."
+],
+"woman": [
+"I can iron a pleat so it lasts a week.",
+"Somebody has been folding shirts in thirds? That ends today."
+]
+},
+"building/library": {
+"man": [
+"Silence in the library, master. I will enforce it kindly.",
+"Is the catalogue complete? I will not sleep until it is."
+],
+"woman": [
+"A librarian who whispers. I have trained for nothing else.",
+"A torn page will be mended so that you cannot find it."
+]
+},
+"building/mage-tower": {
+"man": [
+"Spells must be pronounced exactly? Then I am your man.",
+"Runes have a stroke order? Good. I dread the free kind."
+],
+"woman": [
+"Magic obeys rules, master. I find that very comforting.",
+"Essences go in stoppered jars. Nothing magical will escape me."
+]
+},
+"building/mess-hall": {
+"man": [
+"No plate will reach them cold. You have my word.",
+"I serve, I withdraw, I watch for empty cups."
+],
+"woman": [
+"Two hundred bowls, and I will remember who wanted salt.",
+"They will never have to ask for bread, master."
+]
+},
+"building/mine": {
+"man": [
+"Ore to the left, coal to the right. Never mixed.",
+"Is there a proper way to swing a pick? Teach me."
+],
+"woman": [
+"Gems counted at the shaft, and counted again above.",
+"Salt for your table, dug by me. That is an honour."
+]
+},
+"building/museum": {
+"man": [
+"Old things, kept exactly as they were. I understand that.",
+"Soft brush, slow strokes, no talking. Old things need calm."
+],
+"woman": [
+"A crack in an old pot is history. I may not mend it?",
+"Visitors ask questions. I will learn all the answers by Sunday."
+]
+},
+"building/pasture": {
+"man": [
+"Milking at five, master. The cows will learn punctuality.",
+"Sheep will be counted at dawn and dusk. And at noon."
+],
+"woman": [
+"Eggs wiped, sorted, and on your table while still warm.",
+"Goats have never read the rules. I will be patient."
+]
+},
+"building/port": {
+"man": [
+"A ship for you, master, with every nail in line.",
+"One careless plank drowns a crew. I cannot be careless."
+],
+"woman": [
+"Sails folded in eighths. It is the only way.",
+"Tar under the nails... I will bear it for your ships."
+]
+},
+"building/salon": {
+"man": [
+"Dukes, duchesses, their cousins. I know all the forms of address.",
+"Let noble guests win at cards, master? By how much?"
+],
+"woman": [
+"At last, guests who know what a curtsy is for.",
+"The perfume should arrive after the guest, never first."
+]
+},
+"building/scriptorium": {
+"man": [
+"Margins of two fingers, master. On all pages.",
+"A blot, and I begin the book again. Happily."
+],
+"woman": [
+"I copy exactly what is written. Even the errors, master?",
+"My handwriting was corrected for six years. It is ready."
+]
+},
+"building/shrine": {
+"man": [
+"Prayers at the same minute daily. The gods may rely on me.",
+"I know how to kneel, master. I will teach them."
+],
+"woman": [
+"May I pray that I never disappoint you?",
+"I know how to light incense and then disappear."
+]
+},
+"building/smithy": {
+"man": [
+"Steel is heated, struck, corrected. I know how it feels.",
+"Nails all one length. Count them, if you wish."
+],
+"woman": [
+"Soot on my face until evening... As you command, master.",
+"A hinge from my anvil will never dare to squeak."
+]
+},
+"building/tailor": {
+"man": [
+"Hold still, master, when I measure you. Breathe out.",
+"Boots in pairs that truly match. You will see."
+],
+"woman": [
+"No hem leaves my table uneven. I would unpick it all.",
+"The lining matters most. Nobody checks it. I do."
+]
+},
+"building/tavern": {
+"man": [
+"A full mug, no foam on the counter. Yes, master.",
+"Must I call last orders loudly? I could ring a bell."
+],
+"woman": [
+"Drunkards will be helped to the door, and thanked for coming.",
+"Their usual drink will be poured as they walk in."
+]
+},
+"building/tournament-grounds": {
+"man": [
+"The centre of the target, master. Was there another place?",
+"A crowd coughs just as one shoots. I have prepared for it."
+],
+"woman": [
+"If an arrow lands a finger wide, I practise until dark.",
+"I would hand you the prize, master. It is yours."
+]
+},
+"building/work-yard": {
+"man": [
+"Bricks stacked in tens, master, edges flush. At once.",
+"No yard is too low for good service."
+],
+"woman": [
+"Water carried in, not a drop on the path.",
+"Firewood split evenly, bark side down. It is a pleasure."
+]
+},
+"building/workshop": {
+"man": [
+"Measured twice, cut once, sanded until you approve, master.",
+"A chair of mine will not wobble. I will sit and check."
+],
+"woman": [
+"Glass without one bubble. Is that possible? It must be.",
+"I have waited on tables all my life. Now I build them."
+]
+},
+"building/zoo": {
+"man": [
+"Strange beasts, fed to the minute. They will trust that, master.",
+"Does the beast prefer to be greeted, or ignored?"
+],
+"woman": [
+"Are the beasts to bow to visitors? I can try.",
+"I bring supper to cages now. I know how it is welcomed."
 ]
 }
 },

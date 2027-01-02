@@ -289,7 +289,7 @@
 "Mm. Tell me again when I've counted the rations."
 ]
 },
-"out/The leader's shout | The front one, as they march": {
+"out/The shout as they leave | Anybody of the squad": {
 "man": [
 "March! We're not paid to stand about!",
 "Move! We've daylight now, and lamp oil's dear!",
@@ -3057,12 +3057,26 @@
 "man": [
 "Don't hire anybody new. I can do more now.",
 "Stronger! And nobody sent me a bill.",
-"Nobody would hire me at fifteen. Look at me now!"
+"Nobody would hire me at fifteen. Look at me now!",
+"Same old crusts, more muscle. Where does it come from?",
+"I lifted my strongbox with one hand. One!",
+"Will I need more food, being stronger? That worries me.",
+"Let a thief try my door now!",
+"I thought I was past my best. I'd budgeted for it.",
+"Look at that, I've grown. Like interest.",
+"Don't clap. Put it in my wages."
 ],
 "woman": [
 "I'm stronger! Can it be lost again?",
 "How much stronger? Exactly, please. I like to know.",
-"All that hard practice, and none of it wasted."
+"All that hard practice, and none of it wasted.",
+"I'm stronger. So what do I get for it?",
+"Who else got better this week? Are they paid more?",
+"Better than ever, and still in my old boots!",
+"I was always the one paid least. Look at me now.",
+"I don't tire so soon. That's hours saved!",
+"Try and take something from me now. Go on.",
+"I want this in the books. With the date."
 ]
 },
 "week/I could, but my heart isn't in it | Morale too low to level": {
@@ -3093,12 +3107,26 @@
 "man": [
 "Same work, less waste. I'm getting better!",
 "Finished before dark. I didn't even need the lamp!",
-"See that? Hardly any scraps this time."
+"See that? Hardly any scraps this time.",
+"Years, that took me. Years are dear.",
+"It comes right the first time now. Lovely.",
+"Don't spread it about that I've improved. They'll want favours.",
+"Should I ask more for my work now? I think so.",
+"My old master said I'd never be worth a penny.",
+"Test me! I'd bet a copper on it. Nearly.",
+"I've stopped ruining things. You can't imagine the relief."
 ],
 "woman": [
 "I'd pay full price for work like mine now.",
 "They called me fussy. Look how good I've got!",
-"How much do the best ones earn? I'm getting close."
+"How much do the best ones earn? I'm getting close.",
+"No more practising on the cheap stuff!",
+"I checked it three times. I really am better.",
+"I save a minute each time. Think of all those minutes!",
+"Am I good? How much is good worth?",
+"I found what I was doing wrong. Cheap to fix, too.",
+"Nobody has to do mine over again now. I hated that.",
+"I was slow for years. Careful, I called it. Look now!"
 ]
 },
 "week/My training is done": {
@@ -3117,12 +3145,26 @@
 "man": [
 "What does my teacher charge? No, don't say it.",
 "A week of learning, and nothing earned. It worries me.",
-"I asked for longer lessons. Same price, isn't it?"
+"I asked for longer lessons. Same price, isn't it?",
+"I didn't miss one lesson. You can't get those back.",
+"I learnt a lot. What's it worth, roughly?",
+"Another week and I'll be teaching it myself. For a fee.",
+"They explained it twice. Did we pay twice?",
+"I get to lessons early. It's warm, and somebody else's fire.",
+"I'm not forgetting any of it. That'd be throwing it away.",
+"Shared lessons are cheaper. Who wants to sit with me?"
 ],
 "woman": [
 "I was too poor for lessons. I sit right in front.",
 "They can't seize lessons, can they? I'm keeping these.",
-"I write my lessons small. Paper's dear."
+"I write my lessons small. Paper's dear.",
+"If there's a bit they skipped, I want it.",
+"They just tell you all they know! I'd never.",
+"Does it go up in value, what I'm learning?",
+"Why did nobody teach me sooner? Think what I've lost!",
+"Lessons are lovely. When do they start paying?",
+"My teacher says I bring up money too often. In lessons!",
+"I do my exercises on the backs of old bills."
 ]
 },
 "week/I taught somebody": {
@@ -3141,60 +3183,130 @@
 "man": [
 "All week I worked. When do we get paid?",
 "My hands ache. Good. That's wages.",
-"Week's done. Something for the tin."
+"Week's done. Something for the tin.",
+"Who slacked this week? I've got a list.",
+"I ate standing up, to save time.",
+"One candle end lasted me all week. One!",
+"A day off? Who pays for those?",
+"I worked slowly on Monday. I've made up for it.",
+"I wore my boots down working this week. Both heels!",
+"I tried whistling at work. It slowed me down."
 ],
 "woman": [
 "How much did we make from my work?",
 "Long days, all of them. I'll sleep like a rich woman.",
-"I worked right through. Sitting about makes me nervous."
+"I worked right through. Sitting about makes me nervous.",
+"I wore through a sleeve working. Who owes me a sleeve?",
+"A full week. It'll look lovely in the accounts.",
+"My knees want paying separately.",
+"First in, last out, and I put the lamps out.",
+"Was all that work worth it? Show me the figures.",
+"Tired. Properly tired. I've earned my soup.",
+"I picked up after everybody. The things people drop!"
 ]
 },
 "week/A week without a job": {
 "man": [
 "A week of eating and not earning. I feel sick.",
 "Any work going? I'll straighten old nails.",
-"No work again? That's how being poor starts."
+"No work again? That's how being poor starts.",
+"I ate less, since I wasn't working. It's only right.",
+"Is somebody else doing it cheaper? Tell me!",
+"I went round shutting doors all week. You people heat the yard!",
+"I count things twice when I'm idle. Then again.",
+"Don't pay me for this week. Well. Pay me a bit.",
+"I'd have swept the yard for a penny.",
+"You're not thinking of letting me go?"
 ],
 "woman": [
 "Hire me out. Half price. I can't sit still.",
 "Nothing to do. I sorted my buttons by price.",
-"Find me work before you wonder why I'm here."
+"Find me work before you wonder why I'm here.",
+"Nothing to do, and a week to do it in. Horrible.",
+"I sat in the dark. Why light a lamp for nothing?",
+"That's a week lost. Nobody sells those.",
+"I've savings for idle weeks. I hate touching them.",
+"I worked out what I cost you this week. It's awful.",
+"I looked for dropped pennies all week. Found two.",
+"I can't enjoy a rest. Somebody's paying for it."
 ]
 },
 "week/A week in bed": {
 "man": [
 "Do I get charged for that week in bed?",
 "Don't heat a sickroom just for me again.",
-"Clean sheets, and nothing earned. I hated that week."
+"Clean sheets, and nothing earned. I hated that week.",
+"Did anybody go near my room while I was in bed?",
+"The soup was thin in there. I was proud of the cook.",
+"They kept a lamp lit for me. All night!",
+"Never be ill. It's ruinous.",
+"I saved a spare bandage from in there. Don't tell them.",
+"Who sends a sick person flowers? They only die.",
+"I got up early. Sickbeds run up a bill."
 ],
 "woman": [
 "That sickbed's soft. How much was it?",
 "Seven days in bed! Who did my work?",
-"Somebody plumped my pillow in there. I nearly tipped them."
+"Somebody plumped my pillow in there. I nearly tipped them.",
+"I lay there with my key in my fist. All week.",
+"They gave me medicine by the spoonful! Heaped!",
+"I had nothing to count in there but my own breaths.",
+"At least my boots had a rest.",
+"I'm up. Give the bed to somebody who's paying.",
+"I tried to get well faster. It's cheaper.",
+"I couldn't count my savings for a week. I dreamt them."
 ]
 },
 "week/Came home hurt": {
 "man": [
 "Patch me up with whatever's oldest. It'll do.",
 "I got wounded. Do I still get paid?",
-"I'm hurt. Put me by the kitchen wall, it's warm."
+"I'm hurt. Put me by the kitchen wall, it's warm.",
+"Look at this. That's going to be expensive.",
+"Skin grows back. Shirts don't.",
+"Which healer's the cheap one?",
+"I didn't drop a thing, mind. I brought it all home.",
+"I tied it up with string. I want that string back.",
+"Don't send for anybody yet. It might stop by itself.",
+"Did we at least make a profit? Ow."
 ],
 "woman": [
 "Small stitches, please. I want them to last.",
 "I came home hurt. Don't heat water just for me.",
-"I'm hurt. Could I have the thick blanket? Just tonight."
+"I'm hurt. Could I have the thick blanket? Just tonight.",
+"Who pays when somebody's hurt? Is it me?",
+"It throbs. I can't count straight.",
+"Careful with those scissors! That bandage is nearly new.",
+"I'm not crying. Well, one tear. One.",
+"Don't waste your pity on me. Bring soup.",
+"I don't mind the pain. It's the lost days I mind.",
+"Cut the bandage lengthways. Then there's two."
 ]
 },
 "week/Healed": {
 "man": [
 "Healed, with ointment left over! Put the lid on tight.",
 "All mended. I can earn again!",
-"That healer earned the money. I'll say so, too."
+"That healer earned the money. I'll say so, too.",
+"I'm sound again. No more of that dear salve.",
+"You can stop looking after me now. It was adding up.",
+"As good as new, and I only paid for a repair.",
+"I nearly bought a walking stick. Lucky I waited!",
+"It's closed up. Nobody poke it, that's good work!",
+"I'd written my will. What a waste of paper.",
+"Where's my work? I've got days to make up."
 ],
 "woman": [
 "My own skin did that, and asked for nothing.",
 "Healed already? I'd set aside a month for it.",
-"All mended. I was so sure I'd lose something."
+"All mended. I was so sure I'd lose something.",
+"It healed quickly. Do I get anything back?",
+"No more healers. Lovely people. Too dear.",
+"A scar? I'll keep it. I don't throw things out.",
+"Mended, and it didn't need new parts.",
+"I got rather spoilt, being poorly. That's over. Good.",
+"See how neatly it's closed? That's proper value.",
+"I'm well again. Nobody tell the cook, I get extra soup."
 ]
 },
 "week/Back from working for a client": {
@@ -3237,12 +3349,26 @@
 "man": [
 "Spend some money on food. Yes, I said spend.",
 "Does anybody not want their crusts? I'm starving.",
-"I know this hunger. I thought I'd got out."
+"I know this hunger. I thought I'd got out.",
+"I live on crusts. This week there weren't even crusts!",
+"I'll buy a loaf. Me. That's how bad it is.",
+"I sucked one cheese rind for three days.",
+"You'd feed a mule better. Mules cost money.",
+"My stomach kept me awake. I counted till morning.",
+"I skip meals when I choose to. I didn't choose.",
+"You can't cut meals any lower. I've tried it."
 ],
 "woman": [
 "Who's measuring the food? They're worse than me!",
 "I scraped the pot. Then I scraped it again.",
-"I've got a heel of bread hidden. I'm eating it tonight."
+"I've got a heel of bread hidden. I'm eating it tonight.",
+"Hungry people work badly. You're losing on it!",
+"I cut my bread in eight. It was still one slice.",
+"Somebody had seconds. I'd like to know who.",
+"I dreamt about butter. Thick. I was ashamed.",
+"Buy flour. Buy it today. I'll haggle, just buy it!",
+"I've starved to save. Starving for nothing is horrible.",
+"I got so hungry my hands shook. I dropped a silver!"
 ]
 },
 "week/Nothing to drink": {
@@ -3429,24 +3555,52 @@
 "man": [
 "Use less. No, less than that.",
 "I count it every night. It's going down.",
-"Let me go and buy it. I know who's cheapest."
+"Let me go and buy it. I know who's cheapest.",
+"Who's been at it? It didn't walk off.",
+"I said this would happen. Did anybody listen?",
+"Once it's gone, we'll pay whatever they ask. Hurry!",
+"I've got a bit put by. I'm only saying.",
+"Can't we do without? I've done without most things.",
+"Nobody touch it till I've had a look.",
+"That much would've lasted me a year!"
 ],
 "woman": [
 "Somebody's been using two where one would do.",
 "Don't tell the merchants we're short.",
-"I'll share it out myself. It'll stretch."
+"I'll share it out myself. It'll stretch.",
+"It was full! I saw it full!",
+"Shake it out. There's always some in the corners.",
+"I can't sleep when things run out.",
+"You'd think it fell from the sky, how people use it.",
+"We ran out of everything when I was young. Never again.",
+"Stop! Nobody use any today.",
+"Who was keeping an eye on it? I'd have kept two."
 ]
 },
 "week/A new building": {
 "man": [
 "Who's going to heat all that?",
 "My whole street would've fitted in there.",
-"A new building, and we didn't borrow? Swear it."
+"A new building, and we didn't borrow? Swear it.",
+"How much?! No, tell me when I'm sitting down.",
+"You did ask the builders for something off?",
+"Couldn't we have built it a bit smaller?",
+"Beams, builders, builders' dinners. I've added it up twice.",
+"Well, it's paid for. Now use it! All day!",
+"Nobody scratch it. It's worth less already.",
+"They tax buildings, you know. Don't let anybody official see."
 ],
 "woman": [
 "Any nails over? I'll have them.",
 "We own that? All of it? No rent?",
-"I once paid rent on a corner. Look at that!"
+"I once paid rent on a corner. Look at that!",
+"I walked round it all evening. It's ours. I nearly smiled.",
+"Is there a spare corner? We could take a lodger.",
+"I helped you save for that. Well, I nagged.",
+"Does the roof leak? They always swear it doesn't.",
+"What did we need it for? We managed.",
+"Tell me it'll stand. Tell me we won't pay twice.",
+"What could we get for it, if we had to sell?"
 ]
 },
 "week/A building got better": {
@@ -3465,12 +3619,26 @@
 "man": [
 "Would you buy it? Honestly? With your own coin?",
 "I was scared I'd ruin good material.",
-"Look after it. I'm not making a spare."
+"Look after it. I'm not making a spare.",
+"I made it from what was lying about. Mostly.",
+"I made that! Me! And I only swore about the cost.",
+"Careful! Hold it with both hands!",
+"Now we needn't buy them from strangers.",
+"The next one will be cheaper. I've seen where to save.",
+"I sat up all night with it. In the dark.",
+"Who wants it? Form a queue. Bring silver."
 ],
 "woman": [
 "I made that, and hardly wasted a scrap.",
 "Guess what a shop would ask for it. Higher!",
-"Don't sell the first one. I'm fond of it."
+"Don't sell the first one. I'm fond of it.",
+"I weighed what went in and what came out. Honest work.",
+"They said buy one. I said I'd make one.",
+"I don't hold with new things. I like this one.",
+"It works! I won't have to hide it.",
+"How many can we make before the other forts catch on?",
+"It took my sleep, my patience and my last good candle.",
+"I don't give much away. Here, the fort can have that."
 ]
 },
 "week/We finished somebody's order": {
@@ -6065,6 +6233,1278 @@
 "My good button's come off and rolled somewhere! Nobody leave!",
 "Old thread, old cloth, and I trusted both. It's torn.",
 "I snipped too far. That's a good yard wasted."
+]
+},
+"leave/mod/blood-moon": {
+"man": [
+"No lamps this week! The red moon's free.",
+"Last blood moon, I got cheated of four coppers.",
+"Red moon. I've hidden my chest twice."
+],
+"woman": [
+"Does this red moon pay by the night?",
+"I'd keep that moon red all year, for these wages.",
+"I don't sign anything under a red moon."
+]
+},
+"leave/mod/bounty-on-an-enemy": {
+"man": [
+"A bounty? How much?! Walk faster!",
+"Who's paying this bounty? Have they got it in coin?",
+"I'll carry the bounty home. Nobody else touches it."
+],
+"woman": [
+"I've already cleared a corner of my chest for that bounty.",
+"Nobody mention that bounty at an inn. We'd have company.",
+"Is that bounty each, or for the lot? Somebody ask!"
+]
+},
+"leave/mod/dread-fog": {
+"man": [
+"Don't waste your breath talking. This fog's taking enough.",
+"Will it give any back, this fog?",
+"I've saved my strength for years. Now fog gets it!"
+],
+"woman": [
+"I ate a whole crust, and the fog's having it!",
+"Twice the gold. Keep me upright till I've got it.",
+"Eat now, before this fog gets the good of it!"
+]
+},
+"leave/mod/enemy-on-the-rise": {
+"man": [
+"More of them about? Then we charge by the head.",
+"More of them, and stronger? Then we're not sharing this job.",
+"That lot spread, and bread goes up. Stop them!"
+],
+"woman": [
+"Leave them another month and they'll cost double to shift.",
+"Their numbers go up, our price goes up. Good.",
+"I let two mice stay once. That lot's the same."
+]
+},
+"leave/mod/faction-s-region": {
+"man": [
+"What do they charge at that border? Each?!",
+"Their coins had better weigh the same as ours.",
+"I'll bow to their flag. I won't buy one."
+],
+"woman": [
+"If that land likes us, do we get things cheaper?",
+"Don't tip anybody over there! They'll expect it again.",
+"Do they haggle over there, or is it rude?"
+]
+},
+"leave/mod/land-in-danger": {
+"man": [
+"Hurry! They could lose everything they've put by over there!",
+"Danger empties a market. I've seen good bread left lying.",
+"Somebody had to run and leave a full larder. Awful!"
+],
+"woman": [
+"I fled a land in danger once. Left eleven coins.",
+"Somebody tell them to hide the silver till we come!",
+"The shops will be shut, with that danger. Bring your own crusts."
+]
+},
+"leave/mod/land-s-good-week": {
+"man": [
+"I'm no good around people with money. I stare.",
+"A place doing that well, and I never bought land there!",
+"A good week over there, and it's never my turn."
+],
+"woman": [
+"A whole place full of money! My palms are itching.",
+"A good week? I'd hide mine and look miserable.",
+"Some of them are buying second hats this week. Second hats!"
+]
+},
+"leave/mod/ambush": {
+"man": [
+"Nobody creeps up on me. I sleep on my keys.",
+"Somebody's sat in a bush all day for me? Me?",
+"I look behind me anyway. Today you all should."
+],
+"woman": [
+"I know lurkers. I've watched my own door for years.",
+"People hide from me all the time. I'll spot them.",
+"If they've been waiting long, they've brought food. Take the food!"
+]
+},
+"leave/mod/ethereal": {
+"man": [
+"I like a thing I can knock on. Not mist.",
+"You can't tie mist up. You can't search it. Useless!",
+"My breath on a window's got more to it than them."
+],
+"woman": [
+"Mist gets in anywhere. I've stuffed my keyhole.",
+"Mist with fists! I've bought cloth with more to it.",
+"Can you put mist in a jar? With a lid?"
+]
+},
+"leave/mod/fast": {
+"man": [
+"Two blows for one! Nobody ever sold me two for one.",
+"Quick or not, I'll count every blow.",
+"I take an hour to buy an onion. They won't wait."
+],
+"woman": [
+"The last fast one I met got away with my purse.",
+"Don't rush because they do. Rushing breaks things.",
+"All that speed. They must eat a fortune."
+]
+},
+"leave/mod/fire-touched": {
+"man": [
+"They burn all day? Who pays for the wood?",
+"If they set fire to my purse, I'm finished.",
+"So much heat in them, and nobody's cooking on it!"
+],
+"woman": [
+"Could one of them light my stove before we kill it?",
+"They burn? Then who'll lend me a wet blanket?",
+"I lost a haystack to one spark. Keep them off straw!"
+]
+},
+"leave/mod/frenzied": {
+"man": [
+"Mad ones break things. Who pays for the damage?",
+"I only get that wild when there's a coin missing.",
+"Don't wave anything at them. Mad folk grab."
+],
+"woman": [
+"I've seen that frenzy before. Half price day.",
+"Don't any of you go mad too. I can't afford it.",
+"Cold water stops mad dogs. Has anybody tried it on them?"
+]
+},
+"leave/mod/frost-touched": {
+"man": [
+"My water jug froze and split. I don't want to.",
+"Rub goose fat on, against the frost. Thinly!",
+"Chills like theirs go to the lungs. That's three silver."
+],
+"woman": [
+"I'm not buying firewood because they gave me a chill!",
+"Frostbite takes your toes. I'm keeping all mine.",
+"I sleep in my coat. They'll need more frost than that."
+]
+},
+"leave/mod/herculean": {
+"man": [
+"Every blow's worth two? I wish my coins were.",
+"Strong as that, they could walk off with my chest.",
+"Muscles like that, on what? Beef? Daily?"
+],
+"woman": [
+"They'll break bones, that strong. What's a splint cost?",
+"They bend horseshoes for fun, I hear. Good horseshoes!",
+"Blows worth two will split my seams. Good seams!"
+]
+},
+"leave/mod/hex-skinned": {
+"man": [
+"What does a hex like that cost? Just asking.",
+"It swallows part of every blow, that hex. Greedy thing!",
+"Tell me their gold isn't hexed as well."
+],
+"woman": [
+"I want a hex like that on my chest lid.",
+"Nobody touch a hexed one's coins till I've washed them.",
+"I bought a charm against hexes once. Two silver, useless!"
+]
+},
+"leave/mod/iron-skinned": {
+"man": [
+"Iron skin? What's iron fetching this week?",
+"Go easy on that iron skin! Sharpening costs money.",
+"Every iron box has a weak spot. Find theirs!"
+],
+"woman": [
+"That's a fat bill from the smith. Iron, all of them!",
+"I broke a good knife on iron once. I still grieve.",
+"My front door's not as hard as their skin. I'm jealous."
+]
+},
+"leave/mod/ironclad": {
+"man": [
+"Armour from head to foot? How much?!",
+"Don't dent that armour. We can sell it!",
+"Oil, straps, polish! Armour's never done asking. I'd not own any."
+],
+"woman": [
+"There's always one cheap buckle on a suit of armour.",
+"That armour eats half our work. It hurts me.",
+"Somebody stood for hours being measured for that armour. Hours!"
+]
+},
+"leave/mod/mirrored": {
+"man": [
+"I've waited years for a prayer to come back. Not like that!",
+"Prayers are all I ever give away. Now they're being returned!",
+"Looking glasses are a luxury. Fighting one's worse. Careful with magic!"
+],
+"woman": [
+"Prayers thrown back! And I put a copper in the bowl.",
+"I was told magic was safe. At those fees!",
+"Magic that turns round and bites you. I never trusted it."
+]
+},
+"leave/mod/poisonous": {
+"man": [
+"What's an antidote cost? Each?! Don't get scratched!",
+"I've eaten green bread for years. Poison can try me.",
+"It goes on hurting, that poison. Like lending money."
+],
+"woman": [
+"Don't search them bare-handed. Even their pockets might be poisonous.",
+"One antidote between all of you. Small sips!",
+"One poisoned scratch, and I'm paying a healer for weeks!"
+]
+},
+"leave/mod/radiant-skinned": {
+"man": [
+"What did the temple charge them for that holy light?",
+"Hitting a holy thing is bad luck. I've none to spare.",
+"Somebody holy gave me soup once. I'll hit the other ones."
+],
+"woman": [
+"With them shining like that, everybody'll see into my purse.",
+"Has anybody asked a priest about this? One who doesn't charge?",
+"If they're so holy, why haven't they given it all away?"
+]
+},
+"leave/mod/regenerating": {
+"man": [
+"Their wounds fill up again, like a debt with interest.",
+"Don't count a wound till they're down. Those wounds close!",
+"You give them a wound and they won't keep it! Ungrateful."
+],
+"woman": [
+"They've never bought a bandage in their lives!",
+"Thirty years I've darned one blanket. They just close up!",
+"Bottle their blood. People would pay for healing like that."
+]
+},
+"leave/mod/resistant": {
+"man": [
+"I know that shrug. Everybody who owes me does it.",
+"Twice the sweat for the same bruise. I hate them already.",
+"They can shrug all day. I don't give up what's mine."
+],
+"woman": [
+"We hit them in full and only half counts?! Thieves!",
+"Hitting them's like scrubbing grease in cold water. Scrub!",
+"Keep your best blow back. They only take in half."
+]
+},
+"leave/mod/storm-touched": {
+"man": [
+"Coins draw lightning, don't they? Oh, I'm done for.",
+"One shock from them and I'll drop my purse.",
+"Lightning burnt my shed down. Nobody ever paid me for it."
+],
+"woman": [
+"Lightning, is it? The baker's prices gave me worse.",
+"If their lightning drops me, stay out of my pockets!",
+"Rings off! Lightning likes metal. I'll hold them."
+]
+},
+"leave/mod/strong": {
+"man": [
+"How much harder do they hit? Give me a number!",
+"Stuff your jackets with straw! Straw's a penny, ribs aren't.",
+"They hit like falling off a roof. I'd saved on the ladder."
+],
+"woman": [
+"I've only the one set of ribs. Hit somebody else!",
+"A fishwife slapped me over a herring. They hit harder?",
+"One thump like that and I'd lose my breakfast. Wasted!"
+]
+},
+"leave/mod/thorns": {
+"man": [
+"Thorns! So we pay for every blow. Typical.",
+"One thorn in my purse and it'll all run out!",
+"Use long sticks! Let the stick have the scratches."
+],
+"woman": [
+"Save me the thorns. They'll do for pins.",
+"Nobody gets a hand in their pockets. Clever, thorns.",
+"I picked brambles for a penny a basket. Thorns, pah!"
+]
+},
+"leave/mod/tough": {
+"man": [
+"I like a thing that lasts. Not them, though.",
+"I've chewed one crust for an hour. I can outlast them.",
+"I don't let go of things either. We'll see who tires."
+],
+"woman": [
+"I boil tough old mutton for two days. I can wait.",
+"Built to last, those ones. You can't buy that now.",
+"Small blows, and lots of them! Make your strength last."
+]
+},
+"leave/mod/undying": {
+"man": [
+"Empty their pockets before they get up again!",
+"Somebody sat up at a wake once. We'd eaten the ham.",
+"Two lives each, and I bet they never saved one."
+],
+"woman": [
+"Don't spend all your strength killing them once. They'll be back.",
+"They come back? I would too, for my chest.",
+"I've planned my funeral to the penny. They just get up!"
+]
+},
+"leave/mod/vampiric": {
+"man": [
+"Not a sip! I don't even give gravy away.",
+"If they drink me dry, I'm haunting the lot of you.",
+"I've just put on a pound. They're not drinking it!"
+],
+"woman": [
+"Sipping at strangers! They can buy their own drink.",
+"I suck my own pricked finger. They're not having a drop!",
+"Nobody gets a sip of my tea, let alone my neck!"
+]
+},
+"leave/odd/alchemy": {
+"man": [
+"Which powder makes gold? Start with that one!",
+"I'll weigh the powders. I notice when a grain's missing.",
+"Write down what goes in the bottle! I'm not guessing twice."
+],
+"woman": [
+"I don't like bubbles. A bubble's something getting away.",
+"Why does the dearest powder always smell of eggs?",
+"If it must explode, let it be on somebody else's table."
+]
+},
+"leave/odd/animal-handling": {
+"man": [
+"No sugar lumps for the animals! Hay will do.",
+"I had a hen who laid daily. Best friend I've known.",
+"Talk nicely to the animals. Kind words are all I've brought."
+],
+"woman": [
+"Does anybody want the wool sheep leave on fences?",
+"I judge a mule by its teeth. Never been cheated yet.",
+"No animal's getting my apple. I've been saving it."
+]
+},
+"leave/odd/artistry": {
+"man": [
+"Sing the short one. Nobody's paying for nine verses.",
+"Blue paint? Do you know what blue costs?!",
+"I watched a play from the roof. Very good, for nothing."
+],
+"woman": [
+"When the singing stops, I'll pass the hat.",
+"I do like a fiddle. Through the wall, when it's free.",
+"I sat for a portrait. I never collected it. They wanted paying."
+]
+},
+"leave/odd/athletics": {
+"man": [
+"Running wears out boots! Climb, if there's a choice.",
+"Lift it gently! If it drops, we're paying.",
+"I've outrun tax collectors. Uphill."
+],
+"woman": [
+"Strong arms eat double. Who's paying for that?",
+"I hauled sacks for a farthing each. My back remembers.",
+"Lift with your legs! Bad backs cost a fortune."
+]
+},
+"leave/odd/cooking": {
+"man": [
+"A pinch of salt, cooks, not a fistful!",
+"If there's tasting to do, I haven't eaten since yesterday.",
+"Scrape the burnt bit off, cooks. It's still a pie!"
+],
+"woman": [
+"Butter and cream, I suppose? On whose money?",
+"Let me lick the spoons, cooks. It saves the water.",
+"My best dish is hot water and an onion. Cooks, listen."
+]
+},
+"leave/odd/crafting": {
+"man": [
+"Pull the old nails out and straighten them!",
+"Good oak, for that? Pine! Use pine!",
+"My stool's managed on two legs for years. Nothing fancy, builders."
+],
+"woman": [
+"Who's keeping the sawdust? I want it.",
+"Don't cut that rope! It's worth more long.",
+"Mend the thing, don't build a new one! Look underneath first."
+]
+},
+"leave/odd/doctor": {
+"man": [
+"Whoever's ill, find out if they can pay.",
+"A fever? Sweat it out. Sweating's free.",
+"I set my own thumb. Saved four silver."
+],
+"woman": [
+"I coughed for six years sooner than pay a doctor.",
+"Don't tear up good sheets for bandages!",
+"Somebody always faints at a sickbed. Catch the bowl first!"
+]
+},
+"leave/odd/intimidation": {
+"man": [
+"You want a frightening face? Ask me for a loan.",
+"I can clear beggars off a doorstep with one cough.",
+"I've got a look I keep for waiters. It'll do here."
+],
+"woman": [
+"Frightening people needs no tools and no rope. I like it.",
+"I've glared shopkeepers down to half price. Watch me!",
+"Say nothing, and write something down. That terrifies people."
+]
+},
+"leave/odd/leadership": {
+"man": [
+"Short orders, please! We're not paid by the word.",
+"Put me in charge and there'd be one meal a day.",
+"I followed a captain with a silver whistle. Silver! To blow in!"
+],
+"woman": [
+"I ran a shop with nine clerks and one candle.",
+"Nobody salute! It wears out the sleeves.",
+"I'll obey anybody who starts on time."
+]
+},
+"leave/odd/lore": {
+"man": [
+"Legends always have a dragon. Nobody says who fed it.",
+"I swapped a history book for a ham. No regrets.",
+"In legends the greedy one always gets eaten. I don't approve."
+],
+"woman": [
+"What does an old book fetch? That much? For paper?!",
+"Is there a legend where somebody keeps the treasure?",
+"Somebody wrote all that history out by hand. Were they paid?"
+]
+},
+"leave/odd/mining": {
+"man": [
+"Any lump of coal too small for you, I'll have.",
+"I hope nobody's dug there before us and had the best.",
+"I don't like digging. That's how people find what you've buried."
+],
+"woman": [
+"Go easy on the pit props! Timber isn't given away.",
+"I can tell a good stone by biting it.",
+"When we've dug it all out, who rents the hole?"
+]
+},
+"leave/odd/nature": {
+"man": [
+"Dandelions! That's a free salad, and people step on it.",
+"Seeds, at what price? They fall off plants!",
+"Plant something you can eat. Roses are showing off."
+],
+"woman": [
+"Who sells soil? Who buys it? It's dirt!",
+"Don't water the plants if it looks like rain.",
+"I grew forty turnips in a bucket. Sold thirty-nine."
+]
+},
+"leave/odd/negotiation": {
+"man": [
+"Start low. Then look insulted. Then go lower!",
+"Bargaining! I hardly slept, I'm that happy.",
+"Don't smile when they name a figure! Cough."
+],
+"woman": [
+"Get up and leave. Slowly. Somebody always calls you back.",
+"Let me do the gasping. How much?! Like that.",
+"Find fault with it! The handle, the colour, anything."
+]
+},
+"leave/odd/roguery": {
+"man": [
+"I own nine locks, and I don't like this job.",
+"Light fingers walk in front, where I can see them!",
+"I always say I'll pay tomorrow. Will that lie do?"
+],
+"woman": [
+"Whatever locks you learn today, forget them by tonight!",
+"Sneaking's easy. I've crept past my landlord for years.",
+"I hide mine where no thief would look. Not telling!"
+]
+},
+"leave/odd/smithing": {
+"man": [
+"Sweep up the filings, smiths! That's metal, that is.",
+"Coal, bellows, hammers. I feel faint. What's it all cost?",
+"Mend the old pot, smiths. Don't make a new one!"
+],
+"woman": [
+"How thin can you beat gold? Thinner. Go on.",
+"I sold the brass knobs off my bed. Good metal, brass.",
+"Smiths, could you straighten my ladle while you're at it?"
+]
+},
+"leave/odd/survival": {
+"man": [
+"Who bought a tinderbox? Rub two sticks together!",
+"I know six ways to cook a nettle.",
+"I've tracked a dropped penny through a wood. Deer are easy."
+],
+"woman": [
+"Miles of wild country and not one toll. I could weep.",
+"I lived off a hedge for a month. Saved a fortune.",
+"Wear your oldest things in the wild. Brambles don't care."
+]
+},
+"leave/odd/tailoring": {
+"man": [
+"Turn the collar over. There, that's a new shirt.",
+"Buttons! They want how much for buttons?!",
+"Unpick the thread, don't snip it! It'll sew again."
+],
+"woman": [
+"I'll have the scraps, tailors. And the thread ends.",
+"I've had one needle since I was twenty. Nobody borrows it!",
+"Leave a big hem. Then it'll do three owners."
+]
+},
+"leave/odd/catfolk": {
+"man": [
+"What's the real price of pepper, catfolk? Between us.",
+"Three days at a catfolk market, and I bought nothing!",
+"The client wants catfolk? Then charge catfolk prices."
+],
+"woman": [
+"A catfolk trader called me stingy. I was so flattered.",
+"Catfolk see in the dark. Think of the candles they save!",
+"Some catfolk sold me a lamp that leaks. I want words."
+]
+},
+"leave/odd/dragonkin": {
+"man": [
+"Never borrow from a dragonkin. I did. The interest!",
+"Do dragonkin let visitors see the vaults? Only to look.",
+"Dragonkin sit on their gold. Sensible people."
+],
+"woman": [
+"I feel at home with dragonkin. Nobody there says spend it.",
+"Scales for life, and no tailor to pay. Lucky dragonkin!",
+"Don't be too proud to ask for the money, dragonkin!"
+]
+},
+"leave/odd/easterner": {
+"man": [
+"An Easterner taught me the counting beads. I nearly cried.",
+"What was the tax in the old Empire, Easterners? How much?!",
+"Easterners give poems as presents? Why did nobody tell me?"
+],
+"woman": [
+"Easterners don't leave one grain in the bowl. I approve.",
+"Ink, brushes, paper! Learning's a ruinous habit, Easterners.",
+"Could an Easterner check my sums? Without seeing the total?"
+]
+},
+"leave/odd/elf": {
+"man": [
+"Elves live in trees. No rent, no roof to mend.",
+"An elf planted a nut and waited for the table.",
+"I'd make a good elf. I never use anything up."
+],
+"woman": [
+"An elf buys one coat and wears it four centuries. Lovely.",
+"Don't lend to elves. You'd be dead before it's due.",
+"Elves never ask what I've got. I like them."
+]
+},
+"leave/odd/northerner": {
+"man": [
+"What's firewood cost up there, Northerners? No, don't tell me.",
+"You burn a longship at a funeral? A whole ship, Northerners?!",
+"Dried fish keeps for years. Clever people, Northerners."
+],
+"woman": [
+"A Northerner sold me one fur boot. Cheaper than two.",
+"All that snow to keep your meat in. Northerners are spoilt.",
+"Did Northerners raid my village? Somebody had our spoons."
+]
+},
+"leave/odd/orc": {
+"man": [
+"What does an orc eat in a day? By breakfast?!",
+"Pat me gently, orcs! Healers charge by the rib.",
+"Orcs bang their mugs on the table. Tin mugs, I hope!"
+],
+"woman": [
+"An orc pulled my cart out. Wouldn't take money. Strange.",
+"Stand behind me when I ask for our pay, orcs.",
+"Does the whole Horde eat from one pot? That's thrifty."
+]
+},
+"leave/odd/southerner": {
+"man": [
+"Southerners give things away! To strangers! I've seen it.",
+"You just pull fish out of the sea, Southerners? Nobody charges?",
+"Wind costs nothing. I respect a Southerner for sailing."
+],
+"woman": [
+"You can't feed the entire harbour, Southerners! Who's paying?",
+"A Southerner poured me a drink. Right up to the top!",
+"Southerners eat outdoors, where anybody can see how much!"
+]
+},
+"leave/odd/westerner": {
+"man": [
+"Westerners dress their horses up. In silk! The horses!",
+"A moat! Nobody can come borrowing across a moat. Clever Westerners.",
+"Nine courses, Westerners? I'd have stopped you at the soup."
+],
+"woman": [
+"Seven spoons, Westerners? For one dinner? For one mouth?",
+"I curtsied to a baroness. She kept my umbrella.",
+"Is it true, Westerners? A spare room, only for hats?"
+]
+},
+"leave/odd/wolfkin": {
+"man": [
+"One den for the whole pack. One rent! Wise, wolfkin.",
+"I'd have a wolfkin guard my door. What do they charge?",
+"Wolfkin gnaw a bone till it's clean. No waste. Beautiful."
+],
+"woman": [
+"Wolfkin sleep in a heap. Think what that saves in blankets!",
+"A wolfkin gave me half a rabbit. What do I owe?",
+"Wolfkin share beds, coats, bones. I shiver to think of it."
+]
+},
+"leave/land/desert": {
+"man": [
+"Who's selling water out there, and how much?!",
+"All that sand! Glassmakers pay for sand.",
+"One sip each, then the cork goes back in!",
+"We can fry an egg on a dune. Saves the firewood.",
+"I was robbed in the desert. By a melon seller."
+],
+"woman": [
+"Nobody wash in the desert! Rub yourself with sand.",
+"So much sun by day. Can't we save some for night?",
+"I bought an oasis from a stranger. There wasn't one.",
+"Lick your lips, don't drink! We've got dunes to cross.",
+"If a palm tree drops any dates, they're mine."
+]
+},
+"leave/land/forest": {
+"man": [
+"All that firewood, just standing there!",
+"Pick up sticks as you walk. Both arms!",
+"Acorns make coffee. Nearly. Fill a sack!",
+"Does somebody own those trees? All of them? Lucky devil.",
+"I hid my savings in a forest. Took me years to find."
+],
+"woman": [
+"Squirrels bury it and tell nobody. I admire them.",
+"If you find chestnuts in there, don't shout about it.",
+"I'm bringing moss back. My mattress needs stuffing.",
+"Birds over your head all day! Cover your good clothes.",
+"So much shade. My old landlord would've billed us for it."
+]
+},
+"leave/land/hills": {
+"man": [
+"Up, down, up. That's a month of shoe leather!",
+"Who counts all those sheep? I'd like that job.",
+"Mutton all over those slopes, and we've brought bread.",
+"I lost a cheese down a hill. I ran after it.",
+"Don't slide down the hills! Think of your trousers!"
+],
+"woman": [
+"Walk on the grass, not the stones! Think of your soles!",
+"Climbing makes you hungry. Climb slower!",
+"Look at the view all you like. Nobody can bill us.",
+"I bought a hill farm by letter. It was mostly sideways.",
+"Up a hill, down a hill, and we're no further on!"
+]
+},
+"leave/land/jungle": {
+"man": [
+"Bread goes mouldy by noon in a jungle. Eat round it!",
+"Pepper grows wild there! Pepper! Fill your boots.",
+"Parrots repeat things. Nobody mention my savings!",
+"Bananas come ready wrapped. Now that's sensible.",
+"Jungle damp gets into locks. I've greased all of mine."
+],
+"woman": [
+"An umbrella, for the jungle? Pick a leaf!",
+"Monkeys steal. I won't sleep a wink out there.",
+"Orchids! Rich fools pay silver for those. Dig carefully.",
+"Creepers make good rope. Coil some up!",
+"All that steam, and nobody's ironing in it. What a waste."
+]
+},
+"leave/land/marsh": {
+"man": [
+"Peat! Cut it, dry it, burn it all winter!",
+"Boots off for the marsh! Feet don't need mending.",
+"Frogs have legs, and legs are dinner.",
+"If I drop one copper in that black water, we're stopping.",
+"Who'll lend me stilts for the marsh? Only lend."
+],
+"woman": [
+"Fine ladies pay for mud like that. For their faces!",
+"Cut me some reeds! That's a basket, that's a broom.",
+"Who'd buy land in a marsh? Me. I was cheated.",
+"Marsh lights burn all night. Who's paying for the oil?",
+"Don't swat midges with a good glove!"
+]
+},
+"leave/land/mountains": {
+"man": [
+"Hold on to the bread up there! It's a long drop.",
+"Mountain air's so thin, somebody must be watering it down.",
+"A mountain guide wanted two silver to point upwards!",
+"Check those rocks for silver. Then check again.",
+"If I fall off a ledge, somebody catch my keys."
+],
+"woman": [
+"I shouted how much at a mountain. It agreed with me.",
+"So the climbing rope's a bit frayed. It's still rope!",
+"Crystals grow up there. Bring a hammer and tell nobody.",
+"Not one shop up a mountain. I'll be so calm.",
+"Pack less! You'll be dropping good things off cliffs by noon."
+]
+},
+"leave/land/plains": {
+"man": [
+"Where do people hide their savings on a plain?",
+"The wind out there stole my hat. I chased it till dark.",
+"No hedges, no fences. Plains folk must save a fortune.",
+"Wind like that dries a shirt in no time. Bring washing!",
+"So much sky out there, and you can't sell any."
+],
+"woman": [
+"Flat ground! My boots might see another year.",
+"You'd spot a tax collector a day off out there.",
+"Walk straight! Wandering about wears out socks.",
+"It's a long flat road. Nobody say hire a cart.",
+"Dry cow pats burn lovely. The plains are full of them."
+]
+},
+"leave/land/riverlands": {
+"man": [
+"Fill your bottles at the stream, not the inn!",
+"A bent pin catches fish. Hooks are for rich people.",
+"A river turns the mill all day and never wants wages.",
+"I lent somebody a boat on a river. It's downstream somewhere.",
+"Stepping stones! Somebody else paid for those. Use them."
+],
+"woman": [
+"Two coppers to sit in a ferry?! I'll stand.",
+"I dropped a spoon off a bridge. I still visit.",
+"Don't bring soap to a river. Just stand in it.",
+"Watercress grows in those streams. Don't you dare buy any.",
+"Pick up the duck feathers! That's a pillow."
+]
+},
+"leave/land/savanna": {
+"man": [
+"Lions sleep all day and still get meat. How?",
+"An ostrich egg! That's breakfast for a week.",
+"Throw a lion your crust? You will not!",
+"Vultures don't waste a scrap. Very decent birds.",
+"That tall grass swallows things. Tie your bags on!"
+],
+"woman": [
+"A lion skin rug is how much?! It's been worn!",
+"No sparks in that dry grass! That's good thatch.",
+"I'd like a zebra. Stripes don't show the dirt.",
+"Those herds belong to nobody? Nobody at all? Are you sure?",
+"If a lion gets me, save the boots."
+]
+},
+"leave/land/taiga": {
+"man": [
+"Pine cones burn lovely. Pockets, everybody!",
+"Pine needles make tea. Put that real tea away!",
+"Bears sleep all winter and don't eat. Why can't we?",
+"Do you know what one fox fur fetches in town?",
+"Birch bark's as good as paper. Peel some in the taiga."
+],
+"woman": [
+"Scrape me some pine resin. It stretches the candles.",
+"A wolf pelt lasts twenty years. Mine's done thirty.",
+"Who bought a walking stick? We're going to a pine forest!",
+"All that snow, and I've lent out my good blanket!",
+"Wolves can follow crumbs for miles. So no crumbs!"
+]
+},
+"leave/land/tundra": {
+"man": [
+"Two pairs of socks for the snow? Who's rich?",
+"Ice! Down south they buy it by the block!",
+"Not a twig to burn out there. Don't waste a spark!",
+"Straw in your boots, for the tundra. Beats buying fur.",
+"In that snow I'll sleep in both my shirts."
+],
+"woman": [
+"Too cold for thieves out there. I might even sleep.",
+"Drop a copper in snow and you'll weep till the thaw.",
+"Frozen out there! Breathe into your collar. Don't waste warm air.",
+"Melt the snow in your mouth, not over my fire!",
+"Reindeer milk, reindeer boots, reindeer stew. One animal! Marvellous."
+]
+},
+"leave/land/volcanic": {
+"man": [
+"Hot ground! Bury some potatoes and dinner's done.",
+"Lava, glowing all night with nobody reading by it!",
+"Ash scours a pot beautifully. Bring a bucket.",
+"My soles had one more year in them. Not on hot rock!",
+"Apothecaries pay for sulphur. Scrape it off the rocks!"
+],
+"woman": [
+"Warm ground! I've never had a warm floor.",
+"Light your lamps off the lava, not with my tinder!",
+"Ash gets in the bread out there. I'll still eat it.",
+"Lava can swallow a farm in a night. A paid up farm!",
+"Don't drop anything in the lava! You'd never get it back."
+]
+},
+"leave/land/wasteland": {
+"man": [
+"Broken walls still have good bricks in them!",
+"Nothing grows there and nobody trades. How do they eat?",
+"All those dead soldiers. Who got their wages?",
+"Somebody tried to rent me a field in that wasteland.",
+"They fought for years over that ground. Now nobody wants it!"
+],
+"woman": [
+"A big battle, that was. Can you imagine the bill?",
+"Ruined walls mean old cellars. Did anybody bring a spade?",
+"Not one weed to boil! How can land be that poor?",
+"People buried their silver before that battle. Where, though?",
+"That old battlefield's full of arrowheads. Heads down, pick them up!"
+]
+},
+"leave/land/waterside": {
+"man": [
+"The sea's full of salt, and shops dare to sell it!",
+"Driftwood! The sea delivers it, and nobody wants tipping.",
+"A gull took my pie. I'd been saving it.",
+"Hire a boat? How much?! We'll walk round.",
+"Fish sellers shout at you by the boats. Don't look up!"
+],
+"woman": [
+"Seaweed's a vegetable, if you don't complain.",
+"Mussels, just sitting on the rocks! Use your hat!",
+"Salt air eats good hinges. I'd never live by the sea.",
+"Open all the oysters. One might have a pearl.",
+"Did a ship ever sink off that shore? With silver aboard?"
+]
+},
+"building/alchemy-lab": {
+"man": [
+"Bombs? We blow up good powder on purpose?",
+"I'll cut the soap thinner. Nobody will notice."
+],
+"woman": [
+"Soap's only fat and ashes. And look what they ask!",
+"I'll save the dregs of the dyes. Grey's a colour."
+]
+},
+"building/apothecary": {
+"man": [
+"Ten pills in the jar, ten pills on my list.",
+"One spoon of tea per invalid. Two, if they're dying."
+],
+"woman": [
+"I'll dry the tea leaves and brew your medicine twice.",
+"A bandage for a splinter? Suck it and get back to work."
+]
+},
+"building/armory": {
+"man": [
+"I own one good knife. I've never let it near bread.",
+"Fine swords, and nobody wears them out? I approve."
+],
+"woman": [
+"Rust is a thief. I'll sit up for it, with a rag.",
+"Anybody who borrows a sword signs for it. In ink."
+]
+},
+"building/atelier": {
+"man": [
+"A rug, for walking on? I'd roll it up and guard it.",
+"Does a picture need a frame? The wall's right there."
+],
+"woman": [
+"For jewellery, weigh the stones before I start. And after.",
+"Who buys a little figurine? What does it do all day?"
+]
+},
+"building/bathhouse": {
+"man": [
+"They throw away soap ends? I'll squash them together.",
+"A towel's got two sides. I'll see they use both."
+],
+"woman": [
+"Small towels. People aren't that big.",
+"Wash your front today. Your back can wait till next week."
+]
+},
+"building/brewery": {
+"man": [
+"Blackberries make wine, and hedges don't send a bill.",
+"Corks last for years if you pull them kindly."
+],
+"woman": [
+"Wine's worth more just for lying there? I'm in love.",
+"Apple cores make good cider. Tell people to save theirs."
+]
+},
+"building/broker-s-hall": {
+"man": [
+"Feared? I've had debtors climb out of windows.",
+"First thing I'll teach captives, nobody wastes food."
+],
+"woman": [
+"My clerks feared me over ink. Captives, though? I don't know.",
+"Shouting wears your throat out. I'll just tut at the captives."
+]
+},
+"building/captive-market": {
+"man": [
+"I've priced most things. Never somebody looking back at me.",
+"Who feeds the captives till they're sold? Out of my takings?!"
+],
+"woman": [
+"Who bears the loss if a captive runs off? Not me!",
+"I'll do the captives' accounts. Don't tell me their names."
+]
+},
+"building/colosseum": {
+"man": [
+"They pay to watch me bleed? What's my share?",
+"Tell the crowd to throw silver, not flowers!"
+],
+"woman": [
+"Gladiator? How much are the front seats?",
+"I'll make the fight last. The crowd paid for it."
+]
+},
+"building/common-room": {
+"man": [
+"One tune an evening. Fiddle strings wear out.",
+"I can do birdsong. There's no fiddle to buy."
+],
+"woman": [
+"I tell a good story about a lost penny. People cry.",
+"They sit there and burn good tobacco? Every evening?"
+]
+},
+"building/dormitory": {
+"man": [
+"Those beds stand empty all day. We could let them.",
+"I'll make the beds in the dark. I know where they are."
+],
+"woman": [
+"A sheet gets turned before it gets washed. Both sides!",
+"Flat mattress? Shake the straw up. There, it's new."
+]
+},
+"building/embassy": {
+"man": [
+"Do envoys get kissed on both cheeks? One's enough.",
+"Gifts for a queen? She's got things! Send a letter."
+],
+"woman": [
+"I'll be your envoy. I travel by hay cart.",
+"Do envoys get a seal? Real wax, on each letter?"
+]
+},
+"building/farm": {
+"man": [
+"I'll count the peas going in. And coming up.",
+"Who's letting the birds have our grain?"
+],
+"woman": [
+"Bury one potato, dig up ten. That's proper interest!",
+"I'll pick up the grain the reapers miss. All of it."
+]
+},
+"building/garden": {
+"man": [
+"All that ground for visitors, and not one cabbage?",
+"Borrow a goat and you needn't mow the lawn."
+],
+"woman": [
+"Sweet peas climb on string. I've been saving string for that.",
+"Grow lavender. It's pretty, and it keeps moths off my blankets."
+]
+},
+"building/guild-hall": {
+"man": [
+"Steward? Then the big fire's going down by two logs.",
+"Who polishes a hall floor that size? Boots off, everybody!"
+],
+"woman": [
+"Steward! Give me the household books. I've dreamt of this.",
+"As steward, I say the good tablecloth stays in the drawer."
+]
+},
+"building/hunter-s-lodge": {
+"man": [
+"We'll sell the good mushrooms and eat the ugly ones.",
+"I can sit all day for one fish. I'm used to waiting."
+],
+"woman": [
+"Hoof, hide, horns, tail. I'll use up the lot.",
+"Snares work while I sleep. I like that in a worker."
+]
+},
+"building/infirmary": {
+"man": [
+"The wounded can groan in the dark. Candles out at eight.",
+"Nobody dies in my beds. Think of the sheets."
+],
+"woman": [
+"When the leg's better, I want that splint back.",
+"They lie in bed and get fed? I'll soon cure that."
+]
+},
+"building/inn": {
+"man": [
+"I'll find you the ones who fold their coats.",
+"I won't sign a boaster. Boasters always want more."
+],
+"woman": [
+"I'll sign the thin ones. They're cheaper to keep.",
+"No silver for signing. New people get a handshake."
+]
+},
+"building/kitchen": {
+"man": [
+"Yesterday's bread first. Today's bread tomorrow.",
+"I slice cheese so thin you can read through it."
+],
+"woman": [
+"You'll get your feast. One egg, beaten very hard.",
+"Give me the pantry keys, and that's the end of snacks."
+]
+},
+"building/laundry": {
+"man": [
+"Who irons a handkerchief? It's for your nose!",
+"Whose is the silk? I'm only asking. Silk! In my tub!"
+],
+"woman": [
+"Lost buttons go in my tin. People can come and beg.",
+"Wash it all together. Grey doesn't show the dirt."
+]
+},
+"building/library": {
+"man": [
+"I've never lent anything in my life. And you want a librarian?",
+"Talk in my library if you like. Talking doesn't wear pages."
+],
+"woman": [
+"Can't the scholars study something that pays?",
+"Scholars fall asleep on the pages. They dribble. I'll be watching."
+]
+},
+"building/mage-tower": {
+"man": [
+"You read a scroll once and it's used up? Shameful!",
+"Could a mage make a candle that never burns down?"
+],
+"woman": [
+"There's real silver in a wand? And people wave it about?!",
+"Can a mage turn a thing into a dearer thing?"
+]
+},
+"building/mess-hall": {
+"man": [
+"One lump of meat each. I'll be watching the lumps.",
+"Forks come back to me before anybody gets up."
+],
+"woman": [
+"Who left that crust? I'll stand there till it's eaten.",
+"The butter's on the table for looking at, mostly."
+]
+},
+"building/mine": {
+"man": [
+"Search all the miners coming up. Search me, I don't mind.",
+"I'll eat my bread down there. Climbing up costs me time."
+],
+"woman": [
+"I don't need a lamp down there. I know coal by feel.",
+"Salt comes out of a wall? I've been buying it!"
+]
+},
+"building/museum": {
+"man": [
+"It's old, it's broken, and people pay to look? Clever you.",
+"My spoon's older than your finds. Put it on show."
+],
+"woman": [
+"Somebody hid that old silver carefully. And we show it to strangers?",
+"Visitors breathe on things. I'll make them stand back."
+]
+},
+"building/pasture": {
+"man": [
+"Feed a pig all year, for one week of bacon? Hm.",
+"Don't let anybody name the pig. It gets dear after that."
+],
+"woman": [
+"Skim the milk, then skim it again. There's more cream hiding.",
+"I bought a blind goose cheap. Best guard I ever had."
+]
+},
+"building/pillory-hall": {
+"man": [
+"A thrall in the pillory isn't working. Who thought of that?",
+"Nobody throws eggs at my pillory! Those are eggs!"
+],
+"woman": [
+"I'd sooner fine a thrall. But what have they got?",
+"I was shouted at in a square once. Keep the pillory short."
+]
+},
+"building/port": {
+"man": [
+"How many nails go in a ship? No, I'll count.",
+"A ship costs money just lying there. Did you know that?"
+],
+"woman": [
+"I build it, and then you put it in the sea?!",
+"One mast will do for a ship. They can row."
+]
+},
+"building/salon": {
+"man": [
+"Perfume! You pay for a smell, and it flies off!",
+"They clink the good glasses together? On purpose?"
+],
+"woman": [
+"Countesses forget their gloves. I'd give them back. Eventually.",
+"Do countesses like gossip? I've been saving some for years."
+]
+},
+"building/scriptorium": {
+"man": [
+"Scrape the old parchment clean and I'll use it again!",
+"If I make a blot, I'll turn it into a letter."
+],
+"woman": [
+"My sevens are beautiful. My letters, you'll get used to.",
+"Good calfskin parchment, and you want poems on it?"
+]
+},
+"building/shrine": {
+"man": [
+"One stick of incense, snapped in three. Heaven won't mind.",
+"Weddings, funerals, blessings. Do they bring their own incense?"
+],
+"woman": [
+"I pray every night already. Mostly about burglars.",
+"Good luck charms? I'll test one first. For a year."
+]
+},
+"building/smithy": {
+"man": [
+"I'll burn my fingers before I buy new tongs.",
+"No weak links in my chains. I'm not making them twice!"
+],
+"woman": [
+"I'll make your chains one link shorter. It adds up.",
+"Do you pay a smith by weight? I'd make heavy spoons."
+]
+},
+"building/tailor": {
+"man": [
+"Pockets take cloth. You get one.",
+"I'll put new soles on. Nobody needs new boots."
+],
+"woman": [
+"Linen's how much a yard?! Short sleeves, then.",
+"Both boots the same shape. Swap them weekly, they'll last."
+]
+},
+"building/tavern": {
+"man": [
+"Nobody drinks on a promise. Not even you.",
+"I never forget who owes for a drink. Never."
+],
+"woman": [
+"Tip the barrel, then tip it again. There's always a mugful.",
+"Drinks on the house? Which house? Not mine."
+]
+},
+"building/torture-chamber": {
+"man": [
+"A dark room, and it must stay dark? Cheapest job here.",
+"Nothing in that chamber gets used? Who paid for it all?"
+],
+"woman": [
+"I've lain awake over rent. I know what those thralls feel.",
+"Send somebody else to scare thralls. Yes, I'm turning down wages."
+]
+},
+"building/tournament-grounds": {
+"man": [
+"I learnt to shoot with pebbles. You can pick those up again.",
+"Do marksmen get to keep the old bowstrings? I need string."
+],
+"woman": [
+"I won't shoot at an apple. Somebody could eat that.",
+"People bet on the shooting? On me? Tell them to save it!"
+]
+},
+"building/watchtower": {
+"man": [
+"From up there I can watch the thralls and my door.",
+"I can't bear to see a thrall waste a nail."
+],
+"woman": [
+"Watching people from a high window? I've done that for years.",
+"If a thrall drops a brick, I'll feel it up there."
+]
+},
+"building/work-yard": {
+"man": [
+"A broken brick is two small bricks. I'm keeping them.",
+"Cover those bricks at night! Frost splits them."
+],
+"woman": [
+"The clay on my boots goes back in the heap.",
+"I don't walk empty-handed. Wood one way, clay the other."
+]
+},
+"building/workshop": {
+"man": [
+"I'll plait you rope from old rope. You won't ask how old.",
+"How few slats can a bed have before somebody falls through?"
+],
+"woman": [
+"Glass breaks if you look at it! Who buys glass?",
+"A drawer should stick a bit. It makes people think twice."
+]
+},
+"building/zoo": {
+"man": [
+"That beast gets meat daily? I don't get meat daily!",
+"Visitors pay to see it, so block the holes in the fence!"
+],
+"woman": [
+"Does the beast moult? I could use the feathers.",
+"I'd teach the beasts to sit. Visitors pay twice for sitting."
 ]
 }
 },

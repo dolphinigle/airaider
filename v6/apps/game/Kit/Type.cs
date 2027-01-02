@@ -27,6 +27,9 @@ public static class Type
         };
     }
 
+    /// <summary>How tall a capital of the signs' letters is, in shares of their size: less than the other font's .74.</summary>
+    public const float SignCapital = .603f;
+
     /// <summary>Titles, banners, plates, signs, seals and big buttons; nothing one reads a sentence of.</summary>
     /// <param name="weight">Heavy for titles, bold for small headings.</param>
     public static Font Sign(Weight weight = Weight.Heavy)

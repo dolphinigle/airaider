@@ -289,7 +289,7 @@
 "The crows were saying that this morning."
 ]
 },
-"out/The leader's shout | The front one, as they march": {
+"out/The shout as they leave | Anybody of the squad": {
 "man": [
 "Hup, hup! That's how I call the oxen! March!",
 "Tails up, and follow me!",
@@ -3057,12 +3057,26 @@
 "man": [
 "That grumpy ram can't knock me over any more.",
 "I could carry a calf home now. Even uphill.",
-"I'm stronger, but wrens still trust my hands."
+"I'm stronger, but wrens still trust my hands.",
+"The carthorse leans on me, and now I lean back.",
+"Hear that, Moss? I'm not the runt any more.",
+"I've come on like a bullock in spring grass. Did you notice?",
+"Do I smell stronger? The dog keeps sniffing me.",
+"Now I could guard the hens from a fox all night.",
+"They called me a lamb. Lambs turn into rams, you know.",
+"I'd like to try lifting the pig now. Gently."
 ],
 "woman": [
 "Good girl! No, not you, Button. Me. I got stronger!",
 "A bull could lean on me now and I'd stay standing.",
-"They said I was too soft. Look at me now, puss!"
+"They said I was too soft. Look at me now, puss!",
+"The goose stepped aside for me. The goose!",
+"Come here, Pudding, I can lift all of you now!",
+"Will the shy cat still come to me, now I'm stronger?",
+"I got stronger, Pip, and I didn't have to get mean.",
+"I held the stallion all by myself this week!",
+"Something's changed. Even the rooster's stopped chasing me.",
+"All this new strength is for carrying the old dog upstairs."
 ]
 },
 "week/I could, but my heart isn't in it | Morale too low to level": {
@@ -3093,12 +3107,26 @@
 "man": [
 "Watch closely, Moss. I do it properly now.",
 "It clicked! I cheered so loudly that I scared the pigeons.",
-"Slow as a toad, I was. Not any more!"
+"Slow as a toad, I was. Not any more!",
+"I kept at it, like a dog digging for a bone.",
+"Will you watch me do it? Only the donkey's seen.",
+"A spider starts again when her web tears. So did I.",
+"My hands used to shake. I hummed to them, like nervous colts.",
+"I'm so much better at it! I kissed the donkey.",
+"I got it right, and only a mouse was there to see.",
+"The dog used to hide when I tried it. Now he stays."
 ],
 "woman": [
 "Look, Pip, I did it right! Did you see?",
 "My hands have gone clever, like a squirrel's.",
-"The cat watched me work and didn't yawn once."
+"The cat watched me work and didn't yawn once.",
+"I've been practising in the barn. The owl thinks I'm ready.",
+"I was a wet duckling at it. Now I can swim!",
+"No more crying into the calf over it. I can do it!",
+"Again, Biscuit? All right, watch. I'm good at it now!",
+"I'm so proud. Do cats feel like this all day?",
+"Nobody shouted at me, so I learned. Ponies are the same.",
+"I went slowly, with the tortoise for company. It worked!"
 ]
 },
 "week/My training is done": {
@@ -3117,12 +3145,26 @@
 "man": [
 "You'd have chewed the chair by now, Bramble. Lessons are long.",
 "I learn slowly, like an ox. But I don't forget.",
-"My teacher's kind. The dog leant on them straight away."
+"My teacher's kind. The dog leant on them straight away.",
+"My teacher said good work. I heard good boy.",
+"Can the dog come to my next lesson? He'd sit nicely.",
+"Lessons all week, and I was good! Where's my biscuit?",
+"You can't rush a colt. My teacher knows that, luckily.",
+"I ask my teacher a lot of questions. Mostly about ducks.",
+"I couldn't sit through lessons as a boy. There were frogs.",
+"I took my teacher an egg. The hen said I could."
 ],
 "woman": [
 "My teacher growls, but it's only a friendly growl.",
 "Sit, stay, listen. I know how puppies feel now.",
-"I said my lessons over to the hens. They were very patient."
+"I said my lessons over to the hens. They were very patient.",
+"My teacher's like a heron. So patient, then one sharp poke.",
+"The kitten sat on my lesson. I learned round her.",
+"I only got told off for feeding a mouse in lessons.",
+"Colts get rests between lessons. Would you mention that to my teacher?",
+"Starlings learn by copying. I've copied my teacher all week.",
+"My teacher likes cats, so I believe all the rest.",
+"Can I show you what I learned? The goat walked off."
 ]
 },
 "week/I taught somebody": {
@@ -3141,60 +3183,130 @@
 "man": [
 "That's us finished, Moss. Paws up, good boy.",
 "I only stopped work once, to let a beetle cross.",
-"Can I go and sit with the bees now? I'm worn out."
+"Can I go and sit with the bees now? I'm worn out.",
+"My back aches like an old plough horse's. Scratch it?",
+"I smell of work. The dog thinks it's wonderful.",
+"Donkeys get a carrot after a week like mine.",
+"Bees work like this all summer. Poor loves, I don't know how.",
+"Let me lie down in the straw, Turnip. Budge over.",
+"Busy week, but I didn't forget the dog's dinner. Not one day.",
+"The sparrows had my crumbs each time I stopped for a rest."
 ],
 "woman": [
 "Work's done, Biscuit! Now I'm all yours.",
 "A robin kept me company while I worked. Lovely manners.",
-"Do the oxen get a rest day? I'd like one too."
+"Do the oxen get a rest day? I'd like one too.",
+"My feet are so sore. I wish I had hooves.",
+"I hummed while I worked, and a mouse came to listen.",
+"Somebody brush me down! I've worked like a pony.",
+"The hens laid and I worked. We all did our bit.",
+"No more work, Pip. Let's go and look at the ducks.",
+"Take my harness off! I'm finished for the week.",
+"I missed my animals while I was working. Did they miss me?"
 ]
 },
 "week/A week without a job": {
 "man": [
 "Nothing to do again, Nettle. Shall we go and count toads?",
 "An ox gets sad without work. So do I.",
-"Have you got a job for me? The dog's tired of walks."
+"Have you got a job for me? The dog's tired of walks.",
+"A sheepdog with no sheep chews the door. Find me something.",
+"I taught the jackdaw to say hello. That's my whole week.",
+"I followed an ant all the way home. It took a day.",
+"I don't mind a rest, but Moss is worried about me.",
+"Could I look after something? Anything. A chick, even.",
+"The horses went out to work. I stood at the fence.",
+"Moss keeps fetching my boots. There's no job, Moss. I know."
 ],
 "woman": [
 "All week to name the spiders. That one's Dorothy.",
 "The cat did nothing all week too. She's better at it.",
-"No job all week, so I learned the blackbird's song. Listen!"
+"No job all week, so I learned the blackbird's song. Listen!",
+"Is it because I smell of goat? I'd wash, for a job.",
+"I sat still so long this week, a wren landed on me.",
+"We're bored, Pip and I. Pip's eaten a cushion.",
+"Cows are good at doing nothing. I just fidget.",
+"I've been learning what the hens say. It's mostly gossip.",
+"I watched an egg all week. It didn't hatch.",
+"Don't leave me in the far field next week. I like pulling."
 ]
 },
 "week/A week in bed": {
 "man": [
 "I'm up, Turnip! Careful, I'm wobbly as a new foal.",
 "The dog wouldn't eat while I was in bed. Poor boy.",
-"I heard wild geese from my sickbed. I had a little cry."
+"I heard wild geese from my sickbed. I had a little cry.",
+"Who fed the hedgehog while I was in bed?",
+"A mouse came to look at me each night. Such a kind nurse.",
+"I slept all week, like a dormouse. What did I miss?",
+"The cat cried at my door all week. Couldn't somebody let her in?",
+"Lying still is awful. I'll never cage a bird, I swear.",
+"Did the calf get bigger without me? I have to see.",
+"I talked to a fly on the ceiling all week. We're close."
 ],
 "woman": [
 "Good boy, Pudding. You kept my feet warm all week.",
 "Poorly cats hide under things. I wanted to, all week.",
-"I missed the ducks. Did they ask where I was?"
+"I missed the ducks. Did they ask where I was?",
+"I was a bad patient. I bit the spoon, like a foal.",
+"From my bed I learned everyone's footsteps. The goat's are nicest.",
+"Take me to the stable. That'll finish off the healing.",
+"Has the kitten forgotten me? I've been in bed all week.",
+"Open the door! I've been shut in like a winter cow.",
+"I promised the donkey I'd get up. So I got up.",
+"Hello, Button! Yes, I'm up! Yes, I missed you too!"
 ]
 },
 "week/Came home hurt": {
 "man": [
 "Don't fret, Bramble. I'm hurt, but I'm home now.",
 "I've bandaged so many paws. Would you do mine?",
-"It's sore. I only want the dog beside me."
+"It's sore. I only want the dog beside me.",
+"Where's the cat? She always knows where it hurts.",
+"A hurt stag goes off alone. I don't want to.",
+"Don't look so worried, you'll frighten the kitten. It's only a wound.",
+"I know why they bite now, when they're in pain.",
+"Talk to me like you'd talk to a hurt horse. Low and slow.",
+"Is it bad? I can't look. I can look when it's a sheep.",
+"Moss smelled the blood and hid. Somebody say I'm all right."
 ],
 "woman": [
 "Good boy, but don't lick it. I know you mean well.",
 "It hurts. I might growl if you touch it.",
-"Shh, Pip, I came home, didn't I? It'll mend."
+"Shh, Pip, I came home, didn't I? It'll mend.",
+"Ow, ow, ow. Sorry, hens, I didn't mean to shout.",
+"I've stitched up ewes who made less fuss than me.",
+"I can't do the buckets like this. Who'll water the goat?",
+"The goat butted me hello. Right on the wound, bless her.",
+"I was brave until I saw my old dog waiting.",
+"Purr, Nettle. Louder. It really hurts.",
+"I kept going, like a lame mule that smells the stable."
 ]
 },
 "week/Healed": {
 "man": [
 "All mended, Moss! Shall we run to the gate?",
 "I've set mended birds free. Now it's my turn!",
-"Thank you for lying on my feet, Moss. I'm healed now."
+"Thank you for lying on my feet, Moss. I'm healed now.",
+"I can pick up the lamb again! Come here, you.",
+"It's all pink and new, like a baby mouse.",
+"Starfish grow a whole new arm. I'm nearly as clever.",
+"Can the hedgehog have my old bandage? I don't need it now.",
+"I'm well again, Turnip. You can stop guarding me.",
+"I was scared it would never heal, like my old mare's leg.",
+"It aches when rain's coming. Cows and I both know now."
 ],
 "woman": [
 "All better! You can jump on me again, Biscuit.",
 "I didn't scratch it once. Puppies never manage that.",
-"The cat's stopped sniffing at it, so it must be healed."
+"The cat's stopped sniffing at it, so it must be healed.",
+"Let me out! I'm healed, and the ducks are waiting.",
+"It's mended so neatly. I wish I'd done the ewe that well.",
+"I'm healed! Anybody want carrying? A calf? A goat?",
+"I can kneel down and talk to the hens again.",
+"I'll miss the fuss, now I'm better. Lapdogs have it good.",
+"Rest and warm straw. It works on cows, and it worked on me.",
+"The pony can stop being so careful with me now. I'm mended."
 ]
 },
 "week/Back from working for a client": {
@@ -3237,12 +3349,26 @@
 "man": [
 "That was my stomach, Turnip, not a bear. Come back!",
 "There wasn't enough, so the dog ate first. He can't ask.",
-"I keep eyeing the squirrel's acorns. I feel awful about it."
+"I keep eyeing the squirrel's acorns. I feel awful about it.",
+"I understand the dog now. I'd sit and beg too.",
+"The hens are laying all they can. Don't blame the hens.",
+"I dreamed about turnips. They were the pig's turnips.",
+"Could you get more food in? Hungry animals turn on each other.",
+"I can feel my ribs, like a deer in winter.",
+"I tried grass. Cows make it look so nice.",
+"Who's feeding the strays, with so little to go round?"
 ],
 "woman": [
 "Sorry, Pudding, there's no crust to share this week.",
 "The mice are hungry too. We've talked about it.",
-"Could we get more food? I gave the crow half mine."
+"Could we get more food? I gave the crow half mine.",
+"Shush, tummy. You'll wake the puppies.",
+"You can't work a horse on one handful of oats. Or me.",
+"Nobody look at my pig like that. She's family.",
+"I found two berries, but a blackbird was watching. We had one each.",
+"Is there any fish? I'd race the cat for it.",
+"Foxes have weeks like mine. I'll never shout at a fox again.",
+"Fill the pot next week, would you? I'm cross as a goose."
 ]
 },
 "week/Nothing to drink": {
@@ -3429,24 +3555,52 @@
 "man": [
 "Gently with that, Pickle. We've got to make it last.",
 "Shall I take the dog and look for some more?",
-"Can we get more soon? The cat hates changes."
+"Can we get more soon? The cat hates changes.",
+"Camels plan for this sort of thing. We should've asked a camel.",
+"Let me check it isn't the mice. I'll talk to them.",
+"Cows give less milk when they're worried. Let's get more in soon.",
+"We ran out of hay one winter. I still think about it.",
+"I can borrow the donkey and fetch more tomorrow.",
+"Not much left now, Bramble. No, you can't have it.",
+"I'd swap my good blanket for more. The cat will share hers."
 ],
 "woman": [
 "Tiny bits, everybody. Think of a dormouse.",
 "We should've asked a squirrel to look after the stores.",
-"I get nervous when things run low. I start counting hens."
+"I get nervous when things run low. I start counting hens.",
+"Buy more soon. Animals can smell it when we're fretting.",
+"I've seen a herd at a drying pond. Let's not push.",
+"Who used so much of it? I'm trying not to hiss.",
+"We're down to the last of it, Pip. Be a good girl.",
+"Bees warn each other when stores are low. So, I'm warning you.",
+"Send me to buy more. I won't come back with a goat.",
+"Hens don't know we're running out. I wish I was a hen."
 ]
 },
 "week/A new building": {
 "man": [
 "Go on, Pudding, have a good sniff round. It's all new!",
 "Did somebody move the toads before we built there?",
-"Leave a gap under the roof. The swallows will want in."
+"Leave a gap under the roof. The swallows will want in.",
+"It's too clean in there. It needs a cat.",
+"New walls smell odd to a horse. Lead them past slowly.",
+"Somebody should sleep in there tonight. Me and the dog could.",
+"Where did the rabbits go? I'd have helped them move.",
+"A bat came to look at the rafters. I think he likes them.",
+"Can I have a corner of it, for anybody who turns up?",
+"Even a beaver would be jealous of that. Well built, everybody!"
 ],
 "woman": [
 "Is the door wide enough for a cow?",
 "Oh, Barnaby, look! They built all that while you were napping.",
-"Spiders will be moving in tonight. Please be kind to them."
+"Spiders will be moving in tonight. Please be kind to them.",
+"I shouted hello in there, and the pup barked at the echo.",
+"The old dog cocked his leg on it. It's ours now.",
+"Is there a hole for the cat? I can make a hole.",
+"The hens had their dust baths there. I've shown them a new spot.",
+"Hush, let the mice look it over before we all go in.",
+"Our nest's got bigger! I do like that.",
+"Put some straw down and it's perfect. No? No straw?"
 ]
 },
 "week/A building got better": {
@@ -3465,12 +3619,26 @@
 "man": [
 "Look, Pudding, I made it! Yes, I'm a good boy too.",
 "There might be a little fur in it. Sorry.",
-"They always said I was only good with animals. Look!"
+"They always said I was only good with animals. Look!",
+"I made it with a kitten asleep on my foot.",
+"It's the very first! I'd be wagging, if I could.",
+"Sniff it, Nettle. That's new. That's mine.",
+"I didn't know I could. Do butterflies get the same surprise?",
+"I watched wasps building, and thought I'd make something too.",
+"What shall we call it? It looks like a Gerald to me.",
+"I wish my old mare could see it. She believed in me."
 ],
 "woman": [
 "I've pulled lambs out with these hands. Now they've made this!",
 "Is it any good? The goose wouldn't say.",
-"I feel like a hen with a new egg!"
+"I feel like a hen with a new egg!",
+"It's new, so be gentle. It doesn't know us yet.",
+"The puppy ran off with my first try. This came out better.",
+"Can we make another? It looks lonely.",
+"I thought of it while I was milking. It's nice and quiet then.",
+"Birds just know how to make a nest. I had to think for ages.",
+"Me! I made it! Somebody ring the cowbell!",
+"I'd like to make a smaller one, for the hedgehog."
 ]
 },
 "week/We finished somebody's order": {
@@ -6065,6 +6233,1278 @@
 "I was so careful with the leather, and it tore. Poor old cow.",
 "I stitched it too tight. I'd never do that to a collar.",
 "That's a dreadful patch. My naughtiest goat wouldn't eat it."
+]
+},
+"leave/mod/blood-moon": {
+"man": [
+"Hush now, it's only the moon. It's just gone red.",
+"Owls hate a red moon. I feel for them.",
+"My dog howls at that red moon. I've started joining in."
+],
+"woman": [
+"Red moon, better pay. I'm buying the goat a friend.",
+"Don't look up, little mouse. That moon's all wrong.",
+"Rabbits freeze under a moon that red. I understand them."
+]
+},
+"leave/mod/bounty-on-an-enemy": {
+"man": [
+"I once saw a bounty on a wolf. I hid her.",
+"If they've got dogs, there's no bounty on the dogs, right?",
+"A bounty! That's the old donkey's new stable paid for."
+],
+"woman": [
+"With that bounty, I'm buying every sad mule at market.",
+"Do they know there's a price on them? A fox would.",
+"So much bounty gold, and strays still go hungry."
+]
+},
+"leave/mod/dread-fog": {
+"man": [
+"Sheep huddle in fog like this. Can we, please?",
+"Fog eating at you? Breathe slowly, like a sleeping cow.",
+"Crows won't fly in this fog. I should've listened to them."
+],
+"woman": [
+"Horrid fog, stop nibbling my friends!",
+"I left my dog at home. This fog would make him ill.",
+"Where do the moths go in this fog? I keep wondering."
+]
+},
+"leave/mod/enemy-on-the-rise": {
+"man": [
+"There's so many of them now. Where have the deer gone?",
+"They're breeding like rabbits, and they're not half as nice.",
+"Stronger and more of them? Please let the badgers be safe."
+],
+"woman": [
+"Growing packs get bold. Stay where I can count you.",
+"They keep getting stronger. I wish my lame goose would.",
+"More of them again? I should've brought all the geese."
+]
+},
+"leave/mod/faction-s-region": {
+"man": [
+"It's their homeland, so ask before you stroke their dogs.",
+"A whole great land of dogs I haven't met!",
+"I want their whole country to trust me with its horses."
+],
+"woman": [
+"We're guests in their country. Nobody chase the geese.",
+"If their country likes us, will they show me their stables?",
+"Do great lands have small ponies? I do hope so."
+]
+},
+"leave/mod/land-in-danger": {
+"man": [
+"Who's feeding the cows there, with all that danger about?",
+"People flee and leave the dog tied up. I'll be looking.",
+"It isn't safe there, so I'm bringing the strays home."
+],
+"woman": [
+"Don't be scared, little lambs. We're coming to make it safe!",
+"Open any barn you pass there. Let them run from danger.",
+"That whole place is in danger. Even the birds must be hiding."
+]
+},
+"leave/mod/land-s-good-week": {
+"man": [
+"Everyone's rich there? Their dogs must be so fat!",
+"They're paying so well. Apples for every horse when we're back!",
+"They've got money now. I hope they mend the stable roofs."
+],
+"woman": [
+"I'll ask those rich folk to take a kitten. Or six.",
+"Such a good week there! I bet even the hens are happy.",
+"They can afford to pay us in gold. I'd have taken a lamb."
+]
+},
+"leave/mod/ambush": {
+"man": [
+"They mean to pounce on us. Cats wiggle first, so watch.",
+"They're hiding somewhere ahead. I wish I had my dog's nose.",
+"An ambush? Pheasants do that to me, and I still jump."
+],
+"woman": [
+"Walk like deer, everyone. Somebody's waiting to jump on us.",
+"Tell me if a squirrel scolds. It's seen them hiding.",
+"Nobody tap my shoulder. That ambush has me jumpy as a hare."
+]
+},
+"leave/mod/ethereal": {
+"man": [
+"If they're half mist, what do their dogs sniff?",
+"Old dogs bark at nothing. Maybe it was these misty ones.",
+"Made of mist? So is a cow's breath, and I love that."
+],
+"woman": [
+"Gone right through? Swing again. Cats miss the moth, too.",
+"People made of mist scare me. I like warm, furry ones.",
+"Do midges fly straight through somebody made of mist?"
+]
+},
+"leave/mod/fast": {
+"man": [
+"Quick as weasels, I hear. I do love weasels.",
+"Don't run from the quick ones. It makes them chase you.",
+"Has anybody tried throwing a stick for them? They're so quick!"
+],
+"woman": [
+"I've caught runaway piglets, so I'm ready for fast ones.",
+"Who's a speedy one, then? Oh, they'll be so fast!",
+"Anything that quick must be starving all day, like a shrew."
+]
+},
+"leave/mod/fire-touched": {
+"man": [
+"I'm glad I left the mouse at home. These ones burn.",
+"If they set you alight, roll! Roll like a happy dog!",
+"Every horse I've known feared fire. I'm with the horses."
+],
+"woman": [
+"Do they smoke when they yawn, with all that fire inside?",
+"I pulled a calf from a burning barn once. I'll manage these.",
+"Tie your hair back. Burnt fur smells for weeks."
+]
+},
+"leave/mod/frenzied": {
+"man": [
+"Only a beast in pain goes that wild. What's hurting them?",
+"Easy now, easy. I'm practising for the mad ones.",
+"Don't look the mad ones in the eye. Watch their feet."
+],
+"woman": [
+"I hummed to a raging bull once. I'll try it on these.",
+"Nobody wave your arms. Frenzied ones hate that.",
+"Such a frenzy! Has somebody been teasing them?"
+]
+},
+"leave/mod/frost-touched": {
+"man": [
+"If they freeze you, I'll thaw you. I've done it with robins.",
+"Frozen fingers go under a horse's mane. It's lovely in there.",
+"After those freezing blows, you can all borrow my dog."
+],
+"woman": [
+"Nobody lick them! My calf got stuck to a frosty gate.",
+"Frost inside them, all the time? They need a sleepy cat.",
+"When their frost gets you, stamp your feet. Ponies do."
+]
+},
+"leave/mod/herculean": {
+"man": [
+"A carthorse kicked me once. They hit harder, I'm told.",
+"Stand to the side of anything that strong. Bulls taught me.",
+"So strong! They could carry a tired donkey home."
+],
+"woman": [
+"I hope nobody that strong ever holds a chick.",
+"Each blow counts double, so please, hop about like goats!",
+"Who's a big strong beast? They are, and I'm frightened."
+]
+},
+"leave/mod/hex-skinned": {
+"man": [
+"Does a hex itch? I'd roll in the grass all day.",
+"Hungry hex, swallowing our blows! Who's a greedy thing, then?",
+"A hex on the skin sounds worse than mange. I've cured mange."
+],
+"woman": [
+"People called my black kitten a hex. This one's real.",
+"My cat hisses at anything hexed. I trust my cat.",
+"Keep at that hex till it comes off, like mud off pigs."
+]
+},
+"leave/mod/iron-skinned": {
+"man": [
+"Even a hedgehog has a soft belly. Find theirs, under that iron.",
+"Nobody can scratch their backs, with iron skin. Oh dear.",
+"Thrushes crack snails. We'll crack that iron skin, just as patiently."
+],
+"woman": [
+"Do fleas give up on iron skin? I do worry.",
+"Iron skin! My old tortoise was hard like that. Terribly shy.",
+"Can they feel rain, with iron skin? A horse can feel a fly."
+]
+},
+"leave/mod/ironclad": {
+"man": [
+"All that armour, like a beetle! Who's a shiny boy?",
+"Nobody should ride a horse in that much armour. Its poor back!",
+"Check their helmets after, please. Mice love a helmet."
+],
+"woman": [
+"Crabs are all armour, too. You tip them over gently.",
+"They'll clank so loudly! Good, the rabbits can hide in time.",
+"Woodlice roll up when you knock. Will all that armour roll up?"
+]
+},
+"leave/mod/mirrored": {
+"man": [
+"Puppies bark at mirrors. Please, casters, don't be puppies.",
+"Your magic runs back to you, like a dog with a stick.",
+"Careful of the birds, casters! Your spells will bounce."
+],
+"woman": [
+"Can I pray for their horses? Or will that bounce, too?",
+"Your spell flies home to you? Even my pigeon gets lost.",
+"Cast something that tickles. You'll get half of it back."
+]
+},
+"leave/mod/poisonous": {
+"man": [
+"Every poisonous snake I've met warned me first. Will these?",
+"One scratch and you come to me. I've nursed poisoned dogs.",
+"Bright frogs are the poisonous sort. What colour is this lot?"
+],
+"woman": [
+"Toads are poisonous, and toads are lovely. I'll try to be fair.",
+"An adder bit me once. I forgave her, but poison hurts.",
+"Bees only sting when they have to. Why be poisonous all day?"
+]
+},
+"leave/mod/radiant-skinned": {
+"man": [
+"Moths must adore them, glowing like that.",
+"Glow-worms shine to find a sweetheart. What's their holy light for?",
+"Our poor owls will think it's morning, with all that holy light."
+],
+"woman": [
+"Sorry, holy light. We have to break you a little.",
+"A holy light like that should be leading lost lambs home.",
+"My goose attacks anything shiny. She'd have that holy light off them!"
+]
+},
+"leave/mod/regenerating": {
+"man": [
+"Wounds that close by themselves? I knew a newt like that.",
+"My dog's paw took all winter. Theirs heal in moments.",
+"Poor fleas. They bite, and the wound's closed up already."
+],
+"woman": [
+"Their wounds close right up, so it's less cruel, isn't it?",
+"I wouldn't worry about my clumsy goat, if she healed like them.",
+"I've sat up whole nights over a wound. Theirs shut by themselves!"
+]
+},
+"leave/mod/resistant": {
+"man": [
+"They shrug off half of it, like a cow with flies.",
+"Half our shoving won't move them? I've pushed mules. I'm ready.",
+"Can they feel a stroke, if they only feel half?"
+],
+"woman": [
+"Nothing much bothers them, I hear. They haven't met my goose.",
+"It's like pushing a sleeping sow. She only feels half of it.",
+"Woodpeckers don't sulk when the tree shrugs it off. Keep pecking!"
+]
+},
+"leave/mod/storm-touched": {
+"man": [
+"My dog hides from thunder. I'm glad he won't meet these.",
+"Geese fly round a storm. I'd like to be a goose today.",
+"Keep the horses well back. That lot have lightning in them."
+],
+"woman": [
+"Cows lie down before lightning. Should we?",
+"An eel gave me a shock once. These give bigger ones.",
+"There, there, it's only lightning. I'm talking to myself, don't mind me."
+]
+},
+"leave/mod/strong": {
+"man": [
+"Such hard hitters. I hope they've never owned a dog.",
+"When they hit that hard, curl up small. Hedgehogs manage.",
+"I've seen a bear swipe at a beehive. Expect that sort of blow."
+],
+"woman": [
+"I flinch when anyone hits that hard. So did my first dog.",
+"Anybody who hits that hard needs a kitten to look after.",
+"Even hard hitters love their pups. If you see any, be kind."
+]
+},
+"leave/mod/thorns": {
+"man": [
+"Who's a prickly boy? Ooh, I can't wait to meet them.",
+"Check those thorny ones for nests before you hit them!",
+"Thorns all over? So I can't hug even one?"
+],
+"woman": [
+"Goats eat thorns! Why didn't we bring the goats?",
+"I slept beside a porcupine once. Just don't hit the thorns.",
+"Shoot the thorny ones and you get hurt. Hedgehogs aren't that mean."
+]
+},
+"leave/mod/tough": {
+"man": [
+"Tough as badgers, this lot. I've never won against a badger.",
+"Breathe through your nose in a long fight. Plough horses do.",
+"Ants can carry off a whole pear, bit by bit. Fight like ants."
+],
+"woman": [
+"Twice as long to bring them down? My puppy will forget me!",
+"Plod, don't gallop. These ones take ages to go down.",
+"I love tough old beasts. It's a shame to fight these."
+]
+},
+"leave/mod/undying": {
+"man": [
+"Why do they get up again, when my old dog didn't?",
+"Foxes play dead, too. Don't turn your back on these.",
+"Dead, then up again, like moles in a lawn. Keep looking down!"
+],
+"woman": [
+"If they come back good as new, might they come back nicer?",
+"I cried over a dead beetle, and it walked off. Like these.",
+"Nobody stroke the dead enemies. I mean me. They get up again."
+]
+},
+"leave/mod/vampiric": {
+"man": [
+"Drinking life? Bats get blamed for that, and bats are sweet.",
+"Life drinkers, like leeches? I've brought salt. Leeches let go.",
+"Fleas, leeches, and now this lot. Everybody wants a drink of me."
+],
+"woman": [
+"Don't let them drink from you! You're not a trough.",
+"Couldn't we give them milk, so they leave our life alone?",
+"I've fed lambs all night, but never with my own life."
+]
+},
+"leave/odd/alchemy": {
+"man": [
+"Does that powder make cats sneeze? Try it far from mine.",
+"Mixers, could you brew something for a goat's sore tummy?",
+"You'd want a pig's nose for sniffing all those potions."
+],
+"woman": [
+"Never test a potion on a mouse. Test it on me.",
+"Cork those bottles tight! Kittens get into everything.",
+"Smoke makes bees sleepy. Could you bottle that, mixers?"
+]
+},
+"leave/odd/animal-handling": {
+"man": [
+"A job with animals! Oh, I didn't sleep a wink!",
+"Sit down near the animals and wait. They'll come to you.",
+"Watch their ears, everyone. Ears tell you what a beast wants."
+],
+"woman": [
+"What will the beasts like? I've filled both pockets with carrots.",
+"Finally, a job where somebody might have a tail to wag!",
+"There's no bad animal on this job. Only frightened animals."
+]
+},
+"leave/odd/artistry": {
+"man": [
+"Sing low, singers. Cows come to the fence for that.",
+"I can only dance like a crane. Would that do?",
+"Painters, do the whiskers last. Whiskers are the tricky bit."
+],
+"woman": [
+"If there's a play, can I be the back of the donkey?",
+"I only sing to hens. They're very kind about it.",
+"Would one of our painters do my pig, after the job?"
+]
+},
+"leave/odd/athletics": {
+"man": [
+"Goats never look down when they climb. Try that!",
+"I lifted a calf daily until he was a bull. Ask me!",
+"Squirrels test a branch with one foot. Do that, climbers."
+],
+"woman": [
+"Arms out when you balance. You haven't all got tails.",
+"Runners, pretend there's an angry goose behind you!",
+"Running and climbing all day! My puppy should've had this job."
+]
+},
+"leave/odd/cooking": {
+"man": [
+"Cooks, save the bones! I know somebody who'd be so happy.",
+"Make it turnips, cooks. I know too many chickens by name.",
+"Cooks, could you make something a goat would ask for twice?"
+],
+"woman": [
+"I can cook mash for a sick mare. Does that count?",
+"Drop a little on the floor, cooks. Somebody small lives there.",
+"Pigs sniff first, then taste. Do it that way, cooks."
+]
+},
+"leave/odd/crafting": {
+"man": [
+"I've only ever built kennels. Tell me it's a kennel!",
+"Don't drop nails, carpenters. I've seen what they do to paws.",
+"Whatever you're building, put in a ramp for short legs."
+],
+"woman": [
+"Beavers build without any nails. We'll be fine!",
+"Check that wood for beetles before you saw it, carpenters.",
+"The goat got through my fence in a day. Somebody else should build."
+]
+},
+"leave/odd/doctor": {
+"man": [
+"I've splinted a sparrow's leg. Are people much different?",
+"Healers, put a warm cat on the patient. It works.",
+"Sick people hide it, just like rabbits. Look closely, healers."
+],
+"woman": [
+"Don't let them lick their stitches, healers!",
+"Shall I hold the patient still? I do it with geese.",
+"Medicine goes down better inside a bit of cheese, healers."
+]
+},
+"leave/odd/intimidation": {
+"man": [
+"Growl first, scary folk. A good growl saves a bite.",
+"I can't scare anybody. Pigeons walk over my feet.",
+"Toads puff up to look scary. Try it, breathe in!"
+],
+"woman": [
+"Scare the people, not their pets. Pets remember.",
+"When somebody glares, I want to scratch their chin. Leave me out.",
+"Geese are best at scaring. Stretch your neck and stare."
+]
+},
+"leave/odd/leadership": {
+"man": [
+"Somebody be the lead goose, and we'll all follow!",
+"Quiet voices, whoever's giving orders. A sheepdog listens better that way.",
+"Whoever's leading, look behind you sometimes. That's where lambs get lost."
+],
+"woman": [
+"Forty ducks followed me to market. Was that leadership?",
+"Give me an order and say well done after. I'll do anything.",
+"It's the calm old cow who leads the herd. Remember that, leaders."
+]
+},
+"leave/odd/lore": {
+"man": [
+"Scholars, is there anything in those legends about talking badgers?",
+"Mice nibble old books, scholars. Don't be cross with them.",
+"The knight's horse never gets a name in legends. Find it, scholars."
+],
+"woman": [
+"Does any old book say what unicorns eat? I need to know.",
+"I can't read old writing. I can read hoofprints.",
+"Somebody always kills the dragon in legends. Skip that bit, scholars."
+]
+},
+"leave/odd/mining": {
+"man": [
+"Miners, watch for moles! They were digging there first.",
+"Is there a pit pony? I've got a carrot for him.",
+"Bats might be sleeping down there. Swing your picks softly."
+],
+"woman": [
+"When the rats run out of the diggings, you run too.",
+"Front paws dig, back paws kick! That's how it's done, miners.",
+"Let the beetles move over, then swing your pick."
+]
+},
+"leave/odd/nature": {
+"man": [
+"Leave some roots for the wild boar, plant people.",
+"Butterflies leave their babies on nettles. Don't pull them all up.",
+"Which plants make a goat ill? Teach me, somebody."
+],
+"woman": [
+"Could it be catnip we're after? Oh, let it be catnip!",
+"Pick the low berries. The top of the bush is the birds'.",
+"Careful with that soil, diggers of roots. There are worms in it."
+]
+},
+"leave/odd/negotiation": {
+"man": [
+"Bargain like a cat at a door. Take your time.",
+"Ask if they'll throw in a goat. I'd settle for a goat.",
+"I overpaid for a sad donkey. Don't let me do the bargaining."
+],
+"woman": [
+"Tilt your head when they name a price. Puppies get everything.",
+"A treat first, then talk money. It's worked on mules.",
+"I'd swap our whole fee for a piglet. Somebody else do the talking."
+]
+},
+"leave/odd/roguery": {
+"man": [
+"Magpies steal, and nobody calls them wicked. Off you go, thieves!",
+"Bring a sausage for the guard dog, you sneaky lot.",
+"Sneak on your toes, like a fox past a henhouse."
+],
+"woman": [
+"I've only ever stolen a bear. He was on a chain.",
+"While you're picking locks, could you do the cages too?",
+"My ferret can open a latch. Shall I ask him, sneaks?"
+]
+},
+"leave/odd/smithing": {
+"man": [
+"Smiths, could you make a bell small enough for a kitten?",
+"I held hooves for a smith all summer. Can I help?",
+"If it's a pony's bit, smiths, file it smooth. Mouths are soft."
+],
+"woman": [
+"If it's a cage you're mending, smiths, bend it wider.",
+"Hammering scares the swallows. Give them a rest now and then.",
+"Bend that metal slowly, like you're coaxing a snail out."
+]
+},
+"leave/odd/survival": {
+"man": [
+"We're sleeping where the foxes live! I brought them a present.",
+"Follow the tracks, but don't wake whoever made them.",
+"If there's a hare in your snare, I'm letting her go."
+],
+"woman": [
+"Swallows fly low before rain. I'll be our weather, everybody!",
+"When we camp, lie down like deer, out of the wind.",
+"Look under the firewood before you light it. Somebody's often asleep."
+]
+},
+"leave/odd/tailoring": {
+"man": [
+"Tailors, my one-eyed cat needs a waistcoat. When you've finished.",
+"I've watched spiders for hours, and I still can't sew.",
+"If it's leather we're sewing, I'd like to thank the cow."
+],
+"woman": [
+"Hide your thread, tailors. Kittens can smell a loose end.",
+"Could somebody sew me a pocket big enough for a hen?",
+"I stitched a scarecrow, and the crows moved in. I'm proud."
+]
+},
+"leave/odd/catfolk": {
+"man": [
+"Catfolk wanted! Oh, this client has such good taste.",
+"I said puss puss to catfolk. I've said sorry since.",
+"Do catfolk purr? Is it rude to ask? Forget I asked."
+],
+"woman": [
+"Catfolk, do my cats ever talk about me?",
+"It's a job for catfolk. Nobody bring string, it's rude.",
+"Show me how you land on your feet, catfolk! Show everyone!"
+]
+},
+"leave/odd/dragonkin": {
+"man": [
+"Dragonkin, have you ever met a real dragon? Was he nice?",
+"Do horns itch when they're growing, dragonkin? My goat's did.",
+"Would dragonkin like a warm rock to sit on? My lizard does."
+],
+"woman": [
+"Dragonkin, do scales need oiling? I've got some for harness.",
+"I had a newt called Dragon. Dragonkin, forgive me.",
+"This client wants dragonkin. Heads up, like stags!"
+]
+},
+"leave/odd/easterner": {
+"man": [
+"Easterners, what did the old Empire feed its elephants?",
+"The client wants Easterners. I'll keep my mouse out of sight.",
+"Do your cranes really live a thousand years, Easterners?"
+],
+"woman": [
+"An Easterner bowed to my donkey. I'd follow them anywhere.",
+"Were there ducks at the Emperor's court? Tell me, Easterners!",
+"Sit that still, Easterners, and birds will land on you."
+]
+},
+"leave/odd/elf": {
+"man": [
+"Elves, did you know my tortoise's grandmother?",
+"How many pets has an elf said goodbye to? I couldn't.",
+"Deer don't run from elves. I'm so jealous!"
+],
+"woman": [
+"Do you know all the owls in your great trees, elves?",
+"Elves are like herons, proud and easily startled. Walk softly.",
+"They want elves for this. I'd only chatter to the squirrels."
+]
+},
+"leave/odd/northerner": {
+"man": [
+"Northerners, what's a seal like up close? Tell me everything!",
+"Does the cat get her own bunk on a longship, Northerners?",
+"They want Northerners, tough as reindeer. I mean that nicely."
+],
+"woman": [
+"I'd brave all that snow for a walrus. Lucky Northerners!",
+"Northerners, did you ever cuddle a bear? A big white bear?",
+"It's Northerners they want. Bring your ravens, if you've got ravens!"
+]
+},
+"leave/odd/orc": {
+"man": [
+"An orc cried over my sick lamb. Send orcs, I say.",
+"Roar all you like, orcs! I'll warn the sparrows.",
+"Orcs, what's the biggest thing you've ever let sleep on your bed?"
+],
+"woman": [
+"Orcs, teach me that yell! My old cow's going deaf.",
+"Big hands are best for tiny chicks. Orcs know that.",
+"Look before you stamp, orcs. There are beetles about."
+]
+},
+"leave/odd/southerner": {
+"man": [
+"Southerners, do your parrots swear as much as you?",
+"Did you ever sing to a whale, Southerners? Did it answer?",
+"Southerners get dolphins following them. I get ducks."
+],
+"woman": [
+"The gulls must miss you, Southerners, with all that singing.",
+"It's Southerners they want. Can I mind somebody's monkey?",
+"Southerners, do turtles come up to say hello to your ships?"
+]
+},
+"leave/odd/westerner": {
+"man": [
+"Westerners put lions on their flags. Have they met a lion?",
+"Do I say sir to a knight's horse, Westerners?",
+"Westerners, has your castle got a dovecote? I could live in a dovecote."
+],
+"woman": [
+"Westerners, do the swans in your moats bite?",
+"Falcons hate those little hoods. Tell your lords, Westerners.",
+"You Westerners let hounds sleep in the great hall. I approve."
+]
+},
+"leave/odd/wolfkin": {
+"man": [
+"Wolfkin, can I walk with the pack today? Just today?",
+"I raised a wolf cub. Wolfkin, was I doing it right?",
+"I threw a stick for a wolfkin. I'm still so sorry."
+],
+"woman": [
+"Do real wolves answer you, wolfkin? What do they say?",
+"They asked for wolfkin! I could howl, I'm so pleased.",
+"Wolfkin aren't puppies. I know that. I'm telling my hands."
+]
+},
+"leave/land/desert": {
+"man": [
+"I've always wanted a camel to spit on me.",
+"Do desert foxes really have such big ears? I have to see.",
+"Hot sand burns paws. We'll carry anyone on four feet.",
+"Snakes go sideways up the dunes. I've been practising!",
+"Let the camel walk on my shady side. Camels get hot too."
+],
+"woman": [
+"Camels have such long eyelashes. It's for the sand, clever things.",
+"Beetles drink the dew in the desert. Let's copy them.",
+"With desert nights that cold, I'm sleeping against a camel.",
+"Vultures over the dunes aren't being rude. They're only hungry.",
+"A tortoise, crossing all that sand! Imagine how patient she is."
+]
+},
+"leave/land/forest": {
+"man": [
+"Badgers have their own paths in the forest. Let them go by.",
+"An owl's going to look at me in that forest. I know it!",
+"Hello, squirrels, only passing through! I'm practising for the forest.",
+"Fallen nest under the trees? Bring it to me, gently.",
+"I got lost in a wood as a boy. A pig found me."
+],
+"woman": [
+"Don't block the ants' roads between the roots. They're busy.",
+"Can you do a cuckoo? The forest will answer you.",
+"Whisper under the trees. Fawns are trying to lie still.",
+"I've got an apple for the forest pigs. A big one.",
+"Do woodpeckers get headaches? I'll ask, when we're in the trees."
+]
+},
+"leave/land/hills": {
+"man": [
+"Sheep remember faces. Smile at them, up in the hills.",
+"All that wool on the hills, and I've only two hands!",
+"Hares run best uphill. Let's be hares!",
+"I minded sheep on hills like that. I named all ninety.",
+"Hill ponies like you to blow on their noses. Softly, mind."
+],
+"woman": [
+"Kites circle over the hills. Wave, they see everything.",
+"Never race a ram uphill. He'll take it personally.",
+"I can hear a lost lamb from two hills away.",
+"Rabbits have whole towns under the hills. We're walking on roofs.",
+"Baa nicely on the slopes and they all come. Watch me!"
+]
+},
+"leave/land/jungle": {
+"man": [
+"Parrots get so old. One in that jungle might remember kings.",
+"Nobody squash a jungle beetle. Some are as big as kittens!",
+"I want a sloth to hug me. Jungle, don't let me down.",
+"Is it a creeper or a snake? Ask nicely, then pull.",
+"What if a parrot learns my voice? That jungle would never be quiet."
+],
+"woman": [
+"A tiger could be watching us through the leaves. Lucky us!",
+"Jungle frogs come in blue! Blue!",
+"Monkeys will go through our bags. I've packed them nuts.",
+"That jungle's so wet, snails can go anywhere they like.",
+"Ants go marching in the jungle too. Give way to them."
+]
+},
+"leave/land/marsh": {
+"man": [
+"Let the marsh midges have a sip. They've got families.",
+"Go round the frogspawn in that marsh. That's hundreds of somebodies.",
+"Something booms in the reeds. Don't shoot, it's only a bird.",
+"I'm taking a jar to the marsh. A newt might want to come.",
+"Herons stand in black water all day. Their feet must be freezing."
+],
+"woman": [
+"So many frogs to kiss! I don't even want a prince.",
+"Eels in that black water! I'm putting my hand in.",
+"Ducks love wet feet. In that marsh, let's all be ducks.",
+"Marsh ponies know where the mud's safe. Follow a hoofprint.",
+"I fell in a bog saving a cow. I'd do it again."
+]
+},
+"leave/land/mountains": {
+"man": [
+"Marmots whistle at danger in the mountains. Listen out for them.",
+"Eagles up there, so my mouse stays buttoned in.",
+"Steep paths are easier on all fours. Ask any goat.",
+"Snow leopards live up on the peaks. I'd cry if I saw one.",
+"Mules don't slip on a mountain path. Walk where a mule walks."
+],
+"woman": [
+"Bears sleep in mountain caves. Knock and wait.",
+"My ferret would hate that long drop. I hate it for him.",
+"Mountain goats lick the salt off your hands. Let them!",
+"Don't shout by the cliffs. You'll frighten the baby eagles.",
+"In thin air, breathe like an old donkey. Slow and noisy."
+]
+},
+"leave/land/plains": {
+"man": [
+"Wild horses! All that flat grass must have wild horses!",
+"That wind on the plains carries our smell. They'll all know me!",
+"Such a long straight walk. My old donkey would nod off.",
+"Bison on the plains! Do they like their foreheads scratched?",
+"Where does a foal hide on the plains? Behind his mother, I suppose."
+],
+"woman": [
+"All that grass, and my goat's stuck at the fort. Sorry, goat.",
+"Nothing but grass to the sky! A cow would weep.",
+"Swish your arm like a tail. Flies are awful on the plains.",
+"I rode bareback across a plain. The mare chose the way.",
+"It's a long flat walk, so I've packed my snail some lettuce."
+]
+},
+"leave/land/riverlands": {
+"man": [
+"Otters! There'll be otters on that river, I just know it!",
+"Mill cats are the fattest cats alive. I can't wait.",
+"Toads use the bridges too. Look down when you cross.",
+"Mules won't try a ford until somebody goes in. I'll go in.",
+"Swans own that river. Ask them nicely about the bank."
+],
+"woman": [
+"Let a cow cross the ford ahead of you. She knows.",
+"Has a beaver moved the river? Don't be cross with him.",
+"I taught a piglet to swim in a mill pond.",
+"I want to take a mill donkey for a walk. A straight one.",
+"Salmon swim up rivers all that way. I want to cheer for them."
+]
+},
+"leave/land/savanna": {
+"man": [
+"Has anybody brought a ladder? I want to meet a giraffe.",
+"Elephants remember kindness. I'm going to be so kind out there.",
+"Zebras don't like being called stripy ponies. I've been warned.",
+"Keep away from a lioness with cubs. I'll only look.",
+"Would a lion like his mane brushed? I've packed a brush."
+],
+"woman": [
+"Ostriches kick. Praise the eggs, and back away slowly.",
+"I want to run with the herds, all through that tall grass!",
+"Hyenas laugh when they're nervous. Be nice to them.",
+"Somebody has to scratch the rhino where the birds can't reach.",
+"Baby elephants trip over their own trunks. I have to see that!"
+]
+},
+"leave/land/taiga": {
+"man": [
+"Wolves in the pines! I raised a cub, I'll know the words.",
+"Lynxes have furry feet for the snow. I want to see.",
+"Moose live in the dark pines. Bow, they're taller than us.",
+"Snow shows all the paw prints. I'll read you the news.",
+"Bears sleep under all that snow. Sing quietly, or not at all."
+],
+"woman": [
+"A wolf walked me through the pines all night. Such manners.",
+"Pine martens steal gloves. Let them, it's cold there.",
+"Stoats turn white for the snow. I think they're proud of it.",
+"I've got suet for the tiny birds in the pines.",
+"Curl up nose to tail in that snow. Foxes never freeze."
+]
+},
+"leave/land/tundra": {
+"man": [
+"Snowy owls nest on the bare ground! Oh, do look down.",
+"Lemmings live under the snow. Walk lightly over their heads.",
+"Would a white bear let me warm my hands on him?",
+"Musk oxen make a ring against that icy wind. Shall we?",
+"Wait for me if I find a white fox. I'll be a while."
+],
+"woman": [
+"White hare, white snow. I'll be stroking the ground all day.",
+"Do geese really fly all that way to live on ice?",
+"My hen gave me feathers for my boots. That ground's frozen.",
+"Reindeer click when they walk. Listen for it over the snow.",
+"Pull me over the ice, then I'll pull you. Like huskies!"
+]
+},
+"leave/land/volcanic": {
+"man": [
+"What lives beside lava? Something must. I want to meet it.",
+"Hot ground's cruel on paws. My cat stays at the fort.",
+"Salamanders love a volcano, they say. I've brought a box.",
+"Ash sticks to feathers. Any bird we find gets a bath.",
+"Watch the birds near a volcano. They know when to leave."
+],
+"woman": [
+"Poor snails. All that hot black rock, and nothing to nibble.",
+"A mountain that growls wants leaving alone. So does my old tom.",
+"Hop like a sparrow where the ground's hot!",
+"I'm not scared of lava. I'm scared a rabbit might fall in.",
+"Does a volcano know it frightens the deer? I'd like a word."
+]
+},
+"leave/land/wasteland": {
+"man": [
+"Crows live on old battlefields. I've brought them something nicer to eat.",
+"Nothing grows there? What do the mice do, then?",
+"Horses died on that battlefield too. I'll say a word for them.",
+"Spiders live in broken walls. Leave their webs alone.",
+"One live beetle in all that grey, and I'll be happy."
+],
+"woman": [
+"Strays end up in ruins like that. I've brought extra bread.",
+"What if somebody's cat stayed when the walls fell? I'm calling her.",
+"Forty rabbits would cheer up that dead ground. Give them a week.",
+"Any seeds in your pockets? Drop them on that dead ground, for the birds.",
+"Do foxes have dens in the old ruins? I'd feel better."
+]
+},
+"leave/land/waterside": {
+"man": [
+"Seals come closer when you sing. I'll be on the shore.",
+"Hermit crabs need bigger shells. I've been saving some.",
+"Any starfish stuck on the sand goes back in the waves.",
+"What do gulls dream about? I'll sit with one and see.",
+"I took my pup to the sea. He barked at all the waves."
+],
+"woman": [
+"You look at the boats. I'll be talking to the crabs.",
+"Pelicans! Would they let me look in the beak?",
+"Would a whale come near the shore, if I waved?",
+"Crabs need room to go sideways. Let them past on the sand.",
+"My donkey's never felt wet sand. I'll bring her a bucketful."
+]
+},
+"building/alchemy-lab": {
+"man": [
+"Soap's made of fat, isn't it? Whose fat? I need to know.",
+"Bombs upset the birds. Can I stick to soap?"
+],
+"woman": [
+"I've got a muddy hedgehog who'll love my soap. No acid, obviously.",
+"Red dye from beetroot, yes. I won't crush beetles for it."
+]
+},
+"building/apothecary": {
+"man": [
+"Salves for everyone! Can I do cracked paws as well?",
+"Cats eat grass for a bad tummy. I'll try it in a tea."
+],
+"woman": [
+"My udder salve works on elbows too. I'll bring the tub.",
+"I've bandaged a wing. Fingers can't be any worse."
+]
+},
+"building/armory": {
+"man": [
+"Do swords like being talked to while you clean them? I'll talk anyway.",
+"Lanolin keeps rust off a blade. I'll go and thank a sheep."
+],
+"woman": [
+"I'll dust the shields, but the spiders behind them are staying.",
+"No fur on the swords. I'll brush myself at the door."
+]
+},
+"building/atelier": {
+"man": [
+"Everything I paint turns into a cow. Is that all right?",
+"First pot I make is a water bowl. A nice low one."
+],
+"woman": [
+"I'll weave you a rug that looks better with a cat on.",
+"The pony's shedding hair for my paintbrushes. He's very generous."
+]
+},
+"building/bathhouse": {
+"man": [
+"I've bathed an angry cat. Your mercenaries can't frighten me.",
+"All that warm water! Would anybody mind sharing with a duck?"
+],
+"woman": [
+"I'll do behind the ears. Everybody forgets behind the ears.",
+"I rub wet calves down with straw. Towels will feel so fancy!"
+]
+},
+"building/brewery": {
+"man": [
+"Can the pigs have the mash when the beer's done?",
+"Wasps get drunk on juice. I'll carry them outside to sleep."
+],
+"woman": [
+"Mead needs honey, so I'll be meeting the bees? Oh, yes!",
+"Leave the brewery cat to me. She'll keep mice off the barley."
+]
+},
+"building/broker-s-hall": {
+"man": [
+"A frightened creature only learns to bite. Don't make me teach that.",
+"Must the captives be scared of me? Even the hens aren't."
+],
+"woman": [
+"I've seen a whipped mule obey. I don't want that look again.",
+"Captives listen better when you sit down. I won't stand over them."
+]
+},
+"building/captive-market": {
+"man": [
+"I cried selling a calf. You want me to sell people?",
+"At markets I buy whoever looks saddest. You'll lose money with me."
+],
+"woman": [
+"I'd leave the cages open at that market. You know I would.",
+"I couldn't part two geese. I won't part captives who came together."
+]
+},
+"building/colosseum": {
+"man": [
+"Roosters get pushed into a ring to fight. Now it's me.",
+"Will there be a lion? I'm not fighting a lion for any crowd."
+],
+"woman": [
+"All that cheering's going to scare the pigeons. And me.",
+"I've wrestled a sow into a cart. Are gladiators heavier?"
+]
+},
+"building/common-room": {
+"man": [
+"Entertainer? I do a very good owl. Listen, hoo!",
+"Tired folk need a hen on their knee. That's my whole show."
+],
+"woman": [
+"My pig does three tricks. Can we share the stage?",
+"I'll play them something slow. It always settles the cows at night."
+]
+},
+"building/dormitory": {
+"man": [
+"Change the sheets under a sleeping cat? I couldn't do that.",
+"I'll make up the beds, and put a basket by each."
+],
+"woman": [
+"Straw, deep and dry! Oh, beds. Sheets. I can do sheets.",
+"I'll sweep under the beds gently. Somebody might be nesting there."
+]
+},
+"building/embassy": {
+"man": [
+"Foreign courts have peacocks! Yes, I'll be your envoy!",
+"Do I bow to the king, or to his hounds?"
+],
+"woman": [
+"Who feeds my lot while I'm off being an envoy?",
+"I make friends with lords the slow way. I sit down nearby."
+]
+},
+"building/farm": {
+"man": [
+"Rabbits get the outside row of carrots. That's only fair.",
+"Can I have an ox for the plough? I'll carry his lunch."
+],
+"woman": [
+"I don't want a scarecrow. I'll just have a word with the crows.",
+"Slugs need cabbage too. How many can you spare?"
+]
+},
+"building/garden": {
+"man": [
+"Could the garden have a pond? I know some newts.",
+"Visitors want roses. I'll show them the toad behind the roses."
+],
+"woman": [
+"I'm planting whatever the bees like. Visitors can look too.",
+"Hedgehogs can do the slugs, and I'll do the roses."
+]
+},
+"building/guild-hall": {
+"man": [
+"The whole company talking together? I've kept geese. I'll manage that hall.",
+"A great hall wants something big and shaggy asleep by the fire."
+],
+"woman": [
+"Steward? Lovely! May I let the hall mice stay?",
+"I'd like rushes on the hall floor. Paws slip on stone."
+]
+},
+"building/hunter-s-lodge": {
+"man": [
+"Mushrooms, yes. Fish, maybe. Don't send me for a deer.",
+"I know where the hares sleep. I'm not telling the other hunters."
+],
+"woman": [
+"I've tracked plenty of deer. I only wanted to say hello.",
+"I'll hunt, but I'm saying sorry to each one. Out loud."
+]
+},
+"building/infirmary": {
+"man": [
+"I've sat up with foaling mares. I'll sit up with your wounded.",
+"Your wounded can hold the puppy while I stitch. It helps."
+],
+"woman": [
+"None of my patients could ever talk. This'll be so much easier!",
+"Hurt things snap at you. Your wounded can snap, I won't mind."
+]
+},
+"building/inn": {
+"man": [
+"I'll let my dog meet the recruits. He's never wrong.",
+"Bringing strays in and feeding them? I do that already!"
+],
+"woman": [
+"Can I ask each recruit what they'd name a pony?",
+"Newcomers can have a good sniff round before they sign. It's only kind."
+]
+},
+"building/kitchen": {
+"man": [
+"Will I be making cheese? I'd like to thank the goat.",
+"Peel, crusts, bacon rind... I know who wants all of it!"
+],
+"woman": [
+"Must I chase the mice out? They like my cooking.",
+"I can't cook a rabbit. Ask me for bread instead."
+]
+},
+"building/laundry": {
+"man": [
+"The fur on everyone's clothes is my fault. I'll wash it off.",
+"Kittens climb into warm washing. I'll check each basket."
+],
+"woman": [
+"Goats eat shirts. I'll hang the washing up high.",
+"I'll mend the chewed sleeves first. I know who chewed them."
+]
+},
+"building/library": {
+"man": [
+"Is there a book with owls in? I'll dust that one first.",
+"I won't squash a bookworm. I'll find it an old book."
+],
+"woman": [
+"I read aloud to the cows. Do your scholars like that too?",
+"Snails have teeth! Is that in a book yet? I'll look."
+]
+},
+"building/mage-tower": {
+"man": [
+"Were birds living in the tree, when they cut this wand wood?",
+"When a mage turns somebody into a toad, who feeds the toad? Me?"
+],
+"woman": [
+"Give me a wand and I'll turn myself into an otter!",
+"Mages keep owls up there, don't they? Say they keep owls."
+]
+},
+"building/mess-hall": {
+"man": [
+"What falls off my tray belongs to whoever's under the table.",
+"I'll serve the growly ones first. Food settles a growl."
+],
+"woman": [
+"Feeding time! I mean dinner. I'll say dinner.",
+"I'm used to carrying pig buckets. Bowls of soup will be easy."
+]
+},
+"building/mine": {
+"man": [
+"No pony goes down that mine. I'll pull the cart myself.",
+"Can I keep a lump of salt? The cows love a lick."
+],
+"woman": [
+"Leave the canary up here. I'll sniff the mine air myself.",
+"What lives down a mine? Something pale and shy, I bet."
+]
+},
+"building/museum": {
+"man": [
+"Old bones! Is it a mammoth? Can I put him together?",
+"I'll brush the old bones like I brush a pony. Nose last."
+],
+"woman": [
+"Old tiles have paw prints baked in. I'll show the visitors those.",
+"Will I have to dust stuffed birds? I'd only talk to them."
+]
+},
+"building/pasture": {
+"man": [
+"Eggs, milk and wool, yes. Don't ask me for the meat.",
+"I'd have done it for nothing! Don't let the sheep hear."
+],
+"woman": [
+"I named your whole flock ages ago. I was only waiting!",
+"Can I sleep out there? Calves don't like the dark."
+]
+},
+"building/pillory-hall": {
+"man": [
+"Punish thralls? I couldn't even scold the fox with the hen.",
+"Tie a creature up and it stops trusting you. So will the thralls."
+],
+"woman": [
+"I pad the ox's yoke. I'm padding that pillory too.",
+"My goat breaks rules all day. I'd never put her in a pillory."
+]
+},
+"building/port": {
+"man": [
+"A sea cave! Seals might come in and watch me build!",
+"I'm carving a big duck on the front of your ship."
+],
+"woman": [
+"Any ship I build gets stalls. And a hen house.",
+"Sorry, barnacles. You've come so far, and I have to scrape you off."
+]
+},
+"building/salon": {
+"man": [
+"Nobles bring lapdogs! Who entertains the lapdogs? Me?",
+"I'll pour the wine. Just warn the nobles about my mouse."
+],
+"woman": [
+"I smell of goat. Will your noble guests mind awfully?",
+"Curtsy to nobles? I only know how ponies do it."
+]
+},
+"building/scriptorium": {
+"man": [
+"Goose quills? I'll only use what the goose has dropped.",
+"Parchment was a sheep, you know. I'll write something nice on her."
+],
+"woman": [
+"Can I copy out a book about ponies? Two, even?",
+"I'll draw a snail in each margin. Books look bare without snails."
+]
+},
+"building/shrine": {
+"man": [
+"Honey for the shrine? Let me tell the bees who it's for.",
+"Which god looks after donkeys? I'd like to get that prayer right."
+],
+"woman": [
+"As priest, can I bless the animals? All of them? Today?",
+"Sparrows would love a bath in holy water. Would the gods mind?"
+]
+},
+"building/smithy": {
+"man": [
+"Horseshoes! Say I can make horseshoes!",
+"Don't ask me for chains. I've seen what they do to necks."
+],
+"woman": [
+"Will my hammer scare the mice? I'll stuff their holes with wool.",
+"Could I forge a latch that no goat can open? I'd love to try."
+]
+},
+"building/tailor": {
+"man": [
+"I want to know which sheep each coat came from.",
+"Boots for you, then four tiny boots for icy paws."
+],
+"woman": [
+"I'll sew hats with room for ears. All sorts of ears.",
+"Moths can have an old sock. Then they'll leave my coats alone."
+]
+},
+"building/tavern": {
+"man": [
+"Drunks are like big cows. You lean, and they go.",
+"Can the tavern have a trough outside? Horses get thirsty too."
+],
+"woman": [
+"Nobody gives beer to a pig at my bar. I know they've tried.",
+"Singing drunks set the hounds off. I'll teach them something in tune."
+]
+},
+"building/torture-chamber": {
+"man": [
+"Find somebody else for that dark room. My dog wouldn't look at me.",
+"I held a hare that shook like your thralls do. I hated it."
+],
+"woman": [
+"Torturer? I carry wasps outside. You know I do.",
+"Me, frighten thralls? I whisper so I won't wake the moths."
+]
+},
+"building/tournament-grounds": {
+"man": [
+"Straw targets, never birds. Then I'll shoot for you.",
+"I'll check the target for beetles between shots. The crowd can wait."
+],
+"woman": [
+"I startle like a pony. Could the crowd cheer quietly?",
+"Will the sparrows know to stay off the targets? I'd better warn them."
+]
+},
+"building/watchtower": {
+"man": [
+"I'll share the tower with the pigeons. They were there already.",
+"I always spot a limp. Any thrall who's limping gets a sit down."
+],
+"woman": [
+"I watch hens for hours. I can watch thralls, but kindly.",
+"Geese take turns on watch. Could the thralls take turns resting?"
+]
+},
+"building/work-yard": {
+"man": [
+"Give me a donkey and we'll fetch the wood together.",
+"Swallows build with clay. Can I leave them a wet patch?"
+],
+"woman": [
+"I'll carry the bricks. The mule's done enough.",
+"An ox taught me to haul. You lean, and you don't hurry."
+]
+},
+"building/workshop": {
+"man": [
+"Nest boxes! Oh, sorry. What did you want me to build?",
+"Birds fly into clear glass. Can I make the windows wavy?"
+],
+"woman": [
+"Did somebody nest in this tree? I'll check before I saw planks.",
+"Can I take the sawdust? Rabbits sleep so well on sawdust."
+]
+},
+"building/zoo": {
+"man": [
+"Have you got a griffin? Don't answer, I'll cry.",
+"Visitors pay to look. Do the beasts get to say no?"
+],
+"woman": [
+"Could the pens be bigger? I'll give up my room.",
+"Strange beasts? They're only strange until you know what they eat."
 ]
 }
 },

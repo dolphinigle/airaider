@@ -7,8 +7,8 @@ namespace Misfits.Game.Battle;
 
 /// <summary>Who they are in the great moments of a fight.</summary>
 /// <param name="Squad">Front to back.</param>
-/// <param name="Boss">What he is called. None: there is none.</param>
-internal sealed record FightCast(IReadOnlyList<HeroLook> Squad, string? Boss);
+/// <param name="Boss">None: there is none.</param>
+internal sealed record FightCast(IReadOnlyList<HeroLook> Squad, BossName? Boss);
 
 /// <summary>A whole fight on a stage: the blows, the bars over everybody, the numbers that fly up, the great moments, and what is heard.</summary>
 internal sealed class FightOnStage
@@ -30,7 +30,7 @@ internal sealed class FightOnStage
         if (cast?.Boss is { } name)
         {
             _boss = new(Side.Foes, record.Blows.OfType<Began>().Single().Bout.Foes.Index().First(foe => foe.Item.Rank == Rank.Boss).Index);
-            _bossBar = new(kit, name);
+            _bossBar = new(kit, name, stage.Heads);
         }
         Moments? moments = cast is null ? null : new(kit, stage, time, cast.Squad, _bossBar, record, shown => _bars!.Visible = shown, sharpness);
         Vitals = new(record);

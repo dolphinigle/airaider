@@ -9,9 +9,9 @@ T = {
    'The vault is so high that the whole court looks tiny beneath it.',
    'from a low place just inside the doors, looking up along the hall', 'Golden morning sun falls in long shafts through the tall windows. Solemn, noble and bright.', 'only pale pillars and soft sunlit haze'),
   ('The river gate', 'The giant gate where the river enters the royal city.',
-   'Two colossal white stone kings, as tall as the castle’s towers, stand one on each bank and hold up one huge arch over a river. Sailing ships pass below it, and behind it the white walls, blue slate roofs and spires of the city rise hill over hill.',
+   'Two colossal white stone kings, taller than any tower, hold up the huge arch of the river gate, and sailing ships pass below it. Behind it the royal city climbs a whole mountain, white walls, blue slate roofs and spires in tier over tier, up to the King’s castle among the clouds.',
    'The ships are no higher than the stone kings’ knees.',
-   'from a boat near the left bank, low, slantwise up at both kings, the near one at the left, the far one in the middle', 'Early autumn morning, thin gold mist on the water, trees in red and gold. Ancient, proud and beautiful.', 'only calm water, a low misty bank and far hills'),
+   'from a boat far out on the river, low, the whole gate left of the middle and the mountain city high above it', 'Sunrise, low golden light and long shadows, deep mist over the river. Ancient, proud and beautiful.', 'only calm water, a low misty bank and far hills'),
   ('The water gardens', 'The royal gardens, built down a whole mountainside below the castle.',
    'A giant stair of white marble basins and waterfalls pours down a whole mountainside from the King’s white castle with its blue slate spires. Terraces of blooming roses, clipped hedges and marble lions line it, and a great round lake with swans lies at its foot.',
    'The stair of water has a hundred steps, each as wide as a castle.',
@@ -104,9 +104,9 @@ T = {
    'The falling lava is higher than any tower, and the smiths are tiny before it.',
    'from a low bridge in the cavern, steeply up at the dragon’s head', 'Deep black and burning orange, heat haze, showers of sparks. Fierce, loud and overwhelming.', 'only black rock, smoke and dull red glow'),
   ('The dragons’ terrace', 'The highest terrace of the palace, where the great dragons land.',
-   'A black stone terrace as wide as a battlefield, edged by giant worn dragon statues. An enormous living dragon rests on it. Behind it the gilded palace rises like a second mountain, crowned by three huge carved dragon heads, and far below black peaks stand in ash clouds.',
+   'A bare terrace of black basalt as wide as a battlefield, edged by giant worn dragon statues. An enormous living dragon rests on it, with three dragonkin guards before it. Behind it the palace rises like a second mountain, wide sweeping roofs of golden glazed tiles with upturned ends, tier over tier, crowned by three huge carved dragon heads.',
    'The dragon is larger than any ship, and the palace towers far above it.',
-   'from the air just beyond the terrace’s edge, level with the dragon, looking up at the palace, the drop at the right', 'Before dawn, a thin line of cold gold light on the horizon, dark storm sky, wind. Lonely, cold and majestic.', 'only clouds, wind and far peaks')]),
+   'from the air just beyond the terrace’s edge, level with the dragon, looking up at the palace, black peaks and ash clouds far below at the right', 'Before dawn, a thin line of cold gold light on the horizon, dark storm sky, wind. Lonely, cold and majestic.', 'only clouds, wind and far peaks')]),
 'horde': ('Orc Horde', [
   ('The Warchief’s hall', 'The monstrous hall where the Warchief feasts and sells his captives.',
    'A monstrous hall of black timber and dark hides, held up by curved tusks as tall as towers. A giant throne of skulls and iron stands above a fire pit as wide as a street. Orcs drink at long tables, and captives of many races sit in hanging iron cages.',
@@ -123,8 +123,8 @@ T = {
 }
 WHO = {  # a people in the words that painted it right (E-0725's last prompts; art.md "Beastfolk")
 'kingdom': 'Any people are western humans in fine medieval clothes', 'jarldom': 'Any people are northern humans in wool and fur, four or five in the whole picture', 'empire': 'Any people are eastern humans in long robes', 'isles': 'Any people are brown- and dark-skinned southern humans in light, bright clothes',
-'tribes': 'Any people are wolfkin. The men are wolves who walk upright: a wolf’s head, and one thick coat of grey, brown or white fur over the whole body, with furry arms and big furry, clawed hands wherever the sleeves end. The women have human faces and human arms, wolf ears and one bushy wolf tail each',
-'bazaar': 'Any people are catfolk in robes, sashes and headscarves. The men are furry cats who walk upright, with a cat’s head; the women have human faces and cat ears. Their robes fall straight and cover their tails, and the outline of every figure is clean',
+'tribes': 'Any people are wolfkin. The men are wolves who walk upright: a wolf’s head, and one thick coat of grey, brown or white fur over the whole body, with furry arms and big furry, clawed hands wherever the sleeves end. The women have human faces and human arms, wolf ears and one bushy wolf tail each. All are bareheaded, their wolf heads and ears plain to see',
+'bazaar': 'Any people are catfolk in robes and sashes, all bareheaded, two pointed cat ears plain to see on every one. The men are furry cats who walk upright, with a cat’s head; the women have human faces and cat ears. Their robes fall straight and cover their tails, and the outline of every figure is clean',
 'woods': 'Any people are elves with long pointed ears, in flowing robes', 'throne': 'Any people are dragonkin: scaled from head to foot, with a dragon’s head, two long horns swept back and one heavy scaled tail, in black plate with dull gold edges',
 'horde': 'The orcs are green-skinned, tusked men and women in hide and iron. Captives are grown men and women in iron collars and plain rough clothes'}
 LOVE = dict(kingdom='deep blue, white and gold', jarldom='snow blue, white and dark wood', isles='saffron yellow and teal', tribes='brown, bone white and grey', bazaar='plum violet and gold', woods='pale green, moss and silver', throne='black, ember red and gold', horde='dark green, bone and rust red')
@@ -148,7 +148,7 @@ Wherever it appears, only the shape of the logo matters: keep it the same. Its c
 
 Scene: {art}
 
-What makes it grand: {grand} Great size, height and depth are the point of this painting; the tiny people only show how huge everything is.
+What makes it grand: {grand} Great size, height and depth are the point of this painting: the great things tower to the top of the picture, layer behind layer fades into haze, and countless tiny windows, stairs and people show how huge everything is. Dramatic light and deep shadow.
 
 {people}
 

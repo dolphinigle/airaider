@@ -28,6 +28,8 @@ public sealed record Effect(string Kind, Rect2 Place, float Centimetre)
     public OnPainting? On { get; init; }
     /// <summary>Whatever its kind does all the while comes off at once: something is struck there.</summary>
     public bool IsStruck { get; init; }
+    /// <summary>How hard a blow is: of what bursts there is so much more, and it is larger and flies farther.</summary>
+    public float Force { get; init; } = 1;
     /// <summary>It is the blow that lands now, so it is shown however much there is already.</summary>
     public bool IsBlow { get; init; }
 }

@@ -4,11 +4,18 @@ using Misfits.Core;
 namespace Misfits.Session;
 
 /// <summary>Something the player has met, won or done for the first time in any game: "stock/goods/bread", in which company, and when.</summary>
-public sealed record ProfileEntry(string What, string Company, int Week, DateTimeOffset At);
+public sealed record ProfileEntry(string What, string Company, int Week, DateTimeOffset At)
+{
+    /// <summary>The names its texts had then: "A" was Ilse. None: it needs none.</summary>
+    public IReadOnlyDictionary<string, string>? With { get; init; }
+}
 
 /// <summary>What a kind of fact enters into the profile.</summary>
 public sealed record ProfileRule(Type Fact, Func<Reading, Fact, IEnumerable<string>> Enters)
 {
+    /// <summary>The names that go into the profile along with it.</summary>
+    public Func<Reading, Fact, IReadOnlyDictionary<string, string>?> With { get; init; } = (_, _) => null;
+
     public static ProfileRule On<T>(Func<Reading, T, IEnumerable<string>> enters) where T : Fact => new(typeof(T), (reading, fact) => enters(reading, (T)fact));
 }
 
