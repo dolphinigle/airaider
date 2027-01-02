@@ -36,8 +36,8 @@ internal sealed class JournalWords(KitTools kit, Func<Reading> game, PaperWords 
         JournalChapter.Buildings when part is not null => (new RoomPictures(kit.Tables).Of(new(entry.What), Tier(part), isBelow: false, new("spring")).Key, false),
         JournalChapter.Items => ("icons/" + ItemLook.SignOf(entry.What, StarOf(entry, part)), true),
         JournalChapter.Relics or JournalChapter.Curios => (entry.PictureOf(part)!, true),
-        // A telling that has no picture yet borrows that of the first.
-        JournalChapter.Events when !kit.Pictures.Has(entry.PictureOf(part)!) => (entry.PictureOf(null)!, false),
+        // A build may be without them: 20 GB (tools/release/packs.txt).
+        JournalChapter.Events when !kit.Pictures.Has(entry.PictureOf(part)!) => ("icons/" + (entry.Topic?.Sign ?? "paper-and-events/story"), true),
         _ => entry.PictureOf(part) is { } picture ? (picture, false) : ("icons/" + entry.Sign, true),
     };
 
@@ -53,7 +53,7 @@ internal sealed class JournalWords(KitTools kit, Func<Reading> game, PaperWords 
                 Enemy enemy = reading.Def(new Key<Enemy>(entry.What));
                 EnemyKind kind = reading.Def(enemy.Kind);
                 List<JournalSign> signs = [new($"types/{kind.Key}", Say(reading.NameOf(kind.Key)))];
-                if (enemy.Rank != Rank.Normal) signs.Add(new(enemy.Rank == Rank.Boss ? "quest-and-route/boss" : "quest-and-route/elite", Say(Line.Of($"journal/rank/{enemy.Rank}".ToLowerInvariant()))));
+                if (enemy.Rank != Rank.Normal) signs.Add(new(enemy.Rank == Rank.Boss ? "quest-and-route/boss" : "quest-and-route/elite", Say(Line.Of(enemy.Rank == Rank.Boss ? "journal/rank/boss" : "journal/rank/elite"))));
                 if (kind.WeakTo is { } weak) signs.Add(new($"damage-types/{weak}", Say(Line.Of("things/weak-to", ("kind", reading.NameOf(weak))))));
                 if (kind.Resists is { } resists) signs.Add(new($"damage-types/{resists}", Say(Line.Of("things/resists", ("kind", reading.NameOf(resists))))));
                 return new(Say(reading.NameOf(enemy.Class)), Say(reading.WordOf(kind.Key, "line")), signs.ToSeq());
@@ -83,7 +83,7 @@ internal sealed class JournalWords(KitTools kit, Func<Reading> game, PaperWords 
             case JournalChapter.People:
                 Look look = reading.Def(new Key<Look>(entry.What));
                 return new(one.With(null).GetValueOrDefault(Who) ?? Say(entry.Topic!.Name), Say(reading.WordOf(look.Key, "line")),
-                    [new("what-a-unit-is-or-does/" + (look.For == Units.Standing.Merc ? "merc" : "thrall"), Say(Line.Of($"journal/{look.For}".ToLowerInvariant()))), new(entry.Topic!.Sign, Say(entry.Topic.Name))]);
+                    [new("what-a-unit-is-or-does/" + (look.For == Units.Standing.Merc ? "merc" : "thrall"), Say(Line.Of(look.For == Units.Standing.Merc ? "journal/merc" : "journal/thrall"))), new(entry.Topic!.Sign, Say(entry.Topic.Name))]);
             case JournalChapter.Traits:
                 Key<Trait> trait = new(entry.What);
                 return new(Say(reading.NameOf(trait)), Say(reading.WordOf(trait, "flavor")), []);
@@ -93,14 +93,22 @@ internal sealed class JournalWords(KitTools kit, Func<Reading> game, PaperWords 
         }
     }
 
+    /// <summary>What Find looks through for each thing that was found: its name, then where it stands. Read beside the game: the titles of thousands of stories are on the disk.</summary>
+    public Seq<Findable> Findables(JournalContents contents, Seq<FoundOne> found)
+    {
+        Reading reading = game();
+        IReadOnlyDictionary<string, string[]>? titles = contents.Chapter == JournalChapter.Events ? stories.Titles() : null;
+        return found.Select(one => new Findable(one.Entry, NameOf(one), $"{(one.Entry.Topic is { } topic ? Say(topic.Name) : "")} {Say(contents.Sections[one.Entry.Section].Name)}")).ToSeq();
+
+        string NameOf(FoundOne one) => titles is null ? Of(one, one.Part).Name
+            : string.Join(" / ", one.Parts.Select(part => stories.Named(reading, titles[one.Entry.What][Tier(part) - 1], one.With(part))));
+    }
+
     private JournalText Item(Reading reading, JournalEntry entry, Star? star)
     {
         ItemKind kind = reading.Def(new Key<ItemKind>(entry.What));
-        // Of one that is always for a certain skill it isn't said which.
-        bool isForOne = kind.NamesSkill == NamesSkill.Always;
         Item item = new(kind.Key, star);
-        return new(Say(isForOne ? Line.Of($"journal/one-skill/{kind.Key}/name") : reading.NameOf(item)),
-            Say(isForOne ? new($"journal/one-skill/{kind.Key}/does", star is { } much ? [new("star", new Word(much.ToString()))] : []) : reading.WhatItDoes(item)), [], star);
+        return new(Say(reading.NameOf(item)), Say(reading.WhatItDoes(item)), [], star);
     }
 
     /// <summary>The name of an item's row, which has all its stars.</summary>

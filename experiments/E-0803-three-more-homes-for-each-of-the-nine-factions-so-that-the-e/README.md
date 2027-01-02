@@ -2,10 +2,10 @@
 id: E-0803
 title: Three more homes for each of the nine factions, so that the Embassy has four backdrops each
 date: 2027-01-02
-status: running
+status: done
 type: lab
 question: What are three more homes for each of the nine factions, as grand as the accepted one, so that the Embassy has four backdrops each?
-verdict:
+verdict: "yes; all 27 accepted (D-1103 point 4586) and in the assets, so each faction has four homes"
 decisions: [D-1103]
 commit:
 ---
@@ -71,7 +71,7 @@ On round 2 the designer accepted the audience hall, the imperial gardens and the
 
 ## Result, round 4 (point 4581)
 
-The designer accepted the great market and the river gate ("the rest are fine") and sent four back, **painted anew from scratch, nothing attached**. Two takes each; the port and the orcs got a third, because Haiku still found the designer's own complaint in them. Eleven Codex calls (60 in all), one of them without a picture (my slip: the prompt file was missing). The week's limit went from 73% to 74%. On the page's first tab, waiting for the designer.
+The designer accepted the great market and the river gate ("the rest are fine") and sent four back, **painted anew from scratch, nothing attached**. Two takes each; the port and the orcs got a third, because Haiku still found the designer's own complaint in them. Eleven Codex calls (60 in all), one of them without a picture (my slip: the prompt file was missing). The week's limit went from 73% to 74%. **The designer chose (point 4586): the port `isles-7a`, the forest `tribes-8a`, the lair `throne-7b`, the orc feast `horde-7c`.**
 
 | Picture | First on the page | Second | What Haiku found in the first |
 |---|---|---|---|
@@ -84,12 +84,12 @@ The designer accepted the great market and the river gate ("the rest are fine") 
 - **The orcs, painted five times:** a crowd of small dancers gave plain faces and unclear hands every time (beauty 5 to 6). Two more takes (`horde-8`, the coordinator's order; 62 calls in all) with few, large orcs, the nearest seen from behind, came out at 7. Take `8a` has a drummer, which the designer does not want, so `8b` leads.
 - **Doubtful:** in `horde-8b` one bald orc across the fire has a rough, blocky face and a stiff hand, and the picture is a little less grand than the crowd of `7b`. In the lair a front leg and the tail cross at the lower left, and the jaw is open. In the forest the great tree by the hut looks more like a cedar than a pine.
 
-**In the assets:** the 23 accepted ones, `v6/faction-homes/<people>-2|3|4.webp` (`to_assets.py`), and in [concept-art.md](../../docs/design/concept-art.md).
+**In the assets:** all 27, `v6/faction-homes/<people>-2|3|4.webp` (`to_assets.py`), and in [concept-art.md](../../docs/design/concept-art.md).
 
 ## Verdict
 
-Waiting for the designer.
+Yes. All 27 new homes are accepted (points 4526, 4555 to 4557, 4581, 4586): each faction has four. They are in the assets as `v6/faction-homes/<people>-2|3|4.webp`, in concept-art.md, and on the page's first tab. Haiku's order was not the designer's: of the four last ones the designer took Haiku's first choice twice, and its second port and its fourth orc feast.
 
 ## Next
 
-On the yes to round 4: its four into the assets as number 4 (`to_assets.py`) and into concept-art.md, and folder 1 told that a faction has four.
+Nothing here. Folder 1 lets the Embassy show one of a faction's four (the game looks up one home by the faction's plain name today).

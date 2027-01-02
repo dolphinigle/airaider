@@ -14,7 +14,8 @@ public static class Kept
 
     public static string NameOf(StepDone done) => $"{Goals}{done.Goal}/{done.Step}";
 
-    public static string NameOf(EpithetEarned earned) => Epithets + earned.Epithet;
+    public static string NameOf(EpithetEarned earned) => NameOf(earned.Epithet);
+    public static string NameOf(Key<Epithet> epithet) => Epithets + epithet;
 
     public static string NameOf(DecorationWon won) => Decorations + won.Decoration;
 

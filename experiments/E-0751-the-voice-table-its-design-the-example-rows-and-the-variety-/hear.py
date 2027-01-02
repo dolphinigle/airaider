@@ -1,17 +1,17 @@
-"""The tab "Hear everybody": each recorded set as one sound file with the places of its clips.  python3 hear.py -> E-0749 raw/page/v/<who>.json, v/kind-<noise>.json (only what is new)"""
+"""The tab "Hear everybody": each recorded set as one sound file with the places of its clips.  python3 hear.py -> E-0749 raw/page/v/<who>.json, v/kind-<noise>.json (only what is new; --again: all. 40k a second: at 48k the page is over the 256 MiB that an artifact holds)"""
 import json, base64, subprocess, sys, concurrent.futures as cf, bulk, check, variety as V, texts, write
 P = V.E9/'raw/page/v'; P.mkdir(parents=True, exist_ok=True); ACROSS = ['Hello', 'Telling', 'Thankful', 'Laughing', 'Angry', 'Attacking', 'Knocked out']; GAP = 24000//10
 done = [s for s, x in bulk.ST['sets'].items() if x['state'] == 'done']
 _D = list(V.voices.DOC); PACK = {f'p{i//5+1:02d}': [bulk.slug((p, g)) for p in _D[i:i+5] for g in ('man', 'woman') if (p, g) in bulk.S] for i in range(0, len(_D), 5)}
 def sprite(L, out):
     """L: (key, wav, share of the set's loudest)"""
-    if out.exists() and all(out.stat().st_mtime > f.stat().st_mtime for _, f, _ in L): return
+    if '--again' not in sys.argv and out.exists() and all(out.stat().st_mtime > f.stat().st_mtime for _, f, _ in L): return
     A = {k: check.trim(*check.pcm(f)) for k, f, _ in L}; top = {}
     for k, _, g in L: top[g] = max(top.get(g, 1), A[k][1])
     a = check.array.array('h'); o = {}
     for k, _, g in L:
         x, m = A[k]; f = 28000/top[g]*(1 if m > .3*top[g] else min(2, .3*top[g]/max(m, 1))); o[k] = [round(len(a)/24000, 3), round(len(x)/24000, 2)]; a.extend(max(-32768, min(32767, int(v*f))) for v in x); a.extend([0]*GAP)
-    b = subprocess.run(['ffmpeg', '-loglevel', 'error', '-f', 's16le', '-ar', '24000', '-ac', '1', '-i', '-', '-c:a', 'libmp3lame', '-b:a', '48k', '-f', 'mp3', '-'], input=a.tobytes(), capture_output=True, check=True).stdout
+    b = subprocess.run(['ffmpeg', '-loglevel', 'error', '-f', 's16le', '-ar', '24000', '-ac', '1', '-i', '-', '-c:a', 'libmp3lame', '-b:a', '40k', '-f', 'mp3', '-'], input=a.tobytes(), capture_output=True, check=True).stdout
     out.write_text(json.dumps(dict(a=base64.b64encode(b).decode(), o=o)))
 def one(s): sprite([(c, bulk.O/s/f'{c}.wav', 0) for c in bulk.clips(s) if (bulk.O/s/f'{c}.wav').exists()], P/f'{s}.json'); return s
 if __name__ == '__main__':

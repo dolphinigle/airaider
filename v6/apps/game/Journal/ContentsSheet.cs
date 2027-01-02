@@ -51,7 +51,7 @@ internal sealed partial class SectionTile : Pressable
     public SectionTile(KitTools kit, JournalWords words, JournalSection section, FoundOne[] found, int all, Vector2 size, Action opens) : base(kit, opens)
     {
         (Size, _isNew) = (size, found.Any(one => one.IsNew));
-        float below = Math.Clamp(size.Y * .42f, 2 * Least, 78), inside = size.X - 2 * Edge, high = size.Y - below - Edge;
+        float below = Math.Clamp(size.Y * .42f, 2 * Least, 82), inside = size.X - 2 * Edge, high = size.Y - below - Edge;
         FoundOne last = found.MaxBy(one => one.At)!;
         (string picture, bool isCut) = section.Sign is { } sign ? (sign.StartsWith("types/", StringComparison.Ordinal) ? sign : "icons/" + sign, true) : words.PictureOf(last.Entry, last.Part);
         Line howMuch = Line.Of("journal/found-of", ("found", Amount.Of(found.Length)), ("all", Amount.Of(all)));
@@ -65,8 +65,8 @@ internal sealed partial class SectionTile : Pressable
             return;
         }
         AddChild(new PictureBox(kit, picture, fills: !isCut) { Position = new(Edge, Edge), Size = new(inside, high) });
-        AddChild(new Words(kit, section.Name, size.X < 200 ? TextSize.Small : TextSize.Plain, Weight.Heavy) { GivesWay = true, Position = new(Edge, Edge + high), Size = new(inside, below - 26 - Edge / 2), Align = HorizontalAlignment.Center, Least = size.X < 200 ? 15 : null });
-        AddChild(new Words(kit, howMuch, TextSize.Small, Weight.Bold) { GivesWay = true, Position = new(Edge, size.Y - 27), Size = new(inside, 24), Align = HorizontalAlignment.Center, Ink = Colours.Faint });
+        AddChild(new Words(kit, section.Name, size.X < 200 ? TextSize.Small : TextSize.Plain, Weight.Heavy) { GivesWay = true, Position = new(2, Edge + high), Size = new(size.X - 4, below - 32), Align = HorizontalAlignment.Center, Least = size.X < 200 ? 14 : null });
+        AddChild(new Words(kit, howMuch, TextSize.Small, Weight.Bold) { GivesWay = true, Position = new(Edge, size.Y - 31), Size = new(inside, 24), Align = HorizontalAlignment.Center, Ink = Colours.Faint });
     }
 
     public override void _Draw()

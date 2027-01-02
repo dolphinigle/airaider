@@ -12,10 +12,12 @@ internal sealed partial class SeenLarge : Pressable
     private readonly PictureBox _picture;
     private readonly Words _name = new("", TextSize.Heading, Weight.Heavy) { Ink = Colours.OnDark, Align = HorizontalAlignment.Center };
     private readonly SignButton _before, _after;
+    private readonly Action<int> _steps;
 
     /// <param name="steps">One on, or one back.</param>
     public SeenLarge(KitTools kit, Action<int> steps, Action closes) : base(kit, closes)
     {
+        _steps = steps;
         AddChild(_picture = new(kit, "journal/book"));
         AddChild(_name);
         AddChild(_before = new(kit, "arrow", Line.Of("journal/before"), () => steps(-1), Arrow));
@@ -25,7 +27,20 @@ internal sealed partial class SeenLarge : Pressable
 
     public void Show(string picture, string name) => (_picture.Key, _name.Text) = (picture, name);
 
-    public override void _Ready() => Lay();
+    public override void _Ready()
+    {
+        Lay();
+        GrabFocus();
+    }
+
+    public override void _GuiInput(InputEvent happened)
+    {
+        base._GuiInput(happened);
+        int step = happened.IsActionPressed("ui_left", allowEcho: true) ? -1 : happened.IsActionPressed("ui_right", allowEcho: true) ? 1 : 0;
+        if (step == 0) return;
+        _steps(step);
+        AcceptEvent();
+    }
 
     public override void _Draw() => DrawRect(new(Vector2.Zero, Size), Colours.Dark);
 

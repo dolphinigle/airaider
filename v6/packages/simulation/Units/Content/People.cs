@@ -5,7 +5,7 @@ namespace Misfits.Units;
 public enum Gender { Man, Woman }
 
 /// <param name="Weight">How often somebody new is one of them, beside the others.</param>
-[Words("name", "flavor", MayHave = ["woman"])]
+[Words("name", "flavor", "women", "men", MayHave = ["woman"])]
 public sealed record People(Key<People> Key, int Weight) : IRow<People>
 {
     public Seq<BonusRow> Bonuses { get; init; } = [];
