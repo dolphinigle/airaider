@@ -81,7 +81,7 @@ The Gate view has sizes of its own, below. The same numbers are in `lands.json`.
 | `far`, `middle`, `close` | a layer of a land in layers | its `share`, **another one in each land** (about .12 to .6): always read from `near.json` |
 | `ground` | a land of one ground. Its `rows` are the old `ground_rows`; each row of a piece has the share of its own row, `ShareOf(y + 47)` with `y` in page units | by row |
 | `standing` | what stands on that ground, each one whole. `s` is its box on the sheet, in points. Drawn in the order of the list | its `share` if it has one, else `ShareOf(row)` |
-| `mist` | the air between two layers | its `share` |
+| `mist` | the air between two layers. **The game must draw it, as slight fog between the layers in every weather (the designer, point 4457); none is painted** | its `share` |
 | `front` | the ground at the fort's foot and the trees beside it | 1 |
 | `deep` | the deep ground, **drawn over the front**, as the game does | 1 |
 
