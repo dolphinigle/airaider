@@ -174,18 +174,22 @@ internal static class Looks
         ["there/mark"] = new("#d9a0ff", Flash(8), new Bits(Shape.Rune, 9, new(.5f, 1.1f), new(3, 5.5f)) { Speed = new(6, 26), Cone = 180, Spin = 1, From = Wide, Light = .8f, Halo = .7f, IsBurst = true }, Flying(Shape.Dot, 26, 170) with { Cone = 180, Weight = -40 }),
 
         // What a blow does where it lands, by its damage; not in the list, for no picture has it. Particles and a short light, never a drawn star (D-1103 point 4345).
-        ["hit/physical"] = new("#d8d2c6", Flash(8), Flying(Shape.Dot, 30, 520) with { Hot = 1, Old = new("#ff9a34") }, Falling with { Many = 14, Old = new("#ff7a1c") },
-            new Bits(Shape.Puff, 5, new(.35f, .8f), new(4, 8)) { Shapes = 3, Speed = new(20, 90), Cone = 80, Drag = 4, Grow = 14, Strength = .24f, Eaten = .7f, IsBurst = true, Old = new("#8d8378") }),
-        ["hit/fire"] = new("#f5431a", Flash(12), Tongues with { Many = 22, IsBurst = true, Speed = new(40, 190), Cone = 75, Drag = 3.4f, Size = new(5, 12), Life = new(.3f, .75f) },
-            Flying(Shape.Dot, 34, 300) with { Life = new(.4f, 1.2f), Hot = 1, Halo = .7f, Old = Ember }, Embers with { Many = 16, IsBurst = true, Cone = 70, Speed = new(30, 110), Drag = 1.6f },
-            Plume with { Many = 7, IsBurst = true, Speed = new(20, 70), Cone = 60, Drag = 1.5f, Life = new(.8f, 1.7f), Strength = .24f, Old = Soot }),
-        ["hit/frost"] = new("#3fd0ff", Flash(9), Flying(Shape.Shard, 20, 340) with { Size = new(1.8f, 5.4f), Life = new(.3f, .8f), Stretch = .002f, Weight = 380, Light = .3f }, Flying(Shape.Dot, 18, 260) with { Hot = 1 },
-            Flying(Shape.Flake, 14, 100) with { Weight = 40, Size = new(1, 2.4f), Life = new(.7f, 1.6f), Stretch = 0, Spin = 3 }, Cold with { Many = 9, IsBurst = true, Speed = new(20, 90), Cone = 100, Drag = 3, Strength = .34f }),
-        ["hit/lightning"] = new("#2450f5", Flash(11), new Arcs(1.7f), Flying(Shape.Dot, 38, 560) with { Hot = 1, Life = new(.16f, .5f) }, Falling with { Many = 12, Hot = 1 }),
-        ["hit/dark"] = new("#a02ac8", Flash(8) with { Strength = .5f }, new Bits(Shape.Puff, 18, new(.5f, 1.3f), new(6, 14)) { Shapes = 3, Speed = new(30, 150), Cone = 180, Drag = 3.4f, Grow = 12, Spin = 1.4f, Strength = .6f, Eaten = .8f, IsBurst = true, Old = new("#1d0828") },
-            Flying(Shape.Dot, 24, 190) with { Weight = -60, Halo = .7f, Life = new(.4f, 1.2f) }),
-        ["hit/spirit"] = new("#ffc93a", Flash(12), Flying(Shape.Star, 16, 190) with { Size = new(1.6f, 4.4f), Weight = -30, Stretch = 0, Spin = 2, Life = new(.5f, 1.3f) },
-            Flying(Shape.Dot, 32, 230) with { Weight = -70, Halo = .8f, Hot = 1, Life = new(.5f, 1.4f) }, new Shine(.5f, 1.2f)),
+        // How much, how large and how far is for a blow of the force 1 (point 4478: Battle/Impact). Its own colour covers what lies behind; only the glare is white.
+        ["hit/physical"] = new("#e6dccb", [.. Glare(9), Thrown(Shape.Dot, 30, 560) with { Light = 1, Hot = 1, Old = new("#ff9a34") }, Falling with { Many = 14, Size = new(.7f, 1.6f), Old = new("#ff7a1c") },
+            new Bits(Shape.Puff, 7, new(.35f, .8f), new(4, 8)) { Shapes = 3, Speed = new(30, 130), Cone = 80, Drag = 4, Grow = 14, Strength = .34f, Eaten = .7f, IsBurst = true, Old = new("#8d8378") }]),
+        ["hit/fire"] = new("#f5431a", [.. Glare(11), Tongues with { Many = 24, IsBurst = true, Speed = new(60, 240), Cone = 75, Drag = 3.4f, Size = new(5, 12), Life = new(.3f, .75f), Light = .45f, Hot = .8f },
+            Thrown(Shape.Dot, 36, 380) with { Life = new(.4f, 1.2f), Old = Ember }, Embers with { Many = 16, IsBurst = true, Cone = 70, Speed = new(40, 150), Drag = 1.6f },
+            Plume with { Many = 7, IsBurst = true, Speed = new(20, 80), Cone = 60, Drag = 1.5f, Life = new(.8f, 1.7f), Strength = .3f, Old = Soot }]),
+        ["hit/frost"] = new("#3fd0ff", [.. Glare(9), Thrown(Shape.Shard, 24, 430) with { Size = new(2.2f, 6.4f), Life = new(.3f, .8f), Stretch = .002f, Weight = 380, Light = .15f }, Thrown(Shape.Dot, 20, 320),
+            Thrown(Shape.Flake, 14, 140) with { Weight = 40, Size = new(1.2f, 2.8f), Life = new(.7f, 1.6f), Stretch = 0, Spin = 3 }, Cold with { Many = 10, IsBurst = true, Speed = new(30, 120), Cone = 100, Drag = 3, Strength = .45f }]),
+        ["hit/lightning"] = new("#3f6bff", [.. Glare(14), new Arcs(3), Thrown(Shape.Dot, 50, 640) with { Life = new(.18f, .55f), Halo = .9f }, Falling with { Many = 14, Size = new(.7f, 1.6f), Light = .5f, Hot = .6f }, new Shine(.5f, 1.3f)]),
+        ["hit/dark"] = new("#c23cf2", [.. Glare(13), new Bits(Shape.Puff, 20, new(.5f, 1.3f), new(6, 14)) { Shapes = 3, Speed = new(40, 200), Cone = 180, Drag = 3.4f, Grow = 12, Spin = 1.4f, Strength = .8f, Eaten = .8f, IsBurst = true, Old = new("#1d0828") },
+            Thrown(Shape.Dot, 44, 340) with { Weight = -60, Halo = 1, Hot = .7f, Life = new(.4f, 1.2f) }]),
+        ["hit/spirit"] = new("#ffc93a", [.. Glare(11), Thrown(Shape.Star, 18, 250) with { Size = new(2, 5.4f), Weight = -30, Stretch = 0, Spin = 2, Life = new(.5f, 1.3f) },
+            Thrown(Shape.Dot, 34, 300) with { Weight = -70, Halo = .9f, Life = new(.5f, 1.4f) }, new Shine(.6f, 1.3f)]),
+        // Over that for a critical hit, in the colour of its damage: a ring that widens to all sides, and streaks that fly far beyond it.
+        ["hit/critical"] = new("#ffffff", [.. Glare(13), Thrown(Shape.Dot, 46, 0) with { Speed = new(300, 330), Cone = 180, Drag = 4.6f, Weight = 0, Life = new(.35f, .6f), Halo = .9f },
+            Thrown(Shape.Dot, 18, 900) with { Speed = new(520, 900), Cone = 180, Weight = 60, Life = new(.25f, .55f), Stretch = .05f }]),
         // The blow that fells a boss: a white heart, a ring of light that widens, golden splinters (picture midquest-4).
         ["hit/kill"] = new("#ffb52e", Flash(34) with { Many = 6, Life = new(.3f, .8f) }, Flying(Shape.Dot, 90, 0) with { Speed = new(330, 360), Cone = 180, Drag = 4.2f, Weight = 0, Size = new(1, 2), Life = new(.8f, 1.5f), Hot = 1, Halo = .8f },
             Flying(Shape.Dot, 80, 760) with { Cone = 180, Drag = 3.4f, Life = new(.5f, 1.6f), Size = new(.8f, 2), Hot = 1, Old = new("#ff7a14") },
@@ -194,6 +198,16 @@ internal static class Looks
 
     /// <summary>Bits that fly off a blow.</summary>
     private static Bits Flying(Shape shape, float many, float fast) => new(shape, many, new(.22f, .6f), new(.5f, 1.3f)) { Speed = new(fast * .25f, fast), Cone = 58, Drag = 2.4f, Weight = 260, Stretch = .03f, Light = 1, Halo = .4f, Hot = .8f, IsBurst = true };
+
+    /// <summary>The same in a strong colour of their own, whatever is behind them.</summary>
+    private static Bits Thrown(Shape shape, float many, float fast) => Flying(shape, many, fast) with { Size = new(.8f, 2.1f), Light = .35f, Halo = .6f, Hot = .45f };
+
+    /// <summary>The point that is struck: white for two or three pictures, with a light in the colour of the blow round it.</summary>
+    private static Bits[] Glare(float wide) =>
+    [
+        Flash(wide) with { Many = 5, Strength = .9f },
+        new(Shape.Dot, 2, new(.1f, .17f), new(wide * .55f, wide * .7f)) { Speed = new(0, 6), Cone = 180, Grow = wide * 4, Light = .8f, Halo = 1, Hot = 1, Comes = .02f, IsBurst = true },
+    ];
 
     /// <summary>Light things that are thrown up where something is struck, and fall.</summary>
     private static Bits Scattered(Shape shape, float many) => new(shape, many, new(.5f, 1), new(1, 2)) { Speed = new(60, 170), Cone = 62, Weight = 420, IsBurst = true };
