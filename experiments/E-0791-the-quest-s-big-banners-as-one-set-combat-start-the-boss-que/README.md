@@ -56,3 +56,7 @@ One page, each banner played on its button over the same stage (`airaider-data/c
 ## Next
 
 1. Folder 2 draws the five other conditions ([FIVE.md](FIVE.md)): the first one goes to the designer, then all; pieces into `assets/v6/quest-ui/titles`, stills into concept-art.md, a word to folders 1 and 3. 2. Then this experiment is done: verdict and finding.
+
+## The boss's name and life bar as a woodcut (point 4478, 2 January 2027)
+
+Three ideas painted by Codex on a frame of film 5 (`boss_bar.py`; `prompts/boss-bar-a` to `-c`): A two horned skulls that bite the bar's ends, B a ragged war banner on a spear, C a piece made for the one boss with the head of that boss. Haiku: the name right and easy to read and the life clear at a glance in all three, about 60 per cent full; none covers a face (C and B come close to a horn). Haiku calls them bold outlined drawings rather than woodcuts: when the picked one is drawn as a cut piece, ask for more carved lines and flat inks. Claude proposes A: one piece serves every boss. Shown as `airaider-data/boss-bar/index.html`; waits for the pick.
