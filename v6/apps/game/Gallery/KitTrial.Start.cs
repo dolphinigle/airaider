@@ -144,7 +144,7 @@ internal sealed partial class KitTrial
         await Click(Middle(In<QuestsPage, WordButton>()[0]));
         await Look("the-squad");
         Must(game.Reading!.IsSquadReady(quest!.Value), "one person is a squad for the first quest", game.Reading!.PlanNow().Squad.Count);
-        await Sends(page, quest);
+        await Sends(ground, page, quest);
         await ToTheFort();
         await Look("the-fort-ready");
         QuestPlayer player = await Leaves(ground);

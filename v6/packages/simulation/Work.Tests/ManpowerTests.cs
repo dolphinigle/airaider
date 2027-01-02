@@ -39,8 +39,20 @@ public sealed class ManpowerTests
         game.Must(new GiveJob(thrall, Farmer));
         game.Do(change => change.SetDuty(thrall, new(DutyKind.Escaped))); // nobody could take them off the job
         Assert.Equal(Much(1), game.Now.ManpowerAtWork());
-        Assert.True(game.Now.Holds([new ManpowerIsUsed(Much(1))], Cast.Nobody));
-        Assert.False(game.Now.Holds([new ManpowerIsUsed(Much(1.5))], Cast.Nobody));
+    }
+
+    [Fact]
+    public void TheCompanyIsAsBigAsAllOfItIdleOrNot()
+    {
+        TestGame game = New(Farm);
+        Id<Unit> ann = game.Joins(Standing.Merc), thrall = game.Joins(Standing.Thrall);
+        game.Joins(Standing.Captive);
+        Assert.Equal((Much(1.5), Much(0)), (game.Now.ManpowerOfCompany(), game.Now.ManpowerAtWork()));
+        game.Do(change => change.SetDuty(ann, new(DutyKind.OnQuest, Until: 1)));
+        Assert.True(game.Now.Holds([new CompanyTakes(Much(1.5))], Cast.Nobody));
+        game.Do(change => change.SetDuty(thrall, new(DutyKind.Escaped)));
+        Assert.Equal(Much(1), game.Now.ManpowerOfCompany());
+        Assert.False(game.Now.Holds([new CompanyTakes(Much(1.5))], Cast.Nobody));
     }
 
     [Fact]

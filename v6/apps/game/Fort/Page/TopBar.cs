@@ -42,7 +42,8 @@ public sealed partial class TopBar(KitTools kit, Action<Goes> goes) : Screen<Top
             Thing(bar.Next.Says, bar.Next.IsThreat ? Goes.Raid : Goes.Calendar, bar.Next, () => Next(bar.Next)));
         Group(Thing(Line.Of("fort-page/bar/tier"), Goes.Prestige, bar.Tier, () => [new TierShield(bar.Tier)]), Thing(Line.Of("fort-page/bar/gold"), Goes.WeekReport, bar.Gold, () => [new PrintedBox("coin", 37), BarThing.Number(bar.Gold)]),
             Thing(Line.Of("fort-page/bar/prestige"), Goes.Prestige, bar.Prestige, () => [new PrintedBox("gem", 34), new PrestigePart(kit, bar.Prestige)]));
-        Group(Thing(Line.Of("fort-page/bar/manpower"), Goes.Jobs, (bar.Working, bar.Manpower), () => [new PrintedBox("pair", 40), BarThing.Number($"{Numbers.Fine(bar.Working)}/{Numbers.Rounded(bar.Manpower)}")]),
+        Group(Thing(Line.Of("fort-page/bar/manpower"), Goes.Jobs, (bar.People, bar.Manpower), () => [new PrintedBox("pair", 40), BarThing.Number($"{Numbers.Fine(bar.People)}/{Numbers.Rounded(bar.Manpower)}")]),
+            Thing(Line.Of("manpower/explain"), Goes.AboutManpower, null, () => [new QuestionSign()]),
             bar.Morale is { } morale ? Thing(Line.Of("fort-page/bar/morale"), Goes.Morale, morale, () => [new PrintedBox("sun", 42), Both(morale)]) : null);
         Group(bar.Terror is { } terror ? Thing(Line.Of("fort-page/bar/terror"), Goes.Terror, terror, () => [new PrintedBox("chain", 36), Both(terror)]) : null,
             bar.Pens is { } pens ? Thing(Line.Of("fort-page/bar/captives"), Goes.Captives, pens, () => [new PrintedBox("cage", 37), BarThing.Number($"{pens.Captives}/{pens.Places}")]) : null,

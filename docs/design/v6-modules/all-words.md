@@ -297,7 +297,7 @@ A squad's friend, rival, leader and odd-quest factors are no `Stat`: Quests hand
 | Core | `Told` | Epithets, Events, Records |
 | Core | `AnyOf`, `Not` | Fort, Records, Events; any |
 | Fort | `SomeStand`, `RoomForWorkers`, `SomeUpgrades`, `AnUpgradeHoldsPrestige`, `PrestigeIsShort` | goals |
-| Work | `SomebodyWorksIn`, `SkillIsMissing`, `ManpowerIsUsed`, `MadeGoodOfTier`, `MadeGoodOutOfAnother` | goals |
+| Work | `SomebodyWorksIn`, `SkillIsMissing`, `CompanyTakes`, `MadeGoodOfTier`, `MadeGoodOutOfAnother` | goals |
 | Needs | `NeedsServed`, `SomeGoodIsOff` | goals |
 | Relics | `OwnsRelic` | goals |
 | Quests | `NobodyWasHurt`, `HadTheRightItem`, `WeakSpotWasHit`, `QuestAsksForSkill` | goals |

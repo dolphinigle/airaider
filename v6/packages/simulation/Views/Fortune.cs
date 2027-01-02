@@ -6,7 +6,9 @@ namespace Misfits.Views;
 
 /// <summary>Everything that lies unopened, the best first, and how many people wait for a word (concept-art.md, "Fortune").</summary>
 /// <param name="AtOnce">So many can be opened together.</param>
-public sealed record FortuneView(Seq<FindView> Finds, int AtOnce, int Waiting);
+/// <param name="Waiting">All on the waiting list, those who were sent away too: until the week ends they can be called back.</param>
+/// <param name="AwaitAnswer">Those of them who weren't sent away.</param>
+public sealed record FortuneView(Seq<FindView> Finds, int AtOnce, int Waiting, int AwaitAnswer);
 
 /// <summary>A find as its cover shows it. Who or what is under it nobody is told.</summary>
 /// <param name="Chest">Which of the chests of its star it looks like, from 1. Of everything else 0.</param>
@@ -29,7 +31,7 @@ public sealed record SourceView(SourceKind Kind, string? Of, Line Says);
 public static class FortuneShown
 {
     private static readonly Derived<TheGame, FortuneView> All = new("fortune", (reading, _) =>
-        new(reading.Unopened().Select(reading.FindView).ToSeq(), reading.The<FindNumbers>().AtOnce, reading.WhoWaits().Count));
+        new(reading.Unopened().Select(reading.FindView).ToSeq(), reading.The<FindNumbers>().AtOnce, reading.WhoWaits().Count, reading.WhoWaits().Count(one => !one.Waiting.IsTurnedAway)));
 
     public static FortuneView FortuneView(this Reading reading) => reading.Get(All);
 

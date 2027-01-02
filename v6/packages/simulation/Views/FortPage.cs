@@ -26,9 +26,9 @@ public sealed record FortPageView(FortView Fort, TopBarView Bar, Seq<MenuView> M
 /// <summary>It has only what the company has: what is null isn't on the bar.</summary>
 /// <param name="Next">What comes next: raiders or collectors before all else, otherwise the nearest, and that is at least a season (D-1103 point 4783).</param>
 /// <param name="Tier">How well known the company is, from 1.</param>
-/// <param name="Working">Manpower in use.</param>
+/// <param name="People">The manpower of the whole company, idle people too.</param>
 /// <param name="Leaving">How many go this week, or say that they will soon.</param>
-public sealed record TopBarView(int Week, Key<Season> Season, ComingView Next, int Tier, Amount Gold, PrestigeView Prestige, SpiritsView? Morale, Amount Working, Amount Manpower, SpiritsView? Terror, PensView? Pens, HoldView? Hold, int Injured, int Leaving);
+public sealed record TopBarView(int Week, Key<Season> Season, ComingView Next, int Tier, Amount Gold, PrestigeView Prestige, SpiritsView? Morale, Amount People, Amount Manpower, SpiritsView? Terror, PensView? Pens, HoldView? Hold, int Injured, int Leaving);
 
 /// <param name="Free">What isn't used by a building.</param>
 /// <param name="Grace">Weeks that are left before too little of it hurts.</param>
@@ -54,7 +54,7 @@ public enum Goes
 {
     Build, Goods, Quests, People, Goals, Newspaper, Captives, MailRoom, Teaching, Fortune, Market, Inventory, Relics, Embassy, WarRoom, Journal,
     Calendar, Raid, Prestige, WeekReport, Jobs, Morale, Terror, Injured, Leaving, Menu, EndWeek,
-    Rooms, DataView, JobsLayer, Toggles, Decorate, BuildingTree, NameAndFlag,
+    Rooms, DataView, JobsLayer, Toggles, Decorate, BuildingTree, NameAndFlag, AboutManpower,
 }
 
 /// <param name="Waiting">How many wait there. 0: no number.</param>
@@ -63,6 +63,8 @@ public sealed record MenuView(Goes To, int Waiting = 0, Line? Opens = null)
 {
     /// <summary>What the player may have forgotten there this week, and why it is so.</summary>
     public (Line What, Line Why)? Warns { get; init; }
+    /// <summary>How many have been seen there already and wait for an answer. 0: no number.</summary>
+    public int AwaitAnswer { get; init; }
 }
 
 public sealed record GoodsBarView(Seq<MakerView> Makers);
@@ -138,8 +140,13 @@ public static class FortPageShown
 
     private static MenuView Fortune(Reading reading)
     {
-        int waiting = reading.Unopened().Count + reading.WhoWaits().Count;
-        return new(Goes.Fortune, waiting, waiting > 0 || reading.Able<AsksForPeople>().Count > 0 ? null : Line.Of("fort-page/opens/fortune"));
+        int unopened = reading.Unopened().Count;
+        Seq<(Id<Unit> Unit, Waiting Waiting)> waits = reading.WhoWaits();
+        // Whoever was sent away can still be called back, so they keep the page open, but they wait for no answer.
+        return new(Goes.Fortune, unopened, unopened > 0 || waits.Count > 0 || reading.Able<AsksForPeople>().Count > 0 ? null : Line.Of("fort-page/opens/fortune"))
+        {
+            AwaitAnswer = waits.Count(one => !one.Waiting.IsTurnedAway),
+        };
     }
 
     private static TopBarView Bar(Reading reading, Forecast? coming)
@@ -148,7 +155,7 @@ public static class FortPageShown
         Seq<Id<Unit>> thralls = reading.Thralls(), captives = reading.Captives();
         return new(reading.Week(), reading.SeasonOf(reading.Week()).Key, Next(reading), reading.TierNow().Order, reading.Held(Holdings.Gold),
             new(reading.Free(Holdings.Prestige), Change(reading, Holdings.Prestige, coming), reading.GraceLeft(), NextReward(reading, coming)),
-            Spirits(reading, reading.Mercs(), coming), reading.ManpowerAtWork(), reading.ManpowerLimit().Total, Spirits(reading, thralls, coming),
+            Spirits(reading, reading.Mercs(), coming), reading.ManpowerOfCompany(), reading.ManpowerLimit().Total, Spirits(reading, thralls, coming),
             places > 0 || captives.Count > 0 ? new(captives.Count, places) : null, thralls.Count > 0 ? new(reading.Control(), reading.Defiance()) : null,
             reading.Company().Count(unit => reading.WoundsOf(unit).Count > 0), Leaving(reading, coming));
     }

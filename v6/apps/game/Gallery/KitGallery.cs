@@ -89,6 +89,8 @@ internal static class KitGallery
                 Core.Reading full = SomeCompany.Of("full");
                 BuiltBox.Open(kit, open, full.Built(new("smithy")), () => { });
                 break;
+            case "manpower": ManpowerBox.Explain(kit, open); break;
+            case "manpower-asks": ManpowerBox.Ask(kit, open, new(Amount.Of(8), Amount.Of(7), IsHired: true), () => { }); break;
             case "menu" or "menu-page": MenuBox.Open(kit, open, saves, SomeOptions(kit, open).Open, game); break;
             case "save": saves.OpenSave(game); break;
             case "load": saves.OpenLoad(isInGame: true); break;

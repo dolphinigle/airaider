@@ -34,8 +34,8 @@ namespace Misfits.Game.Screens;
 internal sealed partial class OpenGame : Node
 {
     private const string Roster = "roster", Teaching = "teaching", Captives = "captives", Letters = "letters", Journal = "journal", MarketLeavesOut = "market-leaves-out";
-    /// <summary>So long the fort waits for names and words of people who have just come.</summary>
-    private const double LongestWait = 4;
+    /// <summary>In seconds: so long the fort waits for names and words of people who have just come, and for a click to end. What is held longer is being dragged.</summary>
+    private const double LongestWait = 4, LongestPress = .5;
     private static readonly Key<Moment> PutToWork = new("skill/put-to-work");
 
     private readonly KitTools _kit;
@@ -70,7 +70,8 @@ internal sealed partial class OpenGame : Node
     private Heard? _heard;
     private GameSession? _game;
     private long _seen = -1;
-    private double _waited;
+    private double _waited, _heldFor;
+    private bool _isHeld;
     private string? _fault;
     /// <summary>A week is over, and the player has not been shown yet what it brought.</summary>
     private bool _hasCome;
@@ -112,7 +113,7 @@ internal sealed partial class OpenGame : Node
         _page = new(kit, Go);
         _page.SetAnchorsPreset(Control.LayoutPreset.FullRect);
         // While the week is being worked out nobody is moved: it goes on from the fort as it was.
-        _playing = new(() => _game is { IsWeekPlaying: false } game ? game.Reading : null, Do, SaysToWork, Inside, ShowGood)
+        _playing = new(() => _game is { IsWeekPlaying: false } game ? game.Reading : null, AskOrDo, SaysToWork, Inside, ShowGood)
         {
             Teaches = OpenTeaching,
             ToSide = ToSide,
@@ -161,6 +162,8 @@ internal sealed partial class OpenGame : Node
             SpeakUp(game, delta);
             return;
         }
+        // The forecast may come between the two halves of a click. Pages lay their buttons anew for it, and the one being pressed would be gone.
+        if (_isHeld && (_heldFor += delta) < LongestPress) return;
         _seen = game.Moment;
         _kit.Book.Game = game.Reading;
         if (game.SaveFault is { } fault && fault != _fault) _toasts.Say(_kit, new("session/save-failed", [new Slot("why", fault)]), Tone.Bad);
@@ -177,6 +180,11 @@ internal sealed partial class OpenGame : Node
         if (!_hasCome) return;
         _hasCome = false;
         ShowWeek(game, view);
+    }
+
+    public override void _Input(InputEvent happened)
+    {
+        if (happened is InputEventMouseButton { ButtonIndex: MouseButton.Left } button) (_isHeld, _heldFor) = (button.Pressed, 0);
     }
 
     public override void _ExitTree() => Leave();
@@ -232,6 +240,14 @@ internal sealed partial class OpenGame : Node
         game.ArriveHome();
         Note(week.Facts);
         _hasCome = true;
+    }
+
+    /// <summary>What a page does for the player. Whoever makes the company bigger than its manpower is asked about first; then it isn't done yet.</summary>
+    private bool AskOrDo(Command command)
+    {
+        if (_game?.Reading.CrowdedBy(command) is not { } crowded) return Do(command);
+        ManpowerBox.Ask(_kit, _open, crowded, () => Do(command));
+        return false;
     }
 
     internal bool Do(Command command)

@@ -72,7 +72,7 @@ def level(standing, number):
 
 
 def manpower(number):
-    return said('ManpowerIsUsed', atLeast=hundredths(number))
+    return said('CompanyTakes', atLeast=hundredths(number))
 
 
 def efficiency(more, *groups):

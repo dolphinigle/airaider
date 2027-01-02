@@ -2,7 +2,6 @@ using System.Diagnostics;
 using Godot;
 using Misfits.Core;
 using Misfits.Game.Board;
-using Misfits.Game.Fort.Page;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.Screens;
 using Misfits.Game.WeekEnd;
@@ -45,7 +44,7 @@ internal sealed partial class KitTrial
         await Click(Middle(Within<WordButton>()[0]));
         Must(game.Reading!.IsSquadReady(chosen!.Value) && Sent() is null, "Auto-Pick fills the squad, and sends nobody (4789)", Plan().Squad.Count);
         await AnItemInHand(page);
-        await Sends(page, chosen);
+        await Sends(ground, page, chosen);
         for (int press = 0; press < 5 && !open.IsGroundOnTop; press++) await Key(Godot.Key.Escape);
         Must(open.IsGroundOnTop, "Escape leads from the board to the fort");
 
@@ -114,14 +113,14 @@ internal sealed partial class KitTrial
         Must(!All<BoardHelp>().Any(), "the board explains itself by itself only once");
     }
 
-    private async Task Sends(QuestsPage page, Id<Quest>? quest)
+    private async Task Sends(Control ground, QuestsPage page, Id<Quest>? quest)
     {
         await Click(Middle(In<QuestsPage, WordButton>()[2]));
         Must(In<QuestsPage, SquadPage>().Count == 1, "Send first lets them shout and walk out");
         await Click(Middle(page));
         Must(open.IsGroundOnTop, "a press ends it, and the fort is there again (4592)");
-        open.GetTree().Root.FindChildren("*", owned: false).OfType<FortPage>().First().GoTo(Goes.Quests);
+        PageOn(ground).GoTo(Goes.Quests);
         await Settle(40);
-        Must(In<QuestsPage, NoticeCard>().Single(card => card.IsSent).Id == quest, "on the board that notice is stamped");
+        Must(In<QuestsPage, NoticeCard>().Single(card => card.IsSent).Id == quest, "on the board that notice is stamped", string.Join(", ", In<QuestsPage, NoticeCard>().Select(card => $"{card.Id} {card.IsSent}")) + $"; asked {quest}");
     }
 }

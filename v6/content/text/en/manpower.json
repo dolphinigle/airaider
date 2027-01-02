@@ -1,0 +1,14 @@
+{
+  "title": "Manpower",
+  "what": "Manpower is how many units can work at once.",
+  "takes": "Each merc takes 1, each thrall ½.",
+  "more": "You can have more people than your limit, but then some must stay idle when you end the week.",
+  "raises": "More Prestige raises your limit.",
+  "explain": "What is manpower?",
+  "hire-asks": "Hire above your manpower limit?",
+  "hire": "Hire anyway",
+  "joins-asks": "Go above your manpower limit?",
+  "joins": "Go ahead",
+  "asks-says": "You would have {people} manpower, but only {limit} can work at once. The rest stays idle.",
+  "stays": "Cancel"
+}
