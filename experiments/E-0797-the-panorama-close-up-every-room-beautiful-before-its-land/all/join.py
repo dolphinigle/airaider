@@ -26,6 +26,7 @@ BIG={('mountains',s,n):v for s in Y4 for n,v in(('far',(2.17,836,0)),('middle',(
 DROP={('savanna',s):lambda p:p['row']<376 and abs(p['at'][0]-737)<4 for s in Y4}   # one little bush that stood behind the farthest rocks and looked out over them (the designer); the cliffs stay
 OWN={('marsh','spring'):'w',('marsh','autumn'):'w',**{('waterside',q):'wb' for q in('autumn','winter','spring')},**{('savanna',q):'wb' for q in('autumn','winter')},('hills','winter'):'c',('wasteland','spring'):'cd'}   # their standing things (kinds w, b) are the summer's sheets painted again in the season (reseason.py): they keep the colours they were given
 class Job:
+    l=s=''   # bowl.py makes one without a land, only to lay pieces together
     def __init__(s,l,season):
         s.l,s.s=l,season; s.D=f'{DATA}{l}-{season}/'; s.v=C.table()['lands'][l]; s.F=s.v['seasons'][season]; s.J=json.load(open(s.D+'pieces.json')); s.notes=[]; s.glow=l=='volcanic'; os.makedirs(s.D+'out',exist_ok=True); [os.remove(f) for f in glob.glob(s.D+'out/*')]
         s.piece=functools.lru_cache(maxsize=14)(s._piece)
