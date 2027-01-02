@@ -9006,3 +9006,7 @@ Next: the remaining concept art (concept-art.md section 7).
 4518. **The wolfkin on the logo celebrates with the ale in his hand, he does not drink** (2 January 2027, the designer, to folder 4, on round 6 of E-0804; takes back the drinking of 4517). Verbatim: "yes almost. ok the wolf shouldnt be mid drinking, bad, just celebrating with ale in hand."
 
 4519. **No earrings** (2 January 2027, the designer, to folder 4, on the logo). Verbatim: "also the wolf ears etc shoundt wear earrings" / "too many wear them" / "just dont". *Claude's:* nobody on the logo wears one, and the sheets of party people (E-0802) not drawn yet say so too.
+
+4520. **The logo is accepted; its five people are mercenaries one can get in the game** (2 January 2027, the designer, to folder 4, on round 7 of E-0804: https://claude.ai/artifact/G2ikTNGnbfiikuRb3wPH7x). Verbatim: "logo is good now. make sure we have all those 5 characters as one of the possible mercs splash/arts in game, if not, pls make them." *Claude's:* taken as A1 (`logo-merc-a5`). Then, for the title screen: "same for all the untis present in the title, all should have splashes / corresponding units".
+
+4521. **The bare logo is accepted; every blue bird flag leaves the title screen; the party people with earrings are drawn again without** (2 January 2027, the designer, to folder 4). Verbatim: "bare logo is fine. blue bird flags on titel should all go. party people redraw without earrings".
