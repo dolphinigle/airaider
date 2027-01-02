@@ -23,17 +23,17 @@ def old(i): return Image.open(sorted((here / 'raw/old').glob(f'{i}-?.png'))[-1])
 def pic(i): f = here / f'raw/pics/{i}.png'; return Image.open(f) if f.exists() else old(i)
 def sec(k, inner, tab): return f'<section id="{tab}-{k}" style="--c:{COL[k][0]};--t:{COL[k][1]}"><h2>{T[k][0]}</h2>{inner}</section>\n'
 # round 4 (point 4581): the better take, its envoy, the one it takes the place of
-BEST = {'isles-7': 'ca', 'tribes-8': 'ab', 'throne-7': 'ba', 'horde-7': 'bc'}   # the better take, then the second
-WHO2 = {'isles-7': 'isles-woman1', 'tribes-8': 'tribes-man4', 'throne-7': 'throne-man1', 'horde-7': 'horde-woman1'}
+BEST = {'isles-7': ['isles-7c', 'isles-7a'], 'tribes-8': ['tribes-8a', 'tribes-8b'], 'throne-7': ['throne-7b', 'throne-7a'], 'horde-8': ['horde-8b', 'horde-8a', 'horde-7b', 'horde-7c', 'horde-7a']}   # the best take first
+WHO2 = {'isles-7': 'isles-woman1', 'tribes-8': 'tribes-man4', 'throne-7': 'throne-man1', 'horde-8': 'horde-woman1'}
 R3 = [('kingdom', 'kingdom-6', 'The great market', 1), ('kingdom', 'kingdom-7', 'The river gate', 1), ('isles', 'isles-6', 'The great port', 0), ('tribes', 'tribes-7', 'The snowy pine forest', 0), ('throne', 'throne-6', 'The dragon’s lair', 0), ('horde', 'horde-6', 'The great bonfire', 0)]
 tabs = {'r4': '', 'r3': '', 'ok': ''}
 for k, (name, R) in T.items():
     for r in R:
         i = f'{k}-{r[0]}'
         if i not in NEW: continue
-        b, c = BEST[i]; o = NEW[i]; jpg(pic(o), f'{o}.jpg')
-        big = fig(jpg(pic(i + b), f'{i}{b}.jpg'), r[1], 'First choice', r[2], 'new') + fig(jpg(pic(i + c), f'{i}{c}.jpg'), f'{r[1]}, the second take', 'Second take', 'The same place, painted once more.', 'new')
-        tabs['r4'] += sec(k, f'<div class="r"><div class="two">{big}</div><div class="side">{fig(o + ".jpg", r[1] + " of round 3", "Old", "", "old")}{envoy(k, f"{r[0]}{b}", WHO2[i], r[1], "With an envoy")}</div></div>', 'r4')
+        best, *more = BEST[i]; o = NEW[i]; jpg(pic(o), f'{o}.jpg')
+        big = fig(jpg(pic(best), f'{best}.jpg'), r[1], 'First choice', r[2], 'new') + ''.join(fig(jpg(pic(x), f'{x}.jpg'), f'{r[1]}, take {n}', 'Another take', 'Well drawn, but one orc beats a drum.' if x == 'horde-8a' else '', 'new') for n, x in enumerate(more, 2))
+        tabs['r4'] += sec(k, f'<div class="r"><div class="two">{big}</div><div class="side">{fig(o + ".jpg", r[1] + " of round 3", "Old", "", "old")}{envoy(k, best.split("-")[1], WHO2[i], r[1], "With an envoy")}</div></div>', 'r4')
 for k in dict.fromkeys(x[0] for x in R3): tabs['r3'] += sec(k, '<div class="g">' + ''.join(fig(jpg(pic(i), f'{i}.jpg'), t, 'Accepted' if good else 'Painted anew in round 4', '', 'now' if good else '') for f, i, t, good in R3 if f == k) + '</div>', 'r3')
 for k, (name, R) in T.items():
     s = fig(jpg(Image.open(A / f'faction-homes/{NAME[k]}.webp'), f'{k}-1.jpg'), NOW[k], 'Accepted, in the game now', '', 'now')

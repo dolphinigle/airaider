@@ -78,10 +78,11 @@ The designer accepted the great market and the river gate ("the rest are fine") 
 | The great port | `isles-7c` | `isles-7a` | every ship in the water, also in enlarged pieces; no bridge; beauty 8, grandeur 9 |
 | The snowy pine forest | `tribes-8a` | `tribes-8b` | one hut, three wolfkin with wolf heads, one sun; beauty 8, grandeur 8; the two takes won once each |
 | The dragon's lair | `throne-7b` | `throne-7a` | majestic 8, two tiny dragonkin, no bones, treasure everywhere; beauty 8, grandeur 9; won both times |
-| The bonfire feast | `horde-7b` | `horde-7c` | a loose, uneven party, all poses different, some from behind, no drums; beauty 6, grandeur 8; the two takes won once each |
+| The bonfire feast | `horde-8b` | `horde-8a`, then `horde-7b`, `-7c`, `-7a` | about fourteen large orcs in a loose ring, the nearest from behind, the ones across the fire laughing, no drum; near hands and limbs sound in enlarged pieces; beauty 7, grandeur 8 |
 
 - **Ships above stone:** a ship behind a pier, seen from above, seems to stand on it. What helped: piers seen end-on, the ships on our side of the quay, "nothing stands between us and any ship".
-- **Doubtful:** the orcs are the weakest (beauty 6): the nearest have simple faces and unclear hands. In the lair a front leg and the tail cross at the lower left, and the jaw is open. In the forest the great tree by the hut looks more like a cedar than a pine.
+- **The orcs, painted five times:** a crowd of small dancers gave plain faces and unclear hands every time (beauty 5 to 6). Two more takes (`horde-8`, the coordinator's order; 62 calls in all) with few, large orcs, the nearest seen from behind, came out at 7. Take `8a` has a drummer, which the designer does not want, so `8b` leads.
+- **Doubtful:** in `horde-8b` one bald orc across the fire has a rough, blocky face and a stiff hand, and the picture is a little less grand than the crowd of `7b`. In the lair a front leg and the tail cross at the lower left, and the jaw is open. In the forest the great tree by the hut looks more like a cedar than a pine.
 
 **In the assets:** the 23 accepted ones, `v6/faction-homes/<people>-2|3|4.webp` (`to_assets.py`), and in [concept-art.md](../../docs/design/concept-art.md).
 

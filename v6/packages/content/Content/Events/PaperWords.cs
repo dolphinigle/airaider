@@ -36,6 +36,12 @@ public sealed partial class PaperWords(string contentFolder, string language, Te
     public StoryWords? Told(Reading reading, Key<Event> row, int number, IReadOnlyDictionary<string, string> names) =>
         _words.StoryOf(row, number) is { } words ? new(Filled(reading, words.Title, names), Filled(reading, words.Text, names)) : null;
 
+    /// <summary>The titles of all stories by their event, as they were written: with holes for the names.</summary>
+    public IReadOnlyDictionary<string, string[]> Titles() => _words.Titles();
+
+    /// <summary>A title with the names it had once.</summary>
+    public string Named(Reading reading, string title, IReadOnlyDictionary<string, string> names) => Filled(reading, title, names);
+
     public Func<SmallNewsWords?> NewsFor(Reading reading, SmallNews news)
     {
         IReadOnlyDictionary<string, string> names = Names(reading, news.With, [("A", news.A), ("B", news.B)], child: null);

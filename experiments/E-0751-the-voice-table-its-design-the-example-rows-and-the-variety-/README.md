@@ -19,7 +19,7 @@ Point 3843: design the table (the character voice first, then all the texts) and
 - `table.txt`: one entry a person: `## name | man`, `Voice | the sentence Gemini gets`, then a row a kind of noise, as in E-0749 `sets.txt`. The fights' directions are not written: code adds them.
 - `variety.py`: the checks code can do; its limits stand at the top (*Claude's numbers*).
 - `blind.py SEED`: "guess who": the sets without names, and everybody of their groups to choose from, for a reader (Haiku) -> `raw/blind.txt`.
-- `tab.py`: the tab "The table" of https://claude.ai/artifact/QJ7bu8j4NATZmsorYmuDWe, built by E-0749 `page.py`.
+- `tab.py`: the tab "The table" of https://claude.ai/artifact/3tNjTv9fhh4fKQRafRYjJF, built by E-0749 `page.py`.
 
 ## Result
 

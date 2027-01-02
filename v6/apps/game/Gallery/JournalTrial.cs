@@ -1,5 +1,4 @@
 using System.Globalization;
-using System.Text.Json;
 using Misfits.Content;
 using Misfits.Core;
 using Misfits.Game.Journal;
@@ -13,7 +12,7 @@ namespace Misfits.Game.Gallery;
 
 /// <summary>
 /// The Journal of somebody who has found two thirds of everything: <c>--kit=journal:map</c>, <c>journal:enemies</c> a chapter's contents, <c>journal:enemies:2</c> its third
-/// section, <c>journal:enemies:2:1</c> that one's second page, <c>journal:enemies:new</c>, <c>journal:enemies:large</c> with the picture over the screen, <c>journal:enemies:locked</c>.
+/// section, <c>journal:enemies:2:1</c> that one's second page, <c>journal:enemies:new</c>, <c>journal:enemies:large</c> with the picture over the screen, <c>journal:enemies:locked</c>, <c>journal:events:find=gold</c>.
 /// </summary>
 internal static class JournalTrial
 {
@@ -29,9 +28,9 @@ internal static class JournalTrial
         JournalBook book = new(game, Filled(game), new(kit, () => game, new(ContentHere.Folder, "en", Teller.Of(ContentHere.Folder, "en")), ContentHere.Folder, "en"), _ => how != "locked", _ => { }, _ => { });
         JournalChapter? chapter = parts.ElementAtOrDefault(1) is { } named && named != "map" ? Enum.Parse<JournalChapter>(named, ignoreCase: true) : null;
         int? section = int.TryParse(how, CultureInfo.InvariantCulture, out int number) ? number : null;
-        JournalPage page = new(kit, book, new(chapter, section, Page: int.Parse(parts.ElementAtOrDefault(3) ?? "0", CultureInfo.InvariantCulture), IsNewest: how == "new"), open.CloseTop) { IsLargeAtOnce = how == "large" };
+        JournalPage page = new(kit, book, new(chapter, section, Page: int.Parse(parts.ElementAtOrDefault(3) ?? "0", CultureInfo.InvariantCulture), IsNewest: how == "new", Sought: how.StartsWith("find=", StringComparison.Ordinal) ? how[5..] : null), open.CloseTop) { IsLargeAtOnce = how == "large" };
         open.Open(page, Layer.Page, onEscape: () => { if (!page.StepBack()) open.CloseTop(); });
-        return () => page.IsLaid;
+        return () => page.IsLaid && (!how.StartsWith("find=", StringComparison.Ordinal) || page.HasListed);
     }
 
     /// <summary>Always the same two thirds.</summary>
@@ -46,10 +45,6 @@ internal static class JournalTrial
             all.Add(new(name, "trial", 1, day.AddMinutes(dice.Next(9999))) { With = new Dictionary<string, string> { ["A"] = Names[dice.Next(2)], ["B"] = Names[2 + dice.Next(2)], [JournalWords.Who] = Names[dice.Next(4)] } });
             if (dice.NextDouble() < Looked) all.Add(new(ChapterFinds.Looked(name), "trial", 1, day));
         }
-        string file = Path.Combine(Path.GetTempPath(), $"journal-trial-{Environment.ProcessId}.json");
-        File.WriteAllBytes(file, JsonSerializer.SerializeToUtf8Bytes(all));
-        Profile profile = Profile.Open(file);
-        File.Delete(file);
-        return profile;
+        return TrialProfile.Of(all);
     }
 }

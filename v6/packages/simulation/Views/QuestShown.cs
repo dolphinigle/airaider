@@ -55,6 +55,7 @@ public static class QuestShown
         return new(unit.Id, unit.Name.Given, unit.Look, unit.Voice, walker.Item, walker.Hp, fighter.MaxHp, AttackHeard.Of(reading, reading.SoundsOf(walker.Unit).Attack))
         {
             Star = reading.StarOf(walker.Unit),
+            Parties = GoerView.PartyOf(reading.Def(unit.Look)),
             MoveName = reading.NameOf(fighter.Move),
             Wounds = walker.Wounds.Count,
             Strikes = new(fighter.Element, reading.NameOf(fighter.Element)),

@@ -19,7 +19,7 @@ The designer, 2026-12-29 (D-1103 point 3824): "pls propose in that artifact ALL 
 - `noises.py`: the kinds of noise, with where, how often and the tsundere as an example. "Where" and "how often" of today's come from v5 (`v5/src/web/voice.ts`, `screens/Run.tsx`, `quest/beats.ts`) and [sound.md](../../docs/design/sound.md); of the new ones they are *Claude's* proposal.
 - `awakening.py`: counts the voice calls in Fire Emblem Awakening's script (a decoded copy, github.com/AyraHikari/FireEmblemAwakening-Indonesia; not kept here).
 - `voices.txt`: how each of the 199 personalities and dispositions sounds, him and her, 383 voices, written by one writer side by side from their entries in [archetypes.md](../../docs/design/archetypes.md). `python3 voices.py` checks (every name, the genders, no two the same); `python3 voices.py write` puts them into that document and `tools/pools/archetypes.json`.
-- `python3 page.py`: the page, with the clips of [E-0748](../E-0748-one-character-by-voice-directions-how-much-to-tell-gemini-an/README.md) after the tables. https://claude.ai/artifact/QJ7bu8j4NATZmsorYmuDWe (slug `bca5e6d6-c406-476a-8b22-9de316ec10e7`, made anew on 31 December with the new account; send `index.html` and the changed `h/` files, at most 64 MB a call).
+- `python3 page.py`: the page, with the clips of [E-0748](../E-0748-one-character-by-voice-directions-how-much-to-tell-gemini-an/README.md) after the tables. https://claude.ai/artifact/3tNjTv9fhh4fKQRafRYjJF (slug `bca5e6d6-c406-476a-8b22-9de316ec10e7`, made anew on 31 December with the new account; send `index.html` and the changed `h/` files, at most 64 MB a call).
 
 ## Result
 
