@@ -105,14 +105,20 @@ With E-0763's own scripts, as E-0784 did it (`join.py`, `with763.py`, `sprites.s
 
 ### The woodcutter into the cast (point 4617)
 
-"orc drawing 1 is good": `up-3`, now `raw/pics/orc-man~athletics-6.png` (the others in `raw/pics/out`, so `edge.py` and `swing.py` no longer find them in `raw/pics`). He is "Orc jolly firewood splitter" in row, line and pose; his family is the unit table's "wild barbarian" ("boisterous warlord" stands among its people). He went the same way alone: `ONE=orc-man/athletics-6` before `join.py`, `with763.py`, `sprites.sh` and `effects.sh`, with files of his own (`rows-orc-man`, `E-0806-orc-man.json`). Background Laborer, right at once.
+"orc drawing 1 is good": `up-3`, now `raw/pics/orc-man~athletics-6.png` (the others in `raw/pics/out`, so `edge.py` and `swing.py` no longer find them in `raw/pics`). He is "Orc jolly firewood splitter" in row, line and pose; his family is the unit table's "wild barbarian" ("boisterous warlord" stands among its people). He went the same way alone: `WHO=orc-man/athletics-6` before `join.py`, `with763.py`, `sprites.sh` and `effects.sh`, with files of his own (`rows-orc-man`, `E-0806-orc-man.json`). Background Laborer, right at once.
 
 - **The gate:** his sheet would have been the 31st pilot picture. The whole table was written, read by a fresh reader and accepted by then (4583 for five, 4617 for him), so `art-table.json` names that approval now.
 - **The fresh reader** found the dancer's row a little different from her picture (belt, veil, skirt, brows): mended in E-0564.
 - **His sheet**, drawn once: a normal axe everywhere, the sharp edge leads in the raised swing and is down in the wood in the landed one. Left: in picture 2 he holds one whole log, not two halves.
 
+### Cut, read, labelled (2 January 2027, evening)
+
+`effects.sh` for the five, then for the woodcutter. All six: 14 pictures, none missing, no line and no ground left, at most 19 pixels lost in a figure, game file newer than what it was made from. Second look at the effects: 33 of 44 right, 7 near, 4 in the wrong spot and left out. Something sways on five; the ale wolf's piece was judged bad and stays still.
+
+*A trap:* the environment variable `ONE` belongs to E-0744's `swaycut.py`; with it set for the woodcutter his topknot was not cut. Ours is called `WHO` now.
+
 ## Verdict
 
 ## Next
 
-- [ ] The effects, sway and game files of the five and of the woodcutter (`raw/effects.log`, `raw/effects-one.log`), then their names onto E-0763's `pack-names.txt` for folder 1.
+- [ ] Folder 1 packs the six: the last six lines of E-0763 `pack-names.txt` (`tail -n 6`), as its README "Next" 1 says, splashes and faces with them.

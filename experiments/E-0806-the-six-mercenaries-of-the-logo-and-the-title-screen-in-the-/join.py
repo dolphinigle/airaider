@@ -3,7 +3,7 @@
   python3 -B join.py bg                            backgrounds.json, and into E-0710 backgrounds/map.json
   RUN=1 python3 -B join.py sprites concept|read|fix|art|final|install|sheets [N] [REGEX] [ROUND]     the poses and sounds (sprites.sh has the order), then the sheets' prompts and inputs"""
 import sys, os, glob, json; H = os.path.dirname(os.path.abspath(__file__)); W = glob.glob(H + '/../E-0763-*')[0]; J = lambda f: json.load(open(f)); sys.path[:0] = [W]
-ONE = os.environ.get('ONE', ''); LATE = ['orc-man/athletics-6']; NOW = [ONE] if ONE else [i for i in J(H + '/pilot/rows.json') if i not in LATE]; T = '-' + ONE.split('/')[0] if ONE else ''   # ONE=orc-man/athletics-6: him alone, who was accepted later, with files of his own (rows-orc-man, E-0806-orc-man.json)
+ONE = os.environ.get('WHO', ''); LATE = ['orc-man/athletics-6']; NOW = [ONE] if ONE else [i for i in J(H + '/pilot/rows.json') if i not in LATE]; T = '-' + ONE.split('/')[0] if ONE else ''   # WHO=orc-man/athletics-6: him alone, who was accepted later, with files of his own (rows-orc-man, E-0806-orc-man.json)
 def people(): R, S = J(H + '/pilot/rows.json'), J(H + '/pilot/splash.json'); assert set(R) == set(S); return tuple({i: d[i] for i in NOW} for d in (R, S))
 def run(name, f, *swap, **early):
     s = open(f'{W}/{f}').read()
