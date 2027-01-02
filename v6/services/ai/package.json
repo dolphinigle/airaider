@@ -1,0 +1,11 @@
+{
+  "name": "@misfits/ai",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --experimental-strip-types --disable-warning=ExperimentalWarning src/main.ts",
+    "samples": "node --experimental-strip-types --disable-warning=ExperimentalWarning tools/samples.ts",
+    "test": "node --experimental-strip-types --disable-warning=ExperimentalWarning --test --test-force-exit --test-timeout=60000 test/*.test.ts"
+  },
+  "dependencies": { "@misfits/contracts": "*", "@misfits/generation": "*", "pg": "^8" }
+}

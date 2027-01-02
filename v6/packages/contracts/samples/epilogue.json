@@ -1,0 +1,352 @@
+{
+  "request": {
+    "kind": "epilogue",
+    "form": 1,
+    "key": "f748c325e467adb9f2ddd9152bd052c6deb7a66c40e56ddf6f6003763976e24c",
+    "dealt": {
+      "company": "Brotherhood of Chains",
+      "who": {
+        "name": "Dagg Brannoc",
+        "gender": "man",
+        "race": "Orc",
+        "standing": "retired",
+        "archetypes": [
+          "gentle-giant"
+        ],
+        "traits": [
+          "Kind",
+          "Strong"
+        ],
+        "skills": [
+          "fighting up close",
+          "handling animals"
+        ],
+        "background": "Soldier",
+        "life": "He carried stretchers in a long war, and slept across the entrance of the hospital tent to guard the wounded."
+      },
+      "isMaster": false,
+      "served": "about two years",
+      "memories": [
+        "He joined the company.",
+        "Vildrid Skaar became his best friend.",
+        "He defended the fort in a raid."
+      ],
+      "homes": [
+        {
+          "key": "ranch",
+          "looks": "Low wooden houses and long fences on open grass.",
+          "zones": [
+            "western-kingdom",
+            "orc-horde"
+          ]
+        },
+        {
+          "key": "farm",
+          "looks": "A wooden farmhouse with a barn and a field of grain.",
+          "zones": [
+            "western-kingdom",
+            "northern-jarldom"
+          ]
+        }
+      ],
+      "speaker": {
+        "who": {
+          "name": "Vildrid Skaar",
+          "gender": "woman",
+          "race": "Northerner",
+          "standing": "mercenary",
+          "archetypes": [
+            "reformed-villain"
+          ],
+          "traits": [
+            "Calm"
+          ],
+          "skills": [
+            "shooting",
+            "scaring people"
+          ],
+          "background": "Bandit"
+        },
+        "isTo": [
+          "Dagg Brannoc's best friend"
+        ],
+        "sample": "The fort is too quiet now."
+      }
+    },
+    "fields": [
+      {
+        "name": "job",
+        "sort": "text",
+        "longest": 40
+      },
+      {
+        "name": "job-most-like-it",
+        "sort": "nearest",
+        "of": [
+          "shepherd",
+          "cattle-breeder",
+          "baker"
+        ]
+      },
+      {
+        "name": "home",
+        "sort": "one-of",
+        "of": [
+          "ranch",
+          "farm"
+        ]
+      },
+      {
+        "name": "zone",
+        "sort": "one-of",
+        "of": [
+          "western-kingdom",
+          "orc-horde",
+          "northern-jarldom"
+        ]
+      },
+      {
+        "name": "pose",
+        "sort": "one-of",
+        "of": [
+          "Work",
+          "Leisure",
+          "Rest",
+          "Talk"
+        ]
+      },
+      {
+        "name": "title",
+        "sort": "text",
+        "longest": 90
+      },
+      {
+        "name": "greeting",
+        "sort": "text",
+        "longest": 200
+      },
+      {
+        "name": "what-i-do-now",
+        "sort": "text",
+        "longest": 500
+      },
+      {
+        "name": "memories",
+        "sort": "texts",
+        "longest": 330,
+        "most": 3
+      },
+      {
+        "name": "farewell",
+        "sort": "text",
+        "longest": 230
+      },
+      {
+        "name": "remark",
+        "sort": "text",
+        "longest": 140,
+        "speakers": [
+          "Vildrid Skaar"
+        ]
+      },
+      {
+        "name": "remark-sounds",
+        "sort": "one-of",
+        "of": [
+          "agreeing",
+          "pleased",
+          "laughing",
+          "sad",
+          "angry",
+          "worried"
+        ]
+      }
+    ]
+  },
+  "answers": [
+    {
+      "about": "good",
+      "answer": {
+        "job": [
+          "shepherd"
+        ],
+        "job-most-like-it": [
+          "shepherd"
+        ],
+        "home": [
+          "ranch"
+        ],
+        "zone": [
+          "western-kingdom"
+        ],
+        "pose": [
+          "Rest"
+        ],
+        "title": [
+          "Dagg Brannoc Retires to Keep Sheep"
+        ],
+        "greeting": [
+          "Hello, everyone. I hope this paper isn't torn. I am still learning to hold the pen softly."
+        ],
+        "what-i-do-now": [
+          "I keep sheep now, on a ranch in the Western Kingdom. They were afraid of me for about a day. Now they sleep against my back."
+        ],
+        "memories": [
+          "I remember my first day with you. I broke a bench. Nobody was angry.",
+          "Most people step back when I come into a room. Vildrid never did.",
+          "When the fort was attacked, I stood in front. I liked knowing that you were all behind me."
+        ],
+        "farewell": [
+          "Thank you for having me. Come and see the sheep. Walk slowly, and they will like you too."
+        ],
+        "remark": [
+          "Sheep. He'll be good at it."
+        ],
+        "remark-sounds": [
+          "sad"
+        ]
+      },
+      "counts": {
+        "job": [
+          "shepherd"
+        ],
+        "job-most-like-it": [
+          "shepherd"
+        ],
+        "home": [
+          "ranch"
+        ],
+        "zone": [
+          "western-kingdom"
+        ],
+        "pose": [
+          "Rest"
+        ],
+        "title": [
+          "Dagg Brannoc Retires to Keep Sheep"
+        ],
+        "greeting": [
+          "Hello, everyone. I hope this paper isn't torn. I am still learning to hold the pen softly."
+        ],
+        "what-i-do-now": [
+          "I keep sheep now, on a ranch in the Western Kingdom. They were afraid of me for about a day. Now they sleep against my back."
+        ],
+        "memories": [
+          "I remember my first day with you. I broke a bench. Nobody was angry.",
+          "Most people step back when I come into a room. Vildrid never did.",
+          "When the fort was attacked, I stood in front. I liked knowing that you were all behind me."
+        ],
+        "farewell": [
+          "Thank you for having me. Come and see the sheep. Walk slowly, and they will like you too."
+        ],
+        "remark": [
+          "Sheep. He'll be good at it."
+        ],
+        "remark-sounds": [
+          "sad"
+        ]
+      },
+      "bad": []
+    },
+    {
+      "about": "not as it was asked: home, greeting",
+      "answer": {
+        "job": [
+          "shepherd"
+        ],
+        "job-most-like-it": [
+          "shepherd"
+        ],
+        "home": [
+          "castle"
+        ],
+        "zone": [
+          "western-kingdom"
+        ],
+        "pose": [
+          "Rest"
+        ],
+        "title": [
+          "Dagg Brannoc Retires to Keep Sheep"
+        ],
+        "greeting": [
+          "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+        ],
+        "what-i-do-now": [
+          "I keep sheep now, on a ranch in the Western Kingdom. They were afraid of me for about a day. Now they sleep against my back."
+        ],
+        "memories": [
+          "I remember my first day with you. I broke a bench. Nobody was angry.",
+          "Most people step back when I come into a room. Vildrid never did.",
+          "When the fort was attacked, I stood in front. I liked knowing that you were all behind me."
+        ],
+        "farewell": [
+          "Thank you for having me. Come and see the sheep. Walk slowly, and they will like you too."
+        ],
+        "remark": [
+          "Sheep. He'll be good at it."
+        ],
+        "remark-sounds": [
+          "sad"
+        ]
+      },
+      "counts": {
+        "job": [
+          "shepherd"
+        ],
+        "job-most-like-it": [
+          "shepherd"
+        ],
+        "zone": [
+          "western-kingdom"
+        ],
+        "pose": [
+          "Rest"
+        ],
+        "title": [
+          "Dagg Brannoc Retires to Keep Sheep"
+        ],
+        "what-i-do-now": [
+          "I keep sheep now, on a ranch in the Western Kingdom. They were afraid of me for about a day. Now they sleep against my back."
+        ],
+        "memories": [
+          "I remember my first day with you. I broke a bench. Nobody was angry.",
+          "Most people step back when I come into a room. Vildrid never did.",
+          "When the fort was attacked, I stood in front. I liked knowing that you were all behind me."
+        ],
+        "farewell": [
+          "Thank you for having me. Come and see the sheep. Walk slowly, and they will like you too."
+        ],
+        "remark": [
+          "Sheep. He'll be good at it."
+        ],
+        "remark-sounds": [
+          "sad"
+        ]
+      },
+      "bad": [
+        "home",
+        "greeting"
+      ]
+    },
+    {
+      "about": "empty",
+      "answer": {},
+      "counts": {},
+      "bad": [
+        "job",
+        "job-most-like-it",
+        "home",
+        "zone",
+        "pose",
+        "title",
+        "greeting",
+        "what-i-do-now",
+        "memories",
+        "farewell",
+        "remark",
+        "remark-sounds"
+      ]
+    }
+  ]
+}

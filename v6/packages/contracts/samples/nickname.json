@@ -1,0 +1,82 @@
+{
+  "request": {
+    "kind": "nickname",
+    "form": 1,
+    "key": "a0fb3f1159c9dfba179a5fe91f4214f26be112a36e24c2c468b10bffb11292fc",
+    "dealt": {
+      "who": {
+        "name": "Dagg Brannoc",
+        "gender": "man",
+        "race": "Orc",
+        "standing": "mercenary",
+        "archetypes": [
+          "gentle-giant"
+        ],
+        "traits": [
+          "Kind",
+          "Strong"
+        ],
+        "skills": [
+          "fighting up close",
+          "handling animals"
+        ],
+        "background": "Soldier",
+        "life": "He carried stretchers in a long war, and slept across the entrance of the hospital tent to guard the wounded."
+      },
+      "deed": "Struck down every enemy in a Nightmare boss fight, the boss too",
+      "alsoTrue": "Two others were in the squad and struck down nobody.",
+      "craft": "fighting up close",
+      "like": [
+        "Left None",
+        "Nobody Else Needed"
+      ],
+      "worn": [
+        "Last Word"
+      ]
+    },
+    "fields": [
+      {
+        "name": "name",
+        "sort": "name",
+        "longest": 32,
+        "words": 4
+      }
+    ]
+  },
+  "answers": [
+    {
+      "about": "good",
+      "answer": {
+        "name": [
+          "Did It Alone"
+        ]
+      },
+      "counts": {
+        "name": [
+          "Did It Alone"
+        ]
+      },
+      "bad": []
+    },
+    {
+      "about": "not as it was asked: name",
+      "answer": {
+        "name": [
+          "The One Who Struck Down All Of Them"
+        ]
+      },
+      "counts": {},
+      "bad": [
+        "name"
+      ]
+    },
+    {
+      "about": "empty",
+      "answer": {},
+      "counts": {},
+      "bad": [
+        "name"
+      ]
+    }
+  ]
+}

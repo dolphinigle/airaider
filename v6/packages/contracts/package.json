@@ -1,0 +1,10 @@
+{
+  "name": "@misfits/contracts",
+  "private": true,
+  "type": "module",
+  "exports": { ".": "./ts/index.ts" },
+  "scripts": {
+    "types": "node tools/types.mjs",
+    "test": "node --experimental-strip-types --disable-warning=ExperimentalWarning --test ts/*.test.ts"
+  }
+}

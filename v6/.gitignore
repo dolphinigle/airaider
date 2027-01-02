@@ -3,6 +3,6 @@
 *.import
 # How these are read is our choice, not Godot's: as plain images.
 !apps/game/Kit/drawn/*.import
-!apps/game/Kit/printed/*.import
+!apps/game/Kit/printed/**/*.import
 *.uid
 *.csproj.old

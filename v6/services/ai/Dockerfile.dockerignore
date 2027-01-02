@@ -1,0 +1,13 @@
+# Nothing but what the image copies: no game, no media, no keys.
+*
+!package.json
+!package-lock.json
+!packages
+packages/*
+!packages/contracts
+!packages/generation
+!services
+services/*
+!services/ai
+**/node_modules
+**/.env*

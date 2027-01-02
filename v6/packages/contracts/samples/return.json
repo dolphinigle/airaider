@@ -1,0 +1,190 @@
+{
+  "request": {
+    "kind": "return",
+    "form": 1,
+    "key": "7187f0675eb3827939741acf7342ba78836ecec21a31ecf3f34a55309d3bee8a",
+    "dealt": {
+      "company": "Brotherhood of Chains",
+      "who": {
+        "name": "Dagg Brannoc",
+        "gender": "man",
+        "race": "Orc",
+        "standing": "mercenary",
+        "archetypes": [
+          "gentle-giant"
+        ],
+        "traits": [
+          "Kind",
+          "Strong"
+        ],
+        "skills": [
+          "fighting up close",
+          "handling animals"
+        ],
+        "background": "Soldier",
+        "life": "He carried stretchers in a long war, and slept across the entrance of the hospital tent to guard the wounded."
+      },
+      "was": "shepherd",
+      "away": "half a year",
+      "speaker": {
+        "who": {
+          "name": "Vildrid Skaar",
+          "gender": "woman",
+          "race": "Northerner",
+          "standing": "mercenary",
+          "archetypes": [
+            "reformed-villain"
+          ],
+          "traits": [
+            "Calm"
+          ],
+          "skills": [
+            "shooting",
+            "scaring people"
+          ],
+          "background": "Bandit"
+        },
+        "isTo": [
+          "Dagg Brannoc's best friend"
+        ],
+        "sample": "About time."
+      }
+    },
+    "fields": [
+      {
+        "name": "title",
+        "sort": "text",
+        "longest": 90
+      },
+      {
+        "name": "own-words",
+        "sort": "text",
+        "longest": 140,
+        "speakers": [
+          "Dagg Brannoc"
+        ]
+      },
+      {
+        "name": "own-words-sounds",
+        "sort": "one-of",
+        "of": [
+          "agreeing",
+          "pleased",
+          "laughing",
+          "sad",
+          "angry",
+          "worried"
+        ]
+      },
+      {
+        "name": "remark",
+        "sort": "text",
+        "longest": 140,
+        "speakers": [
+          "Vildrid Skaar"
+        ]
+      },
+      {
+        "name": "remark-sounds",
+        "sort": "one-of",
+        "of": [
+          "agreeing",
+          "pleased",
+          "laughing",
+          "sad",
+          "angry",
+          "worried"
+        ]
+      }
+    ]
+  },
+  "answers": [
+    {
+      "about": "good",
+      "answer": {
+        "title": [
+          "Dagg Brannoc Leaves His Sheep and Rejoins the Company"
+        ],
+        "own-words": [
+          "The sheep are with my neighbour. I missed you all."
+        ],
+        "own-words-sounds": [
+          "pleased"
+        ],
+        "remark": [
+          "I kept his bunk free. Don't tell him."
+        ],
+        "remark-sounds": [
+          "agreeing"
+        ]
+      },
+      "counts": {
+        "title": [
+          "Dagg Brannoc Leaves His Sheep and Rejoins the Company"
+        ],
+        "own-words": [
+          "The sheep are with my neighbour. I missed you all."
+        ],
+        "own-words-sounds": [
+          "pleased"
+        ],
+        "remark": [
+          "I kept his bunk free. Don't tell him."
+        ],
+        "remark-sounds": [
+          "agreeing"
+        ]
+      },
+      "bad": []
+    },
+    {
+      "about": "not as it was asked: title",
+      "answer": {
+        "title": [
+          ""
+        ],
+        "own-words": [
+          "The sheep are with my neighbour. I missed you all."
+        ],
+        "own-words-sounds": [
+          "pleased"
+        ],
+        "remark": [
+          "I kept his bunk free. Don't tell him."
+        ],
+        "remark-sounds": [
+          "agreeing"
+        ]
+      },
+      "counts": {
+        "own-words": [
+          "The sheep are with my neighbour. I missed you all."
+        ],
+        "own-words-sounds": [
+          "pleased"
+        ],
+        "remark": [
+          "I kept his bunk free. Don't tell him."
+        ],
+        "remark-sounds": [
+          "agreeing"
+        ]
+      },
+      "bad": [
+        "title"
+      ]
+    },
+    {
+      "about": "empty",
+      "answer": {},
+      "counts": {},
+      "bad": [
+        "title",
+        "own-words",
+        "own-words-sounds",
+        "remark",
+        "remark-sounds"
+      ]
+    }
+  ]
+}

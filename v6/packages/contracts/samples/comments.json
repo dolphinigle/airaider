@@ -1,0 +1,252 @@
+{
+  "request": {
+    "kind": "comments",
+    "form": 1,
+    "key": "2b4244fb2663714ee7241914de64ede5288e4cb2921611e2a41193f11de11922",
+    "dealt": {
+      "company": "Brotherhood of Chains",
+      "all": [
+        {
+          "field": "report-1",
+          "speaker": {
+            "who": {
+              "name": "Vildrid Skaar",
+              "gender": "woman",
+              "race": "Northerner",
+              "standing": "mercenary",
+              "archetypes": [
+                "reformed-villain"
+              ],
+              "traits": [
+                "Calm"
+              ],
+              "skills": [
+                "shooting",
+                "scaring people"
+              ],
+              "background": "Bandit"
+            },
+            "isTo": [
+              "Dagg Brannoc's best friend"
+            ],
+            "sample": "He stood in front of me. Of course he did."
+          },
+          "about": "Dagg Brannoc is in bed with a broken arm."
+        },
+        {
+          "field": "news-1",
+          "speaker": {
+            "who": {
+              "name": "Mira Voss",
+              "gender": "woman",
+              "race": "Westerner",
+              "standing": "thrall",
+              "archetypes": [
+                "team-mom-dad"
+              ],
+              "traits": [
+                "Diligent"
+              ],
+              "skills": [
+                "cooking",
+                "treating wounds"
+              ],
+              "disposition": "cheerful-survivor",
+              "background": "Healer"
+            },
+            "sample": "So many pots!"
+          },
+          "about": "The Kitchen is finished."
+        },
+        {
+          "field": "award-best-cook",
+          "speaker": {
+            "who": {
+              "name": "Seraphine Aldis",
+              "gender": "woman",
+              "race": "Elf",
+              "standing": "mercenary",
+              "archetypes": [
+                "ojou-sama"
+              ],
+              "traits": [
+                "Proud"
+              ],
+              "skills": [
+                "magic",
+                "cooking"
+              ],
+              "background": "Noble"
+            },
+            "sample": "Naturally."
+          },
+          "about": "Seraphine Aldis won the award Best Cook of the year."
+        }
+      ]
+    },
+    "fields": [
+      {
+        "name": "report-1",
+        "sort": "text",
+        "longest": 140,
+        "speakers": [
+          "Vildrid Skaar"
+        ]
+      },
+      {
+        "name": "report-1-sounds",
+        "sort": "one-of",
+        "of": [
+          "agreeing",
+          "pleased",
+          "laughing",
+          "sad",
+          "angry",
+          "worried"
+        ]
+      },
+      {
+        "name": "news-1",
+        "sort": "text",
+        "longest": 140,
+        "speakers": [
+          "Mira Voss"
+        ]
+      },
+      {
+        "name": "news-1-sounds",
+        "sort": "one-of",
+        "of": [
+          "agreeing",
+          "pleased",
+          "laughing",
+          "sad",
+          "angry",
+          "worried"
+        ]
+      },
+      {
+        "name": "award-best-cook",
+        "sort": "text",
+        "longest": 140,
+        "speakers": [
+          "Seraphine Aldis"
+        ]
+      },
+      {
+        "name": "award-best-cook-sounds",
+        "sort": "one-of",
+        "of": [
+          "agreeing",
+          "pleased",
+          "laughing",
+          "sad",
+          "angry",
+          "worried"
+        ]
+      }
+    ]
+  },
+  "answers": [
+    {
+      "about": "good",
+      "answer": {
+        "report-1": [
+          "He'd do it again. That's the worst part."
+        ],
+        "report-1-sounds": [
+          "sad"
+        ],
+        "news-1": [
+          "Four ovens! I counted them twice."
+        ],
+        "news-1-sounds": [
+          "pleased"
+        ],
+        "award-best-cook": [
+          "Ohohoho! I hardly tried."
+        ],
+        "award-best-cook-sounds": [
+          "laughing"
+        ]
+      },
+      "counts": {
+        "report-1": [
+          "He'd do it again. That's the worst part."
+        ],
+        "report-1-sounds": [
+          "sad"
+        ],
+        "news-1": [
+          "Four ovens! I counted them twice."
+        ],
+        "news-1-sounds": [
+          "pleased"
+        ],
+        "award-best-cook": [
+          "Ohohoho! I hardly tried."
+        ],
+        "award-best-cook-sounds": [
+          "laughing"
+        ]
+      },
+      "bad": []
+    },
+    {
+      "about": "not as it was asked: news-1",
+      "answer": {
+        "report-1": [
+          "He'd do it again. That's the worst part."
+        ],
+        "report-1-sounds": [
+          "sad"
+        ],
+        "news-1": [
+          "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+        ],
+        "news-1-sounds": [
+          "pleased"
+        ],
+        "award-best-cook": [
+          "Ohohoho! I hardly tried."
+        ],
+        "award-best-cook-sounds": [
+          "laughing"
+        ]
+      },
+      "counts": {
+        "report-1": [
+          "He'd do it again. That's the worst part."
+        ],
+        "report-1-sounds": [
+          "sad"
+        ],
+        "news-1-sounds": [
+          "pleased"
+        ],
+        "award-best-cook": [
+          "Ohohoho! I hardly tried."
+        ],
+        "award-best-cook-sounds": [
+          "laughing"
+        ]
+      },
+      "bad": [
+        "news-1"
+      ]
+    },
+    {
+      "about": "empty",
+      "answer": {},
+      "counts": {},
+      "bad": [
+        "report-1",
+        "report-1-sounds",
+        "news-1",
+        "news-1-sounds",
+        "award-best-cook",
+        "award-best-cook-sounds"
+      ]
+    }
+  ]
+}

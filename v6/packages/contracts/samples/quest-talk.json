@@ -1,0 +1,419 @@
+{
+  "request": {
+    "kind": "quest-talk",
+    "form": 1,
+    "key": "cb2ce0617d7bcda13e8945db021cfdbc09036185c5c6c8611c75279f063dc2d9",
+    "dealt": {
+      "company": "Brotherhood of Chains",
+      "quest": "A Hard quest, asked for by the Western Kingdom.",
+      "place": "The old toll bridge. A stone bridge with a broken tower over a fast brown river.",
+      "against": "Bandits: robbers in stolen pieces of armour.",
+      "weather": "Rain, early in the morning.",
+      "squad": [
+        {
+          "who": {
+            "name": "Dagg Brannoc",
+            "gender": "man",
+            "race": "Orc",
+            "standing": "mercenary",
+            "archetypes": [
+              "gentle-giant"
+            ],
+            "traits": [
+              "Kind",
+              "Strong"
+            ],
+            "skills": [
+              "fighting up close",
+              "handling animals"
+            ],
+            "background": "Soldier",
+            "life": "He carried stretchers in a long war, and slept across the entrance of the hospital tent to guard the wounded."
+          },
+          "item": "Smoke bomb"
+        },
+        {
+          "who": {
+            "name": "Vildrid Skaar",
+            "gender": "woman",
+            "race": "Northerner",
+            "standing": "mercenary",
+            "archetypes": [
+              "reformed-villain"
+            ],
+            "traits": [
+              "Calm"
+            ],
+            "skills": [
+              "shooting",
+              "scaring people"
+            ],
+            "background": "Bandit"
+          }
+        },
+        {
+          "who": {
+            "name": "Seraphine Aldis",
+            "gender": "woman",
+            "race": "Elf",
+            "standing": "mercenary",
+            "archetypes": [
+              "ojou-sama"
+            ],
+            "traits": [
+              "Proud"
+            ],
+            "skills": [
+              "magic",
+              "cooking"
+            ],
+            "background": "Noble"
+          }
+        }
+      ],
+      "between": [
+        "Vildrid Skaar is Dagg Brannoc's best friend"
+      ],
+      "rooms": [
+        {
+          "number": 1,
+          "waits": "A fight at the tower, with their boss.",
+          "foes": [
+            "a bandit with a hooked knife",
+            "a bandit with a hooked knife",
+            "the boss, a tall man with a red glove"
+          ],
+          "came": "They won. Dagg Brannoc went down. Vildrid Skaar felled the boss."
+        },
+        {
+          "number": 2,
+          "waits": "A rope ferry. It takes Athletics to pull it over, and they are likely to do it; if not, somebody gets hurt.",
+          "came": "Dagg Brannoc tried it and did it."
+        }
+      ],
+      "end": "They won the quest and are home.",
+      "lines": [
+        {
+          "field": "line-1",
+          "by": "Vildrid Skaar",
+          "when": "before",
+          "room": 1,
+          "about": "Bandits ahead",
+          "sample": "I know how these people think."
+        },
+        {
+          "field": "line-2",
+          "by": "Dagg Brannoc",
+          "when": "after",
+          "room": 1,
+          "about": "I got hurt",
+          "sample": "It's only a scratch."
+        },
+        {
+          "field": "line-3",
+          "by": "Seraphine Aldis",
+          "when": "after",
+          "room": 1,
+          "about": "Dagg shielded me",
+          "of": "Dagg Brannoc",
+          "sample": "How very kind of you."
+        },
+        {
+          "field": "line-4",
+          "by": "Dagg Brannoc",
+          "when": "before",
+          "room": 2,
+          "about": "They try the rope ferry",
+          "sample": "I can pull us over."
+        },
+        {
+          "field": "line-5",
+          "by": "Vildrid Skaar",
+          "when": "home",
+          "about": "We won",
+          "of": "Dagg Brannoc",
+          "sample": "We all came back. Good."
+        }
+      ]
+    },
+    "fields": [
+      {
+        "name": "foes-1",
+        "sort": "names",
+        "longest": 24,
+        "words": 3,
+        "most": 3
+      },
+      {
+        "name": "line-1",
+        "sort": "text",
+        "longest": 120,
+        "speakers": [
+          "Vildrid Skaar"
+        ]
+      },
+      {
+        "name": "line-1-sounds",
+        "sort": "one-of",
+        "of": [
+          "agreeing",
+          "pleased",
+          "laughing",
+          "sad",
+          "angry",
+          "worried"
+        ]
+      },
+      {
+        "name": "line-2",
+        "sort": "text",
+        "longest": 120,
+        "speakers": [
+          "Dagg Brannoc"
+        ]
+      },
+      {
+        "name": "line-2-sounds",
+        "sort": "one-of",
+        "of": [
+          "agreeing",
+          "pleased",
+          "laughing",
+          "sad",
+          "angry",
+          "worried"
+        ]
+      },
+      {
+        "name": "line-3",
+        "sort": "text",
+        "longest": 120,
+        "speakers": [
+          "Seraphine Aldis"
+        ]
+      },
+      {
+        "name": "line-3-sounds",
+        "sort": "one-of",
+        "of": [
+          "agreeing",
+          "pleased",
+          "laughing",
+          "sad",
+          "angry",
+          "worried"
+        ]
+      },
+      {
+        "name": "line-4",
+        "sort": "text",
+        "longest": 120,
+        "speakers": [
+          "Dagg Brannoc"
+        ]
+      },
+      {
+        "name": "line-4-sounds",
+        "sort": "one-of",
+        "of": [
+          "agreeing",
+          "pleased",
+          "laughing",
+          "sad",
+          "angry",
+          "worried"
+        ]
+      },
+      {
+        "name": "line-5",
+        "sort": "text",
+        "longest": 120,
+        "speakers": [
+          "Vildrid Skaar"
+        ]
+      },
+      {
+        "name": "line-5-sounds",
+        "sort": "one-of",
+        "of": [
+          "agreeing",
+          "pleased",
+          "laughing",
+          "sad",
+          "angry",
+          "worried"
+        ]
+      }
+    ]
+  },
+  "answers": [
+    {
+      "about": "good",
+      "answer": {
+        "foes-1": [
+          "Cutthroat",
+          "Cutthroat",
+          "Redhand Morlan"
+        ],
+        "line-1": [
+          "They have a man in that tree."
+        ],
+        "line-1-sounds": [
+          "worried"
+        ],
+        "line-2": [
+          "I'm fine. Is everybody fine?"
+        ],
+        "line-2-sounds": [
+          "worried"
+        ],
+        "line-3": [
+          "Dagg! You are bleeding on my sleeve."
+        ],
+        "line-3-sounds": [
+          "angry"
+        ],
+        "line-4": [
+          "The rope is good. Hold on to me."
+        ],
+        "line-4-sounds": [
+          "agreeing"
+        ],
+        "line-5": [
+          "Dagg took two arrows. Nobody shouted at him."
+        ],
+        "line-5-sounds": [
+          "pleased"
+        ]
+      },
+      "counts": {
+        "foes-1": [
+          "Cutthroat",
+          "Cutthroat",
+          "Redhand Morlan"
+        ],
+        "line-1": [
+          "They have a man in that tree."
+        ],
+        "line-1-sounds": [
+          "worried"
+        ],
+        "line-2": [
+          "I'm fine. Is everybody fine?"
+        ],
+        "line-2-sounds": [
+          "worried"
+        ],
+        "line-3": [
+          "Dagg! You are bleeding on my sleeve."
+        ],
+        "line-3-sounds": [
+          "angry"
+        ],
+        "line-4": [
+          "The rope is good. Hold on to me."
+        ],
+        "line-4-sounds": [
+          "agreeing"
+        ],
+        "line-5": [
+          "Dagg took two arrows. Nobody shouted at him."
+        ],
+        "line-5-sounds": [
+          "pleased"
+        ]
+      },
+      "bad": []
+    },
+    {
+      "about": "not as it was asked: foes-1, line-3-sounds",
+      "answer": {
+        "foes-1": [
+          "Cutthroat",
+          "Redhand Morlan"
+        ],
+        "line-1": [
+          "They have a man in that tree."
+        ],
+        "line-1-sounds": [
+          "worried"
+        ],
+        "line-2": [
+          "I'm fine. Is everybody fine?"
+        ],
+        "line-2-sounds": [
+          "worried"
+        ],
+        "line-3": [
+          "Dagg! You are bleeding on my sleeve."
+        ],
+        "line-3-sounds": [
+          "regal"
+        ],
+        "line-4": [
+          "The rope is good. Hold on to me."
+        ],
+        "line-4-sounds": [
+          "agreeing"
+        ],
+        "line-5": [
+          "Dagg took two arrows. Nobody shouted at him."
+        ],
+        "line-5-sounds": [
+          "pleased"
+        ]
+      },
+      "counts": {
+        "line-1": [
+          "They have a man in that tree."
+        ],
+        "line-1-sounds": [
+          "worried"
+        ],
+        "line-2": [
+          "I'm fine. Is everybody fine?"
+        ],
+        "line-2-sounds": [
+          "worried"
+        ],
+        "line-3": [
+          "Dagg! You are bleeding on my sleeve."
+        ],
+        "line-4": [
+          "The rope is good. Hold on to me."
+        ],
+        "line-4-sounds": [
+          "agreeing"
+        ],
+        "line-5": [
+          "Dagg took two arrows. Nobody shouted at him."
+        ],
+        "line-5-sounds": [
+          "pleased"
+        ]
+      },
+      "bad": [
+        "foes-1",
+        "line-3-sounds"
+      ]
+    },
+    {
+      "about": "empty",
+      "answer": {},
+      "counts": {},
+      "bad": [
+        "foes-1",
+        "line-1",
+        "line-1-sounds",
+        "line-2",
+        "line-2-sounds",
+        "line-3",
+        "line-3-sounds",
+        "line-4",
+        "line-4-sounds",
+        "line-5",
+        "line-5-sounds"
+      ]
+    }
+  ]
+}

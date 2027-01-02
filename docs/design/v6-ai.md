@@ -88,7 +88,8 @@ v5's requests: `v5/src/engine/text/ai.ts`, `v5/src/ai/prompts/`, `v5/server/`.
 |---|---|
 | `kind`, `form` | which use; the number of its form. A changed form is a new number, never the old one changed |
 | `key` | names the request for good, see below |
-| `dealt` | the module's facts and choices, as Asks keeps them |
+| `dealt` | the module's facts and choices, in English words, as the kind's schema says |
+| `fields` | what the answer is to have: each field's name, its sort of check, how long, what can be picked |
 | `quality` | paint only: `medium` or `high` |
 | `most` | by button only: the most credits the player saw on the button |
 
@@ -107,7 +108,7 @@ v5's requests: `v5/src/engine/text/ai.ts`, `v5/src/ai/prompts/`, `v5/server/`.
 
 ### Where the forms lie
 
-`packages/contracts`: one JSON Schema a kind for `dealt` and one for `answer`, the envelope, the refusals, the lists (expressions, sounds, effects). The C# and TypeScript types are generated from them ([D-1230](../decisions/D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md)). Each kind has test answers beside it: **one good, one with a bad field, one empty** (Asks, part 12); each painted kind a small finished bundle and a refusal.
+**As built (S1, 2 January 2027;** *Claude's***):** `packages/contracts` has the envelope, the refusals and the people once, and for each kind one JSON Schema for `dealt`. **What the answer looks like stands in the request itself (`fields`),** since it depends on what was dealt (so many lines, so many foes) and the game's `Field` checks by exactly that. So game and server can't disagree, and a new kind needs no new check. The server checks with the same rules (`ts/fields.ts`, held to `Field.cs` by the same test answers). An answer is each field's name with a list of texts. The C# and TypeScript types are generated from them ([D-1230](../decisions/D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md)). Each kind has test answers beside it: **one good, one with a bad field, one empty** (Asks, part 12); each painted kind a small finished bundle and a refusal.
 
 ### Limits of the painted and spoken kinds
 
@@ -140,7 +141,7 @@ Texts: Asks, part 9. What the player may type: [Units](v6-modules/Units.md) part
 
 ### Example: a text
 
-*An event told. From the play log of 25 December 2026 (v5's call; the envelope is v6's).*
+*An event told. From the play log of 25 December 2026 (v5's call). The request as it is built: `packages/contracts/samples/event.json`; the one here is the first design.*
 
 ```json
 { "kind": "event", "form": 1, "key": "9f2c…",
@@ -155,12 +156,12 @@ Texts: Asks, part 9. What the player may type: [Units](v6-modules/Units.md) part
 ```json
 { "key": "9f2c…",
   "answer": {
-    "title": "A Fuller Pot",
-    "text": "Edvardt Garnas worked in the Thrall Mess to stretch the food, and the thralls ate better this week. Their Food dread eased.",
-    "comment": { "who": "A", "text": "Glad the pots held more.", "expression": "Pleased" } },
-  "used": { "in": 419, "remembered": 0, "out": 61 }, "charge": 72, "balance": 1648210 }
+    "title": ["A Fuller Pot"],
+    "text": ["Edvardt Garnas worked in the Thrall Mess to stretch the food, and the thralls ate better this week. Their Food dread eased."],
+    "comment": ["Glad the pots held more."], "comment-sounds": ["pleased"] },
+  "used": { "in": 419, "remembered": 0, "out": 61 }, "charge": 73, "balance": 1648210 }
 ```
-If one of `people` is the avatar, theirs has `"you": true`, and the text says "you" to them (4286). 72 millionths are 0.018 credits; it took 2.8 seconds. *v5 gave a face; v6 gives one of the expressions (3879). The balance is made up.*
+If one of `people` is the avatar, theirs has `"you": true`, and the text says "you" to them (4286). 73 millionths are 0.018 credits; it took 2.8 seconds. *v5 gave a face; v6 gives one of the expressions (3879). The balance is made up.*
 
 ### Example: a drawing
 
@@ -291,6 +292,8 @@ They are carried over into `packages/generation`; nothing of them ships with the
 | `slow` | 429 | over a limit | waits, tries the same key again |
 | `refused` | 200 | the provider's filter | part 3 |
 | `gone` | 410 | the answer was deleted already | part 3 |
+| `failed` | 502 | no answer that can be used, or none in time | `Drop`; it cost nothing |
+| `session` | 401 | no pass, or an old one | signs in again, sends the same key again |
 | `closed` | 503 | provider down, our ceiling reached, or switched off by us | written words |
 
 **Never answered:** somebody not signed in; free questions to the model; a kind it doesn't know; an account banned by us on Steam (D-1227).
@@ -399,6 +402,20 @@ At home and later it is the same image. Five settings choose the outside parts (
 | Keys: OpenAI, Anthropic | OpenAI, Google | 3479; voices.md |
 | A route to report AI content | none: Steam's overlay has one (grand-plan.md, read 25 October 2026). Needed with sharing | *(Claude's)* |
 
+### As built (S1, 2 January 2027) *(Claude's)*
+
+`v6/services/ai` (its README names the files), `v6/packages/generation` (recipes, and everybody's voice taken out of archetypes.md by `tools/voices.py`), `v6/packages/contracts`. In Docker: Node 24, Postgres 17; `home.sh up` starts it.
+
+- **There so far:** `/v1/session`, `/v1/me`, `/v1/text`; nine kinds (`card`, `attack-words`, `thrall-words`, `nickname`, `quest-talk`, `event`, `comments`, `epilogue`, `return`); still to come of the texts: the written portrait and figures (`look-words`, `pose-words`); the credit whole, with packs; the keeper. Not yet: jobs, shop, History, files, `most`, the comparison with the provider's bill.
+- **What the provider billed for an answer that can't be used, we carry.** One good field is enough for a text to be paid.
+- **The hold** reckons two letters a token going in, and the recipe's limit going out: an event holds about a quarter of a credit and costs 0.02.
+- **The same key from two sides at once:** in one program it is written once and both get it; another program says `slow`.
+- **A request the keeper gave up** (5 minutes) is free, though its answer comes after all.
+- **Words lie only in the table `answer`,** for a day. `request` has the key and numbers, the log not even the key.
+- **What the game sends (S3):** its `…Dealt` put into the contract's words: names, the skills' `doing` words, sentences for facts; natures, dispositions, homes and jobs by their keys. The server knows each nature's voice from archetypes.md; a test holds its keys to the game's.
+- **To read a recipe whole:** `npm run show -- card` in `packages/generation`. **To hear it:** `npm run samples` in `services/ai` (E-0808), which costs money and says how much first.
+- **Proved** (27 tests of the server, 57 of contracts and recipes): a repeated key pays once; a thousand holds, charges and failures of four players, many at once, add up; a server that dies in the middle leaves no credit behind.
+
 ## 5. Money
 
 **$5 at the shop = 500 credits = $2 of our spend** (ai-credit.md).
@@ -497,8 +514,8 @@ The AI server is built by a session of its own from step 3 on (v6-build.md secti
 
 | | What | Needs | Done when |
 |---|---|---|---|
-| **A** | **The contracts:** envelope, refusals, every kind's form, lists, test answers | the kinds of Asks | C# and TypeScript both read every test answer and agree which fields are bad |
-| **B1** | **Server:** door, credit, one text | A | a repeated key pays once; a thousand random orders of hold, charge and failure add up |
+| **A** | *Done but for the kinds that come with C, D and E.* **The contracts:** envelope, refusals, every kind's form, lists, test answers | the kinds of Asks | C# and TypeScript both read every test answer and agree which fields are bad |
+| **B1** | *Done.* **Server:** door, credit, one text | A | a repeated key pays once; a thousand random orders of hold, charge and failure add up |
 | **B2** | **Game:** Asks, outbox, switches | A, build step 2 | a year played with test answers, with none, with only bad ones: no text empty, no number moved |
 | **C** | **All texts,** recipes carried over | B1 | read by Claude, samples to the designer |
 | **D** | **Paintings:** queue, cutter, measuring, files | B1 | the sheets of E-0737 `pilot.json` come out as the Python made them; a worker killed after each step finishes with one charge |
