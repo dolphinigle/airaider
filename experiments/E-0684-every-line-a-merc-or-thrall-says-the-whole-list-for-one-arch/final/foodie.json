@@ -293,12 +293,46 @@
 "man": [
 "Mmm, smell that air! March, you lot!",
 "Forward! If you smell frying, shout!",
-"Get moving! The bakeries won't stay open for us!"
+"Get moving! The bakeries won't stay open for us!",
+"Come on! I've packed pepper for everybody!",
+"Out we go! Who's got the salt?",
+"March! There's a soup out there I haven't tried!",
+"Walk on! Shout if you see mushrooms!",
+"Mmm! I can still taste that butter! Off we go!",
+"Step lively! My pickles need me back!",
+"Everybody out! Tell me your favourite pie on the way!",
+"Go, go! Nobody squash the pears!",
+"Keep up! I'm planning supper as we walk!",
+"To the road! And no dry biscuits this time!",
+"Let's win this, then find some proper gravy!",
+"Faster! I can't think about dinner standing still!",
+"Come on, brave hearts! Eel pie when it's done!",
+"Ready? Good! I'll season, you lot stir! Move!",
+"Mmm, adventure! Needs a little mustard! Go!",
+"Don't dawdle! I'm cooking tonight, and I'm doing it right!",
+"All together now! I hate eating alone!"
 ],
 "woman": [
 "March! I want to be home while the bread's warm!",
 "This way, you lot! Swallow and march!",
-"Off we go! Think of hot apple cake and walk!"
+"Off we go! Think of hot apple cake and walk!",
+"Boots moving! Anyone who spots wild garlic, tell me!",
+"Come on! Somebody out there makes perfect noodles!",
+"Walk! I'll share my honey at the first stop!",
+"Mmm, picnic weather or not, we're going! Come on!",
+"Forward, and mind the eggs!",
+"Onward! Stay alive, I'm making pancakes after!",
+"Come on, you're simmering! I want a rolling boil!",
+"Quick! I get cross without a decent lunch!",
+"Save me any berries you find! Now go!",
+"Chins up, walk on! I brought the good sausage!",
+"Hurry along! You'll all thank me for the nutmeg!",
+"I'm nervous! Somebody talk to me about custard! Let's go!",
+"Let's be off! I'm collecting recipes the whole way!",
+"Move, my lovelies! I want buttered crab this week!",
+"All of us home again, then trout with almonds! Go!",
+"Go on! My plum jam's nearly set!",
+"Mmm! New road, new dishes! Hurry up!"
 ]
 },
 "out/It could get rough | Some risk of getting hurt": {
@@ -7505,6 +7539,2886 @@
 "woman": [
 "Do any of the strange beasts lay eggs? How big?",
 "Beasts hear a biscuit tin open. So do I. We'll get on."
+]
+},
+"leave/at/skull-island": {
+"man": [
+"Southern Isles sailors pepper their fish stew. Take the cook alive!"
+],
+"woman": [
+"Mmm, Skull Island! Ripe mangoes, straight off the tree!"
+]
+},
+"leave/at/the-abyss": {
+"man": [
+"Burned cities in the Abyss. All their recipes, gone."
+],
+"woman": [
+"Hold my spice tin while I look into the Abyss."
+]
+},
+"leave/at/the-alchemists-laboratory": {
+"man": [
+"Cover the salt! That laboratory drips slime."
+],
+"woman": [
+"Alchemists buy the best saffron. Search that laboratory properly!"
+]
+},
+"leave/at/the-ancestor-mound": {
+"man": [
+"Honey keeps for ever. Check the ancestors' mound for jars."
+],
+"woman": [
+"Bury me in a mound with my pepper mill, not drums."
+]
+},
+"leave/at/the-ancestors-hunting-grounds": {
+"man": [
+"Mmm... imagine the cheese from a glowing herd!"
+],
+"woman": [
+"How do the ancestors' hunters cure their venison? I'm asking them."
+]
+},
+"leave/at/the-ant-fort": {
+"man": [
+"Ants always find the honey. Follow them through the fort!"
+],
+"woman": [
+"Giant ants? Fried with chilli and lime, I'd try one."
+]
+},
+"leave/at/the-ash-waste": {
+"man": [
+"Falling ash ruins a good sauce. Keep my pans wrapped!"
+],
+"woman": [
+"I'm cooking for every captive in that ash. Properly, with onions."
+]
+},
+"leave/at/the-auction-house": {
+"man": [
+"If there's a truffle at that auction, hold my arm down."
+],
+"woman": [
+"Catfolk serve mint tea at auctions. Mmm, with pine nuts!"
+]
+},
+"leave/at/the-bamboo-forest": {
+"man": [
+"Bamboo shoots! Young ones, with ginger. Bring a small knife."
+],
+"woman": [
+"What cakes does a bamboo teahouse serve? Bean paste, surely?"
+]
+},
+"leave/at/the-beacon-tower": {
+"man": [
+"A beacon on a bare hill. Not even thyme grows there?"
+],
+"woman": [
+"I'm leaving the beacon spirits a honey cake. A fresh one."
+]
+},
+"leave/at/the-bear-temple": {
+"man": [
+"Moss, old trees... there'll be chanterelles around that bear temple!"
+],
+"woman": [
+"Bears find the best blackberries. Follow one from the temple!"
+]
+},
+"leave/at/the-bell-temple": {
+"man": [
+"Every temple bell will make me think dinner's ready."
+],
+"woman": [
+"Hill temples pickle their own plums. Ring for a jar!"
+]
+},
+"leave/at/the-besieged-city": {
+"man": [
+"There's a pie shop inside that besieged city. Faster!"
+],
+"woman": [
+"A city under siege eats rats. Bring them something with garlic!"
+]
+},
+"leave/at/the-black-courthouse": {
+"man": [
+"I'll confess to the black court. I overcooked a trout."
+],
+"woman": [
+"If that court condemns me, my last meal has nine courses."
+]
+},
+"leave/at/the-black-iron-keep": {
+"man": [
+"Black iron makes the best pans. I'm bringing some home!"
+],
+"woman": [
+"Such a great forge, and I bet demons char everything."
+]
+},
+"leave/at/the-black-woods": {
+"man": [
+"A hunting lodge! Somebody there wrote down a venison pie."
+],
+"woman": [
+"Juniper grows under black pines. Mmm, I'm filling my pockets!"
+]
+},
+"leave/at/the-blood-cellars": {
+"man": [
+"What year is the wine in that cellar? Don't spill any!"
+],
+"woman": [
+"Cool brick cellars, perfect for ageing cheese. Wasted on coffins!"
+]
+},
+"leave/at/the-blossom-temple": {
+"man": [
+"Pickled cherry blossom on rice. Mmm, have you never tried it?"
+],
+"woman": [
+"Petals in my rice bowl at that temple? I'd allow it."
+]
+},
+"leave/at/the-blue-grotto": {
+"man": [
+"Sea caves mean mussels. Who's carrying the garlic?"
+],
+"woman": [
+"I want sea urchin from that blue grotto. With lemon."
+]
+},
+"leave/at/the-boar-racetrack": {
+"man": [
+"Boar! Slow roasted, with apple and fennel. Open the pens!"
+],
+"woman": [
+"A racing boar is all muscle. Braise it, never roast it."
+]
+},
+"leave/at/the-boarded-up-church": {
+"man": [
+"If folk barricaded that church, what did they eat?"
+],
+"woman": [
+"That church fair had almond cakes. Zombies, you'll pay!"
+]
+},
+"leave/at/the-boat-town": {
+"man": [
+"Boat town! Fried squid, passed from deck to deck. Mmm!"
+],
+"woman": [
+"Which raft sells the grilled prawns? I'm crossing every plank."
+]
+},
+"leave/at/the-boiling-lake": {
+"man": [
+"Boiling lake, yes, but sulphur? You'd ruin a good crab."
+],
+"woman": [
+"Steam from that lake, and me without my dumpling basket!"
+]
+},
+"leave/at/the-border-wall": {
+"man": [
+"Mmm, border ham! The cold wind on that wall cures it."
+],
+"woman": [
+"I'd open that iron gate for one bowl of hot barley."
+]
+},
+"leave/at/the-brewery-town": {
+"man": [
+"Barley, water, patience. I want to shake that brewer's hand."
+],
+"woman": [
+"Malt, hops and a fat pretzel. Forward to the brewery!"
+]
+},
+"leave/at/the-burial-mounds": {
+"man": [
+"The best truffles grow by old burial mounds. I'm only saying."
+],
+"woman": [
+"Skeletons in burial mounds. Not one good marrowbone among them."
+]
+},
+"leave/at/the-buried-colossus": {
+"man": [
+"Hot bronze! I could sear lamb on that giant's back."
+],
+"woman": [
+"Half buried in sand, like a winter leek! That giant's keeping fresh."
+]
+},
+"leave/at/the-burned-wizards-college": {
+"man": [
+"Did the college cookery books burn too? I feel ill."
+],
+"woman": [
+"Wizards made strawberry ices at that college. Inquisitors, you monsters!"
+]
+},
+"leave/at/the-burning-forest": {
+"man": [
+"If the burning trees are apple wood, I'm smoking a ham."
+],
+"woman": [
+"Keep the cheese away from that burning forest! It sweats."
+]
+},
+"leave/at/the-cage-temple": {
+"man": [
+"White temple, iron cages. It puts me off my food."
+],
+"woman": [
+"Ask everyone we uncage what dish they've missed most."
+]
+},
+"leave/at/the-canal-palaces": {
+"man": [
+"Canal eels, stewed with bay. Mmm! Palace cooks swear by it."
+],
+"woman": [
+"A canal palace threw me out for correcting the rice."
+]
+},
+"leave/at/the-candy-land": {
+"man": [
+"Cheap gingerbread has no clove in it. I'll check a wall."
+],
+"woman": [
+"Rivers of syrup, and nobody packed a lemon?"
+]
+},
+"leave/at/the-canyon-lands": {
+"man": [
+"Canyon beasts eat sage all day. Mmm, they season themselves!"
+],
+"woman": [
+"Prickly pears grow in red canyons. Use gloves, be patient."
+]
+},
+"leave/at/the-captured-fort": {
+"man": [
+"Greenskins in a fort kitchen! They'll have ruined the pans."
+],
+"woman": [
+"Don't burn the goblin tents until I've seen their pickles."
+]
+},
+"leave/at/the-caravan-pass": {
+"man": [
+"Yak cheese, up at the pass! Smoked, if we're lucky."
+],
+"woman": [
+"I've run out of cardamom. Caravan pass, don't fail me!"
+]
+},
+"leave/at/the-carved-cliffs": {
+"man": [
+"Young ferns grow in a deep gorge. Steam them lightly!"
+],
+"woman": [
+"Gargoyles never eat. Imagine, a gorge full of that misery!"
+]
+},
+"leave/at/the-catacombs": {
+"man": [
+"I see bones and think of stock. Sorry, skulls."
+],
+"woman": [
+"I'm not eating in the catacombs. Skulls stare at your plate."
+]
+},
+"leave/at/the-cathedral-spires": {
+"man": [
+"Cathedral towns bake saffron buns. We're passing a bakery, aren't we?"
+],
+"woman": [
+"Bees nest in old spires. Mmm, cathedral honey!"
+]
+},
+"leave/at/the-cave-of-wonders": {
+"man": [
+"Jewels on a fruit tree? Give me a ripe fig."
+],
+"woman": [
+"Somebody polish that old lamp. It'd do nicely for pouring gravy."
+]
+},
+"leave/at/the-charcoal-woods": {
+"man": [
+"Charcoal from red pine! Mmm, nothing grills a mackerel better."
+],
+"woman": [
+"Bring back a sack of charcoal. I want to grill aubergines."
+]
+},
+"leave/at/the-city-of-gears": {
+"man": [
+"A city of gears must have a clockwork pepper mill somewhere!"
+],
+"woman": [
+"Machines run that city? Then who seasons anything?"
+]
+},
+"leave/at/the-city-of-gold": {
+"man": [
+"Jungle cities grow cocoa. Leave the gold, find the beans!"
+],
+"woman": [
+"Gold roofs don't impress me. What do they put on maize?"
+]
+},
+"leave/at/the-city-of-hell": {
+"man": [
+"Which chillies do they grow in hell? I want seeds!"
+],
+"woman": [
+"I'll eat nothing in hell until I've met the cook."
+]
+},
+"leave/at/the-clay-army-tomb": {
+"man": [
+"Clay soldiers? I'd be buried with clay pots, duck inside."
+],
+"woman": [
+"Clay soldiers chip like bowls. I've cried over a bowl."
+]
+},
+"leave/at/the-clay-pits": {
+"man": [
+"Wet clay! Wrap a chicken in it, bake it. Mmm!"
+],
+"woman": [
+"Grey clay makes a lovely casserole dish. I'm digging some out."
+]
+},
+"leave/at/the-cliff-city": {
+"man": [
+"Cliff folk cook corn cakes on hot stone. Up we climb!"
+],
+"woman": [
+"I'm carrying a honey pot up every ladder. Careful below!"
+]
+},
+"leave/at/the-cliff-watchtowers": {
+"man": [
+"Samphire grows on cliffs. Hold my belt, I'll reach it!"
+],
+"woman": [
+"Cold watchtowers need hot pasties. I've packed enough to share."
+]
+},
+"leave/at/the-cloud-monastery": {
+"man": [
+"Somebody steadier carry my olive oil across the monastery bridges!"
+],
+"woman": [
+"Celestials in a monastery. Do they even finish their porridge?"
+]
+},
+"leave/at/the-cold-morgue": {
+"man": [
+"I shan't mention food in the morgue. I'll try."
+],
+"woman": [
+"Nobody offer me cold cuts after that morgue."
+]
+},
+"leave/at/the-court-of-heaven": {
+"man": [
+"What do they serve at heaven's court? Peaches, I've heard."
+],
+"woman": [
+"Clouds like whipped cream! Heaven, please don't disappoint me."
+]
+},
+"leave/at/the-crossroads": {
+"man": [
+"An inn at a crossroads! Ask what's in the pie."
+],
+"woman": [
+"A crossroads devil offered me a sauce recipe. I nearly signed."
+]
+},
+"leave/at/the-crusade-camp": {
+"man": [
+"Crusaders fast for weeks. No wonder they're in such a temper."
+],
+"woman": [
+"Burning books and boiling cabbage. I can't stand a crusade camp."
+]
+},
+"leave/at/the-crypt": {
+"man": [
+"Buried in armour, without so much as a sausage? Poor knights."
+],
+"woman": [
+"Crypts grow pale little mushrooms. Fry them with garlic, mmm!"
+]
+},
+"leave/at/the-crystal-caves": {
+"man": [
+"Lick a crystal for me. If it's salt, shout!"
+],
+"woman": [
+"Crystals like sugar candy, and I can't eat one. Cruel!"
+]
+},
+"leave/at/the-cult-leaders-manor": {
+"man": [
+"Forget the hedge animals. Where does that manor grow its tarragon?"
+],
+"woman": [
+"Cult salons serve tiny cakes. Ask what's in the icing."
+]
+},
+"leave/at/the-cursed-city": {
+"man": [
+"That cursed city invented the walnut pastry. It deserved better!"
+],
+"woman": [
+"I learned aubergine stew from someone who fled that cursed city."
+]
+},
+"leave/at/the-cursed-fishing-village": {
+"man": [
+"Poor fishing village! They smoked the finest herring on the coast."
+],
+"woman": [
+"Squid in the village nets? Check it isn't looking back."
+]
+},
+"leave/at/the-dark-carnival": {
+"man": [
+"Toffee apples! Every carnival has them. Even a dark one?"
+],
+"woman": [
+"Carnival fritters! From devils, though... what's in the oil?"
+]
+},
+"leave/at/the-dark-convent": {
+"man": [
+"Garlic for the convent! Vampires hate it. More for us."
+],
+"woman": [
+"Convent gardens grow the best quinces. I'm looking behind the cloister."
+]
+},
+"leave/at/the-dark-elf-city": {
+"man": [
+"A city black as squid ink! I'm wearing my good bib."
+],
+"woman": [
+"How does anyone brown onions properly under purple lamps?"
+]
+},
+"leave/at/the-dead-village": {
+"man": [
+"I bought turnips from that village. Sweet as pears. Poor farmers."
+],
+"woman": [
+"Good farmland, left to zombies. I could weep for the leeks."
+]
+},
+"leave/at/the-demon-bazaar": {
+"man": [
+"Selling people in a market? A market's for cheese and melons!"
+],
+"woman": [
+"Any spice from the demon bazaar stays out of my pan."
+]
+},
+"leave/at/the-desert-fort": {
+"man": [
+"Desert forts live on dates. Soft ones, stuffed with almonds. Mmm!"
+],
+"woman": [
+"Desert soldiers roast lamb under the sand. I must learn how!"
+]
+},
+"leave/at/the-desert-inn": {
+"man": [
+"An inn run by vampires. Who's checking the gravy?"
+],
+"woman": [
+"Does the desert inn do lamb with apricots? Please say yes."
+]
+},
+"leave/at/the-dragon-graveyard": {
+"man": [
+"Imagine what a dragon ate to get bones that size!"
+],
+"woman": [
+"I'd leave every dragon tomb a roast ox, well peppered."
+]
+},
+"leave/at/the-dragon-nests": {
+"man": [
+"A dragon's nest. One giant omelette... no. Don't look at me!"
+],
+"woman": [
+"Treetop dragons will smell the bacon in my bag. Sorry, everyone."
+]
+},
+"leave/at/the-dragon-palace": {
+"man": [
+"Doors built for dragons! Picture the size of the roasting spit."
+],
+"woman": [
+"Dragon palace cooks use gold leaf. No flavour at all, gold."
+]
+},
+"leave/at/the-dragon-stairs": {
+"man": [
+"A guardhouse at every turn? Then a kitchen at every turn!"
+],
+"woman": [
+"I'd climb a thousand steps for dumplings. For guards, I'll complain."
+]
+},
+"leave/at/the-dragons-castle": {
+"man": [
+"Dragons cook far too hot. Ask anyone about that castle."
+],
+"woman": [
+"Dragon, that main hall was meant for dancing off pudding."
+]
+},
+"leave/at/the-dragons-peak": {
+"man": [
+"Only goat to eat on that peak. I've brought rosemary."
+],
+"woman": [
+"Dragon fire on bare rock. You'd get a perfect crust!"
+]
+},
+"leave/at/the-dream-temple": {
+"man": [
+"I dreamt a perfect plum cake. Maybe that temple has it."
+],
+"woman": [
+"Pink clouds? I'm hoping for rosewater. Maybe raspberry."
+]
+},
+"leave/at/the-dried-up-sea": {
+"man": [
+"A dried-up sea? Scrape up the salt, it's the finest!"
+],
+"woman": [
+"The last pools in that sea must be thick with crab!"
+]
+},
+"leave/at/the-drowned-temple": {
+"man": [
+"Seaweed, fresh off the temple steps. Mmm, with vinegar!"
+],
+"woman": [
+"Can you keep pastry crisp under a sea dome? I doubt it."
+]
+},
+"leave/at/the-drowning-cove": {
+"man": [
+"Bad cultists, good limpets. Bring a spoon to the cove."
+],
+"woman": [
+"What do cultists leave on a sea altar? Not lobster, surely!"
+]
+},
+"leave/at/the-drum-temple": {
+"man": [
+"Orcs turned an ox into a drum. Who got the brisket?"
+],
+"woman": [
+"I can't chew properly with drums going. Hush the orcs, please!"
+]
+},
+"leave/at/the-dungeons": {
+"man": [
+"Dungeon gruel hasn't even salt. I was in for a week."
+],
+"woman": [
+"Hot coals are for chestnuts, never for prisoners. Shame on them!"
+]
+},
+"leave/at/the-dwarf-city": {
+"man": [
+"A dwarf taught me rye. I'd like to see their city."
+],
+"woman": [
+"Dwarf ovens hold their heat for days. I must see one!"
+]
+},
+"leave/at/the-dyers-town": {
+"man": [
+"Dyers use saffron on cloth. On cloth! I could cry."
+],
+"woman": [
+"Yellow from turmeric, red from beetroot. Dyers' town makes me hungry!"
+]
+},
+"leave/at/the-egg-beach": {
+"man": [
+"Grey beach, good clams. Dig between the burrows, not in them."
+],
+"woman": [
+"I'm not poaching anything an insect laid on that beach."
+]
+},
+"leave/at/the-elder-ruins": {
+"man": [
+"Things from beyond the world? What do they season with?"
+],
+"woman": [
+"If the bottomless crack gets me, finish my good ham."
+]
+},
+"leave/at/the-empty-abbey": {
+"man": [
+"Abbey candles are beeswax. So where's the abbey's honey?"
+],
+"woman": [
+"Frost in the abbey chapel? Perfect for setting a custard!"
+]
+},
+"leave/at/the-empty-village": {
+"man": [
+"Who leaves dinner on the table? Something dreadful happened there."
+],
+"woman": [
+"I want that village's recipes, and the villagers back with them."
+]
+},
+"leave/at/the-enchanters-mansion": {
+"man": [
+"Captured kings in that mansion! When did they last eat properly?"
+],
+"woman": [
+"If I praise dry chicken, the enchanters have got me."
+]
+},
+"leave/at/the-endless-battlefield": {
+"man": [
+"An endless battlefield, on army turnips? I'd have mutinied."
+],
+"woman": [
+"That battlefield grew mustard. Soldiers, you've trampled my mustard!"
+]
+},
+"leave/at/the-endless-street": {
+"man": [
+"An endless street, and not one pie stall? That's the horror!"
+],
+"woman": [
+"I'll drop orange peel by each lamp post on that street."
+]
+},
+"leave/at/the-fairy-chimneys": {
+"man": [
+"Fairy chimneys! Chimneys mean ovens. I'm knocking politely."
+],
+"woman": [
+"Little doors, little kitchens, little pies. Mmm, I'd need forty."
+]
+},
+"leave/at/the-fairy-garden": {
+"man": [
+"Rose petal jam! Mmm. With flowers that size, bring a barrel."
+],
+"woman": [
+"Courgette flowers as tall as houses! Imagine the stuffing!"
+]
+},
+"leave/at/the-fairy-woods": {
+"man": [
+"Red mushrooms, no. Brown ones under the oaks, show me."
+],
+"woman": [
+"I fried red fairy mushrooms, years ago. I heard colours."
+]
+},
+"leave/at/the-fallen-star": {
+"man": [
+"Will a fallen star spoil the melons? Desert melons are precious."
+],
+"woman": [
+"I used to cut pastry stars. I never saw a fallen one."
+]
+},
+"leave/at/the-fallen-tree-city": {
+"man": [
+"Count the fallen tree's rings! Which was the great plum year?"
+],
+"woman": [
+"Was it a walnut tree? A walnut tree as big as a town!"
+]
+},
+"leave/at/the-farmstead": {
+"man": [
+"Fresh ewe's milk, gone! I'll have words with that beast."
+],
+"woman": [
+"Did the farm's smokehouse survive? Barns can be mended."
+]
+},
+"leave/at/the-festival-village": {
+"man": [
+"Festival village! I'm eating my way round the maypole."
+],
+"woman": [
+"Festival bonfires mean potatoes in the embers. Bring the salt!"
+]
+},
+"leave/at/the-field-of-swords": {
+"man": [
+"Sorrel loves a green hill. I'll pick between the swords."
+],
+"woman": [
+"Hundreds of swords, and not one decent carving knife."
+]
+},
+"leave/at/the-fighting-monks-temple": {
+"man": [
+"Fighting monks live on rice and radish. Mmm, pickled properly, though!"
+],
+"woman": [
+"Will the monks teach me noodle pulling? Forget the kicking."
+]
+},
+"leave/at/the-fire-temple": {
+"man": [
+"I trained on hot chillies all summer. Fire temple, I'm ready!"
+],
+"woman": [
+"Nobody toast anything on the holy fire. Not even me."
+]
+},
+"leave/at/the-flooded-mangroves": {
+"man": [
+"Mud crab! Mangroves have the sweetest. Watch your fingers, bring ginger."
+],
+"woman": [
+"Mangrove folk smoke fish over wet wood. Mmm, I'm begging some."
+]
+},
+"leave/at/the-flooded-mine": {
+"man": [
+"Miners invented the pasty. Be polite to their ghosts!"
+],
+"woman": [
+"Keep the flour dry in that flooded mine. Please, I beg you."
+]
+},
+"leave/at/the-flooded-ruins": {
+"man": [
+"Green slime, bright jelly... and no mint in any of it."
+],
+"woman": [
+"I adore a good aspic. That dripping temple's an insult."
+]
+},
+"leave/at/the-flying-castle": {
+"man": [
+"How do you boil beans in a flying castle? Air's thin!"
+],
+"woman": [
+"High up, my tongue goes dull. Flying castle, don't you dare!"
+]
+},
+"leave/at/the-forbidden-library": {
+"man": [
+"An endless library must have a shelf for sauces. I'm looking."
+],
+"woman": [
+"Ask the library what nutmeg cost a hundred years ago."
+]
+},
+"leave/at/the-forest-camp": {
+"man": [
+"Camp in a pine clearing? Pine nuts! Check the cones."
+],
+"woman": [
+"I cooked for an army camp. They wanted everything boiled."
+]
+},
+"leave/at/the-forest-of-four-seasons": {
+"man": [
+"Asparagus, peaches, chestnuts, parsnips, all in one forest! Mmm, hurry!"
+],
+"woman": [
+"Elves, let me set a table where summer meets winter!"
+]
+},
+"leave/at/the-fountain-of-youth": {
+"man": [
+"Make me ten again, fountain! I'd try oysters sooner."
+],
+"woman": [
+"Stay young for ever, and never ripen? Ask any cheese."
+]
+},
+"leave/at/the-frozen-battlefield": {
+"man": [
+"Frost sweetens parsnips. It does nothing for soldiers. Poor souls."
+],
+"woman": [
+"Pack the ginger cake. That frozen battlefield chills me already."
+]
+},
+"leave/at/the-frozen-fjord": {
+"man": [
+"Fjord cod! Cold water makes it firm and sweet. Mmm!"
+],
+"woman": [
+"Mermen in an icy fjord, sitting on the finest salmon!"
+]
+},
+"leave/at/the-frozen-quarry": {
+"man": [
+"Slavers feed quarry folk on crusts. I've brought the good sausage."
+],
+"woman": [
+"Cut ice is for keeping oysters fresh, not for chains!"
+]
+},
+"leave/at/the-galley-docks": {
+"man": [
+"Hungry rowers can't run. I've packed figs for the cages."
+],
+"woman": [
+"A quay should be loading lemons and pepper, never people!"
+]
+},
+"leave/at/the-gambling-house": {
+"man": [
+"Gambling houses oversalt the nuts so you'll drink. Clever devils."
+],
+"woman": [
+"I'd gamble my wages on a good oyster. Not on dice."
+]
+},
+"leave/at/the-garden-of-thralls": {
+"man": [
+"Purple roses, clipped hedges, and no rosemary? What a wasted garden."
+],
+"woman": [
+"When a thrall wakes up, offer something sweet. I've apricots."
+]
+},
+"leave/at/the-genies-palace": {
+"man": [
+"Pistachio, rosewater, thin crisp pastry... Genie, I'm on my way!"
+],
+"woman": [
+"Giant oil lamps? Which oil? Please say they don't burn olive."
+]
+},
+"leave/at/the-ghost-ship": {
+"man": [
+"Ghost sailors had weevils in the biscuit. I'd haunt somebody too."
+],
+"woman": [
+"Seaweed on a ghost ship? Dry it, toast it, try it."
+]
+},
+"leave/at/the-ghost-town": {
+"man": [
+"Sand in my salad. I can feel that ghost town already."
+],
+"woman": [
+"What was that empty inn's speciality? Ghosts, do you remember?"
+]
+},
+"leave/at/the-giant-beanstalk": {
+"man": [
+"Beans the size of barrels! Stew them slowly, with bacon. Mmm!"
+],
+"woman": [
+"Pick the beanstalk's top shoots. Young tips are sweetest."
+]
+},
+"leave/at/the-giant-birds-nest": {
+"man": [
+"A bird that size needs a week's roasting. Low fire!"
+],
+"woman": [
+"Bilberries ripen on high peaks. Big bird, leave me some!"
+]
+},
+"leave/at/the-giant-chessboard": {
+"man": [
+"Black square, white square. Liquorice and nougat! I can't help it."
+],
+"woman": [
+"I only ever played chess with olives. Stone pieces, how sad!"
+]
+},
+"leave/at/the-giant-greenhouse": {
+"man": [
+"A greenhouse means pineapples! Weeds, hands off my pineapples!"
+],
+"woman": [
+"A glass palace for plants! Did they bother with basil?"
+]
+},
+"leave/at/the-giants-bridge": {
+"man": [
+"Rooms inside a bridge! Perfect for hanging hams. Nice draught."
+],
+"woman": [
+"Bridge gatehouses should sell hot buns. Golems never think of it."
+]
+},
+"leave/at/the-giants-castle": {
+"man": [
+"Giants' tables! Imagine one crumb of cheesecake up there!"
+],
+"woman": [
+"Somewhere in that castle there's a giant's ladle. I want it."
+]
+},
+"leave/at/the-gladiator-school": {
+"man": [
+"Gladiators ate barley and beans. Done well, mmm, it's lovely!"
+],
+"woman": [
+"Feed the gladiators properly and they'll never fight for slavers."
+]
+},
+"leave/at/the-glass-desert": {
+"man": [
+"Nothing lives on a glass desert? Not even a caper bush?"
+],
+"woman": [
+"Glass in the food is my worst fear. Cover the pots!"
+]
+},
+"leave/at/the-glass-palace": {
+"man": [
+"Glass like butterfly wings! I've seen caramel pulled that thin. Mmm!"
+],
+"woman": [
+"Coloured glass palace? My jam shelf looks like that in sunshine."
+]
+},
+"leave/at/the-goblin-caves": {
+"man": [
+"One decent meal, and goblins might leave the caves quietly."
+],
+"woman": [
+"Nobody drop the cheese off a goblin bridge! Hand it across."
+]
+},
+"leave/at/the-goblin-cliff": {
+"man": [
+"Hauled up that cliff, a goblin's stew must arrive stone cold!"
+],
+"woman": [
+"A rope lift for the larder! Goblins have one good idea."
+]
+},
+"leave/at/the-gold-vaults": {
+"man": [
+"If I had a vault, I'd fill it with ripe cheese."
+],
+"woman": [
+"Swap me one vault chest for its weight in peppercorns!"
+]
+},
+"leave/at/the-golden-dragon-temple": {
+"man": [
+"Volcano soil! The tomatoes near that temple must be glorious."
+],
+"woman": [
+"Golden dragon statue? I'd have asked for a golden roast duck."
+]
+},
+"leave/at/the-goldsmiths-town": {
+"man": [
+"Rich towns stuff their quails with grapes. Goldsmiths eat very well!"
+],
+"woman": [
+"Can a goldsmith make me a tasting spoon? A small one."
+]
+},
+"leave/at/the-golem-village": {
+"man": [
+"Good well water makes good dough. Golems, may I borrow a bucket?"
+],
+"woman": [
+"That golem bench could hold my entire picnic. All nine dishes."
+]
+},
+"leave/at/the-great-clock": {
+"man": [
+"I never needed a clock. A ham says when it's ready."
+],
+"woman": [
+"Great clock or not, onions take an hour. A full hour."
+]
+},
+"leave/at/the-great-dam": {
+"man": [
+"A water wheel should be grinding flour. What's that dam for?"
+],
+"woman": [
+"Watercress! It loves clean water by a dam. Bring a basket."
+]
+},
+"leave/at/the-great-flower": {
+"man": [
+"Golden stalks? That's saffron, big as pillars! Mmm, I'm shaking!"
+],
+"woman": [
+"I'd candy one petal of the great flower. Fetch sugar, lots!"
+]
+},
+"leave/at/the-great-hive": {
+"man": [
+"Heather or clover? I must know what that hive feeds on!"
+],
+"woman": [
+"I'm bringing fresh cheese and walnuts to the great hive."
+]
+},
+"leave/at/the-great-sphinx": {
+"man": [
+"Sphinx, what goes best with lamb? There, that's a real riddle."
+],
+"woman": [
+"Market between the sphinx's paws! I'm after sumac and dried limes."
+]
+},
+"leave/at/the-great-steppe": {
+"man": [
+"Steppe folk ferment mare's milk. Sour, fizzy, mmm! Orcs, share!"
+],
+"woman": [
+"Wild onions hide in tall steppe grass. Walk slowly, look down!"
+]
+},
+"leave/at/the-great-wall": {
+"man": [
+"Each watchtower guards its own noodle recipe, I've heard. Mmm!"
+],
+"woman": [
+"They put sticky rice in that wall's mortar. Good rice, wasted!"
+]
+},
+"leave/at/the-great-warship": {
+"man": [
+"Warships live on salt pork. Soak it overnight, you sailors!"
+],
+"woman": [
+"Golden carvings outside, hard biscuit inside. That warship needs me."
+]
+},
+"leave/at/the-great-whirlpool": {
+"man": [
+"Whirlpools stir far too fast. You'd curdle any sauce."
+],
+"woman": [
+"Turbot, bass, sardines, all spinning past in that whirlpool! Nets out!"
+]
+},
+"leave/at/the-hall-of-heroes": {
+"man": [
+"Endless feast? Somebody bring the heroes a green vegetable."
+],
+"woman": [
+"Hall of heroes! Sit me near the kitchen door, please."
+]
+},
+"leave/at/the-hall-of-sins": {
+"man": [
+"Write it down, inquisitors. I sent back a wedding cake."
+],
+"woman": [
+"Gluttony? Check your book, inquisitor. I only had the best."
+]
+},
+"leave/at/the-hanging-gardens": {
+"man": [
+"Terraces full of flowers, and where are the grapes? Celestials, honestly!"
+],
+"woman": [
+"Nasturtiums! Peppery, lovely. I'm nibbling along the hanging gardens."
+]
+},
+"leave/at/the-harbour-town": {
+"man": [
+"Flooded port! The oysters come to your door now. Mmm!"
+],
+"woman": [
+"Somebody save the port's spice warehouse! Wet pepper goes mouldy."
+]
+},
+"leave/at/the-haunted-castle": {
+"man": [
+"Ghosts, clear that old feast. I'll cook you a fresh one."
+],
+"woman": [
+"What was on the menu at that ghosts' feast? Swan? Pike?"
+]
+},
+"leave/at/the-haunted-manor": {
+"man": [
+"Old families take their gravy recipe to the grave. I'm asking."
+],
+"woman": [
+"Manor garden gone wild? The rhubarb will have taken over. Lovely!"
+]
+},
+"leave/at/the-hawk-cliffs": {
+"man": [
+"Hawks catch fat partridge. Wolfkin, what do you serve with it?"
+],
+"woman": [
+"I offered a hawk my best liver pâté. It preferred mouse."
+]
+},
+"leave/at/the-hidden-valley": {
+"man": [
+"I hide my good mushroom spots too. I understand that valley."
+],
+"woman": [
+"That hidden valley has waterfalls. Perfect for chilling a melon!"
+]
+},
+"leave/at/the-hillfort": {
+"man": [
+"Log walls, totem poles... where does that hillfort smoke its salmon?"
+],
+"woman": [
+"I'd carve my totem with a trout, a leek, a goose."
+]
+},
+"leave/at/the-hoard-cavern": {
+"man": [
+"Coins, crowns, armour, and no pepper? What a poor hoard."
+],
+"woman": [
+"Somewhere in that hoard there's a silver sauce boat. I'm looking."
+]
+},
+"leave/at/the-holy-grotto": {
+"man": [
+"Spring water that clear makes perfect tea. May I, spirits?"
+],
+"woman": [
+"I'm leaving the grotto my last candied orange. That's serious."
+]
+},
+"leave/at/the-holy-lake": {
+"man": [
+"No fishing in a holy lake. I know! Perch, though..."
+],
+"woman": [
+"No candle in my boat, spirits. I'm sending a warm bun."
+]
+},
+"leave/at/the-hot-springs": {
+"man": [
+"Hot springs! Cook the salmon in the pool, then get in."
+],
+"woman": [
+"Hot springs blacken silver. Who'll mind my good spoon?"
+]
+},
+"leave/at/the-howling-rock": {
+"man": [
+"Full moon, round as a ripe goat's cheese. I'd howl too!"
+],
+"woman": [
+"Do wolfkin like their meat pink or brown? I'm curious."
+]
+},
+"leave/at/the-hungry-oasis": {
+"man": [
+"Oasis plants, please start with somebody stringy. I'm well fed."
+],
+"woman": [
+"Hungry oasis, have you ever tried a nice grilled fish instead?"
+]
+},
+"leave/at/the-hunting-woods": {
+"man": [
+"Roast grouse, birch smoke, cranberries... Mmm, onward to the woods!"
+],
+"woman": [
+"Tap a birch in that forest! The sap makes lovely syrup."
+]
+},
+"leave/at/the-hypnotists-temple": {
+"man": [
+"Wave a pendulum, I'll think of noodles. I'm quite safe."
+],
+"woman": [
+"Purple spirals? Cinnamon rolls! Oh no, it's working already."
+]
+},
+"leave/at/the-ice-caves": {
+"man": [
+"Any cheese aboard that frozen longship? It might still be good!"
+],
+"woman": [
+"Glacier ice, crushed, with lingonberries. Mmm! I've packed the berries."
+]
+},
+"leave/at/the-ice-palace": {
+"man": [
+"Who ever sat down to hot pudding in an ice palace?"
+],
+"woman": [
+"Only oysters and melons belong on ice. Vampires put coffins in it!"
+]
+},
+"leave/at/the-iceberg-sea": {
+"man": [
+"Iceberg shrimp! Tiny, pink, sweet. Northerners, sell me a bucket!"
+],
+"woman": [
+"Fat sets in the pan out among icebergs. Eat fast!"
+]
+},
+"leave/at/the-iron-foundry": {
+"man": [
+"Whoever hangs a pot that size should be making stew."
+],
+"woman": [
+"One good griddle, please, foundry! Cast thick, with a lip."
+]
+},
+"leave/at/the-iron-shipyard": {
+"man": [
+"Dragon ships, half built. Have they planned the galley yet?"
+],
+"woman": [
+"Shipyards live on fried fish and vinegar. Mmm, there's my reason!"
+]
+},
+"leave/at/the-island-abbey": {
+"man": [
+"Cockles! Low tide, sand road, bring a rake!"
+],
+"woman": [
+"Salt-marsh lamb grazes near that abbey. Mmm, it salts itself!"
+]
+},
+"leave/at/the-jarls-hall": {
+"man": [
+"Jarl, I hear you roast elk with juniper. Is there room?"
+],
+"woman": [
+"Grass on the roofs? Then chives up there too. Boost me!"
+]
+},
+"leave/at/the-jelly-terraces": {
+"man": [
+"Red jelly's currant, yellow's quince. I'll stand by that."
+],
+"woman": [
+"Nobody eats the jelly. I'll say it till I believe it."
+]
+},
+"leave/at/the-jungle-temple": {
+"man": [
+"Jungle pepper climbs old temple walls. Green ones! Mmm, in brine!"
+],
+"woman": [
+"Temple monkeys, hands off my bananas. I fried them specially."
+]
+},
+"leave/at/the-junk-town": {
+"man": [
+"I passed up a marble mortar in a junk town. Fool!"
+],
+"woman": [
+"If I find a copper pan in that junk town, it's mine."
+]
+},
+"leave/at/the-kings-forest": {
+"man": [
+"Royal venison! The king overcooks it, everyone says so."
+],
+"woman": [
+"Wood strawberries in the king's forest! Tiny, perfect. Arrest me!"
+]
+},
+"leave/at/the-kings-zoo": {
+"man": [
+"Who fed the king's lions? What cut did they get?"
+],
+"woman": [
+"No, I don't wonder about roast ostrich. It's a zoo."
+]
+},
+"leave/at/the-labyrinth": {
+"man": [
+"Follow my nose through the maze. It always finds a kitchen."
+],
+"woman": [
+"Trees in the maze! If one's a pear, I'm staying lost."
+]
+},
+"leave/at/the-lake-castle": {
+"man": [
+"Sword in the lake? I'd sooner be handed a fresh pike."
+],
+"woman": [
+"Crayfish love a clear castle lake. Knights, are you eating them?"
+]
+},
+"leave/at/the-land-of-the-dead": {
+"man": [
+"I'm asking the dead for my old teacher's pastry recipe."
+],
+"woman": [
+"Which dish do the dead miss most? Somebody should ask."
+]
+},
+"leave/at/the-lava-caves": {
+"man": [
+"Lava's too fierce for peppers. You want embers, glowing, not flowing."
+],
+"woman": [
+"Dark chocolate, melted, flowing slowly... Lava, why aren't you that?"
+]
+},
+"leave/at/the-lighthouse-cliffs": {
+"man": [
+"Gulls round a lighthouse mean sprats. Fried crisp, with lemon. Mmm!"
+],
+"woman": [
+"A lighthouse keeper gets time for slow stews. I'm jealous!"
+]
+},
+"leave/at/the-lily-lake": {
+"man": [
+"Lotus root! Crisp, with vinegar. Dig by the lily pads!"
+],
+"woman": [
+"Wrap rice in a lily pad, steam it. A giant one!"
+]
+},
+"leave/at/the-locust-village": {
+"man": [
+"Locusts took the seed corn too? Nobody should lose that."
+],
+"woman": [
+"Locusts didn't leave that village one herb. I'm bringing cuttings."
+]
+},
+"leave/at/the-longhouse-village": {
+"man": [
+"Squash, beans and maize in one pot. Longhouse cooking, mmm!"
+],
+"woman": [
+"How many families share a longhouse pot? Who decides the salt?"
+]
+},
+"leave/at/the-longship-graves": {
+"man": [
+"A northern cook taught me dill. They're buried in a ship."
+],
+"woman": [
+"Northerners drink to each buried captain. I'd better line my stomach."
+]
+},
+"leave/at/the-longship-harbour": {
+"man": [
+"Longship crews dry cod hard as wood. Mmm, worth the wait!"
+],
+"woman": [
+"Trade with the longships, don't burn them! They bring cloudberries."
+]
+},
+"leave/at/the-looted-temple": {
+"man": [
+"Looted, was it? Did the temple priests' old pear tree survive?"
+],
+"woman": [
+"Looted temple? They'll have left the cinnamon. Fools!"
+]
+},
+"leave/at/the-lost-camp": {
+"man": [
+"Did that lost camp run out of limes? I've packed extra."
+],
+"woman": [
+"Dried meat and tallow in that ice. Explorers, you deserved pudding."
+]
+},
+"leave/at/the-lost-woods": {
+"man": [
+"Lost in the woods, I nibble nuts. Beech sweet, oak bitter."
+],
+"woman": [
+"Does one signpost in that forest point to a market?"
+]
+},
+"leave/at/the-lost-world": {
+"man": [
+"Would a lost world beast be more like chicken or beef?"
+],
+"woman": [
+"A lost world means lost fruit! Nobody's named the flavours yet."
+]
+},
+"leave/at/the-mad-doctors-tower": {
+"man": [
+"Jars in a doctor's tower are never pickles. I've been wrong."
+],
+"woman": [
+"A doctor who sews golems could truss a goose beautifully. Shame."
+]
+},
+"leave/at/the-mammoth-plains": {
+"man": [
+"Mammoth stew wants two days and juniper. Wolfkin, are you patient?"
+],
+"woman": [
+"Bone tents? Somebody's had the marrow. Mmm, lucky wolfkin."
+]
+},
+"leave/at/the-marble-baths": {
+"man": [
+"Purple pools? Blackcurrant, I'd swear. I won't sip. I won't."
+],
+"woman": [
+"After a hot bath, cold plums. Wake the bath servants gently!"
+]
+},
+"leave/at/the-masked-town": {
+"man": [
+"How do you eat a toffee through a painted mask?"
+],
+"woman": [
+"Cult bonfires, painted masks... please let it be only chestnuts roasting."
+]
+},
+"leave/at/the-melted-city": {
+"man": [
+"I iced a cake too warm. It went like that city."
+],
+"woman": [
+"If a dragon melts towers, my chocolate has no chance."
+]
+},
+"leave/at/the-mermaid-lagoon": {
+"man": [
+"Warm lagoon, clean rocks... raw scallops, a squeeze of lime. Mmm!"
+],
+"woman": [
+"I'd trade a pearl for one bowl of lagoon clams."
+]
+},
+"leave/at/the-mirror-bazaar": {
+"man": [
+"Which mirror leads to the land of ripe persimmons?"
+],
+"woman": [
+"A different land behind each mirror! Different breakfasts, then. Mmm!"
+]
+},
+"leave/at/the-misty-gorge": {
+"man": [
+"Gorge boatmen steam carp with spring onions. Hail one, somebody!"
+],
+"woman": [
+"Tea loves a misty slope. I'm picking leaves in that gorge."
+]
+},
+"leave/at/the-misty-lake-isle": {
+"man": [
+"Nobody ask me about roast swan. Just row to the manor."
+],
+"woman": [
+"Pale manor, vampire host. I'd decline the black pudding."
+]
+},
+"leave/at/the-misty-village": {
+"man": [
+"Church bell means the Sunday roast. Do ghosts still baste?"
+],
+"woman": [
+"Poor ghosts, sweeping steps for ever without a warm scone."
+]
+},
+"leave/at/the-monsters-belly": {
+"man": [
+"Whole ships, unseasoned! That monster's belly must be in agony."
+],
+"woman": [
+"Inside a monster's stomach! I'll never call a pudding filling again."
+]
+},
+"leave/at/the-moon-palace": {
+"man": [
+"Mooncakes! Lotus paste, thin crust. The moon must have some."
+],
+"woman": [
+"Is the moon's white icing sugar or flour? I'll find out."
+]
+},
+"leave/at/the-moonlit-forest": {
+"man": [
+"Endless night? It's always time for a midnight snack in that forest!"
+],
+"woman": [
+"When is breakfast, in a forest where morning never comes?"
+]
+},
+"leave/at/the-moth-temple": {
+"man": [
+"Cover the flour! Moths get into flour, and they're giants there."
+],
+"woman": [
+"Big moths, I love mulberries too. Can't we get along?"
+]
+},
+"leave/at/the-mountain-altar": {
+"man": [
+"An altar's a table. I'd lay it with plums and lamb."
+],
+"woman": [
+"Candlelit halls! They'd suit roast pheasant. They don't suit cultists."
+]
+},
+"leave/at/the-mountain-herders-village": {
+"man": [
+"Purple potatoes! Mountain herders grow forty kinds. Mmm!"
+],
+"woman": [
+"Herders, what do your goats graze on? Thyme? I knew it!"
+]
+},
+"leave/at/the-mountain-of-eyes": {
+"man": [
+"I'm chopping onions nowhere near a mountain full of eyes."
+],
+"woman": [
+"Hundreds of eyes, mountain, and no mouth? I'm so sorry."
+]
+},
+"leave/at/the-mountain-of-skulls": {
+"man": [
+"Red sky, skulls, stone throne. Not one spot for a picnic."
+],
+"woman": [
+"A mountain of skulls! Even I can't think about pudding."
+]
+},
+"leave/at/the-mushroom-caves": {
+"man": [
+"Ceps, morels! Mmm, I'll need bigger bags for that cave!"
+],
+"woman": [
+"Brush a mushroom, never wash it. Even the cave ones."
+]
+},
+"leave/at/the-mushroom-forest": {
+"man": [
+"Nobody fry a glowing mushroom! I did. I glowed."
+],
+"woman": [
+"One slice of giant mushroom on toast. Goblins, I'd share!"
+]
+},
+"leave/at/the-necromancers-tower": {
+"man": [
+"Necromancers work all night. They live on cold toast, I'm certain."
+],
+"woman": [
+"If a necromancer raises me, I'd better still have a tongue."
+]
+},
+"leave/at/the-necropolis": {
+"man": [
+"Paved streets, squares, tombs... and never a market day. How bleak."
+],
+"woman": [
+"I'll eat my plum tart outside the tombs. Out of respect."
+]
+},
+"leave/at/the-night-market": {
+"man": [
+"Night market! Fried dough, sesame balls, iced plums! Mmm, hurry!"
+],
+"woman": [
+"Follow the smoke, not the lanterns. That's where the skewers are!"
+]
+},
+"leave/at/the-occupied-town": {
+"man": [
+"Soldiers in a town always empty the jam shelves. Always."
+],
+"woman": [
+"A cannon on the square, where the fishmonger should be! Horrid."
+]
+},
+"leave/at/the-ogre-bridge": {
+"man": [
+"That ogre bridge is the road to the pear market. Charge!"
+],
+"woman": [
+"I crossed the ogre bridge for gooseberries. Twice! They were ripe."
+]
+},
+"leave/at/the-old-aqueduct": {
+"man": [
+"Cottages by the arches! Plum jam in the pantries, I'm sure."
+],
+"woman": [
+"Runner beans would climb an aqueduct beautifully. Tell the cottagers!"
+]
+},
+"leave/at/the-old-asylum": {
+"man": [
+"They feed asylum folk cold porridge. I'm frying them pancakes."
+],
+"woman": [
+"Tentacles through the asylum windows? I'm off squid. For a month."
+]
+},
+"leave/at/the-old-colosseum": {
+"man": [
+"The old arena sold roast almonds in paper. Do orcs?"
+],
+"woman": [
+"Fighters in cages, crowds eating pies. I couldn't swallow a bite."
+]
+},
+"leave/at/the-old-gods-shrine": {
+"man": [
+"Shrine foxes like fried tofu. I've packed some, nicely crisp."
+],
+"woman": [
+"I'd leave the forgotten gods a fresh peach. A ripe one."
+]
+},
+"leave/at/the-old-graveyard": {
+"man": [
+"Graveyard yews have red berries. Never, ever put them in jam."
+],
+"woman": [
+"Graveyard today! Nobody mention the burnt soufflé on my headstone."
+]
+},
+"leave/at/the-old-hospital": {
+"man": [
+"Hospital broth was always thin. I'd have walked out dead too."
+],
+"woman": [
+"The sick need rice pudding, softly set. Hospitals never listen."
+]
+},
+"leave/at/the-old-museum": {
+"man": [
+"Marble heroes, never a marble baker. That museum's got it wrong."
+],
+"woman": [
+"I'd queue at a museum for one loaf from ancient times."
+]
+},
+"leave/at/the-old-noble-quarter": {
+"man": [
+"Noble mansions had ice houses. Sorbet! Look behind the dead roses."
+],
+"woman": [
+"Rosehips! Dead rose gardens still give rosehips. Syrup, mmm!"
+]
+},
+"leave/at/the-old-observatory": {
+"man": [
+"Which star's called the Ladle? I'd like the telescope for that."
+],
+"woman": [
+"Stargazers sit up all night. Surely somebody sends up sandwiches?"
+]
+},
+"leave/at/the-orc-fortress": {
+"man": [
+"If the orc towers smoke pine, their bacon's ruined."
+],
+"woman": [
+"Spikes that size, and the orcs never thought of kebabs?"
+]
+},
+"leave/at/the-outlaw-fort": {
+"man": [
+"Check the stolen wagons for olives! Somebody's missing their olives."
+],
+"woman": [
+"Is a spice wagon among the stolen ones? Handle it gently!"
+]
+},
+"leave/at/the-outlaw-ruins": {
+"man": [
+"Seaside cellars are for pickled herring, outlaws. Not for hiding."
+],
+"woman": [
+"That town sold whelks by the sea. Outlaws, you've ruined it!"
+]
+},
+"leave/at/the-overgrown-city": {
+"man": [
+"Passion fruit grows on flowering vines. I'd search that city happily."
+],
+"woman": [
+"Fig trees can split a city's houses. Look up for fruit!"
+]
+},
+"leave/at/the-pagoda-ruins": {
+"man": [
+"Grass right up to the pagodas! Lemongrass, if I'm very lucky."
+],
+"woman": [
+"Pagoda monks taught me to eat slowly. I still can't."
+]
+},
+"leave/at/the-painted-caves": {
+"man": [
+"Somebody painted that hunt while the meat went cold. Madness."
+],
+"woman": [
+"Which berries went into the cave paint? Elder? Bilberry?"
+]
+},
+"leave/at/the-peak-shrine": {
+"man": [
+"Buttery tea beneath the prayer flags! Thick, hot, mmm!"
+],
+"woman": [
+"My prayer flag's going to ask for a good apricot year."
+]
+},
+"leave/at/the-petrified-forest": {
+"man": [
+"Coloured stone logs, like nougat! Somebody guard my teeth."
+],
+"woman": [
+"Coloured stone, cool and smooth... I'd roll pastry on that trunk!"
+]
+},
+"leave/at/the-pharaohs-tomb": {
+"man": [
+"Curse me, pharaoh, but leave my appetite alone."
+],
+"woman": [
+"Pharaoh, did anyone pack you a spoon? They always forget."
+]
+},
+"leave/at/the-pirate-cove": {
+"man": [
+"Pirate rum cake! Raisins, dark sugar. Mmm, I'm asking the captain."
+],
+"woman": [
+"Which pirate stole the nutmeg ship? I only want to talk."
+]
+},
+"leave/at/the-plague-city": {
+"man": [
+"Vinegar, thyme, garlic. That's what we drank in the plague. Awful."
+],
+"woman": [
+"Nobody eat anything in the plague city. Not a crumb."
+]
+},
+"leave/at/the-plague-pits": {
+"man": [
+"Lime looks like flour. Keep my sack away from the pits!"
+],
+"woman": [
+"I've no appetite today. It's the plague pits."
+]
+},
+"leave/at/the-possessed-town": {
+"man": [
+"Flying furniture? Somebody hold the stew pot down!"
+],
+"woman": [
+"If my pepper mill floats off, I'm blaming that town's demons."
+]
+},
+"leave/at/the-princes-palace": {
+"man": [
+"Blue tiles, sea air, grilled sardines. That's a palace done properly."
+],
+"woman": [
+"White stone stains. I'd never dare serve mulberries in that palace."
+]
+},
+"leave/at/the-princesss-tower": {
+"man": [
+"Knights built a tower and forgot the door? They'd forget yeast."
+],
+"woman": [
+"Princess, lower a basket from your window! I've almond tart."
+]
+},
+"leave/at/the-prison-island": {
+"man": [
+"Prison island bread is half sawdust. I've had it. Never again."
+],
+"woman": [
+"Candied ginger for the prison crossing! It settles a stormy stomach."
+]
+},
+"leave/at/the-prison-pit": {
+"man": [
+"Who ladles out dinner to hundreds of cells? Devils would skimp."
+],
+"woman": [
+"Bottom cells in that pit get the pot scrapings. Start there."
+]
+},
+"leave/at/the-puppet-stage": {
+"man": [
+"Dancing thralls must be starving. I've packed biscuits for the stage."
+],
+"woman": [
+"Velvet curtains, painted scenery... even the fruit's wax in a theatre."
+]
+},
+"leave/at/the-raided-village": {
+"man": [
+"Burning barns! There goes the barley, the oats, the seed peas."
+],
+"woman": [
+"I'm not chasing a loose pig. I'd get attached, then hungry."
+]
+},
+"leave/at/the-raiders-oasis": {
+"man": [
+"Camel's milk, fresh, a bit smoky! Robbers, I'll pay for mine."
+],
+"woman": [
+"Palm hearts! Nobody tell the bandits what they're camping beneath."
+]
+},
+"leave/at/the-rat-cellars": {
+"man": [
+"Rats have fine noses. What did they leave in the barrels?"
+],
+"woman": [
+"Hang the hams high! I've seen what cellar rats do."
+]
+},
+"leave/at/the-rebuilt-temple": {
+"man": [
+"Half a temple's like half a soufflé. Leave it alone, cultists."
+],
+"woman": [
+"Scaffolders need a hot breakfast. What do cultists give them?"
+]
+},
+"leave/at/the-red-cathedral": {
+"man": [
+"Red banners and no saints' faces. It turns my stomach, truly."
+],
+"woman": [
+"Saints without faces! How will I know whose bun to bake?"
+]
+},
+"leave/at/the-red-moon-ballroom": {
+"man": [
+"Is there a buffet at a vampire ball? Anything solid?"
+],
+"woman": [
+"Red moon, like a blood orange. I'd peel it gladly."
+]
+},
+"leave/at/the-river-banks": {
+"man": [
+"River mint! Pick it by the beaver dams, it's sharper there."
+],
+"woman": [
+"Beavers live on bark. I've packed one of them an apple."
+]
+},
+"leave/at/the-river-barges": {
+"man": [
+"Silk cabins, golden barges... and the rowers get gruel, I bet."
+],
+"woman": [
+"I dined on a golden barge. I never asked who rowed."
+]
+},
+"leave/at/the-river-crossing": {
+"man": [
+"An army at a river always scares off the trout. Shame."
+],
+"woman": [
+"Carry the flour over your heads at that crossing!"
+]
+},
+"leave/at/the-river-of-the-dead": {
+"man": [
+"No pancake stall by that black river? The dead wait ages."
+],
+"woman": [
+"Ferryman, not yet! I haven't tried lychees."
+]
+},
+"leave/at/the-road-of-shrines": {
+"man": [
+"One rice ball for each shrine on that road. I counted."
+],
+"woman": [
+"Pepper tea at the third shrine! Fog gets into my bones."
+]
+},
+"leave/at/the-robbed-crypt": {
+"man": [
+"Who robs a crypt? Steal a ham like a decent person!"
+],
+"woman": [
+"I bet the crypt robbers picnic on the tombs. Crumbs everywhere!"
+]
+},
+"leave/at/the-robbers-woods": {
+"man": [
+"Pork fattened on acorns! Robbers in an oak forest eat like kings."
+],
+"woman": [
+"Robbers in the oaks can have my purse. Not my nutmeg."
+]
+},
+"leave/at/the-rolling-town": {
+"man": [
+"A rolling town! How does an orc get a cake to rise?"
+],
+"woman": [
+"Big iron wheels over the lentil fields? Orcs, steer round!"
+]
+},
+"leave/at/the-rooftops": {
+"man": [
+"From the rooftops I can name each chimney's dinner. Mmm!"
+],
+"woman": [
+"Careful on the roofs! People cool their pies up there."
+]
+},
+"leave/at/the-ruby-mine": {
+"man": [
+"I sold a ruby for a black truffle. No regrets!"
+],
+"woman": [
+"Ruby miners sweat all day. I've packed pickled lemons for them."
+]
+},
+"leave/at/the-ruined-baths": {
+"man": [
+"Cushions, rugs, empty pools. Catfolk, where do you keep the nougat?"
+],
+"woman": [
+"Cushions in an old bath! I'd dine there lying down."
+]
+},
+"leave/at/the-ruined-castle": {
+"man": [
+"Fallen towers fill up with pigeons. Pigeon pie, with bacon, mmm!"
+],
+"woman": [
+"Skeletons, who turned the roasting spit in that castle? I'd listen."
+]
+},
+"leave/at/the-ruined-opera-house": {
+"man": [
+"I'm always peckish by an opera's second act. Pack sugared almonds!"
+],
+"woman": [
+"That opera house served iced sherbet at the interval. Devils!"
+]
+},
+"leave/at/the-rune-forest": {
+"man": [
+"Fir tips, young ones, in syrup. Never mind the runes!"
+],
+"woman": [
+"Can anybody read runes? One might say where the crowberries are."
+]
+},
+"leave/at/the-sacred-grove": {
+"man": [
+"No picking in the sacred grove. Not one walnut. I promise."
+],
+"woman": [
+"Spirits, I've tied cinnamon to my ribbon for your tree."
+]
+},
+"leave/at/the-salmon-river": {
+"man": [
+"Salmon, alder smoke, a little dill! Mmm, march faster!"
+],
+"woman": [
+"Salmon roe on hot potatoes! Wolfkin, let's be friends."
+]
+},
+"leave/at/the-salt-mines": {
+"man": [
+"Free the miners, then let me choose one white block."
+],
+"woman": [
+"I salt my food daily. Nobody should be chained for it."
+]
+},
+"leave/at/the-sandworm-desert": {
+"man": [
+"Sandworms must get grit with dinner. How do they stand it?"
+],
+"woman": [
+"Sandworm, swallow my spice box and I'm coming in after it!"
+]
+},
+"leave/at/the-scarecrow-fields": {
+"man": [
+"Dead corn, still on the stalk! Nobody got polenta from it."
+],
+"woman": [
+"Scarecrows couldn't save that corn. What'll the farm eat now?"
+]
+},
+"leave/at/the-sea-floor": {
+"man": [
+"Kelp, dulse, sea lettuce! That's a salad forest down there! Mmm!"
+],
+"woman": [
+"Can't cook on the sea floor. Raw bream, then, sliced thin!"
+]
+},
+"leave/at/the-sea-fort": {
+"man": [
+"Goose barnacles! They love crashing waves. Search the fort's rocks!"
+],
+"woman": [
+"Waves through the sea gate! Where did they keep a dry oven?"
+]
+},
+"leave/at/the-sea-gods-temple": {
+"man": [
+"A trident's for octopus, sea god. Then paprika, then the grill."
+],
+"woman": [
+"The sea god must be sick of fish. I've packed plums."
+]
+},
+"leave/at/the-sealed-gate": {
+"man": [
+"Sealed gate? I've waited outside bakeries. I can wait."
+],
+"woman": [
+"Did whoever sealed that gate leave anything cooking inside?"
+]
+},
+"leave/at/the-secret-passages": {
+"man": [
+"Secret passages were built so the food reached the king hot."
+],
+"woman": [
+"One peephole must look into the palace kitchen. I'll find it!"
+]
+},
+"leave/at/the-serpent-cove": {
+"man": [
+"Smashed ships, and all their pepper washed out to sea. Tragic."
+],
+"woman": [
+"Serpents sleep after a big meal. So do I. Tiptoe, everyone."
+]
+},
+"leave/at/the-sewers": {
+"man": [
+"I'm eating nothing green tonight. Not after a sewer."
+],
+"woman": [
+"Wrap the bread twice! We're going down a sewer!"
+]
+},
+"leave/at/the-shipwreck-beach": {
+"man": [
+"Shipwrecks washed oranges ashore when I was small. Now it's skeletons."
+],
+"woman": [
+"Razor clams, from a beach full of drowned sailors? I couldn't."
+]
+},
+"leave/at/the-shuttered-town": {
+"man": [
+"Garlic on all the doors? Which kind? Purple has more bite."
+],
+"woman": [
+"Garlic hung up raw! Roast it slowly, townsfolk, it turns sweet."
+]
+},
+"leave/at/the-siege-tunnels": {
+"man": [
+"Black powder's not pepper! Check your pouches in the tunnels!"
+],
+"woman": [
+"Barrels down a tunnel should have pickled cabbage in them."
+]
+},
+"leave/at/the-silk-ruins": {
+"man": [
+"Crumbs on velvet never come out. Who eats on a couch?"
+],
+"woman": [
+"Thralls, put the lamps down. I've got warm flatbread for you."
+]
+},
+"leave/at/the-silver-forest": {
+"man": [
+"Silver trees might be olives! Angels, do you press your own?"
+],
+"woman": [
+"Nobody crunch! I've only crisp apples, and that forest's silent."
+]
+},
+"leave/at/the-sky-isles": {
+"man": [
+"Island grass, up in the clouds! The lamb must be so tender."
+],
+"woman": [
+"Does each sky isle have its own dumpling? I'd cross."
+]
+},
+"leave/at/the-sky-pirates-port": {
+"man": [
+"Sky pirates, do you sell wild goose? You'd meet plenty."
+],
+"woman": [
+"A port in the clouds? Then what's in the fish stew?"
+]
+},
+"leave/at/the-slave-market": {
+"man": [
+"I won't buy one onion in a town that sells people."
+],
+"woman": [
+"After the pens are open, I'm buying everybody hot buns."
+]
+},
+"leave/at/the-slavers-camp": {
+"man": [
+"Slavers, I hope your dates are all stones. Open the pens!"
+],
+"woman": [
+"Dates and water, slowly. That's right for folk from desert pens."
+]
+},
+"leave/at/the-sleeping-giants": {
+"man": [
+"Wild garlic on a sleeping giant's back! I'll pick very quietly."
+],
+"woman": [
+"Nobody fry bacon near the giants. That would wake anyone."
+]
+},
+"leave/at/the-slime-castle": {
+"man": [
+"Jelly in the castle cellars! Somebody's hams were hanging down there."
+],
+"woman": [
+"Jelly needs a mould. An entire castle's a bit much."
+]
+},
+"leave/at/the-slime-swamp": {
+"man": [
+"A swamp that bubbles like porridge nobody's stirring. I hate it."
+],
+"woman": [
+"Cranberries like a bog. I'll look between the planks. Slowly."
+]
+},
+"leave/at/the-slime-town": {
+"man": [
+"Save the high street bakery! Slime gets into the proving dough."
+],
+"woman": [
+"Coloured slime in the gutters, and I was dreaming of sherbet."
+]
+},
+"leave/at/the-smiling-town": {
+"man": [
+"Ask the smiling folk their favourite pudding. Somebody might remember."
+],
+"woman": [
+"They'd smile the same at burnt toast. That town frightens me."
+]
+},
+"leave/at/the-smugglers-caves": {
+"man": [
+"Smuggled vanilla! Open the small crates, they're the good ones."
+],
+"woman": [
+"Smugglers, please let one barrel be anchovies!"
+]
+},
+"leave/at/the-snowed-in-inn": {
+"man": [
+"Mountain inns do potato pancakes with sour cream. Zombies, get out!"
+],
+"woman": [
+"Snowed in, the innkeeper would open the good preserves. I would."
+]
+},
+"leave/at/the-snowy-pines": {
+"man": [
+"Drying racks! Wolfkin venison, sliced thin, with pine smoke. Mmm!"
+],
+"woman": [
+"Pour hot syrup on that clean snow. Mmm, pine forest toffee!"
+]
+},
+"leave/at/the-soldiers-abbey": {
+"man": [
+"Keep the army's horses off the abbey chives!"
+],
+"woman": [
+"That abbey had baking monks. Soldiers, did you keep their recipes?"
+]
+},
+"leave/at/the-spice-harbour": {
+"man": [
+"Spice harbour! Cumin, sumac, saffron! I may weep. Ignore me."
+],
+"woman": [
+"All my life I've wanted to walk that spice quay!"
+]
+},
+"leave/at/the-spider-caves": {
+"man": [
+"Spiders turn dinner into broth and drink it. No herbs, nothing."
+],
+"woman": [
+"Candy floss is ruined for me. It's the webs."
+]
+},
+"leave/at/the-spirit-tree": {
+"man": [
+"Does the spirit tree fruit? What flavour? Somebody must know!"
+],
+"woman": [
+"Sugared plums for the highest shrine in that tree. I promised."
+]
+},
+"leave/at/the-standing-stones": {
+"man": [
+"Heather, mist, lamb stew. A heath's wasted on cultists in robes."
+],
+"woman": [
+"Flat hot stones bake lovely oatcakes. Not the standing ones. Sorry."
+]
+},
+"leave/at/the-star-fort": {
+"man": [
+"Drilled all morning on dry biscuit! I'd surrender that star fort."
+],
+"woman": [
+"I'll borrow one fort cannonball. It's for pressing a terrine."
+]
+},
+"leave/at/the-star-islands": {
+"man": [
+"Nothing grows among the stars? Then I'm taking a full hamper."
+],
+"woman": [
+"If crumbs float among the stars, I'll be chasing them."
+]
+},
+"leave/at/the-statue-garden": {
+"man": [
+"Old garden mazes hide medlars. Look behind the statues, please!"
+],
+"woman": [
+"Dry fountains, mossy statues. It's where you'd eat cucumber sandwiches."
+]
+},
+"leave/at/the-stilt-village": {
+"man": [
+"Catfish from the doorstep! Stilt houses have it all worked out."
+],
+"woman": [
+"Stilt houses have gaps in the floor. Mind your spoons!"
+]
+},
+"leave/at/the-stone-face": {
+"man": [
+"Hundreds of carvers for one great face. Who's cooking for them?"
+],
+"woman": [
+"All that stone for a face! It could've been millstones."
+]
+},
+"leave/at/the-stone-giants-harbour": {
+"man": [
+"Fishing boats pass between a giant's legs there. Fresh sardines, mmm!"
+],
+"woman": [
+"Big stone giant, are you standing on the mussel beds?"
+]
+},
+"leave/at/the-stone-portals": {
+"man": [
+"So that's how my old grocer had figs in winter. Gates!"
+],
+"woman": [
+"Fairy gates! Put one by the fishmonger and I'd never complain."
+]
+},
+"leave/at/the-storybook-land": {
+"man": [
+"A paper land! Will the pies be paper? That's cruel."
+],
+"woman": [
+"Turn to the page with the banquet, somebody!"
+]
+},
+"leave/at/the-strangling-jungle": {
+"man": [
+"Steam, heat, damp. My biscuits won't survive that jungle."
+],
+"woman": [
+"Vanilla's a vine too. A polite one. Jungle, take note!"
+]
+},
+"leave/at/the-summoning-temple": {
+"man": [
+"You can summon demons, but never a decent pastry cook. Pity."
+],
+"woman": [
+"I burned caramel and the pan glowed purple. No demons, thankfully."
+]
+},
+"leave/at/the-sun-forge": {
+"man": [
+"Sun dried tomatoes, done in a minute at that forge! Mmm!"
+],
+"woman": [
+"How do smiths turn a sun down to a simmer?"
+]
+},
+"leave/at/the-sun-pyramid": {
+"man": [
+"Steps, layers... I'd have built that pyramid out of sponge cake."
+],
+"woman": [
+"At the top of that pyramid, we're stopping for stuffed peppers."
+]
+},
+"leave/at/the-sunken-city": {
+"man": [
+"No smoke allowed in a bubble. No grilling! Poor sunken city."
+],
+"woman": [
+"I'd open an oyster bar in that sunken city. Tiny tables."
+]
+},
+"leave/at/the-sunken-machines": {
+"man": [
+"Rust! Dry your iron pans, or that swamp's what happens."
+],
+"woman": [
+"Swamp rice grows in mud like that. Machines, shift over!"
+]
+},
+"leave/at/the-swan-lake": {
+"man": [
+"Moonlit lake, silver boats, and nobody serving chilled pears? Fairies!"
+],
+"woman": [
+"Crisp lettuce for the lake's swans. Only the hearts, mind."
+]
+},
+"leave/at/the-tar-pits": {
+"man": [
+"Black, bubbling, sticky... I've ruined treacle exactly like that."
+],
+"woman": [
+"Drop your sandwich in tar and it's gone. Hold on tight!"
+]
+},
+"leave/at/the-tea-town": {
+"man": [
+"Smoked tea, steamed buns, sesame. Tea town, I adore you already!"
+],
+"woman": [
+"Don't gulp it! In tea town you sip three times."
+]
+},
+"leave/at/the-temple-of-contracts": {
+"man": [
+"Golden scales that size! I'd finally weigh flour properly."
+],
+"woman": [
+"A devil's contract promises feasts. Ask about the portions."
+]
+},
+"leave/at/the-temple-of-light": {
+"man": [
+"One sunbeam in that temple. I'd put a lemon tree there."
+],
+"woman": [
+"That temple's got a steam hole, like a good pie!"
+]
+},
+"leave/at/the-temple-under-the-town": {
+"man": [
+"Hundreds of candles beneath a cellar? The potatoes will sprout!"
+],
+"woman": [
+"I'd notice cultists in my cellar. I count my pickles."
+]
+},
+"leave/at/the-termite-city": {
+"man": [
+"Termite towers! I own a clay pot that shape. Couscous, mmm!"
+],
+"woman": [
+"An empty termite tower can be a bread oven. Lovely crust!"
+]
+},
+"leave/at/the-thieves-quarter": {
+"man": [
+"The thieves' quarter fries fish behind a secret door. Mmm!"
+],
+"woman": [
+"A pickpocket in that quarter took my sausage. Good judgement."
+]
+},
+"leave/at/the-thorn-castle": {
+"man": [
+"The castle fell asleep! Did anybody take the stew off?"
+],
+"woman": [
+"Imagine waking behind thorns, starving, and all the milk's turned."
+]
+},
+"leave/at/the-thrall-prison": {
+"man": [
+"Prison keys hang by the kitchen. They always do."
+],
+"woman": [
+"Thin grey stew behind thick grey walls. Open that prison!"
+]
+},
+"leave/at/the-thunder-temple": {
+"man": [
+"Iron hammer? I'd tenderise a steak with it. Thunder god, please."
+],
+"woman": [
+"My sponge sank in a thunderstorm. I've words for that temple."
+]
+},
+"leave/at/the-tide-pools": {
+"man": [
+"Cockles, winkles, shrimps! That's what tide pools are for, slimes!"
+],
+"woman": [
+"Fill my pan from a clean tide pool. For the potatoes."
+]
+},
+"leave/at/the-toll-pass": {
+"man": [
+"I'll pay the toll in meatballs. They'll wave us through."
+],
+"woman": [
+"That toll gate's why pepper costs so much. I'm furious!"
+]
+},
+"leave/at/the-tomb-of-traps": {
+"man": [
+"Sharp blades, rolling boulders. It's a mill for people. Horrible."
+],
+"woman": [
+"Throw a turnip on each trap. Never a good parsnip."
+]
+},
+"leave/at/the-totem-plain": {
+"man": [
+"Plain's too windy for a cooking fire. Totem spirits, be kind!"
+],
+"woman": [
+"I stack pancakes like that plain stacks stones. Higher, even."
+]
+},
+"leave/at/the-tournament-town": {
+"man": [
+"Tournament day! Turkey legs and hot mustard by the stands. Mmm!"
+],
+"woman": [
+"Jousting's fine, but which striped tent has the waffles?"
+]
+},
+"leave/at/the-tower-to-heaven": {
+"man": [
+"Nobody fed that tower's builders. That's why it stopped."
+],
+"woman": [
+"Unfinished white tower. My meringue went the same way."
+]
+},
+"leave/at/the-town-on-trial": {
+"man": [
+"I knew a baker they accused. Her buns rose too well."
+],
+"woman": [
+"Scared people don't eat. Once the court's gone, I'm making pancakes."
+]
+},
+"leave/at/the-town-turned-to-stone": {
+"man": [
+"Stone baker, stone loaves. I can't bear thinking about it."
+],
+"woman": [
+"When the stone folk wake, somebody must have breakfast ready. Me!"
+]
+},
+"leave/at/the-toymakers-town": {
+"man": [
+"Has any toymaker built a machine for peeling garlic?"
+],
+"woman": [
+"Wind-up birds never steal a cherry. What's the point of them?"
+]
+},
+"leave/at/the-trappers-woods": {
+"man": [
+"Poke the ground around any berries. Trappers know about me."
+],
+"woman": [
+"Cage wagons are for geese. Get everybody out of them!"
+]
+},
+"leave/at/the-tree-palace": {
+"man": [
+"Is it a beech palace or a plum palace? It matters!"
+],
+"woman": [
+"Moss floors in a palace? I'd lose so many peas."
+]
+},
+"leave/at/the-treetop-village": {
+"man": [
+"I lost a plum tart off a treetop bridge. Dreadful day."
+],
+"woman": [
+"Rope bridge, hot pie, both hands full. That village frightens me."
+]
+},
+"leave/at/the-tribes-gathering": {
+"man": [
+"All the tribes, all the fires, all the recipes! Hurry!"
+],
+"woman": [
+"Each tribe thinks its stew is finest. I'll judge, gladly."
+]
+},
+"leave/at/the-tribute-town": {
+"man": [
+"Tribute in gold! I'd have asked that town for trifle."
+],
+"woman": [
+"Scorched roofs, scorched lofts, scorched onions. I hate that dragon."
+]
+},
+"leave/at/the-troll-caves": {
+"man": [
+"Troll pots! At last, big enough for a proper cassoulet!"
+],
+"woman": [
+"What do trolls put in a pot that size? Please, turnips."
+]
+},
+"leave/at/the-turret-fort": {
+"man": [
+"Cannons that turn by themselves? Do one for my spit, please."
+],
+"woman": [
+"Iron fort, iron cannons, nobody home to put the kettle on."
+]
+},
+"leave/at/the-turtle-island": {
+"man": [
+"Nobody say turtle stew on that island. It might hear us."
+],
+"woman": [
+"Turtle, stop by any star with a fruit stall."
+]
+},
+"leave/at/the-tusk-fort": {
+"man": [
+"Mammoth tusks, a fort's worth! Who ate all that mammoth?"
+],
+"woman": [
+"Bones belong in a stockpot. Who builds walls with them?"
+]
+},
+"leave/at/the-twisted-forest": {
+"man": [
+"Pretzels! Twisted purple forest, and all I'll see is pretzels."
+],
+"woman": [
+"Purple carrots I trust. Purple roots that curl, I don't."
+]
+},
+"leave/at/the-underground-sea": {
+"man": [
+"Would glowing fish still glow in a pie? I must know."
+],
+"woman": [
+"A sea with no sun! No lemons for the fish, then."
+]
+},
+"leave/at/the-unicorn-grove": {
+"man": [
+"Unicorns eat clover, I'd guess, and violets. Lucky, fussy things."
+],
+"woman": [
+"Will a unicorn take a carrot? I chose the sweetest one."
+]
+},
+"leave/at/the-upside-down-castle": {
+"man": [
+"A castle on its head! Imagine boiling a pan of milk there!"
+],
+"woman": [
+"Upside-down cake, yes! Upside-down castle, I'm not convinced."
+]
+},
+"leave/at/the-valley-of-statues": {
+"man": [
+"A stone king's hand would hold a lovely fruit salad."
+],
+"woman": [
+"Forgotten kings! Nobody even named a pudding after them."
+]
+},
+"leave/at/the-vampires-castle": {
+"man": [
+"Vampires have a castle, a cellar, and one dish. One!"
+],
+"woman": [
+"That black castle's on a cliff? Somebody else carry the crockery!"
+]
+},
+"leave/at/the-velvet-dungeon": {
+"man": [
+"Velvet, silver, purple lamps. I'll bet the prisoners got crusts."
+],
+"woman": [
+"Silver chains! Silver's for spoons. Get them off people."
+]
+},
+"leave/at/the-volcano": {
+"man": [
+"Iron bridge, lava below. You could griddle flatbread on the handrail!"
+],
+"woman": [
+"My jellies will melt near a volcano. Eat them now!"
+]
+},
+"leave/at/the-wagon-camp": {
+"man": [
+"I sold pies from a wagon. No spikes. People came back."
+],
+"woman": [
+"Spiked wagons on a dry plain? Perfect for drying my chillies."
+]
+},
+"leave/at/the-walking-fortress": {
+"man": [
+"How does a cook pour gravy in a walking fortress?"
+],
+"woman": [
+"Stone fortress, don't tread on the strawberry fields!"
+]
+},
+"leave/at/the-war-beast-caves": {
+"man": [
+"Orc war beasts dug up my truffle wood. I remember."
+],
+"woman": [
+"War beasts like turnips, I hope. I've a sack of them."
+]
+},
+"leave/at/the-war-camp-in-the-woods": {
+"man": [
+"Goblins sharpened a wall of logs? My skewers take me hours."
+],
+"woman": [
+"Hide tents! I had one. All my plums tasted of goat."
+]
+},
+"leave/at/the-war-rafts": {
+"man": [
+"Catapults! They could throw me a melon from the far raft."
+],
+"woman": [
+"A raft as big as a village must have a baker."
+]
+},
+"leave/at/the-wasp-cliffs": {
+"man": [
+"Figs need wasps, you know. Not ones that size, though."
+],
+"woman": [
+"I was stung on the tongue eating a plum. Wasps, never again."
+]
+},
+"leave/at/the-waterfall-cliffs": {
+"man": [
+"Trout leap at waterfalls. Hold a pan out!"
+],
+"woman": [
+"Waterfall spray! Soggy crusts are my idea of despair."
+]
+},
+"leave/at/the-weapon-forges": {
+"man": [
+"Swords, axes, armour... Orc smiths, could you do a waffle iron?"
+],
+"woman": [
+"Would an orc smith put an edge on my boning knife?"
+]
+},
+"leave/at/the-webbed-forest": {
+"man": [
+"Spider silk would tie up a joint of beef nicely."
+],
+"woman": [
+"Mushroom picking's over if webs cover the entire forest. Criminal!"
+]
+},
+"leave/at/the-white-castle": {
+"man": [
+"White castle, rose garden. They'll serve everything in aspic, you'll see."
+],
+"woman": [
+"Knights in a white castle are scared of beetroot, I'm sure."
+]
+},
+"leave/at/the-white-cathedral": {
+"man": [
+"Plain walls, plain benches. I fear for their porridge."
+],
+"woman": [
+"A white cathedral like a scrubbed kitchen, and nothing cooking. Eerie."
+]
+},
+"leave/at/the-wild-orchard": {
+"man": [
+"Fruit rotting in the lanes! Fetch sugar, fetch jars, run!"
+],
+"woman": [
+"That village grew russets. Nobody hurt a russet tree, please."
+]
+},
+"leave/at/the-windmill-plain": {
+"man": [
+"Old windmills grind flour slowly. It stays cool. Mmm, proper loaves!"
+],
+"woman": [
+"Knights near a flour mill! Mind the sacks, you tin men!"
+]
+},
+"leave/at/the-winter-dens": {
+"man": [
+"Fire hall, furs, a haunch turning all night. Wolfkin live well."
+],
+"woman": [
+"Low wolfkin tunnels, and I had two breakfasts. Push me, somebody!"
+]
+},
+"leave/at/the-winter-palace": {
+"man": [
+"Red palace, snowy courtyard, hotpot bubbling. Guards, may we sit?"
+],
+"woman": [
+"Emperors sent runners for fresh tangerines. In winter, to that palace!"
+]
+},
+"leave/at/the-wishing-well": {
+"man": [
+"My wish for the well? Ripe tomatoes in midwinter."
+],
+"woman": [
+"I wished in a well for second helpings. It worked."
+]
+},
+"leave/at/the-witch-hunters-fort": {
+"man": [
+"Four chimneys and no smell of baking. That fort worries me."
+],
+"woman": [
+"Witch hunters came for my old cook's herb shelf. Only herbs!"
+]
+},
+"leave/at/the-witch-woods": {
+"man": [
+"Save the witches! Who else knows what wood sorrel's for?"
+],
+"woman": [
+"Bubbling pots! Witches, is that nettle? Might I suggest cream?"
+]
+},
+"leave/at/the-witches-mountain": {
+"man": [
+"Bonfires on a mountaintop and no sausages? Witches, I'm disappointed."
+],
+"woman": [
+"Who's seasoning the cauldrons on that witches' mountain? Not devils!"
+]
+},
+"leave/at/the-witchs-swamp": {
+"man": [
+"Chicken legs on a hut! No, I'm not hungry. I'm not."
+],
+"woman": [
+"Hands in the mud, keep off my drumsticks!"
+]
+},
+"leave/at/the-wizards-tower": {
+"man": [
+"Wizard, is one of your machines an egg timer?"
+],
+"woman": [
+"A moving stair should deliver dinner. Wizard, you've missed something!"
+]
+},
+"leave/at/the-wolf-den": {
+"man": [
+"I don't trust tea made from a wolf den's pool."
+],
+"woman": [
+"Wolf den, bones all over. My first kitchen looked like that."
+]
+},
+"leave/at/the-wolf-gate": {
+"man": [
+"That wolf gate has the right idea. Mouth open, always ready."
+],
+"woman": [
+"Behind that wolf gate, hill olives! Do wolfkin press them?"
+]
+},
+"leave/at/treasure-island": {
+"man": [
+"Coconuts! Look up, you raiders, the treasure's in the palms!"
+],
+"woman": [
+"Hot stones in a treasure hole, pork on top. Mmm!"
 ]
 }
 },

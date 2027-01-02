@@ -281,12 +281,46 @@
 "man": [
 "Off we go! The stew won't wait forever!",
 "Follow me, everybody! I'm full of porridge!",
-"Close together, all of you! It's lonely at the back!"
+"Close together, all of you! It's lonely at the back!",
+"Come on, everybody! My bed's made for when we're back!",
+"Keep walking! If I look back, I'll want to stay!",
+"Onward! I slept so well, I could walk for days!",
+"March! They're keeping my place for me!",
+"Remember the way, everybody! We'll want it coming back!",
+"To the road! I've saved some bread for us to share!",
+"Hurry! I don't want them finding our home first!",
+"It's one fight, then home again! Come on!",
+"Big steps, everyone! I miss the place already!",
+"Let's go! I've left my spoon out for later!",
+"Out we go! Nobody ever used to take me along!",
+"Nice and steady, now! Walk!",
+"Move, friends! We'll sleep close tonight and keep warm!",
+"Let's march! I get so cosy, I forget there's work!",
+"Hup, hup! Why would anybody live out there?",
+"March, friends! Two meals a day, I've strength to spare!",
+"Gently does it, off we go! Running only makes you hungry!"
 ],
 "woman": [
 "This way, everybody! Sooner there, sooner supper!",
 "Come on, all of you! I've been told to lead!",
-"March, please! I'll go easy on the hills!"
+"March, please! I'll go easy on the hills!",
+"Ready, everybody? I want to be snug in my cell again!",
+"Start walking! I'll find us somewhere dry to sleep!",
+"Walk on! I've done colder roads on an empty belly!",
+"Move, please! Standing at the gate makes me homesick!",
+"Who's hungry already? March, and we'll eat at the first stop!",
+"Hurry, everybody! I don't like being away for long!",
+"Let's get going! I sleep best after a long walk!",
+"On we go! My brother never had company this good!",
+"Stay on the road, all of you! It leads back here!",
+"Why so slow? They've trusted us with this!",
+"Feet moving! Nobody gets left out there, not with me!",
+"Away we go! They feed us, so let's fight well!",
+"March close to me! I still hate an empty road!",
+"Forward! I'd hate anybody to think I'd run off!",
+"March, and keep your feet dry! Wet toes ruin sleep!",
+"Step out, everybody! The fort's in good hands, don't fret!",
+"Hum along with me and walk! I hum when I'm well fed!"
 ]
 },
 "out/It could get rough | Some risk of getting hurt": {
@@ -7109,6 +7143,2886 @@
 "woman": [
 "If a beast frets, I'll sit by it. It'll settle.",
 "Visitors pay to see the beasts? I'd watch for nothing."
+]
+},
+"leave/at/skull-island": {
+"man": [
+"Who'd live on Skull Island, with warm beds over here?"
+],
+"woman": [
+"A jungle island? I'd miss my straw by noon."
+]
+},
+"leave/at/the-abyss": {
+"man": [
+"Red fog all day? My little corner's never looked nicer."
+],
+"woman": [
+"No bottom to the Abyss? I do like a floor."
+]
+},
+"leave/at/the-alchemists-laboratory": {
+"man": [
+"Don't let any slimes drip in the soup pot!"
+],
+"woman": [
+"Broken glass, slimy shelves. Did nobody love that laboratory?"
+]
+},
+"leave/at/the-ancestor-mound": {
+"man": [
+"Bones get a whole mound? I only need a corner."
+],
+"woman": [
+"Wipe your feet at the mound. It's somebody's home."
+]
+},
+"leave/at/the-ancestors-hunting-grounds": {
+"man": [
+"Endless grass! Think how much bedding that'd make."
+],
+"woman": [
+"Glowing herds, always running. Has nobody built them a barn?"
+]
+},
+"leave/at/the-ant-fort": {
+"man": [
+"Ants all sleep in one heap. Sounds warm to me."
+],
+"woman": [
+"Ant holes in every wall? Think of the draughts!"
+]
+},
+"leave/at/the-ash-waste": {
+"man": [
+"I've broken rocks hungry. Somebody feed the ash captives!"
+],
+"woman": [
+"Could the ash captives come home with us? There's straw."
+]
+},
+"leave/at/the-auction-house": {
+"man": [
+"Bid on a rug, would you? My floor'd love one."
+],
+"woman": [
+"If the auctioneer asks, I'm already taken!"
+]
+},
+"leave/at/the-bamboo-forest": {
+"man": [
+"A teahouse in the bamboo! Do they do dumplings?"
+],
+"woman": [
+"I'd love one bamboo shoot, to grow in my corner."
+]
+},
+"leave/at/the-beacon-tower": {
+"man": [
+"A beacon that size, and nobody sleeping beside it?"
+],
+"woman": [
+"Is a spirit's blue fire cold? Ours is better, then."
+]
+},
+"leave/at/the-bear-temple": {
+"man": [
+"Moss on a bear temple! Softer than any pillow I've had."
+],
+"woman": [
+"The temple beasts have their den. I've got mine."
+]
+},
+"leave/at/the-bell-temple": {
+"man": [
+"We've one bell for meals. They've got a whole hill!"
+],
+"woman": [
+"How does anybody nap in that temple, with the bells?"
+]
+},
+"leave/at/the-besieged-city": {
+"man": [
+"Burning roofs! I know what losing a roof is. Hurry!"
+],
+"woman": [
+"That city's been shut in hungry. They can have my bread."
+]
+},
+"leave/at/the-black-courthouse": {
+"man": [
+"If the judge gives me life, can I serve it here?"
+],
+"woman": [
+"Judge, I'm already locked up! Ask anyone!"
+]
+},
+"leave/at/the-black-iron-keep": {
+"man": [
+"A demon's forge! I'd sleep right up against it."
+],
+"woman": [
+"Spikes all over a keep? Where do you lean back?"
+]
+},
+"leave/at/the-black-woods": {
+"man": [
+"A hunting lodge! It'll have a proper hearth, surely?"
+],
+"woman": [
+"I slept in black pines once. Never again, thank you."
+]
+},
+"leave/at/the-blood-cellars": {
+"man": [
+"A coffin, with the lid down? No, I need air."
+],
+"woman": [
+"Do cellar vampires really sleep all day? Nobody wakes them?"
+]
+},
+"leave/at/the-blossom-temple": {
+"man": [
+"Cherry trees! Will there be cherries too?"
+],
+"woman": [
+"I'm stuffing my pillow with cherry petals!"
+]
+},
+"leave/at/the-blue-grotto": {
+"man": [
+"Is that blue water warm? I'd love a soak."
+],
+"woman": [
+"Sea caves! I'll be damp till I'm back by our fire."
+]
+},
+"leave/at/the-boar-racetrack": {
+"man": [
+"Boars run their race and trot back to the pen. Clever."
+],
+"woman": [
+"Giant boars! I'll scratch their backs through the pen."
+]
+},
+"leave/at/the-boarded-up-church": {
+"man": [
+"They nailed themselves into that church? They must've liked it."
+],
+"woman": [
+"Boarded windows! No draughts in that church, at least."
+]
+},
+"leave/at/the-boat-town": {
+"man": [
+"A house that floats off while you sleep? Not for me!"
+],
+"woman": [
+"Do boat folk get rocked to sleep? How lovely."
+]
+},
+"leave/at/the-boiling-lake": {
+"man": [
+"You could cook turnips in that lake. Did you know?"
+],
+"woman": [
+"Steaming lake! Could I dip my feet at the edge?"
+]
+},
+"leave/at/the-border-wall": {
+"man": [
+"I crossed a snowy pass once. Nobody was waiting."
+],
+"woman": [
+"One big iron gate, shut tight. They must sleep so well!"
+]
+},
+"leave/at/the-brewery-town": {
+"man": [
+"Beer town! One small mug and I'm asleep, mind."
+],
+"woman": [
+"Loud beer halls? I like hearing my mouse come out."
+]
+},
+"leave/at/the-burial-mounds": {
+"man": [
+"Burial mounds standing open? I'll shut the doors for them."
+],
+"woman": [
+"Skeletons, you've got lovely dry graves! Why go out?"
+]
+},
+"leave/at/the-buried-colossus": {
+"man": [
+"Lost in the desert, that bronze giant? Nobody came looking?"
+],
+"woman": [
+"Doors inside a bronze man? Which one's the kitchen?"
+]
+},
+"leave/at/the-burned-wizards-college": {
+"man": [
+"Did the wizards lose their beds in that fire?"
+],
+"woman": [
+"Spells still sparking? Somebody should've banked that college down."
+]
+},
+"leave/at/the-burning-forest": {
+"man": [
+"I've been cold enough. A burning forest? I'm coming!"
+],
+"woman": [
+"I used to beg for firewood. Now a whole forest's burning!"
+]
+},
+"leave/at/the-cage-temple": {
+"man": [
+"Open the temple cages, and ask if they've eaten!"
+],
+"woman": [
+"Hung up in cages? Ours have straw and a floor!"
+]
+},
+"leave/at/the-canal-palaces": {
+"man": [
+"Canals at the door? My bed's drier than a prince's."
+],
+"woman": [
+"Canals lapping at the stairs? I've got my own drip, thanks."
+]
+},
+"leave/at/the-candy-land": {
+"man": [
+"Is there any soup in candy land?"
+],
+"woman": [
+"I'll save a gingerbread tile for whoever has the keys!"
+]
+},
+"leave/at/the-canyon-lands": {
+"man": [
+"Lose me in the canyons, and I'll walk myself home."
+],
+"woman": [
+"Canyon caves! I wintered in a cave. You can keep it."
+]
+},
+"leave/at/the-captured-fort": {
+"man": [
+"Greenskins running a fort? Have they even got a cook?"
+],
+"woman": [
+"Imagine orcs taking our fort! I'd have to move."
+]
+},
+"leave/at/the-caravan-pass": {
+"man": [
+"They put butter in the tea at that pass! Butter!"
+],
+"woman": [
+"Always crossing that pass, traders. Haven't they got homes?"
+]
+},
+"leave/at/the-carved-cliffs": {
+"man": [
+"Carved into a cliff, out in all weathers? Poor monsters."
+],
+"woman": [
+"Gorge gargoyles, don't wake up on our account!"
+]
+},
+"leave/at/the-catacombs": {
+"man": [
+"Skulls stacked to the roof! We've loads more room here."
+],
+"woman": [
+"All in together down the catacombs. Never lonely, I suppose."
+]
+},
+"leave/at/the-cathedral-spires": {
+"man": [
+"Cathedrals are freezing. I slept in a porch once."
+],
+"woman": [
+"One look at the coloured windows, then I'd like my bed."
+]
+},
+"leave/at/the-cave-of-wonders": {
+"man": [
+"Somebody else have the lamp. I've had my luck."
+],
+"woman": [
+"Only jewels on the trees? Not one pear?"
+]
+},
+"leave/at/the-charcoal-woods": {
+"man": [
+"I slept against a charcoal mound one winter. Woke up all soot."
+],
+"woman": [
+"One sack of that charcoal would last our hearth ages."
+]
+},
+"leave/at/the-city-of-gears": {
+"man": [
+"Gears turning down your street, all hours? Who gets any sleep?"
+],
+"woman": [
+"Clockwork never sits down to eat. I'd hate that."
+]
+},
+"leave/at/the-city-of-gold": {
+"man": [
+"Gold doors? Mine's plain, and it shuts beautifully."
+],
+"woman": [
+"Gold all over the city? I starved beside rich folk's gold."
+]
+},
+"leave/at/the-city-of-hell": {
+"man": [
+"Well, nobody in hell's got cold feet."
+],
+"woman": [
+"All stairs and towers, hell. Where do they sit down?"
+]
+},
+"leave/at/the-clay-army-tomb": {
+"man": [
+"Clay soldiers, still waiting to be told! I'd wait, too."
+],
+"woman": [
+"Somebody painted a face on each clay soldier. That's care."
+]
+},
+"leave/at/the-clay-pits": {
+"man": [
+"Clay men with no legs yet? Who knocked off early?"
+],
+"woman": [
+"Wet clay! I could make myself a soup bowl."
+]
+},
+"leave/at/the-cliff-city": {
+"man": [
+"Up a ladder to bed? My knees wouldn't have it."
+],
+"woman": [
+"How do cliff folk get hot soup up the ladders?"
+]
+},
+"leave/at/the-cliff-watchtowers": {
+"man": [
+"A bed in a cliff watchtower? The wind'd have my straw!"
+],
+"woman": [
+"I'll cross your high bridges, but I'm coming back over!"
+]
+},
+"leave/at/the-cloud-monastery": {
+"man": [
+"Above the clouds? You'd never smell our kitchen from there."
+],
+"woman": [
+"Imagine climbing to that monastery every time you wanted bed!"
+]
+},
+"leave/at/the-cold-morgue": {
+"man": [
+"Bare stone tables? Even the dead deserve a mattress."
+],
+"woman": [
+"If I doze off in the morgue, don't cover me!"
+]
+},
+"leave/at/the-court-of-heaven": {
+"man": [
+"Marble thrones! Is there no cushion in all heaven?"
+],
+"woman": [
+"Tell heaven I'm not ready! I've got it nice here."
+]
+},
+"leave/at/the-crossroads": {
+"man": [
+"At my last crossroads, I walked straight into you lot. Lucky!"
+],
+"woman": [
+"An inn with a gallows outside? I'd not sleep a wink."
+]
+},
+"leave/at/the-crusade-camp": {
+"man": [
+"Burning books, and not to keep warm? What for, then?"
+],
+"woman": [
+"Chapels on wheels! Why can't crusaders settle down?"
+]
+},
+"leave/at/the-crypt": {
+"man": [
+"No pillows for the stone knights? My neck aches for them."
+],
+"woman": [
+"Thick walls, no wind. It's a nice crypt, really."
+]
+},
+"leave/at/the-crystal-caves": {
+"man": [
+"Bright caves? I like mine dim, for sleeping."
+],
+"woman": [
+"I'd love one small crystal to put by my bed."
+]
+},
+"leave/at/the-cult-leaders-manor": {
+"man": [
+"Salons, gardens, servants. What was that cult short of?"
+],
+"woman": [
+"Is there a hedge shaped like a hen? I hope so."
+]
+},
+"leave/at/the-cursed-city": {
+"man": [
+"Cheer up, cursed city! I thought I was cursed, too."
+],
+"woman": [
+"Crooked towers! I like a wall that stands up straight."
+]
+},
+"leave/at/the-cursed-fishing-village": {
+"man": [
+"I know grey fishing villages. Nobody asks you in."
+],
+"woman": [
+"Do they still make fish stew in that cursed village?"
+]
+},
+"leave/at/the-dark-carnival": {
+"man": [
+"A carousel only goes round. I'd sooner go home."
+],
+"woman": [
+"Do the carnival folk sleep in tents? Brr, no."
+]
+},
+"leave/at/the-dark-convent": {
+"man": [
+"Nuns had to ask for their cells. I just got one!"
+],
+"woman": [
+"Who takes the sisters their soup, with vampires about?"
+]
+},
+"leave/at/the-dark-elf-city": {
+"man": [
+"Dark elf city? My eyes are used to dim. Follow me!"
+],
+"woman": [
+"Soft purple lamps... I'd doze off in the street."
+]
+},
+"leave/at/the-dead-village": {
+"man": [
+"Boards on every farmhouse. Did they run out of food?"
+],
+"woman": [
+"Zombies, go home! You had a whole village!"
+]
+},
+"leave/at/the-demon-bazaar": {
+"man": [
+"Anyone for sale to demons, we've got room downstairs!"
+],
+"woman": [
+"Demons buying thralls? What would they even feed us?"
+]
+},
+"leave/at/the-desert-fort": {
+"man": [
+"One fort, miles of sand. Where do they get water?"
+],
+"woman": [
+"No neighbours in the dunes? Who do they chat to?"
+]
+},
+"leave/at/the-desert-inn": {
+"man": [
+"Inns always turned me away. Good thing, with vampires about!"
+],
+"woman": [
+"I've slept in dunes. It beats a vampire's inn."
+]
+},
+"leave/at/the-dragon-graveyard": {
+"man": [
+"Dragon ribs! I'd have sheltered in there, my bad winters."
+],
+"woman": [
+"Every dragon got a tomb? Somebody was fond of them."
+]
+},
+"leave/at/the-dragon-nests": {
+"man": [
+"Baby dragons get fed in the nest? They'll not hurry off."
+],
+"woman": [
+"It's home to somebody, a dragon's nest. Go gently!"
+]
+},
+"leave/at/the-dragon-palace": {
+"man": [
+"Dragon halls that high never get warm. Give me low ceilings."
+],
+"woman": [
+"In that gilded palace, I'd still sit in the kitchen."
+]
+},
+"leave/at/the-dragon-stairs": {
+"man": [
+"A thousand steps up, and then home's all downhill!"
+],
+"woman": [
+"So many guardhouses! One must have a stove lit."
+]
+},
+"leave/at/the-dragons-castle": {
+"man": [
+"The dragon sleeps in the main hall? Nearest the hearth, sensible."
+],
+"woman": [
+"I lived without a roof once. That castle has my sympathy."
+]
+},
+"leave/at/the-dragons-peak": {
+"man": [
+"Who picks bare rock to sleep on? Dragons!"
+],
+"woman": [
+"Alone on a cold peak. I remember. Poor dragon."
+]
+},
+"leave/at/the-dream-temple": {
+"man": [
+"Giant eyes, all shut? We'd better whisper in there."
+],
+"woman": [
+"Pink clouds to lie down in! Wake me for work."
+]
+},
+"leave/at/the-dried-up-sea": {
+"man": [
+"Ships that can't sail off any more? I'd live in one."
+],
+"woman": [
+"The sea went, and the mermen didn't. I understand them."
+]
+},
+"leave/at/the-drowned-temple": {
+"man": [
+"Tide through the bedroom twice a day? Poor mermen!"
+],
+"woman": [
+"Coral all over their walls! I've only got a spider."
+]
+},
+"leave/at/the-drowning-cove": {
+"man": [
+"Steps into the sea? I'll go in to my ankles."
+],
+"woman": [
+"Cultists, out of that cold cove! You'll catch your death!"
+]
+},
+"leave/at/the-drum-temple": {
+"man": [
+"All that good warm hide, stretched over drums? What a waste!"
+],
+"woman": [
+"Do orcs drum all evening? Who gets the babies down?"
+]
+},
+"leave/at/the-dungeons": {
+"man": [
+"Dungeons like that give ours a bad name!"
+],
+"woman": [
+"I'll sit with whoever's locked in down there. Poor loves."
+]
+},
+"leave/at/the-dwarf-city": {
+"man": [
+"One forge lit, and that dwarf city'd be lovely again."
+],
+"woman": [
+"Great big dwarf halls! I'd rattle. I like it small."
+]
+},
+"leave/at/the-dyers-town": {
+"man": [
+"Coloured cloth over every street! Like one big bed curtain."
+],
+"woman": [
+"Would the dyers spare a yellow scrap for my wall?"
+]
+},
+"leave/at/the-egg-beach": {
+"man": [
+"Burrows in the sand? Insects must itch all through bedtime."
+],
+"woman": [
+"Eggs on a cold grey beach? Who's keeping them warm?"
+]
+},
+"leave/at/the-elder-ruins": {
+"man": [
+"Tilted ruins? My bowl would slide right into that crack!"
+],
+"woman": [
+"I'm not napping anywhere near that crack. I roll about."
+]
+},
+"leave/at/the-empty-abbey": {
+"man": [
+"Frost indoors? Ghosts, somebody light the abbey stove!"
+],
+"woman": [
+"Dead, and still at home in their abbey. I'd haunt our kitchen."
+]
+},
+"leave/at/the-empty-village": {
+"man": [
+"A whole village walked out on a hot meal? Why?"
+],
+"woman": [
+"Doors wide open! The villagers' beds will be stone cold."
+]
+},
+"leave/at/the-enchanters-mansion": {
+"man": [
+"Spelled to dance all day? I'd sooner sweep the mansion."
+],
+"woman": [
+"Even kings get taken in that mansion! Are they fed?"
+]
+},
+"leave/at/the-endless-battlefield": {
+"man": [
+"Soldiers, your war can wait! Go and eat something!"
+],
+"woman": [
+"Stop fighting and surrender, soldiers! It went well for me!"
+]
+},
+"leave/at/the-endless-street": {
+"man": [
+"A street with no end? Then which way's home?"
+],
+"woman": [
+"A whole street of houses, and nobody's got a fire going?"
+]
+},
+"leave/at/the-fairy-chimneys": {
+"man": [
+"Little doors in the rocks! Have fairies got little stoves?"
+],
+"woman": [
+"Fairy houses up tall rocks? One floor's plenty for me."
+]
+},
+"leave/at/the-fairy-garden": {
+"man": [
+"Butterflies as big as horses! Who's got the stable?"
+],
+"woman": [
+"One giant petal would do me for a bedspread!"
+]
+},
+"leave/at/the-fairy-woods": {
+"man": [
+"Tiny lanterns in the wood? Somebody's waiting up for somebody."
+],
+"woman": [
+"If a mushroom ring takes me, tell them I'm yours!"
+]
+},
+"leave/at/the-fallen-star": {
+"man": [
+"You'll get used to it down here, star!"
+],
+"woman": [
+"Does it give off any heat, that purple rock?"
+]
+},
+"leave/at/the-fallen-tree-city": {
+"man": [
+"A fallen tree that big would feed our stove for ever!"
+],
+"woman": [
+"I'd polish that fallen tree till it shone, end to end."
+]
+},
+"leave/at/the-farmstead": {
+"man": [
+"I scared crows on a farm for crusts. Mend that fence!"
+],
+"woman": [
+"If a lamb's lost its barn, it can share my straw."
+]
+},
+"leave/at/the-festival-village": {
+"man": [
+"Gifts at every door! What do spirits like, buns?"
+],
+"woman": [
+"You dance round the maypole. I'll mind everybody's coats."
+]
+},
+"leave/at/the-field-of-swords": {
+"man": [
+"Hundreds put down their swords! They found something nicer to do."
+],
+"woman": [
+"Just swords, grass and a chapel? Good spot to sit."
+]
+},
+"leave/at/the-fighting-monks-temple": {
+"man": [
+"Fighting monks sweep their own yard? I'd pass for one!"
+],
+"woman": [
+"All the way down a cliff for milk? Monks can't go out much."
+]
+},
+"leave/at/the-fire-temple": {
+"man": [
+"Nobody lets that temple fire go out! That's real kindness."
+],
+"woman": [
+"I'd mind that temple fire gladly. Give me a stool."
+]
+},
+"leave/at/the-flooded-mangroves": {
+"man": [
+"Huts on tree roots! Does the floor squelch?"
+],
+"woman": [
+"Hang your socks up high in that swamp, everyone!"
+]
+},
+"leave/at/the-flooded-mine": {
+"man": [
+"Rotten ladders, black water. I'm glad I got floors to scrub."
+],
+"woman": [
+"Down the mine, I'll hold the lantern. I'm good at that."
+]
+},
+"leave/at/the-flooded-ruins": {
+"man": [
+"Will that green slime wash out? I've one good shirt."
+],
+"woman": [
+"Slime up to the arches! Somebody stopped sweeping that temple."
+]
+},
+"leave/at/the-flying-castle": {
+"man": [
+"A castle that drifts about? How'd you find your own door?"
+],
+"woman": [
+"Waterfalls off the edge! Give me a castle that sits still."
+]
+},
+"leave/at/the-forbidden-library": {
+"man": [
+"Bending stairs? I can get lost going to the pantry!"
+],
+"woman": [
+"Somebody read me a story from that library! I never had one."
+]
+},
+"leave/at/the-forest-camp": {
+"man": [
+"Tents in rows, meals on time. Soldiers have it nice."
+],
+"woman": [
+"Why do soldiers camp out, with good forts about?"
+]
+},
+"leave/at/the-forest-of-four-seasons": {
+"man": [
+"Winter can keep its bit of that forest. I've had mine."
+],
+"woman": [
+"Four seasons in one wood? Put my stool in autumn."
+]
+},
+"leave/at/the-fountain-of-youth": {
+"man": [
+"No sips of youth! I like you all as you are."
+],
+"woman": [
+"Drink up, you lot! I'd like you looking after me for ages."
+]
+},
+"leave/at/the-frozen-battlefield": {
+"man": [
+"Soldiers frozen where they stood? Did no one call them in?"
+],
+"woman": [
+"All the frozen banners! We could thaw one out for curtains."
+]
+},
+"leave/at/the-frozen-fjord": {
+"man": [
+"Boats stuck in the ice! That's them in till spring. Lucky."
+],
+"woman": [
+"Mermen, what do you eat with the fjord frozen over?"
+]
+},
+"leave/at/the-frozen-quarry": {
+"man": [
+"I cut stone in the snow once. No rest, no bread."
+],
+"woman": [
+"Working folk in a snow pit? Shame on you, slavers!"
+]
+},
+"leave/at/the-galley-docks": {
+"man": [
+"Cages waiting on the quay? I waited in one. Hurry!"
+],
+"woman": [
+"Nobody tucks in a galley slave. It isn't right."
+]
+},
+"leave/at/the-gambling-house": {
+"man": [
+"I've nothing to bet, devils, and there's nothing I want!"
+],
+"woman": [
+"Red carpets! Could I take my boots off and just sit?"
+]
+},
+"leave/at/the-garden-of-thralls": {
+"man": [
+"Stood in a garden like statues? I'm a lucky sort of thrall."
+],
+"woman": [
+"Do they at least get to smell the roses?"
+]
+},
+"leave/at/the-genies-palace": {
+"man": [
+"Genie, if you're listening, more of the same!"
+],
+"woman": [
+"My rough hands would snag all the silk in that palace."
+]
+},
+"leave/at/the-ghost-ship": {
+"man": [
+"Ghost sailors, you're in harbour! Get off and rest!"
+],
+"woman": [
+"Torn sails? Good. That ship's going nowhere."
+]
+},
+"leave/at/the-ghost-town": {
+"man": [
+"Creaking doors all over town? I like a door that creaks."
+],
+"woman": [
+"The inn's empty? Not one face by the fire?"
+]
+},
+"leave/at/the-giant-beanstalk": {
+"man": [
+"Did somebody pick the beans? There'd be stew for years!"
+],
+"woman": [
+"Why climb a beanstalk? Everything I need's down here."
+]
+},
+"leave/at/the-giant-birds-nest": {
+"man": [
+"Feathers like boats! Two would stuff my mattress."
+],
+"woman": [
+"Why do chicks fly off, with a nest like that?"
+]
+},
+"leave/at/the-giant-chessboard": {
+"man": [
+"Somebody tells chess pieces where to stand. Sounds restful."
+],
+"woman": [
+"Give me one white square and I'd settle right in."
+]
+},
+"leave/at/the-giant-greenhouse": {
+"man": [
+"Plants pushing the glass out? Somebody never talked to them."
+],
+"woman": [
+"Potted up, watered, sun all day. I'd suit a greenhouse."
+]
+},
+"leave/at/the-giants-bridge": {
+"man": [
+"Rooms inside the bridge! I only had the arch below one."
+],
+"woman": [
+"A gatehouse at each end! Somebody always sees you safely in."
+]
+},
+"leave/at/the-giants-castle": {
+"man": [
+"Giants' tables! Think of the crumbs that fall off."
+],
+"woman": [
+"Huts on a giant's floor? That tribe's no fool."
+]
+},
+"leave/at/the-gladiator-school": {
+"man": [
+"Gladiators get a room and meals. But all that hitting!"
+],
+"woman": [
+"Me, in a gladiator school? I'd sooner peel your onions."
+]
+},
+"leave/at/the-glass-desert": {
+"man": [
+"Green glass everywhere! Is there nowhere soft to sit down?"
+],
+"woman": [
+"Nothing grows on glass. Why would a dragon want that?"
+]
+},
+"leave/at/the-glass-palace": {
+"man": [
+"A glass palace? Everyone'd see me snoring!"
+],
+"woman": [
+"I like a good thick wall. Glass would fret me."
+]
+},
+"leave/at/the-goblin-caves": {
+"man": [
+"Round holes, everyone tucked in. Goblins know how to live."
+],
+"woman": [
+"I get dizzy on goblin bridges. Tell me when to step."
+]
+},
+"leave/at/the-goblin-cliff": {
+"man": [
+"That log wall must be a comfort to them. I love ours."
+],
+"woman": [
+"Crooked huts on a cliff! Do their kettles slide off?"
+]
+},
+"leave/at/the-gold-vaults": {
+"man": [
+"Chests of gold? I've got a spoon. That does me."
+],
+"woman": [
+"Does a dragonkin guard get a chair in that vault?"
+]
+},
+"leave/at/the-golden-dragon-temple": {
+"man": [
+"I'd walk up a volcano for you lot. You feed me."
+],
+"woman": [
+"I wouldn't swap my stool for a golden dragon."
+]
+},
+"leave/at/the-goldsmiths-town": {
+"man": [
+"I swept a goldsmith's floor for crusts. They weighed the dust."
+],
+"woman": [
+"If the goldsmiths ask what I'm worth, say plenty!"
+]
+},
+"leave/at/the-golem-village": {
+"man": [
+"A bench three times my size! I could stretch right out."
+],
+"woman": [
+"Golems, I hear your village is spotless! Well done!"
+]
+},
+"leave/at/the-great-clock": {
+"man": [
+"Gears for floors! Where would you put a bed down?"
+],
+"woman": [
+"I don't need the great clock. Somebody always calls me."
+]
+},
+"leave/at/the-great-dam": {
+"man": [
+"That dam keeps the river in, and it's calm. See?"
+],
+"woman": [
+"Water wheels going round... I'd nod off in there."
+]
+},
+"leave/at/the-great-flower": {
+"man": [
+"Soft pink walls! Mine are stone, but I'm fond of them."
+],
+"woman": [
+"Curled up in a flower till morning! Bees do that, you know."
+]
+},
+"leave/at/the-great-hive": {
+"man": [
+"Everyone works, everyone eats. I like a hive."
+],
+"woman": [
+"Honey in pools! I'd be glad of one spoonful."
+]
+},
+"leave/at/the-great-sphinx": {
+"man": [
+"A stone cat, stretched out in the sun. Best life going."
+],
+"woman": [
+"Sphinx, ask me an easy one! What's for pudding?"
+]
+},
+"leave/at/the-great-steppe": {
+"man": [
+"Miles of steppe, and not one gate to shut? Poor orcs."
+],
+"woman": [
+"Do the boars on that steppe come when they're called? I do."
+]
+},
+"leave/at/the-great-wall": {
+"man": [
+"A wall that long! Somebody's very well looked after."
+],
+"woman": [
+"Which side of the great wall's the inside? I'll have that."
+]
+},
+"leave/at/the-great-warship": {
+"man": [
+"Three decks of cannon! I'd never get my afternoon nap."
+],
+"woman": [
+"Warship sailors share hammocks. I've a bed to myself!"
+]
+},
+"leave/at/the-great-whirlpool": {
+"man": [
+"Tentacles in the water? I'll keep to my wash bucket."
+],
+"woman": [
+"I was having such a nice morning. Now a whirlpool!"
+]
+},
+"leave/at/the-hall-of-heroes": {
+"man": [
+"A feast with no end? When do they wash up?"
+],
+"woman": [
+"Heroes, I'll sit at the end and pass the bread!"
+]
+},
+"leave/at/the-hall-of-sins": {
+"man": [
+"My page of sins? One turnip. I'd say sorry."
+],
+"woman": [
+"All day at desks! Are the clerks let out for lunch?"
+]
+},
+"leave/at/the-hanging-gardens": {
+"man": [
+"Gardens up a hill! I've one weed, and it's doing nicely."
+],
+"woman": [
+"Somebody gets to water all the terraces! What a nice job."
+]
+},
+"leave/at/the-harbour-town": {
+"man": [
+"Rowing next door to borrow an egg! Fancy that."
+],
+"woman": [
+"Streets flooded, so they moved upstairs. I'd have done that."
+]
+},
+"leave/at/the-haunted-castle": {
+"man": [
+"The table's always set? No wonder the ghosts won't go."
+],
+"woman": [
+"I'll help the ghosts clear the feast. They've waited long enough."
+]
+},
+"leave/at/the-haunted-manor": {
+"man": [
+"Buried in their own garden! That family never had to move."
+],
+"woman": [
+"A manor in the fog. I'd have the curtains drawn by four."
+]
+},
+"leave/at/the-hawk-cliffs": {
+"man": [
+"Hawks fly off and come back by themselves. So would I."
+],
+"woman": [
+"Who feeds the hawks up there? That's who they love."
+]
+},
+"leave/at/the-hidden-valley": {
+"man": [
+"Mountains all round the valley! You'd never need a lock."
+],
+"woman": [
+"A green valley tucked inside snowy mountains! Like pie filling."
+]
+},
+"leave/at/the-hillfort": {
+"man": [
+"Painted faces at the gate! Ours could do with one."
+],
+"woman": [
+"I'd wave to the totem poles every time I came in."
+]
+},
+"leave/at/the-hoard-cavern": {
+"man": [
+"Coins for a bed? Somebody show that dragon some straw!"
+],
+"woman": [
+"All that gold, dragon, and nobody to eat breakfast with?"
+]
+},
+"leave/at/the-holy-grotto": {
+"man": [
+"I'm putting my crust on the grotto ledge. I've been lucky."
+],
+"woman": [
+"I've a darned sock for the grotto spirits. Best I've done!"
+]
+},
+"leave/at/the-holy-lake": {
+"man": [
+"Can I light a candle boat to say thanks?"
+],
+"woman": [
+"Candles on the water! I always doze off watching one flame."
+]
+},
+"leave/at/the-hot-springs": {
+"man": [
+"Hot pools, and they get out to fight? Why?"
+],
+"woman": [
+"I had chilblains for years. A hot spring! Oh, my!"
+]
+},
+"leave/at/the-howling-rock": {
+"man": [
+"One howl, and all the pack comes in. That's nice."
+],
+"woman": [
+"Dens in a ring! You could chat to everyone from bed."
+]
+},
+"leave/at/the-hungry-oasis": {
+"man": [
+"Meat-eating plants? Give them mutton and they'll settle."
+],
+"woman": [
+"A pool and some shade! Why must it bite?"
+]
+},
+"leave/at/the-hunting-woods": {
+"man": [
+"Ferns make good bedding. I had two years of them."
+],
+"woman": [
+"Birch woods, birds singing... I'd still be listening for our gate."
+]
+},
+"leave/at/the-hypnotists-temple": {
+"man": [
+"Swing your pendulum at me! I already like being a thrall."
+],
+"woman": [
+"Do they have nice dreams, watching that pendulum?"
+]
+},
+"leave/at/the-ice-caves": {
+"man": [
+"I've wintered on ice. Northerners, you don't have to!"
+],
+"woman": [
+"I'd hang a lamp by the frozen longship, for company."
+]
+},
+"leave/at/the-ice-palace": {
+"man": [
+"Frozen curtains, frozen chairs. Vampires, how do you stand it?"
+],
+"woman": [
+"I had ice on my pillow for years. They built a palace!"
+]
+},
+"leave/at/the-iceberg-sea": {
+"man": [
+"I fished through ice, half starved. Icebergs can keep their fish."
+],
+"woman": [
+"Who pitches a tent among icebergs? Come in, you lot!"
+]
+},
+"leave/at/the-iron-foundry": {
+"man": [
+"Who stirs all the pots of iron? That's a heavy spoon."
+],
+"woman": [
+"Golems never get a tea break in that foundry, I'll bet."
+]
+},
+"leave/at/the-iron-shipyard": {
+"man": [
+"Warships only half built? The shipwrights must love their lunch, too."
+],
+"woman": [
+"All the shavings in that shipyard! Best stuffing there is!"
+]
+},
+"leave/at/the-island-abbey": {
+"man": [
+"Twice a day the tide shuts the abbey in. Bliss."
+],
+"woman": [
+"If the tide keeps us at the abbey, who'll lock my door?"
+]
+},
+"leave/at/the-jarls-hall": {
+"man": [
+"Everyone in one hall, jarl at the top. As it should be."
+],
+"woman": [
+"Grass on the roofs! Snug as moles, I'd say."
+]
+},
+"leave/at/the-jelly-terraces": {
+"man": [
+"Pools of jelly! Is it the eating sort?"
+],
+"woman": [
+"Each jelly's got its own pool. Don't go upsetting them."
+]
+},
+"leave/at/the-jungle-temple": {
+"man": [
+"The temple monkeys will want my bread. They can have half."
+],
+"woman": [
+"Doors like snake mouths? Mine's just a door. I prefer it."
+]
+},
+"leave/at/the-junk-town": {
+"man": [
+"Old doors make good walls. I've lived in worse than junk."
+],
+"woman": [
+"Junk town might have a little shelf for my corner!"
+]
+},
+"leave/at/the-kings-forest": {
+"man": [
+"The king's deer get hay in winter, I hear. Lucky deer."
+],
+"woman": [
+"Belonging to a king! The deer must be so proud."
+]
+},
+"leave/at/the-kings-zoo": {
+"man": [
+"The zoo cages broke, and the beasts stopped on! Of course."
+],
+"woman": [
+"Did the lion have one keeper? It'll be missing them."
+]
+},
+"leave/at/the-labyrinth": {
+"man": [
+"Lost in a maze, with no bell to call you in!"
+],
+"woman": [
+"Trees in the maze! I'd pick one and stop there."
+]
+},
+"leave/at/the-lake-castle": {
+"man": [
+"Holding a sword up all day? Have a rest, lake!"
+],
+"woman": [
+"A small castle, water all round. I'd never go out."
+]
+},
+"leave/at/the-land-of-the-dead": {
+"man": [
+"Some I knew starved. I hope the dead get fed."
+],
+"woman": [
+"White meadows, lanterns... I hope my lot are comfortable there."
+]
+},
+"leave/at/the-lava-caves": {
+"man": [
+"Lava by the stairs! You'd never need to chop logs."
+],
+"woman": [
+"I always said you can't be too hot. Lava, though..."
+]
+},
+"leave/at/the-lighthouse-cliffs": {
+"man": [
+"Gargoyles keep the same spot for years. I'm like that."
+],
+"woman": [
+"Same lighthouse, same lamp, same stairs. What a good life!"
+]
+},
+"leave/at/the-lily-lake": {
+"man": [
+"Lily pads you can lie on! I'd drift off."
+],
+"woman": [
+"Frogs sit on one lily pad all day. Good for them."
+]
+},
+"leave/at/the-locust-village": {
+"man": [
+"Locusts had our field once. I ate bark that year."
+],
+"woman": [
+"They even chewed the roofs? I'll help thatch!"
+]
+},
+"leave/at/the-longhouse-village": {
+"man": [
+"All in one longhouse, elbow to elbow! I'd like that."
+],
+"woman": [
+"Painted door posts! Could I do mine like that?"
+]
+},
+"leave/at/the-longship-graves": {
+"man": [
+"Some mole's got a buried longship to itself! Good for it."
+],
+"woman": [
+"Grass tucked right up to the dragons' chins. Sweet!"
+]
+},
+"leave/at/the-longship-harbour": {
+"man": [
+"Nice grassy boathouses, and they still row off somewhere?"
+],
+"woman": [
+"I'd wave the longships in. Never out."
+]
+},
+"leave/at/the-looted-temple": {
+"man": [
+"I hid in a temple, hungry. I never touched the silver."
+],
+"woman": [
+"Treasure's gone? They've still got walls and a fire."
+]
+},
+"leave/at/the-lost-camp": {
+"man": [
+"Explorers! You had beds already. What were you looking for?"
+],
+"woman": [
+"Even fur tents didn't save them. I'd have shared my corner."
+]
+},
+"leave/at/the-lost-woods": {
+"man": [
+"Lost in the woods? Tell the elves who you belong to!"
+],
+"woman": [
+"I don't need signposts. I know where I live."
+]
+},
+"leave/at/the-lost-world": {
+"man": [
+"Giant beasts in giant ferns? Our rats are plenty for me."
+],
+"woman": [
+"Volcanoes smoking all day! Who's minding them?"
+]
+},
+"leave/at/the-mad-doctors-tower": {
+"man": [
+"I'm in good order, doctor! Look, teeth and all!"
+],
+"woman": [
+"Storms round that tower! I only like storms from indoors."
+]
+},
+"leave/at/the-mammoth-plains": {
+"man": [
+"Tents made of bones? Mine was sacks. I'd have loved bones."
+],
+"woman": [
+"Mammoths go everywhere together. Good. I was years on my own."
+]
+},
+"leave/at/the-marble-baths": {
+"man": [
+"Marble baths? I get the tub last, and it's still lovely."
+],
+"woman": [
+"They stand about in lovely steam all day? Lucky servants!"
+]
+},
+"leave/at/the-masked-town": {
+"man": [
+"All in masks? Who do they save a seat for?"
+],
+"woman": [
+"I know all your faces now. Don't you put masks on!"
+]
+},
+"leave/at/the-melted-city": {
+"man": [
+"Towers run down like candles! Was anybody still indoors?"
+],
+"woman": [
+"Our chimney smokes, but it's never melted. That poor city!"
+]
+},
+"leave/at/the-mermaid-lagoon": {
+"man": [
+"Pearls? I'd rather have a button. Mine's hanging loose."
+],
+"woman": [
+"I'd float in that lagoon till somebody called me for breakfast."
+]
+},
+"leave/at/the-mirror-bazaar": {
+"man": [
+"A different land in every mirror? I've picked mine already."
+],
+"woman": [
+"Has any mirror got our kitchen in it? I'd buy that."
+]
+},
+"leave/at/the-misty-gorge": {
+"man": [
+"Boats up and down that gorge! Where are they all going?"
+],
+"woman": [
+"I'd sit at a cliff house window and count the boats."
+]
+},
+"leave/at/the-misty-lake-isle": {
+"man": [
+"An island, a manor, swans. Vampires don't know they're well off."
+],
+"woman": [
+"Who calls the swans in when it gets misty?"
+]
+},
+"leave/at/the-misty-village": {
+"man": [
+"Ghosts still ring the church bell! You'd miss it, wouldn't you?"
+],
+"woman": [
+"Sweeping your own step for ever? Sounds like heaven to me."
+]
+},
+"leave/at/the-monsters-belly": {
+"man": [
+"Down inside a monster? Well, it'll be snug, I suppose."
+],
+"woman": [
+"Swallowed, ship and all! Did the sailors make themselves comfortable?"
+]
+},
+"leave/at/the-moon-palace": {
+"man": [
+"The moon! Will somebody still save my plate?"
+],
+"woman": [
+"I used to watch the moon from ditches. Fancy going!"
+]
+},
+"leave/at/the-moonlit-forest": {
+"man": [
+"Moon that big, I could darn my socks by it."
+],
+"woman": [
+"Always dark in that forest? Then it's always bedtime!"
+]
+},
+"leave/at/the-moth-temple": {
+"man": [
+"Moths like horses! They must eat a coat a day."
+],
+"woman": [
+"Moths only want to sit near a lamp. So do I."
+]
+},
+"leave/at/the-mountain-altar": {
+"man": [
+"Candles all up a mountain? I find our stairs plenty."
+],
+"woman": [
+"Me, on an altar? Who'd do your scrubbing?"
+]
+},
+"leave/at/the-mountain-herders-village": {
+"man": [
+"Do mountain goats get shut in of an evening? They'd like it."
+],
+"woman": [
+"New woven blankets! Mine's got a hole for my toe."
+]
+},
+"leave/at/the-mountain-of-eyes": {
+"man": [
+"Eyes all over the mountain? I'm used to being watched."
+],
+"woman": [
+"Don't stare, mountain! I'm working, I'm working!"
+]
+},
+"leave/at/the-mountain-of-skulls": {
+"man": [
+"I sit on a bucket. It beats a throne on skulls."
+],
+"woman": [
+"Climb a mountain of skulls to be chief? Who'd want that?"
+]
+},
+"leave/at/the-mushroom-caves": {
+"man": [
+"Fat mushrooms on every wall! Has the cook got butter?"
+],
+"woman": [
+"I lived on cave mushrooms one spring. No more, thanks."
+]
+},
+"leave/at/the-mushroom-forest": {
+"man": [
+"Huts on mushrooms! Do goblins nibble the floor? I would."
+],
+"woman": [
+"A forest that glows! You'd never trip fetching the bucket."
+]
+},
+"leave/at/the-necromancers-tower": {
+"man": [
+"Necromancer, put them back! They'd only just got comfortable!"
+],
+"woman": [
+"That necromancer works the dead and never feeds them!"
+]
+},
+"leave/at/the-necropolis": {
+"man": [
+"Streets and squares, and no baker? I'd complain, skeletons."
+],
+"woman": [
+"City of tombs, and nobody moves away. They must like it."
+]
+},
+"leave/at/the-night-market": {
+"man": [
+"Lanterns, silk, crowds... I'd be yawning by eight."
+],
+"woman": [
+"I've a comb already. At that market I'll just look."
+]
+},
+"leave/at/the-occupied-town": {
+"man": [
+"Are the soldiers feeding that town? You have to feed folk!"
+],
+"woman": [
+"Being taken isn't so bad, townsfolk, if they're kind!"
+]
+},
+"leave/at/the-ogre-bridge": {
+"man": [
+"Bones in heaps by the bridge? Ogres, have a good tidy!"
+],
+"woman": [
+"Ogre dens get the river damp. I know that cough."
+]
+},
+"leave/at/the-old-aqueduct": {
+"man": [
+"Cottages tucked in beneath old arches! That's how to live."
+],
+"woman": [
+"Knights, don't you turn anybody out of the aqueduct cottages!"
+]
+},
+"leave/at/the-old-asylum": {
+"man": [
+"Locked in's no bother with kind keepers. Has that asylum any?"
+],
+"woman": [
+"Nobody visits the asylum folk? I'd go every week."
+]
+},
+"leave/at/the-old-colosseum": {
+"man": [
+"Arena folk get cheered for bleeding? I got cheered for pie."
+],
+"woman": [
+"Whoever's caged at that arena wants feeding, beast or not."
+]
+},
+"leave/at/the-old-gods-shrine": {
+"man": [
+"Nobody visits, old gods? I'll come and pull your weeds."
+],
+"woman": [
+"Stone foxes, still waiting by the stair? Good foxes!"
+]
+},
+"leave/at/the-old-graveyard": {
+"man": [
+"Read me the crooked gravestones, somebody. I never learned letters."
+],
+"woman": [
+"A crowded graveyard's best. You'd know all your neighbours."
+]
+},
+"leave/at/the-old-hospital": {
+"man": [
+"I was ill in a hedge. They had a hospital, lucky things!"
+],
+"woman": [
+"Zombies, hop back into bed! I'll do your pillows!"
+]
+},
+"leave/at/the-old-museum": {
+"man": [
+"Marble heroes never have to go out fighting. Good for them."
+],
+"woman": [
+"Dusty bones, dusty cases. Hand me a cloth, museum!"
+]
+},
+"leave/at/the-old-noble-quarter": {
+"man": [
+"Rich folk's mansions fell in, and I'm the snug one!"
+],
+"woman": [
+"I begged at mansions once. Now even their roses are dead."
+]
+},
+"leave/at/the-old-observatory": {
+"man": [
+"Who needs a telescope? I can see all I want from here."
+],
+"woman": [
+"That telescope could find our chimney, I bet!"
+]
+},
+"leave/at/the-orc-fortress": {
+"man": [
+"See? Even orcs want a good big gate round them!"
+],
+"woman": [
+"Somebody sewed all the orcs' banners. I hope they got thanked."
+]
+},
+"leave/at/the-outlaw-fort": {
+"man": [
+"Outlaws have a solid stone roof! Why go out stealing?"
+],
+"woman": [
+"I stole when I was starving. Have the outlaws eaten?"
+]
+},
+"leave/at/the-outlaw-ruins": {
+"man": [
+"Come up out of the cellars, outlaws! Being caught isn't bad!"
+],
+"woman": [
+"Sailcloth for a roof? I tried that. It blew away."
+]
+},
+"leave/at/the-overgrown-city": {
+"man": [
+"A tree up through your house? Handy for hanging coats."
+],
+"woman": [
+"Flowers on every wall! I've only got moss. I like moss."
+]
+},
+"leave/at/the-pagoda-ruins": {
+"man": [
+"Dozens of pagodas? I could dust one a day."
+],
+"woman": [
+"Pagodas don't fall all at once. Somebody stopped mending."
+]
+},
+"leave/at/the-painted-caves": {
+"man": [
+"Painted caves! I scratched a duck on my wall."
+],
+"woman": [
+"They hunted, ate and painted the cave. What else is there?"
+]
+},
+"leave/at/the-peak-shrine": {
+"man": [
+"All that flapping on the peak? I thought it was washing."
+],
+"woman": [
+"I'm tying up a prayer flag for our cook!"
+]
+},
+"leave/at/the-petrified-forest": {
+"man": [
+"I've had a log for a pillow. Never a stone one!"
+],
+"woman": [
+"I lived off a forest. You can't live off a stone one."
+]
+},
+"leave/at/the-pharaohs-tomb": {
+"man": [
+"Gold in your tomb, pharaoh? One good pillow'd do me."
+],
+"woman": [
+"Did the pharaoh's servants like it in there?"
+]
+},
+"leave/at/the-pirate-cove": {
+"man": [
+"I nearly went for a pirate. Too hungry to climb aboard."
+],
+"woman": [
+"All that pirate singing! Somebody must know a lullaby."
+]
+},
+"leave/at/the-plague-city": {
+"man": [
+"They shut the plague gates and went off? Nobody looked in?"
+],
+"woman": [
+"I lay sick once, and nobody knocked. Poor plague city."
+]
+},
+"leave/at/the-plague-pits": {
+"man": [
+"They nearly tipped me in a pit like that. Too early!"
+],
+"woman": [
+"No burial pit for me! I want a spot by our wall."
+]
+},
+"leave/at/the-possessed-town": {
+"man": [
+"Chairs floating off? I like mine on the floor."
+],
+"woman": [
+"I can't read red signs. Tell me if one says run!"
+]
+},
+"leave/at/the-princes-palace": {
+"man": [
+"Fountains going all hours? I'd be up and down to the bucket."
+],
+"woman": [
+"Blue tiles! Imagine scrubbing something that pretty."
+]
+},
+"leave/at/the-princesss-tower": {
+"man": [
+"Princess, is your keeper kind? That's what counts."
+],
+"woman": [
+"Roses at the window, and meals sent up? Lucky princess!"
+]
+},
+"leave/at/the-prison-island": {
+"man": [
+"Inquisitors run that prison? I'd ask to be sent back here."
+],
+"woman": [
+"I wouldn't last on a prison island. Ours has spoilt me."
+]
+},
+"leave/at/the-prison-pit": {
+"man": [
+"Hundreds locked down one pit! Who learns all their names?"
+],
+"woman": [
+"Does anybody say good morning, going round that prison pit?"
+]
+},
+"leave/at/the-puppet-stage": {
+"man": [
+"Threads, to make thralls dance? You only have to ask me."
+],
+"woman": [
+"Do the puppet thralls get to hear the clapping?"
+]
+},
+"leave/at/the-raided-village": {
+"man": [
+"Pigs running loose! They'll be wanting their sty."
+],
+"woman": [
+"Loose pigs follow whoever hums. I'll hum them back in."
+]
+},
+"leave/at/the-raiders-oasis": {
+"man": [
+"All that loot, and the robbers still sit on sand?"
+],
+"woman": [
+"I'll look after the robbers' camels. Nobody asks a camel."
+]
+},
+"leave/at/the-rat-cellars": {
+"man": [
+"Rats made beds out of rags? Mine was just like it."
+],
+"woman": [
+"Huge rats? Somebody's eating well. I like to see that."
+]
+},
+"leave/at/the-rebuilt-temple": {
+"man": [
+"Do the temple builders get a hot lunch up there?"
+],
+"woman": [
+"Finish your temple, then stop in and enjoy it, cultists!"
+]
+},
+"leave/at/the-red-cathedral": {
+"man": [
+"No faces on the saints? Who looks down kindly at you?"
+],
+"woman": [
+"A church saint watched over me one winter. Who'd cut them?"
+]
+},
+"leave/at/the-red-moon-ballroom": {
+"man": [
+"Dancing till morning? Vampires, take your shoes off and rest!"
+],
+"woman": [
+"No pockets in a ball gown. Where does my bread go?"
+]
+},
+"leave/at/the-river-banks": {
+"man": [
+"Beavers build it, then they stop in it. Clever animals."
+],
+"woman": [
+"River mud! I'll do everybody's boots when we're back."
+]
+},
+"leave/at/the-river-barges": {
+"man": [
+"Silk cabins! Do the rowers get so much as a cushion?"
+],
+"woman": [
+"I'd row for you lot any day. For golden barges, no."
+]
+},
+"leave/at/the-river-crossing": {
+"man": [
+"A wall on each bank! Each lot could stop in theirs."
+],
+"woman": [
+"They tied boats into a bridge? Good. Now they can't wander."
+]
+},
+"leave/at/the-river-of-the-dead": {
+"man": [
+"Skeletons won't get in the ferries? I wouldn't either."
+],
+"woman": [
+"Do the skeletons on that shore know who's fetching them?"
+]
+},
+"leave/at/the-road-of-shrines": {
+"man": [
+"I'll say thank you at every shrine. It'll take all day."
+],
+"woman": [
+"Hang a cage over a drop? Inquisitors have no manners."
+]
+},
+"leave/at/the-robbed-crypt": {
+"man": [
+"Robbing tombs? I was starving, and I never did that."
+],
+"woman": [
+"They broke the crypt roof! Now the rain gets in."
+]
+},
+"leave/at/the-robbers-woods": {
+"man": [
+"Robbers in the oaks? They can't steal me. I'm owned."
+],
+"woman": [
+"I lived on acorns from an oak wood. Robbers, try stew!"
+]
+},
+"leave/at/the-rolling-town": {
+"man": [
+"Go to bed here, wake up there? Stop that town!"
+],
+"woman": [
+"Orcs take the town along with them? I would, too."
+]
+},
+"leave/at/the-rooftops": {
+"man": [
+"I used to sit on roofs, smelling other folk's suppers."
+],
+"woman": [
+"Washing lines on the roofs! Has anybody taken theirs in?"
+]
+},
+"leave/at/the-ruby-mine": {
+"man": [
+"If I find a ruby, I'm handing it straight to you!"
+],
+"woman": [
+"Ruby pit's all ladders. I'll hold the bottom for you lot."
+]
+},
+"leave/at/the-ruined-baths": {
+"man": [
+"Rugs, lamps, cushions! Catfolk know how to stop in."
+],
+"woman": [
+"A bath full of cushions! I'd never get out."
+]
+},
+"leave/at/the-ruined-castle": {
+"man": [
+"Castle's fallen down, skeletons! You still like it, don't you?"
+],
+"woman": [
+"One castle wall and some ivy? I've lived in that."
+]
+},
+"leave/at/the-ruined-opera-house": {
+"man": [
+"Velvet seats! Wake me when the opera's done."
+],
+"woman": [
+"I never saw an opera. I hum over the dishes."
+]
+},
+"leave/at/the-rune-forest": {
+"man": [
+"Do any of the runes say welcome?"
+],
+"woman": [
+"I'd carve a rune, so I'd know which tree was mine."
+]
+},
+"leave/at/the-sacred-grove": {
+"man": [
+"Nobody chops a tree with a ribbon on. I'd like one."
+],
+"woman": [
+"We won't stop long, spirits! Go back to your trees!"
+]
+},
+"leave/at/the-salmon-river": {
+"man": [
+"Smoked salmon on toast. I dreamt of that for years."
+],
+"woman": [
+"I gutted salmon once, for the heads. Only the heads."
+]
+},
+"leave/at/the-salt-mines": {
+"man": [
+"Salt thralls, you should've been caught by our lot!"
+],
+"woman": [
+"White tunnels, no mice, no moss? I'd be lonely in salt."
+]
+},
+"leave/at/the-sandworm-desert": {
+"man": [
+"Sand that swallows you? I do like our flagstones."
+],
+"woman": [
+"Sandworms only want to be left in bed, I expect."
+]
+},
+"leave/at/the-scarecrow-fields": {
+"man": [
+"Nobody got that corn in? I'd have lived on it."
+],
+"woman": [
+"Scarecrows get a field and a hat. Not bad work."
+]
+},
+"leave/at/the-sea-floor": {
+"man": [
+"Down on the sea floor? Who'll air my mattress?"
+],
+"woman": [
+"Seaweed forests! You can stew seaweed. I have."
+]
+},
+"leave/at/the-sea-fort": {
+"man": [
+"Our fort's got no sea in it. I do appreciate that."
+],
+"woman": [
+"Even the sea wants to get into a fort! I understand."
+]
+},
+"leave/at/the-sea-gods-temple": {
+"man": [
+"I've one thing to tell the sea god. I like land."
+],
+"woman": [
+"Sailors pray to the sea god? For a way back, surely."
+]
+},
+"leave/at/the-sealed-gate": {
+"man": [
+"Now that's a gate! Imagine how safe you'd be."
+],
+"woman": [
+"Nobody's knocked at that great gate in years. Poor machines."
+]
+},
+"leave/at/the-secret-passages": {
+"man": [
+"Peepholes? Somebody looks in on me at bedtime, too."
+],
+"woman": [
+"Hidden passages are where palace servants gossip. I'd love it!"
+]
+},
+"leave/at/the-serpent-cove": {
+"man": [
+"The serpent's having a nap? Then do we have to?"
+],
+"woman": [
+"I always said boats were trouble. Look at that cove!"
+]
+},
+"leave/at/the-sewers": {
+"man": [
+"I've lodged in a sewer. Take the dry ledge!"
+],
+"woman": [
+"I'll heat everybody's bath when we're out of that sewer."
+]
+},
+"leave/at/the-shipwreck-beach": {
+"man": [
+"A wrecked hull makes a good lean-to. I had one."
+],
+"woman": [
+"Load me up with wreck wood! It burns blue, you know."
+]
+},
+"leave/at/the-shuttered-town": {
+"man": [
+"Shutters closed, everyone in. That's a sensible town!"
+],
+"woman": [
+"Garlic on every house! The cooking must smell wonderful."
+]
+},
+"leave/at/the-siege-tunnels": {
+"man": [
+"They dug all that way to get into a castle? Understandable."
+],
+"woman": [
+"I'm good at sitting still. That powder tunnel won't bother me."
+]
+},
+"leave/at/the-silk-ruins": {
+"man": [
+"Lamp thralls, does the one on the couch say thank you?"
+],
+"woman": [
+"Do the lamp holders take turns? You must take turns!"
+]
+},
+"leave/at/the-silver-forest": {
+"man": [
+"White trees, silver leaves. I'd miss the clatter of pans."
+],
+"woman": [
+"Not a sound from the marble angels? I'd talk to them."
+]
+},
+"leave/at/the-sky-isles": {
+"man": [
+"Up on a sky island, who'd hear me call for more?"
+],
+"woman": [
+"One sky island, one hen, me. No, it's too far!"
+]
+},
+"leave/at/the-sky-pirates-port": {
+"man": [
+"Flying ships, and still they come back to a dock! See?"
+],
+"woman": [
+"Sky pirates could go anywhere? I'd go round once and land."
+]
+},
+"leave/at/the-slave-market": {
+"man": [
+"Whoever's sold there, I hope they get somebody like ours."
+],
+"woman": [
+"Strangers gawping into your pen all day? Horrible market!"
+]
+},
+"leave/at/the-slavers-camp": {
+"man": [
+"One well for all the pens? Who fills the cups?"
+],
+"woman": [
+"Desert slavers should come and see how it's done here!"
+]
+},
+"leave/at/the-sleeping-giants": {
+"man": [
+"Giants dozing, trees for a coverlet. I call that a life."
+],
+"woman": [
+"Tiptoe past the giants! I hate being woken, too."
+]
+},
+"leave/at/the-slime-castle": {
+"man": [
+"Jelly in the castle cellars? Where do they put the cheese?"
+],
+"woman": [
+"Nobody cleared that castle's drains, did they? I'd have done it."
+]
+},
+"leave/at/the-slime-swamp": {
+"man": [
+"Narrow planks, bubbling swamp. May I hold your belt?"
+],
+"woman": [
+"I dug swamp peat for my crusts. Never got dry."
+]
+},
+"leave/at/the-slime-town": {
+"man": [
+"Slime from the drains? I slept in gutters. Never that colour!"
+],
+"woman": [
+"I'll go down that slimy street sitting, thank you!"
+]
+},
+"leave/at/the-smiling-town": {
+"man": [
+"They're ordered to smile? I do it without being told."
+],
+"woman": [
+"I smile because there's pudding. What's their reason, that town?"
+]
+},
+"leave/at/the-smugglers-caves": {
+"man": [
+"Smugglers' barrels! Is it pickles? I do hope it's pickles."
+],
+"woman": [
+"Smugglers never get an early bed, do they?"
+]
+},
+"leave/at/the-snowed-in-inn": {
+"man": [
+"I got snowed in alone one winter. They had an inn!"
+],
+"woman": [
+"Snow to the sills and a full larder? Zombies get all the luck."
+]
+},
+"leave/at/the-snowy-pines": {
+"man": [
+"Meat on the drying racks! The wolfkin plan ahead. Good."
+],
+"woman": [
+"Snowy pines! I had a dog to lie against, back then."
+]
+},
+"leave/at/the-soldiers-abbey": {
+"man": [
+"Horses, soldiers, all in one abbey! Plenty of company."
+],
+"woman": [
+"Bunks in the church! You'd hear everybody breathing. I like that."
+]
+},
+"leave/at/the-spice-harbour": {
+"man": [
+"One pinch of that spice in my porridge! Just a pinch."
+],
+"woman": [
+"Heaps of spice! Here I only get to sniff the jar."
+]
+},
+"leave/at/the-spider-caves": {
+"man": [
+"Wrapped up snug till somebody comes? Not by spiders, though!"
+],
+"woman": [
+"Tell the big spiders I'm good to our little one!"
+]
+},
+"leave/at/the-spirit-tree": {
+"man": [
+"Even the spirits picked one tree and settled. See?"
+],
+"woman": [
+"I'd sweep leaves off the tree shrines. Lovely slow job."
+]
+},
+"leave/at/the-standing-stones": {
+"man": [
+"Cultists camp on a damp heath for some stones? My knees!"
+],
+"woman": [
+"Standing stones haven't budged in ages. They've got it right."
+]
+},
+"leave/at/the-star-fort": {
+"man": [
+"Drill in that yard at dawn? I only do buckets."
+],
+"woman": [
+"Cannons at all the star's points! How well looked after!"
+]
+},
+"leave/at/the-star-islands": {
+"man": [
+"Nothing but stars? Where would I stand my bucket?"
+],
+"woman": [
+"Out past the stars? You will fetch me back, won't you?"
+]
+},
+"leave/at/the-statue-garden": {
+"man": [
+"An overgrown maze? Tell me which hedge and I'll start clipping."
+],
+"woman": [
+"A statue waiting for you at each corner? How thoughtful."
+]
+},
+"leave/at/the-stilt-village": {
+"man": [
+"Do stilt huts creak when you roll over?"
+],
+"woman": [
+"Canoes tied up below the huts! Everybody's in, then."
+]
+},
+"leave/at/the-stone-face": {
+"man": [
+"Hundreds of thralls for one stone face? I only black boots."
+],
+"woman": [
+"Ours never wanted a giant stone face. Only potatoes peeled."
+]
+},
+"leave/at/the-stone-giants-harbour": {
+"man": [
+"That giant sees all the boats back in? That's kind."
+],
+"woman": [
+"A harbour giant that never wanders off. I like it."
+]
+},
+"leave/at/the-stone-portals": {
+"man": [
+"Hold my sleeve by the stone gates! I don't want elsewhere."
+],
+"woman": [
+"I've been to other places, fairies. I don't need your gates."
+]
+},
+"leave/at/the-storybook-land": {
+"man": [
+"A paper castle? One leaky roof and you've no bed!"
+],
+"woman": [
+"Does that storybook have one where nobody runs away?"
+]
+},
+"leave/at/the-strangling-jungle": {
+"man": [
+"Being held on to is lovely. Not by a vine, though."
+],
+"woman": [
+"If vines get me, cut quickly! I'm wanted in the kitchen!"
+]
+},
+"leave/at/the-summoning-temple": {
+"man": [
+"Magic circles to call somebody? You just shout down for me."
+],
+"woman": [
+"Demons, what was wrong with where you were?"
+]
+},
+"leave/at/the-sun-forge": {
+"man": [
+"A little sun in a forge! Would it dry my socks?"
+],
+"woman": [
+"Smiths beside a sun all day? Somebody take them a drink!"
+]
+},
+"leave/at/the-sun-pyramid": {
+"man": [
+"Pyramid stairs in that sun? I do ours in the shade."
+],
+"woman": [
+"Cool painted passages! I'd never come out to climb."
+]
+},
+"leave/at/the-sunken-city": {
+"man": [
+"One great bubble over everybody. That's how I think of our fort."
+],
+"woman": [
+"Fish overhead, and you in the dry? Lucky mermen!"
+]
+},
+"leave/at/the-sunken-machines": {
+"man": [
+"You won't put me out in a swamp when I'm rusty?"
+],
+"woman": [
+"Scrape the mud off, and the big machines might cheer up."
+]
+},
+"leave/at/the-swan-lake": {
+"man": [
+"Swans could fly off, and they don't. See? Sensible birds."
+],
+"woman": [
+"Dance on a lake? My feet are for fetching."
+]
+},
+"leave/at/the-tar-pits": {
+"man": [
+"Something lay down in that tar and got too comfortable."
+],
+"woman": [
+"Tar on your boots is my afternoon gone! Go round!"
+]
+},
+"leave/at/the-tea-town": {
+"man": [
+"Teahouses all up the hill? I'd stop at the bottom one."
+],
+"woman": [
+"I make the tea here. Imagine a teahouse pouring for me!"
+]
+},
+"leave/at/the-temple-of-contracts": {
+"man": [
+"I never signed a contract, and look how well I did!"
+],
+"woman": [
+"What do you get for signing, devils? I've got a bed."
+]
+},
+"leave/at/the-temple-of-light": {
+"man": [
+"Sun through a hole in the roof? I had that. Draughty."
+],
+"woman": [
+"Patch your temple roof, celestials! Birds will get in!"
+]
+},
+"leave/at/the-temple-under-the-town": {
+"man": [
+"Go down for potatoes, and there's a temple? What a fright!"
+],
+"woman": [
+"Hundreds of candles for a cult! I manage with a stub."
+]
+},
+"leave/at/the-termite-city": {
+"man": [
+"Don't let a termite ride back with us! My stool's wood."
+],
+"woman": [
+"Teeth like a termite! I'd never have to soak my crusts."
+]
+},
+"leave/at/the-thieves-quarter": {
+"man": [
+"I lay in alleys like that. Folk stepped over me."
+],
+"woman": [
+"Somebody should catch the thieves there. It did me good."
+]
+},
+"leave/at/the-thorn-castle": {
+"man": [
+"They all dozed off in that castle, and nobody shouted?"
+],
+"woman": [
+"Thorns outside, everybody in bed. Perfect castle, I'd say."
+]
+},
+"leave/at/the-thrall-prison": {
+"man": [
+"Bare prison yard? It could do with a geranium."
+],
+"woman": [
+"Nobody's fond of their thralls in that grey prison, are they?"
+]
+},
+"leave/at/the-thunder-temple": {
+"man": [
+"Thunder's lovely with a roof on. That temple's got the idea."
+],
+"woman": [
+"Who polishes the great iron hammer? I hope they're proud."
+]
+},
+"leave/at/the-tide-pools": {
+"man": [
+"Tide pools fed me one summer. Limpets. Very chewy."
+],
+"woman": [
+"That jelly's only waiting for the tide to fetch it."
+]
+},
+"leave/at/the-toll-pass": {
+"man": [
+"Toll? I don't own a coin. I've never missed it."
+],
+"woman": [
+"Open the toll gates, robbers! We're only out for the day!"
+]
+},
+"leave/at/the-tomb-of-traps": {
+"man": [
+"Swinging blades in a tomb? How's anybody to rest?"
+],
+"woman": [
+"We've one loose flagstone. That tomb's nothing but loose flagstones!"
+]
+},
+"leave/at/the-totem-plain": {
+"man": [
+"I crossed a windy plain like that, begging. Not a hedge."
+],
+"woman": [
+"Somebody piled stones there so you'd know you weren't alone."
+]
+},
+"leave/at/the-tournament-town": {
+"man": [
+"At the joust, I'll hold the horses. I like holding horses."
+],
+"woman": [
+"Can the kitchen come too, next time there's a tournament?"
+]
+},
+"leave/at/the-tower-to-heaven": {
+"man": [
+"They stopped building at the clouds? High enough, I'd say."
+],
+"woman": [
+"Up to heaven? It'd be all stairs and no kitchen."
+]
+},
+"leave/at/the-town-on-trial": {
+"man": [
+"Frightened in your own town? I remember that. Hurry!"
+],
+"woman": [
+"I was tried for a loaf. Nobody spoke up. Hurry!"
+]
+},
+"leave/at/the-town-turned-to-stone": {
+"man": [
+"Turned to stone with the pot on? Somebody check the stoves!"
+],
+"woman": [
+"Talk to the stone folk. Nobody talked to me for ages."
+]
+},
+"leave/at/the-toymakers-town": {
+"man": [
+"Somebody winds the toys up each morning. That's love."
+],
+"woman": [
+"I never had a toy. Would the toymakers let me hold one?"
+]
+},
+"leave/at/the-trappers-woods": {
+"man": [
+"Folk caught in snares don't all end up lucky like me."
+],
+"woman": [
+"Anybody in the cage wagons can come and sit by me."
+]
+},
+"leave/at/the-tree-palace": {
+"man": [
+"A palace that's still growing? You'd wake up with more room!"
+],
+"woman": [
+"It took me all spring to grow cress. They grew a palace!"
+]
+},
+"leave/at/the-treetop-village": {
+"man": [
+"Treetop houses? Forget your spoon and it's a long climb."
+],
+"woman": [
+"Round treehouses have no corner! Where would I sit?"
+]
+},
+"leave/at/the-tribes-gathering": {
+"man": [
+"At the tribes' gathering, I'll hold babies. Wrestling's not for me."
+],
+"woman": [
+"I'll wash up for all the tribes! I like a big pile."
+]
+},
+"leave/at/the-tribute-town": {
+"man": [
+"Does the dragon look after that town, for all its gold?"
+],
+"woman": [
+"Belonging to a dragon's no good if it burns your roof!"
+]
+},
+"leave/at/the-troll-caves": {
+"man": [
+"Haystack beds! Now I'm listening. Trolls, I'm coming!"
+],
+"woman": [
+"Troll pots! I could climb right in and scrub."
+]
+},
+"leave/at/the-turret-fort": {
+"man": [
+"Cannons turn round to look at you? I'll say good morning."
+],
+"woman": [
+"Only cannons in that fort? Nobody at all? How lonesome."
+]
+},
+"leave/at/the-turtle-island": {
+"man": [
+"The island swims, and nobody has to pack! Clever turtle."
+],
+"woman": [
+"I'd scratch that turtle's neck. It works so hard."
+]
+},
+"leave/at/the-tusk-fort": {
+"man": [
+"Tusks all round, pointing outwards. They're tucked in safe there."
+],
+"woman": [
+"I carved a spoon out of bone. They carved a fort!"
+]
+},
+"leave/at/the-twisted-forest": {
+"man": [
+"Trees in knots! My back was like that, from digging ditches."
+],
+"woman": [
+"I curl up like that, but tree roots shouldn't."
+]
+},
+"leave/at/the-underground-sea": {
+"man": [
+"A sea indoors! I never thought I'd like a sea."
+],
+"woman": [
+"One evening of glowing fish, then I'd want our lamp."
+]
+},
+"leave/at/the-unicorn-grove": {
+"man": [
+"Would a unicorn follow us back, do you think? There's hay."
+],
+"woman": [
+"Sun, clover, old oaks. The unicorns don't run off either!"
+]
+},
+"leave/at/the-upside-down-castle": {
+"man": [
+"Castle upside down? Think of all the cups that fell!"
+],
+"woman": [
+"Who'd tip a castle over? They'd only just dusted it!"
+]
+},
+"leave/at/the-valley-of-statues": {
+"man": [
+"Stone kings, all in bits. I never wanted to be one."
+],
+"woman": [
+"Kings all in pieces! I'd like ours back in one."
+]
+},
+"leave/at/the-vampires-castle": {
+"man": [
+"My fleas bite less than that castle's vampires, I'll bet!"
+],
+"woman": [
+"The castle's master bites? Ours never has!"
+]
+},
+"leave/at/the-velvet-dungeon": {
+"man": [
+"Don't get ideas from that velvet dungeon! I like ours."
+],
+"woman": [
+"They've got velvet down there. We've got better company."
+]
+},
+"leave/at/the-volcano": {
+"man": [
+"Hot feet over lava? I've had frostbite. I'll take hot."
+],
+"woman": [
+"Rivers of lava! You could bake bread for a town."
+]
+},
+"leave/at/the-wagon-camp": {
+"man": [
+"Penned beasts growl when nobody feeds them. I did."
+],
+"woman": [
+"Pens in the middle, wagons all round? Lucky beasts."
+]
+},
+"leave/at/the-walking-fortress": {
+"man": [
+"A fort that gets up and walks off? Ours wouldn't!"
+],
+"woman": [
+"I tramped the roads for years. Let that poor fortress stop!"
+]
+},
+"leave/at/the-war-beast-caves": {
+"man": [
+"Shut in safe, fed by hand. War beasts have it good."
+],
+"woman": [
+"War beasts only stink because nobody brushes them. Poor lambs."
+]
+},
+"leave/at/the-war-camp-in-the-woods": {
+"man": [
+"I slept in wet hides, goblins. You get used to better."
+],
+"woman": [
+"If we catch you, muddy goblins, there's hot water!"
+]
+},
+"leave/at/the-war-rafts": {
+"man": [
+"A village on a raft? I'd tie it to something."
+],
+"woman": [
+"Have the orcs got a cat on their rafts? You need a cat."
+]
+},
+"leave/at/the-wasp-cliffs": {
+"man": [
+"Paper houses, and the wasps manage? I'd put my foot through."
+],
+"woman": [
+"I shared my crusts with a wasp one autumn. Company."
+]
+},
+"leave/at/the-waterfall-cliffs": {
+"man": [
+"Hear a waterfall from your bed! Raiders don't deserve it."
+],
+"woman": [
+"Waterfalls roar all day. I'd miss hearing the keys jingle."
+]
+},
+"leave/at/the-weapon-forges": {
+"man": [
+"Orcs must need someone to oil all that armour. Soothing work."
+],
+"woman": [
+"Forges out on a mountain? The heat all blows away!"
+]
+},
+"leave/at/the-webbed-forest": {
+"man": [
+"Spider silk by the yard! I'd stuff my boots with it."
+],
+"woman": [
+"I do our cobwebs. That forest wants a longer broom."
+]
+},
+"leave/at/the-white-castle": {
+"man": [
+"Such a fine white castle, and the knights still ride off?"
+],
+"woman": [
+"They've a castle rose garden. I've a pot of parsley. Plenty."
+]
+},
+"leave/at/the-white-cathedral": {
+"man": [
+"A bare white cathedral? Somebody hang up a curtain!"
+],
+"woman": [
+"I know plain church benches. I prayed for the bread."
+]
+},
+"leave/at/the-wild-orchard": {
+"man": [
+"Trees in the houses? You could pick breakfast lying down!"
+],
+"woman": [
+"Even the orchard wanted to come indoors! Of course it did."
+]
+},
+"leave/at/the-windmill-plain": {
+"man": [
+"Windmills stand in one spot all their lives, and look, flour!"
+],
+"woman": [
+"I used to lick the sacks at a windmill. Just dust."
+]
+},
+"leave/at/the-winter-dens": {
+"man": [
+"Furs, low tunnels, one big hearth. Well done, wolfkin!"
+],
+"woman": [
+"Wolfkin dens sound lovely. I won't stop there, though. Promise!"
+]
+},
+"leave/at/the-winter-palace": {
+"man": [
+"All that snowy palace, and I bet the emperor's toes are frozen."
+],
+"woman": [
+"Snowy courtyards! It must be a long trot to the privy."
+]
+},
+"leave/at/the-wishing-well": {
+"man": [
+"I wished in a ditch and got you lot! Skip the well."
+],
+"woman": [
+"Stairs in a well! I make do with a bucket."
+]
+},
+"leave/at/the-witch-hunters-fort": {
+"man": [
+"Witch hunters chased me out of a hayloft. I'm no witch!"
+],
+"woman": [
+"Who'd drag a witch out of her own kitchen? Inquisitors!"
+]
+},
+"leave/at/the-witch-woods": {
+"man": [
+"Witches with their pots on, bothering nobody. Who'd want stakes?"
+],
+"woman": [
+"A witch let me in from the rain. Save them!"
+]
+},
+"leave/at/the-witches-mountain": {
+"man": [
+"Witches round a bonfire on a bald hilltop? No windbreak!"
+],
+"woman": [
+"Devil gets a throne, witches get huts. Do they mind?"
+]
+},
+"leave/at/the-witchs-swamp": {
+"man": [
+"Hens settle if you throw corn. Would that witch's hut?"
+],
+"woman": [
+"Hands reaching out of the mud? I'd put a crust in each."
+]
+},
+"leave/at/the-wizards-tower": {
+"man": [
+"Stairs that move? How would I manage with a tray?"
+],
+"woman": [
+"No wizard's machine had better peel potatoes. That's my job!"
+]
+},
+"leave/at/the-wolf-den": {
+"man": [
+"A wolf that won't leave its den? We'd get on."
+],
+"woman": [
+"Each wolf's got its own little den, dug in. Like us!"
+]
+},
+"leave/at/the-wolf-gate": {
+"man": [
+"In through the wolf's jaws, and you're in. Suits me."
+],
+"woman": [
+"I'll pat the stone wolf's nose. It guards its town well."
+]
+},
+"leave/at/treasure-island": {
+"man": [
+"Dug up an island for treasure, and never planted one potato!"
+],
+"woman": [
+"All that digging for gold? They could've had a lie-down."
 ]
 }
 },

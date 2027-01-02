@@ -34,7 +34,7 @@ P = [
   r('Put in a seat, or lent to a client', 'Sent on a quest', 'own:quest'),
   r('The squad is filled in one press', 'Sent on a quest', '', 1, 'Only one of them speaks.')]),
  ('The shout', 'screens/quest-7-shout.jpg', [
-  r('The first in the squad shouts as they march', LINE, "out/The leader's shout | The front one, as they march", 0, 'The crowd’s cheer after it stays.')]),
+  r('One of the squad shouts as they march', LINE, "out/The shout as they leave | Anybody of the squad", 0, 'The crowd’s cheer after it stays.')]),
  ('The envoy sees them off', 'screens/midquest-13-envoy-speaks.jpg', [
   r('The envoy speaks', None, '', 0, 'Envoys are heard only on their faction’s page.'),
   r('One of the squad answers', LINE, 'envoy/Jarldom envoy | Short and honest')])]),
