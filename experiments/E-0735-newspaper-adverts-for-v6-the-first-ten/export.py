@@ -6,5 +6,7 @@ rows = [(k, make.kind(k), make.T[k][0], f'raw/ink/{k}.webp') for k in make.K] + 
 rows = [r for r in rows if r[0] not in WAIT]; ids = [r[0] for r in rows]; assert len(set(ids)) == len(ids), 'an id is used twice'
 gone = [r[3] for r in rows if not os.path.exists(r[3])]; assert not gone, f'not drawn: {gone}'
 for k, _, _, f in rows: shutil.copyfile(f, f'{A}/{k}.webp')
-json.dump([dict(id=k, kind=n, line=l, picture=f'{k}.webp') for k, n, l, _ in rows], open(f'{A}/newspaper.json', 'w'), indent=1, ensure_ascii=False)
-print({n: sum(r[1] == n for r in rows) for n in ('advert', 'news', 'large')}, 'in', A)
+year = lambda r: r[1] == 'newyear' # a list of their own: only the paper of a year's first week shows them (D-1103 point 4820)
+for name, some in (('newspaper', [r for r in rows if not year(r)]), ('new-year', [r for r in rows if year(r)])):
+    json.dump([dict(id=k, kind='advert' if n == 'newyear' else n, line=l, picture=f'{k}.webp') for k, n, l, _ in some], open(f'{A}/{name}.json', 'w'), indent=1, ensure_ascii=False)
+print({n: sum(r[1] == n for r in rows) for n in ('advert', 'news', 'large', 'newyear')}, 'in', A)
