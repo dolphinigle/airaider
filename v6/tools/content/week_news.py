@@ -145,8 +145,8 @@ def tie(row):
 def rare_find(row):
     if row['thing'] == 'an item':
         return [told('ItemGained', item__star=at_least(4))]
-    # A recruit only at 5 stars (point 4821).
-    return [told('RareFound', star=at_least(5 if RARE[row['thing']] == 'recruit' else 4), find__kind=RARE[row['thing']])]
+    # A recruit and a relic only at 5 stars (points 4821, 4824).
+    return [told('RareFound', star=at_least(4 if RARE[row['thing']] == 'chest' else 5), find__kind=RARE[row['thing']])]
 
 
 def epithet_again(row):

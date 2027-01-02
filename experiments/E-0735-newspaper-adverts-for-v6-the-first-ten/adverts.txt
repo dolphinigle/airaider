@@ -776,7 +776,7 @@ y-old | Old Grudges Buried, Spade Free | a small mound of earth with a broken sw
 ## newyear2
 y-rockets | Rockets, Slightly Damp | two firework rockets standing in a full bucket of water | newyear
 y-garlands | Garlands. The Goat Had Some. | a goat chewing on the end of a long garland of leaves and bows | newyear
-y-small | Small Fireworks for Indoors | a thin stick throwing sparks, standing in a candlestick | newyear
+y-small0 | Small Fireworks for Indoors | a thin stick throwing sparks, standing in a candlestick | unused
 y-bonfire | Bonfire. Bring Old Chairs. | a big bonfire with the legs of broken chairs sticking out of it | newyear
 y-paper | Paper Crown. Rule One Night. | a folded paper crown on a cushion | newyear
 y-punch | Punch Bowl. Find the Bottom. | a huge bowl of punch with a ladle in it and slices of fruit floating on top | newyear
@@ -787,8 +787,8 @@ y-long | Long Speeches Cut Short | a big pair of scissors cutting through a long
 y-sparkling | Sparkling Wine. Mind the Cork. | a bottle with its cork shooting out and foam spraying after it | newyear
 y-new | New Boots for a New Year | a pair of shining tall boots tied together with a big ribbon bow | newyear
 y-diets | Diets Begin Tomorrow. Cake. | a big round cake with one slice cut out of it | newyear
-y-wishing | Wishing Candles, One Breath | a candle just blown out, a long curl of smoke rising from it | newyear
-y-oldcalendars | Old Calendars Burn Well | a thick bundle of papers tied with string, burning in an iron fire basket | newyear
+y-wishing0 | Wishing Candles, One Breath | a candle just blown out, a long curl of smoke rising from it | unused
+y-oldcalendars0 | Old Calendars Burn Well | a thick bundle of papers tied with string, burning in an iron fire basket | unused
 y-fresh | Fresh Start. Soap Included. | a wooden bathtub full of foam, a cake of soap on its rim | newyear
 y-party | Party Hats for Horned Heads | a pointed paper hat with a pompom, a curved horn sticking out through it on each side | newyear
 y-year | Your Year, Read in Tea Leaves | a teacup lying on its side in its saucer, wet tea leaves spilling out | newyear
@@ -798,10 +798,10 @@ y-good | Good Intentions, in Jars | three corked jars with small folded notes in
 y-lastyears | Last Year's Luck, Half Price | a horseshoe broken in two | newyear
 y-doughnuts | Doughnuts. One Has Mustard. | a tall heap of round doughnuts on a plate | newyear
 y-ear | Ear Warmers for Nervous Dogs | a big shaggy dog with a thick knitted cap pulled down over its ears | newyear
-y-rattles | Rattles, Louder Than Last Year | a big wooden ratchet rattle with a handle | newyear
-y-pickled | Pickled Herring for Sore Heads | three rolled herrings on a plate with onion rings | newyear
+y-rattles0 | Rattles, Louder Than Last Year | a big wooden ratchet rattle with a handle | unused
+y-pickled0 | Pickled Herring for Sore Heads | three rolled herrings on a plate with onion rings | unused
 y-barrel | Barrel, Empty Since Midnight | a barrel lying on its side, one last drop falling from its tap | newyear
-y-foundtrousers | Found: Trousers, on the Roof | a pair of trousers hanging over a smoking chimney | newyear
+y-foundtrousers0 | Found: Trousers, on the Roof | a pair of trousers hanging over a smoking chimney | unused
 y-tables | Tables Mended After Dancing | a long table with one broken leg and boot prints on its top | newyear
 ## newyear5
 y-clock | Clock, Always Midnight | a tall standing clock with a plain face, both its hands pointing straight up | newyear
@@ -813,3 +813,10 @@ y-sleep | Sleep While We Push You Home | a handcart with a pillow and a blanket 
 y-resolutions | Resolutions, Used One Week | a crumpled scroll thrown into a woven waste basket | newyear
 y-popped | Popped Buttons Sewn Back On | a bulging waistcoat on a wooden stand, two of its buttons flying off | newyear
 y-ugly | Ugly Vase. It Was a Present. | a fat vase with a scowling face on its side and a big bow round its neck | newyear
+## newyear6
+y-oldcalendars | Old Calendars Burn Well | a long paper sheet ruled into small empty squares, hanging by one corner from a nail, its lower half in flames | newyear
+y-small | Small Fireworks for Indoors | two thin sparklers crossed, each throwing a big star of sparks from its tip | newyear
+y-wishing | Wishing Candles, One Breath | a thick candle in a low dish, its flame blown flat to one side | newyear
+y-rattles | Rattles, Louder Than Last Year | a round wooden hand rattle on a stick with short lines of noise on both sides | newyear
+y-pickled | Pickled Herring for Sore Heads | a tall glass jar packed with small whole fish standing head up | newyear
+y-foundtrousers | Found: Trousers, on the Roof | a pair of trousers with two long legs spread out flat on the slope of a thatched roof | newyear
