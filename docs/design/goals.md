@@ -234,6 +234,7 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 1. Assign a worker to a Morale building
 
 **Rising higher** (hard): after A better life; in order.
+1. Stop serving one good to your mercs. *Turn a good off to save it. You can turn it on again at any time.*
 1. Get a merc to level 7
 1. Get a merc to level 10
 1. Get a merc to level 15

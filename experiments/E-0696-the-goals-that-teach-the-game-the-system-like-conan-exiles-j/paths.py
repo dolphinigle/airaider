@@ -54,7 +54,7 @@ PATHS=[
 ('n2', 'The first winter', 'n1', 0, 1, [('Store enough food before winter', ''), ('Get through winter with nobody hungry', '')]),
 ('n3', 'A better life', 'n6', 0, 0, [('Unlock a new good in a Morale building', 'For example, buy “Fruit Basket” in the Mess Hall. Then produce fruit in the Farm.'), ('Serve five needs of your mercs', ''), ('Get a merc to level 4', '')]),
 ('n5', 'Morale workers', '', 0, 1, [('Buy a worker slot in a Morale building', 'Raise a Morale building to tier II, then buy its worker upgrade, such as “One more: Server”.'), ('Assign a worker to a Morale building', '')]),
-('n4', 'Rising higher', 'n3', 1, 1, [('Get a merc to level 7', ''), ('Get a merc to level 10', ''), ('Get a merc to level 15', ''), ('Get a merc to level 20', '')]),
+('n4', 'Rising higher', 'n3', 1, 1, [('Stop serving one good to your mercs', 'Turn a good off to save it. You can turn it on again at any time.'), ('Get a merc to level 7', ''), ('Get a merc to level 10', ''), ('Get a merc to level 15', ''), ('Get a merc to level 20', '')]),
 ('e1', 'The first recruit', '', 0, 1, [('Reveal a recruit in Fortune', ''), ('Take a recruit into your company', '')]),
 ('e7', 'More recruits', 'e1', 0, 0, [('Build the Hostel', ''), ('Build another Dormitory', ''), ('Grow your company to 6 manpower', '')]),
 ('e2', 'Looking for a skill', 'e7', 0, 0, [('Assign a recruiter to the Hostel', ''), ('Ask for a skill on the Mercs Wanted Sign', '')]),
