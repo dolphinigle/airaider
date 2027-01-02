@@ -36,6 +36,7 @@ One moment of the game said in a few words, large, over the running scene, for a
 | Place | upper third; no plate hangs lower than the heads of the people on the stage |
 | Time | plate opens from its middle at once; most fade from 2.85 s and are gone at 3.4 s; Combat Start is short, 1.95 s; the two that end a quest stay |
 | Figures | 10 to 15 steps a second, like paper on a stick |
+| Whoever rises from behind the plate | starts clear and is solid when it is up (the designer, point 4639), so nobody shows below the plate; E-0791 `fade_in.py` adds it to any new row |
 | Words | dark on a light plate, cream on a dark one; the ink is kept with each plate |
 
 ## Making a new one
