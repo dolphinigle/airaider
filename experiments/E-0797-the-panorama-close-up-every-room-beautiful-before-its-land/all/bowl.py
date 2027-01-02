@@ -5,8 +5,8 @@ G=(4000,-392,1.2); P,sc=see.place(*G)[:2]
 #       SET: row of the picture (0: its middle crest; below 1: that part of its height), its height on the screen at the Gate, size, factor, mirrored copies at the sides; MIST: row, height, thickness; SMALL: the side woods' size
 LANDS={'forest':{'SET':{'back':(150,145,1.45,.04,0),'bowl':(0,262,1.5,.09,0),'r3':(0,310,1.35,.16,1),'r2':(0,362,1.15,.25,1),'r1':(0,425,1.0,.36,1),'woods':(0,480,.78,.5,1)},
 'MIST':{'back':(330,150,.5),'bowl':(420,170,.4),'r3':(480,120,.35),'r2':(560,110,.3),'r1':(640,100,.3),'woods':(760,90,.3)},'SMALL':.58},
-'jungle':{'SET':{'back':(150,120,1.45,.04,0),'bowl':(0,330,1.5,.11,1),'r2':(0,372,1.15,.23,1),'r1':(0,430,1.0,.36,1),'woods':(0,480,.78,.5,1)},
-'MIST':{'back':(420,150,.5),'bowl':(480,150,.4),'r2':(560,110,.35),'r1':(640,100,.3),'woods':(760,90,.3)},'SMALL':.45},
+'jungle':{'SET':{'back':(.25,250,1.0,.04,1),'valley':(.25,250,1.15,.1,1),'ridge':(.45,425,.64,.28,1),'near':(.56,505,.75,.5,1)},   # from the original concept picture (the designer: "original concept art is best"); the first number is a height in the picture
+'MIST':{'back':(330,150,.35),'valley':(430,150,.3),'ridge':(600,100,.25),'near':(740,80,.25)},'ASIDE':{'valley':-150,'back':-60},'SMALL':.45},   # ASIDE: a layer moved along, so that the ziggurat stands in the Gate view
 'riverlands':{'SET':{'back':(0,150,1.5,.04,0),'river':(0,235,1.5,.09,0),'isles':(.635,505,.6,.2,1),'bank':(.65,625,.5,.45,1)},
 'BRIDGE':(.7,1215,260),'COUNTRY':('river',235,1.5,.02,549,.2,690,.5),   # the layer it stands for, the horizon's height on the screen at the Gate, size, the horizon's factor, then page rows and their factors
 'MIST':{'back':(260,120,.45),'river':(420,130,.3),'isles':(640,90,.3),'bank':(700,70,.25)},'SMALL':.45}}
@@ -62,7 +62,7 @@ def top(a): return np.array([(a[:,x,3]>128).argmax() if (a[:,x,3]>128).any() els
 def go(keep=False):   # keep: the near ground as join.py has just joined it from its large pieces
     R=json.load(open(O+'near.json')); L=[]
     for k,(r,px,b,f,m) in SET.items():
-        a=load(k); t=top(a); r=int(r*a.shape[0]) if 0<r<1 else int(np.median(t[len(t)//4:-len(t)//4])) if k!='back' else int(np.percentile(t,10)); h,w=a.shape[:2]; j=b*1672/w; y=(px-P(0,0,f)[1])/sc(f)-r*j; Image.fromarray(a,'RGBA').save(O+f'n-{k}.webp',quality=92,method=4); x=836-w*j/2
+        a=load(k); t=top(a); r=int(r*a.shape[0]) if 0<r<1 else int(np.median(t[len(t)//4:-len(t)//4])) if k!='back' else int(np.percentile(t,10)); h,w=a.shape[:2]; j=b*1672/w; y=(px-P(0,0,f)[1])/sc(f)-r*j; Image.fromarray(a,'RGBA').save(O+f'n-{k}.webp',quality=92,method=4); x=836-w*j/2+LANDS[LAND].get('ASIDE',{}).get(k,0)
         print(k,a.shape,'upper edge rows',t.min(),int(np.median(t)),t.max(),'solid at the bottom',round(float((a[-3:,:,3]>200).mean()),2),'at',round(x),round(y),'size',round(w*j),round(h*j)); W=[{'f':f'n-{k}.webp','at':[round(x,2),round(y,2)],'size':[round(w*j,2),round(h*j,2)],'share':f}]
         W=hi(k,x,y,j,f) or W
         if m:
@@ -70,7 +70,7 @@ def go(keep=False):   # keep: the near ground as join.py has just joined it from
                 g=p['f'].replace('.webp','-m.webp'); Image.open(O+p['f']).transpose(Image.FLIP_LEFT_RIGHT).save(O+g,quality=90,method=4); q=p['at'][0]+p['size'][0]
                 W+=[{**p,'f':g,'at':[2*e-q,p['at'][1]]} for e in(x+.25,x+w*j-.25)]   # mirrored about the layer's left and right end
         for p in W: p['at']=[round(v,3) for v in p['at']]; p['size']=[round(v,3) for v in p['size']]
-        n,e,o=MIST[k]; L+=[{'name':'close' if k in('woods','bank') else 'far' if k=='back' else 'middle','share':f,'under':None,'pieces':W},{'name':'mist','share':f,'foot':round(y+n*j),'high':e,'thick':o}]
+        n,e,o=MIST[k]; L+=[{'name':'close' if k in('woods','bank','near') else 'far' if k=='back' else 'middle','share':f,'under':None,'pieces':W},{'name':'mist','share':f,'foot':round(y+n*j),'high':e,'thick':o}]
     if LANDS[LAND].get('COUNTRY'): L=country(L)
     if keep: L.append(next(l for l in R['layers'] if l['name']=='front'))
     else: f=C.front(LAND,'summer',C.table()['lands'][LAND]); q=1440; f.crop((0,0,3840,q)).save(O+'front-bowl.webp',quality=92,method=4); L.append({'name':'front','share':1,'pieces':[{'f':'front-bowl.webp','at':[-325,-47],'size':[2332,round(q/C.K,3)],'share':1}]})
