@@ -65,6 +65,8 @@ internal sealed partial class Actor : Node2D
     public event Action<string>? Changed;
 
     public Sheet Marks { get; }
+    /// <summary>"people/orc-man/cooking-2".</summary>
+    public string Drawn => _sheet;
     public Around Surround { get; }
     /// <summary>What lies on them and goes where they go.</summary>
     public EffectPlayer Aura { get; } = new() { MostLasting = 2 };
@@ -195,6 +197,9 @@ internal sealed partial class Actor : Node2D
 
     /// <summary>The same from where they will stand, in another picture of a pair.</summary>
     public Vector2 From(Vector2 stands, string pose, Vector2 at) => stands + (at - FeetOf(pose)) * new Vector2(LooksLeft ? -PerPoint : PerPoint, PerPoint);
+
+    /// <summary>How far before their feet all that is painted of them in that picture goes, hands and weapon too: its box ends with its paint.</summary>
+    public float AheadIn(string pose) => Math.Abs(From(Vector2.Zero, pose, new(Marks.Poses[pose].Size[0], 0)).X);
 
     public override void _ExitTree()
     {

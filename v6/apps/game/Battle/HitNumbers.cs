@@ -51,9 +51,9 @@ internal sealed partial class HitNumbers(KitTools kit, BattleStage stage) : Node
         {
             case Acted { Struck.Count: > 0 } acted: Hit(acted.Struck[shown.Number], Element.Of(acted.Element?.Name), acted.IsCritical); break;
             case BombThrown { Struck.Count: > 0 } bomb: Hit(bomb.Struck[shown.Number], Element.Of(bomb.Element.Name), isCritical: false); break;
-            case Healed healed when healed.Hp >= Amount.Of(1): Say($"+{Numbers.Rounded(healed.Hp)}", healed.Who, Least, Heals); break;
-            case Ticked ticked: Say(Numbers.Rounded(ticked.Damage), ticked.Who, Least, new("#6d8f1f")); break;
-            case StruckBack back: Say(Numbers.Rounded(back.Damage), back.Who, Least, Element.Of("physical").Deep); break;
+            case Healed healed when healed.Hp >= Amount.Of(1): Say($"+{Numbers.InFight(healed.Hp)}", healed.Who, Least, Heals); break;
+            case Ticked ticked: Say(Numbers.InFight(ticked.Damage), ticked.Who, Least, new("#6d8f1f")); break;
+            case StruckBack back: Say(Numbers.InFight(back.Damage), back.Who, Least, Element.Of("physical").Deep); break;
         }
     }
 
@@ -89,7 +89,7 @@ internal sealed partial class HitNumbers(KitTools kit, BattleStage stage) : Node
             (_, Match.Resisted) => Resisted,
             _ => Plain,
         };
-        Say(Numbers.Rounded(struck.Damage), struck.Who, size, element.Name == "physical" ? element.Deep : element.Full, isCritical ? kit.Book.Say(Line.Of("battle/critical")) : null, struck.Match);
+        Say(Numbers.InFight(struck.Damage), struck.Who, size, element.Name == "physical" ? element.Deep : element.Full, isCritical ? kit.Book.Say(Line.Of("battle/critical")) : null, struck.Match);
     }
 
     private void Say(string text, Who who, float size, Color rim, string? word = null, Match match = Match.Usual)

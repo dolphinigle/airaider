@@ -11,6 +11,10 @@ internal sealed record Sheet(Sheet.Blow? Attack, Dictionary<string, float[]>? Sh
     internal sealed record Blow(string Way, Flies? Flies, string? Sheds)
     {
         private static readonly HashSet<string> Made = ["arrow", "bolt", "bullet", "spear", "knife", "axe", "star", "stone", "thing"], OnlyFromAWeapon = ["arrow", "bolt", "bullet", "thing"];
+        private static readonly HashSet<string> FromAfar = ["shoot", "throw", "cast", "breathe", "sound", "creature"];
+
+        /// <summary>It is what flies that strikes, not the weapon or the hand.</summary>
+        public bool IsFromAfar => FromAfar.Contains(Way);
 
         /// <summary>
         /// The sheet says what it looks like: "arrow" is an arrow where somebody shoots one, but thrown or cast with magic it is magic in that shape: ice

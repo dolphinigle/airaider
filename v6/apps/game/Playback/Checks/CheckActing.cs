@@ -8,14 +8,15 @@ internal static class CheckActing
 {
     private const double Draws = .24, Footfall = .3;
 
-    public static void Lay(Timeline time, double begins, Actor by, CurioPose pose)
+    /// <param name="flight">So long before a blow lands what they shoot leaves their hand.</param>
+    public static void Lay(Timeline time, double begins, Actor by, CurioPose pose, double flight = 0)
     {
         double[] hits = [.. CheckBeats.Hits.Select(hit => begins + hit)];
         switch (pose)
         {
             case CurioPose.Attack:
                 time.At(begins, () => by.Take("windup"));
-                foreach (double hit in hits) time.At(hit, () => by.Take("attack"));
+                foreach (double hit in hits) time.At(hit - flight, () => by.Take("attack"));
                 foreach (double hit in hits[..^1]) time.At(hit + Draws, () => by.Take("windup"));
                 break;
             case CurioPose.Talk or CurioPose.Angry:

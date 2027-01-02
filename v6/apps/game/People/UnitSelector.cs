@@ -23,6 +23,8 @@ internal sealed partial class UnitSelector(KitTools kit, Seq<Seq<PersonFilter>> 
     private Ornament _sheet = null!;
     private PickerBar _bar = null!;
     private ScrollList _list = null!;
+    private Words? _title;
+    private SignButton? _cross;
     private Seq<Choosable> _all = [], _shown = [];
 
     /// <summary>What it is for. None: that can be seen beside it.</summary>
@@ -48,9 +50,9 @@ internal sealed partial class UnitSelector(KitTools kit, Seq<Seq<PersonFilter>> 
         _list.SetAnchorsPreset(LayoutPreset.FullRect);
         _below.AddChild(_list);
         foreach (Control part in new Control[] { _sheet, _bar, _below }) AddChild(part);
-        if (Title is { } title) Put(new Words(kit, title, TextSize.Heading, Weight.Heavy) { IsSign = true, GivesWay = true }, new(Edge + 4, 8, Wide - 2 * Edge - CrossSide - (Beside?.GetCombinedMinimumSize().X ?? 0) - 24, HeadHigh - 6));
-        if (Beside is { } beside) Put(beside, new(new(Wide - Edge - CrossSide - 10 - beside.GetCombinedMinimumSize().X, 11), beside.GetCombinedMinimumSize()));
-        if (Closes is { } closes) Put(new SignButton(kit, "cross", Line.Of("kit/close"), closes) { CustomMinimumSize = Vector2.Zero }, new(Wide - Edge - CrossSide, 9, CrossSide, CrossSide));
+        if (Title is { } title) AddChild(_title = new(kit, title, TextSize.Heading, Weight.Heavy) { IsSign = true, GivesWay = true });
+        if (Beside is { } beside) AddChild(beside);
+        if (Closes is { } closes) AddChild(_cross = new(kit, "cross", Line.Of("kit/close"), closes) { CustomMinimumSize = Vector2.Zero });
         Resized += Place;
         Place();
         Show(_all, By);
@@ -87,13 +89,20 @@ internal sealed partial class UnitSelector(KitTools kit, Seq<Seq<PersonFilter>> 
     {
         float head = Title is null ? 10 : HeadHigh + 8, crossed = Title is null && Closes is not null ? CrossSide + 8 : 0, list = head + PickerBar.High + 8;
         _sheet.Size = Size;
+        float right = Size.X - Edge;
+        if (_cross is not null)
+        {
+            right -= CrossSide;
+            (_cross.Position, _cross.Size) = (new(right, 9), new(CrossSide, CrossSide));
+        }
+        if (Beside is { } beside)
+        {
+            Vector2 itself = beside.GetCombinedMinimumSize();
+            right -= itself.X + 10;
+            (beside.Position, beside.Size) = (new(right, 11), itself);
+        }
+        if (_title is not null) (_title.Position, _title.Size) = (new(Edge + 4, 8), new(right - Edge - 14, HeadHigh - 6));
         (_bar.Position, _bar.Size) = (new(Edge, head), new(Size.X - 2 * Edge - crossed, PickerBar.High));
         (_below.Position, _below.Size) = (new(Edge, list), new(Size.X - 2 * Edge, Size.Y - list - Edge - Foot));
-    }
-
-    private void Put(Control part, Rect2 where)
-    {
-        AddChild(part);
-        (part.Position, part.Size) = (where.Position, where.Size);
     }
 }
