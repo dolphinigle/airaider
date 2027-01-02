@@ -3,6 +3,7 @@ import json, pathlib, shutil, draw as D
 H = pathlib.Path(__file__).resolve().parent; OUT = pathlib.Path('/mnt/work/airaider/assets/v6/quest-ui/party'); best = {k: f'{s}-{n}' for s, v in D.SHEETS.items() if s[0] != 'F' for n, k in enumerate(v, 1)}
 for s, v in D.FIX.items():
     for n, p in enumerate(v, 1): best[D.PLACE[p]] = f'{s}-{n}'
+best['wolfkin-woman/ranged/bow'] = 'bow-final'  # point 4739: drawn again alone (prompts/arm-bow.txt)
 rows = []; gone = []
 for k in sorted(best):
     who, style = k.split('/', 1); f = OUT / who / (style.replace('/', '-') + '.webp'); src = H / f'raw/cut/{best[k]}.webp'
