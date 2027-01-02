@@ -1,0 +1,38 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The company sets out</title><link rel="stylesheet" href="font.css"><style>
+*{box-sizing:border-box}body{margin:0;background:#1b1512;color:#f2e6cc;font:18px/1.35 G,Georgia,serif;overflow-x:hidden}header{width:min(1300px,94vw);margin:14px auto 10px;display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center}h1{font-size:26px;margin:0 8px 0 0}button{font:700 19px G,Georgia,serif;color:#1c1210;background:#e2b64a;border:2px solid #1c1210;border-radius:8px;padding:8px 18px;cursor:pointer}button:hover{background:#f4cd68}button:focus-visible{outline:3px solid #fff}canvas{display:block;width:100%;max-width:calc((100vh - 80px)*16/9);margin:auto;cursor:pointer}</style></head><body>
+<header><h1>The company sets out</h1><button id="go">Begin</button><button id="slow">Slowly</button></header>
+<canvas id="c" width="1920" height="1080" role="img" aria-label="The page parts, a covered wagon drives through a spring land, the company's flag is planted and its name opens over it"></canvas><script>
+const c=document.getElementById('c'),g=c.getContext('2d'),I={},cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),back=q=>{q=cl(q);return 1+2.4*(q-1)**3+1.4*(q-1)**2},ease=q=>1-(1-cl(q))**2.2;
+// The page parts, the wagon drives, the flag is planted, the name opens, and all goes over into the fort.
+const PARTS=.55,DRIVES=[.15,3],FLAG=3.05,NAME=3.4,ENDS=6.3,ROAD=742,STEPS=12,NAMES=['The White Dragon','Spring, Week 1'];
+const pic=(n,x,y,w,{turn=0,al=1,px=.5,py=.5,sx=1,sy=1}={})=>{const i=I[n],h=w*i.height/i.width;if(al<=0)return;g.save();g.globalAlpha*=al;g.translate(x,y);g.rotate(turn);g.scale(sx,sy);g.drawImage(i,-w*px,-h*py,w,h);g.restore()};
+// One drawing of a horse, never bent: it jumps along, nose up as it rises and down as it lands, 2.6 jumps a second.
+const LEAPS=2.6,horse=(x,y,w,go,t,sway)=>{const q=(t*LEAPS)%1,i=I.horse,h=w*i.height/i.width;g.save();g.translate(x,y-go*54*4*q*(1-q));g.rotate(go*-.07*Math.cos(q*Math.PI)+sway);g.drawImage(i,-w/2,-h,w,h);g.restore()};
+const draw=t=>{const st=Math.floor(t*STEPS)/STEPS;g.setTransform(1.2,0,0,1.2,0,0);g.globalAlpha=1;g.imageSmoothingQuality='high';
+ const go=ease((t-DRIVES[0])/(DRIVES[1]-DRIVES[0])),W=1960,pan=-(W-1600)*go,b=I.back;g.drawImage(b,pan,-120*(W/1960),W,W*b.height/b.width);
+ const moving=go<.995,x=-760+1130*go,roll=(x+760)/78,bob=moving?3*Math.abs(Math.sin(st*11)):0,joy=t>NAME?1:0;
+ // the flag in the ground where the fort will stand
+ if(t>FLAG){const q=cl((t-FLAG)/.16),y=640-420*(1-q*q),X=1195,sway=.05*Math.exp(-(t-FLAG-.16)*5)*Math.sin((t-FLAG)*26)*(q>=1);g.save();g.translate(X,y);g.rotate(sway);const P=I.pole,ph=350,pw=ph*P.width/P.height;g.drawImage(P,-pw/2,-ph,pw,ph);const F=I.flag,fw=300,k=fw/F.width,n=54;for(let i=0;i<n;i++){const u=i/n,lift=11*u*Math.sin(u*6.5-t*5);g.drawImage(F,i*F.width/n,0,F.width/n+1,F.height,pw*.3+i*fw/n,-ph+22+lift,fw/n+.8,F.height*k)}g.restore();
+  const d=(t-FLAG-.14)/.7;if(d>0&&d<1){pic('dust-l',X-20-90*ease(d),648,210*(.5+.6*d),{al:(1-d)*1.3,py:.85});pic('dust-r',X+20+90*ease(d),648,210*(.5+.6*d),{al:(1-d)*1.3,py:.85})}}
+ // dust behind the wheels
+ if(moving)for(let n=0;n<4;n++){const q=(t*2.2+n/4)%1;pic('dust-l',x-20-120*q,ROAD+4,70+70*q,{al:.55*(1-q)*(1-go*.8),py:.85})}
+ // the box with its cover; two wheels; the horse before it
+ const wy=ROAD-58-bob,ww=470;
+ pic('wagon',x+ww/2,wy+22,ww,{py:1,turn:moving?.008*Math.sin(st*13):0});
+ for(const a of[.2,.76])pic('wheel',x+ww*a,ROAD-62,140,{turn:roll});
+ g.strokeStyle='#3a2010';g.lineWidth=11;g.lineCap='round';const hx=x+ww+205;g.beginPath();g.moveTo(x+ww*.95,ROAD-82);g.lineTo(hx-30,ROAD-128);g.stroke();g.strokeStyle='#a8743a';g.lineWidth=6;g.stroke();
+ horse(hx,ROAD+8,345,moving?1:0,t,joy?.03*Math.sin(st*4):0);
+ // the dog runs ahead, and jumps for joy
+ const dx=x+ww+500+40*Math.sin(t*1.7),run=moving?Math.floor(t*8)%2:1;pic(run?'dog2':'dog1',dx,ROAD+22-(joy?34*Math.abs(Math.sin((t-NAME)*7)):moving?10*Math.abs(Math.sin(t*12.5)):0),run?118:142,{py:1});
+ // the name
+ const o=back((t-NAME)/.24);if(t>NAME&&o>.01){const i=I.plate,w=860,h=w*i.height/i.width;g.save();g.translate(800,190);g.scale(o,1);g.globalAlpha=.4;g.filter='brightness(0)';g.drawImage(i,-w/2+7,-h/2+10,w,h);g.filter='none';g.globalAlpha=1;g.drawImage(i,-w/2,-h/2,w,h);g.fillStyle='#fff0d2';g.textAlign='center';let z=76;do{g.font=`800 ${z}px G`}while(g.measureText(NAMES[0]).width>w*.6&&--z>30);g.fillText(NAMES[0],0,z*.1);g.font='700 30px G';g.fillText(NAMES[1],0,z*.1+40);g.restore()}
+ if(t>NAME)for(let n=0;n<44;n++){const q=(st-NAME-n*.05)/3.2;if(q<=0||q>=1)continue;g.save();g.globalAlpha=cl((1-q)*4)*cl(q*8);g.translate(((n*337)%1600)+40*Math.sin(st*1.7+n),-20+940*q);g.rotate(st*1.5+n);g.scale(1,.35+.65*Math.abs(Math.cos(st*2+n)));g.fillStyle=['#f7c948','#f0a5b8','#fff1c2','#9cc46a'][n%4];g.beginPath();g.ellipse(0,0,9,6,0,0,7);g.fill();g.restore()}
+ // the page parts down its middle, along a torn edge
+ const q=cl(t/PARTS);if(q<1){const s=q*q*(3-2*q)*900,tear=side=>{g.save();g.translate(side*s,0);g.rotate(side*.05*q);g.beginPath();g.moveTo(side<0?-60:1660,-60);for(let y=-60;y<=960;y+=30)g.lineTo(800+18*Math.sin(y*.11)+11*Math.sin(y*.37),y);g.lineTo(side<0?-60:1660,960);g.closePath();g.save();g.shadowColor='#000a';g.shadowBlur=24;g.fillStyle='#f6ead2';g.fill();g.restore();g.lineWidth=9;g.strokeStyle='#f6ead2';g.stroke();g.clip();g.drawImage(I.page,0,0,1600,900);g.restore()};tear(-1);tear(1)}
+ const f=cl((t-ENDS)/.5);if(f>0){g.globalAlpha=f;g.fillStyle='#f2e4c4';g.fillRect(0,0,1600,900);g.fillStyle='#3a2010';g.textAlign='center';g.font='700 40px G';g.fillText('(the fort opens here)',800,460);g.globalAlpha=1}};
+const SAY=[['cart',.1,.8],['hooves',.35,.9],['hooves',1.35,.7],['thump',FLAG+.14,1],['horn',NAME,.9],['cheer',NAME+.35,.8],['tune',NAME+.1,.6]];let S=[],me=0,on=false;
+const rest=()=>{on=false;me++;S.forEach(a=>a.pause());draw(0)};
+const play=k=>{const id=++me,t0=performance.now();on=true;S.forEach(a=>a.pause());S=SAY.map(([n,a,v])=>Object.assign(new Audio(n+'.ogg'),{at:a,volume:v}));const f=()=>{if(id!==me)return;const t=(performance.now()-t0)/1000*k;for(const a of S)if(!a.done&&t>=a.at){a.done=1;a.play().catch(()=>{})}draw(Math.min(t,ENDS+.5));if(t<ENDS+1)requestAnimationFrame(f);else on=false};f()};
+document.getElementById('go').onclick=()=>play(1);document.getElementById('slow').onclick=()=>play(.3);c.onclick=()=>on?rest():play(1);
+Promise.all([...['back','page','wagon','wheel','horse','dog1','dog2','plate','flag','pole','dust-l','dust-r'].map(n=>new Promise((r,x)=>{const p=new Image;p.onload=()=>{I[n]=p;r()};p.onerror=()=>x(n);p.src=n+'.webp'})),document.fonts.load('800 60px G')]).then(()=>{window.__draw=draw;window.__kind=()=>{};window.__S=()=>S;window.__ready=1;draw(0)});
+</script></body></html>
