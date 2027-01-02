@@ -29,7 +29,7 @@ Everything is filled in when it opens; one click begins (2925).
 - **One starter is the player's own merc** (D-0167, D-0969), first in the roster. A merc under the same rules as any other, no stats of its own.
 - **Two ways to make it, one or the other** (904, 2902). **Roll:** free re-rolls of the whole merc, as in RimWorld. **Create from scratch:** a budget to spend. "you cannot roll then edit". Either way the name and the looks are free (904; Claude's reading: also after a roll, since they change no stats).
 - **The budget** (907, 2920): exactly **40** points at the start; **100 is the target,** reached with the goals; **208** with every goal ([goals.md](goals.md); it was to be about 160, 2923, 2992), **315** with every achievement too (3723, 3741); one pool.
-  - **Even at the start a 5★ skill must be possible, with the rest bad** (2914): it costs 36 of the 40. Prices must follow a pattern, and a body or mood trait costs in proportion to what it does (2914). The prices are the designer's (907 to 909 as reworked in 2914, 2917, 2918, 2919, 3750, 3751); only the character traits' 5 is carried over:
+  - **Even at the start a 5★ skill must be possible, with the rest bad** (2914): it costs 36 of the 40. Prices must follow a pattern, and a body or mood trait costs in proportion to what it does (2914). The prices are the designer's (907 to 909 as reworked in 2914, 2917, 2918, 2919, 3750, 3751); the character traits' 8 in 4645:
 
   | | Price |
   |---|---|
@@ -39,7 +39,7 @@ Everything is filled in when it opens; one click begins (2925).
   | Body: Strong, Tough, Nimble, Clever, Good-looking / their opposites | **8** / gives **3** (one attribute point; 3751, 2918) |
   | Body: Very good-looking / Very ugly | **20** / gives **5** (two points; 3751) |
   | Mood: Sanguine, Optimist, Pessimist, Depressive | **20, 8**, gives **3**, gives **5** (Morale +2, +1, −1, −2; 3751) |
-  | Character (Brave, Lazy and so on) | 5: one attribute up, another down; free, they would be the cheapest strength in the game |
+  | Character: all 24 (Brave, Lazy and so on) | **8**, every one the same: one attribute up, another down, and +10% of their own work in one building (the designer, 4645) |
 
   - Points given back are **not capped**: "uncapped, lets KISS" (910).
   - The skills' lowest stars still hold (Magic, Spirit and seven others 2★, Alchemy 3★).
