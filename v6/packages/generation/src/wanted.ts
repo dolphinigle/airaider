@@ -23,7 +23,7 @@ const Lines: Record<string, string> = {
   'skill/given-a-relic': 'what they say as the leader gives them something of their own to wear or use: how it fits, or what they think of the gift',
   'skill/greeting': 'their first words to the leader, a stranger: what they want here, something they have with them, or a remark about what they see; their work is heard in passing; 8 to 18 words',
   'skill/own-page': 'what they say as the leader looks in on them: what they were just doing, or what they want of the leader',
-  'skill/put-to-work': 'what they say as they are given a job, whatever job it is: how they feel about it, or how they will begin',
+  'skill/put-to-work': 'what they say as they are given a job. The same line is said for every job, from cooking to digging, so it fits them all: how they feel about being sent, or what they ask',
   'skill/sent-on-a-quest': 'what they say as they are picked for a quest, whatever quest it is: about the road, what to pack, who comes along, or getting home',
 };
 

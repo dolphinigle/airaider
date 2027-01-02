@@ -18,7 +18,7 @@ const Stories = 2;
 export const card: Recipe = {
   kind: 'card',
   forms: [1],
-  version: 4,
+  version: 5,
   mostOut: 2500,
   write({ key, dealt: all, fields }: AiRequest) {
     const { company, who, from, isOurChild, backgrounds } = all as unknown as CardDealt;

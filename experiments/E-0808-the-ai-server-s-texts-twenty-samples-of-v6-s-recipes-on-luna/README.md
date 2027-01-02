@@ -2,10 +2,10 @@
 id: E-0808
 title: The AI server's texts: twenty samples of v6's recipes on Luna for the designer
 date: 2027-01-02
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Do v6's nine recipes give texts on gpt-6-luna that the designer accepts?
-verdict:                  # one line, filled in when done: the answer
+verdict: yes, after mends; recipes card 5, thrall-words 3, nickname 2, quest-talk 3
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -48,6 +48,8 @@ Runs `third` (six cases, $0.0028) and `fourth` (three, $0.0013); spent in all: $
 
 Folder 4 judges the texts for the designer (D-1103 point 4715) and accepted card 4, nickname 2 and quest-talk 2. Three captives and three thralls asked with the mended recipes, $0.0017 ($0.0157 in all): [captives/to-read.md](captives/to-read.md).
 
+All six accepted by folder 4. Two mends (thrall-words 3, card 5): a habit word at most twice in all of a person's lines, and the line on being given a job fits every job. Pim and Ragnild asked once more ($0.0006; $0.0163 in all): both take ([captives/again/answers.md](captives/again/answers.md)).
+
 ## Verdict
 
-Open: the designer reads them.
+Yes. With the recipes as they are now (card 5, thrall-words 3, nickname 2, quest-talk 3; the others unchanged) the texts are accepted, by folder 4, to whom the designer gave it (D-1103 point 4715). What the game has to send for it stands in the contract.
