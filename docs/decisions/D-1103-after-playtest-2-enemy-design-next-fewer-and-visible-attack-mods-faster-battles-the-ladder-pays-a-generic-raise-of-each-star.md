@@ -9377,3 +9377,9 @@ Next: the remaining concept art (concept-art.md section 7).
 4694. **An event's popup says why it happened, where there is a known cause** (2 January 2027, the designer, to folder 4, playing 0.6.5; for folder 1; with 4692). Verbatim: "for minor events / events, if you click the popup it should tell why you are getting this, if there are any known trigger" / "(for example, proud merc)".
 
 4695. **Coming back to the fort always shows the plain fort, never Build** (2 January 2027, the designer, to folder 4, playing 0.6.5; for folder 1). Verbatim: "when you re0enter fort menu from any screen it should default to the base one, even when you were from build".
+
+4696. **The simpler start is accepted** (2 January 2027, the designer, to folder 4, on https://claude.ai/artifact/8AAiAErWPANMTB9mt572qn). Verbatim: "simpler start: yes". The whole of it, from points 4667, 4676 to 4678, 4688 (this row goes before them where they differ):
+   - **Week 1:** only the middle three places on the ground are open: Dormitory, Gate, one free. Nothing upstairs. The Build menu has one tab with one building, the Map Room. No "Add", no "Dig", no second Dormitory.
+   - **From 10 Prestige** (the Gate gives it with the first End Week): new places can be bought, beside an open one on the ground (10 gold), above, and below an open one; further Dormitory rooms too. The goal Introduction to Building appears: (1) open a new building spot, (2) build the Work Yard. Prestige buildings, Farm and Work Yard can be built, as before.
+   - **When it is done:** Introduction to Prestige (until now "Introduction to Fame"); after that Introduction to Production without its first step.
+   - **From 15 Prestige:** Morale buildings, and Introduction to Morale, which waits for the 15. The rest of the ladder is unchanged.
