@@ -270,6 +270,8 @@ internal sealed partial class InsidePage : Control, IOpenPage
             AddChild(_sheet);
         }
         // Whoever is in hand hangs over everything.
+        // The sheet was made anew: who is chosen from stays over it.
+        if (_chooser is not null) MoveChild(_chooser, -1);
         MoveChild(_hand, -1);
         Place();
         _kit.Turns.Take(this, () =>

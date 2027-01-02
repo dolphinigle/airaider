@@ -77,7 +77,7 @@ internal sealed partial class ChoiceCard : Control
             if (of.Who.Skills.FirstOrDefault(skill => skill.Skill.Name == sort.Of) is { } asked) _inside.AddChild(new StarRow(asked.Star) { IsCentred = true, Position = new(0, y), Size = new(Side, StarsHigh) });
             y += StarsHigh + Gap;
         }
-        _inside.AddChild(new Plate(Colours.Plate) { Position = new(0, y), Size = new(Side, Strip) });
+        _inside.AddChild(new NailedPlate(Colours.Plate) { Position = new(0, y), Size = new(Side, Strip) });
         if (of.Beside is { } beside) Put(beside, Side - 54, beside.Sign is null ? 50 : 22, y);
         if (of.Says is { } says) Put(says, 8, of.Beside is null ? Side - 46 : 46, y);
         else if (finds is not null) _kit.Turns.Take(this, () => { if (finds(of.Who) is { } found) Put(found, 4, of.Beside is null ? Side - 46 : 44, y); });

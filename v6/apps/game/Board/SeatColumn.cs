@@ -43,7 +43,7 @@ internal sealed partial class SeatColumn : Control
         float left = Edge + Face + 10, wide = Whole.X - left - Edge;
         AddChild(new Words(who.Name, TextSize.Strong, Weight.Heavy) { GivesWay = true, Position = new(left, Edge - 2), Size = new(wide, 34) });
         // All of it: nobody is hurt as they set out.
-        Plate hp = new(Colours.Good) { Position = new(left, Edge + 38), Size = new(wide, 34) };
+        NailedPlate hp = new(Colours.Good) { Position = new(left, Edge + 38), Size = new(wide, 34) };
         hp.AddChild(new Icon(_kit, "company-numbers/hp", Line.Of("board/hp")) { CustomMinimumSize = Vector2.Zero, Position = new(6, 4), Size = new(26, 26) });
         hp.AddChild(new Words(Numbers.Rounded(who.Hp), TextSize.Plain, Weight.Heavy) { Ink = Colours.Card, GivesWay = true, Position = new(36, 1), Size = new(wide - 42, 32) });
         AddChild(hp);

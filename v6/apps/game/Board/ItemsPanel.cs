@@ -190,7 +190,7 @@ internal sealed partial class ItemTile : Pressable
         }
         if (item.Beats is { } beats)
         {
-            inside.AddChild(new Plate(item.BeatsHere ? Colours.Good : Colours.Faint) { Position = new(Left, ends + 3), Size = new(34, 34) });
+            inside.AddChild(new NailedPlate(item.BeatsHere ? Colours.Good : Colours.Faint) { Position = new(Left, ends + 3), Size = new(34, 34) });
             inside.AddChild(new Icon(kit, FightSigns.Of(beats.Key), Line.Of(item.BeatsHere ? "board/beats-here" : "board/beats", ("mod", beats.Name))) { CustomMinimumSize = Vector2.Zero, Position = new(Left + 3, ends + 6), Size = new(28, 28) }.Asking(kit, new Topic.OfFoeMod(beats.Key)));
         }
         if (item.About.Count > 0) inside.AddChild(new Words(string.Join(". ", item.About.Select(kit.Book.Say)), TextSize.Small) { GivesWay = true, Position = new(says, ends), Size = new(Right - says, High - 4 - ends) });

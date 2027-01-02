@@ -194,7 +194,7 @@ internal sealed partial class NoticeCard : Pressable
         const float Skull = 24, High = 34;
         string level = Kit.Book.Say(new Line("board/level", [new("level", Amount.Of(notice.Level))]));
         float text = Words.WidthOf(level, TextSize.Plain, Weight.Bold) + 4, wide = notice.Skulls * (Skull + 2) + text + 24;
-        Plate plate = new(Colours.Rarity(Math.Min(5, notice.Skulls + 1)).Darkened(.15f)) { Position = new(Edge + 7, PictureTop + 7), Size = new(wide, High) };
+        NailedPlate plate = new(Colours.Rarity(Math.Min(5, notice.Skulls + 1)).Darkened(.15f)) { Position = new(Edge + 7, PictureTop + 7), Size = new(wide, High) };
         for (int skull = 0; skull < notice.Skulls; skull++) plate.AddChild(new Icon(Kit, "quest-and-route/difficulty", null) { CustomMinimumSize = Vector2.Zero, Position = new(9 + skull * (Skull + 2), 5), Size = new(Skull, Skull) });
         plate.AddChild(new Words(level, TextSize.Plain, Weight.Bold) { Ink = Colours.Card, Position = new(14 + notice.Skulls * (Skull + 2), 0), Size = new(text, High) });
         _inside.AddChild(plate);
@@ -207,7 +207,7 @@ internal sealed partial class NoticeCard : Pressable
     {
         foreach ((int number, ConditionOnNotice on) in notice.Conditions.AsEnumerable().Index())
         {
-            Plate plate = new(Colours.Plate) { Position = new(Edge + 7 + number * 48, PictureEnds - 50), Size = new(43, 43) };
+            NailedPlate plate = new(Colours.Plate) { Position = new(Edge + 7 + number * 48, PictureEnds - 50), Size = new(43, 43) };
             plate.AddChild(new Icon(Kit, People.Signs.Of(on.What), on.About) { CustomMinimumSize = Vector2.Zero, Position = new(4, 4), Size = new(35, 35) }.Asking(Kit, new Topic.OfCondition(on.What)));
             _inside.AddChild(plate);
         }

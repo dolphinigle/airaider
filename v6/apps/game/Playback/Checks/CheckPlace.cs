@@ -29,8 +29,13 @@ internal sealed record CheckPlace(string Doing, Vector2? Touches, float X)
         (string doing, Vector2? touches) = TouchOf(by, pose);
         if (curio is null) return new(doing, touches, FarthestAlong);
         float centimetre = by.Centimetre, tall = by.Tall * centimetre;
-        float body = curio.EdgeBetween(BattleStage.Floor - tall, BattleStage.Floor) - FrontOf(by, doing) - (touches is null ? tall * Talking : Clear * centimetre);
-        if (touches is not { } hand) return new(doing, null, Math.Min(FarthestAlong, body));
+        float edge = curio.EdgeBetween(BattleStage.Floor - tall, BattleStage.Floor), body = edge - FrontOf(by, doing) - (touches is null ? tall * Talking : Clear * centimetre);
+        if (touches is not { } hand)
+        {
+            // A lantern or a staff that is held out stays clear of it too.
+            float held = by.Marks.Weapon(doing) is { } weapon ? Math.Max(by.From(Vector2.Zero, doing, weapon.Held.Tip).X, by.From(Vector2.Zero, doing, weapon.Held.Grip).X) : 0;
+            return new(doing, null, Math.Min(FarthestAlong, Math.Min(body, edge - held - Clear * centimetre)));
+        }
         Vector2 reach = by.From(new(0, BattleStage.Floor), doing, hand);
         float over = pose == CurioPose.Attack ? Math.Min(curio.Wide * Bites, BitesAtMost * centimetre) : Over * centimetre;
         return new(doing, hand, Math.Min(FarthestAlong, Math.Min(body, curio.EdgeBetween(reach.Y - Over * centimetre, reach.Y + Over * centimetre) + over - reach.X)));
