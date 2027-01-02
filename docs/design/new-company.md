@@ -30,7 +30,7 @@ Everything is filled in when it opens; one click begins (2925).
 
 - **One starter is the player's own merc** (D-0167, D-0969), first in the roster. A merc under the same rules as any other, no stats of its own.
 - **Two ways to make it, one or the other** (904, 2902). **Roll:** free re-rolls of the whole merc, as in RimWorld. **Create from scratch:** a budget to spend. "you cannot roll then edit". Either way the name and the looks are free (904; Claude's reading: also after a roll, since they change no stats).
-- **The budget** (907, 2920): exactly **40** points at the start; **100 is the target,** reached with the goals; **208** with every goal ([goals.md](goals.md); it was to be about 160, 2923, 2992), **315** with every achievement too (3723, 3741); one pool.
+- **The budget** (907, 2920): exactly **40** points at the start; **100 is the target,** reached with the goals; **235** with every goal ([goals.md](goals.md); it was to be about 160, 2923, 2992), **342** with every achievement too (3723, 3741); one pool.
   - **Even at the start a 5★ skill must be possible, with the rest bad** (2914): it costs 36 of the 40. Prices must follow a pattern, and a body or mood trait costs in proportion to what it does (2914). The prices are the designer's (907 to 909 as reworked in 2914, 2917, 2918, 2919, 3750, 3751); the character traits' 8 in 4645:
 
   | | Price |
@@ -51,6 +51,7 @@ Everything is filled in when it opens; one click begins (2925).
 - **It is seen** (344): it runs into the building the player opens, from its left side.
 - **Finished goals raise the budget for good, in every later game; single steps also stay done** (904, 2566, 2987): the top-right goals of the first weeks (FT-132). **The 107 epithets are the achievements, a page of their own, 1 point each** (3723; it takes the place of 2992's "no second list"): [epithets.md](epithets.md). With them the most is 299. **Every path pays the same number of points** (2998; *Claude's:* 3).
 - **Decorations won in earlier games are kept too** (3797): every new company has them from its first day ([decorations.md](decorations.md)).
+- **The Love Interest too** (4711): opened once at Prestige tier 10, it stands open in every later game from the first day ([family.md](family.md)).
 - No death: injuries stack (D-1112). Units are grown, not replaced (D-0468).
 
 ### Rolling, for you and the companions (2909, 2912)
