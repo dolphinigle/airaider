@@ -29,7 +29,7 @@ internal sealed partial class LootCard : Control
         _paper.SetCornerRadiusAll(14);
         bool isLarge = size.X > 200, isNamed = size.X >= NamedFrom;
         // From the foot up: how much, room for a name of two lines or as many as it has, and the picture in what is left.
-        float high = isLarge ? 62 : isNamed ? 48 : 32, foot = gain.HowMuch is null && gain.Star is null ? Rim + 5 : high * .85f;
+        float high = isLarge ? 62 : isNamed ? 48 : 40, foot = gain.HowMuch is null && gain.Star is null ? Rim + 5 : high * .85f;
         Words name = new(kit, gain.Name, isLarge ? TextSize.Plain : TextSize.Small, Weight.Bold) { Align = HorizontalAlignment.Center, Wraps = true };
         float says = isNamed ? Math.Max(high, name.HighAt(size.X - 24)) : 0, room = size.Y - foot - says - Rim - 4, side = Math.Min(size.X * (isNamed ? .62f : .8f), room - 4);
         AddChild(new PictureBox(kit, gain.Sign) { Position = new((size.X - side) / 2, Rim + 4 + (room - side) / 2), Size = new(side, side) });
@@ -37,7 +37,7 @@ internal sealed partial class LootCard : Control
         if (isNamed) AddChild(name);
         else name.Free();
         if (gain.HowMuch is { } amount)
-            AddChild(new Words(Numbers.Change(amount), isLarge ? TextSize.Heading : TextSize.Strong, Weight.Heavy) { Align = HorizontalAlignment.Center, Position = new(12, size.Y - high * .85f), Size = new(size.X - 24, high * .75f) });
+            AddChild(new Words(Numbers.Change(amount), isLarge ? TextSize.Heading : isNamed ? TextSize.Strong : TextSize.Plain, Weight.Heavy) { Align = HorizontalAlignment.Center, Position = new(12, size.Y - high * .85f), Size = new(size.X - 24, high * .75f) });
         else if (gain.Star is { } star)
             AddChild(new StarRow(star) { IsCentred = true, Position = new(12, size.Y - high * .82f), Size = new(size.X - 24, high * .6f) });
     }

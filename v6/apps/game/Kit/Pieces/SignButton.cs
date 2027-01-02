@@ -29,6 +29,9 @@ public sealed partial class SignButton : Pressable
 
     internal string Sign => _sign;
 
+    /// <summary>A dark disc with a gilt ring, for a page that lies over the whole fort.</summary>
+    public bool IsDark { get; init; }
+
     /// <summary>The arrow is drawn pointing to the left.</summary>
     public bool IsMirrored { get; init; }
 
@@ -36,7 +39,7 @@ public sealed partial class SignButton : Pressable
 
     public override void _Draw()
     {
-        Print look = State switch { PressState.Under => Colours.Under, PressState.Pressed => Colours.Pressed, PressState.Impossible => Colours.Impossible, _ => Colours.Rest };
+        Print look = State switch { PressState.Impossible => Colours.Impossible, _ when IsDark => State == PressState.Under ? Colours.DarkUnder : Colours.DarkRest, PressState.Under => Colours.Under, PressState.Pressed => Colours.Pressed, _ => Colours.Rest };
         Rect2 box = new(Vector2.Zero, Size);
         Drawn.Of("button-round").Print(this, box, look);
         // The ring's two lines are thin; so that the pointer is felt, the sign grows a little too.
@@ -45,7 +48,7 @@ public sealed partial class SignButton : Pressable
         else
         {
             if (IsMirrored) DrawSetTransform(new(Size.X, 0), 0, new(-1, 1));
-            Drawn.Of(_sign).Stamp(this, box.Grow(-Size.X * within), State == PressState.Impossible ? look.Words : look.Line);
+            Drawn.Of(_sign).Stamp(this, box.Grow(-Size.X * within), IsDark || State == PressState.Impossible ? look.Words : look.Line);
             DrawSetTransform(Vector2.Zero);
         }
         DrawFocus(box);

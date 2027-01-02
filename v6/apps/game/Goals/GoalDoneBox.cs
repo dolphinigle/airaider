@@ -16,7 +16,7 @@ namespace Misfits.Game.Goals;
 /// </summary>
 internal sealed partial class GoalDoneBox : Control
 {
-    private const float Wide = 1560, High = 940, Left = 340, Room = 880, StepsWide = 1120, StepsTop = 494, StepsHigh = 60, Seal = 126, LootGap = 22, PeopleHigh = 384, OpensHigh = 126;
+    private const float Wide = 1560, High = 960, Left = 340, Room = 880, StepsWide = 1120, StepsTop = 494, StepsHigh = 60, Seal = 126, LootGap = 22, PeopleHigh = 384, OpensHigh = 126;
     private const double Step = .05;
     private static readonly Vector2 Card = new(138, 172);
     private readonly KitTools _kit;
@@ -124,7 +124,7 @@ internal sealed partial class GoalDoneBox : Control
         // Three stand between the cheering people; four in two rows, each lower.
         const float Gap = 12, Most = 940;
         int many = done.Opens.Count, across = many <= 3 ? many : 2;
-        Vector2 card = new(Math.Min(400, (Most + Gap) / across - Gap), many <= 3 ? 76 : 54);
+        Vector2 card = new(Math.Min(400, (Most + Gap) / across - Gap), many <= 3 ? 76 : 60);
         float from = (Wide - across * (card.X + Gap) + Gap) / 2;
         foreach ((int at, GoalView goal) in done.Opens.AsEnumerable().Index())
             all.AddChild(new NewGoal(_kit, goal, () => views(goal.Key), card) { Position = new(from + at % across * (card.X + Gap), 36 + at / across * (card.Y + 8)) });

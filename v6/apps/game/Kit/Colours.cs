@@ -27,6 +27,7 @@ public static class Colours
 
     public static readonly Print
         Rest = new(Card, Ink, Ink), Under = new(Of(0xfffcf2), Of(0x7a4a1e), Ink), Pressed = new(Of(0xdecba4), Ink, Ink), Impossible = new(Paper, Of(0x9e8e74), Faint),
+        DarkRest = new(Of(0x3b2719), Gilt, Card), DarkUnder = new(Of(0x553a25), Gilt, Card),
         Deed = new(Good, Of(0x163a26), Card), Loss = new(Bad, Of(0x541410), Card);
 
     /// <summary>A coloured picture as an old brown photograph: what could be built.</summary>

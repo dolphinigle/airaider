@@ -43,12 +43,14 @@ public sealed class EndOfWeekTests
     [Fact]
     public void TheSeasonThatComesIsToldInTheWeekBefore()
     {
-        TestGame game = New();
+        TestGame game = New(Farm);
         for (int week = 0; week < 14; week++)
         {
             bool isLast = game.Now.SeasonOf(game.Now.Week() + 1).Key != game.Now.SeasonOf(game.Now.Week()).Key;
             SoonView? next = Now(game).Next;
             if (next is not SoonView.TheyStrike) Assert.Equal(isLast, next is SoonView.SeasonComes);
+            // Only the winter does something to the fields: as it comes, and as it goes.
+            if (next is SoonView.SeasonComes comes) Assert.Equal(comes.Season.Name switch { "winter" => false, "spring" => true, _ => null }, comes.Farm?.BearsMore);
             game.NextWeek();
         }
     }

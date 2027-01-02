@@ -28,7 +28,7 @@ Sources: D-0467 (facts are data, icons first), D-0491 (no "Tier N", roleplaying 
 17. **A mock of how a screen looks is a whole picture painted by Codex (v6, point 4340).** A working page comes after it, when movement or sound is the question.
 18. **A great moment is said by a banner (v6, points 4342, 4454, 4473):** woodcut figures cut out of paper, moving behind a plate made for that one title. How: [banners.md](banners.md). A small one is a toast, a moment with facts an animated popup: [moments.md](moments.md) says which (4489).
 
-**v6, polish (pt 3517, FT-170):** things open and move as the real object would (the week's paper unfurls, a pennant drops open), polished and never annoying.
+**v6, polish (pt 3517, FT-170):** things open and move as the real object would (the week's paper lies folded and is opened, a pennant drops open), polished and never annoying.
 
 ## 2. Tokens (`v5/src/web/tokens.css`)
 

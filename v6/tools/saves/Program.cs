@@ -22,7 +22,7 @@ Rules rules = new(TestGame.Content, GameModules.All());
 foreach ((string name, Func<TestGame> make) in new (string, Func<TestGame>)[] { ("full", FullFort.New), ("old", FullFort.VeryOld), ("quest", () => FullFort.LeavingFor(new("the-captured-fort"), new("melee"), new("ranged"), new("magic"))),
     ("magic", () => FullFort.LeavingFor(new("the-captured-fort"), new("ranged"), new("magic"), new("spirit"))),
     ("crypt", () => FullFort.Packed(FullFort.Knowing(FullFort.LeavingFor(new("the-crypt"), new("melee"), new("ranged"), new("spirit"))))),
-    ("young", YoungCompany.New), ("rising", RisingCompany.New), ("fortune", FullOfFinds.New), ("envoys", Neighbours.New), ("papers", Papers), ("second-year", SecondYear), ("report", BusyWeek.New), ("retired", Retiring) })
+    ("first", First), ("young", YoungCompany.New), ("rising", RisingCompany.New), ("fortune", FullOfFinds.New), ("envoys", Neighbours.New), ("papers", Papers), ("second-year", SecondYear), ("report", BusyWeek.New), ("retired", Retiring) })
 {
     if (args is [_, var only] && only != name) continue;
     // Only what an earlier run of this wrote.
@@ -33,6 +33,14 @@ foreach ((string name, Func<TestGame> make) in new (string, Func<TestGame>)[] { 
 }
 foreach (string save in Directory.GetFiles(folder, "*.save", SearchOption.AllDirectories)) Console.WriteLine(save);
 return 0;
+
+// On its first day, with the War Room.
+static TestGame First()
+{
+    TestGame game = new(GameModules.All());
+    game.Begins();
+    return game;
+}
 
 // Forty weeks as they come, and then the fronts that are seldom: four stars, five, two that could not wait, five about one person, four about two with
 // much small news, none at all; and one more as it comes.
