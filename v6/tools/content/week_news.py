@@ -102,7 +102,7 @@ def fame(row):
         # It comes in the second week, when nobody has a grudge yet: either may come (D-1103 point 4409).
         whom = []
     return {
-        'key': row['id'], 'comes': 'queued', 'star': 4, 'after': [told('TierReached', tier=NAMES['tiers'][str(row['tier'])])],
+        'key': row['id'], 'comes': 'queued', 'star': 3 if row['tier'] == 1 else 4, 'after': [told('TierReached', tier=NAMES['tiers'][str(row['tier'])])],
         'when': [{'CountryIs': {'country': country}}, *whom],
         'stories': [story({'who': 'none', **row})],
     }
