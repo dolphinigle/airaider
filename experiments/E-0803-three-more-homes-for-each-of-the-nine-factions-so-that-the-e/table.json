@@ -11,26 +11,26 @@
   "quiet": "only pale pillars and soft sunlit haze"
  },
  {
-  "id": "kingdom-3",
+  "id": "kingdom-6",
   "faction": "kingdom",
-  "name": "The river gate",
-  "concept": "The giant gate where the river enters the royal city.",
-  "artConcept": "Two colossal white stone kings, taller than any tower, hold up the huge arch of the river gate, and sailing ships pass below it. Behind it the royal city climbs a whole mountain, white walls, blue slate roofs and spires in tier over tier, up to the King’s castle among the clouds.",
-  "grand": "The ships are no higher than the stone kings’ knees.",
-  "view": "from a boat far out on the river, low, the whole gate left of the middle and the mountain city high above it",
-  "light": "Sunrise, low golden light and long shadows, deep mist over the river. Ancient, proud and beautiful.",
-  "quiet": "only calm water, a low misty bank and far hills"
+  "name": "The great market",
+  "concept": "The evening market on the great square, in the heart of the King’s city.",
+  "artConcept": "A vast paved square is closed in on all sides by guild halls of carved white stone and painted timber, with tall stepped gables and steep blue slate roofs. On the left a colossal open market hall soars on pointed arches above a wide flight of steps. A huge tiered fountain with stone lions stands in the middle, among rows of bright striped stalls full of bread, cloth, fruit and copper, and crowds of townspeople.",
+  "grand": "The guild halls are as high as cathedrals, and the crowd under the arches is tiny.",
+  "view": "from the paving of the square itself, at eye level; the tall fronts rise steeply all round and only the evening sky stands above their roofs",
+  "light": "Clear blue evening, first stars, thousands of warm lamps in the windows, arches and stalls, gleaming wet paving. Lively, warm and festive.",
+  "quiet": "only one plain guild hall front in blue shade and empty paving"
  },
  {
-  "id": "kingdom-5",
+  "id": "kingdom-7",
   "faction": "kingdom",
-  "name": "The royal city",
-  "concept": "The King’s white capital, a city without end.",
-  "artConcept": "An endless city of white stone and steep blue slate roofs climbs in tier over tier to a colossal cathedral whose golden-tipped spires touch the clouds. Broad stairs, arched bridges over deep streets, fountains and a great square full of market stalls and citizens fill the city below it.",
-  "grand": "The cathedral is as high as a mountain, and its bells hang above the clouds over thousands of roofs.",
-  "view": "from a high bridge inside the city, along the great square and steeply up to the cathedral",
-  "light": "Bright midday after rain, deep blue sky, huge white clouds, wet roofs shining. Splendid, lively and proud.",
-  "quiet": "only lower roofs, haze and open sky"
+  "name": "The river gate",
+  "concept": "The great river gate of the royal city.",
+  "artConcept": "Two colossal white stone kings, taller than any tower, hold up the huge arch of the river gate, and sailing ships pass below it. Behind it the royal city climbs a whole mountain, white walls, blue slate roofs and spires in tier over tier, up to the King’s castle among the clouds.",
+  "grand": "The kings are higher than any ship’s mast by ten times, and the city behind them fills the sky.",
+  "view": "from a boat far out on the river, low, the whole gate left of the middle and the mountain city high above it",
+  "light": "Early morning. There is one sun, low and far to the left, outside the picture, so no sun is seen. Its warm light falls from the left on everything: every left side is golden, every right side lies in cool blue shade, and every shadow falls to the right. The water mirrors only the pale sky and the gate, with no sun and no sun path on it. Ancient, proud and beautiful.",
+  "quiet": "only open river, mist, far hills and plain pale sky"
  },
  {
   "id": "jarldom-2",
@@ -121,15 +121,15 @@
   "quiet": "only still water, glowing sky and far palm islands"
  },
  {
-  "id": "isles-5",
+  "id": "isles-6",
   "faction": "isles",
   "name": "The great port",
-  "concept": "The busiest port of all the seas.",
-  "artConcept": "A forest of masts and saffron sails fills a vast harbour. Huge round-bellied merchant ships lie along white stone quays under tall wooden cranes, among mountains of fruit, barrels, clay pots and bright cloth and crowds of sailors and traders. Behind them the white city rises up the cliffs, turquoise dome over turquoise dome, to the Prince’s palace.",
-  "grand": "Hundreds of ships lie in the port, and the largest are higher than the houses on the quay.",
-  "view": "from the upper deck of a ship coming in, over the quays and up to the domes",
+  "concept": "The busiest port of all the seas, with its long piers.",
+  "artConcept": "Long piers are the main thing: broad white stone piers and wooden ones on thick posts run far out into the turquoise water, one behind another. Big round-bellied merchant ships with saffron sails lie moored along both sides of each, under tall wooden cranes. Porters and traders crowd the planks among barrels, clay pots, fruit and bright cloth. Behind, the white city rises up the cliffs, turquoise dome over turquoise dome.",
+  "grand": "The piers are as long as streets, a hundred ships lie along them, and the people on them are tiny.",
+  "view": "from above the head of the nearest pier, looking along it over the water to the city; the piers begin at the left and in the middle",
   "light": "Hot bright noon, deep blue sky, sparkling turquoise water. Loud, sunny and generous.",
-  "quiet": "only open turquoise water, a few far sails and bright sky"
+  "quiet": "only open turquoise water, one far pier, a few far sails and bright sky"
  },
  {
   "id": "tribes-2",
@@ -154,26 +154,15 @@
   "quiet": "only misty treetops and soft light"
  },
  {
-  "id": "tribes-5",
+  "id": "tribes-7",
   "faction": "tribes",
-  "name": "The great forest",
-  "concept": "The heart of the forest, where the tribes live among the giant pines.",
-  "artConcept": "Ancient pines as thick as castle towers rise out of sight over a snowy forest floor. Log lodges with bark walls and hide roofs stand between their roots and climb up round the trunks, joined by rope bridges and plank stairs. Carved wolf totems, mammoth tusks and big fires stand among them.",
-  "grand": "A whole lodge is smaller than one root, and the trunks go up and up into the mist.",
-  "view": "from the forest floor, steeply up between the trunks",
-  "light": "Late winter afternoon, long golden shafts of sun between the trunks, blue shade, warm windows and fires. Wild, ancient and sheltering.",
-  "quiet": "only far giant trunks, snow and golden mist"
- },
- {
-  "id": "tribes-6",
-  "faction": "tribes",
-  "name": "The great village",
-  "concept": "The tribes’ winter village, climbing the forest slope to the Chieftain’s lodge.",
-  "artConcept": "The broad snowy main street climbs in wide steps through a village of hundreds of log houses with carved gables and snowy hide roofs, past market stalls, a glowing smithy and big fires. At the top the Chieftain’s colossal lodge, its gable of giant mammoth tusks between two wolf totems, towers over it all under pines as tall as mountains.",
-  "grand": "The lodge is as high as a castle, and the village runs up both sides of the valley without end.",
-  "view": "from the foot of the street, low, steeply up to the lodge, which stands left of the middle",
-  "light": "Blue winter dusk, a huge pale moon behind the pines, thousands of golden windows, falling snow. Warm, wild and mighty.",
-  "quiet": "only dark pines, small far lights and snowy mist"
+  "name": "The snowy pine forest",
+  "concept": "The old pine forest of the north, deep in snow.",
+  "artConcept": "A wild, untouched northern pine forest in deep winter. Mighty old pines, seen whole from their snowy feet to their pointed tops, stand on both sides of a white glade, every bough thick with dark green needles and bent under heavy cushions of snow. Behind them rank upon rank of snow-white pines climbs up into the mist. Untrodden snow lies in high soft drifts, and a small frozen stream winds through it.",
+  "grand": "The pines are taller than any castle, and a whole mountain is covered with them.",
+  "view": "low from the snow of the glade, along the stream into the depth and up to the treetops",
+  "light": "Cold clear winter morning. One low sun stands hidden behind the pines at the upper left; its long golden shafts fan out from there, and blue shadows stretch away from it over glittering snow. Silent, wild and sublime.",
+  "quiet": "only smaller far pines, smooth snow and pale mist"
  },
  {
   "id": "bazaar-2",
@@ -264,15 +253,15 @@
   "quiet": "only black rock, smoke and dull red glow"
  },
  {
-  "id": "throne-5",
+  "id": "throne-6",
   "faction": "throne",
   "name": "The dragon’s lair",
-  "concept": "The lair of the oldest dragon, in a ruined temple on the mountain’s peak.",
-  "artConcept": "One colossal living dragon lies enthroned in its lair, a ruined temple hall of black stone with broken golden roofs. It is majestic and fearsome: a long noble head raised high, strong closed jaws, deep-set burning golden eyes, a crown of long swept-back horns, black and dark red scales, four mighty clawed legs and two vast wings half spread. Three tiny dragonkin kneel before it on the bare floor.",
-  "grand": "The dragon is as large as a castle, its horns reach through the broken roof, and the dragonkin are no higher than its claws.",
-  "view": "from low on the temple floor, up at the dragon, the clear focus of the painting, which fills the left and middle",
-  "light": "One shaft of cold pale light from the storm sky falls on the dragon’s head and wings, ember glow from below, drifting ash. Ancient, silent and terrible.",
-  "quiet": "only broken dark pillars, smoke and a strip of storm sky"
+  "concept": "The lair of the oldest dragon, in a ruined temple on the mountain’s peak, with all its treasure.",
+  "artConcept": "The same painting as raw/old/throne-5-a.png, edited: the dragon, the temple and the sky stay as they are. The dragonkin and all bones are gone, and the dragon lies among mountains of gold coins, jewels, crowns, goblets and open chests that cover the whole floor.",
+  "grand": "The dragon is as large as a castle, and its treasure lies as high as hills.",
+  "view": "as before",
+  "light": "As before, with the gold gleaming in it.",
+  "quiet": "as before"
  },
  {
   "id": "horde-2",
@@ -297,14 +286,14 @@
   "quiet": "only the bare earth rim, dust and hazy sky"
  },
  {
-  "id": "horde-5",
+  "id": "horde-6",
   "faction": "horde",
-  "name": "The night of the war drums",
-  "concept": "The great night when the whole horde drums itself into war.",
-  "artConcept": "A bonfire as high as a tower burns before a giant stone idol of an orc with huge real tusks. War drums as large as houses stand round it, each beaten by a team of orcs with tree trunks, and thousands of roaring orcs with torches and axes fill the valley.",
-  "grand": "The idol is as high as a mountain cliff, and the horde reaches as far as the torches can be seen.",
-  "view": "from a rock above the crowd, over the drums and up at the idol, which stands left of the middle",
-  "light": "Black night, blood red firelight, a storm of sparks, smoke under a red moon. Wild, deafening and ferocious.",
-  "quiet": "only dark valley, far small torches and smoke"
+  "name": "The great bonfire",
+  "concept": "The great night fire of the whole horde.",
+  "artConcept": "A single bonfire of whole tree trunks, as high as a tower, blazes in the middle of a wide dark valley. A great unbroken ring of hundreds of orcs stands round it, row behind row, black shapes against the glare, seen from behind, with raised axes, spears and horned helmets. Behind the fire a giant stone idol of an orc with huge real tusks towers out of the smoke, half lit from below.",
+  "grand": "The fire is higher than a castle tower, the idol is higher still, and the orcs in the ring are tiny.",
+  "view": "from a dark rise some way behind the ring, over the backs of the crowd to the fire, which stands a little left of the middle",
+  "light": "Black night, one huge orange red fire as the only light, a storm of sparks, smoke under a dim red moon. Wild, savage and mighty.",
+  "quiet": "only dark valley, low smoke and a few far rows of black shapes"
  }
 ]
