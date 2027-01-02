@@ -21,7 +21,7 @@ internal sealed partial class CreditsBox(KitTools kit, OpenThings open, Func<IRe
         list.Show(rows.Count);
         box.Inside.AddChild(new Words(kit, Line.Of("options/credits-about"), TextSize.Small) { Wraps = true, Align = HorizontalAlignment.Center, Ink = Colours.Faint });
         box.Inside.AddChild(list);
-        open.Open(box, Layer.Dialog, list);
+        open.Open(box, Layer.Popup, list);
     }
 
     private void Read(Credit credit)
@@ -29,7 +29,7 @@ internal sealed partial class CreditsBox(KitTools kit, OpenThings open, Func<IRe
         CarvedBox box = Dialog.Box(kit, Line.Of("kit/name", ("name", credit.Name)), DialogSize.List, About.Options, Mood.Everyday, open.CloseTop);
         LongSheet sheet = new() { CustomMinimumSize = new(0, ListHigh), SizeFlagsHorizontal = Control.SizeFlags.ExpandFill };
         box.Inside.AddChild(sheet);
-        open.Open(box, Layer.Dialog, sheet);
+        open.Open(box, Layer.Popup, sheet);
         // Only now it is known how wide it is.
         Callable.From(() => sheet.Show(Credits.LicenceOf(credit).Select(paragraph => Paragraph(paragraph, LongSheet.WideIn(sheet.Size.X))))).CallDeferred();
     }

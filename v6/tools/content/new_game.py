@@ -5,12 +5,11 @@
     content/new-game/flag*.json                                         the company's flag, from the artists' list: assets v6/flag/flags.json
 """
 import json
-import re
 
 from rows import REPO, hundredths, key, share, star, write_rows, write_words
 
 FLAGS = json.loads((REPO.parent / 'assets' / 'v6/flag/flags.json').read_text())
-NAMES = re.findall(r"'(The [^']+)'", (REPO / 'v5/src/engine/names/company.ts').read_text().split('] as const')[0])
+NAMES = {part: words for part, words in json.loads((REPO / 'docs/design/company-names.json').read_text()).items() if part != 'about'}
 
 CHARACTER = 5
 BODY = {'strong': 8, 'tough': 8, 'nimble': 8, 'clever': 8, 'handsome': 8, 'very-handsome': 20, 'weak': -3, 'frail': -3, 'clumsy': -3, 'dim': -3, 'ugly': -3, 'very-ugly': -5}

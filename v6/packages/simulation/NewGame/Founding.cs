@@ -67,7 +67,7 @@ public static class Founding
     internal static void Christen(this Change change)
     {
         Scenario scenario = change.Now.Defs<Scenario>()[0];
-        change.Set(NewGameState.Company, new(new(scenario.Key, change.Now.Defs<GameDifficulty>().Single(one => one.IsDefault).Key, change.Dice("the company's name").Pick(scenario.Names), change.Dice("the company's flag").Deal(change.Now), Dealt: 0)));
+        change.Set(NewGameState.Company, new(new(scenario.Key, change.Now.Defs<GameDifficulty>().Single(one => one.IsDefault).Key, scenario.Names.Deal(change.Dice("the company's name")), change.Dice("the company's flag").Deal(change.Now), Dealt: 0)));
     }
 
     private static Refusal? WhyNotBegin(this Reading reading) => reading.MustDraft().IsMade && reading.PointsLeft() < 0 ? Refusal.Because("new-game/too-dear", ("over", Amount.Of(-reading.PointsLeft()))) : null;

@@ -24,6 +24,8 @@ internal sealed class DescribeBox
     private readonly VoiceRow _voice;
     private readonly List<Choices> _choices = [];
     private readonly LongField _life;
+    /// <summary>None: they are no fighter.</summary>
+    private readonly Field? _attack;
 
     private DescribeBox(StartTools tools)
     {
@@ -36,8 +38,8 @@ internal sealed class DescribeBox
         AddChoices(Line.Of("start/loves"), view => view.Orientations);
         AddChoices(Line.Of("start/body"), view => view.Bodies);
         Reading reading = tools.Founder.Reading;
-        if (!reading.AttackOf(reading.You()).IsImprovised) AddText(Line.Of("start/attack"), OwnText.Attack);
-        Add(Line.Of("start/about"), _life = new(reading.Def(OwnText.About).Longest, LifeHigh, Lived));
+        if (!reading.AttackOf(reading.You()).IsImprovised) Add(Line.Of("start/attack"), _attack = new("", reading.Def(OwnText.Attack).Longest, says => Writes(OwnText.Attack, says)) { CustomMinimumSize = new(0, TextHigh) });
+        Add(Line.Of("start/about"), _life = new(reading.Def(OwnText.About).Longest, LifeHigh, says => Writes(OwnText.About, says)));
         _box.Inside.AddChild(new WordButton(tools.Kit, Line.Of("start/done"), tools.Open.CloseTop, Deed.Main) { SizeFlagsHorizontal = Control.SizeFlags.ShrinkCenter });
         Fill();
     }
@@ -54,9 +56,11 @@ internal sealed class DescribeBox
     {
         _called.Fill();
         _voice.Fill();
-        // Another background has another life, unless they wrote their own or are about to.
-        if (!_life.IsBeingWritten) _life.Text = _tools.Words.LifeOf(_tools.Founder.Reading, _tools.Founder.Reading.You());
-        FlavorView view = _tools.Founder.Reading.FlavorView();
+        // Nothing is ever empty: until they write their own, there stands what was dealt (D-1103 points 4541, 4558).
+        Reading reading = _tools.Founder.Reading;
+        if (!_life.IsBeingWritten) _life.Text = _tools.Words.LifeOf(reading, reading.You());
+        if (_attack is { } attack && !attack.Line.HasFocus()) attack.Line.Text = _tools.Words.AttackNameOf(reading, reading.You()) ?? "";
+        FlavorView view = reading.FlavorView();
         foreach ((Func<FlavorView, Seq<FreeChoice>> of, IReadOnlyList<Toggle> signs) in _choices)
             foreach ((FreeChoice choice, Toggle sign) in of(view).Zip(signs)) sign.IsOn = choice.IsPicked;
     }
@@ -84,14 +88,6 @@ internal sealed class DescribeBox
         Add(name, all);
     }
 
-    /// <summary>What they write is theirs, whoever is rolled next; all taken away, the dealt life is there again.</summary>
-    private void Lived(string says) => _tools.Says(was => was with { Texts = says.Trim().Length > 0 ? was.Texts.SetItem(OwnText.About, says) : was.Texts.Remove(OwnText.About) });
-
-    private void AddText(Line name, Key<OwnText> text)
-    {
-        Reading reading = _tools.Founder.Reading;
-        Field field = new(reading.SaidOfYou().Texts.GetValueOrDefault(text, ""), reading.Def(text).Longest, says => _tools.Says(was => was with { Texts = says.Trim().Length > 0 ? was.Texts.SetItem(text, says) : was.Texts.Remove(text) }));
-        field.CustomMinimumSize = new(0, TextHigh);
-        Add(name, field);
-    }
+    /// <summary>What they write is theirs, whoever is rolled next; all taken away, what was dealt is there again.</summary>
+    private void Writes(Key<OwnText> text, string says) => _tools.Says(was => was with { Texts = says.Trim().Length > 0 ? was.Texts.SetItem(text, says) : was.Texts.Remove(text) });
 }

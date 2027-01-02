@@ -2,6 +2,7 @@ using Godot;
 
 namespace Misfits.Game.Kit.Layers;
 
+/// <summary>A page fills the screen. A popup only shows or explains: a click beside it closes it, as Escape does (D-1103 point 4568). A dialog stays until it is answered: it asks, is being written in, or tells of a great moment.</summary>
 public enum Layer { Page, Popup, Dialog }
 
 /// <summary>
@@ -54,6 +55,7 @@ public sealed partial class OpenThings : Control
             CenterContainer middle = new() { MouseFilter = MouseFilterEnum.Ignore };
             middle.SetAnchorsPreset(LayoutPreset.FullRect);
             middle.AddChild(what);
+            if (layer == Layer.Popup) room.GuiInput += happened => CloseBeside(what, happened);
             room.AddChild(dark);
             room.AddChild(middle);
         }
@@ -62,6 +64,14 @@ public sealed partial class OpenThings : Control
         AddChild(room);
         _sound("open");
         keysOn?.GrabFocus(true);
+    }
+
+    /// <summary>What is pressed on the popup itself and not taken by any button comes here too.</summary>
+    private void CloseBeside(Control popup, InputEvent happened)
+    {
+        if (happened is not InputEventMouseButton { ButtonIndex: MouseButton.Left, Pressed: true } press || popup.GetGlobalRect().HasPoint(press.GlobalPosition)) return;
+        GetViewport().SetInputAsHandled();
+        Leave();
     }
 
     public void CloseTop()
@@ -88,7 +98,12 @@ public sealed partial class OpenThings : Control
         if (!happened.IsActionPressed("ui_cancel")) return;
         GetViewport().SetInputAsHandled();
         if (_all.Count == 0) EscapeOnGround?.Invoke();
-        else if (_all[^1].OnEscape is { } instead) instead();
+        else Leave();
+    }
+
+    private void Leave()
+    {
+        if (_all[^1].OnEscape is { } instead) instead();
         else CloseTop();
     }
 

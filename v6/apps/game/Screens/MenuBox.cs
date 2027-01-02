@@ -31,6 +31,6 @@ public static class MenuBox
         Add(Line.Of("menu/options"), options);
         Add(Line.Of("menu/to-title"), () => Dialog.Ask(kit, open,
             new(Line.Of("menu/to-title-asks"), Line.Of("menu/to-title-says"), Line.Of("menu/to-title")) { Stays = Line.Of("menu/stay"), Mood = Mood.Everyday }, of.ToTitle));
-        open.Open(box, Layer.Dialog, goOn);
+        open.Open(box, Layer.Popup, goOn);
     }
 }

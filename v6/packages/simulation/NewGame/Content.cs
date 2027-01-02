@@ -17,10 +17,23 @@ public sealed record Scenario(
     Seq<Key<BuildingKind>> AlsoPaid,
     Amount Gold,
     ImmutableSortedDictionary<Key<Good>, Amount> Goods,
-    Seq<string> Names) : IRow<Scenario>
+    CompanyNames Names) : IRow<Scenario>
 {
     /// <summary>What the player's own person is called, unless they say otherwise: "Captain".</summary>
     public const string Title = "title";
+}
+
+/// <summary>"The Iron Wolves": any first word goes with any second, but for the pairs that never do.</summary>
+public sealed record CompanyNames(Seq<string> First, Seq<string> Second, Seq<Seq<string>> Never)
+{
+    internal string Deal(Dice dice)
+    {
+        while (true)
+        {
+            (string first, string second) = (dice.Pick(First), dice.Pick(Second));
+            if (!Never.Any(pair => pair[0] == first && pair[1] == second)) return $"The {first} {second}";
+        }
+    }
 }
 
 /// <summary>How hard the whole game is.</summary>
