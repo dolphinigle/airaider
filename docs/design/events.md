@@ -439,6 +439,8 @@ What surely follows from what the player did or the week brought: a building sta
 
 ### How events are made now (E-0553)
 
+**A dragon man's body has small scales, the chest too; never human skin, and never belly plates** (wide bands across the belly; D-1103 points 4625, 4626). The words in `art_lean.py` give small scales. No finished picture is drawn again for this without the designer's word.
+
 **One picture belongs to one event, never to two** (D-1103 point 2877; the designer: "we NEVER use one image for two events"). When an event is needed for the other kind of unit (a merc's for a thrall, or the other way), write a new event: other stories, its own picture.
 
 **A building's name in an event is a slot** (D-1103 point 2468): `{arena}` shows the first name (Arena) at tiers 1 to 3 and the second (Colosseum) from tier 4; `{beast pens|are|is}` is a word that changes with the name. So every sentence must read right with both, and no story leans on how the room looks at one level. Form and list: E-0553 README, "The buildings' names in the stories".
