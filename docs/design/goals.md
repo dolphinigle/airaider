@@ -187,13 +187,13 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 
 **Introduction to Efficiency**: after Introduction to Production; in order. Appears: when a building first reaches tier II.
 "Buildings have efficiency: the higher it is, the higher the production. Toggles increase efficiency at the cost of another good."
-1. Buy a toggle for any building
+1. Buy a toggle Upgrade for any building
 1. Reach +70% efficiency in a production building
 1. Reach +70% efficiency in a Prestige building
 
 **Full speed**: after Introduction to Efficiency; any order.
 "The toggles of a building add up. A stronger toggle costs more goods."
-- Buy a second toggle for the same building
+- Buy a second toggle Upgrade for the same building
 - Make a toggle stronger
 
 **Gold levels** (hard): after Full speed; any order.
@@ -404,7 +404,7 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 
 **More Control**: after Under control; any order.
 "More thralls mean more Defiance, so you need more Control."
-- Buy a toggle for a Control building
+- Buy a toggle Upgrade for a Control building
 - Build a second Control building
 - Assign a worker to the second Control building
 
