@@ -55,6 +55,8 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 
 ### To build
 
+**After the game is fully featured: v5's small touches that v6 lacks** (the designer, pt 4584: "dont forget"). First the line a unit says, in a toast with its face, when it is given a job, sent on a quest or given a gift (v5 `BARK_OF`, `kit/toast.tsx`; v6 has the clips). The rest of the list: folder 4 compares v5 with v6.
+
 **For the implementor: start with the architecture, not with a screen or an effect** (the designer, pt 3800). *The steps are Claude's, from the records they name.*
 
 0. **Planning again with the features settled after the plan** (pt 4133): done on 1 January 2027; where each new feature went: [v6-work.md](design/v6-work.md) section 1a.

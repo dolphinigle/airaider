@@ -1,0 +1,10 @@
+"""perch.py: the lookout with the man on his chair (raw/pics/perch-a|b.png, D-1103 point 4580) laid into title-bare-4 only where it changed (the sign hangs at 272,6, 735 wide, so that his head is free) -> raw/final/title-bare-6<k>.png, show-6<k>.png"""
+from PIL import Image; import numpy as np; from scipy import ndimage as nd
+B=(850,130,1330,450); base=Image.open('raw/final/title-bare-4.png').convert('RGB'); was=np.asarray(base.crop(B)).astype(float); S='/tmp/claude-1000/s/747436405137/scratchpad/'
+def dress(im,name):
+    t=im.convert('RGBA'); t.alpha_composite(Image.open('raw/final/board.png').convert('RGBA')); s=Image.open('raw/final/logo-bare.png').convert('RGBA'); s=s.crop(s.getbbox()); s=s.resize((735,round(s.height*735/s.width)),Image.LANCZOS); t.alpha_composite(s,(272,6)); t.convert('RGB').save(f'raw/final/show-{name}.png')
+for k in 'ab':
+    n=Image.open(f'raw/pics/perch-{k}.png').convert('RGB').resize((480,320),Image.LANCZOS); N=np.asarray(n).astype(float); rim=np.zeros(was.shape[:2],bool); rim[:,:60]=rim[:,-60:]=rim[-50:]=True
+    off=min(((np.abs(nd.shift(N.mean(2),(y,x),order=1,mode='nearest')-was.mean(2))[rim].mean(),y,x) for y in np.arange(-4,4.1,.5) for x in np.arange(-4,4.1,.5))); N=nd.shift(N,(off[1],off[2],0),order=1,mode='nearest')
+    d=nd.gaussian_filter(np.abs(N-was).max(2),2.5); m=d>38; l,c=nd.label(nd.binary_closing(m,iterations=5)); m=l==np.bincount(l[l>0]).argmax(); m=nd.binary_fill_holes(nd.binary_dilation(m,iterations=5)); ys,xs=np.where(m); print(k,'off',off,'changed',xs.min()+850,ys.min()+130,xs.max()+850,ys.max()+130,'rest',round(d[~m].mean(),1))
+    al=nd.gaussian_filter(m.astype(float),2.5); yy,xx=np.mgrid[:320,:480]; al=(al*np.clip(np.minimum.reduce([xx,479-xx,yy,319-yy])/14,0,1))[...,None]; o=base.copy(); o.paste(Image.fromarray((was*(1-al)+N*al).clip(0,255).astype('u1')),B[:2]); o.save(f'raw/final/title-bare-6{k}.png'); dress(o,f'6{k}'); o.crop((780,60,1400,500)).resize((1550,1100),Image.LANCZOS).save(S+f'pk{k}.png'); Image.open(f'raw/final/show-6{k}.png').crop((780,0,1672,500)).resize((1560,874)).save(S+f'ps{k}.png')
