@@ -35,26 +35,14 @@ internal sealed partial class ToggleCell : Control
         public Main(KitTools kit, ToggleView toggle, GoodView? good, Vector2 size, Action does) : base(kit, does)
         {
             (_toggle, CustomMinimumSize, Size) = (toggle, Vector2.Zero, size);
-            Tip = new(toggle.Good.Name, toggle.State switch
-            {
-                ToggleState.On => Line.Of("fort-page/inside/toggle-on"),
-                ToggleState.Off => Line.Of("fort-page/inside/toggle-off"),
-                ToggleState.Out => Line.Of("fort-page/inside/toggle-out"),
-                ToggleState.Resting => Line.Of("fort-page/toggles/rests"),
-                ToggleState.Locked => Line.Of("fort/needs-tier", ("tier", Amount.Of(toggle.Tier))),
-                _ => null,
-            });
+            Tip = Toggles.ToggleTip.Of(toggle);
             if (toggle is { State: ToggleState.ForSale, Does: null }) WhyNot = [Lacks.Of(toggle.Price)];
             if (toggle.State == ToggleState.Locked) (FocusMode, MouseDefaultCursorShape) = (FocusModeEnum.None, CursorShape.Arrow);
             float side = size.Y - 16;
             Icon picture = new(kit, "goods/" + toggle.Good.Key, null) { CustomMinimumSize = Vector2.Zero, Position = new(7, 8), Size = new(side, side), IsGrey = toggle.State is ToggleState.Off or ToggleState.Locked };
             AddChild(picture);
             float left = side + 13, wide = size.X - left - 6;
-            if (toggle.State == ToggleState.Locked)
-            {
-                AddChild(new TierBanner(toggle.Tier, 28) { Position = new(left + 4, 18) });
-                AddChild(new Icon(kit, "states-of-things-and-buildings/locked", null) { CustomMinimumSize = Vector2.Zero, Position = new(left + 42, 22), Size = new(36, 36) });
-            }
+            if (toggle.State == ToggleState.Locked) AddChild(new TierBanner(toggle.Tier, 28) { Position = new(left + 4, 18) });
             else if (toggle.State == ToggleState.ForSale)
             {
                 VBoxContainer price = Build.Prices.Column(kit, toggle.Price, 26, TextSize.Plain);

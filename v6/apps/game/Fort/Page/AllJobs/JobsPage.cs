@@ -5,6 +5,7 @@ using Misfits.Game.Fort.Page.Build;
 using Misfits.Game.Fort.Page.Held;
 using Misfits.Game.Fort.Page.Jobs;
 using Misfits.Game.Kit;
+using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.Screens;
 using Misfits.Units;
@@ -39,7 +40,8 @@ internal sealed partial class JobsPage : Screen<FortPageView>, IOpenPage
     private readonly UnitTray _tray;
     private readonly Hand _hand;
     private readonly Control _signs = new() { MouseFilter = MouseFilterEnum.Ignore }, _head = new() { MouseFilter = MouseFilterEnum.Ignore };
-    private readonly SignButton _close;
+    private readonly SignButton _back;
+    private readonly Words _title;
     private readonly List<WorkplaceRow> _narrowRows = [], _wideRows = [];
     private List<BuildingSign> _all = [];
     private (List<BuildingSign> Signs, Vector2 Size) _placed;
@@ -59,13 +61,14 @@ internal sealed partial class JobsPage : Screen<FortPageView>, IOpenPage
         _bar = new(kit, goes);
         _tray = new(kit, _ => goes(Goes.People), rows: 1);
         _hand = new(kit, new JobsMoves(kit, this, _tray, playing));
-        _close = new(kit, "cross", Line.Of("kit/close"), closes);
+        _back = WayBack.Of(kit, closes);
+        _title = new(kit, Line.Of("fort-page/layer/jobs"), TextSize.Title, Weight.Heavy) { IsSign = true, GivesWay = true };
         (_narrow, _wide) = (MadeList(_narrowRows, columns: 1), MadeList(_wideRows, WideColumns));
     }
 
     public override void _Ready()
     {
-        foreach (Control part in new Control[] { _signs, _narrow, _wide, _head, _close, _tray, _bar, _hand }) AddChild(part);
+        foreach (Control part in new Control[] { _signs, _narrow, _wide, _head, _back, _title, _tray, _bar, _hand }) AddChild(part);
         MakeWiden();
         _tray.HeightChanged += Place;
         Resized += Place;
@@ -231,7 +234,7 @@ internal sealed partial class JobsPage : Screen<FortPageView>, IOpenPage
     {
         _widen?.QueueFree();
         AddChild(_widen = new(_kit, "arrow", _isWide ? Line.Of("fort-page/jobs/narrow") : Line.Of("fort-page/jobs/wide"), Widen) { IsMirrored = _isWide });
-        MoveChild(_widen, _close.GetIndex());
+        MoveChild(_widen, _back.GetIndex());
     }
 
     // A building that stays the same keeps its sign.
@@ -276,15 +279,16 @@ internal sealed partial class JobsPage : Screen<FortPageView>, IOpenPage
         float below = Size.Y - _tray.High - 4, left = _isWide ? 0 : MathF.Round(Size.X * LeftShare), wide = Size.X - left;
         Lie(_bar, new(0, 0, Size.X, TopBar.High));
         Lie(_tray, new(0, 0, Size.X, Size.Y));
-        if (!_isWide) Lie(_signs, new(0, TopBar.High, left, below - TopBar.High));
+        if (!_isWide) Lie(_signs, new(0, TopBar.High + HeadHigh, left, below - TopBar.High - HeadHigh));
         _signs.Visible = !_isWide;
         Lie(List, new(left + Edge, TopBar.High + HeadHigh, wide - 2 * Edge, below - TopBar.High - HeadHigh - 6));
-        Lie(_head, new(left + 2 * Edge, TopBar.High + 4, wide - 2 * Edge, HeadHigh - 8));
-        Lie(_close, new(Size.X - Edge - _close.CustomMinimumSize.X, TopBar.High + 6, _close.CustomMinimumSize.X, _close.CustomMinimumSize.Y));
-        _close.Visible = _panel is null;
+        Lie(_title, new(WayBack.Ends, TopBar.High + 2, left - WayBack.Ends, HeadHigh - 2));
+        _title.Visible = !_isWide;
+        float head = _isWide ? WayBack.Ends : left + 2 * Edge;
+        Lie(_head, new(head, TopBar.High + 4, Size.X - head, HeadHigh - 8));
         if (_widen is not null)
         {
-            Lie(_widen, new(_close.Position - new Vector2(_widen.CustomMinimumSize.X + 10, 0), _widen.CustomMinimumSize));
+            Lie(_widen, new(new(Size.X - Edge - _widen.CustomMinimumSize.X, TopBar.High + 6), _widen.CustomMinimumSize));
             _widen.Visible = _panel is null;
         }
         if (_panel is not null) Lie(_panel, new(left + Edge, TopBar.High + Edge, wide - 2 * Edge, below - TopBar.High - 2 * Edge));

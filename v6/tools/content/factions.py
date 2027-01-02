@@ -97,6 +97,8 @@ def numbers():
         stop('people and blueprints take other times now, or deals lean otherwise than gifts')
     write_rows('factions/numbers.json', [{
         'key': 'factions', 'leaning': PAPER['leanWeight'], 'fromNowhere': share(PAPER['factionless']), 'clearSky': share(0.5),
+        # The designer's: one point (D-1103 point 4492).
+        'otherEnvoy': hundredths(1),
         'lanes': {'giftWeeks': PAPER['valueWeeks'], 'peopleWeeks': lanes['unit'], 'peopleBonus': share(PAPER['freeBonus']), 'headStart': share(PAPER['headStart']),
                   'recruits': PAPER['unitWeights']['recruit'], 'captives': PAPER['unitWeights']['captive'], 'blueprint': share(PAPER['blueprintChance'])},
         'deals': {'quests': share(DEALS['cardOdds']), 'requests': share(DEALS['perWeek'] * (1 - DEALS['questShare']) / DEALS['offers']), 'enoughShares': DEALS['cap'],

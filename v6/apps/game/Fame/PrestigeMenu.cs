@@ -5,6 +5,7 @@ using Misfits.Fort;
 using Misfits.Game.Fort.Page;
 using Misfits.Game.Fort.Page.Held;
 using Misfits.Game.Kit;
+using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.People;
 using Misfits.Game.Screens;
@@ -49,7 +50,7 @@ internal sealed partial class PrestigeMenu : Control, IOpenPage
         Lie(_wall = new(kit, TierRow.High, () => new TierRow(kit, paintings, LookAt), (row, at) => ((TierRow)row).Show(_shown!, at), Line.Of("prestige/nobody-knows-us")) { Gap = RowGap }, new(WallLeft, WallTop, WallRight - WallLeft, High - WallTop));
         Lie(_earlier = new(kit, Line.Of("prestige/earlier"), () => _wall.ScrollTo(_wall.Place - 2 * (TierRow.High + RowGap)), size: ButtonSize.Small), new((WallLeft + WallRight) / 2 - 90, 62, 180, 46));
         Lie(_toNow = SignButton.WithIcon(kit, Signs.Numbers + "prestige", Line.Of("prestige/to-now"), ToNow, 64), new(WallRight - 24, High - 96, 64, 64));
-        Lie(new SignButton(kit, "arrow", Line.Of("kit/back"), closes, 52), new(18, TopBar.High + 10, 52, 52));
+        AddChild(WayBack.Of(kit, closes));
         _wall.Scrolled += ShowWays;
         _paintings.Came += ShowPaintings;
     }

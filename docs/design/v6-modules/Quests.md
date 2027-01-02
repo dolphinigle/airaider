@@ -25,7 +25,7 @@ Each week Quests lays out a few quests; the player sends one squad to one of the
 | `Budget` | gold, what the card is worth | everything else is a share of it |
 | `Says` | what an event calls it; nothing for the others | from the order |
 | `Telling` | a number: which of the place's texts, and later which lines on the way | dealt |
-| `Client` | the faction that asks and its envoy (man or woman), or none: handed in with the wish, as data | `SquadLeft` and `QuestEnded` tell it |
+| `Client` | the faction that asks, by its country, or none: handed in with the wish, as data; who speaks for it: `EnvoyOf` of Factions | `SquadLeft` and `QuestEnded` tell it |
 | `Odd` | damage share of the whole squad; the skill or people that answers, and its times | from a wish (part 4) |
 | `LastWeek` | the last week it stands, this one for most | |
 | `Origin` | ordinary; from outside; at home | outside cards are gone after one try |
@@ -278,7 +278,7 @@ Checks lie between fights, spread out, never after the boss. The treasure is las
    - **What is special as they leave:** the fort attacked, a hard or nightmare quest, Blood Moon, Dread Fog or a land in danger, foes with mods; an odd quest that asks for their skill or people, or for others; no fighter, a packed item, standing in the wrong place, good or bad against these foes. **The danger:** the quest is walked without luck, as for the chance (rule 41): somebody falls even against softer foes: *surely*; as it is: *likely*; only against harder ones: *could get rough*.
    - **Own people, their enemies, a side in a conflict:** Factions knows that (`WhoSpeaksUp(quest, squad)`): that one shouts then instead (`Views/Shouter.cs` puts both together).
    - **The great moment** (`FightSummary.Great`), one a won fight, by weight: several felled with one blow 6, blocked for another 6, stands with under 5% 6, healed another who was about to fall 5, the last one felled with the last strength 4, a perfect blow that fells 3, three or more felled 3, a perfect blow 2, all struck 2, worn down by poison 2, a perfect blow taken 2, a huge blow taken 1.
-   - **After a check** the archetypes have no lines yet; they come with those of the curios ([v6-todo.md](../../v6-todo.md) B17). Until then only a wound and a rope or map that helped are spoken of, and the AI isn't asked for more either *(Claude's)*.
+   - **At a check** (4339): before it, half and half *(Claude's)*, a line to what stands there or one by the skill and the chance, `check/<skill>/likely` from 60% on (`QuestTalk.Sure`), else `risky`. After it a wound first, then what the one who tried says, `worked` or `failed`, then a rope or map that helped.
    - **Nobody says the same line twice** on one quest, nor does another with the same archetype. **Stepping up to a curio** (2787) has two moments, one for a person and one for everything else, animals too, by the curio's `is`; 8 and 12 lines a voice. Whoever tries a second one speaks again.
    - **A treasure** alone has no line. **The AI** writes the lines before and after the rooms and at home in its own words, for exactly these speakers and moments, and names the foes ([Asks.md](Asks.md)); the answer to the envoy and the shout stay written.
 

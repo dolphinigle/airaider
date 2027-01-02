@@ -145,7 +145,7 @@
   {"moment": "lands/Wilderness", "key": "lands/wilderness"},
   {"moment": "orders/Hired | Kept in Who stays", "key": "orders/hired"},
   {"moment": "orders/Put to bed hurt | A bed in the Infirmary", "key": "orders/put-to-bed", "clip": "thankful"},
-  {"moment": "out/Answering the first one | The second voice", "key": "out/answering-the-first-one"},
+  {"moment": "out/Answering the first one | The second voice", "gone": "as they leave only one of them speaks (4339)"},
   {"moment": "out/The client wants a skill I lack", "key": "out/client-wants-a-skill-i-lack"},
   {"moment": "out/The client wants my people", "key": "out/client-wants-my-people"},
   {"moment": "out/The client wants my skill | An odd job, just right for them", "key": "out/client-wants-my-skill"},

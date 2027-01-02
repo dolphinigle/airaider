@@ -46,6 +46,11 @@ internal sealed partial class KitTrial
         await Settle(20);
         Must(Wagons(Horde) == horde, "minus takes one from them", Wagons(Horde));
 
+        HostView envoy = page.View!.Embassy!.Factions.First(one => one.Key == Horde).Envoy;
+        await Click(Middle(In<EmbassyRoom, WordButton>()[^1]));
+        await Settle(20);
+        Must(page.View!.Embassy!.Factions.First(one => one.Key == Horde).Envoy != envoy && page.Embassy.Scene.Visible, "another envoy comes for the one who is dismissed");
+
         await Key(Godot.Key.Escape);
         await Settle(20);
         Must(sheet.Open is null && !page.Embassy.Scene.Visible && Top<InsidePage>() == page, "Escape leads back into the room, not out of the building");

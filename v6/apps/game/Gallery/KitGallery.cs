@@ -5,6 +5,7 @@ using Misfits.Game.Kit;
 using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.Screens;
+using Misfits.Game.Screens.Options;
 using Misfits.Views;
 
 namespace Misfits.Game.Gallery;
@@ -62,6 +63,12 @@ internal static class KitGallery
         on.GetTree().Quit();
     }
 
+    /// <summary>Of a whole fort. What is changed is written nowhere that anybody looks.</summary>
+    private static OptionsBox SomeOptions(KitTools kit, OpenThings open) =>
+        new(kit, open, new(Path.Combine(Path.GetTempPath(), $"options-{System.Environment.ProcessId}.json")), new(() => SomeCompany.Of("full"), _ => true, () => { }), SomeCredits(kit, open));
+
+    private static CreditsBox SomeCredits(KitTools kit, OpenThings open) => new(kit, open, () => Sound.SoundTables.Recordings(MediaHere.Open(out _)));
+
     private static void Show(KitTools kit, OpenThings open, Toasts toasts, string what)
     {
         SaveBoxes saves = new(kit, open, SomeSaves.Written(), _ => { }, TimeProvider.System);
@@ -76,14 +83,16 @@ internal static class KitGallery
                 Core.Reading full = SomeCompany.Of("full");
                 BuiltBox.Open(kit, open, full.Built(new("smithy")), () => { });
                 break;
-            case "menu" or "menu-page": MenuBox.Open(kit, open, saves, game); break;
+            case "menu" or "menu-page": MenuBox.Open(kit, open, saves, SomeOptions(kit, open).Open, game); break;
             case "save": saves.OpenSave(game); break;
             case "load": saves.OpenLoad(isInGame: true); break;
-            case "options": OptionsBox.Open(kit, open); break;
+            case "options": SomeOptions(kit, open).Open(); break;
+            case "credits": SomeCredits(kit, open).Open(); break;
+            case "options-people": SomeOptions(kit, open).OpenPeople(); break;
             case "popup": ThingPopup.Open(kit, open, Trait(kit, Line.Of("gallery/popup/other"))).Show(Trait(kit, Line.Of("gallery/popup/name"))); break;
             case "page":
                 Tabs tabs = new(kit, [new(Line.Of("gallery/tab/work")), new(Line.Of("gallery/tab/people"), 3), new(Line.Of("gallery/tab/upgrades"))], 0, _ => { });
-                open.Open(new Page(kit, Line.Of("gallery/page"), cameFrom: true, open.CloseTop, tabs), Layer.Page);
+                open.Open(new Page(kit, Line.Of("gallery/page"), open.CloseTop, tabs), Layer.Page);
                 break;
             case "toasts":
                 toasts.Say(kit, Line.Of("gallery/toast/good"), Tone.Good);

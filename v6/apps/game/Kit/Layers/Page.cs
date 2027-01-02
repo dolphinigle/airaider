@@ -7,10 +7,10 @@ namespace Misfits.Game.Kit.Layers;
 /// <summary>The frame of a page: it fills the screen under the top bar, a sheet before the oak gallery, with its title, its tabs and the way out.</summary>
 public sealed partial class Page : Control
 {
-    private const int TopBar = 48, Around = 24;
+    internal const int TopBar = 48;
+    private const int Around = 24;
 
-    /// <param name="cameFrom">It was opened from another page: an arrow back to it. Otherwise a cross.</param>
-    public Page(KitTools kit, Line title, bool cameFrom, Action closes, Tabs? tabs = null)
+    public Page(KitTools kit, Line title, Action goesBack, Tabs? tabs = null)
     {
         PictureBox ground = new(kit, "paper/gallery", fills: true);
         ground.SetAnchorsAndOffsetsPreset(LayoutPreset.FullRect);
@@ -30,10 +30,8 @@ public sealed partial class Page : Control
         Sheet sheet = new(SheetKind.Sheet) { SizeFlagsVertical = SizeFlags.ExpandFill };
         HBoxContainer head = new();
         head.AddThemeConstantOverride("separation", 18);
-        SignButton leave = new(kit, cameFrom ? "arrow" : "cross", Line.Of(cameFrom ? "kit/back" : "kit/close"), closes);
         Words name = new(kit, title, TextSize.Title, Weight.Heavy) { IsSign = true, SizeFlagsHorizontal = SizeFlags.ExpandFill, GivesWay = true };
-        // Back stands where one came from, at the left; the cross in the corner, as on every box.
-        foreach (Control part in cameFrom ? new Control[] { leave, name } : [name, leave]) head.AddChild(part);
+        foreach (Control part in new Control[] { WayBack.Of(kit, goesBack), name }) head.AddChild(part);
         sheet.Inside.AddThemeConstantOverride("separation", 18);
         sheet.Inside.AddChild(head);
         sheet.Inside.AddChild(Inside);

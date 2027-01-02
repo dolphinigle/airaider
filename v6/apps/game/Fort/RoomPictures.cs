@@ -19,6 +19,10 @@ public sealed class RoomPictures(Tables tables)
 
     /// <summary>Tiers 5 and 6 aren't drawn yet and show the fourth (point 2444).</summary>
     private const int HighestDrawn = 4;
+    /// <summary>Where a decoration stands in a place without a building.</summary>
+    private static readonly Stand Bare = new(29, 78, 90, IsMirrored: false);
+    /// <summary>So much of a scaffold is see-through.</summary>
+    private const float Scaffolding = .37f;
     private readonly Dictionary<string, Row> _rows = tables.Read<Dictionary<string, Row>>("places/fort/rooms");
 
     /// <summary>Two are newer than the drawings (v6-todo, "For the Holiday Room and the Mail Room"): until theirs are there they show one of the same kind.</summary>
@@ -34,6 +38,13 @@ public sealed class RoomPictures(Tables tables)
         string another = season.Name;
         string key = row.Seasons?.Contains(another) == true ? $"{name}-{another}" : name;
         return new(name, $"fort/rooms/{key}", row.Front is null ? null : $"fort/rooms/{name}-front", row.Open, [.. row.People.Select(Read)], Read(row.Decoration));
+    }
+
+    /// <summary>An open place where nothing stands yet: scaffolding above the ground, a dug room below, built as the Gate's tier builds (D-1103 points 4384, 4389).</summary>
+    public static RoomPicture Site(int gateTier, bool isBelow)
+    {
+        string name = isBelow ? $"site-t{gateTier}-below" : $"site-t{gateTier}";
+        return new(name, $"fort/rooms/{name}", null, isBelow ? 0 : Scaffolding, [], Bare);
     }
 
     private static Stand Read(float[] of) => new(of[0], of[1], of[2], of[3] == 1);

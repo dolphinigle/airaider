@@ -13,7 +13,7 @@ internal static class Leaving
         Dice dice = change.Dice("talk as they leave", walk.Quest.Id.Number);
         Telling telling = new(now, dice, new(walk.Quest.Id, []));
         if (walk.Quest.Client is { } client)
-            telling.Say(SaidWhen.ToEnvoy, dice.Pick(walk.Squad.Select(walker => walker.Unit).Where(unit => now.Unit(unit).Standing == Standing.Merc).ToSeq()), now.Telling().Envoys[client.Country]);
+            telling.Say(SaidWhen.ToEnvoy, dice.Pick(walk.Squad.Select(walker => walker.Unit).Where(unit => now.Unit(unit).Standing == Standing.Merc).ToSeq()), now.Telling().Envoys[client]);
         change.Set(QuestState.Talk, telling.Told);
     }
 

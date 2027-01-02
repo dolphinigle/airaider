@@ -13,6 +13,7 @@ using Misfits.Game.Paper;
 using Misfits.Game.Paper.Year;
 using Misfits.Game.People;
 using Misfits.Game.Playback;
+using Misfits.Game.Screens.Options;
 using Misfits.Game.Screens.Start;
 using Misfits.Game.Sound;
 using Misfits.Media;
@@ -41,6 +42,8 @@ internal sealed partial class OpenGame : Node
     private readonly Toasts _toasts;
     private readonly Saves _saves;
     private readonly SaveBoxes _boxes;
+    private readonly KeptOptions _kept;
+    private readonly OptionsBox _options;
     private readonly FortPage _page;
     private readonly TitlePage _title;
     private readonly Playing _playing;
@@ -60,6 +63,7 @@ internal sealed partial class OpenGame : Node
     private readonly Paintings _paintings;
     private MusicPlayer? _music;
     private SoundPlayer? _sounds;
+    private IReadOnlyList<Recording> _recordings = [];
     private FortSounds? _fortSounds;
     private Heard? _heard;
     private GameSession? _game;
@@ -72,11 +76,19 @@ internal sealed partial class OpenGame : Node
     /// <summary>With sounds and music, which the page itself knows nothing of.</summary>
     public void Sounds(SoundPlayer sounds, IMediaSource files)
     {
-        (_sounds, _heard) = (sounds, new(sounds, files));
+        (_sounds, _heard, _recordings) = (sounds, new(sounds, files), SoundTables.Recordings(files));
         AddChild(_fortSounds = new(sounds, files, _page.Stage));
         AddChild(_music = new(files));
         _playback.Sounds = new(sounds, _music, _heard, _fortSounds);
-        _music.Changed += () => _page.Plays(_music.Piece is { } piece ? new(piece.Title, piece.Artist) : null);
+        _music.Changed += () => _page.Plays(_music.Named is { } piece ? new(piece.Title, piece.Artist) : null);
+        _kept.Changed += Listen;
+        Listen();
+
+        void Listen()
+        {
+            _kept.ApplyTo(sounds);
+            _music.IsNamed = _kept.Now.NamesMusic;
+        }
     }
 
     /// <param name="folder">Where the player's own files lie.</param>
@@ -89,6 +101,10 @@ internal sealed partial class OpenGame : Node
         _playback = new(kit, open, _words);
         _paintings = new(Path.Combine(folder, "paintings"), tier => _game?.Desk.Get(PaintingOf(tier), "") is { Length: > 0 } name ? name : null);
         _boxes = new(kit, open, saves, Load, TimeProvider.System);
+        _kept = new(Path.Combine(folder, "options.json"));
+        _options = new(kit, open, _kept, new(() => _game is { IsWeekPlaying: false } game ? game.Reading : null, Do, OpenCompany), new(kit, open, () => _recordings));
+        _kept.ApplyToWindow();
+        _kept.Changed += _kept.ApplyToWindow;
         _paper = new(() => _game?.Reading, new(ContentHere.Folder, "en", Teller.Of(ContentHere.Folder, "en")), _words, Hear, ToBoard, year => OpenPage(() => new ChroniclePage(_kit, _open, _paper!, _open.CloseTop, year)));
         _page = new(kit, Go);
         _page.SetAnchorsPreset(Control.LayoutPreset.FullRect);
@@ -103,7 +119,7 @@ internal sealed partial class OpenGame : Node
         (kit.Asks, kit.AsksFoe, kit.Meets) = (Ask, Meet, OpenPerson);
         _page.CanPlay(_playing);
         _page.Built += building => { if (_game is { } game) BuiltBox.Open(kit, open, game.Reading.Built(building), () => Inside(building)); };
-        _title = new(kit, new(Load, NewCompany, () => _boxes.OpenLoad(isInGame: false), () => OptionsBox.Open(kit, open), () => GetTree().Quit())) { Visible = false };
+        _title = new(kit, new(Load, NewCompany, () => _boxes.OpenLoad(isInGame: false), _options.Open, () => GetTree().Quit())) { Visible = false };
         foreach (Control page in new Control[] { _page, _title }) ground.AddChild(page);
         _page.GoalPressed += OpenGoal;
         open.EscapeOnGround += Escape;
@@ -201,7 +217,16 @@ internal sealed partial class OpenGame : Node
 
     private bool Do(Command command)
     {
-        if (_game is not { } game || game.Do(command) is not { } done) return true;
+        if (_game is not { } game) return true;
+        Result done;
+        try { done = game.Do(command); }
+        catch (Exception fault) // Whatever broke: the game stands where it stood before, and the report says what it was.
+        {
+            game.Report(fault);
+            GD.PushError(fault.ToString());
+            _toasts.Say(_kit, Line.Of("session/command-failed"), Tone.Bad);
+            return false;
+        }
         _kit.Book.Game = game.Reading;
         Note(done.Facts);
         if (done.Refused is not { } no) return true;
@@ -240,7 +265,7 @@ internal sealed partial class OpenGame : Node
 
     private void Menu()
     {
-        if (_game is { } game) MenuBox.Open(_kit, _open, _boxes, new(game.Company, game.Number, CanSave: !game.IsWeekPlaying, title => game.Save(title), ToTitle));
+        if (_game is { } game) MenuBox.Open(_kit, _open, _boxes, _options.Open, new(game.Company, game.Number, CanSave: !game.IsWeekPlaying, title => game.Save(title), ToTitle));
     }
 
     private void Load(FoundSave save)

@@ -3,6 +3,7 @@ using Misfits.Core;
 using Misfits.Game.Fort.Page;
 using Misfits.Game.Fort.Page.Held;
 using Misfits.Game.Kit;
+using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.Screens;
 using Misfits.Units;
@@ -25,7 +26,7 @@ internal sealed partial class CaptivesPage : PageInParts
     private readonly Action<Goes> _goes;
     private readonly Func<PeopleList> _makesList;
     private readonly LeavingRow _leaving;
-    private readonly SignButton _close;
+    private readonly SignButton _back;
     private PeopleList _list = null!;
     private TopBar _bar = null!;
     private CaptiveSheet _sheet = null!;
@@ -37,7 +38,7 @@ internal sealed partial class CaptivesPage : PageInParts
     public CaptivesPage(KitTools kit, Playing playing, PeopleListState left, Action<PeopleListState> leaves, Action<Goes> goes, Action closes)
     {
         (_kit, _playing, _goes) = (kit, playing, goes);
-        _close = new(kit, "cross", Line.Of("kit/close"), closes);
+        _back = WayBack.Of(kit, closes);
         _leaving = new(kit);
         _makesList = () => new(kit, Picking.OfCaptives, left, state =>
         {
@@ -59,7 +60,7 @@ internal sealed partial class CaptivesPage : PageInParts
         yield return () => _bar.Show(fort().Bar);
         yield return () => _sheet = new(_kit, Do, _playing.Teaches);
         Resized += Lay;
-        yield return () => _list = _makesList();
+        yield return () => (_list = _makesList()).Bar.BeginAt(WayBack.Ends - Edge);
         yield return () => Put(_list);
         yield return () => ShowList();
         foreach (Action row in _list.RowByRow()) yield return row;
@@ -67,7 +68,7 @@ internal sealed partial class CaptivesPage : PageInParts
         yield return () => Put(_sheet);
         yield return ShowPicked;
         yield return Draws;
-        yield return () => Put(_close);
+        yield return () => Put(_back);
         yield return () => Put(_bar);
         yield return Draws;
     }
@@ -119,12 +120,11 @@ internal sealed partial class CaptivesPage : PageInParts
     private void Lay()
     {
         if (Size.X <= 0) return;
-        float side = _close.CustomMinimumSize.X, sheet = Size.X - LargePaper.Wide, wide = sheet - 2 * Edge;
+        float sheet = Size.X - LargePaper.Wide, wide = sheet - 2 * Edge;
         Lie(_bar, new(0, 0, Size.X, TopBar.High));
         Lie(_sheet, new(sheet, TopBar.High, LargePaper.Wide, Size.Y - TopBar.High));
         Lie(_list, new(Edge, TopBar.High + 6, wide, Size.Y - TopBar.High - FootHigh - 12));
         Lie(_leaving, new(Edge, Size.Y - FootHigh, wide, FootHigh - 8));
-        Lie(_close, new(Size.X - side - 16, TopBar.High + 14, side, side));
     }
 
     private static void Lie(Control part, Rect2 place) => (part.Position, part.Size) = (place.Position, place.Size);

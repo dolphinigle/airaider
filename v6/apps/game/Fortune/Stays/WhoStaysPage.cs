@@ -7,6 +7,7 @@ using Misfits.Game.Fort.Page;
 using Misfits.Game.Fort.Page.Held;
 using Misfits.Game.Fortune.Reveal;
 using Misfits.Game.Kit;
+using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.People;
 using Misfits.Game.Screens;
@@ -47,7 +48,7 @@ internal sealed partial class WhoStaysPage : Control, IOpenPage
         _bar = new(kit, goes);
         _paper = new(kit, kit.Asks) { IsNewcomer = true };
         _list = new(kit, _ => ShowPicked(isPressed: true), does => playing.Does(does));
-        _back = new(kit, "arrow", Line.Of("kit/back"), closes, 56);
+        _back = WayBack.Of(kit, closes);
     }
 
     internal NewcomerList List => _list;
@@ -167,7 +168,6 @@ internal sealed partial class WhoStaysPage : Control, IOpenPage
         (_bar.Position, _bar.Size) = (Vector2.Zero, new(Size.X, TopBar.High));
         (_paper.Position, _paper.Size) = (new(0, TopBar.High), new(ListLeft, high));
         (_list.Position, _list.Size) = (new(ListLeft + Edge, TopBar.High + 14), new(Size.X - ListLeft - 2 * Edge, high - 28));
-        (_back.Position, _back.Size) = (new(20, TopBar.High + 18), new(56, 56));
         ShowPicked(isPressed: false);
     }
 }

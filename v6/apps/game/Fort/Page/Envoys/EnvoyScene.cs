@@ -8,13 +8,15 @@ using Misfits.Views;
 namespace Misfits.Game.Fort.Page.Envoys;
 
 /// <summary>
-/// The home of a faction in the place of the Embassy's room, with one of its envoys who greets us (points 3672, 3872): first the home shows, then they step in from
+/// The home of a faction in the place of the Embassy's room, with its envoy who greets us (points 3672, 3872): first the home shows, then they step in from
 /// the right, then the bubble grows out of their mouth. A click finishes it at once.
 /// </summary>
 internal sealed partial class EnvoyScene : Control
 {
     private const double HomeComes = .45, EnvoyComes = .6;
     private const float PictureWide = 2f / 3, Steps = .3f, WidestBubble = 440, LeastBubble = 200, Edge = 14, OfTheWay = 30;
+    /// <summary>At least so much of their picture stands over the border: they come in from there (D-1103 point 4488).</summary>
+    private const float OverTheBorder = .1f;
     private readonly KitTools _kit;
     private readonly Action<string, string> _speaks;
     private Control? _stands;
@@ -38,12 +40,13 @@ internal sealed partial class EnvoyScene : Control
     /// <summary>What is said now. None: nothing, or not yet.</summary>
     internal SpeechBubble? Bubble { get; private set; }
 
+    /// <summary>Whoever stands there already is left alone.</summary>
     /// <param name="greetings">One of them is said.</param>
     /// <param name="taken">What the bubble must not lie on.</param>
     public void Show(FactionView faction, Seq<string> greetings, Rect2 taken)
     {
-        if (_shown?.Faction == faction.Key) return;
-        _host = (faction.Envoys[Random.Shared.Next(faction.Envoys.Count)], greetings.Count > 0 ? greetings[Random.Shared.Next(greetings.Count)] : null, faction.IsFriend ? "warm" : "cool");
+        if (_shown?.Faction == faction.Key && _host?.Who == faction.Envoy) return;
+        _host = (faction.Envoy, greetings.Count > 0 ? greetings[Random.Shared.Next(greetings.Count)] : null, faction.IsFriend ? "warm" : "cool");
         Visible = true;
         Control? before = _stands;
         Stand(faction.Key, taken);
@@ -66,7 +69,7 @@ internal sealed partial class EnvoyScene : Control
         AddChild(_stands);
         _stands.AddChild(new PictureBox(_kit, FactionArt.Home(faction), fills: true) { Size = Size });
         float high = Size.Y * Part(host.Who.Height), wide = high * PictureWide;
-        PictureBox envoy = new(_kit, "envoys/" + host.Who.Drawn) { Size = new(wide, high), Position = new(Size.X * (1 - Part(host.Who.Right)) - wide, Size.Y * Part(host.Who.Top)) };
+        PictureBox envoy = new(_kit, "envoys/" + host.Who.Drawn) { Size = new(wide, high), Position = new(Math.Max(Size.X * (1 - Part(host.Who.Right)) - wide, Size.X - wide * (1 - OverTheBorder)), Size.Y * Part(host.Who.Top)) };
         _stands.AddChild(envoy);
         if (host.Says is not { } says) return;
         float[] mouth = _kit.Tables.Read<Dictionary<string, float[]>>(FactionArt.Mouths)[host.Who.Drawn];

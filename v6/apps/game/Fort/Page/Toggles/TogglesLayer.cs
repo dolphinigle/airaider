@@ -35,18 +35,32 @@ internal sealed partial class TogglesPiece : RoomPiece<TogglesOfView>
 }
 
 /// <summary>The Toggles layer (concept-art.md): the Jobs layer with toggles in place of workers. Rooms without any stay dark.</summary>
-internal sealed partial class TogglesLayer(KitTools kit, FortStage stage) : RoomLayer<TogglesOfView, TogglesPiece>(kit, stage)
+internal sealed partial class TogglesLayer : RoomLayer<TogglesOfView, TogglesPiece>
 {
+    private TogglePlate? _under;
+
+    public TogglesLayer(KitTools kit, FortStage stage) : base(kit, stage)
+    {
+        stage.Pointed += at => Tell(ToggleAt(at));
+        stage.MouseExited += () => Tell(null);
+    }
+
     /// <summary>A good that was pressed in the column: the rooms whose toggles take it are lit, the others dark.</summary>
     public Key<Good>? Lit { get; set { if (field != value) { field = value; QueueRedraw(); } } }
 
     /// <summary>What a press at this point does. None: nothing, or it only picks the building.</summary>
-    public Command? DoesAt(Vector2 at)
+    public Command? DoesAt(Vector2 at) =>
+        ToggleAt(at) is { View: { State: not (ToggleState.ForSale or ToggleState.Locked) } toggle } plate ? plate.IsStrength(at - plate.Position) ? toggle.Next!.Does : toggle.Does : null;
+
+    private TogglePlate? ToggleAt(Vector2 at) => IsVisibleInTree() ? Pieces.Values.Select(piece => piece.ToggleAt(at)).FirstOrDefault(plate => plate is not null) : null;
+
+    // The plates are only looked at; the stage under them has the pointer.
+    private void Tell(TogglePlate? plate)
     {
-        foreach (TogglesPiece piece in Pieces.Values)
-            if (piece.ToggleAt(at) is { View: { State: not (ToggleState.ForSale or ToggleState.Locked) } toggle } plate)
-                return plate.IsStrength(at - plate.Position) ? toggle.Next!.Does : toggle.Does;
-        return null;
+        if (plate == _under) return;
+        if (_under is { } before && IsInstanceValid(before)) Kit.Tips.Hide(before);
+        _under = plate;
+        if (plate is not null) Kit.Tips.Show(Kit, ToggleTip.Of(plate.View), plate);
     }
 
     protected override Key<BuildingKind> BuildingOf(TogglesOfView view) => view.Building;

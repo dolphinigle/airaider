@@ -29,7 +29,7 @@ public sealed class PeopleWords(string contentFolder, string language)
     /// <summary>What everybody who speaks like this could say now. {B} is the other person of the moment.</summary>
     /// <param name="does">The skill or style, at a moment with other lines for each.</param>
     public Seq<SpokenLine> LinesOf(Tongue tongue, Gender gender, Moment moment, string? does = null) =>
-        (_words.Find<Dictionary<string, string[][]>>(FileOf(tongue), LineKey(moment, does))?.GetValueOrDefault(NameOf(gender)) ?? []).Select(ToLine).ToSeq();
+        KeysOf(moment, does).SelectMany(key => _words.Find<Dictionary<string, string[][]>>(FileOf(tongue), key)?.GetValueOrDefault(NameOf(gender)) ?? []).Select(ToLine).ToSeq();
 
     /// <summary>What was said, and how it sounds.</summary>
     public SpokenLine? SaidIn(Reading reading, Remark remark) => SaidFor(reading, remark)();
@@ -110,6 +110,8 @@ public sealed class PeopleWords(string contentFolder, string language)
     internal static string FileOf(Key<Disposition> disposition) => $"{Lines}/thrall-{disposition}";
     internal static string FileOf(Tongue tongue) => tongue.Disposition is { } disposition ? FileOf(disposition) : FileOf(tongue.Archetype!.Value);
     internal static string NameOf(Gender gender) => gender == Gender.Man ? "man" : "woman";
+    /// <summary>The lines that fit whatever they can do lie under the moment's own name.</summary>
+    internal static IEnumerable<string> KeysOf(Moment moment, string? does) => moment.HasCommonLines ? [LineKey(moment, does), moment.Key.Name] : [LineKey(moment, does)];
     internal static string LineKey(Moment moment, string? does) => moment.By == LinesBy.Voice ? moment.Key.Name : $"{moment.Key}/{does}";
     internal static string StoryKey(Key<Archetype> archetype, Gender gender, bool isCaptive) => $"{archetype}/{(isCaptive ? "captive" : "merc")}/{NameOf(gender)}";
     internal static SpokenLine ToLine(string[] line) => new(line[0], line.Length > 1 ? new(line[1]) : null);

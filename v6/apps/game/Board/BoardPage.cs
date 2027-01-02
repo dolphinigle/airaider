@@ -1,7 +1,9 @@
 using Godot;
 using Misfits.Core;
+using Misfits.Game.Fort.Page;
 using Misfits.Game.Fort.Page.Held;
 using Misfits.Game.Kit;
+using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Quests;
 using Misfits.Stock;
@@ -19,14 +21,14 @@ namespace Misfits.Game.Board;
 internal sealed partial class BoardPage(KitTools kit, Playing playing, QuestAnswers answers, Func<Key<Good>, GoodView?> stock, Action<Id<Quest>> opens, Action closes) : Screen<QuestBoardView>
 {
     private const int Across = 3;
-    private const float Edge = 16, Gap = 20, HeadHigh = 52, Bar = 60, MapShape = 9f / 16, Frame = 18;
+    private const float Edge = 16, Gap = 20, HeadHigh = 62, Bar = 60, MapShape = 9f / 16, Frame = 18;
     private static readonly Vector2 Plaque = new(164, 50);
     /// <summary>The round cross in the corner, at the same place on the board and on the squad's page (D-1103 point 4391).</summary>
     internal const float CloseSide = 52;
     internal const string Wood = "quest-ui/board";
     private readonly WorldMap _map = new(kit);
     private readonly Words _title = new(kit, Line.Of("board/board"), TextSize.Title, Weight.Heavy) { IsSign = true, Ink = Colours.OnDark }, _week = new("", TextSize.Heading, Weight.Heavy) { Align = HorizontalAlignment.Center };
-    private readonly SignButton _close = new(kit, "cross", Line.Of("kit/close"), closes);
+    private readonly SignButton _back = WayBack.Of(kit, closes, TopBar.High);
     private readonly Ornament _plaque = new(kit, "week-plaque"), _frame = new(kit, "map-frame");
     private readonly PictureBox _wood = new(kit, Wood, fills: true);
     private readonly SideBoard _sides = new(kit, playing, stock);
@@ -35,7 +37,7 @@ internal sealed partial class BoardPage(KitTools kit, Playing playing, QuestAnsw
     public override void _Ready()
     {
         _list = new(kit, NoticeSlot.High, () => new NoticeSlot(new(kit, opens), new(kit, Line.Of("board/call-back"), () => playing.Does(new ClearSquad()), size: ButtonSize.Small)), Fill, Line.Of("board/nothing")) { Columns = Across };
-        foreach (Control part in new Control[] { _wood, _title, _plaque, _week, _list, _map, _frame, _sides, _close }) AddChild(part);
+        foreach (Control part in new Control[] { _wood, _title, _plaque, _week, _list, _map, _frame, _sides, _back }) AddChild(part);
         Resized += Place;
         Place();
     }
@@ -82,9 +84,8 @@ internal sealed partial class BoardPage(KitTools kit, Playing playing, QuestAnsw
         if (_list is null || Size.X <= 0) return;
         float left = Across * (NoticeCard.Whole.X + Gap) + Bar, right = Edge + left + Gap, wide = Size.X - right - Edge, high = wide * MapShape;
         _wood.Size = Size;
-        (_title.Position, _title.Size) = (new(Edge + 8, 0), new(560, HeadHigh - 4));
-        (_close.Position, _close.Size) = (new(Size.X - Edge - CloseSide, 3), new(CloseSide, CloseSide));
-        (_plaque.Position, _plaque.Size) = (new(_close.Position.X - Gap - Plaque.X, 3), Plaque);
+        (_title.Position, _title.Size) = (new(WayBack.Ends, 0), new(560, HeadHigh - 2));
+        (_plaque.Position, _plaque.Size) = (new(Size.X - Edge - Plaque.X, 6), Plaque);
         (_week.Position, _week.Size) = (_plaque.Position, _plaque.Size);
         (_list.Position, _list.Size) = (new(Edge, HeadHigh), new(left, Size.Y - HeadHigh));
         (_frame.Position, _frame.Size) = (new(right, Size.Y - Edge - high), new(wide, high));

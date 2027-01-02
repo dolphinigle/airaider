@@ -92,6 +92,10 @@ public sealed record Deal(Key<Faction> Faction)
     public Seq<FavourChange> Pays { get; init; } = [];
 }
 
+/// <summary>The envoy a faction has sent in the place of another.</summary>
+/// <param name="Times">So many have been sent so far.</param>
+internal sealed record SentEnvoy(Key<Envoy> Who, int Times);
+
 /// <summary>What the factions want of the boards to come.</summary>
 /// <param name="HadFirst">The Embassy's first quest was dealt. Once a game.</param>
 /// <param name="Sure">From each of these one comes for sure.</param>
@@ -110,6 +114,7 @@ internal static class FactionState
     public static readonly Pen<Home> Home = new("home", 1, new(null));
     public static readonly TablePen<Key<Faction>, Bond> Bonds = new("factions", 1);
     public static readonly TablePen<Id<Relation>, Relation> Relations = new("between-factions", 1);
+    public static readonly TablePen<Key<Faction>, SentEnvoy> Envoys = new("envoys", 1);
     public static readonly TablePen<Id<Quest>, Deal> Quests = new("quests-of-factions", 1);
     public static readonly Pen<NextBoard> Board = new("factions-next-board", 1, NextBoard.New);
 }

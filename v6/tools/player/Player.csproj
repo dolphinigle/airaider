@@ -1,0 +1,34 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Plays whole games as somebody sensible would, and says what broke and what it never met (v6-work.md 6.14). Run by hand, by no check. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../packages/content/Content/Content.csproj" />
+    <ProjectReference Include="../../packages/session/Session/Session.csproj" />
+    <ProjectReference Include="../../packages/simulation/Calendar/Calendar.csproj" />
+    <ProjectReference Include="../../packages/simulation/Captives/Captives.csproj" />
+    <ProjectReference Include="../../packages/simulation/Core/Core.csproj" />
+    <ProjectReference Include="../../packages/simulation/Events/Events.csproj" />
+    <ProjectReference Include="../../packages/simulation/Factions/Factions.csproj" />
+    <ProjectReference Include="../../packages/simulation/Finds/Finds.csproj" />
+    <ProjectReference Include="../../packages/simulation/Fort/Fort.csproj" />
+    <ProjectReference Include="../../packages/simulation/Items/Items.csproj" />
+    <ProjectReference Include="../../packages/simulation/Modules/Modules.csproj" />
+    <ProjectReference Include="../../packages/simulation/Needs/Needs.csproj" />
+    <ProjectReference Include="../../packages/simulation/NewGame/NewGame.csproj" />
+    <ProjectReference Include="../../packages/simulation/Prestige/Prestige.csproj" />
+    <ProjectReference Include="../../packages/simulation/Quests/Quests.csproj" />
+    <ProjectReference Include="../../packages/simulation/Records/Records.csproj" />
+    <ProjectReference Include="../../packages/simulation/Relations/Relations.csproj" />
+    <ProjectReference Include="../../packages/simulation/Relics/Relics.csproj" />
+    <ProjectReference Include="../../packages/simulation/Retirement/Retirement.csproj" />
+    <ProjectReference Include="../../packages/simulation/Stock/Stock.csproj" />
+    <ProjectReference Include="../../packages/simulation/Trade/Trade.csproj" />
+    <ProjectReference Include="../../packages/simulation/Training/Training.csproj" />
+    <ProjectReference Include="../../packages/simulation/Units/Units.csproj" />
+    <ProjectReference Include="../../packages/simulation/Vacation/Vacation.csproj" />
+    <ProjectReference Include="../../packages/simulation/Week/Week.csproj" />
+    <ProjectReference Include="../../packages/simulation/Work/Work.csproj" />
+  </ItemGroup>
+</Project>

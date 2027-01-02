@@ -30,7 +30,6 @@ internal sealed partial class TogglePlate : Control
         switch (toggle.State)
         {
             case ToggleState.Locked:
-                Put(kit, "states-of-things-and-buildings/locked", new((Whole.X - 44) / 2, 20, 44, 44));
                 Say(TierBanner.Numerals[toggle.Tier - 1], strip, Colours.OnDark);
                 break;
             case ToggleState.ForSale:

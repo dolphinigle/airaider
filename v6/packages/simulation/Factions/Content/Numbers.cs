@@ -7,6 +7,7 @@ namespace Misfits.Factions;
 
 /// <param name="WorkForFavour">What a point of favour is worth, in a week's work.</param>
 /// <param name="Decay">How much favour goes in a week: along straight lines from one point to the next. What the first one has never goes.</param>
+/// <param name="OtherEnvoy">So much favour it costs to be sent another envoy.</param>
 /// <param name="Lanes">What favour brings by and by.</param>
 /// <param name="Leaning">Whatever a faction likes comes so many times as often as anything else.</param>
 /// <param name="FromNowhere">So many of all people come from no faction.</param>
@@ -20,6 +21,7 @@ public sealed record FactionNumbers(
     Key<FactionNumbers> Key,
     [property: FromBalance] Share WorkForFavour,
     [property: FromBalance] Seq<DecayPoint> Decay,
+    Amount OtherEnvoy,
     LaneNumbers Lanes,
     int Leaning,
     Share FromNowhere,

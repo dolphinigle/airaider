@@ -9,7 +9,7 @@ using Misfits.Views;
 
 namespace Misfits.Game.Gallery;
 
-/// <summary>Somebody's own page over the Roster: "person", "person-thrall", "person-captive", "person-hurt", and "person-full" with whoever has the most skills and traits.</summary>
+/// <summary>Somebody's own page over the Roster: "person", "person-thrall", "person-captive", "person-hurt", "person-full" with whoever has the most skills and traits, and "person-close" with who is close to them.</summary>
 internal static class PersonTrial
 {
     public static void Open(KitTools kit, OpenThings open, string view)
@@ -23,9 +23,11 @@ internal static class PersonTrial
             "person-captive" => game.CaptiveList()[0],
             "person-hurt" => all.FirstOrDefault(person => person.IsHurt) ?? all[0],
             "person-full" => all.MaxBy(person => person.Skills.Count * 3 + person.Marks.Count)!,
+            "person-close" => all.MaxBy(person => game.CloseTo(person.Unit).All.Count)!,
             _ => all[0],
         };
         Playing playing = new(() => game, _ => false, (_, _, _) => { }, _ => { }, _ => { });
-        open.Open(new PersonPopup(kit, playing, new PeopleWords(ContentHere.Folder, "en"), who.Unit, open.CloseTop), Layer.Popup);
+        open.Open(new PersonPopup(kit, open, playing, new PeopleWords(ContentHere.Folder, "en"), who.Unit), Layer.Popup);
+        if (view == "person-close") CloseOnesBox.Open(kit, open, game.CloseTo(who.Unit), _ => { });
     }
 }

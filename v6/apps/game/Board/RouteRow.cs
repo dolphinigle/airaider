@@ -13,7 +13,7 @@ namespace Misfits.Game.Board;
 internal sealed partial class RouteRow : Control
 {
     private const float Arrow = 9, Widest = 46, Outcome = .5f;
-    private readonly List<(Vector2 Tip, bool IsStrong)> _arrows = [];
+    private readonly List<Vector2> _arrows = [];
     private readonly List<(Vector2 Middle, float Round)> _strong = [];
 
     public RouteRow(KitTools kit, QuestNotice notice, Func<Key<Units.Skill>, Line> nameOf, Vector2 size)
@@ -34,14 +34,14 @@ internal sealed partial class RouteRow : Control
             });
             if (outcome is not null) AddChild(new Icon(kit, outcome, null) { CustomMinimumSize = Vector2.Zero, Position = at + new Vector2(side * .62f, side * .58f), Size = new(side * Outcome, side * Outcome) });
             if (stop is StopOnNotice.Fight { Leader: not Fight.Rank.Normal }) _strong.Add((at + new Vector2(side, side) / 2, side * .56f));
-            if (number > 0) _arrows.Add((new(at.X - (each - side - Arrow) / 2, size.Y / 2), false));
+            if (number > 0) _arrows.Add(new(at.X - (each - side - Arrow) / 2, size.Y / 2));
         }
     }
 
     public override void _Draw()
     {
         foreach ((Vector2 middle, float round) in _strong) DrawCircle(middle, round, Colours.Picked with { A = .55f }, antialiased: true);
-        foreach ((Vector2 tip, _) in _arrows) DrawColoredPolygon([tip, tip + new Vector2(-Arrow, -6), tip + new Vector2(-Arrow, 6)], Colours.Faint);
+        foreach (Vector2 tip in _arrows) Drawn.Of("then").Stamp(this, new(tip.X - Arrow - 2, tip.Y - 6, Arrow + 4, 12), Colours.Faint);
     }
 
     /// <summary>Its picture, what it brings or threatens with, and both in words.</summary>

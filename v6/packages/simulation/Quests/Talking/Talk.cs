@@ -63,6 +63,9 @@ public static class Talks
     /// <summary>Before a fight: what is said has the name of who waits there.</summary>
     internal static Key<Moment> Facing(Key<Fight.EnemyKind> foes, bool isBoss) => new($"{(isBoss ? "boss" : "foes")}/{foes}");
 
+    /// <summary>At a check, by its skill: before it how likely it is to work, after it how it went.</summary>
+    internal static Key<Moment> Trying(Key<Skill> skill, CheckWord word) => new($"check/{skill}/{word.ToString().ToLowerInvariant()}");
+
     /// <summary>It is known now how it went, and all the rest is said. The AI is asked for its own words for it: the quest is seen only when the whole week is worked out.</summary>
     internal static void Finish(Change change, Walk walk)
     {
@@ -87,9 +90,14 @@ public static class Talks
     {
         foreach (Feat feat in Enum.GetValues<Feat>().Where(feat => talk.Feats.Count(one => one.Feat == feat) != 1)) yield return $"it needs one row for {feat}.";
         foreach (Country country in reading.Defs<Country>().Where(country => !talk.Envoys.ContainsKey(country.Key))) yield return $"nobody answers the envoy of {country.Key}.";
-        foreach (Key<Moment> missing in reading.Defs<Fight.EnemyKind>().SelectMany(kind => new[] { Facing(kind.Key, isBoss: false), Facing(kind.Key, isBoss: true) }).Where(moment => reading.Find(moment) is null)) yield return $"there is no moment {missing}.";
+        IEnumerable<Key<Moment>> facing = reading.Defs<Fight.EnemyKind>().SelectMany(kind => new[] { Facing(kind.Key, isBoss: false), Facing(kind.Key, isBoss: true) });
+        IEnumerable<Key<Moment>> trying = reading.Defs<Skill>().SelectMany(skill => Enum.GetValues<CheckWord>().Select(word => Trying(skill.Key, word)));
+        foreach (Key<Moment> missing in facing.Concat(trying).Where(moment => reading.Find(moment) is null)) yield return $"there is no moment {missing}.";
     }
 }
+
+/// <summary>What somebody has in mind at a check: it will likely work, it is risky, it worked, it failed.</summary>
+internal enum CheckWord { Likely, Risky, Worked, Failed }
 
 /// <summary>Puts the talk together, and sees to it that nobody says the same twice.</summary>
 internal sealed class Telling(Reading reading, Dice dice, Talk before)

@@ -6,6 +6,7 @@
 
 - **The build before:** double-click *Play the build before*. It appears beside the starter once there are two builds.
 - **Which build it is** stands in the game at the bottom right (0.6.0, 0.6.1 ...). Say that number when something is wrong.
+- **A picture with a fault** (three arms, a wrong face): say the small ID printed on it, like `westerner-woman/alchemy-6`. It is enough to find and mend it.
 - **Saves, error reports and logs** come to this PC by themselves while you play.
 - **The Linux PC off, or not in the network:** the starter says so and starts the newest build it has.
 - **Known: the game can close by itself now and then,** without a message. Seen in about 5 of 135 automatic trials of a minute or two, on this Linux PC without a screen and under heavy load, never in 80 mere starts; on Windows nobody has tried yet. The fault happens inside .NET, which the game runs on, and every build so far has it. It is being looked into. Start the game again: it goes on from its last save, which while playing is at most about a minute old.
@@ -26,7 +27,7 @@
 |---|---|
 | The number | `<Version>` in `v6/Directory.Build.props`, the only place. In the game: `BuildNumber.Short` for the player, `BuildNumber.Full` with the commit for saves and error reports |
 | The builds, the newest two | `/mnt/work/airaider/airaider-data/releases/builds/<number>/windows` and `linux` (the Linux one starts from there: `FortMisfits`) |
-| What came back from the other PC | `airaider-data/releases/from/<its name>/saves`, `reports`, `logs` |
+| What came back from the other PC | `airaider-data/releases/from/<its name>/saves`, `reports`, `logs`; `v6/tools/again.sh <report>` plays an error again |
 | Whether its starter is the new one, and its free room | `airaider-data/releases/from/<its name>/starter.txt`, written anew at each start |
 | Who gives them out | the service `airaider-v6-home`, port 8610, the home network only (`systemctl --user status airaider-v6-home`) |
 | The code | `v6/tools/release`: `Builds` (a build as a list of files and pieces), `Home` (this PC), `Starter` (the other one), `Release.Tests` |

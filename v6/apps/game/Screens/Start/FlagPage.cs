@@ -9,11 +9,15 @@ using Misfits.Views;
 
 namespace Misfits.Game.Screens.Start;
 
+/// <summary>What choosing a name and a flag needs, for a company that is still to begin and for one that is played.</summary>
+/// <param name="Done">It flies so.</param>
+internal sealed record FlagTools(KitTools Kit, Func<Reading> Reading, Action<Command> Does, Action Done);
+
 /// <summary>What the company is called, and the flag it flies (picture screens/start-6-flag): large on its pole, and beside it all it is put together from.</summary>
 internal sealed partial class FlagPage : StartPage
 {
     private static readonly FlagPlace Flies = new(new(166, 168), 720, IsHanging: false, Depth: 0);
-    private readonly StartTools _tools;
+    private readonly FlagTools _tools;
     private readonly CompanyName _name;
     private readonly FlagPicker _patterns, _emblems;
     private readonly FlagPots _pots;
@@ -22,10 +26,10 @@ internal sealed partial class FlagPage : StartPage
     private FlagView? _shown;
     private bool _isDealt;
 
-    public FlagPage(StartTools tools) : base(tools.Kit, "flag")
+    public FlagPage(FlagTools tools) : base(tools.Kit, "flag")
     {
         _tools = tools;
-        Reading reading = tools.Founder.Reading;
+        Reading reading = tools.Reading();
         FlagNumbers numbers = reading.The<FlagNumbers>();
         _name = Put(new CompanyName(tools), new(540, 52, 440, 62));
         _patterns = Put(new FlagPicker(Kit, reading.PatternSheets(), isOfEmblems: false, new(800, 256), headWide: 704, key => Set(flag => flag with { Pattern = new(key) })), new(1020, 206, 800, 256));
@@ -40,24 +44,26 @@ internal sealed partial class FlagPage : StartPage
         })), new(1042, 780, 552, 124));
         Put(new PaintedDie(Kit, Line.Of("start/another-flag"), Deal), new(1640, 772, 190, 140));
         const float Button = 330;
-        Put(new OpenButton(Kit, Line.Of("start/fly-it"), tools.Next), new(1420, 956, Button, OpenButton.HighAt(Button)));
+        Put(new OpenButton(Kit, Line.Of("start/fly-it"), tools.Done), new(1420, 956, Button, OpenButton.HighAt(Button)));
     }
 
-    protected override void Lay(NewCompanyView view)
+    protected override void Lay(NewCompanyView view) => Show(view.Company, view.Flag);
+
+    public void Show(string company, FlagView flies)
     {
-        _name.Show(view.Company);
-        if (view.Flag == _shown) return;
-        _shown = view.Flag;
-        Flag flag = _tools.Founder.Reading.CompanyFlag();
-        _patterns.Show(view.Flag, _isDealt);
-        _emblems.Show(view.Flag, _isDealt);
+        _name.Show(company);
+        if (flies == _shown) return;
+        _shown = flies;
+        Flag flag = _tools.Reading().CompanyFlag();
+        _patterns.Show(flies, _isDealt);
+        _emblems.Show(flies, _isDealt);
         _pots.Show(flag);
         _size.Show(flag.Size);
         _cloth?.QueueFree();
-        _cloth = Put(new FlagCloth(Kit.Pictures, view.Flag, Flies));
+        _cloth = Put(new FlagCloth(Kit.Pictures, flies, Flies));
     }
 
-    private void Set(Func<Flag, Flag> set) => _tools.Does(new SetFlag(set(_tools.Founder.Reading.CompanyFlag())));
+    private void Set(Func<Flag, Flag> set) => _tools.Does(new SetFlag(set(_tools.Reading().CompanyFlag())));
 
     private void Deal()
     {
@@ -72,7 +78,7 @@ internal sealed partial class FlagPage : StartPage
         private readonly Field _field;
         private bool _isWriting;
 
-        public CompanyName(StartTools tools)
+        public CompanyName(FlagTools tools)
         {
             AddThemeConstantOverride("separation", 10);
             _field = new("", Naming.LongestName, says =>

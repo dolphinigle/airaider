@@ -30,7 +30,7 @@ public sealed partial class FortLayout
         if (inside.Thing is { } thing) _things.Add(thing);
         if (room.OnTheWall is { } onTheWall) _wallThings.Add(OnTheWall(onTheWall, room.Where));
         _people.AddRange(inside.People);
-        if (inside.Picture is { } picture) _rooms.Add(new(room, picture, frame, (LampAt(room.Where) * Column - Wall / 2) / RoomWide));
+        _rooms.Add(new(room, inside.Picture, frame, (LampAt(room.Where) * Column - Wall / 2) / RoomWide));
     }
 
     /// <summary>It stands on the walkway, before the wall between two rooms.</summary>

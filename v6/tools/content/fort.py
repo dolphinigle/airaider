@@ -220,6 +220,11 @@ def upgrades():
     add('Holiday Room', {**like, 'id': 'thralls-welcome'}, 'thralls-welcome', 'Thralls Welcome', group='special', can=[{'TakesThrallsOnVacation': {}}])
     # Toggles, goods, seats, rooms, supplies, T5 upgrades, specials.
     write_rows('fort/upgrades.json', rows, expect=195 + 105 + 31 + 2 + 66 + 50 + 40)
+    # What it does in words of its own; for the others the game says it by their group (D-1103 point 4382).
+    says = json.loads((experiment('E-0685') / 'upgrade-words.json').read_text())['own']
+    for row in rows:
+        if row.get('can') or row['group'] == 'room':
+            words.setdefault(row['key'], {})['does'] = '\n'.join(says[row['key']])
     write_words('fort/upgrades.json', words)
     write_balance('fort/upgrades', prices)
 

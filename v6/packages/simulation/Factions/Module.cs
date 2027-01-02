@@ -31,6 +31,7 @@ public sealed class FactionsModule : Module
         to.Part(FactionState.Home.Part);
         to.Part(FactionState.Bonds.Table);
         to.Part(FactionState.Relations.Table);
+        to.Part(FactionState.Envoys.Table);
         to.Part(FactionState.Quests.Table);
         to.Part(FactionState.Board.Part);
         to.Fact<StepReached>();
@@ -50,6 +51,7 @@ public sealed class FactionsModule : Module
         to.Holds(Favour.KindOf);
         to.Called<Relation>(reading => reading.Relations().Select(relation => relation.Id), (reading, id) => reading.Relation(id) is { } relation ? reading.NameOf(relation.Kind) : Line.Of("factions/relation-over"));
         Homes.Add(to);
+        Envoys.Add(to);
         Gifts.Add(to);
         TheirQuests.Add(to);
         InContent.Add(to);

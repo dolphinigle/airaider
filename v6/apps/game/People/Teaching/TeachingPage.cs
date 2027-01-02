@@ -1,8 +1,8 @@
 using Godot;
-using Misfits.Core;
 using Misfits.Game.Fort.Page;
 using Misfits.Game.Fort.Page.Held;
 using Misfits.Game.Kit;
+using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.Screens;
 using Misfits.Training;
@@ -26,7 +26,7 @@ internal sealed partial class TeachingPage : PageInParts
     private readonly Action<Goes> _goes;
     private readonly Func<PeopleList> _makesList;
     private readonly Schools _schools;
-    private readonly SignButton _close;
+    private readonly SignButton _back;
     private PeopleList _list = null!;
     private TopBar _bar = null!;
     private LessonSheet _sheet = null!;
@@ -39,7 +39,7 @@ internal sealed partial class TeachingPage : PageInParts
     public TeachingPage(KitTools kit, Playing playing, PeopleListState left, Action<PeopleListState> leaves, LessonAsked? asked, Action<Goes> goes, Action closes)
     {
         (_kit, _playing, _goes, _asked) = (kit, playing, goes, asked);
-        _close = new(kit, "cross", Line.Of("kit/close"), closes);
+        _back = WayBack.Of(kit, closes);
         _schools = new(kit, lesson => Ask(new(lesson.Pupil.Unit, null)), Fill);
         _makesList = () => new(kit, Picking.OfPupils, left, state =>
         {
@@ -62,7 +62,7 @@ internal sealed partial class TeachingPage : PageInParts
         yield return () => _bar.Show(fort().Bar);
         yield return () => _sheet = new(_kit, Ask, command => _playing.Does(command));
         Resized += Lay;
-        yield return () => _list = _makesList();
+        yield return () => (_list = _makesList()).Bar.BeginAt(WayBack.Ends - Edge);
         yield return () => Put(_list);
         yield return ShowPeople;
         foreach (Action row in _list.RowByRow()) yield return row;
@@ -70,7 +70,7 @@ internal sealed partial class TeachingPage : PageInParts
         yield return () => Put(_sheet);
         yield return ShowLesson;
         yield return Draws;
-        yield return () => Put(_close);
+        yield return () => Put(_back);
         yield return () => Put(_bar);
         yield return Draws;
         // Whoever it was opened for may stand far down.
@@ -134,12 +134,11 @@ internal sealed partial class TeachingPage : PageInParts
     private void Lay()
     {
         if (Size.X <= 0) return;
-        float side = _close.CustomMinimumSize.X, sheet = Size.X - LargePaper.Wide, wide = sheet - 2 * Edge, foot = Size.Y - Schools.High - Above;
+        float sheet = Size.X - LargePaper.Wide, wide = sheet - 2 * Edge, foot = Size.Y - Schools.High - Above;
         Lie(_bar, new(0, 0, Size.X, TopBar.High));
         Lie(_sheet, new(sheet, TopBar.High, LargePaper.Wide, Size.Y - TopBar.High));
         Lie(_list, new(Edge, TopBar.High + Above, wide, foot - TopBar.High - 2 * Above));
         Lie(_schools, new(Edge, foot, wide, Schools.High));
-        Lie(_close, new(Size.X - side - 16, TopBar.High + 14, side, side));
     }
 
     private static void Lie(Control part, Rect2 place) => (part.Position, part.Size) = (place.Position, place.Size);
