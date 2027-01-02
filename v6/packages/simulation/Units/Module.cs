@@ -71,6 +71,7 @@ public sealed class UnitsModule : Module
         to.Content<Moment>("units/moments");
         to.Content<OwnText>("units/own-texts");
         to.Numbers<UnitNumbers>("units/numbers");
+        to.Numbers<AttackSeenWords>("units/attack/seen");
         to.Numbers<GrowthNumbers>("units/growth");
         to.Numbers<WoundNumbers>("units/wounds");
         to.Content<Strength>("units/strengths");
@@ -84,6 +85,7 @@ public sealed class UnitsModule : Module
         to.Part(UnitState.Attacks.Table);
         to.Part(UnitState.Words.Table);
         to.Part(UnitState.Sounds.Table);
+        to.Part(UnitState.Seen.Table);
         to.Part(UnitState.Drawn.Table);
         to.Part(UnitState.Injuries.Table);
         to.Part(UnitState.Carried.Table);

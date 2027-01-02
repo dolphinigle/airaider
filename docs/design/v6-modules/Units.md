@@ -71,6 +71,8 @@ Four of them side by side, each of the three figures (attack, work, leisure) by 
 - **`Drawn`:** of the kept figures. **`Waiting`:** of those that wait to be kept. **`Written`:** of the poses as they are written now and not drawn yet; so a picture that is dropped doesn't take the sounds of its poses with it.
 - A look of the cast has its sounds in the content, not here.
 
+**Table `Seen`,** by unit, only for figures drawn for them alone (D-1103 point 4470; [particles.md](../particles.md) section 3): how the attack goes that they show (`AttackSeen`): its **way**, one of 14; **what flies**, or nothing, with how many (1 to 6), whether together, by which path and in what colour; and **what it sheds**, or nothing. The AI says it with the words of the poses, or with the sheet where the player wrote the attack; only words of the lists in `units/attack/seen.json` are taken, and without the way the rest is not either. Three side by side, `Drawn`, `Waiting`, `Written`, which go the way the sounds do; the player picks none *(Claude's)*. The cast's looks have theirs in the marks beside their sheets, and the points measured in a drawn sheet (grip, tip, hands) lie beside its file, not in the save.
+
 **Table `Carried`,** by unit: `Now`, the level their Morale or Terror carries, and `Next`, the one it will carry after this week. Needs, which stands above, writes both through `SetCarried`; Units only reads them for skills, HP and XP. No row, no limit: captives have none.
 
 **Table `Leaving`:** unit, way (dismissed, let go, retires). Taken back until End week.
@@ -79,7 +81,7 @@ Four of them side by side, each of the three figures (attack, work, leisure) by 
 
 **Part `PeopleSettings`:** the seven steps of each orientation (Almost none, Far fewer, Fewer, Default, More, Lots, Extreme; 4077), and `Shown`: men, women or both in the game's pictures (273, 3845). In the state and not in the profile, because both change what is rolled. *(Claude's)* `Shown` stands here and not in Quests, which only reads it for its curios and enemies: a child's gender needs it too, and Units can't ask Quests.
 
-**What stays of whom.** *Retired:* everything. *Gone:* `Unit`, `Skill`, `Attack`, `Words`, and of `Drawn` the kept splash and faces, all that their page shows; `Injury`, `Sounds`, `Carried`, the drawn figures, the voice and the words they were drawn from go. *Turned away or tired of waiting:* `Gone` too, since the report and the memories may name them. Only somebody `Unmet` whom nobody ever saw (a child nobody waits for) goes whole.
+**What stays of whom.** *Retired:* everything. *Gone:* `Unit`, `Skill`, `Attack`, `Words`, and of `Drawn` the kept splash and faces, all that their page shows; `Injury`, `Sounds`, `Seen`, `Carried`, the drawn figures, the voice and the words they were drawn from go. *Turned away or tired of waiting:* `Gone` too, since the report and the memories may name them. Only somebody `Unmet` whom nobody ever saw (a child nobody waits for) goes whole.
 
 **Forgotten: only who has no link left** (4239). Once a year Records gives the list of those to whom nothing leads any more (its part 8), and `Forget` takes their rows out and tells `UnitForgotten`; whoever keeps a row of theirs drops it. Their name stays in `Names`. Nobody here and nobody retired is ever on that list.
 
@@ -182,6 +184,7 @@ Traits also give bonuses to numbers above Units. They are plain bonus rows on th
 - `IsLaidUp`: three injuries. `WorstInjury`: highest star, then oldest. `Fee` of an injury.
 - `LinesOf(unit, moment)` *(in `packages/content`, which holds the written ones)*: player's own, else the AI's, else the first archetype's written ones for skill, gender and moment.
 - `SoundsOf(unit)`: for each of the three figures the player's, else the drawn look's, else the cast look's.
+- `AttackSeenIn(unit)`: how the attack goes in the figures drawn for them alone; none while they wear those of their look.
 - `Biography`: part 10, "The life story".
 - `PairName`: name of the two archetypes in this order.
 - `CanLearn`, `XpToNext`.

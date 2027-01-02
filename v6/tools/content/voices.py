@@ -5,6 +5,7 @@
     content/units/figure-sounds.json       every sound a figure can have, by part, with the names an AI gives it (docs/design/sound.md);
                                            "silence" is one of them, with the names that mean it
     content/units/stand-in-sounds.json     the attack of whoever has no answer of the AI, by fighting skill
+    content/units/attack/seen.json         the words the AI may choose from for how an attack goes and what flies (docs/design/particles.md)
     content/text/en/units/figure-sounds.json, figure-sound-groups.json     what the picker shows
 
 Run again as new voices are recorded (docs/design/voices.md). The voices of people at curios ("curio-gruff-her") are Quests', those of envoys Factions'.
@@ -86,6 +87,24 @@ def figure_sounds():
         for skill, (start, blow, touches) in lists["stand-in"].items()], expect=5)
 
 
+
+def attack_seen():
+    """Point 4470: the odd things are hidden from it; and "creature" too, since there the game throws dice for wolf or bird, which it may name itself."""
+    text = (HERE.parents[2] / "docs/design/particles.md").read_text()
+
+    def table(name):
+        between = text.split(f"<!-- {name} -->")[1].split(f"<!-- /{name} -->")[0]
+        return [[cell.strip().strip("`") for cell in line.strip("|").split("|")] for line in between.splitlines() if line.startswith("| `")]
+
+    flying = [row[0] for row in table("flies") if row[0] not in ("thing", "creature")] + ["hammer", "wolf", "bird"]
+    sheds = [row[0] for row in table("kinds") if row[5] == "yes"]
+    if len(flying) != 30 or len(sheds) < 20:
+        stop(f"particles.md has {len(flying)} things that fly and {len(sheds)} that come off")
+    write_rows("units/attack/seen.json", [{"key": "attack-seen", "ways": [row[0] for row in table("ways")], "flying": flying,
+                                           "paths": [row[0] for row in table("paths")], "sheds": sheds, "mostAtOnce": 6}], expect=1)
+
+
 if __name__ == "__main__":
     voices()
+    attack_seen()
     figure_sounds()

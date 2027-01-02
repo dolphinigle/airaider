@@ -24,6 +24,7 @@ public sealed partial class PaperWords(string contentFolder, string language, Te
 
     public Func<StoryWords?> StoryFor(Reading reading, NewsStory story)
     {
+        if (story.InWords is { } own) return () => new(own.Title, own.Text);
         Func<string, string> filled = Filled(reading, story.With, [("A", story.A), ("B", story.B)], story.C);
         return () => _words.StoryOf(story.Event, story.Story) is { } words ? new(filled(words.Title), filled(words.Text)) : null;
     }

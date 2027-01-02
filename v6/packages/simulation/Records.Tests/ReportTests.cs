@@ -3,6 +3,7 @@ using Misfits.Core;
 using Misfits.Fight;
 using Misfits.Fort;
 using Misfits.Needs;
+using Misfits.Prestige;
 using Misfits.Quests;
 using Misfits.Stock;
 using Misfits.TestCompany;
@@ -151,6 +152,18 @@ public sealed class ReportTests
     private static XpGained Held(Id<Unit> unit) => new(unit, Melee, Amount.Zero, Teacher.Work, Unlearned.Full);
 
     private SideQuestDone Done(Asked asks, int gold, Id<Unit>? who = null) => new(new SideQuest(new(1), Board.GoodsAndLoans, asks, _game.Now.Week(), _game.Now.Week(), 0) { Who = who }, Much(gold));
+
+    [Fact]
+    public void AFewSaySomethingOfANewTierButNotOfTheFirst()
+    {
+        Key<Tier>[] tiers = [.. _game.Now.Defs<Tier>().OrderBy(tier => tier.Order).Select(tier => tier.Key)];
+        Tell(new TierReached(tiers[0]));
+        Assert.Empty(Close().AtNewTier);
+        Tell(new TierReached(tiers[1]));
+        Seq<Remark> said = Close().AtNewTier;
+        Assert.Equal([_ann, _bob, _cid], said.Select(one => one.By).Order());
+        Assert.All(said, one => Assert.Equal("prestige/tier-2", one.Moment.Name));
+    }
 
     private void Tell(params Fact[] facts) => _game.Do(change =>
     {

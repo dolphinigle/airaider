@@ -8,12 +8,13 @@ namespace Misfits.Units;
 /// <param name="Look">What they look like.</param>
 /// <param name="Given">The poses the player wrote. They stay, and only what is in them is said.</param>
 /// <param name="Poses">All of them.</param>
+/// <param name="Words">What it may say of how the attack goes.</param>
 /// <param name="ThenDraw">The figures are drawn from it at once.</param>
-public sealed record PoseWordsDealt(Described Who, Seq<Written> Look, Seq<Written> Given, Seq<Key<OwnText>> Poses, Wanted Wanted, bool ThenDraw) : AboutOne(Who)
+public sealed record PoseWordsDealt(Described Who, Seq<Written> Look, Seq<Written> Given, Seq<Key<OwnText>> Poses, Wanted Wanted, AttackSeenWords Words, bool ThenDraw) : AboutOne(Who)
 {
     public override AskSwitch Switch => AskSwitch.Button;
 
-    public override IEnumerable<Field> Form() => [.. Wanted.Form(), .. InPictures.Form(Poses), .. SoundsFromAi.Form(Enum.GetValues<Figure>())];
+    public override IEnumerable<Field> Form() => [.. Wanted.Form(), .. InPictures.Form(Poses), .. SoundsFromAi.Form(Enum.GetValues<Figure>()), .. SeenFromAi.Form(Words, Enum.GetValues<Figure>())];
 
     internal override void Take(Change change, Id<Unit> unit, Request answered)
     {
@@ -21,6 +22,7 @@ public sealed record PoseWordsDealt(Described Who, Seq<Written> Look, Seq<Writte
         InPictures.Take(change, unit, Poses, answered);
         OwnSounds sounds = SoundsFromAi.Read(change.Now, unit, answered.AnswerTo, Enum.GetValues<Figure>(), areNew: true);
         change.Hear(unit, heard => heard with { Written = sounds });
+        change.See(unit, seen => seen with { Written = SeenFromAi.Read(Words, answered.AnswerTo) });
         if (ThenDraw && Drawing.WhyNoFigures(change.Now, unit) is null) Drawing.AskFigures(change, unit);
     }
 }

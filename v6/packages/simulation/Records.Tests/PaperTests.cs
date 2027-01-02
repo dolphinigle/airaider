@@ -198,6 +198,30 @@ public sealed class PaperTests
         Assert.Equal(after, _game.Now.PaperOf(_game.Now.Week())!.News[spoken]);
     }
 
+    [Fact]
+    public void AnEventIsToldInTheWordsOfTheAiOnceItHasTheTitleAndTheText()
+    {
+        _game.IsInThePaper(AnEvent(Stars(3)), _ann, _bob);
+        Paper before = Print();
+        FrontComment front = Assert.Single(before.OnTheFront);
+        Request open = _game.Now.RequestOf<StoryDealt>(new ToldOnTheFront(front.Of))!;
+        Assert.Equal([_game.Now.Unit(_ann).Name, _game.Now.Unit(_bob).Name], ((StoryDealt)open.Dealt).People.Select(one => one.Who.Name));
+        _game.Must(new AnswerRequest(open.Id, [new("title", "A Fine Day"), new("text", "Everybody came."), new("comment", "I was there first.")]));
+        Assert.Equal(new StoryInWords("A Fine Day", "Everybody came."), _game.Now.NewsStory(front.Of)!.InWords);
+        Assert.Equal("I was there first.", Assert.Single(_game.Now.PaperOf(_game.Now.Week())!.OnTheFront).Says.Says);
+        _game.SaveAndLoad();
+        Assert.Equal("A Fine Day", _game.Now.NewsStory(front.Of)!.InWords?.Title);
+    }
+
+    [Fact]
+    public void ATitleWithoutItsTextLeavesTheWrittenStory()
+    {
+        _game.IsInThePaper(AnEvent(Stars(3)), _ann, _bob);
+        FrontComment front = Assert.Single(Print().OnTheFront);
+        _game.Must(new AnswerRequest(_game.Now.RequestOf<StoryDealt>(new ToldOnTheFront(front.Of))!.Id, [new("title", "A Fine Day")]));
+        Assert.Null(_game.Now.NewsStory(front.Of)!.InWords);
+    }
+
     private Key<Event> AnEvent(Star star) => _game.Now.Defs<Event>().First(row => row.Star == star && row.Remark is { Own: null }).Key;
 
     private static Wounded AWound(Id<Unit> unit) => new(unit, new(new(1), unit, new("arm"), Stars(2), 1, 1));

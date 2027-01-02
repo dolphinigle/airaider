@@ -18,7 +18,9 @@ public sealed class DrawnTests
 
     private static Reply[] Of(Wanted wanted) => [.. wanted.Texts.Select(text => new Reply(text.Text.Name, $"The AI's {text.Text}."))];
 
-    private static Reply[] Sounds(string blow) => [new("attack start", "light swing"), new("attack blow", blow), new("attack touches", ""), new("work", ""), new("work beside", ""), new("leisure", "")];
+    private static Reply[] Sounds(string blow) => [new("attack start", "light swing"), new("attack blow", blow), new("attack touches", ""), new("work", ""), new("work beside", ""), new("leisure", ""), .. Arrows];
+
+    private static readonly Reply[] Arrows = [new("attack way", "Shoot"), new("attack flies", "arrow"), new("attack flies-count", "3"), new("attack flies-together", "no"), new("attack flies-path", "arc"), new("attack flies-colour", "none"), new("attack sheds", "a little rune")];
 
     private void WriteLook()
     {
@@ -149,6 +151,32 @@ public sealed class DrawnTests
         Assert.Equal((null, before), (_game.Now.DrawnOf(_merc, DrawnPart.Figures), _game.Now.SoundsOf(_merc)));
         _game.Must(new WearLook(_merc, DrawnPart.Figures, TheirOwn: true));
         Assert.Equal((8, Smash), (_game.Now.DrawnOf(_merc, DrawnPart.Figures), _game.Now.SoundsOf(_merc).Attack.Blow));
+    }
+
+    [Fact]
+    public void WhatFliesIsKeptWithTheFiguresThatShowIt()
+    {
+        HavePortrait();
+        WritePoses("smash");
+        Draw(8);
+        Assert.Null(_game.Now.AttackSeenIn(_merc));
+        _game.Must(new KeepLook(_merc, DrawnPart.Figures));
+        // What is on no list is as if it weren't said.
+        AttackSeen arrows = new("shoot") { Flies = new("arrow", 3, "arc", Together: false) };
+        Assert.Equal(arrows, _game.Now.AttackSeenIn(_merc));
+        _game.SaveAndLoad();
+        Assert.Equal(arrows, _game.Now.AttackSeenIn(_merc));
+
+        _game.Must(new SetText(_merc, Attacking, "Cuts with a burning sabre."));
+        Draw(9, new("attack way", "swing"), new("attack sheds", "embers"));
+        Assert.Equal(arrows, _game.Now.AttackSeenIn(_merc));
+        _game.Must(new DropLook(_merc, DrawnPart.Figures));
+        Assert.Equal(arrows, _game.Now.AttackSeenIn(_merc));
+        Draw(10);
+        _game.Must(new KeepLook(_merc, DrawnPart.Figures));
+        Assert.Equal(new AttackSeen("swing") { Sheds = "embers" }, _game.Now.AttackSeenIn(_merc));
+        _game.Must(new WearLook(_merc, DrawnPart.Figures, TheirOwn: false));
+        Assert.Null(_game.Now.AttackSeenIn(_merc));
     }
 
     [Fact]

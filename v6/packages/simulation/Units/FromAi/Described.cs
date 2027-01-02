@@ -25,6 +25,8 @@ public sealed record Described(
     public Key<Style>? Style { get; init; }
     /// <summary>How a captive or thrall bears it.</summary>
     public Key<Disposition>? Disposition { get; init; }
+    /// <summary>The player's own person: what is told of them says "you" (D-1103 point 4286).</summary>
+    public bool IsYou { get; init; }
 }
 
 public static class Describer
@@ -39,6 +41,7 @@ public static class Describer
         {
             Style = reading.AttackOf(unit).Style,
             Disposition = isBound ? reading.DispositionOf(unit) : null,
+            IsYou = who.IsAvatar,
         };
     }
 
