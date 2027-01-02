@@ -8948,3 +8948,5 @@ Next: the remaining concept art (concept-art.md section 7).
 4493. **The comments of mercs and thralls may cost up to $1,600** (2 January 2027, the designer, to folder 4; raises the $1,550 of point 4468). Verbatim: "comment writin: you may."
 
 4494. **The comments of mercs and thralls are simply finished, without a limit in dollars** (2 January 2027, the designer, to folder 4; replaces 4493). Verbatim: "for comment just fiinish dont care about the $". The stop at 90% of the week (4464) stays.
+
+4495. **The lag test must do real actions, first of all give a person to a building** (2 January 2027, the designer, to folder 4; for folder 5). Verbatim: "so lag test also include actions right? in particular, v5 core lag is for example if i assign a unit to building it freezes for a bit". Until now its steps open, scroll and carry, but no command is carried out: a person is lifted and put back.
