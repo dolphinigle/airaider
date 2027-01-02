@@ -52,7 +52,7 @@ All 32 pieces drawn (none failed; likeness .90 to 1.00, shift 0) and joined by `
 
 ## All lands and seasons (from 2 January 2027; point 4433): `all/`
 
-One pipeline for every land. Work folder `airaider-data/panorama-all/<land>-<season>/` (`ask`, `prompts`, `raw`, `out`, `look`).
+One pipeline for every land. Work folder `airaider-data/panorama-all/<land>-<season>/` (`ask`, `prompts`, `raw`, `out`, `look`). **Since 3 January 2027 `raw` is in Google Drive only, and `ask` follows** (sets `lands-drawn-2027-01`, `lands-guides-2027-01`; [archive.md](../../docs/archive.md)): restore a land's two folders before mending it. The page's light copies (`panorama-near/near`, `pack`) are removed: `light.py`, then `pack.py` makes them.
 
 | Script | Does |
 |---|---|
