@@ -76,7 +76,7 @@ About 800 pictures a season, 3,200 in all, a minute each. Old faults mended on t
 
 ## Mended land by land after the designer's look (2 January 2027; point 4457): summer first
 
-**State:** accepted: Plains, Wasteland, Hills (drawn in full detail and joined), Taiga (its other three seasons are drawn and wait for a look), Marsh, Tundra, Volcanic. Mended, wait for a look: Savanna, Waterside, Mountains, Riverlands (rough ground), Desert (rough ground). Forest: the broad bowl was chosen, wooded to our feet (`forest-concept/raw/pics/9-bowl-woods.png`), built by `bowl.py` in seven layers from `forest-bowl/` (front, near woods, three ridges, the bowl, the mountains), waits for a look; Jungle after it, the same way. **Assets `v6/land-near` still hold the old versions:** export only after the designer's yes, then the other seasons.
+**State:** accepted: Plains, Wasteland, Hills (drawn in full detail and joined), Taiga (its other three seasons are drawn and wait for a look), Marsh, Tundra, Volcanic. Mended, wait for a look: Savanna, Waterside, Mountains, Riverlands (rough ground), Desert (rough ground). Forest, accepted: a hilltop over a broad wooded bowl (`forest-concept/raw/pics/9-bowl-woods.png`), built by `bowl.py` in seven layers from `forest-bowl/`; being drawn in full detail (`bowl.py cut` writes `forest-hi/todo.txt`; `join.py forest summer` lays the layers in by itself); Jungle after it, the same way. **Assets `v6/land-near` still hold the old versions:** export only after the designer's yes, then the other seasons.
 
 **What was learned**
 - Count layers from the front. A higher factor is nearer.
@@ -87,7 +87,8 @@ About 800 pictures a season, 3,200 in all, a minute each. Old faults mended on t
 - When a layer goes down, its mist goes with it.
 - Near and far of one land need one palette: measure the hue of the greens (Hills' valley was 123 to 136 against 70 in front; 93 to 101 now; the concept has 77 against 63).
 - The painter puts a light rim on the crowns against magenta: it shows as a white border. `bowl.py`'s `load` takes it off.
-- A cut-out that shows a near and a far thing in one piece must be painted as two (Waterside's middle island).
+- A cut-out that shows a near and a far thing in one piece must be painted as two (Waterside's middle island). Leave each in its old place and size: the ground has its sandbank painted there, and anywhere else it floats. Only its `row` sets its depth.
+- Taiga had a loose crown without a trunk, cut flat, right of the road's end in all four seasons: taken out by `patch.json`. Look for cut-outs whose foot is dead flat.
 
 **Scripts in `all/`, beside those above:** `foot.py` (cut feet painted down), `layer.py` (a layer's missing lower part, or a whole new one), `rim.py` (edges), `floor.py` (one flat floor; Jungle only now), `stand.py` and `parts.py` (a land built from floor, back and separate standing things), `ashore.py`, `bowl.py` (a land of a few whole layers, each set by its height in the Gate view; the new Forest), `patch.py` (what was mended by hand, laid on again after every join: `<land-season>/patch/patch.json`; its pictures come from `mend/`), `draw2.sh` (two attached pictures). In `join.py`: `SET` (how much lower, and the factor), `BIG` (layer enlarged), `NEARER`, `DROP`, `SINK`, `EVEN`. Heavy steps share one lock (`panorama-all/heavy.lock`) and run niced; `NICE=0` for an urgent one.
 
