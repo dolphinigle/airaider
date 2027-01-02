@@ -164,7 +164,7 @@ def voices():
         clips = collections.Counter(clip.rsplit('-', 1)[0] for clip in voice['clips'])
         if missing := [clip for clip in voice['clips'] if not (VOICES / name / f'{clip}.ogg').exists()]:
             stop(f'{name} has no file for {missing}')
-        rows.append({'key': f'{KEYS[faction]}/{GENDER[whose]}', 'faction': KEYS[faction], 'gender': GENDER[whose], 'clips': {kind: count for kind, count in sorted(clips.items()) if kind not in GREETINGS}, **{kind: clips[kind] for kind in GREETINGS}})
+        rows.append({'key': f'{KEYS[faction]}/{GENDER[whose]}', 'faction': KEYS[faction], 'gender': GENDER[whose], 'voice': name, 'clips': {kind: count for kind, count in sorted(clips.items()) if kind not in GREETINGS}, **{kind: clips[kind] for kind in GREETINGS}})
     write_rows('factions/envoy-voices.json', rows, expect=len(rows))
     print(f'{18 - len(rows)} of 18 voices are not recorded yet')
 

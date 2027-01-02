@@ -25,10 +25,14 @@ internal static class Marching
         return begins + takes;
     }
 
-    /// <summary>When each of their steps is heard.</summary>
-    public static void Heard(this Timeline time, Actor who, float far, double begins, double ends, Action step)
+    /// <param name="step">What each of their steps does, by its number from 0.</param>
+    public static void Steps(this Timeline time, Actor who, float far, double begins, double ends, Action<int> step)
     {
         double each = (ends - begins) * StepLong * who.Centimetre / far;
-        for (double at = begins; at < ends; at += each) time.At(at, step);
+        for (int number = 0; begins + number * each < ends; number++)
+        {
+            int now = number;
+            time.At(begins + number * each, () => step(now));
+        }
     }
 }

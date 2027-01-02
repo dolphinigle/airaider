@@ -69,6 +69,7 @@ internal sealed partial class TreePanel : SidePanel
     {
         SignView sign = view.Build.Sign;
         if (sign.Price.Count > 0) Rows.AddChild(Prices.Large(_kit, sign.Price, isOnPaper: true));
+        if (view.Build.Buys is { } gold) Rows.AddChild(BuildPanel.BuysToo(_kit, gold, Colours.Ink));
         // It is the list of all buildings: whatever stands can be entered from here, also while one more of it could be built (point 4447).
         WordButton[] ways =
         [
@@ -78,7 +79,7 @@ internal sealed partial class TreePanel : SidePanel
                 SignState.Built => Array.Empty<WordButton>(),
                 SignState.Locked when sign.Opens is not null => Array.Empty<WordButton>(),
                 SignState.Locked => [new(_kit, Line.Of("fort-page/build/first", ("building", first!)), _ways.Next, icon: Signs.Of(sign.First[0]))],
-                SignState.Short => [new(_kit, Line.Of("fort-page/build/not-yet"), _ways.Next, Deed.Main, icon: "buttons/build-here") { WhyNot = [BuildPanel.ShortOf(sign)] }],
+                SignState.Short when view.Build.Buys is null => [new(_kit, Line.Of("fort-page/build/not-yet"), _ways.Next, Deed.Main, icon: "buttons/build-here") { WhyNot = [BuildPanel.ShortOf(sign)] }],
                 _ => [new(_kit, Line.Of(sign.Tier is null ? "fort-page/build/build" : "fort-page/build/another"), _ways.Next, Deed.Main, icon: "buttons/build-here")],
             },
         ];

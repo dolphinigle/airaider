@@ -32,7 +32,8 @@ public sealed record Faction(Key<Faction> Key, Key<People> People, Seq<Key<Skill
 public sealed record Envoy(Key<Envoy> Key, Key<Faction> Faction, Gender Gender, LookSounds Sounds, Share Height, Share Top, Share Right) : IRow<Envoy>;
 
 /// <summary>How the four men or the four women of a faction sound. Who has no voice yet is silent.</summary>
+/// <param name="Voice">What it is called among the voices: "envoy-bazaar-him".</param>
 /// <param name="Clips">How many there are of each kind.</param>
 /// <param name="Cool">Greetings while the faction doesn't like us yet.</param>
 /// <param name="Warm">Greetings of a friend.</param>
-public sealed record EnvoyVoice(Key<EnvoyVoice> Key, Key<Faction> Faction, Gender Gender, ImmutableSortedDictionary<Key<Noise>, int> Clips, int Cool, int Warm) : IRow<EnvoyVoice>;
+public sealed record EnvoyVoice(Key<EnvoyVoice> Key, Key<Faction> Faction, Gender Gender, string Voice, ImmutableSortedDictionary<Key<Noise>, int> Clips, int Cool, int Warm) : IRow<EnvoyVoice>;

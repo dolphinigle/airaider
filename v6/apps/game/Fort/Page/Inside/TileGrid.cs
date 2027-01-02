@@ -9,7 +9,7 @@ namespace Misfits.Game.Fort.Page.Inside;
 
 /// <summary>
 /// The tiles of a building. With a good in hand as brush one paints by pressing and by drawing over them (point 2484); without one, a press takes up what the
-/// tile is painted with. After the last stands the one that can be bought, before it as many pale ones as the work of its people would fill.
+/// tile is painted with, or carries it off to where it is wanted. After the last stands the one that can be bought, before it as many pale ones as the work of its people would fill.
 /// </summary>
 internal sealed partial class TileGrid : Control
 {
@@ -18,12 +18,14 @@ internal sealed partial class TileGrid : Control
     private readonly Action<int?> _takes;
     private readonly List<TileCell> _cells = [];
     private readonly ForSale _forSale;
-    private TilesView? _view;
+    private GridView? _view;
+    private Seq<TileFace> _faces = [];
     private TilesPlan? _plan;
     private string? _skill;
     private int _first;
     private int? _under, _last;
     private bool _isPainting;
+    private int? _takesUp;
 
     /// <param name="takes">A tile's good is taken up as the brush.</param>
     public TileGrid(KitTools kit, Action<Command> does, Action<int?> takes)
@@ -37,12 +39,22 @@ internal sealed partial class TileGrid : Control
 
     /// <summary>What is painted with. Null: nothing, a press takes up.</summary>
     public int? Brush { get; set; }
+    /// <summary>With a brush in hand all others lie in the shade.</summary>
+    public bool ShadesOthers { get; init; }
+    /// <summary>What lies on a tile can be dragged to somewhere else (<see cref="Carried"/>); so it is taken up only when the button is let go.</summary>
+    public bool CanBeCarried { get; init; }
+    /// <summary>Under the pointer.</summary>
+    public Line OfEmpty { get; init; } = Line.Of("fort-page/inside/empty-tile");
+    public Line OneMore { get; init; } = Line.Of("fort-page/inside/one-more-tile");
 
+    /// <summary>The number of the tile that is dragged. None: it is something else.</summary>
+    public static int? Carried(Variant data) => data.VariantType == Variant.Type.Int ? data.AsInt32() : null;
 
     /// <param name="first">The first tile that is seen.</param>
-    public void Show(TilesView view, TilesPlan plan, int first, string? skill)
+    /// <param name="faces">Of its brushes.</param>
+    public void Show(GridView view, Seq<TileFace> faces, TilesPlan plan, int first, string? skill)
     {
-        (_view, _plan, _first, _skill) = (view, plan, first, skill);
+        (_view, _faces, _plan, _first, _skill) = (view, faces, plan, first, skill);
         int seen = Math.Clamp(view.Tiles.Count - first, 0, plan.OnAPage);
         for (int at = seen; at < _cells.Count; at++) _cells[at].Visible = false;
         for (int at = 0; at < Math.Min(seen, _cells.Count); at++) Fill(at);
@@ -68,11 +80,11 @@ internal sealed partial class TileGrid : Control
     {
         (TileCell cell, TileView tile, Rect2 where) = (_cells[at], _view!.Tiles[_first + at], _plan!.Tile(at));
         (cell.Visible, cell.Position, cell.Size) = (true, where.Position, where.Size);
-        cell.Show(tile, tile.Brush is { } brush ? _view.Brushes[brush] : null, _skill);
+        cell.Show(tile, tile.Brush is { } brush ? _faces[brush] : null, _skill, !ShadesOthers || Brush is null ? TileCell.Light.AsUsual : tile.Brush == Brush ? TileCell.Light.Picked : TileCell.Light.InTheShade);
     }
 
     // As far as the page has places, with one left for what can be bought.
-    private int GhostsOf(TilesView view, int seen) => _first + seen < view.Tiles.Count ? 0 : Math.Clamp(view.Ghosts - 1, 0, Math.Max(0, _plan!.OnAPage - seen - 1));
+    private int GhostsOf(GridView view, int seen) => _first + seen < view.Tiles.Count ? 0 : Math.Clamp(view.Ghosts - 1, 0, Math.Max(0, _plan!.OnAPage - seen - 1));
 
     public override void _Draw()
     {
@@ -89,6 +101,8 @@ internal sealed partial class TileGrid : Control
         {
             case InputEventMouseButton { ButtonIndex: MouseButton.Left } button:
                 (_isPainting, _last) = (button.Pressed, null);
+                if (_takesUp is { } painted && !button.Pressed) TakeUp(painted);
+                _takesUp = null;
                 if (button.Pressed && plan.TileAt(button.Position) is { } pressed) Press(pressed, isDrawn: false);
                 break;
             case InputEventMouseButton { ButtonIndex: MouseButton.Right, Pressed: true }: _takes(null); break;
@@ -132,10 +146,34 @@ internal sealed partial class TileGrid : Control
         }
         else if (!isDrawn && tile.Brush is { } painted)
         {
-            _kit.Sound("toggle");
-            _takes(painted);
+            if (CanBeCarried) _takesUp = painted;
+            else TakeUp(painted);
         }
         return true;
+    }
+
+    private void TakeUp(int brush)
+    {
+        _kit.Sound("toggle");
+        _takes(brush);
+    }
+
+    /// <summary>Where a tile of this page lies on the screen.</summary>
+    internal Vector2 MiddleOf(int tile) => GlobalPosition + _plan!.Tile(tile - _first).GetCenter();
+
+    public override Variant _GetDragData(Vector2 atPosition)
+    {
+        if (!CanBeCarried || Brush is not null || _plan?.TileAt(atPosition) is not { } place || place >= _cells.Count || !_cells[place].Visible) return default;
+        TileView tile = _view!.Tiles[_first + place];
+        Vector2 size = _plan.Tile(place).Size;
+        Control held = new() { MouseFilter = MouseFilterEnum.Ignore };
+        TileCell shown = new(_kit, _view.Building) { Size = size, Position = -size / 2 };
+        held.AddChild(shown);
+        shown.Show(tile, tile.Brush is { } brush ? _faces[brush] : null, _skill, TileCell.Light.Picked);
+        SetDragPreview(held);
+        (_takesUp, _isPainting) = (null, false);
+        _kit.Sound("pick-up");
+        return tile.Number;
     }
 
     private void Under(int? place)
@@ -152,12 +190,12 @@ internal sealed partial class TileGrid : Control
         if (now < _cells.Count && _cells[now].Visible)
         {
             _cells[now].IsUnder = true;
-            tip = _cells[now].TipNow();
+            tip = _cells[now].TipNow(OfEmpty);
         }
         else
         {
             _forSale.IsUnder = true;
-            tip = new(Line.Of("fort-page/inside/one-more-tile"), _view!.Ghosts > 0 ? Line.Of("fort-page/inside/more-work", ("tiles", Amount.Of(_view.Ghosts))) : null);
+            tip = new(OneMore, _view!.Ghosts > 0 ? Line.Of("fort-page/inside/more-work", ("tiles", Amount.Of(_view.Ghosts))) : null);
         }
         if (tip is not null) _kit.Tips.Show(_kit, tip, this);
     }
@@ -180,7 +218,7 @@ internal sealed partial class TileGrid : Control
 
         public bool IsUnder { get; set { field = value; QueueRedraw(); } }
 
-        public void Show(TilesView view, Rect2? where)
+        public void Show(GridView view, Rect2? where)
         {
             Visible = where is not null;
             if (where is not { } box) return;

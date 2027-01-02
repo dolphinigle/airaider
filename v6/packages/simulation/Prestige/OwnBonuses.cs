@@ -45,9 +45,10 @@ public static class OwnBonuses
 
     internal static IEnumerable<Bonus> Give(Reading reading, Stat stat) => stat != WorkModule.Effectiveness ? [] : reading.Able<EarnsPrestige>()
         .Select(able => (able.Building.Kind, Own: reading.OwnBonusOf(able.Building.Kind)!)).Where(one => one.Own.Share != Share.None)
-        .Select(one => new Bonus(Says(one.Own), new InBuilding(one.Kind)) { Share = one.Own.Share });
+        .Select(one => new Bonus(one.Own.Says(), new InBuilding(one.Kind)) { Share = one.Own.Share });
 
-    private static Line Says(OwnBonus own) => Line.Of(own.Counts switch
+    /// <summary>What is counted, how much of it there is, and of how much.</summary>
+    public static Line Says(this OwnBonus own) => Line.Of(own.Counts switch
     {
         Measure.Epithets => "prestige/counts/epithets",
         Measure.EnemiesBeaten => "prestige/counts/enemies-beaten",

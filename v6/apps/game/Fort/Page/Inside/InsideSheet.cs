@@ -1,4 +1,7 @@
 using Godot;
+using Misfits.Core;
+using Misfits.Factions;
+using Misfits.Game.Fort.Page.Envoys;
 using Misfits.Game.Fort.Page.Held;
 using Misfits.Game.Kit;
 using Misfits.Views;
@@ -15,7 +18,9 @@ internal abstract partial class InsideSheet : Control
     public virtual bool StepBack() => false;
 
     /// <summary>The first sheet of a building, by what it does.</summary>
-    public static InsideSheet For(InsideView view, KitTools kit, Playing playing, Action<Goes> goes) => view switch
+    /// <param name="buys">Of the Gate: its next tier.</param>
+    /// <param name="opens">Of the Embassy: this faction is open now, or none.</param>
+    public static InsideSheet For(InsideView view, KitTools kit, Playing playing, Action<Goes> goes, Action<UpgradeView> buys, Action<Key<Faction>?> opens) => view switch
     {
         { Tiles: not null } => new TilesSheet(kit, playing),
         { Need: not null } => new NeedSheet(kit, playing),
@@ -29,7 +34,10 @@ internal abstract partial class InsideSheet : Control
         { Lessons: not null } => new LessonsSheet(kit, playing),
         { WarRoom: not null } => new WarRoomSheet(kit, playing),
         { Arsenal: not null } => new ArsenalSheet(kit),
+        { Embassy: not null } => new EmbassySheet(kit, playing, opens),
         { Contracts: not null } => new ContractsSheet(kit, playing, goes),
+        { Fame: not null } => new FameSheet(kit, playing),
+        { Gate: not null } => new GateSheet(kit, buys),
         { Search: not null } => new SearchSheet(kit, playing, goes),
         _ => new PlainSheet(kit, playing),
     };

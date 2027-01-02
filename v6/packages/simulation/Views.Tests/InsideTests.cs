@@ -119,10 +119,10 @@ public sealed class InsideTests
         TilesView tiles = Tiles(game);
         Assert.Equal(TileState.Worked, tiles.Tiles[0].State);
         Assert.Equal(game.Now.PlanOf(Farm)!.Tiles[0].Makes, tiles.Tiles[0].Makes);
-        game.Must(tiles.Paint(0, null));
+        game.Must(tiles.Grid.Paint(0, null));
         Assert.Equal((TileState.Empty, null), (Tiles(game).Tiles[0].State, Tiles(game).Tiles[0].Brush));
         int last = tiles.Brushes.Count - 1;
-        game.Must(tiles.Paint(0, last));
+        game.Must(tiles.Grid.Paint(0, last));
         Assert.Equal(last, Tiles(game).Tiles[0].Brush);
     }
 
@@ -154,7 +154,7 @@ public sealed class InsideTests
     {
         TestGame game = Rich(Farm);
         TilesView tiles = Tiles(game);
-        game.Must(tiles.Buys!);
+        game.Must(tiles.Grid.Buys!);
         Assert.Equal(tiles.Tiles.Count + 1, Tiles(game).Tiles.Count);
         Assert.Equal((0, null, UpgradeState.Later), (tiles.Auto.Level, tiles.Auto.Does, tiles.Auto.Buy!.State));
         game.Must(new RaiseTier(Farm));

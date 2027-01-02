@@ -3,6 +3,7 @@ using Misfits.Calendar;
 using Misfits.Content;
 using Misfits.Core;
 using Misfits.Game.Board;
+using Misfits.Game.Fame;
 using Misfits.Game.Fort;
 using Misfits.Game.Fort.Page;
 using Misfits.Game.Fort.Page.Held;
@@ -50,9 +51,11 @@ internal sealed partial class OpenGame : Node
     private readonly Rules _rules;
     private readonly Profile _profile;
     private readonly PeopleWords _words = new(ContentHere.Folder, "en");
+    private readonly EnvoyWords _envoys = new(ContentHere.Folder, "en");
     private readonly EnemyWords _enemies = new(ContentHere.Folder, "en");
     private readonly PaperTools _paper;
     private readonly WeekPlayback _playback;
+    private readonly Paintings _paintings;
     private MusicPlayer? _music;
     private SoundPlayer? _sounds;
     private Heard? _heard;
@@ -82,12 +85,19 @@ internal sealed partial class OpenGame : Node
         _rules = new(_files, GameModules.All());
         _profile = Profile.Open(Path.Combine(folder, "profile.json"));
         _playback = new(kit, open, _words);
+        _paintings = new(Path.Combine(folder, "paintings"), tier => _game?.Desk.Get(PaintingOf(tier), "") is { Length: > 0 } name ? name : null);
         _boxes = new(kit, open, saves, Load, TimeProvider.System);
         _paper = new(() => _game?.Reading, new(ContentHere.Folder, "en", Teller.Of(ContentHere.Folder, "en")), _words, Company, Hear, ToBoard, year => OpenPage(() => new ChroniclePage(_kit, _open, _paper!, _open.CloseTop, year)));
         _page = new(kit, Go);
         _page.SetAnchorsPreset(Control.LayoutPreset.FullRect);
         // While the week is being worked out nobody is moved: it goes on from the fort as it was.
-        _playing = new(() => _game is { IsWeekPlaying: false } game ? game.Reading : null, Do, SaysToWork, Inside, ShowGood) { Teaches = OpenTeaching, ToSide = ToSide };
+        _playing = new(() => _game is { IsWeekPlaying: false } game ? game.Reading : null, Do, SaysToWork, Inside, ShowGood)
+        {
+            Teaches = OpenTeaching,
+            ToSide = ToSide,
+            Greetings = faction => _game is { } game ? _envoys.GreetingsOf(game.Reading, faction) : [],
+            Speaks = (voice, kind) => _sounds?.Say(voice, kind, cutsIn: true),
+        };
         (kit.Asks, kit.AsksFoe, kit.Meets) = (Ask, Meet, OpenPerson);
         _page.CanPlay(_playing);
         _page.Built += building => { if (_game is { } game) BuiltBox.Open(kit, open, game.Reading.Built(building), () => Inside(building)); };
@@ -132,7 +142,7 @@ internal sealed partial class OpenGame : Node
         _music?.AtHome(view.Fort.Season.Name);
         if (!_hasCome) return;
         _hasCome = false;
-        OpenReport(Line.Of("report/next-week"), () => { _open.CloseTop(); OpenPaper(null); });
+        ShowWeek(game, view);
     }
 
     public override void _ExitTree() => Leave();

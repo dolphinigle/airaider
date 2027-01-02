@@ -5,7 +5,8 @@ namespace Misfits.Game.Kit.Pieces;
 /// <summary>A woodcut in colour on the paper it lies on: what is white in it is paper. As large as it fits, standing on the ground of its place.</summary>
 public sealed partial class Woodcut : Control
 {
-    private static readonly CanvasItemMaterial Ink = new() { BlendMode = CanvasItemMaterial.BlendModeEnum.Mul };
+    /// <summary>For any picture of this kind.</summary>
+    internal static readonly CanvasItemMaterial Ink = new() { BlendMode = CanvasItemMaterial.BlendModeEnum.Mul };
     private readonly Texture2D _print;
 
     /// <param name="name">In Kit/printed.</param>

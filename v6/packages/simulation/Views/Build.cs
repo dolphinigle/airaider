@@ -1,6 +1,7 @@
 using Misfits.Core;
 using Misfits.Fort;
 using Misfits.Stock;
+using Misfits.Trade;
 using Misfits.Units;
 using Misfits.Work;
 
@@ -66,7 +67,8 @@ public sealed record Named<T>(Key<T> Key, Line Name);
 /// <param name="Goods">What it makes; where nothing is made, what it uses up.</param>
 /// <param name="Missing">Nobody of the company has this skill, so nobody could work there (point 2963).</param>
 /// <param name="Places">Every empty place. None: it can't be built now.</param>
-public sealed record BuildingToBuildView(SignView Sign, Line About, Seq<Named<Skill>> Skills, Seq<TierGoods> Goods, Named<Skill>? Missing, Seq<ChoiceOfPlace> Places);
+/// <param name="Buys">In gold: what it lacks is bought on the Market with it, wherever it is put. None: it lacks nothing, or that can't be bought.</param>
+public sealed record BuildingToBuildView(SignView Sign, Line About, Seq<Named<Skill>> Skills, Seq<TierGoods> Goods, Named<Skill>? Missing, Seq<ChoiceOfPlace> Places, Amount? Buys);
 
 /// <summary>A room that was lifted to stand elsewhere.</summary>
 /// <param name="Places">All other places. Onto another building, the two change places.</param>
@@ -112,9 +114,24 @@ public static class BuildShown
     {
         BuildingKind kind = reading.Def(building);
         SignView sign = reading.BuildView().Sign(building);
+        (Seq<ChoiceOfPlace> places, Amount? buys) = PlacesToBuild(reading, building, sign.State);
         return new(sign, reading.WordOf(building, "about"), kind.Jobs.Select(job => job.Skill).OfType<Key<Skill>>().Distinct().Select(skill => new Named<Skill>(skill, reading.NameOf(skill))).ToSeq(), reading.Get(GoodsByTier, building),
             reading.Standing(building) is null && reading.MissingSkill(building) is { } nobodys ? new(nobodys, reading.NameOf(nobodys)) : null,
-            sign.State == SignState.CanBuild ? Empty(reading).Select(where => Choice(reading, where, Putting(reading, building, where))).ToSeq() : []);
+            places, buys);
+    }
+
+    private static (Seq<ChoiceOfPlace>, Amount? Buys) PlacesToBuild(Reading reading, Key<BuildingKind> building, SignState state)
+    {
+        if (state is not (SignState.CanBuild or SignState.Short)) return ([], null);
+        Amount? buys = null;
+        List<ChoiceOfPlace> places = [];
+        foreach (Spot where in Empty(reading))
+        {
+            Command puts = Putting(reading, building, where);
+            if (state == SignState.Short && reading.BuysMissing(puts) is { } missing) (puts, buys) = (missing.Does, missing.Gold);
+            places.Add(Choice(reading, where, puts));
+        }
+        return state == SignState.Short && buys is null ? ([], null) : (places.ToSeq(), buys);
     }
 
     public static LiftedRoomView Lifted(this Reading reading, Spot from)
@@ -152,6 +169,13 @@ public static class BuildShown
     {
         HashSet<Holding> lacks = [.. reading.Lacks(cost).Select(one => one.What)];
         return cost.Pays.Concat(cost.Holds).Where(price => price.HowMuch > Amount.Zero).Select(price => new PriceView(price.What, reading.NameOf(price.What), price.HowMuch, lacks.Contains(price.What), reading.Free(price.What))).ToSeq();
+    }
+
+    /// <summary>The same with what it lacks bought first. None: it lacks nothing, or something keeps it from being done even so.</summary>
+    internal static BuysMissingView? BuysMissing(this Reading reading, Command does)
+    {
+        BuyMissing missing = new(does);
+        return reading.Refuse(missing) is null ? new(missing, reading.StallPrice(reading.MissingFor(does))) : null;
     }
 
     private static Line NameOf(BuildFamily family) => family switch

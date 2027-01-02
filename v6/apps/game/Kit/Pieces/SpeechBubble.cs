@@ -7,6 +7,8 @@ public enum BubbleSize
 {
     /// <summary>Beside other things: in the fort, among the prizes at home.</summary>
     Small,
+    /// <summary>In a room, by somebody who stands before us.</summary>
+    Middle,
     /// <summary>Over the stage of a quest (picture screens/midquest-7).</summary>
     Large,
 }
@@ -23,18 +25,19 @@ public sealed partial class SpeechBubble : Control
     private const float TooFar = 1.9f;
 
     private sealed record Looks(TextSize Letters, float Widest, Vector2 Edge, float Line, float TailHigh, float TailWide, float Round);
-    private static readonly Looks Small = new(TextSize.Strong, 400, new(24, 13), 3, 26, 28, 30), Large = new(TextSize.Title, 820, new(46, 22), 4, 62, 44, 52);
+    private static readonly Looks Small = new(TextSize.Strong, 400, new(24, 13), 3, 26, 28, 30), Middle = new(TextSize.Heading, 480, new(34, 18), 4, 44, 36, 42), Large = new(TextSize.Title, 820, new(46, 22), 4, 62, 44, 52);
 
     private readonly string _says;
     private readonly Looks _looks;
     private readonly Words _words;
     private readonly StyleBoxFlat _paper;
-    private float _mouth;
+    /// <summary>Where its tail grows out of the paper, and where it ends.</summary>
+    private Vector2 _root, _tip;
 
     /// <param name="widest">How wide its words may be. None: as its size says.</param>
     public SpeechBubble(string says, BubbleSize size = BubbleSize.Small, float? widest = null)
     {
-        Looks looks = size == BubbleSize.Large ? Large : Small;
+        Looks looks = Of(size);
         (_says, _looks, MouseFilter) = (says, looks with { Widest = widest ?? looks.Widest }, MouseFilterEnum.Ignore);
         float natural = Words.WidthOf(says, _looks.Letters, Weight.Bold), wide = Math.Min(natural, _looks.Widest);
         _words = new(says, _looks.Letters, Weight.Bold) { Wraps = natural > _looks.Widest, Align = HorizontalAlignment.Center, Position = _looks.Edge, CustomMinimumSize = new(wide, 0), Size = new(wide, 0) };
@@ -47,6 +50,11 @@ public sealed partial class SpeechBubble : Control
     }
 
     public string Says => _says;
+
+    /// <summary>So much it takes beside its words, with a tail at its side.</summary>
+    public static float Around(BubbleSize size) => 2 * Of(size).Edge.X + Of(size).TailHigh;
+
+    private static Looks Of(BubbleSize size) => size switch { BubbleSize.Large => Large, BubbleSize.Middle => Middle, _ => Small };
 
     /// <summary>How long it is there, from its first moment to its last.</summary>
     public static double Stays(string says) => Grows + ShortestStay + says.Length * EachLetter + Goes;
@@ -82,25 +90,35 @@ public sealed partial class SpeechBubble : Control
         float left = Math.Clamp(mouth.X - Size.X / 2, within.Position.X, Math.Max(within.Position.X, within.End.X - Size.X));
         Position = new Vector2(left, Math.Max(within.Position.Y, mouth.Y - Size.Y - _looks.TailHigh)).Round();
         float side = _looks.Edge.X + _looks.TailWide / 2;
-        _mouth = Math.Clamp(mouth.X - left, side, Math.Max(side, Size.X - side));
-        PivotOffset = new(_mouth, Size.Y + _looks.TailHigh);
+        float at = Math.Clamp(mouth.X - left, side, Math.Max(side, Size.X - side));
+        (_root, _tip) = (new(at, Size.Y - _looks.Line), new(at, Size.Y + _looks.TailHigh - 4));
+        PivotOffset = _tip;
+    }
+
+    /// <summary>To the left of whoever speaks, with its tail to the right: where they stand so large that there is no room over their head.</summary>
+    /// <param name="top">Where it begins, on the page.</param>
+    public void StandBeside(Vector2 mouth, float top)
+    {
+        Position = new Vector2(mouth.X - _looks.TailHigh - Size.X, top).Round();
+        float side = _looks.Edge.Y + _looks.TailWide / 2, at = Math.Clamp(mouth.Y - top, side, Math.Max(side, Size.Y - side));
+        (_root, _tip) = (new(Size.X - _looks.Line, at), mouth - Position);
+        PivotOffset = _tip;
     }
 
     public override void _Draw()
     {
         DrawStyleBox(_paper, new(Vector2.Zero, Size));
         // The tail covers the edge where it begins, and bends a little on its way.
-        float top = Size.Y - _looks.Line;
-        Vector2 left = new(_mouth - _looks.TailWide / 2, top), right = new(_mouth + _looks.TailWide / 2, top), tip = new(_mouth, Size.Y + _looks.TailHigh - 4);
-        Vector2[] tail = [.. Curve(left, tip, _looks.TailWide * .22f), .. Curve(right, tip, _looks.TailWide * .22f).Reverse().Skip(1)];
+        Vector2 along = _tip.X > Size.X ? Vector2.Down : Vector2.Right, half = along * _looks.TailWide / 2, belly = along * _looks.TailWide * .22f;
+        Vector2[] tail = [.. Curve(_root - half, _tip, belly), .. Curve(_root + half, _tip, belly).Reverse().Skip(1)];
         DrawColoredPolygon(tail, Colours.Card);
         DrawPolyline(tail, Colours.Ink, _looks.Line, true);
     }
 
-    private static Vector2[] Curve(Vector2 from, Vector2 to, float belly)
+    private static Vector2[] Curve(Vector2 from, Vector2 to, Vector2 belly)
     {
         const int Steps = 10;
-        Vector2 middle = (from + to) / 2 + new Vector2(belly, 0);
+        Vector2 middle = (from + to) / 2 + belly;
         return [.. Enumerable.Range(0, Steps + 1).Select(step => from.Lerp(middle, (float)step / Steps).Lerp(middle.Lerp(to, (float)step / Steps), (float)step / Steps))];
     }
 

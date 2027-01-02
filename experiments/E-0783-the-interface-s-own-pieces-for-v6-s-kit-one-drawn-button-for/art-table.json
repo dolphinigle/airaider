@@ -1,17 +1,20 @@
 {
- "pilot": {
-  "ids": [
-   "buttons",
-   "parts",
-   "marks",
-   "board",
-   "bar",
-   "people",
-   "end-week",
-   "tree",
-   "built"
-  ],
-  "point": 4134,
-  "words": "v6 implementor is free to use codex to generate ui elements and other ui stuffs"
- }
+  "pilot": {
+    "ids": [
+      "buttons",
+      "parts",
+      "marks",
+      "board",
+      "bar",
+      "people",
+      "end-week",
+      "tree",
+      "built",
+      "letter-1",
+      "letter-2",
+      "letter-3"
+    ],
+    "point": 4134,
+    "words": "v6 implementor is free to use codex to generate ui elements and other ui stuffs"
+  }
 }

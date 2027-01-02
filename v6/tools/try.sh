@@ -7,7 +7,7 @@ Longest=480   # seconds; alone it takes about 60, beside all the tests much long
 # Its saves lie in a folder of this run alone: other working folders may try theirs at the same time.
 own=$(mktemp -d) said=$own/said; trap 'rm -rf "$own"' EXIT
 quiet() { env -u DISPLAY -u WAYLAND_DISPLAY TMPDIR="$own" timeout -k 2 $Longest "$GODOT" --headless --path apps/game "$@" > "$said" 2>&1; }
-for company in quest full young fortune; do dotnet .build/bin/Saves/debug/Misfits.Saves.dll .build/saves $company > "$said" 2>&1 || { cat "$said"; exit 1; }; done
+for company in quest full young fortune envoys rising; do dotnet .build/bin/Saves/debug/Misfits.Saves.dll .build/saves $company > "$said" 2>&1 || { cat "$said"; exit 1; }; done
 quiet --import || { cat "$said"; exit 1; }
 quiet -- --try "$@"; ended=$?
 [[ $ended = 124 ]] && echo "It wasn't done after $Longest seconds."

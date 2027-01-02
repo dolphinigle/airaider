@@ -45,7 +45,8 @@ public static class QuestShown
     {
         if (reading.Defs<Faction>().FirstOrDefault(one => one.Country == client.Country) is not { } faction) return null;
         Envoy[] all = [.. reading.Defs<Envoy>().Where(one => one.Faction == faction.Key && one.Gender == client.Envoy)];
-        return new(all[telling % all.Length].Key.Name, reading.NameOf(faction.Country), faction.Cloth, $"envoy-{faction.Key}-{(client.Envoy == Gender.Man ? "him" : "her")}") { Faction = faction.Key };
+        Envoy one = all[telling % all.Length];
+        return new(one.Key.Name, reading.NameOf(faction.Country), faction.Cloth, reading.VoiceOf(one)) { Faction = faction.Key };
     }
 
     private static GoerView Goer(Reading reading, Walker walker, EnemyKind against)
@@ -167,7 +168,7 @@ public static class QuestShown
         {
             if (room.Where.OfFort is { } building) return new(null, Cover.Indoors, [], null) { Building = (building, reading.Standing(building)?.Tier ?? 1) };
             Room there = place.Rooms.First(one => one.Key == room.Where.OfPlace);
-            return new($"{place.Picture}-{there.Key}", there.Cover, [.. place.Sounds.Air, .. there.Heard], there.Step);
+            return new($"{place.Picture}-{there.Key}", there.Cover, [.. place.Sounds.Air, .. there.Heard], there.StepIn(left.Quest.Weather));
         }
 
         private Seq<Spoken> Said(SaidWhen when, int room) => talk.SaidAt(when, room);

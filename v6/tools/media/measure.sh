@@ -4,6 +4,8 @@
 set -euo pipefail
 cd "$(dirname "$0")/../.."; . tools/env.sh
 packs=${1:-/mnt/work/airaider/airaider-data/v6-packs-proof} to=$PWD/.build/measure
+[ -d "$packs" ] || { echo "There are no packs in $packs. Pack them first (1.8 GB):
+  dotnet run --project tools/media/Packer -c Release -- pack tools/media/sets.json $packs --only tools/media/proof.txt"; exit 1; }
 exec 9> /tmp/airaider-heavy.lock; flock 9 # one heavy thing at a time on this PC
 mkdir -p "$to"
 "$GODOT" --headless --path apps/game --export-release linux "$to/FortMisfits" > "$to/export.log" 2>&1 9>&- || { cat "$to/export.log"; exit 1; }

@@ -24,6 +24,10 @@ public static class Lanes
     public static int? WeeksToGift(this Reading reading, Key<Faction> faction) => reading.BondWith(faction).Gifts.Now is { } gift && reading.GiftRate(faction) is var rate && rate > Amount.Zero
         ? (int)(((gift.Needs - gift.Has).Hundredths + rate.Hundredths - 1) / rate.Hundredths) : null;
 
+    /// <summary>So many weeks from now somebody of theirs is here, or a blueprint. None: nobody is on the way.</summary>
+    public static int? WeeksToSomebody(this Reading reading, Key<Faction> faction) =>
+        reading.PeopleStepAt(reading.FavourOf(faction)) is { } step && reading.BondWith(faction).People.Now is { } coming && reading.Def(coming.Step).From <= step.From ? Rounding.Wholes(coming.Needs - coming.Has) : null;
+
     internal static FavourStep? GiftStepAt(this Reading reading, Amount favour) => reading.Steps().LastOrDefault(step => step.Gift is not null && step.From <= favour);
 
     internal static FavourStep? PeopleStepAt(this Reading reading, Amount favour) => reading.Steps().LastOrDefault(step => step.PeopleTake > Share.None && step.From <= favour);

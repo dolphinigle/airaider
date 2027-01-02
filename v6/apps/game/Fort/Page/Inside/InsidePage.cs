@@ -1,6 +1,8 @@
 using Godot;
 using Misfits.Core;
+using Misfits.Factions;
 using Misfits.Fort;
+using Misfits.Game.Fort.Page.Envoys;
 using Misfits.Game.Fort.Page.Held;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Layers;
@@ -40,6 +42,8 @@ internal sealed partial class InsidePage : Control, IOpenPage
     private Tabs? _tabs;
     private Control? _auto;
     private SignButton? _before, _next;
+    private EmbassyRoom? _embassy;
+    private Key<Faction>? _faction;
     private InsideSheet? _sheet;
     private Part? _sheetIs;
     private Key<BuildingKind>? _sheetOf;
@@ -75,6 +79,7 @@ internal sealed partial class InsidePage : Control, IOpenPage
     internal InsideSheet? Sheet => _sheet;
     internal Hand Hand => _hand;
     internal IdleStrip Idlers => _idle;
+    internal EmbassyRoom? Embassy => _embassy;
 
     public override void _Ready()
     {
@@ -178,8 +183,42 @@ internal sealed partial class InsidePage : Control, IOpenPage
         _kit.Turns.Take(this, () => _stage.Show(view.Room, _fort!.Fort.Season, isClose: view.Holiday is not null));
         (_crew.Visible, _idle.Visible) = (view.Holiday is null, view.Holiday is not null);
         _kit.Turns.Take(this, () => { if (view.Holiday is { } holiday) _idle.Show(holiday); else _crew.Show(view); });
+        LayEmbassy(view);
         if (_framed != (view.Building, view.Tier)) _kit.Turns.Take(this, () => LayFrame(view, game));
         _kit.Turns.Take(this, () => LaySheet(view));
+    }
+
+    /// <summary>The factions' pennants hang in the room, and the home of the one that is open takes its place.</summary>
+    private void LayEmbassy(InsideView view)
+    {
+        if (view.Embassy is not { } embassy)
+        {
+            _embassy?.QueueFree();
+            _embassy = null;
+            return;
+        }
+        if (_embassy is null)
+        {
+            AddChild(_embassy = new(_kit, _playing, OpenFaction));
+            MoveChild(_embassy, _stage.GetIndex() + 1);
+        }
+        _embassy.Show(embassy);
+    }
+
+    /// <summary>None: the one that is open is rolled up.</summary>
+    internal void OpenFaction(Key<Faction>? faction)
+    {
+        _faction = faction;
+        Open(Part.Main);
+        // From the upgrades the wagons come first; they take it up as they are there.
+        (_sheet as EmbassySheet)?.Take(faction);
+    }
+
+    /// <summary>An envoy stands in the room, or nobody. Then there is one way on: back into the Embassy.</summary>
+    private void Receive(Key<Faction>? faction)
+    {
+        _embassy?.Open(_faction = faction);
+        foreach (Control? way in new Control?[] { _toTree, _before, _next }) way?.Visible = faction is null;
     }
 
     /// <summary>What hangs only on which building it is, and its tier.</summary>
@@ -203,10 +242,12 @@ internal sealed partial class InsidePage : Control, IOpenPage
         bool isOther = _sheetOf != view.Building;
         // The Prison has only its cells; in the Dormitory they stand beside its comforts.
         bool hasBeds = view is { Beds: not null, Need: not null };
-        Part[] parts = hasBeds ? [Part.Main, Part.Beds, Part.Upgrades] : [Part.Main, Part.Upgrades];
-        if (!parts.Contains(_part)) _part = Part.Main;
+        // All the Gate can have are its tiers, and they stand on its own sheet.
+        Part[] parts = hasBeds ? [Part.Main, Part.Beds, Part.Upgrades] : view.Gate is null ? [Part.Main, Part.Upgrades] : [Part.Main];
+        // Whoever goes through the upgrades of all buildings isn't led away from them by one that has none.
+        Part wanted = parts.Contains(_part) ? _part : Part.Main;
         // What a building with a menu is there for stands in that menu: here are its upgrades.
-        Part shown = _part == Part.Main && view.Leads is not null ? Part.Upgrades : _part;
+        Part shown = wanted == Part.Main && view.Leads is not null ? Part.Upgrades : wanted;
         if (isOther || _tabbed != (hasBeds, view.Upgrades.CanBuy))
         {
             _tabbed = (hasBeds, view.Upgrades.CanBuy);
@@ -215,20 +256,25 @@ internal sealed partial class InsidePage : Control, IOpenPage
             AddChild(_tabs);
         }
         _auto?.QueueFree();
-        _auto = view.Tiles?.Auto is { Does: not null } auto && _part == Part.Main ? Auto(auto) : null;
+        _auto = view.Tiles?.Auto is { Does: not null } auto && shown == Part.Main ? Auto(auto) : null;
         if (_auto is not null) AddChild(_auto);
 
         if (isOther || _sheetIs != shown)
         {
             _sheet?.QueueFree();
             (_sheetIs, _sheetOf) = (shown, view.Building);
-            _sheet = shown switch { Part.Upgrades => new UpgradesSheet(_kit, OpenUpgrade, Buy), Part.Beds => new BedsSheet(_kit), _ => InsideSheet.For(view, _kit, _playing, _goes) };
+            _sheet = shown switch { Part.Upgrades => new UpgradesSheet(_kit, OpenUpgrade, Buy), Part.Beds => new BedsSheet(_kit), _ => InsideSheet.For(view, _kit, _playing, _goes, Buy, Receive) };
+            if (shown == Part.Upgrades) Receive(null);
             AddChild(_sheet);
         }
         // Whoever is in hand hangs over everything.
         MoveChild(_hand, -1);
         Place();
-        _kit.Turns.Take(this, () => _sheet!.Show(view));
+        _kit.Turns.Take(this, () =>
+        {
+            _sheet!.Show(view);
+            if (_faction is { } wanted) (_sheet as EmbassySheet)?.Take(wanted);
+        });
     }
 
     private static TabOf TabOf(Part part, InsideView view) => NameOf(part, view) with { Sign = SignOf(part, view), LeadsAway = part == Part.Main && view.Leads is not null };
@@ -238,10 +284,11 @@ internal sealed partial class InsidePage : Control, IOpenPage
         (Part.Upgrades, _) => Signs.Tabs + "upgrades",
         (Part.Beds, _) => Signs.Tabs + "rooms",
         (_, { Leads: Goes.Market }) => "menus-and-layers/market-menu",
-        (_, { Tiles: not null }) => Signs.Tabs + "tiles",
+        (_, { Tiles: not null } or { Embassy: not null }) => Signs.Tabs + "tiles",
         (_, { Lessons: not null }) => Signs.Is + "teaching",
         (_, { Classroom: not null }) => Signs.Numbers + "captives-held",
         (_, { Control: not null }) => Signs.Numbers + "control",
+        (_, { Fame: not null } or { Gate: not null }) => Signs.Numbers + "prestige",
         (_, { Holiday: not null }) => Signs.Is + "on-vacation",
         (_, { WarRoom: not null }) => "menus-and-layers/quests",
         (_, { Contracts: not null }) => Signs.Is + "wanted-by-a-side-quest",
@@ -252,7 +299,7 @@ internal sealed partial class InsidePage : Control, IOpenPage
     {
         Part.Upgrades => new(Line.Of("fort-page/inside/upgrades"), view.Upgrades.CanBuy > 0 ? view.Upgrades.CanBuy : null),
         Part.Beds => new(Line.Of("fort-page/inside/beds")),
-        _ => new(view switch { { Leads: Goes.Market } => Line.Of("fort-page/inside/buy-goods"), { Tiles: not null } => Line.Of("fort-page/inside/tiles"), { Lessons: not null } => Line.Of("fort-page/inside/lessons"), { Classroom: not null } => Line.Of("fort-page/inside/captives"), { Pens: not null } => Line.Of("fort-page/inside/cells"), { Control: not null } => Line.Of("fort-page/inside/control"), { Holiday: not null } => Line.Of("fort-page/inside/on-vacation"), { WarRoom: not null } => Line.Of("fort-page/inside/quests"), { Arsenal: not null } => Line.Of("fort-page/inside/battle-items"), { Contracts: not null } => Line.Of("fort-page/inside/side-quests"), _ => Line.Of("fort-page/inside/room") }),
+        _ => new(view switch { { Leads: Goes.Market } => Line.Of("fort-page/inside/buy-goods"), { Tiles: not null } => Line.Of("fort-page/inside/tiles"), { Embassy: not null } => Line.Of("embassy/tab"), { Fame: not null } or { Gate: not null } => Line.Of("prestige/held"), { Lessons: not null } => Line.Of("fort-page/inside/lessons"), { Classroom: not null } => Line.Of("fort-page/inside/captives"), { Pens: not null } => Line.Of("fort-page/inside/cells"), { Control: not null } => Line.Of("fort-page/inside/control"), { Holiday: not null } => Line.Of("fort-page/inside/on-vacation"), { WarRoom: not null } => Line.Of("fort-page/inside/quests"), { Arsenal: not null } => Line.Of("fort-page/inside/battle-items"), { Contracts: not null } => Line.Of("fort-page/inside/side-quests"), _ => Line.Of("fort-page/inside/room") }),
     };
 
     private HBoxContainer Auto(AutoView auto)
@@ -288,12 +335,15 @@ internal sealed partial class InsidePage : Control, IOpenPage
         Lie(_crew, new(0, TopBar.High + room, left, Crew.High));
         Lie(_idle, new(0, TopBar.High + room, left, Crew.High));
         Lie(_close, new(14, TopBar.High + 16, 52, 52));
-        Lie(_toTree, new(14, TopBar.High + 80, _toTree.GetCombinedMinimumSize().X, (float)ButtonSize.Small));
+        Lie(_embassy, new(0, TopBar.High, left, room));
+        // Where the pennants hang, what else lies on the room makes way for them.
+        float beside = _embassy is null ? 0 : Pennants.Wide;
+        Lie(_toTree, new(14 + beside, TopBar.High + 80, _toTree.GetCombinedMinimumSize().X, (float)ButtonSize.Small));
         Lie(_name, new(78, TopBar.High + 14, left - 94, 64));
         Lie(_carving, new(left, TopBar.High, Strip, high));
         Lie(_above, new(left + Strip, TopBar.High, Size.X - left - Strip, high * .45f));
         Lie(_below, new(left + Strip, Size.Y - high * .5f, Size.X - left - Strip, high * .5f));
-        Lie(_before, new(14, TopBar.High + room / 2 - 26, 52, 52));
+        Lie(_before, new(14 + beside, TopBar.High + room / 2 - 26, 52, 52));
         Lie(_next, new(left - 66, TopBar.High + room / 2 - 26, 52, 52));
         Lie(_tabs, new(from, TopBar.High + 6, wide, 54));
         Lie(_auto, new(Size.X - Edge - 160, TopBar.High + 8, 160, 48));

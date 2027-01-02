@@ -31,6 +31,8 @@ public sealed record QuestNotice(Id<Quest> Id, Origin Origin, Line Called, Line 
 {
     /// <summary>None: the company's own work.</summary>
     public AskedBy? Client { get; init; }
+    /// <summary>How steps sound where they come in. None: it is in the fort.</summary>
+    public string? Step { get; init; }
     /// <summary>It is full, and a merc is among them: they leave as the week ends.</summary>
     public bool IsReady { get; init; }
     /// <summary>On such a one everybody does little but those who have the answer.</summary>
@@ -98,6 +100,7 @@ public static class QuestBoards
             quest.Conditions.Select(on => Condition(reading, quest, on)).ToSeq(), Room(reading, place, quest.Rooms[0]), isPlanned ? plan.Squad.Select(goer => goer.Unit).ToSeq() : [])
         {
             Client = quest.Client is { } client && reading.Defs<Faction>().FirstOrDefault(one => one.Country == client.Country) is { } faction ? new(faction.Key, reading.NameOf(faction.Country), faction.Cloth) : null,
+            Step = place.Rooms.FirstOrDefault(one => one.Key == quest.Rooms[0].Where.OfPlace)?.StepIn(quest.Weather),
             IsReady = isPlanned && reading.IsSquadReady(),
             Odd = quest.Odd,
         };

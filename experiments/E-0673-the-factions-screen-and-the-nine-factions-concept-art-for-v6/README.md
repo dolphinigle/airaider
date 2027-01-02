@@ -114,3 +114,5 @@ The core samples are accepted (point 2594) and all 34,226 quest texts are writte
 **Accepted (point 2715):** the top bar and the Embassy, saved in concept-art.md ("The top bar, on every screen", "The Embassy, with the factions"). The icon maker's nine marks (point 2714) are on the flags and seals (`marks.py`), the pictures saved again.
 
 **The Upgrades tab shows materials since 2026-12-26 (D-1103 point 2754):** `ups.js`, `costs.js` and `art-mats.js` in `mock/play/` are copies; the originals and the how are in E-0678.
+
+**In the game (2 January 2027):** `to_game.py` makes the nine homes, the whole post of pennants and each pennant unfurled out of the accepted pictures, without their numbers, and `pennants/places.json` with where each seal and tag is.
