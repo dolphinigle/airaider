@@ -9072,3 +9072,11 @@ Next: the remaining concept art (concept-art.md section 7).
 4547. **The [?]: what is explained stands in a square that is not darkened; only the rest is dark** (2 January 2027, the designer, to folder 4, on the mock of 4543, https://claude.ai/artifact/QxFRsXGScMg4a2MQkfJHmf). Verbatim: "the [?] the highlighted parts should be in square, and inside that square its not darkned".
 
 4548. **Every screen that has a [?] opens with it pressed the very first time** (2 January 2027, the designer, to folder 4, on the mock of 4543). Verbatim: "when you open these screens for the first time that has a [?] it shoudl start by opening the [?]". *Claude's:* so the separate popup of 4543 for "Create from scratch" falls away: its [?] opens in its place, with a line at the top that says what the page is. First time = of the player, kept with the settings, for each screen.
+
+4549. **The [?] says "Choose a gender" and "Choose a race"** (2 January 2027, the designer, to folder 4, on the mock of 4543). Verbatim: ""ask for a people" is wrong, instead "choose a gender" and "choose a race"". *Claude's:* so on the player's screens it is "race", never "a people".
+
+4550. **Making a character: a [-] and a [+] on each attribute** (2 January 2027, the designer, to folder 4, playing 0.6.4; for folder 1). Verbatim: "for the character creation, there should be [-] [+] button on the attributes".
+
+4551. **The popup stays and is accepted; the [?] never opens by itself** (2 January 2027, the designer, to folder 4, on the mocks of 4543; takes back 4548). Verbatim: "screen (3) is really good"; "ok nvm then just show screen (3)"; "no need to open the [?] from start". So: the first time "Create from scratch" opens, the popup "Make your own character" comes (the mock, E-0807 `popup-create`); the [?] only when pressed.
+
+4552. **Making a character starts with the dice, at random** (2 January 2027, the designer, to folder 4, playing 0.6.4; for folder 1). Verbatim: "charcter creation should randomly start by the dice". *Claude's reading:* the page opens with the dice already rolling somebody, and "Create from scratch" starts from that person, not from an empty one.
