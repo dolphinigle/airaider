@@ -19,13 +19,15 @@ public sealed record PoseToDraw(Key<OwnText> Pose, string Says, string? InThePic
 
 /// <summary>All figures of them, drawn from the portrait they keep.</summary>
 /// <param name="Portrait">The number of its file.</param>
-/// <param name="ToHear">Figures whose sounds nobody knows yet, since their pose was written by the player.</param>
+/// <param name="ToHear">Figures whose sounds nobody knows yet, since their pose was written by the player; of the attack, neither how it goes.</param>
 /// <param name="Sounds">What is known already of poses that weren't drawn before.</param>
-public sealed record SheetDealt(Described Who, int Portrait, Seq<Written> Look, Seq<PoseToDraw> Poses, Seq<Figure> ToHear, OwnSounds Sounds) : AboutOne(Who)
+/// <param name="Seen">The same of how the attack goes.</param>
+/// <param name="Words">What the AI may say of that.</param>
+public sealed record SheetDealt(Described Who, int Portrait, Seq<Written> Look, Seq<PoseToDraw> Poses, Seq<Figure> ToHear, OwnSounds Sounds, AttackSeen? Seen, AttackSeenWords Words) : AboutOne(Who)
 {
     public override AskSwitch Switch => AskSwitch.Button;
 
-    public override IEnumerable<Field> Form() => [DrawnFile.Field, .. InPictures.Form(ToRead), .. SoundsFromAi.Form(ToHear)];
+    public override IEnumerable<Field> Form() => [DrawnFile.Field, .. InPictures.Form(ToRead), .. SoundsFromAi.Form(ToHear), .. SeenFromAi.Form(Words, ToHear)];
 
     private IEnumerable<Key<OwnText>> ToRead => Poses.Where(pose => pose.InThePicture is null).Select(pose => pose.Pose);
 
@@ -35,6 +37,8 @@ public sealed record SheetDealt(Described Who, int Portrait, Seq<Written> Look, 
         change.LetWait(unit, DrawnPart.Figures, answered);
         OwnSounds read = SoundsFromAi.Read(change.Now, unit, answered.AnswerTo, ToHear, areNew: false);
         change.Hear(unit, heard => heard with { Waiting = read.Over(Sounds) });
+        AttackSeen? goes = ToHear.Contains(Figure.Attack) ? SeenFromAi.Read(Words, answered.AnswerTo) : null;
+        change.See(unit, seen => seen with { Waiting = goes ?? Seen });
 
         // Whatever the player wrote while it was drawn is still to be read.
         OwnWords own = change.Now.OwnWordsOf(unit);
@@ -42,6 +46,7 @@ public sealed record SheetDealt(Described Who, int Portrait, Seq<Written> Look, 
         InPictures.Take(change, unit, ToRead.Where(pose => !changed.Contains(pose)), answered);
         OwnSounds stillTrue = read.Only(figure => !changed.Any(pose => change.Now.Def(pose).Heard == figure));
         change.Hear(unit, heard => heard with { Written = stillTrue.Over(heard.Written) });
+        if (goes is not null && !changed.Any(pose => change.Now.Def(pose).Heard == Figure.Attack)) change.See(unit, seen => seen with { Written = goes });
     }
 }
 

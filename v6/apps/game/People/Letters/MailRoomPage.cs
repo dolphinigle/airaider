@@ -22,7 +22,7 @@ internal sealed partial class MailRoomPage : PageInParts
 {
     /// <summary>Whoever left last comes first.</summary>
     public static readonly PeopleListState AtFirst = new(new([], new(SortKind.Newest)));
-    private const float Edge = 24, HeadHigh = 78;
+    private const float Edge = 24, HeadHigh = 64;
     private readonly KitTools _kit;
     private readonly OpenThings _open;
     private readonly Playing _playing;
@@ -43,7 +43,7 @@ internal sealed partial class MailRoomPage : PageInParts
     public MailRoomPage(KitTools kit, OpenThings open, Playing playing, PaperTools tools, PeopleListState left, Action<PeopleListState> leaves, Action<Id<Unit>> opens, Action<Goes> goes, Action closes)
     {
         (_kit, _open, _playing, _tools, _goes) = (kit, open, playing, tools, goes);
-        _back = new(kit, "arrow", Line.Of("kit/back"), closes);
+        _back = WayBack.Of(kit, closes);
         _title = new("", TextSize.Title, Weight.Heavy) { IsSign = true, GivesWay = true };
         _comes = new("", TextSize.Strong, Weight.Bold) { Ink = Colours.High, GivesWay = true, Align = HorizontalAlignment.Right };
         _makesLetter = () => new(kit, new(letter => _playing.Does(letter.Rehires), Cut, letter => opens(letter.Who.Unit)));
@@ -140,9 +140,8 @@ internal sealed partial class MailRoomPage : PageInParts
     private void Lay()
     {
         if (Size.X <= 0 || _bar is null || _letter is null || _list is null) return;
-        float back = _back.CustomMinimumSize.X, top = TopBar.High, list = Size.X - OpenedLetter.Wide, title = Edge + back + 8;
+        float top = TopBar.High, list = Size.X - OpenedLetter.Wide, title = WayBack.Ends;
         Lie(_bar, new(0, 0, Size.X, top));
-        Lie(_back, new(Edge - 8, top + (HeadHigh - back) / 2, back, back));
         Lie(_title, new(title, top, (list - title) * .62f, HeadHigh));
         Lie(_comes, new(title + (list - title) * .62f, top, (list - title) * .38f - Edge, HeadHigh));
         Lie(_list, new(Edge, top + HeadHigh, list - 2 * Edge, Size.Y - top - HeadHigh));

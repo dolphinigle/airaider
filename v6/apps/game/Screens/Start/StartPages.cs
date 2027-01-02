@@ -56,7 +56,7 @@ internal sealed partial class StartPages : Control
             () => new StoryPage(tools),
             () => founder.Reading.IsSelfMade() ? new MakePage(tools, () => Take(isMade: false)) : new RollPage(tools, () => Take(isMade: true)),
             () => new HomePage(tools),
-            () => new FlagPage(tools),
+            () => new FlagPage(new(kit, () => founder.Reading, tools.Does, Next)),
             () => new LookOverPage(tools),
         ];
 

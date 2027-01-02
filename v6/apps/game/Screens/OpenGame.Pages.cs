@@ -27,6 +27,7 @@ using Misfits.Game.People.Relics;
 using Misfits.Game.People.Spirits;
 using Misfits.Game.People.Teaching;
 using Misfits.Game.Report;
+using Misfits.Game.Screens.Options;
 using Misfits.Game.WeekEnd;
 using Misfits.Quests;
 using Misfits.Records;
@@ -118,6 +119,13 @@ internal sealed partial class OpenGame
         if (IsInstanceValid(this) && _game == game) OpenPage(() => new RevealPage(_kit, reveal, greetings, _heard, _open.CloseTop));
     }
 
+    /// <summary>The name and the flag, from the options: these close, and the page lies over the fort.</summary>
+    private void OpenCompany()
+    {
+        _open.CloseAll();
+        OpenPage(() => new CompanyPage(_kit, () => _game!.Reading, command => Do(command), _open.CloseTop));
+    }
+
     /// <summary>From "End the week?", which closes as the week begins to end.</summary>
     private void EndTheWeek()
     {
@@ -141,6 +149,12 @@ internal sealed partial class OpenGame
 
     private void OpenTeaching(LessonAsked? asked)
     {
+        // From the page of somebody who was met there.
+        if (asked is not null && _pages is [.., TeachingPage open] && IsInstanceValid(open) && open.IsInsideTree())
+        {
+            open.Ask(asked);
+            return;
+        }
         if (_game is { } game) OpenPage(() => new TeachingPage(_kit, _playing, game.Desk.Get(Teaching, KeptList.From(TeachingPage.AtFirst)).State, left => game.Desk.Set(Teaching, KeptList.From(left)), asked, Go, _open.CloseTop));
     }
 
@@ -165,7 +179,7 @@ internal sealed partial class OpenGame
             open.Turn(unit);
             return open;
         }
-        _person = new(_kit, _playing, _words, unit, _open.CloseTop);
+        _person = new(_kit, _open, _playing, _words, unit);
         _open.Open(_person, Layer.Popup);
         return _person;
     }

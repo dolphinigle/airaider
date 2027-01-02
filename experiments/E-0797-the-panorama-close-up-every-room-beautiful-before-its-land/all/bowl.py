@@ -7,10 +7,10 @@ LANDS={'forest':{'SET':{'back':(150,145,1.45,.04,0),'bowl':(0,262,1.5,.09,0),'r3
 'MIST':{'back':(330,150,.5),'bowl':(420,170,.4),'r3':(480,120,.35),'r2':(560,110,.3),'r1':(640,100,.3),'woods':(760,90,.3)},'SMALL':.58},
 'jungle':{'SET':{'back':(.25,238,1.0,.04,1),'far':(.23,292,1.1,.07,1),'zig':(.38,324,1.1,.11,1),'river':(.39,362,1.05,.17,1),'ridge-b':(.46,404,.9,.25,1),'ridge':(.45,452,.62,.35,1),'near':(.56,505,.75,.5,1)},   # from the original concept picture (the designer: "original concept art is best"; the third layer "split to multiple layers"); the first number is a height in the picture
 'MIST':{'back':(330,150,.35),'far':(380,110,.3),'zig':(430,110,.25),'river':(480,100,.2),'ridge-b':(560,90,.2),'ridge':(620,80,.2),'near':(740,80,.2)},'ASIDE':{'zig':-150,'river':-120,'back':-60},'SMALL':.45},   # ASIDE: a layer moved along, so that the ziggurat stands in the Gate view
-'riverlands':{'SET':{'back':(0,203,1.4,.02,0),'ground':(.31,235,1.4,.02,0),'slope':(.68,572,.65,.45,1)},   # the delta seen from our hill (riverlands-concept h3): one water country from the horizon to our slope
-'MIST':{'back':(300,90,.35),'ground':(330,90,.25),'slope':(720,70,.2)},
+'riverlands':{'SET':{'back':(.091,6,.84,.004,1),'falls':(.39,267,.96,.01,1),'ground':(.31,262,1.45,.01,0),'slope':(.68,572,.65,.45,1)},   # the delta seen from our hill (riverlands-concept h3): one water country from the horizon to our slope
+'MIST':{'back':(230,90,.35),'falls':(385,45,.25),'ground':(330,90,.25),'slope':(720,70,.2)},
 'SHORE':(.69,520,.38,.13,.20,.60),   # the clear shallows at our bank lie IN that ground and stretch with it (the designer: "probably stretch like plains"): the water's edge in the picture, its height on the screen at the Gate, size across and down, see-through at the one height of the picture and whole at the other
-'COUNTRY':('ground',235,1.4,1.1,.02,((690,.5),(777,.6))),   # its layer, the horizon's height on the screen at the Gate, its size across and down (a plain may lie flatter than painted; what stands on it keeps its shape), the horizon's factor, page rows and their factors
+'COUNTRY':('ground',262,1.45,1.1,.01,((690,.5),(777,.6))),   # its layer, the horizon's height on the screen at the Gate, its size across and down (a plain may lie flatter than painted; what stands on it keeps its shape), the horizon's factor, page rows and their factors
 'SMALL':.45}}
 AIR=[[0,.26],[.04,.20],[.09,.13],[.16,.10],[.25,.07],[.36,.05],[.5,.03],[.62,.02]]   # lighter than elsewhere: the far forest must not go faint (the designer)
 def use(l):
@@ -22,7 +22,7 @@ def rim(c,a,z=1.):   # the painter's light edge goes. Two points off, then every
     t=c[m].mean(0); q=np.clip(np.ceil(d/z),0,13).astype(int); n=np.bincount(q.ravel(),minlength=14); g=np.ones((14,3),np.float32)
     for i in range(3): v=np.bincount(q.ravel(),c[...,i].ravel(),minlength=14)/np.maximum(n,1); g[:13,i]=np.minimum(1,t[i]/np.maximum(v[:13],.01))
     g[0]=g[1]; return c*g[q],a
-TONE={('jungle','far'):(1.42,1.0,.58,2.1,.81,.8),('jungle','ridge'):(1.0,1.04,.80,1.1,1.02),('jungle','river'):(1.18,1.0,.85,1.0,1.02)}   # red, green, blue of the leaves, contrast, light: every layer richer than the one behind it (the designer: the layer before the mountains was "more subdued than the hills itself")
+TONE={}   # red, green, blue of the leaves, contrast, light: every layer richer than the one behind it (the designer: the layer before the mountains was "more subdued than the hills itself")
 GREEN={'bowl':np.array([1.3,1,.74],np.float32)}   # it was painted too blue; the air is the game's
 def tone(c,a,t):
     from scipy import ndimage as N
@@ -39,13 +39,13 @@ HIS={}; HIS['forest']={'back':(40,443,806,3,1,"The mountains are many kilometres
 'r2':(210,604,560,4,2,"Each tree's crown is a round tuft, about an eighth of this picture's height, made of soft small clumps of leaves."),
 'r1':(295,741,540,4,2,"Each tree's crown is about a quarter of this picture's height, made of soft clumps of small leaves; no single leaf can be told apart."),
 'woods':(435,941,560,4,2,"A whole tree is about two thirds of this picture's height; a grown person beside it would be a tenth of the picture's height (there is none; paint none). Leaves are far too small to be told apart: crowns are masses of soft small clumps, ferns and bushes at the trunks are fine and low.")}
-J_=" It is tropical jungle: palm stars, tree ferns, flat tops and round crowns among each other, here and there pink, white or orange blossom."
-HIS['jungle']={'back':(40,546,860,3,2,"The mountains are kilometres away: the woods on them are a fleece of tiny crowns, the rock faces large calm planes of light and shade, the waterfall thin and white."),
-'far':(190,505,640,3,1,"These hills are kilometres away, right before the mountains: each crown is a tiny dot, thousands of them side by side. The hills have clear soft shapes, sunny backs and deep green hollows, richer and darker than the mountains behind."+J_),
-'zig':(195,615,640,3,2,"The hill is far away: each crown is a small tuft, about a twentieth of this picture's height. Old stone, where there is some, is drawn clean and clear, with sun on one side and shade on the other."+J_),
-'river':(352,722,640,3,2,"The valley is some way off: each crown is a small tuft, about a fifteenth of this picture's height. Water, where there is some, is clear turquoise and lies flat, with pale sand at its edges."+J_),
-'ridge-b':(418,725,640,3,1,"Each crown is about a tenth of this picture's height, all of one size."+J_),
-'ridge':(404,834,860,3,1,"Each crown is about an eighth of this picture's height, all of one size."+J_),
+J_=" Nobody can tell what kind of tree it is: no palm star, no fern, no large leaf, no trunk. The canopy is uneven and alive, thousands of tiny crowns of many greens with deep green folds, and it never repeats."   # the designer: "you should NOT be able to tell its palm tree esp the ones on the hills, they are VERY FAR"
+HIS['jungle']={'back':(40,546,860,3,2,"The mountains are many kilometres away: the woods on them are a soft fleece of tiny crowns, each about a ninetieth of this picture's height, the rock faces large calm planes of light and shade, the waterfall thin and white."+J_),
+'far':(190,505,640,3,1,"These hills are kilometres away: each crown is a dot, about a sixtieth of this picture's height."+J_),
+'zig':(195,615,640,3,2,"The hill is kilometres away: each crown is a dot, about a fiftieth of this picture's height. Old stone, where there is some, is drawn clean and clear, and is huge beside the trees."+J_),
+'river':(352,722,640,3,2,"The valley is far below and far away: each crown is a small tuft, about a fortieth of this picture's height. Water, where there is some, is clear turquoise and lies flat, with pale sand at its edges."+J_),
+'ridge-b':(418,725,640,3,1,"The ridge is far off: each crown is a small tuft, about a twenty-fifth of this picture's height, all of one size."+J_),
+'ridge':(404,834,860,3,1,"Each plant is small, about a sixteenth of this picture's height, all of one size, in clear simple shapes; only here and there a palm top can just be told."),
 'near':(456,941,640,3,2,"Ferns, fan palms, banana leaves and flowers, low and some steps away: a large leaf is about a sixth of this picture's height. Single leaves can be seen, in clear clean shapes, never as a mass of tiny strokes.")}
 WORD={'forest':'the wide forest land','jungle':'the jungle land','riverlands':'the river land'}
 def tiles(k): r0,r1,cw,nx,ny,_=HI[k]; w=1671; ch=cw//2; return [(f'{k}-{i}-{j}',round(i*(w-cw)/max(1,nx-1)),r0+round(j*(r1-r0-ch)/max(1,ny-1)),cw) for i in range(nx) for j in range(ny)]
@@ -133,7 +133,6 @@ def country(L):   # a layer that has no end, the Plains way (the designer: "the 
         r=np.arange(rows['sea'][0],777,.5); edge=float(r[np.argmin([abs(P(0,v_-47,see.share(rows,v_))[1]-py) for v_ in r])]); sx=bx*1672/w; sy=by*1672/w; X=836-w*sx/2; Y=edge-47-e*h*sy; im=Image.fromarray(q,'RGBA'); im.save(O+'shore.webp',quality=92,method=4); im.transpose(Image.FLIP_LEFT_RIGHT).save(O+'shore-m.webp',quality=92,method=4)
         extra=[{'f':n_,'at':[round(X+d*w*sx,3),round(Y,3)],'size':[round(w*sx,3),round(len(q)*sy,3)]} for n_,d in(('shore.webp',0),('shore-m.webp',-1),('shore-m.webp',1))]; print('the shore: page rows',round(Y+47+u0*h*sy),round(edge),round(Y+47+len(q)*sy))
     i=next(i for i,l in enumerate(L) if l.get('pieces') and l['pieces'][0]['f'].startswith(f'n-{k}')); L[i:i+1]=[{'name':'ground','rows':rows,'pieces':[{'f':'country.webp','at':[round(x,3),round(y,3)],'size':[round(W*jx,3),round(H*j,3)]},*extra]},{'name':'standing','pieces':S}]
-    for l in L[:i]: l['share']=f0; [p.update(share=f0) for p in l.get('pieces',[])]
     return L
 def wood(f):   # the two side pictures in place of the old tall trees, on the same ground: smaller, and a mirrored copy of the dense half fills the outer side
     o=np.asarray(f,np.float32).copy(); o[...,:3]*=o[...,3:]/255; w=o.shape[1]; n=round(1254*SMALL); line=1187

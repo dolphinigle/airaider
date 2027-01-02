@@ -78,7 +78,7 @@ public sealed class DealsTests
         _game.Likes(Orcs, 5);
         Quest quest = Assert.Single(_game.TheirsOn(_game.NextBoard()));
         Assert.Equal(Orcs, _game.Now.DealOf(quest.Id)!.Faction);
-        Assert.Equal(_game.Now.Def(Orcs).Country, quest.Client!.Country);
+        Assert.Equal(_game.Now.Def(Orcs).Country, quest.Client);
         for (int week = 0; week < 10; week++) Assert.Empty(_game.TheirsOn(_game.NextBoard()));
     }
 
@@ -119,7 +119,6 @@ public sealed class DealsTests
             Assert.Equal((Share.Percent(60), quest.Odd!.People is null ? Share.Percent(375) : Share.Percent(400)), (quest.Odd.Damage, quest.Odd.Answered));
             Assert.True(quest.Odd.Skill is { } skill ? _game.Now.Def(skill).Group != SkillGroup.Combat : quest.Odd.People == elves.People);
         });
-        Assert.InRange(100.0 * all.Count(quest => quest.Client!.Envoy == Gender.Man) / all.Length, 38, 62);
         // A curio takes only some skills, so theirs are asked for more often, but not five times.
         Assert.True(OfTheElves(all) > 1.4 * OfTheElves(ManyOf(Orcs, 60)));
 

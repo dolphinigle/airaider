@@ -62,6 +62,7 @@ public sealed class RecordsModule : Module
         to.Part(RecordState.Engraved.Table);
         to.Fact<PaperPrinted>();
         CommentsFromAi.Add(to);
+        StoryFromAi.Add(to);
     }
 
     private static void AddGoals(Registry to)

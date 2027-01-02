@@ -35,7 +35,7 @@ internal sealed partial class InsidePage : Control, IOpenPage
     private readonly IdleStrip _idle;
     private readonly Hand _hand;
     private readonly PictureBox _above, _below;
-    private readonly SignButton _close;
+    private readonly SignButton _back;
     private readonly WordButton _toTree;
     private readonly Control _name = new() { MouseFilter = MouseFilterEnum.Ignore };
     private Carving? _carving;
@@ -69,7 +69,7 @@ internal sealed partial class InsidePage : Control, IOpenPage
         _hand = new(kit, new HolidayMoves(this, _idle, () => _sheet as HolidaySheet, playing));
         _above = Print();
         _below = Print();
-        _close = new(kit, "arrow", Line.Of("kit/back"), closes);
+        _back = WayBack.Of(kit, closes);
         _toTree = new(kit, Line.Of("fort-page/build/tree"), () => toTree(_building), size: ButtonSize.Small);
 
         PictureBox Print() => new(kit, $"paper/buildings/{building}/br") { Modulate = Colors.White with { A = .27f } };
@@ -83,7 +83,7 @@ internal sealed partial class InsidePage : Control, IOpenPage
 
     public override void _Ready()
     {
-        foreach (Control part in new Control[] { _stage, _crew, _idle, _above, _below, _name, _close, _toTree, _bar, _hand }) AddChild(part);
+        foreach (Control part in new Control[] { _stage, _crew, _idle, _above, _below, _name, _back, _toTree, _bar, _hand }) AddChild(part);
         Resized += Place;
         Place();
     }
@@ -334,12 +334,11 @@ internal sealed partial class InsidePage : Control, IOpenPage
         Lie(_stage, new(0, TopBar.High, left, room));
         Lie(_crew, new(0, TopBar.High + room, left, Crew.High));
         Lie(_idle, new(0, TopBar.High + room, left, Crew.High));
-        Lie(_close, new(14, TopBar.High + 16, 52, 52));
         Lie(_embassy, new(0, TopBar.High, left, room));
         // Where the pennants hang, what else lies on the room makes way for them.
         float beside = _embassy is null ? 0 : Pennants.Wide;
         Lie(_toTree, new(14 + beside, TopBar.High + 80, _toTree.GetCombinedMinimumSize().X, (float)ButtonSize.Small));
-        Lie(_name, new(78, TopBar.High + 14, left - 94, 64));
+        Lie(_name, new(WayBack.Ends, TopBar.High + 2, left - WayBack.Ends - 16, 64));
         Lie(_carving, new(left, TopBar.High, Strip, high));
         Lie(_above, new(left + Strip, TopBar.High, Size.X - left - Strip, high * .45f));
         Lie(_below, new(left + Strip, Size.Y - high * .5f, Size.X - left - Strip, high * .5f));

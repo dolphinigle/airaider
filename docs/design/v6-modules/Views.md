@@ -44,7 +44,7 @@ For every screen there is one view: a plain value put together from the modules'
 | New company, seven pages: story and difficulty; you, rolled; you, created; companions; home; name and flag; look over | NewGame (`Draft` with its `Flavor`, `PointsLeft`, `MayBegin`), Factions (the lands), Units (the people; the avatar's words can be changed here and later, 3996) | NewGame's: `NewCompany`, `PickScenario`, `PickDifficulty`, `Wish`, `Roll`, `ChooseWay`, `Choose`, `WriteSelf`, `PickHome`, `NameCompany`, `SetFlag`, `Begin` |
 | The opening story | NewGame (scenario, name) | |
 | Menu, Save, Load | the session, Calendar, Stock | none: the session's |
-| Options | NewGame, Units (`PeopleSettings`), Relations (`ChildrenSetting`), Profile | `LowerDifficulty`, `NameCompany`, `SetFlag`, `SetOrientations`, `SetShownPeople`, `SetChildren`; all else is the Profile's |
+| Options (`GameOptionsView` for what belongs to the game; volumes and window are the app's own, `options.json` beside the saves) | NewGame, Units (`PeopleSettings`), Relations (`ChildrenSetting`) | `LowerDifficulty`, `NameCompany`, `SetFlag`, `SetOrientations`, `SetShownPeople`, `SetChildren`; all else is the app's |
 
 ## The fort
 
@@ -80,7 +80,7 @@ All have the room with its crew, the workers' cards and the page Upgrades. **Upg
 | War Room | Quests, Fort | `SetMix`, `LookFor`, `DoNotLookFor` |
 | Recruit building, Captive Market building | Finds, Work | `SetWish`; workers |
 | Embassy | Factions, Work, Stock | `Paint` (a wagon to a faction); workers |
-| **A faction's page** in it: its home, one of its two envoys, a greeting, the step's name large, the week's change with its reasons, what the steps give | Factions (`Step`, `NextWeek`, `Greetings`, `Deals`, `Lanes`, `RelationOf`), Work, Stock | the same |
+| **A faction's page** in it: its home, its envoy (and "Dismiss"), a greeting, the step's name large, the week's change with its reasons, what the steps give | Factions (`Step`, `NextWeek`, `Greetings`, `Deals`, `Lanes`, `RelationOf`), Work, Stock | the same |
 | **Holiday Room** (4167): who is on vacation with their weeks, the places by tier, who else is idle and for how long | Vacation (`Places`, `IdleWeeks`), Units, Fort | `GiveVacation` |
 | **Mail Room** (4168, 4173): a letter for everybody retired; opened: picture, card, the whole epilogue, what rehiring takes | Retirement (`Retired`, `EpilogueOf`, `RoomForRetired`), Units, Epithets, Relations, Fort, Work (a free bed) | `Rehire`, `CallOff`, `CutContact`; opens Memories |
 | Contracts Office | Trade, Work | opens the quest board; workers |

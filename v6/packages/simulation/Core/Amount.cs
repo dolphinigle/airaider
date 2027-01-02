@@ -21,6 +21,9 @@ public readonly record struct Amount(long Hundredths) : IComparable<Amount>, ICo
     public static bool operator <=(Amount a, Amount b) => a.Hundredths <= b.Hundredths;
     public static bool operator >=(Amount a, Amount b) => a.Hundredths >= b.Hundredths;
 
+    /// <summary>The whole ones in it.</summary>
+    public long Whole => Hundredths / PerWhole;
+
     /// <summary>One is 100%, a half 50%.</summary>
     public Share AsShare() => new(Hundredths * (Share.Whole / PerWhole));
 

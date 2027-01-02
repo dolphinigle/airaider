@@ -21,12 +21,16 @@ public static class DrawnForOne
         Describing.Of<KeepLook>(to, keep => keep.Unit, (reading, keep) => WhyNothingWaits(reading, keep.Unit, keep.Part), (change, keep) =>
         {
             change.PutPiece(keep.Unit, keep.Part, new(change.Now.PieceOf(keep.Unit, keep.Part)!.Waiting, null));
-            if (keep.Part == DrawnPart.Figures) change.Hear(keep.Unit, Live);
+            if (keep.Part != DrawnPart.Figures) return;
+            change.Hear(keep.Unit, Live);
+            change.See(keep.Unit, seen => new(seen.Waiting ?? seen.Drawn, Waiting: null, seen.Written == seen.Waiting ? null : seen.Written));
         });
         Describing.Of<DropLook>(to, drop => drop.Unit, (reading, drop) => WhyNothingWaits(reading, drop.Unit, drop.Part), (change, drop) =>
         {
             change.PutPiece(drop.Unit, drop.Part, change.Now.PieceOf(drop.Unit, drop.Part)! with { Waiting = null });
-            if (drop.Part == DrawnPart.Figures) change.Hear(drop.Unit, heard => heard with { Waiting = new() });
+            if (drop.Part != DrawnPart.Figures) return;
+            change.Hear(drop.Unit, heard => heard with { Waiting = new() });
+            change.See(drop.Unit, seen => seen with { Waiting = null });
         });
         Describing.Of<WearLook>(to, wear => wear.Unit,
             (reading, wear) => reading.PieceOf(wear.Unit, wear.Part)?.Kept is null ? Refusal.Because("units/nothing-drawn") : null,

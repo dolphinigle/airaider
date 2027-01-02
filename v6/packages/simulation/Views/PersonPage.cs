@@ -1,9 +1,11 @@
 using Misfits.Calendar;
+using Misfits.Captives;
 using Misfits.Core;
 using Misfits.Epithets;
 using Misfits.Fight;
 using Misfits.Finds;
 using Misfits.Needs;
+using Misfits.Relations;
 using Misfits.Retirement;
 using Misfits.Stock;
 using Misfits.Units;
@@ -20,7 +22,17 @@ namespace Misfits.Views;
 /// <param name="Wage">None: they get none.</param>
 /// <param name="Skills">As in <see cref="PersonView.Skills"/>, each with how far it is.</param>
 /// <param name="Deeds">What can be done with them, each with its reason where it can't.</param>
-public sealed record PersonPageView(PersonView Who, Said? Epithet, Line Character, Line? Since, int Height, Line Body, SpiritsPageView? Spirits, AttackView? Attack, Amount? Hp, Amount? Wage, Seq<SkillLine> Skills, Seq<WoundLine> Wounds, Seq<PersonDeed> Deeds);
+public sealed record PersonPageView(PersonView Who, Said? Epithet, Line Character, Line? Since, int Height, Line Body, SpiritsPageView? Spirits, AttackView? Attack, Amount? Hp, Amount? Wage, Seq<SkillLine> Skills, Seq<WoundLine> Wounds, Seq<PersonDeed> Deeds)
+{
+    /// <summary>The player's own person courts them (4001).</summary>
+    public bool IsLoveInterest { get; init; }
+    /// <summary>None: nobody made one of us of them lately.</summary>
+    public RecoveringView? Recovers { get; init; }
+}
+
+/// <param name="Weeks">Left, with this one.</param>
+/// <param name="WorkLost">Of what they would get done. What is lost of Morale or Terror stands among its reasons.</param>
+public sealed record RecoveringView(int Weeks, Share WorkLost);
 
 /// <summary>Morale or Terror with all that makes it.</summary>
 /// <param name="Needed">For the level they have. Less: they work below it.</param>
@@ -42,7 +54,7 @@ public sealed record SkillLine(SkillView Skill, Share ToNext, int? Cap);
 
 public sealed record WoundLine(Line Name, Star Star, Topic Is);
 
-public enum DeedKind { Leaves, GoesFree, Stays, Retires, Joins, IsCaptured, IsTurnedAway, IsAskedToWait }
+public enum DeedKind { Leaves, GoesFree, Stays, Retires, Joins, IsCaptured, IsTurnedAway, IsAskedToWait, IsCourted, IsProposedTo, IsCourtedNoMore, TriesForAChild, TriesNoMore }
 
 public sealed record PersonDeed(DeedKind Kind, Command Does, Line? WhyNot);
 
@@ -66,7 +78,11 @@ public static class PersonPageShown
         return new(reading.PersonView(id), reading.EpithetOf(id) is { } earned ? new OwnEpithet(id, earned.Epithet) : null,
             standing is Standing.Merc or Standing.Retired ? reading.NameOf(unit.Archetypes[0]) : reading.NameOf(reading.DispositionOf(id)), isOurs ? Since(reading, unit) : null, unit.Height, reading.NameFor(unit.Body, unit.Gender),
             isCaptive || isRetired || !isOurs ? null : Spirits(reading, unit), isCaptive ? null : Attack(reading, id), isCaptive ? null : reading.FighterOf(id).MaxHp, reading.WageOf(id) is var wage && wage > Amount.Zero ? wage : null,
-            reading.PersonView(id).Skills.Select(skill => Learned(reading, id, skill)).ToSeq(), reading.WoundsOf(id).Select(wound => new WoundLine(Wounds.NameOf(wound), wound.Star, new Topic.OfInjury(wound.Kind, wound.Star, wound.Name))).ToSeq(), Deeds(reading, id));
+            reading.PersonView(id).Skills.Select(skill => Learned(reading, id, skill)).ToSeq(), reading.WoundsOf(id).Select(wound => new WoundLine(Wounds.NameOf(wound), wound.Star, new Topic.OfInjury(wound.Kind, wound.Star, wound.Name))).ToSeq(), Deeds(reading, id))
+        {
+            IsLoveInterest = reading.Courtship().LoveInterest == id,
+            Recovers = reading.RecoveryOf(id) is { } recovery ? new(recovery.Left, recovery.WorkLostNow) : null,
+        };
     }
 
     private static SkillLine Learned(Reading reading, Id<Unit> unit, SkillView skill)
@@ -124,9 +140,24 @@ public static class PersonPageShown
             UndoTurnAway => new PersonDeed(DeedKind.IsAskedToWait, choice.Command, choice.Refused?.Why),
             _ => null,
         }).OfType<PersonDeed>()];
+        Seq<PersonDeed> love = Love(reading, id);
         // Whoever was turned away is taken in only once they are asked to wait after all.
         if (all.Any(deed => deed.Kind == DeedKind.IsAskedToWait)) return all.Where(deed => deed.Kind == DeedKind.IsAskedToWait).ToSeq();
         bool canRetire = all.Any(deed => deed is { Kind: DeedKind.Retires, WhyNot: null });
-        return all.Where(deed => deed.Kind != (canRetire ? DeedKind.Leaves : DeedKind.Retires)).ToSeq();
+        return love.Concat(all.Where(deed => deed.Kind != (canRetire ? DeedKind.Leaves : DeedKind.Retires))).ToSeq();
+    }
+
+    /// <summary>Of the player's own person and whom they court (Relations.md part 3). While they are married or have proposed, nobody else can be courted, and no page speaks of it.</summary>
+    private static Seq<PersonDeed> Love(Reading reading, Id<Unit> id)
+    {
+        bool isFree = reading.Avatar() is { } you && reading.PartnerOf(you) is null && !reading.Courtship().HasProposed;
+        return reading.Choices(id).Select(choice => choice.Command switch
+        {
+            ChooseLoveInterest when isFree => new PersonDeed(DeedKind.IsCourted, choice.Command, choice.Refused?.Why),
+            Propose => new PersonDeed(DeedKind.IsProposedTo, choice.Command, choice.Refused?.Why),
+            ForgetLoveInterest when isFree => new PersonDeed(DeedKind.IsCourtedNoMore, choice.Command, choice.Refused?.Why),
+            TryForAChild tries when reading.PartnerOf(id) is not null => new PersonDeed(tries.Try ? DeedKind.TriesForAChild : DeedKind.TriesNoMore, choice.Command, choice.Refused?.Why),
+            _ => null,
+        }).OfType<PersonDeed>().ToSeq();
     }
 }

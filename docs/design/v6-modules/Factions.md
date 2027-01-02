@@ -17,7 +17,8 @@ Nine peoples around the fort like us or don't: their favour brings quests, reque
 | its lanes (gifts, people) | begun or not; the reward in work: step, kind, needed, filled, star; the saved rewards, each the same | |
 | its first times | which; the reward that waits for its event, or none; told or not | the reward must wait (3435) and must not be lost |
 | `between-factions` (by id) | the two factions, kind, not before which week, length in weeks, state (brewing, due, running, ending), first week, winner | a war lasts for weeks |
-| `quests-of-factions` (by quest) | faction, the relation it comes from, favour to pay by faction. *The envoy and the answer stand on the quest itself (Claude's)* | settled when the card is dealt, paid when it is won |
+| `envoys` (by faction) | who was sent in the place of the first envoy, and how many so far | `DismissEnvoy` |
+| `quests-of-factions` (by quest) | faction, the relation it comes from, favour to pay by faction. *The answer stands on the quest itself (Claude's)* | settled when the card is dealt, paid when it is won |
 | `factions-next-board` (part) | whether the Embassy's first quest was dealt; from whom one comes for sure; who brings all; which of the coming cards are whose | once a game (1410, 1657); set by events, used and emptied when the board is dealt |
 
 **Not here:** the favour itself. It is an amount in Stock, one for each faction (`favour/orc-horde`), and may go below 0; a point is worth 5 gold. How many tiles make it is Work's.
@@ -207,7 +208,7 @@ The 90 events' words: "hates us" Hostile, "cold" Cold, "friendly" from 10, "trus
 18. **A faction's quest leans to its people:** the skills its checks ask for weigh 5 times as much, its loot comes from its own table. **Fought against:** in a War the other side's people; else never its own. (402, 429, D-1219; v5 `quest/board.ts:432`)
 19. **30% of faction quests are odd:** the whole squad does 0.6 of its damage, and whoever has the answer much more: 3.75 times for a skill (it was 5; brought down as the rule asks, 3334, [balancer-todo.md](../../balancer-todo.md)), 4 times for a people. The answer is one of the 17 skills that don't fight, or the faction's own people; its favourites weigh 5. Pays 20% more; each check asks for that skill with 75%. (402, 1117, 1122, 1521, 1588) *Test:* a merc without a fighting skill who has the right skill: 0.6 × 3.75 × ⅔ = 1.5 times.
 20. **A won faction quest pays favour on top:** 10% of its worth in gold, 30% if odd; a request 10% of its bonus. A point is 5 gold. Rounded to a tenth. In a conflict 1.5 times that, and the same 1.0 times off the other side; in an alliance half of it to each of the two. (402, 489) *Test:* a quest worth 400 gold: 40 gold = 8.0 favour. Odd: 24.0. In a War: +12.0 and −8.0. **A lost one pays nothing and costs nothing.** (v5 `quest/run.ts:353`)
-21. **The envoy is a man or a woman, at even odds** *(even odds: Claude's)*, settled when the card is dealt. Two for each faction; either may come. (3495) They speak when the quest starts and one merc answers (3712): Quests plays it, from this row.
+21. **Each faction has one envoy for the whole game** (4492): one of its eight (72 in all), settled with the game and the same in the Embassy and at its quests. `DismissEnvoy` changes them for another of the eight, by chance, for 1 favour; it is refused while there is less than 1. Nothing else comes of it. Only who came after the first is written down (`envoys`). They speak when the quest starts and one merc answers (3712): Quests. Their words never say whether they are a man or a woman.
 21a. **On its page the envoy greets us** (3865, 3869, 3881): one of about 100 lines for this faction and the step our favour stands on now, going down as well as up. It is a greeting and nothing else: no fact, no ruler's word. Which line, and which of the two envoys, is the screen's own choice each time the page is opened; it is no dice of the game and stands nowhere *(Claude's)*. Their voice says one of five clips below 10 favour, one of five others from 10 on; it doesn't follow the line. *Test:* Orc Horde at 85: "Bruiser", a line of step 80, a clip of the second five. At −3: "Cold", a line of step "below 0", a clip of the first five.
 
 **The faction's loot table:** the general one; its lean's rows weigh 5 times as much, at least 5; two rows of its own, *Raise a skill* (13) and *Skill XP* (20), always for one of its skills; for a deal also a row *Favour* (1). With a gold lean the chance g becomes 5g / (1 + 4g). (397, 399, 429, 2454) *Test:* medium 40% → 2.0 / 2.6 = 76.9%.
@@ -233,7 +234,7 @@ The 90 events' words: "hates us" Hostile, "cold" Cold, "friendly" from 10, "trus
 - v5's own map, its cells and its nine regions made of thirds: gone. The new map's 9 countries take their place.
 - Quests have one enemy kind for each place, so "their enemy" now chooses among places, not kinds.
 - Brewing, start and end waited for nothing in v5; only first gifts did.
-- One envoy a faction, with a name: now two, a man and a woman, who also greet us on the faction's page (3865).
+- One envoy a faction, with a name: now one of eight for the whole game, without a name, who also greets us on the faction's page (3865, 4492).
 - A stock sentence on every request: gone (2598).
 - Chests in gifts wait in Fortune instead of opening (2356).
 

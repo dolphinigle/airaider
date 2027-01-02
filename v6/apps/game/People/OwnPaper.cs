@@ -36,6 +36,8 @@ internal sealed partial class OwnPaper : PersonPaper
 
     /// <summary>Somebody who isn't ours yet (Who stays): the splash fills the whole height, their figure stands at its foot, and there is nothing at the right.</summary>
     public bool IsNewcomer { get; init; }
+    /// <summary>The epithet was pressed. None: it is only read.</summary>
+    public Action? PicksEpithet { private get; init; }
     /// <summary>The attribute their main skill goes by, lit for who is compared with others.</summary>
     public Key<AttributeKind>? Lit { private get; set; }
 
@@ -72,7 +74,6 @@ internal sealed partial class OwnPaper : PersonPaper
         if (IsNewcomer || person.Standing == Units.Standing.Retired) return;
         Health(page, person);
         if (page.Spirits is { } spirits) Spirits(spirits, person);
-        else if (person.Captive is { } captive) Taken(captive);
     }
 
     protected override void Stands(Topic what, Rect2 where) => _spots.AddChild(new Spot(Kit, () => _asks(what)) { Position = where.Position, Size = where.Size });
@@ -86,7 +87,12 @@ internal sealed partial class OwnPaper : PersonPaper
         if (person.Captive is null) Over.Disc(LevelOf(person), new(72, from + 58), 42);
         float wide = Between.Text(person.Name, new(Words, from + 8, 400, 62), 54, Colours.OnDark);
         Between.Stars(new(Words + wide + 18, from + 22), 34, person.Star);
-        if (_epithet is not null) Between.Text($"“{_epithet}”", new(Words, from + 68, SplashWide - Words - Edge, 34), 26, Colours.Picked, Weight.Bold);
+        if (page.IsLoveInterest) Sign("bonds/lovers", Line.Of("people/love-interest"), new(SplashWide - Edge - 44, from + 16, 44, 44));
+        if (_epithet is not null)
+        {
+            float says = Between.Text($"“{_epithet}”", new(Words, from + 68, SplashWide - Words - Edge, 34), 26, Colours.Picked, Weight.Bold);
+            if (PicksEpithet is { } picks) _spots.AddChild(new Spot(Kit, picks) { Position = new(Words - 4, from + 66), Size = new(says + 8, 38) });
+        }
         float row = from + 108;
         Sign(Signs.Of(person.People), Line.Of($"units/peoples/{person.People}/name"), new(Edge, row, 34, 34));
         Stands(new Topic.OfPeople(person.People), new(Edge, row, 34, 34));
@@ -161,7 +167,13 @@ internal sealed partial class OwnPaper : PersonPaper
         }
         if (person.Captive is null) Place(person, new(Right + 130, Below + 56, RightWide - 130, 44), 22);
         float y = Below + 112;
-        foreach (WoundLine wound in page.Wounds.Take(3))
+        if (page.Recovers is { } recovers)
+        {
+            Sign("time/weeks-left", Line.Of("people/recovers", ("weeks", Amount.Of(recovers.Weeks))), new(Right, y, 28, 28));
+            Under.Text(Say(Line.Of("people/recovering", ("weeks", Amount.Of(recovers.Weeks)), ("lost", Numbers.Percent(-recovers.WorkLost)))), new(Right + 36, y, RightWide - 36, 28), 20, Colours.Ink, Weight.Bold);
+            y += 32;
+        }
+        foreach (WoundLine wound in page.Wounds.Take(page.Recovers is null ? 3 : 2))
         {
             Stands(wound.Is, new(Right - 4, y - 1, RightWide + 4, 31));
             Sign(Signs.Is + "hurt", Line.Of("people/hurt"), new(Right, y, 28, 28));
@@ -191,15 +203,6 @@ internal sealed partial class OwnPaper : PersonPaper
             Under.Text(Say(reason.Why), new(where + new Vector2(36, 0), new(half - 40 - number, 30)), 19, Colours.Ink, Weight.Bold);
             Under.Text(points, new(where.X + half - number, where.Y, number, 30), 20, reason.Points > Amount.Zero ? Colours.High : Colours.Bad);
         }
-    }
-
-    /// <summary>A captive: how far they are broken, and what they would fetch.</summary>
-    private void Taken(CaptiveView captive)
-    {
-        Sign(Signs.Numbers + "obedience", Line.Of("people/obedience"), new(Right, 24, 42, 42));
-        Obeying(captive, 21, new(Right + 54, 26, RightWide - 54, 38));
-        Sign(Signs.Numbers + "gold", Line.Of("people/price"), new(Right, 78, 42, 42));
-        Under.Text(Numbers.Rounded(captive.Price), new(Right + 54, 78, 200, 42), 28, Colours.Ink);
     }
 
     /// <summary>Hundredths of Morale are of no use to anybody here.</summary>

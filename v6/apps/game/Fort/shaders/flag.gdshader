@@ -1,6 +1,7 @@
-// The company's flag, put together as docs/design/flag-art.md says: cloth, pattern, emblem, a dark edge; waving in the wind.
+// The company's flag, put together as docs/design/flag-art.md says: cloth, pattern and emblem dye a drawn white cloth, which brings its shape, hem and folds; waving in the wind.
 shader_type canvas_item;
 
+uniform sampler2D drawn : filter_linear_mipmap;
 uniform sampler2D pattern : filter_linear_mipmap;
 uniform sampler2D emblem : filter_linear_mipmap;
 uniform vec3 cloth;
@@ -20,9 +21,8 @@ void fragment() {
 	float wave = sin(loose * 7.0 - 1.2) * 0.035 * loose;
 	if (is_hanging) { at.x += wave; } else { at.y += wave * 1.6; }
 	float fold = cos(loose * 7.0 - 1.2) * loose;
-	float tail = is_hanging ? 0.19 * (1.0 - abs(at.x - 0.5) * 2.0) : 0.0;
 	vec2 middle = is_hanging ? vec2(0.5, 0.42) : vec2(0.5);
-	if (at.x < 0.0 || at.y < 0.0 || at.x > 1.0 || at.y > 1.0 - tail) {
+	if (at.x < 0.0 || at.y < 0.0 || at.x > 1.0 || at.y > 1.0) {
 		COLOR = vec4(0.0);
 	} else {
 		vec3 seen = mix(cloth, second, texture(pattern, at).a);
@@ -33,8 +33,8 @@ void fragment() {
 			vec4 sign = texture(emblem, on);
 			seen = mix(seen, max(sign.rgb * emblem_colour, ink), sign.a);
 		}
-		seen *= 1.0 + 0.22 * fold;
-		vec2 edge = min(at, vec2(1.0, 1.0 - tail) - at) * vec2(1.0, tall);
-		COLOR = vec4(min(edge.x, edge.y) < 0.022 ? ink : seen, 1.0);
+		// Plain cloth keeps its colour; the wind's folds come on top of the painted ones.
+		vec4 white = texture(drawn, at);
+		COLOR = vec4(seen * white.rgb / 0.93 * (1.0 + 0.12 * fold), white.a);
 	}
 }

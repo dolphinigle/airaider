@@ -33,8 +33,10 @@ internal static class OnTheRoad
         {
             case CheckRoom curio:
                 OnTheWayMoments moments = now.Telling().OnTheWay;
-                bool isPerson = now.CurioAt(walk.Quest, curio) is { Is: CurioIs.Person };
-                telling.Say(SaidWhen.BeforeRoom, walk.Checks.First(check => check.Room == room).By, isPerson ? moments.ToPerson : moments.ToThing, room: room);
+                Tried tries = walk.Checks.First(check => check.Room == room);
+                Key<Moment> toIt = now.CurioAt(walk.Quest, curio) is { Is: CurioIs.Person } ? moments.ToPerson : moments.ToThing, ofTheSkill = Talks.Trying(tries.Skill, tries.Chance >= now.Telling().Sure ? CheckWord.Likely : CheckWord.Risky);
+                // It is as likely about what stands there as about what they are going to do.
+                telling.Say(SaidWhen.BeforeRoom, tries.By, dice.Below(2) == 0 ? toIt : ofTheSkill, room: room);
                 break;
             case FightRoom fight:
                 Key<Moment> foes = Talks.Facing(now.EnemyOf(walk.Quest), fight.IsLast);
@@ -88,10 +90,10 @@ internal static class OnTheRoad
         Seq<Id<Unit>> Others(Id<Unit> unit) => all.Where(other => other != unit).ToSeq();
     }
 
-    // How a check went has no written lines of its own: they come with those of the curios (v6-todo B17).
     private static IEnumerable<CouldSay> OfCheck(Reading now, OnTheWayMoments moments, Walk walk, Tried tried)
     {
         if (!tried.IsPassed && walk.Quest.Rooms[tried.Room] is HazardRoom { Hazard: Holds.Wound }) yield return new(moments.Hurt, [tried.By]);
+        yield return new(Talks.Trying(tried.Skill, tried.IsPassed ? CheckWord.Worked : CheckWord.Failed), [tried.By]);
         if (tried.IsPassed && walk.Squad.Where(walker => walker.Item is { } item && now.Def(item).Does.OfType<HelpsAtChecks>().Any()).Select(walker => walker.Unit).ToSeq() is { Count: > 0 } packed) yield return new(moments.PackedHelped, packed);
     }
 }

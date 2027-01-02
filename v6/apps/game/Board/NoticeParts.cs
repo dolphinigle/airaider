@@ -48,13 +48,7 @@ internal sealed partial class NoticeSlot : Control
 /// <summary>A coloured plate with something on it.</summary>
 internal sealed partial class Plate(Color ground) : Control
 {
-    public override void _Draw()
-    {
-        StyleBoxFlat look = new() { BgColor = ground, BorderColor = Colours.Card with { A = .8f }, AntiAliasing = true };
-        look.SetBorderWidthAll(2);
-        look.SetCornerRadiusAll((int)Math.Min(Size.Y / 2, 17));
-        DrawStyleBox(look, new(Vector2.Zero, Size));
-    }
+    public override void _Draw() => Framed.Nailed(this, new(Vector2.Zero, Size), ground, Colours.Card);
 
     public override void _Ready() => MouseFilter = MouseFilterEnum.Ignore;
 }
@@ -66,15 +60,8 @@ internal sealed partial class Seats(int all, int filled) : Control
 
     public override void _Draw()
     {
-        StyleBoxFlat look = new() { BgColor = Colours.Plate, AntiAliasing = true };
-        look.SetCornerRadiusAll(17);
-        DrawStyleBox(look, new(Vector2.Zero, Size));
-        for (int seat = 0; seat < all; seat++)
-        {
-            Vector2 middle = new(19 + seat * 26, Size.Y / 2);
-            DrawCircle(middle, 9.5f, seat < filled ? Colours.Lit : Colours.Dark, antialiased: true);
-            DrawArc(middle, 9.5f, 0, MathF.Tau, 24, Colours.Gilt, 2.2f, true);
-        }
+        Framed.Plate(this, new(Vector2.Zero, Size), Colours.Plate, Colours.Gilt);
+        for (int seat = 0; seat < all; seat++) Framed.Disc(this, new(19 + seat * 26, Size.Y / 2), 11, seat < filled ? Colours.Lit : Colours.Dark, Colours.Gilt);
     }
 }
 
@@ -83,7 +70,7 @@ internal sealed partial class UpOrDown(bool isGood) : Control
 {
     public override void _Ready() => MouseFilter = MouseFilterEnum.Ignore;
 
-    public override void _Draw() => DrawColoredPolygon(isGood ? [new(0, Size.Y), new(Size.X / 2, 0), new(Size.X, Size.Y)] : [Vector2.Zero, new(Size.X, 0), new(Size.X / 2, Size.Y)], isGood ? Colours.Good : Colours.Bad);
+    public override void _Draw() => Drawn.Of(isGood ? "up" : "down").Stamp(this, new(Vector2.Zero, Size), isGood ? Colours.Good : Colours.Bad);
 }
 
 /// <summary>Something to be won, small: its picture on the printed card of its rarity, and how much of it or how many stars.</summary>

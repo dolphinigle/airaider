@@ -19,7 +19,12 @@ from rows import CONTENT, HERE, experiment, key, stop, write_rows
 FROM_AI = {"skill/greeting": 1, "orders/hired": 1, "orders/put-to-bed": 1, "skill/own-page": 2, "skill/everyday-remark": 2, "skill/put-to-work": 2, "skill/sent-on-a-quest": 2, "skill/given-a-relic": 2}
 ALL = json.loads((HERE / "names/moments.json").read_text())
 MOMENTS = {row["moment"]: row for row in ALL if "gone" not in row}
+BY_SKILL = {row["key"] for row in MOMENTS.values() if "by" in row}
+COMMON = set()  # those of them that have lines which fit whatever somebody can do, too
 GONE = {row["moment"] for row in ALL if "gone" in row}  # written, and no longer said
+
+# Their titles are their keys: a check by skill and how it stands, "check/cooking/likely"; what the quest has, "leave/mod/fast"; the building of a new job. And the clip they have.
+OWN_KEYS = {"check/": None, "leave/": None, "building/": "given-a-job"}
 
 read = lambda path: json.loads(Path(path).read_text())
 said = lambda line: line.replace("{n}", "{B}")
@@ -30,6 +35,18 @@ def ability(name):
     return "/".join(key(part) for part in name.split(": "))
 
 
+def row_of(voice, moment):
+    """A written title and its row of the moments."""
+    bare = moment.split(" | ")[0]
+    if bare in BY_SKILL:
+        COMMON.add(bare)
+        return next(row for row in MOMENTS.values() if row["key"] == bare)
+    for kind, clip in OWN_KEYS.items():
+        if moment.startswith(kind):
+            return MOMENTS.setdefault(moment, {"moment": moment, "key": moment} | ({"clip": clip} if clip else {}))
+    return MOMENTS.get(moment) or stop(f"{voice}: names/moments.json has no {moment}")
+
+
 def main():
     lines, faces = experiment("E-0684") / "final", experiment("E-0754") / "final"
     speakers, expressions, abilities, count, faced = {}, set(), set(), 0, 0
@@ -37,7 +54,7 @@ def main():
     def together(voice, moment, place, ones, expressed):
         """One moment's lines, each with its expression."""
         nonlocal count, faced
-        row = MOMENTS.get(moment) or stop(f"{voice}: names/moments.json has no {moment}")
+        row = row_of(voice, moment)
         speakers.setdefault(row["key"], set()).add("thrall" if voice.startswith("thrall-") else "merc")
         count += len(ones)
         if row.get("clip"):
@@ -61,7 +78,7 @@ def main():
             if moment in GONE:
                 continue
             source = f"lines/{moment}"
-            words[MOMENTS[moment]["key"]] = {gender: together(voice, moment, source, ones, shown.get(source, {}).get(gender)) for gender, ones in genders.items()}
+            words[row_of(voice, moment)["key"]] = {gender: together(voice, moment, source, ones, shown.get(source, {}).get(gender)) for gender, ones in genders.items()}
         for name, genders in spoken["own"].items():
             abilities.add(ability(name))
             for gender, moments in genders.items():
@@ -74,7 +91,7 @@ def main():
     if unsaid := [row["key"] for row in MOMENTS.values() if row["key"] not in speakers]:
         stop(f"nobody has a line for {unsaid}")
     write_rows("units/moments.json", [
-        {"key": row["key"], "who": sorted(speakers[row["key"]]), "by": row.get("by"), "clip": row.get("clip"), "fromAi": FROM_AI.get(row["key"]),
+        {"key": row["key"], "who": sorted(speakers[row["key"]]), "by": row.get("by"), "hasCommonLines": row["key"] in COMMON or None, "clip": row.get("clip"), "fromAi": FROM_AI.get(row["key"]),
          "about": row["moment"].removeprefix(row["key"].split("/")[0] + "/")}
         for row in MOMENTS.values()], expect=len(MOMENTS))
     captives(expressions, abilities)

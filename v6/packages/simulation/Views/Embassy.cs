@@ -23,7 +23,7 @@ public sealed record EmbassyView(GridView Wagons, Seq<FactionView> Factions, Seq
 /// <param name="More">One wagon more goes to them: an empty one, else one that rests. None: each has its work.</param>
 /// <param name="Less">None: none goes to them.</param>
 public sealed record FactionView(Key<Faction> Key, Line Name, Amount Favour, Amount Made, Amount Fades, Line Step, Amount? Next, bool IsFriend, Seq<FavourStepView> Steps, int? WeeksToGift, int? WeeksToSomebody, BetweenView? Between,
-    int Wagons, Command? More, Command? Less, Seq<HostView> Envoys)
+    int Wagons, Command? More, Command? Less, HostView Envoy, OtherEnvoy Dismiss)
 {
     /// <summary>The colour of words on its cloth, "#1c3452".</summary>
     public required string Edge { get; init; }
@@ -48,7 +48,12 @@ public sealed record BetweenView(Key<RelationKind> Kind, Line Name, Named<Factio
 /// <param name="Brings">A gift or somebody.</param>
 public sealed record OnTheWayView(Named<Faction> From, StepBrings Brings, int Weeks);
 
-/// <summary>An envoy who may greet us, as large and where they stand in the picture of their home.</summary>
+/// <summary>Another envoy can be had in the place of this one.</summary>
+/// <param name="Costs">Of this faction's favour.</param>
+/// <param name="WhyNot">None: it can be done.</param>
+public sealed record OtherEnvoy(Command Does, Amount Costs, Line? WhyNot);
+
+/// <summary>The envoy who greets us, as large and where they stand in the picture of their home.</summary>
 /// <param name="Drawn">Their picture.</param>
 /// <param name="Voice">None: they aren't heard yet.</param>
 public sealed record HostView(string Drawn, string? Voice, Share Height, Share Top, Share Right);
@@ -78,12 +83,16 @@ public static class EmbassyShown
             reading.Steps().Where(step => step.Shares > 0).Select(step => new FavourStepView(step.From!.Value, reading.NameOf(faction.Key, step.Key), Brings(reading, step), favour >= step.From.Value, step == now, step.PeopleTake > Share.None ? reading.The<FactionNumbers>().Lanes.PeopleWeeks : null)).ToSeq(),
             reading.WeeksToGift(faction.Key), reading.WeeksToSomebody(faction.Key), between.FirstOrDefault(one => one.One.Key == faction.Key || one.Other.Key == faction.Key),
             wagons.Tiles.Count(tile => tile.Brush == brush), free is null ? null : wagons.Paint(free.Number, brush), last is null ? null : wagons.Paint(last.Number, null),
-            reading.Defs<Envoy>().Where(envoy => envoy.Faction == faction.Key).Select(envoy => new HostView(envoy.Key.Name, reading.VoiceOf(envoy), envoy.Height, envoy.Top, envoy.Right)).ToSeq())
+            Host(reading, reading.EnvoyOf(faction.Key)), Other(reading, new DismissEnvoy(faction.Key)))
         {
             Edge = faction.Edge,
             Cloth = faction.Cloth,
         };
     }
+
+    private static HostView Host(Reading reading, Envoy envoy) => new(envoy.Key.Name, reading.VoiceOf(envoy), envoy.Height, envoy.Top, envoy.Right);
+
+    private static OtherEnvoy Other(Reading reading, DismissEnvoy dismiss) => new(dismiss, reading.CostOf(dismiss).Pays.Single().HowMuch, reading.Refuse(dismiss)?.Why);
 
     private static StepBrings Brings(Reading reading, FavourStep step) => step == reading.Steps()[^1] ? StepBrings.Building : step.Gift is not null ? StepBrings.Gift : step.PeopleTake > Share.None ? StepBrings.Somebody : StepBrings.Quests;
 

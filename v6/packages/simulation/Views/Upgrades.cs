@@ -1,6 +1,7 @@
 using Misfits.Core;
 using Misfits.Fort;
 using Misfits.Stock;
+using Misfits.Trade;
 using Misfits.Work;
 
 namespace Misfits.Views;
@@ -37,7 +38,11 @@ public sealed record BuysMissingView(Command Does, Amount Gold);
 
 /// <summary>A tier of a building with all that comes with it.</summary>
 /// <param name="Raise">Only of the next one.</param>
-public sealed record TierView(int Tier, Line Name, bool IsReached, UpgradeView? Raise, Seq<UpgradeView> Upgrades);
+public sealed record TierView(int Tier, Line Name, bool IsReached, UpgradeView? Raise, Seq<UpgradeView> Upgrades)
+{
+    /// <summary>What comes with the next tier by itself. None: only its upgrades.</summary>
+    public Line? Brings { get; init; }
+}
 
 /// <summary>The page Upgrades.</summary>
 /// <param name="GoldLevel">None: this building has none.</param>
@@ -74,7 +79,10 @@ public static class UpgradesShown
             IEnumerable<UpgradeView> upgrades = reading.Get(Kinds, building.Kind).Select(upgrade => InTier(reading, building, upgrade, of)).OfType<UpgradeView>();
             if (kind.HasTiles) upgrades = upgrades.Concat(reading.The<FortNumbers>().Auto.Index().Where(auto => auto.Item.Tier == of).Select(auto => Auto(reading, building, auto.Index, auto.Item)));
             if (tier == 1) upgrades = upgrades.Concat(FromTheStart(reading, building.Kind));
-            yield return new(tier, reading.NameAtTier(building.Kind, tier), tier <= building.Tier, raise, upgrades.OrderBy(upgrade => Array.IndexOf(InOrder, upgrade.Sort)).ThenBy(upgrade => upgrade.Kind is not null).ToSeq());
+            yield return new(tier, reading.NameAtTier(building.Kind, tier), tier <= building.Tier, raise, upgrades.OrderBy(upgrade => Array.IndexOf(InOrder, upgrade.Sort)).ThenBy(upgrade => upgrade.Kind is not null).ToSeq())
+            {
+                Brings = raise is not null && kind.Can.OfType<SellsGoods>().Any() && reading.GoodsAtStallTier(tier) is > 0 and var goods ? Line.Of("fort-page/inside/more-goods", ("goods", Amount.Of(goods))) : null,
+            };
         }
     }
 

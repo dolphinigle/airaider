@@ -130,14 +130,17 @@ internal sealed partial class UpgradesSheet : InsideSheet
             if (isLaid) Put(Build.Prices.Large(_kit, goods, isOnPaper: true), new(left, y, wide, 50));
             y += 58;
         }
-        if (raise is { Does: null, WhyNot: { } reason, State: not UpgradeState.Short })
+        if (tier.Brings is { } brings) Says(brings, Colours.High);
+        if (raise is { Does: null, WhyNot: { } reason, State: not UpgradeState.Short }) Says(reason, Colours.Bad);
+        return Math.Max(picture, y - top + Flow(upgrades, MathF.Round(side * InNext), left, y, isLaid));
+
+        void Says(Line line, Color ink)
         {
-            Words says = new(_kit, reason, TextSize.Small, Weight.Bold) { Ink = Colours.Bad, Wraps = true };
+            Words says = new(_kit, line, TextSize.Small, Weight.Bold) { Ink = ink, Wraps = true };
             float high = says.HighAt(wide);
             if (isLaid) Put(says, new(left, y, wide, high)); else says.Free();
             y += high + 8;
         }
-        return Math.Max(picture, y - top + Flow(upgrades, MathF.Round(side * InNext), left, y, isLaid));
     }
 
     private string PictureAt(int tier)

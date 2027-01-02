@@ -27,7 +27,7 @@ public static class QuestShown
             new Stops(before, left, ended.Walk, place, talk, facts).All(),
             new(ended.Walk.End!.Value, ended.Gold, ended.Walk.Loot.Select(loot => LootView.Of(before, loot)).ToSeq(), Learned(before, after, left, facts).ToSeq(), talk.SaidAt(SaidWhen.Home)))
         {
-            Envoy = left.Quest.Client is { } client ? Envoy(before, client, left.Quest.Telling) : null,
+            Envoy = left.Quest.Client is { } client ? Envoy(before, client) : null,
             Kind = place.Kind.Name,
             Route = left.Quest.Rooms.Select(room => QuestBoards.Stop(before, room)).ToSeq(),
             Prizes = left.Quest.Rooms.Index().SelectMany(room => Prizes(before, room.Item).Select(loot => new PrizeView(room.Index, loot))).ToSeq(),
@@ -41,11 +41,10 @@ public static class QuestShown
     private static IEnumerable<LootView> Prizes(Reading reading, QuestRoom room) =>
         (room switch { PrizeRoom prize => [prize.Prize], TreasureRoom treasure => treasure.Loot, _ => Seq<Finds.Loot>.Empty }).Select(loot => LootView.Of(reading, loot)).Where(loot => loot.Kind != LootKind.Gold);
 
-    private static EnvoyView? Envoy(Reading reading, Client client, int telling)
+    private static EnvoyView? Envoy(Reading reading, Key<Country> client)
     {
-        if (reading.Defs<Faction>().FirstOrDefault(one => one.Country == client.Country) is not { } faction) return null;
-        Envoy[] all = [.. reading.Defs<Envoy>().Where(one => one.Faction == faction.Key && one.Gender == client.Envoy)];
-        Envoy one = all[telling % all.Length];
+        if (reading.Defs<Faction>().FirstOrDefault(one => one.Country == client) is not { } faction) return null;
+        Envoy one = reading.EnvoyOf(faction.Key);
         return new(one.Key.Name, reading.NameOf(faction.Country), faction.Cloth, reading.VoiceOf(one)) { Faction = faction.Key };
     }
 

@@ -7,6 +7,7 @@ namespace Misfits.Quests;
 
 /// <summary>What is said on a quest, and when it is true. The lines themselves are those of the people who speak.</summary>
 /// <param name="SpeakBefore">Before a room without a check, unless it is the last one, somebody speaks so often.</param>
+/// <param name="Sure">From this chance on whoever tries a check thinks it will work.</param>
 /// <param name="Unhurt">Nobody was hurt: everybody has at least so much of their HP left.</param>
 /// <param name="Close">It was close for whoever has less than this left.</param>
 /// <param name="Quick">A fight that was won within this time was a quick one. From when it is a long one is Fight's to say.</param>
@@ -17,6 +18,7 @@ namespace Misfits.Quests;
 public sealed record QuestTalk(
     Key<QuestTalk> Key,
     Share SpeakBefore,
+    Share Sure,
     Share Unhurt,
     Share Close,
     Time Quick,

@@ -18,7 +18,7 @@ public sealed partial class Teller(Texts texts)
         EpithetWords epithets = new(contentFolder, language, teller);
         EventWords stories = new(contentFolder, language);
         teller.Learn<OwnEpithet>((reading, own) => reading.EpithetsOf(own.Unit).FirstOrDefault(earned => earned.Epithet == own.Epithet) is { } earned ? epithets.NameOf(reading, earned.Name) : null);
-        teller.Learn<StoryTitle>((reading, title) => reading.NewsStory(title.Story) is { } story ? stories.StoryOf(story.Event, story.Story)?.Title : null);
+        teller.Learn<StoryTitle>((reading, title) => reading.NewsStory(title.Story) is { } story ? story.InWords?.Title ?? stories.StoryOf(story.Event, story.Story)?.Title : null);
         return teller;
     }
 

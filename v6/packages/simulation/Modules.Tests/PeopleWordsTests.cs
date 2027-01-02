@@ -40,6 +40,11 @@ public sealed class PeopleWordsTests : IDisposable
         Assert.StartsWith("Is your soil clay?", greeting.Says, StringComparison.Ordinal);
         Assert.All(words.LinesOf(Merc("bard"), Gender.Woman, Moment("skill/put-to-work"), "melee"), line => Assert.Null(line.Expression));
         Assert.NotEmpty(words.LinesOf(new Tongue(null, new("shy")), Gender.Woman, Moment("week/healed")));
+
+        // Three for the skill, seven for anybody.
+        Seq<SpokenLine> looked = words.LinesOf(Merc("bard"), Gender.Man, Moment("skill/own-page"), "nature");
+        Assert.Equal((10, 10), (looked.Count, looked.Distinct().Count()));
+        Assert.Equal(7, looked.Intersect(words.LinesOf(Merc("bard"), Gender.Man, Moment("skill/own-page"), "cooking")).Count());
         Assert.Empty(words.LinesOf(Merc("nobody"), Gender.Woman, Moment("week/healed")));
     }
 

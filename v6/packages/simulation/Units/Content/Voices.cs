@@ -26,6 +26,8 @@ public enum LinesBy { Voice, Skill, SkillOrStyle }
 public sealed record Moment(Key<Moment> Key, Seq<Standing> Who, string About) : IRow<Moment>
 {
     public LinesBy By { get; init; }
+    /// <summary>With lines for each skill: there are others that fit whatever they can do.</summary>
+    public bool HasCommonLines { get; init; }
     /// <summary>So many lines the AI writes for it, for one person alone. None: they say what the game has for them.</summary>
     public int FromAi { get; init; }
     /// <summary>What is heard at this moment whatever is said. None: each line has its own.</summary>

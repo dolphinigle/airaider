@@ -359,6 +359,9 @@ public sealed class SessionTests : IDisposable
         Assert.Equal(2, report.About.Game.Week);
         Assert.Equal("Broken on purpose.", Assert.Throws<InvalidOperationException>(() => report.PlayAgain(game.Rules)).Message);
 
+        // What breaks next has nothing to do with it.
+        Assert.Equal(4, ErrorReport.Read(session.Report(new InvalidOperationException("Another."))).PlayAgain(game.Rules).Of(FortModule.Gold).Pieces);
+
         // The game itself stands where it stood before the error.
         Assert.False(session.IsWeekPlaying);
         Assert.Equal(4, session.Reading.Of(FortModule.Gold).Pieces);

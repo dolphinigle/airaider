@@ -49,7 +49,7 @@ internal static class Drawing
         Seq<PoseToDraw> poses = now.WrittenOf(unit, (text, _) => IsPose(text)).Select(pose => new PoseToDraw(pose.Text, pose.Says, own.InThePicture.GetValueOrDefault(pose.Text))).ToSeq();
         Seq<Figure> toHear = poses.Where(pose => pose.InThePicture is null).Select(pose => now.Def(pose.Pose).Heard).OfType<Figure>().Distinct().Order().ToSeq();
         OwnSounds written = (now.Row(UnitState.Sounds.Table, unit) ?? HeardFigures.None).Written;
-        change.Ask(unit, new SheetDealt(now.Describe(unit), now.PieceOf(unit, DrawnPart.Portrait)!.Kept!.Value, now.WrittenOf(unit, (text, _) => IsOfLook(text)), poses, toHear, written));
+        change.Ask(unit, new SheetDealt(now.Describe(unit), now.PieceOf(unit, DrawnPart.Portrait)!.Kept!.Value, now.WrittenOf(unit, (text, _) => IsOfLook(text)), poses, toHear, written, now.Row(UnitState.Seen.Table, unit)?.Written, now.The<AttackSeenWords>()));
     }
 
     private static void WriteLook(Change change, AskLook ask)
@@ -63,7 +63,7 @@ internal static class Drawing
     {
         Reading now = change.Now;
         change.Ask(ask.Unit, new PoseWordsDealt(now.Describe(ask.Unit), now.WrittenOf(ask.Unit, (text, _) => IsOfLook(text)), now.WrittenOf(ask.Unit, (text, by) => IsPose(text) && by == Writer.Player),
-            now.Defs<OwnText>().Where(IsPose).OrderBy(pose => pose.Order).Select(pose => pose.Key).ToSeq(), Wanted.Of(now, ask.Unit, IsPose), ask.ThenDraw));
+            now.Defs<OwnText>().Where(IsPose).OrderBy(pose => pose.Order).Select(pose => pose.Key).ToSeq(), Wanted.Of(now, ask.Unit, IsPose), now.The<AttackSeenWords>(), ask.ThenDraw));
     }
 
     private static bool IsOfLook(OwnText text) => text.Part is TextPart.Look or TextPart.Face;

@@ -117,7 +117,7 @@ public static class TheirQuests
             Leans = reading.LeansOf(faction.Key),
             Taste = reading.TasteOf(faction.Key),
             Pays = odd is null ? Share.All : numbers.Odd.Pays,
-            Client = new(faction.Country, dice.Pick(Enum.GetValues<Gender>())),
+            Client = faction.Country,
             Odd = odd,
         };
     }

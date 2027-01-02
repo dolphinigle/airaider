@@ -4,6 +4,7 @@ using Misfits.Game.Fort.Page;
 using Misfits.Game.Fort.Page.Held;
 using Misfits.Game.Fort.Page.Inside;
 using Misfits.Game.Kit;
+using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.Screens;
 using Misfits.Units;
@@ -41,13 +42,13 @@ internal sealed partial class SpiritsPage : Control, IOpenPage
         _bar = new(kit, goes);
         _hold = new(kit, playing.Inside) { Visible = false };
         _eye = new(kit, "states-of-things-and-buildings/locked", Line.Of("spirits/hides"), () => { _eye!.IsOn = !_eye.IsOn; LayNeeds(); }) { HasEdge = true };
-        Lie(this, _top, new(Edge, Head, 1660, HeadHigh));
+        Lie(this, _top, new(WayBack.Ends, Head, 1660, HeadHigh));
         Lie(this, _hold, new(Edge, Grid, NeedsWide, HoldBlock.High));
         Lie(this, _needs, new(Edge, Grid, NeedsWide, 1080 - Grid - 14));
         Lie(this, _people, new(People, Grid, PeopleWide, 1080 - Grid - 14));
-        Lie(this, _eye, new(1700, Head + 12, 50, 50));
-        Lie(this, _locked, new(1754, Head + 12, 76, 50));
-        Lie(this, new SignButton(kit, "cross", Line.Of("kit/close"), closes, 50), new(1842, Head + 12, 50, 50));
+        Lie(this, _eye, new(1754, Head + 12, 50, 50));
+        Lie(this, _locked, new(1816, Head + 12, 76, 50));
+        AddChild(WayBack.Of(kit, closes));
         AddChild(_bar);
     }
 

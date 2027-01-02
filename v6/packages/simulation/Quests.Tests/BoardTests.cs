@@ -95,7 +95,7 @@ public sealed class BoardTests
     {
         TestGame game = Company.New();
         Key<EnemyKind> vampires = new("vampires"), bandits = new("bandits");
-        Client elves = new(new("elven-woods"), Gender.Woman);
+        Key<Country> elves = new("elven-woods");
         game.Do(change =>
         {
             change.Wish(0, QuestWish.None with { Against = vampires, Client = elves, Pays = Share.Percent(120) });

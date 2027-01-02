@@ -2,6 +2,7 @@ using Godot;
 using Misfits.Core;
 using Misfits.Game.Battle;
 using Misfits.Game.Kit;
+using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.Screens;
 using Misfits.Game.Sound;
@@ -58,7 +59,7 @@ internal sealed partial class RevealPage : Control, IOpenPage
             _over.AddChild(_grand[stand]);
         }
         _stage.AddChild(_over);
-        SignButton back = new(kit, "arrow", Line.Of("kit/back"), closes, 56) { Position = new(24, 24), Size = new(56, 56) };
+        SignButton back = WayBack.Of(kit, closes);
         AddChild(back);
         Resized += Place;
     }

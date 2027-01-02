@@ -1,6 +1,7 @@
 using Godot;
 using Misfits.Core;
 using Misfits.Game.Kit;
+using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.Paper.Year;
 using Misfits.Game.Screens;
@@ -18,7 +19,7 @@ internal sealed partial class CalendarPage : Control, IOpenPage
     private readonly Action<int> _opens;
     private readonly TextureRect _scroll = new() { Texture = Printed.Of("parchment"), ExpandMode = TextureRect.ExpandModeEnum.IgnoreSize, MouseFilter = MouseFilterEnum.Ignore, TextureFilter = TextureFilterEnum.LinearWithMipmaps };
     private readonly Words _title = new("", TextSize.Title, Weight.Heavy) { IsSign = true, Align = HorizontalAlignment.Center, GivesWay = true };
-    private readonly SignButton _before, _after, _close;
+    private readonly SignButton _before, _after, _back;
     private readonly InkButton _review;
     private readonly Control _bands = new() { MouseFilter = MouseFilterEnum.Ignore };
     private int? _year;
@@ -30,9 +31,9 @@ internal sealed partial class CalendarPage : Control, IOpenPage
         (_kit, _tools, _opens) = (kit, tools, opens);
         _before = new(kit, "arrow", Line.Of("paper/year-before"), () => Turn(-1), Button);
         _after = new(kit, "arrow", Line.Of("paper/year-after"), () => Turn(1), Button) { IsMirrored = true };
-        _close = new(kit, "cross", Line.Of("kit/close"), closes);
+        _back = WayBack.Of(kit, closes);
         _review = new(kit, Line.Of("paper/year-in-review"), () => tools.ToYear(_year!.Value), TextSize.Strong);
-        foreach (Control part in new Control[] { _bands, _scroll, _title, _before, _after, _review, _close }) AddChild(part);
+        foreach (Control part in new Control[] { _bands, _scroll, _title, _before, _after, _review, _back }) AddChild(part);
         Resized += Place;
     }
 
@@ -81,9 +82,7 @@ internal sealed partial class CalendarPage : Control, IOpenPage
         (_title.Position, _title.Size) = (new(left + Button * 2, 0), new(TitleWide - Button * 4, HeadHigh - 6));
         (_before.Position, _before.Size) = (new(left - Button - Gap, middle), new(Button, Button));
         (_after.Position, _after.Size) = (new(left + TitleWide + Gap, middle), new(Button, Button));
-        _close.Size = _close.CustomMinimumSize;
-        _close.Position = new(Size.X - _close.Size.X - Edge, Edge);
-        (_review.Position, _review.Size) = (new(_close.Position.X - ReviewWide - Edge, (HeadHigh - 64) / 2), new(ReviewWide, 64));
+        (_review.Position, _review.Size) = (new(Size.X - ReviewWide - Edge, (HeadHigh - 64) / 2), new(ReviewWide, 64));
         foreach (Node gone in _bands.GetChildren()) gone.QueueFree();
         if (_view is not { } view) return;
         // The newest paper is of the week that runs.

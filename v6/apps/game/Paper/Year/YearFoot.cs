@@ -7,24 +7,22 @@ using Misfits.Views;
 
 namespace Misfits.Game.Paper.Year;
 
-/// <summary>Under a year's page: the years before and after, its seasons to jump to, and the way back.</summary>
+/// <summary>Under a year's page: the years before and after, and its seasons to jump to.</summary>
 internal sealed partial class YearFoot : Control
 {
-    private const float YearWide = 420, Arrow = 52, BackWide = 320, Edge = 14;
+    private const float YearWide = 420, Arrow = 52, Edge = 14;
     private readonly KitTools _kit;
     private readonly Words _year = new("", TextSize.Strong, Weight.Heavy) { Align = HorizontalAlignment.Center, GivesWay = true };
     private readonly SignButton _before, _after;
     private readonly SeasonTab[] _seasons;
-    private readonly InkButton _back;
 
-    public YearFoot(KitTools kit, IReadOnlyList<Named<Season>> seasons, Action<Key<Season>> goes, Action<int> turns, Action closes)
+    public YearFoot(KitTools kit, IReadOnlyList<Named<Season>> seasons, Action<Key<Season>> goes, Action<int> turns)
     {
         _kit = kit;
         _before = new(kit, "arrow", Line.Of("paper/year-before"), () => turns(-1), Arrow);
         _after = new(kit, "arrow", Line.Of("paper/year-after"), () => turns(1), Arrow) { IsMirrored = true };
         _seasons = [.. seasons.Select(season => new SeasonTab(kit, season, () => goes(season.Key)))];
-        _back = new(kit, Line.Of("paper/back"), closes, TextSize.Strong, hasHand: false);
-        foreach (Control part in new Control[] { _year, _before, _after, _back }.Concat(_seasons)) AddChild(part);
+        foreach (Control part in new Control[] { _year, _before, _after }.Concat(_seasons)) AddChild(part);
         Resized += Place;
     }
 
@@ -56,12 +54,11 @@ internal sealed partial class YearFoot : Control
 
     private void Place()
     {
-        float middle = (Size.Y - Arrow) / 2 + 3, each = (Size.X - YearWide - BackWide - 2 * Edge) / _seasons.Length;
+        float middle = (Size.Y - Arrow) / 2 + 3, each = (Size.X - YearWide - Edge) / _seasons.Length;
         (_before.Position, _before.Size) = (new(Edge, middle), new(Arrow, Arrow));
         (_after.Position, _after.Size) = (new(YearWide - Arrow - Edge, middle), new(Arrow, Arrow));
         (_year.Position, _year.Size) = (new(Edge + Arrow, 6), new(YearWide - 2 * (Edge + Arrow), Size.Y - 6));
         for (int i = 0; i < _seasons.Length; i++) (_seasons[i].Position, _seasons[i].Size) = (new(YearWide + i * each, 8), new(each, Size.Y - 8));
-        (_back.Position, _back.Size) = (new(Size.X - BackWide - Edge, 13), new(BackWide, Size.Y - 21));
     }
 
     private sealed partial class SeasonTab : Pressable

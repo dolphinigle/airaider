@@ -9,19 +9,18 @@ using Misfits.Views;
 namespace Misfits.Game.Fort;
 
 /// <summary>A room with everybody and everything at their places in it.</summary>
-/// <param name="Picture">None: nothing is built there.</param>
+/// <param name="Picture">Of its building, or of the place as it waits for one.</param>
 /// <param name="People">Who stands further back comes first.</param>
 /// <param name="Free">A place where nobody belongs: somebody who comes by can stand there.</param>
 /// <param name="Thing">Its decoration.</param>
-internal sealed record Furnished(RoomPicture? Picture, IReadOnlyList<FortPerson> People, FortPerson? Free, FortItem? Thing);
+internal sealed record Furnished(RoomPicture Picture, IReadOnlyList<FortPerson> People, FortPerson? Free, FortItem? Thing);
 
 /// <summary>Who stands where in a room, and how large: in the fort, and alone on its building's page.</summary>
-internal sealed class Furnishing(Tables tables)
+/// <param name="gateTier">What isn't built yet is a building site in that tier's way.</param>
+internal sealed class Furnishing(Tables tables, int gateTier = 1)
 {
     /// <summary>What a room's picture has beyond the frame on each side; it lies behind the walls and floors.</summary>
     private static readonly Vector2 Beyond = new(48, 27);
-    /// <summary>Where a decoration stands in a place without a building.</summary>
-    private static readonly Stand Bare = new(29, 78, 90, IsMirrored: false);
     private const float Tallest = 190, ShareInFort = .9f, NearEdge = 11, UsualTall = 78, Whole = 100;
 
     /// <summary>As wide as anybody, to find out where a visitor stands.</summary>
@@ -40,7 +39,7 @@ internal sealed class Furnishing(Tables tables)
     public Furnished Of(RoomView room, Key<Season> season, Rect2 frame, (float From, float To) free)
     {
         List<FortPerson> people = [];
-        RoomPicture? picture = null;
+        RoomPicture picture = RoomPictures.Site(gateTier, room.Where.Floor < 0);
         FortPerson? visitor = null;
         if (room.Building is { } building)
         {
@@ -52,7 +51,7 @@ internal sealed class Furnishing(Tables tables)
                 if (people.Find(one => one.Who.Unit == keeper.Behind) is { } thrall)
                     people.Add(thrall with { Who = keeper, Feet = thrall.Feet + new Vector2(thrall.IsMirrored ? 62 : -62, -16) * thrall.Centimetre / UsualCentimetre });
         }
-        FortItem? thing = room.Decoration is { } stands ? Decoration(stands, picture?.Decoration ?? Bare, frame, [.. people.Select(BoxOf)]) : null;
+        FortItem? thing = room.Decoration is { } stands ? Decoration(stands, picture.Decoration, frame, [.. people.Select(BoxOf)]) : null;
         return new(picture, [.. people.OrderBy(person => person.Feet.Y)], visitor, thing);
     }
 

@@ -2,6 +2,7 @@ using Godot;
 using Misfits.Core;
 using Misfits.Game.Fort.Page.Held;
 using Misfits.Game.Kit;
+using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.People;
 using Misfits.Game.Screens;
@@ -43,7 +44,7 @@ internal sealed partial class MarketPage : Control, IOpenPage
     {
         (_kit, _playing, _leftOut, _leavesOut, ClipContents) = (kit, playing, leftOut, leavesOut, true);
         _bar = new(kit, goes);
-        _back = new(kit, "arrow", Line.Of("kit/back"), closes);
+        _back = WayBack.Of(kit, closes);
         _picks = new(good => _basket.Of(good), (good, many) => Pick(_basket.With(good, many)), (good, many) => _playing.Game()?.StallPrice(good, Amount.Of(many)) ?? Amount.Zero);
         _side = new(kit, _picks, toBuilding, Buy, stores => _playing.Does(stores));
         _frieze = Engraving("paper/stores-frieze", fills: true);
@@ -152,11 +153,10 @@ internal sealed partial class MarketPage : Control, IOpenPage
     private void Lay()
     {
         if (Size.X <= 0) return;
-        float wide = ListWide, top = TopBar.High, back = _back.CustomMinimumSize.X;
+        float wide = ListWide, top = TopBar.High;
         Lie(_bar, new(0, 0, Size.X, top));
         Lie(_frieze, new(0, top, wide, HeadHigh));
-        Lie(_back, new(Edge - 8, top + (HeadHigh - back) / 2, back, back));
-        Lie(_head, new(Edge + back + 4, top, wide - 2 * Edge - back, HeadHigh));
+        Lie(_head, new(WayBack.Ends, top, wide - WayBack.Ends - Edge, HeadHigh));
         Lie(_beside, new(wide + StripWide, Size.Y - Woodcut, SideWide, Woodcut));
         Lie(_side, new(wide + StripWide + 20, top + 18, SideWide - 42, Size.Y - top - 18 - Foot));
         if (_strip is not null) Lie(_strip, new(wide, top, StripWide, Size.Y - top));

@@ -48,15 +48,15 @@ internal sealed partial class RelicsPage : Control, IOpenPage
         _sheet = new(kit, command => _playing.Does(command), item => uses(item, _relic!.Value), Sell);
         _free = new(kit, null, Line.Of("relics-page/loose"), () => { _free!.IsOn = !_free.IsOn; ShowRelics(); }) { HasEdge = true };
         _empty = new(kit, Line.Of("relics-page/none"), TextSize.Strong) { Wraps = true, Ink = Colours.Faint, Align = HorizontalAlignment.Center };
-        Lie(new Icon(kit, "menus-and-layers/relics", null), new(Left, Top, 52, 52));
-        Lie(new Words(kit, Line.Of("relics-page/title"), TextSize.Title, Weight.Heavy) { IsSign = true }, new(Left + 64, Top, 260, 52));
+        Lie(new Icon(kit, "menus-and-layers/relics", null), new(WayBack.Ends, Top, 52, 52));
+        Lie(new Words(kit, Line.Of("relics-page/title"), TextSize.Title, Weight.Heavy) { IsSign = true }, new(WayBack.Ends + 64, Top, 240, 52));
         Lie(_free, new(Left + LeftWide - 190, Top + 4, 180, 46));
         Lie(_list, new(Left, ListTop, LeftWide, 1080 - ListTop - 10));
         Lie(_sheet, new(Middle, Top + 4, MiddleWide, 1080 - Top - 18));
         Lie(_empty, new(Middle, 420, MiddleWide, 120));
-        Lie(_picker, new(Right, Top, RightWide - 62, PickerBar.High));
+        Lie(_picker, new(Right, Top, RightWide, PickerBar.High));
         Lie(_people, new(Right, ListTop, RightWide, 1080 - ListTop - 10));
-        Lie(new SignButton(kit, "cross", Line.Of("kit/close"), closes, 50), new(Right + RightWide - 50, Top, 50, 50));
+        AddChild(WayBack.Of(kit, closes));
         AddChild(_bar);
     }
 

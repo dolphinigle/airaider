@@ -14,7 +14,11 @@ namespace Misfits.Records;
 
 /// <summary>What the week brought. Only the last one is kept; what a later year tells of it stands in <see cref="WeekInBrief"/>.</summary>
 /// <param name="Facts">In the order in which they were told: levels, lessons, side quests, who was held back.</param>
-public sealed record WeekReport(int Week, Seq<Fact> Facts, Seq<Remark> Comments);
+public sealed record WeekReport(int Week, Seq<Fact> Facts, Seq<Remark> Comments)
+{
+    /// <summary>What a few say before the painting of the tier that the week reached.</summary>
+    public Seq<Remark> AtNewTier { get; init; } = [];
+}
 
 internal sealed record ReportKept(WeekReport? Last);
 
@@ -70,7 +74,10 @@ public static class Reports
         Seq<HeardFact> heard = now.HeardSoFar();
         Seq<Fact> facts = heard.Select(one => one.Of).Where(Hearing.IsForReport).ToSeq();
         IEnumerable<FittingComment> worthAWord = heard.Where(one => one.News.Count == 0).SelectMany(one => one.Comments).Concat(Hearing.OnHowThingsStand(now));
-        change.Set(RecordState.Report, new(new(week, facts, now.Comment(change.Dice("who speaks in the report", week), worthAWord.Select(one => (one, one)), now.The<RecordNumbers>().CommentsInReport, spoke: []).Select(one => one.Says).ToSeq())));
+        change.Set(RecordState.Report, new(new(week, facts, now.Comment(change.Dice("who speaks in the report", week), worthAWord.Select(one => (one, one)), now.The<RecordNumbers>().CommentsInReport, spoke: []).Select(one => one.Says).ToSeq())
+        {
+            AtNewTier = AtNewTier.Say(now, change.Dice("who speaks at a new tier", week), facts),
+        }));
         change.Put(RecordState.Weeks, week, Brief(now, facts));
         // The newspaper takes what is left.
         change.Set(RecordState.Heard, new(heard.Where(one => one.News.Count > 0).Select(one => one with { IsReported = true }).ToSeq()));

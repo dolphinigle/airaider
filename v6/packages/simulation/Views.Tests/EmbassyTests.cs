@@ -91,10 +91,16 @@ public sealed class EmbassyTests
     }
 
     [Fact]
-    public void FourMenAndFourWomenMayGreetUs()
+    public void TheirEnvoyIsChangedForAPointOfFavour()
     {
-        Assert.All(View().Factions, faction => Assert.Equal((8, 2), (faction.Envoys.Count, faction.Envoys.Select(envoy => envoy.Voice).Distinct().Count())));
-        Assert.Contains(Of(Jarldom).Envoys, envoy => (envoy.Drawn, envoy.Voice) == ("jarldom-man1", "envoy-jarldom-him"));
+        Likes(Jarldom, 0);
+        Assert.NotNull(Of(Jarldom).Dismiss.WhyNot);
+        Likes(Jarldom, 1);
+        (FactionView before, FactionView others) = (Of(Jarldom), Of(Horde));
+        Assert.Equal((Amount.Of(1), null), (before.Dismiss.Costs, before.Dismiss.WhyNot));
+        _game.Must(before.Dismiss.Does);
+        Assert.Equal((Amount.Zero, others.Envoy), (Of(Jarldom).Favour, Of(Horde).Envoy));
+        Assert.NotEqual(before.Envoy, Of(Jarldom).Envoy);
     }
 
     private EmbassyView View() => Inside(Embassy).Embassy!;

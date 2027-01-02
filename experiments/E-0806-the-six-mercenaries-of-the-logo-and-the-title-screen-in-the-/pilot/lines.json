@@ -1,18 +1,4 @@
 {
- "orc-man/two-handed-heavy-7": {
-  "id": "two-handed-heavy-7",
-  "for": "boisterous bruiser",
-  "who": "A boisterous orc axeman who loves a good brawl and buys the losers a drink.",
-  "family": "hot-blooded hero",
-  "nature": "loud, hearty, brave, quick to laugh, loyal",
-  "face": "a wide tusked grin, eyes narrowed with laughter",
-  "body": "bara",
-  "clothing": "armored, heavy: a short-sleeved silver-grey chainmail shirt shut over chest and belly, riveted grey steel shoulder plates on both shoulders, one brown hide strap across the chest with a square brass buckle, a broad brown hide belt with a square brass buckle, brown hide bracers, fitted dark brown trousers, heavy brown boots",
-  "colours": "mail grey #9aa3a8, saddle brown #7c4a26, brass #d6a43c",
-  "variant": "great single-bladed battle axe, scratched crescent blade, brown hide-wrapped haft",
-  "look": "olive-green skin; black-brown hair pulled up into a shaggy topknot, short dark beard along the jaw; broad jaw, flat nose, upward tusks; warm brown eyes; plain bare pointed ears",
-  "mark": "-"
- },
  "westerner-man/single-weapon-7": {
   "id": "single-weapon-7",
   "for": "born leader",
@@ -44,16 +30,16 @@
  },
  "elf-woman/bow-7": {
   "id": "bow-7",
-  "for": "tomboy",
-  "who": "An easy-going elf longbow archer who climbs anything for a better shot and laughs loudest.",
-  "family": "tomboy",
-  "nature": "sporty, cheerful, daring, frank, one of the lads",
-  "face": "a big, open laugh",
-  "body": "toned",
-  "clothing": "armored, light: a sleeveless, close-fitting moss-green leather jerkin with a yellow trimmed neckline, closed over bust and belly and ending at the top of the thighs, a brown leather belt with a gold buckle, banded brown leather bracers on both bare arms, fitted dark brown trousers, tall brown buckled boots",
-  "colours": "moss green #6d8136, trim yellow #e3bd45, bark brown #5c3a22",
+  "for": "ice queen/king",
+  "who": "A cold, beautiful elf archer who keeps everyone at a distance and never misses.",
+  "family": "ice queen/king",
+  "nature": "cold, proud, distant, composed, exact",
+  "face": "cool, half-lowered eyes, closed lips, no smile",
+  "body": "slender",
+  "clothing": "armored, light: a sleeveless, close-fitting moss-green leather jerkin with yellow neckline trim, closed over bust and belly and ending at the top of the thighs, a brown leather belt with a gold buckle at a narrow waist, a long moss-green cloak with a yellow pattern along its edge, slim brown leather bracers on both bare arms, fitted dark brown trousers, tall brown buckled boots",
+  "colours": "moss green #6d8136, pale gold #e3bd45, bark brown #5c3a22",
   "variant": "tall orange-brown longbow, hip quiver of yellow-fletched arrows",
-  "look": "fair peach skin; long, loose, wavy golden-blonde hair past the shoulders; green eyes; pointed ears without any jewellery; rounded cheeks, small nose",
+  "look": "fair, smooth skin; very long, silky, smooth pale golden hair; a slender oval face, fine straight nose, full closed lips, long slim neck; calm half-lowered green eyes with long lashes; pointed ears without jewellery; a slender, feminine figure with a full bust and a narrow waist",
   "mark": "-"
  },
  "southerner-woman/artistry-7": {
@@ -79,10 +65,24 @@
   "nature": "fiery, fearless, impatient, honest, protective",
   "face": "a wild, open-mouthed battle grin",
   "body": "hunk",
-  "clothing": "armored, light: a sleeveless brown leather jerkin shut over chest and belly, over a short grey-white linen tunic, a gold-edged blue cloth band round one upper arm, brown leather bracers trimmed with gold, a brown leather belt with a gold buckle, fitted grey trousers, dark brown strapped boots with fur tops",
-  "colours": "jerkin brown #63411f, band blue #4376b2, linen white #d4dbd7",
+  "clothing": "armored, light: a sleeveless brown leather jerkin shut over chest and belly, over a short grey-white linen tunic, one rounded blue steel shoulder guard with a gold edge, brown leather gloves on both hands, brown leather bracers trimmed with gold, a brown leather belt with a gold buckle, fitted grey trousers, dark brown strapped boots with fur tops",
+  "colours": "jerkin brown #63411f, guard blue #4376b2, linen white #d4dbd7",
   "variant": "long straight one-handed sword with a silver blade and a gold crossguard",
   "look": "a white-grey wolf: shaggy silver-white fur, darker grey on forearms and shins, a big swept-back shaggy silver-white mane of hair, plain upright ears showing above it, pale ice-blue eyes, bushy white tail",
+  "mark": "-"
+ },
+ "orc-man/athletics-6": {
+  "id": "athletics-6",
+  "for": "boisterous bruiser",
+  "who": "A booming orc woodcutter who fells the biggest trees and laughs as each one comes down.",
+  "family": "boisterous bruiser",
+  "nature": "loud, jolly, hearty, tireless, friendly",
+  "face": "a wide tusked laugh, eyes narrowed with delight",
+  "body": "bara",
+  "clothing": "armored, heavy: an old short-sleeved silver-grey chainmail shirt worn as a work shirt, shut over chest and belly, over rolled cream linen sleeves, one brown leather strap across the chest with a square brass buckle, a broad brown belt, leather work bracers, sturdy dark brown canvas work trousers with patched knees, heavy brown boots; no shoulder plates",
+  "colours": "mail grey #9da3a7, saddle brown #7c4c23, linen cream #e2d0ad",
+  "variant": "big long-handled felling axe with a single broad, scratched blade",
+  "look": "olive-green skin; black-brown hair pulled up into a shaggy topknot, short dark beard along the jaw; broad jaw, flat nose, upward tusks, laugh lines; warm brown eyes; plain bare pointed ears",
   "mark": "-"
  }
 }

@@ -9,7 +9,8 @@ namespace Misfits.Records;
 /// <param name="MostFollowed">So many goals stand in the corner of the fort.</param>
 /// <param name="CommentsInReport">People say so much of a week at most.</param>
 /// <param name="CommentsInNews">And so much under the small news of a newspaper.</param>
-public sealed record RecordNumbers(Key<RecordNumbers> Key, MemoryRarity GreatFrom, int MostGreat, int MostFollowed, int CommentsInReport, int CommentsInNews) : IRow<RecordNumbers>
+/// <param name="CommentsAtTier">And so many before the painting of a new tier.</param>
+public sealed record RecordNumbers(Key<RecordNumbers> Key, MemoryRarity GreatFrom, int MostGreat, int MostFollowed, int CommentsInReport, int CommentsInNews, int CommentsAtTier) : IRow<RecordNumbers>
 {
     /// <summary>In the place of the week's story, when there is none.</summary>
     public required Engraved WithoutStory { get; init; }
@@ -24,6 +25,9 @@ public sealed record RecordNumbers(Key<RecordNumbers> Key, MemoryRarity GreatFro
     public required int GoneWithinWeeks { get; init; }
     /// <summary>In letters, when the AI writes it.</summary>
     public required int LongestComment { get; init; }
+    public required int LongestTitle { get; init; }
+    /// <summary>Of an event.</summary>
+    public required int LongestStory { get; init; }
     /// <summary>What somebody says on the year that is over, in the first paper after it.</summary>
     public required Key<Moment> GoodYear { get; init; }
     /// <summary>At its end we were less famous than at its beginning.</summary>

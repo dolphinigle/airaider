@@ -4,7 +4,7 @@ using Misfits.Units;
 
 namespace Misfits.Records;
 
-/// <summary>What people say in one week's paper, and in the report it comes with.</summary>
+/// <summary>What people say in one week's paper, in the report it comes with, and before the painting of a new tier.</summary>
 public sealed record SaidInPaper(int Week) : Whom;
 
 /// <summary>One who speaks. Of these, what is there says of what.</summary>
@@ -47,11 +47,13 @@ internal static class CommentsFromAi
     public static void Ask(Change change, int week)
     {
         Reading now = change.Now;
-        Seq<ToSay> all = [.. OfTheReport(now), .. OfTheNews(now, week), .. OfTheYear(now, week)];
+        Seq<ToSay> all = [.. OfTheReport(now), .. OfTheTier(now), .. OfTheNews(now, week), .. OfTheYear(now, week)];
         if (all.Count > 0) change.Ask(new SaidInPaper(week), new CommentsDealt(all, SpokenWords.Ways(now), now.The<RecordNumbers>().LongestComment), standIn: []);
     }
 
     private static IEnumerable<ToSay> OfTheReport(Reading reading) => (reading.LastReport()?.Comments ?? []).Index().Select(one => Asked(reading, OfReport(one.Index), one.Item));
+
+    private static IEnumerable<ToSay> OfTheTier(Reading reading) => (reading.LastReport()?.AtNewTier ?? []).Index().Select(one => Asked(reading, AtTier(one.Index), one.Item));
 
     private static IEnumerable<ToSay> OfTheNews(Reading reading, int week) =>
         from one in reading.PaperOf(week)!.News.Index()
@@ -66,7 +68,11 @@ internal static class CommentsFromAi
     private static void Take(Change change, int week, Request answered)
     {
         if (change.Now.Of(RecordState.Report.Part) is { Last: { } report } && report.Week == week - 1)
-            change.Set(RecordState.Report, new(report with { Comments = report.Comments.Index().Select(one => SpokenWords.With(one.Item, OfReport(one.Index), answered)).ToSeq() }));
+            change.Set(RecordState.Report, new(report with
+            {
+                Comments = report.Comments.Index().Select(one => SpokenWords.With(one.Item, OfReport(one.Index), answered)).ToSeq(),
+                AtNewTier = report.AtNewTier.Index().Select(one => SpokenWords.With(one.Item, AtTier(one.Index), answered)).ToSeq(),
+            }));
         Paper paper = change.Now.PaperOf(week)!;
         change.Put(RecordState.Papers, week, paper with
         {
@@ -79,6 +85,7 @@ internal static class CommentsFromAi
     private static ToSay Asked(Reading reading, string field, Remark remark) => new(field, remark.By, reading.Describe(remark.By)) { Moment = remark.Moment, About = remark.About is { } about ? reading.Describe(about) : null };
 
     private static string OfReport(int index) => $"report-{index + 1}";
+    private static string AtTier(int index) => $"tier-{index + 1}";
     private static string OfNews(int index) => $"news-{index + 1}";
     private static string OfYear(YearRemark one) => one.For is { } award ? $"award-{award.Name}" : "year";
 }

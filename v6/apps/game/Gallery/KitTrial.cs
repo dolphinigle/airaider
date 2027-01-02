@@ -37,7 +37,7 @@ internal sealed partial class KitTrial(Node on, KitTools kit, OpenThings open, s
     private async Task All()
     {
         string[] only = OS.GetCmdlineUserArgs();
-        Func<Task>[] parts = [Buttons, Lists, Tooltips, SavingAndLoading, PopupGoesBack, Start, AGame, AYoungFort, Goals, Journal, Fortune, Market, Embassy, MailRoom, SomebodyComesBack, ANewTier, Fame, Vacation, AQuest, AChosenQuest];
+        Func<Task>[] parts = [Buttons, Lists, Tooltips, SavingAndLoading, Options, PopupGoesBack, Start, AGame, AYoungFort, GoingBack, Goals, Journal, Fortune, Market, Embassy, MailRoom, SomebodyComesBack, ANewTier, Fame, Vacation, AQuest, AChosenQuest];
         // Behind --try the parts that are wanted, or all of them.
         foreach (Func<Task> part in parts.Where(part => !parts.Any(one => only.Contains(one.Method.Name)) || only.Contains(part.Method.Name)))
         {
@@ -94,6 +94,40 @@ internal sealed partial class KitTrial(Node on, KitTools kit, OpenThings open, s
         await Asking(game);
         await MeetingPeople(page, game);
         await PressingAnUpgrade(game);
+        game.Leave();
+        ground.QueueFree();
+        await Settle();
+    }
+
+    /// <summary>On every screen that fills the page the same arrow stands at the same place, and leads back (D-1103 points 4391, 4442).</summary>
+    private async Task GoingBack()
+    {
+        // These are no screens one comes to and goes back from: a menu, a question, and what leads on through the end of a week.
+        Goes[] others = [Goes.Menu, Goes.EndWeek, Goes.WeekReport];
+        const int Least = 14;
+        (Control ground, OpenGame game) = await Opened(SavedIn("back", of: "old"));
+        int tried = 0;
+        foreach (Goes to in Enum.GetValues<Goes>().Except(others))
+        {
+            game.Go(to);
+            await Settle(20);
+            if (open.IsGroundOnTop) continue;
+            tried++;
+            // The newest paper has its own way to the fort, in its print.
+            if (All<Paper.NewspaperPage>().Any())
+            {
+                open.CloseAll();
+                await Settle();
+                continue;
+            }
+            // Some are made in parts, and are seen once they are whole.
+            await Until(() => All<PageInParts>().LastOrDefault()?.IsWhole != false);
+            await Click(WayBack.Place.GetCenter());
+            Must(open.IsGroundOnTop, "the arrow at the top left leads back", to);
+            open.CloseAll();
+            await Settle();
+        }
+        Must(tried >= Least, "most screens could be opened", tried);
         game.Leave();
         ground.QueueFree();
         await Settle();

@@ -29,11 +29,11 @@
 | **Thrall's words** | way of speaking, greeting, lines | making a thrall is decided; the disposition changes | Units | the disposition's lines (E-0684) | What your people say | yes, in Units | 3 s, 7 s |
 | **On the quest** | all talk, before and after each room and at the end; names of foes and boss: one call | the week is worked out | Quests | lines by archetype and moment (E-0684); written foe names | Quest stories | as long as the quest is shown | 6 s, 12 s |
 | **Comments of the week** | all in one call: up to four remarks in the report, two under the newspaper's small news, one on the year | the week is worked out | Records | the archetype's lines | What your people say | as long as the week's page can be opened | 4 s, 10 s |
-| **An event told** | title, text and a comment that fit its people | the event is chosen | Events | the event's own story (E-0553) | Quest stories | as long as its paper can be opened | 3 s, 4 s |
+| **An event told** | title, text and a comment that fit its people | the paper is printed | Records asks; Events keeps title and text (`NewsStory.InWords`), Records the comment | the event's own story (E-0553) | Quest stories | as long as its paper can be opened | 3 s, 4 s |
 | **An epilogue** (4171, 4223) | the new life of a merc who retires: job, home, zone, pose, the paper's title, the letter, a comment by somebody who stays | Retire is pressed; it has until the paper is opened, a whole week's turn | Records asks, Retirement takes it | the written letter of E-0778 with the life, title and comment that go with it | Quest stories | yes, in Retirement, for good; never written twice (4209) | not measured |
 | **Back from retirement** | the paper's title, their own words, another's comment | Rehire is pressed; the same time | Retirement | one of the job's five titles; written lines | Quest stories | as long as its paper can be opened | not measured |
 | **An epithet's name** | one to four words | it is earned, once a week | Epithets | written names (E-0714) | Names and descriptions | yes, in Epithets | 2 s, 4 s |
-| **A new Prestige tier** | what 5 to 8 mercs say at the new painting (2764, 2768) | a tier is reached for the first time | Prestige | the archetype's lines for each tier (E-0684, group "prestige") | What your people say | until the celebration was seen | not measured |
+| **A new Prestige tier** | what six people say at the new painting (2764, 2768) | a tier is reached for the first time | Records, in the request of the week's comments | the archetype's lines for each tier (E-0684, group "prestige") | What your people say | in the week's report | not measured |
 
 - **One call for all that belongs together** (4218): one quest, one week's comments, one event with its comment, one person. A new use first asks whether it fits into one of these calls; it gets its own only when it has nothing to do with them (1889).
 - **The switch of the two on retirement is Claude's choice.** Taken back before End week: the epilogue is kept unseen, and used if they retire later *(Claude's)*. A return taken back closes its request.
@@ -116,7 +116,7 @@ Texts: Asks, part 9. What the player may type: [Units](v6-modules/Units.md) part
 | Kind | Goes in | Comes back |
 |---|---|---|
 | Portrait, written | race, gender, body, height, archetypes, background, skills, three colours, the player's instructions (1,200 letters), the biography (1,200) | 17 look lines, a splash pose, four faces |
-| Figures, written | the same and the kept look lines | 14 poses; for each what [sprite-columns.md](sprite-columns.md) asks; `sounds` ([sound.md](sound.md#made-while-the-game-runs)) |
+| Figures, written | the same and the kept look lines | 14 poses; for each what [sprite-columns.md](sprite-columns.md) asks; how the attack goes (`attack way`, `flies` with count, together, path and colour, `sheds`; [particles.md](particles.md) section 3, 4470); `sounds` ([sound.md](sound.md#made-while-the-game-runs)) |
 | Portrait, painted | the look lines, colours, body | one 1024 × 1024 picture, delivered as the painted panel and four cut faces |
 | Figures, painted | the kept splash's file, the 14 poses, height | 14 pictures as WebP and one data file: boxes, height, points, effects, pairs |
 | A voice | age, gender, archetype, a description or keywords; the words of each clip | 50 sounds, Ogg, mono, 24 kHz ([voices.md](voices.md) section 10) |

@@ -113,7 +113,7 @@ internal sealed partial class LagTest(Node on, KitTools kit, OpenThings open)
         SaveBoxes saves = new(kit, open, SomeSaves.Written(), _ => { }, TimeProvider.System);
         return new("the menu opens, then Load, and both close", Nothing, async () =>
         {
-            MenuBox.Open(kit, open, saves, new("", "", CanSave: true, _ => { }, () => { }));
+            MenuBox.Open(kit, open, saves, () => { }, new("", "", CanSave: true, _ => { }, () => { }));
             await Wait(10);
             saves.OpenLoad(isInGame: true);
             await Wait(10);

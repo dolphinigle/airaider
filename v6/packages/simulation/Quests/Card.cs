@@ -28,7 +28,8 @@ public sealed record Quest(Id<Quest> Id, Origin Origin, Key<Difficulty> Difficul
     public Seq<Key<FoeMod>> Mods { get; init; } = [];
     /// <summary>What lay on it when it was dealt. It stays until the card goes.</summary>
     public Seq<OnCard> Conditions { get; init; } = [];
-    public Client? Client { get; init; }
+    /// <summary>The faction that asks, by its country.</summary>
+    public Key<Country>? Client { get; init; }
     public Odd? Odd { get; init; }
     /// <summary>What it is called, where it isn't its place.</summary>
     public Line? Says { get; init; }
@@ -38,9 +39,6 @@ public sealed record Quest(Id<Quest> Id, Origin Origin, Key<Difficulty> Difficul
 
 /// <param name="Favour">What the faction of that country gives for it when it is won.</param>
 public sealed record OnCard(Key<QuestCondition> What, Amount Favour);
-
-/// <summary>The faction that asks, by its country, and who speaks for it.</summary>
-public sealed record Client(Key<Country> Country, Gender Envoy);
 
 /// <summary>A quest on which nobody is of much use but those who have the answer.</summary>
 /// <param name="Damage">What everybody does of theirs.</param>
@@ -95,7 +93,8 @@ public sealed record QuestWish
     /// <summary>What they are likelier to have been or to be like.</summary>
     public Taste Taste { get; init; } = Taste.None;
     public Share Pays { get; init; } = Share.All;
-    public Client? Client { get; init; }
+    /// <summary>The faction that asks, by its country.</summary>
+    public Key<Country>? Client { get; init; }
     public Odd? Odd { get; init; }
 }
 

@@ -51,7 +51,7 @@ public sealed record QuestTalkDealt(
     Origin Origin,
     Key<Weather> Weather,
     int Hour,
-    Client? For,
+    Key<Country>? For,
     Seq<WalkerTold> Squad,
     Seq<TieTold> Between,
     Seq<RoomTold> Rooms,

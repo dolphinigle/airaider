@@ -38,7 +38,7 @@ public sealed class PeopleWordsCheck : WordsCheck
     private void OfVoice(string file, Standing who, Seq<Gender> genders)
     {
         Dictionary<string, Moment> wanted = Reading.Defs<Moment>().Where(moment => moment.Who.Contains(who))
-            .SelectMany(moment => DoesAt(moment).Select(does => (Key: PeopleWords.LineKey(moment, does), Moment: moment))).ToDictionary(one => one.Key, one => one.Moment);
+            .SelectMany(moment => DoesAt(moment).SelectMany(does => PeopleWords.KeysOf(moment, does)).Distinct().Select(key => (Key: key, Moment: moment))).ToDictionary(one => one.Key, one => one.Moment);
         Each<Dictionary<string, string[][]>>(Words, file, wanted.Keys, (key, spoken) => ForGenders(spoken, genders)
             .Concat(spoken.Values.SelectMany(lines => lines.Length == 0 ? ["it has no line."] : lines.SelectMany(line => OfLine(line, hasExpression: wanted[key].Clip is null)))));
     }
