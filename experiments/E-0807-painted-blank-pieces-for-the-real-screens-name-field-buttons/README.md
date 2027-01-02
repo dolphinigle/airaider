@@ -22,6 +22,10 @@ Codex subscription, `draw.sh`, `prompts/`; the concept pictures `start-2-roll` a
 
 Sheet `buttons` (rows 1 and 2), first try: `name-field` 1501 x 208, `button` 1109 x 201, `button-main` 1292 x 267. Haiku: whole, level, plain middles. Page with words: source `airaider-data/real-screens-pieces-page`.
 
+## State on 2 January, 19:50
+
+The building tree page and the new-company screens are accepted or handed over: `mock/`, the order `airaider-data/v6-new-company-pieces/ORDER.md` (4587, 4619).
+
 ## Next
 
 After the designer's look: rows 3 to 8, then the assets and folder 1.
