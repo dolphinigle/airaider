@@ -2254,6 +2254,13 @@ Generated from `v5/src/engine/params.ts` by `node tools/rec.mjs index`; `check` 
 ## 6. Open questions for the designer
 
 Only what no ruling settles yet:
+
+**Checked against v6 on 2 January 2027 (folder 4); the page for the designer: https://claude.ai/artifact/V2VPR1kdKi2sPWugvRoB3t, source `airaider-data/balance-questions/`.** Of the 22 points still open:
+- **Three questions wait for the designer there:** whether the first winter may cost mercs (v6's winter has 4 weeks, `leaveAt` is 3, so a company without stores can lose two; new), point 5 (an even fight costs about one injury) and point 35 (what is too much in store).
+- **Gone with v6's new start** ([prestige-gates.md](prestige-gates.md)): 24, 25, 27, 32, 34, 53.
+- **Already answered:** 12 (D-1103 point 4001, E-0765), 21 (see 43).
+- **Claude's to settle in the balance pass (v6-work.md 6.13), no question:** 2, 8, 9, 26, 29, 30, 33, 38, 54, 55, 56, 57.
+
 1. *(settled: the Forge's Effectiveness does nothing for now, D-1102 point 11)*
 2. **The 5★ band reads the nightmare's whole budget** (R75, Claude's reading): 8,792 gold at Lv 21; the mean Lv 21 relic is 5,075 gold (4★, the loot block).
 3. *(settled on paper, D-1144: the opening simulation staffs the Inn with the founder, the starters' one Leadership merc, for the hires the manpower rows ask, R118)* **Recruits in T1** (D-1100 point 31, the designer: "yes inn is the main early hiring source"). Loot and the Prestige ladder deliver about 1.9 recruits by Lv 6 against the 5 the manpower rows need, because the walkthrough does not staff the Inn. To do on paper: the T1-T3 walkthroughs staff the Inn for the hires the manpower rows need, and the loot recruit weight is refit to what is left.
