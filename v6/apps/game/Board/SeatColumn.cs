@@ -43,14 +43,14 @@ internal sealed partial class SeatColumn : Control
         float left = Edge + Face + 10, wide = Whole.X - left - Edge;
         AddChild(new Words(who.Name, TextSize.Strong, Weight.Heavy) { GivesWay = true, Position = new(left, Edge - 2), Size = new(wide, 34) });
         // All of it: nobody is hurt as they set out.
-        Plate hp = new(Colours.Good) { Position = new(left, Edge + 38), Size = new(wide, 34) };
+        NailedPlate hp = new(Colours.Good) { Position = new(left, Edge + 38), Size = new(wide, 34) };
         hp.AddChild(new Icon(_kit, "company-numbers/hp", Line.Of("board/hp")) { CustomMinimumSize = Vector2.Zero, Position = new(6, 4), Size = new(26, 26) });
         hp.AddChild(new Words(Numbers.Rounded(who.Hp), TextSize.Plain, Weight.Heavy) { Ink = Colours.Card, GivesWay = true, Position = new(36, 1), Size = new(wide - 42, 32) });
         AddChild(hp);
         Number("damage-types/" + who.Element, Line.Of("board/damage"), Numbers.Rounded(who.Damage), Edge + 84, who.Match switch { Fight.Match.Weak => true, Fight.Match.Resisted => false, _ => null }, new Topic.OfDamage(who.Element));
         Checks(who, nameOf);
         ItemChoice? carries = seat.Items.FirstOrDefault(item => item.Item == who.Item);
-        ItemBox box = new(_kit, carries, () => _items(seat.Place)) { Position = new(Edge, Whole.Y - ItemHigh - Edge), Size = new(Whole.X - 2 * Edge, ItemHigh) };
+        ItemBox box = new(_kit, carries, seat.Who is not null && seat.Items.Count == 0, () => _items(seat.Place)) { Position = new(Edge, Whole.Y - ItemHigh - Edge), Size = new(Whole.X - 2 * Edge, ItemHigh) };
         _hand.Binds(box, who.Item, seat.Place, onto: seat.Place);
         AddChild(box);
 
@@ -100,11 +100,14 @@ internal sealed partial class ItemBox : Pressable
 {
     private readonly ItemChoice? _item;
 
-    public ItemBox(KitTools kit, ItemChoice? item, Action opens) : base(kit, opens)
+    /// <param name="isLocked">There is nothing they could carry yet (D-1103 point 4682).</param>
+    public ItemBox(KitTools kit, ItemChoice? item, bool isLocked, Action opens) : base(kit, opens)
     {
         _item = item;
+        Line says = item?.Name ?? (isLocked ? Line.Of("board/item-locked") : Line.Of("board/no-item"));
+        if (isLocked) WhyNot = [says];
         if (item is not null) AddChild(new Icon(kit, "battle-items/" + item.Item, null) { CustomMinimumSize = Vector2.Zero, Position = new(7, 7), Size = new(60, 60) });
-        AddChild(new Words(kit, item?.Name ?? Line.Of("board/no-item"), TextSize.Plain, item is null ? Weight.Plain : Weight.Bold) { Ink = item is null ? Colours.Faint : Colours.Ink, Wraps = true, Position = new(item is null ? 20 : 74, 8), Size = new(item is null ? 198 : 156, 58) });
+        AddChild(new Words(kit, says, TextSize.Plain, item is null ? Weight.Plain : Weight.Bold) { Ink = item is null ? Colours.Faint : Colours.Ink, Wraps = true, Position = new(item is null ? 20 : 74, 8), Size = new(item is null ? 198 : 156, 58) });
     }
 
     public override void _Draw()

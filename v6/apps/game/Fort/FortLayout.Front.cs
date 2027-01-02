@@ -26,11 +26,11 @@ public sealed partial class FortLayout
             Put(Band.Walks, (storey == 0 ? "curb-" : "deck-") + Walk(Chance(column, storey, 5)), new(isFlipped ? left + Column : left, floor),
                 new() { IsBelow = isBelow, IsFlipped = isFlipped, Wider = storey == 0 ? RoofScale : WalkScale });
             Put(Band.Rails, "rail-r" + Rail(Chance(column, storey, 6)), new(left, floor + _pieces.RailAhead(storey)), new() { IsBelow = isBelow, Wider = WalkScale });
-            if (_outline.HasRoom(column, storey)) Lamp(column, storey);
+            Lamp(column, storey);
         }
         for (int wall = _outline.First; wall <= _outline.Last + 1; wall++)
         {
-            bool isLeft = _outline.HasWalls(wall - 1, storey), isRight = _outline.HasWalls(wall, storey);
+            bool isLeft = _outline.HasFloor(wall - 1, storey), isRight = _outline.HasFloor(wall, storey);
             if (isLeft && isRight) InnerWall(wall, storey, floor);
             else if (isLeft || isRight) OuterWall(wall, storey, floor, isOnLeft: isRight);
             if (_outline.HasFloor(wall - 1, storey) != _outline.HasFloor(wall, storey)) EndOfWalk(wall, storey, floor, isOnLeft: _outline.HasFloor(wall, storey));

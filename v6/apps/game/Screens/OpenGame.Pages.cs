@@ -81,7 +81,10 @@ internal sealed partial class OpenGame
             case Goes.Terror: OpenSpirits(Units.Standing.Thrall); break;
             case Goes.Captives: OpenPage(() => new CaptivesPage(_kit, _playing, game.Desk.Get(Captives, KeptList.From(CaptivesPage.AtFirst)).State, left => game.Desk.Set(Captives, KeptList.From(left)), Go, _open.CloseTop)); break;
             case Goes.MailRoom: OpenPage(() => new MailRoomPage(_kit, _open, _playing, _paper, game.Desk.Get(Letters, KeptList.From(MailRoomPage.AtFirst)).State, left => game.Desk.Set(Letters, KeptList.From(left)), unit => OpenLetter(unit, isAtMemories: true), Go, _open.CloseTop)); break;
-            case Goes.Quests: OpenPage(() => new QuestsPage(_kit, _playing, new(quest => _game!.Ask(Chances.OfCard, quest), quest => _game!.Ask(Fitting.OfCard, quest), () => Shout.Of(_game!.Reading, _words), Hear, _playback.AskedFor), Go, _open.CloseTop, _open.CloseAll)); break;
+            case Goes.Quests:
+                OpenBoard();
+                if (_profile.Find(BoardHelp.Shown) is null) ExplainBoard();
+                break;
             // Once a year lies in the cellar, all of them are there, this week's with them.
             case Goes.Newspaper when game.Reading.HasOldPapers(): OpenPage(() => new OldPapersPage(_kit, _paper, week => OpenPaper(week), _open.CloseTop)); break;
             case Goes.Newspaper: OpenPaper(null); break;
@@ -288,6 +291,17 @@ internal sealed partial class OpenGame
     private TPage? Beneath<TPage>() where TPage : Control => _pages.Where(page => IsInstanceValid(page) && page.IsInsideTree()).SkipLast(1).LastOrDefault() as TPage;
 
     /// <summary>A page over the fort. It is opened once: asked for again from itself, it stays.</summary>
+    private void OpenBoard() => OpenPage(() => new QuestsPage(_kit, _playing,
+        new(quest => _game!.Ask(Chances.OfCard, quest), quest => _game!.Ask(Fitting.OfCard, quest), () => Shout.Of(_game!.Reading, _words), Hear, _playback.AskedFor), Go, ExplainBoard, _open.CloseTop, _open.CloseAll));
+
+    /// <summary>What the signs on a notice mean: by itself the first time in all the player's games, then when it is asked for.</summary>
+    private void ExplainBoard()
+    {
+        if (_game is not { } game) return;
+        game.Enter([BoardHelp.Shown]);
+        BoardHelp.Open(_kit, _open, game.Reading);
+    }
+
     private void OpenPage<TPage>(Func<TPage> make) where TPage : Control, IOpenPage
     {
         if (_view is not { } view || _pages is [.., TPage last] && IsInstanceValid(last) && last.IsInsideTree()) return;

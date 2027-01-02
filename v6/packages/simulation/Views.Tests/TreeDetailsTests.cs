@@ -41,6 +41,17 @@ public sealed class TreeDetailsTests
         }
     }
 
+    /// <summary>A Morale building has no worker slot before one is bought, so nothing is said of who would be good there (point 4733).</summary>
+    [Fact]
+    public void WhereNobodyCanWorkYetNobodyIsNamed()
+    {
+        TestGame game = Company.New();
+        Assert.Null(game.Now.TreeDetails(new("tavern")).Work);
+        Assert.Empty(game.Now.ToBuild(new("tavern")).Best);
+        Assert.Null(game.Now.ToBuild(new("tavern")).Missing);
+        Assert.NotEmpty(game.Now.ToBuild(new("farm")).Best);
+    }
+
     [Theory]
     [InlineData("tavern", Gift.Morale)]
     [InlineData("thrall-mess", Gift.Terror)]

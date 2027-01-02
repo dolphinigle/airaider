@@ -46,7 +46,7 @@ internal sealed partial class NoticeSlot : Control
 }
 
 /// <summary>A coloured plate with something on it.</summary>
-internal sealed partial class Plate(Color ground) : Control
+internal sealed partial class NailedPlate(Color ground) : Control
 {
     public override void _Draw() => Framed.Nailed(this, new(Vector2.Zero, Size), ground, Colours.Card);
 

@@ -91,6 +91,21 @@ public sealed class PaperTests
         Assert.DoesNotContain(_game.Now.HeardSoFar().SelectMany(one => one.News), news => _game.Now.Def(news.News).Kind.Name == "first-wound");
     }
 
+    /// <summary>The first win of all is also the first against its enemy: both are told that week, and neither later (point 4760).</summary>
+    [Fact]
+    public void AFirstInTwoWaysIsToldInBothAtOnce()
+    {
+        Assert.Equal(["first-win-against", "first-win-at"], FirstsAfterAWin("easy"));
+        Assert.Empty(FirstsAfterAWin("easy"));
+    }
+
+    [Fact]
+    public void TheVeryFirstWinIsNotToldAfterAnother()
+    {
+        Assert.Contains("first-win-at", FirstsAfterAWin("medium"));
+        Assert.DoesNotContain("first-win-at", FirstsAfterAWin("easy"));
+    }
+
     [Fact]
     public void AtMostTwoNewsHaveACommentAndNobodySpeaksTwiceInAPaper()
     {
@@ -230,6 +245,13 @@ public sealed class PaperTests
     {
         foreach (Fact fact in facts) change.Tell(fact);
     });
+
+    /// <summary>By their kinds.</summary>
+    private string[] FirstsAfterAWin(string difficulty)
+    {
+        _game.ComesHome(_game.AQuest(new(difficulty), _ann, _bob));
+        return [.. Print().News.Select(news => _game.Now.Def(news.News).Kind.Name).Where(kind => kind.StartsWith("first-win", StringComparison.Ordinal)).Order()];
+    }
 
     private Paper Print()
     {

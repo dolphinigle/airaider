@@ -45,9 +45,9 @@ public sealed class GoalTests
         Assert.False(IsDone(game, "introduction-to-fame", "assign-a-worker-to-a-prestige-building"));
         game.Must(new GiveJob(ann, Gladiator));
         Assert.True(IsDone(game, "introduction-to-fame", "assign-a-worker-to-a-prestige-building"));
-        Assert.False(IsDone(game, "introduction-to-morale", "get-a-merc-to-level-4"));
+        Assert.False(IsDone(game, "a-better-life", "get-a-merc-to-level-4"));
         game.Knows(ann, "melee", 4);
-        Assert.True(IsDone(game, "introduction-to-morale", "get-a-merc-to-level-4"));
+        Assert.True(IsDone(game, "a-better-life", "get-a-merc-to-level-4"));
         Assert.False(IsDone(game, "introduction-to-terror", "get-a-thrall-to-level-4"));
     }
 

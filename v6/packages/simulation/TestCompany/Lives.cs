@@ -36,7 +36,7 @@ public static class Lives
     /// <summary>The company has made them before.</summary>
     public static void HasMade(this TestGame game, params string[] goods) => game.Do(change =>
     {
-        foreach (string good in goods) change.Put(WorkState.Firsts, new(good), new(change.Now.Week()));
+        foreach (string good in goods) change.Put(WorkState.MadeSoFar, new(good), new(change.Now.Week(), Amount.Of(1)));
     });
 
     /// <summary>They worked there this week, and one of this good was made.</summary>

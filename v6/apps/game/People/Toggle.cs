@@ -9,11 +9,11 @@ namespace Misfits.Game.People;
 /// <summary>A small button that is on or off: a filter as an icon, a word, or both.</summary>
 internal sealed partial class Toggle : Pressable
 {
-    private const float High = 46, Inside = 5;
+    private const float High = 46, Inside = 5, Lock = 22;
     private readonly float _high;
     private readonly Icon? _icon;
     private readonly string _name;
-    private Icon? _beside;
+    private Icon? _beside, _lock;
     private bool _isLaid;
 
     /// <param name="sign">Null: only the word, or a drawn sign.</param>
@@ -85,9 +85,19 @@ internal sealed partial class Toggle : Pressable
         Tip = null;
     }
 
+    /// <summary>What can't be had yet is grey, with a lock in its corner (point 4766).</summary>
+    protected override void Changed()
+    {
+        bool isLocked = WhyNot.Count > 0;
+        if (_icon is not null) _icon.IsGrey = isLocked;
+        if (isLocked && _lock is null) AddChild(_lock = new(Kit, "states-of-things-and-buildings/locked", null) { CustomMinimumSize = Vector2.Zero, Position = new(_high - Lock, _high - Lock), Size = new(Lock, Lock) });
+        if (_lock is not null) _lock.Visible = isLocked;
+        base.Changed();
+    }
+
     public override void _Draw()
     {
-        Print look = State switch { PressState.Under => Colours.Under, PressState.Pressed => Colours.Pressed, _ => Colours.Rest };
+        Print look = State switch { PressState.Under => Colours.Under, PressState.Pressed => Colours.Pressed, PressState.Impossible => Colours.Impossible, _ => Colours.Rest };
         bool isBare = HasName && !HasEdge && !IsOn;
         Framed.Card(this, new(Vector2.Zero, Size), IsOn ? Colours.Picked.Lerp(Colours.Card, .35f) : isBare && State == PressState.Rest ? Colors.Transparent : look.Ground, IsOn ? Colours.Ink : isBare ? Colors.Transparent : Colours.Ink.Lerp(Colours.Card, .45f));
         if (DrawnSign is { } sign) Drawn.Of(sign).Stamp(this, new Rect2(0, 0, _high, _high).Grow(-11), Colours.Ink);

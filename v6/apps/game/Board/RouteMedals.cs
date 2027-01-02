@@ -33,7 +33,7 @@ internal sealed partial class RouteMedals : Control
             _stops.Add((middle, stop is StopOnNotice.Fight { Leader: not Fight.Rank.Normal }));
             if (chances.FirstOrDefault(one => one.Stop == number) is { Chance.Parts: > 0 } known && pill > 40)
             {
-                Plate plate = new(Colours.Plate) { Position = middle + new Vector2(Medal / 2 - Under, -PillHigh / 2), Size = new(pill + Under, PillHigh) };
+                NailedPlate plate = new(Colours.Plate) { Position = middle + new Vector2(Medal / 2 - Under, -PillHigh / 2), Size = new(pill + Under, PillHigh) };
                 plate.AddChild(new Words(NoticeCard.Percent(known.Chance), TextSize.Small, Weight.Heavy) { Ink = Colours.OnDark, Align = HorizontalAlignment.Center, GivesWay = true, Position = new(Under, 2), Size = new(pill - 4, PillHigh - 4) });
                 AddChild(plate);
             }

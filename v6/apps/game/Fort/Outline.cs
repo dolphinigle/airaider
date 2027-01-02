@@ -5,23 +5,23 @@ using Misfits.Views;
 namespace Misfits.Game.Fort;
 
 /// <summary>
-/// The shape of the fort. Every roof, edge and end follows from it. A place is open floor; it has walls once something is built there or something lies on
-/// top of it, and under the ground always. A roof lies only on what is built.
+/// The shape of the fort. Every roof, edge and end follows from it. An opened place has its walls and its roof from the first day, also while only
+/// scaffolding stands in it (point 4770): what is built there later changes only the inside.
 /// </summary>
 public sealed class Outline
 {
-    private readonly HashSet<Spot> _open, _built;
+    private readonly HashSet<Spot> _open;
 
     /// <param name="open">All places, built or not.</param>
-    public Outline(IEnumerable<Spot> open, IEnumerable<Spot> built)
+    public Outline(IEnumerable<Spot> open)
     {
-        (_open, _built) = ([.. open], [.. built]);
+        _open = [.. open];
         First = _open.Min(place => place.Column);
         Last = _open.Max(place => place.Column);
         Storeys = [.. _open.Select(place => place.Floor).Distinct().OrderDescending()];
     }
 
-    public Outline(Seq<RoomView> rooms) : this(rooms.Select(room => room.Where), rooms.Where(room => room.Building is not null).Select(room => room.Where)) { }
+    public Outline(Seq<RoomView> rooms) : this(rooms.Select(room => room.Where)) { }
 
     public int First { get; }
     public int Last { get; }
@@ -29,16 +29,12 @@ public sealed class Outline
     public IReadOnlyList<int> Storeys { get; }
 
     public bool HasFloor(int column, int storey) => _open.Contains(new(column, storey));
-    public bool HasRoom(int column, int storey) => _built.Contains(new(column, storey));
 
-    /// <summary>It stands between walls.</summary>
-    public bool HasWalls(int column, int storey) => HasFloor(column, storey) && (storey < 0 || HasRoom(column, storey) || HasFloor(column, storey + 1));
-
-    /// <summary>The highest storey with walls in a column; -1 where nothing stands on the ground.</summary>
+    /// <summary>The highest storey of a column; -1 where nothing stands on the ground.</summary>
     public int Top(int column)
     {
         int top = -1;
-        while (HasWalls(column, top + 1)) top++;
+        while (HasFloor(column, top + 1)) top++;
         return top;
     }
 
@@ -48,15 +44,13 @@ public sealed class Outline
         for (int first = First; first <= Last;)
         {
             int storey = Top(first), last = first;
-            if (IsRoofed(first))
+            if (storey >= 0)
             {
-                while (last < Last && Top(last + 1) == storey && IsRoofed(last + 1)) last++;
+                while (last < Last && Top(last + 1) == storey) last++;
                 yield return (first, last - first + 1, storey);
             }
             first = last + 1;
         }
-
-        bool IsRoofed(int column) => Top(column) >= 0 && HasRoom(column, Top(column));
     }
 
     /// <summary>A number from 0 to 1 that is always the same for the same place, so that a fort looks the same each time.</summary>

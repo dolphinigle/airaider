@@ -2,7 +2,7 @@
 """The goals and the awards (after fort.py, factions.py, items.py, epithets.py, prestige.py):
 
     content/records/goal-families.json   the 15 subjects, and when each opens
-    content/records/goals.json           61 goals with 186 steps: what each waits for, and where its button leads
+    content/records/goals.json           63 goals with 192 steps: what each waits for, and where its button leads
     content/records/awards.json          the eight of a year
     content/text/en/records/...          their words
 
@@ -137,6 +137,7 @@ BOUGHT_FOR_CONTROL = {'for': CONTROLLERS}
 AGAINST_ESCAPES = ['torture-chamber/iron-locks', 'pillory-hall/leg-irons', 'watchtower/patrol-lanterns']
 # Bombs, Scrolls, Coatings or Blessings, of both tiers.
 AGAINST_HARD_ONES = ['arsenal/bomb-bins', 'arsenal/scroll-rack', 'arsenal/weapon-coating-jars', 'arsenal/blessing-bowl']
+ROOM_FOR_A_MORALE_WORKER = ['bathhouse/seat-attendant', 'common-room/seat-entertainer', 'dormitory/seat-maid', 'infirmary/seat-doctor', 'laundry/seat-launderer', 'mess-hall/seat-server', 'tavern/seat-barkeep']
 HAS_CAPTIVE, HAS_THRALL = said('PeopleHere', standing='captive'), said('PeopleHere', standing='thrall')
 
 # One for each step, in their order.
@@ -156,7 +157,7 @@ STEPS = {
     's2': [stands('contracts-office', tier=2), side_quest(sideQuest__asks={'isA': 'AsksGoods'}), side_quest(sideQuest__asks={'isA': 'AsksLoan'}), bought('contracts-office/second-notice-board')],
     's3': [stands('contracts-office', tier=3), [side_quest(), said('DeliveredGoods', tier=3)], side_quest(sideQuest__deal=THERE)],
     'p1': [told('PlaceOpened'), some_stand(EARNERS), somebody_works_in(EARNERS)],
-    'p2': [tier('Obscure'), some_stand(EARNERS, 2), said('OwnBonusAtLeast', share=share(0.05)), stands('gate', tier=2), said('AnUpgradeHoldsPrestige')],
+    'p2': [tier('Obscure'), some_stand(EARNERS, 2), said('OwnBonusAtLeast', share=share(0.05)), said('AnUpgradeHoldsPrestige')],
     'p3': [tier('Familiar'), tier('Popular'), tier('Celebrated'), tier('Legendary')],
     'p4': [tier('Legends Tier 1'), *(not_yet(f'the Prestige tier “Legends Tier {number}” (v6-todo C2)') for number in (2, 3, 4, 5))],
     'i1': [stands('work-yard'), somebody_works_in(['work-yard']), said('MadeGood', good='wood')],
@@ -168,16 +169,18 @@ STEPS = {
     'w1': [some_upgrades('work-toggle', 'need-toggle'), efficiency(0.7, 'gatherers', 'workshops'), efficiency(0.7, 'prestige')],
     'w2': [some_upgrades('work-toggle', 'need-toggle', atLeast=2, inOneBuilding=True), some_upgrades('supplies')],
     'w3': [told('GoldLevelRaised'), efficiency(2.5)],
-    'n1': [said('NeedsServed', whose='merc', atLeast=1), said('NeedsServed', whose='merc', atLeast=3), level('merc', 4)],
+    'n1': [said('NeedsServed', whose='merc', atLeast=1), said('NeedsServed', whose='merc', atLeast=3), level('merc', 2)],
+    'n6': [said('MadeGood', good=good, atLeast=hundredths(10)) for good in ('wood', 'vegetables', 'water')],
     'n2': [[said('SeasonIs', season='autumn'), said('FoodLastsThrough', season='winter')], [told('SeasonTurned'), said('NobodyWentHungryIn', season='winter')]],
-    'n3': [somebody_works_in(MORALE), some_upgrades('need-toggle', **{'for': MORALE}), said('SomeGoodIsOff', whose='merc'), level('merc', 7)],
-    'n4': [level('merc', number) for number in (10, 15, 20)],
+    'n3': [some_upgrades('need-toggle', **{'for': MORALE}), said('NeedsServed', whose='merc', atLeast=5), level('merc', 4)],
+    'n5': [bought(*ROOM_FOR_A_MORALE_WORKER), somebody_works_in(MORALE)],
+    'n4': [level('merc', number) for number in (7, 10, 15, 20)],
     'e1': [opened('recruit'), told('UnitHired')],
     'e7': [stands('inn'), stands('dormitory', rooms=2), manpower(6)],
     'e2': [somebody_works_in(['inn']), said('WishIsSet', about='skill')],
     'e6': [stands('training-ground'), [told('LessonGiven', pupil='A'), a('merc')]],
     'e3': [manpower(number) for number in (10, 20, 30, 40)],
-    'e4': [stands('holiday-room'), [told('WasOnVacation', unit='A'), a('merc')]],
+    'e4': [stands('holiday-room'), stands('holiday-room', tier=2), [told('WasOnVacation', unit='A'), a('merc')]],
     'e5': [stands('mail-room'), told('UnitLeft', by='retired'), told('UnitJoined', **{'from': 'retirement'})],
     'm1': [stands('market'), told('GoodsBought'), stands('market', tier=2)],
     'o1': [told('ChestOpened'), opened('relic')],
@@ -214,12 +217,13 @@ LEADS_TO = {
     'q4': ['building/war-room', 'building/arsenal', 'quests', 'squad'], 'q5': ['building/war-room', 'quests', 'squad'], 'q6': ['build/infirmary', 'building/infirmary', 'items'],
     'q7': ['squad', 'squad'], 'q8': ['quests', 'building/torture-chamber'],
     's1': ['build/contracts-office', 'side-quests'], 's2': ['building/contracts-office', 'side-quests', 'side-quests', 'building/contracts-office'], 's3': ['building/contracts-office', 'side-quests', 'side-quests'],
-    'p1': ['build/prestige', 'build/prestige', 'jobs/prestige'], 'p2': ['prestige', 'build/prestige', 'prestige', 'building/gate', UPGRADES_ARE_AT], 'p3': ['prestige'] * 4, 'p4': ['prestige'] * 5,
+    'p1': ['build/prestige', 'build/prestige', 'jobs/prestige'], 'p2': ['prestige', 'build/prestige', 'prestige', UPGRADES_ARE_AT], 'p3': ['prestige'] * 4, 'p4': ['prestige'] * 5,
     'i1': ['build/gatherers', 'jobs/work-yard', 'week'], 'i4': [UPGRADES_ARE_AT] * 2, 'i3': ['build/workshops', 'goods'], 'i2': [UPGRADES_ARE_AT] * 3,
     'b2': [UPGRADES_ARE_AT, UPGRADES_ARE_AT, 'build/gatherers', UPGRADES_ARE_AT], 'b3': [UPGRADES_ARE_AT] * 3, 'w1': ['toggles'] * 3, 'w2': ['toggles'] * 2, 'w3': [UPGRADES_ARE_AT] * 2,
-    'n1': ['build/morale', 'build/morale', 'morale'], 'n2': ['goods'] * 2, 'n3': ['jobs/morale', UPGRADES_ARE_AT, 'morale', 'morale'], 'n4': ['morale'] * 3,
+    'n1': ['build/morale', 'build/morale', 'morale'], 'n2': ['goods'] * 2, 'n3': [UPGRADES_ARE_AT, 'build/morale', 'morale'], 'n4': ['morale'] * 4,
+    'n5': [UPGRADES_ARE_AT, 'jobs/morale'], 'n6': ['building/work-yard', 'building/farm', 'building/work-yard'],
     'e1': ['fortune', 'recruits'], 'e7': ['build/inn', 'build/dormitory', 'fortune'], 'e2': ['jobs/inn', 'building/inn'], 'e6': ['build/training-ground', 'building/training-ground'], 'e3': ['fortune'] * 4,
-    'e4': ['build/holiday-room', 'building/holiday-room'], 'e5': ['build/mail-room', 'people', 'building/mail-room'],
+    'e4': ['build/holiday-room', 'building/holiday-room', 'building/holiday-room'], 'e5': ['build/mail-room', 'people', 'building/mail-room'],
     'm1': ['build/market', 'building/market', 'building/market'], 'o1': ['fortune'] * 2, 'o2': ['fortune'] * 3, 'r1': ['build/reliquary', 'people'],
     'r2': ['relics', 'relics', 'building/warehouse', 'building/warehouse', 'relics'], 'r3': ['relics'] * 2, 'x1': ['build/warehouse', 'items'],
     'c1': ['build/prison', 'captives'], 'c4': ['build/training-ground', 'building/training-ground', 'building/training-ground'], 'c5': ['people', 'building/training-ground'],
@@ -234,14 +238,16 @@ AN_ORB = [told('ItemGained', item__kind=one) for one in ('reroll-orb', 'exalt-or
 APPEARS = {
     'q6': [told('Wounded'), reached(15)], 'q7': [tier('Recognized')], 'q8': [told('DutyBegan', kind='escaped')], 'q9': [reached(51)], 'q10': [done('i1')],
     's1': [reached(102)], 'p1': [reached(10)], 'p2': [said('PrestigeIsShort')], 'i1': [done('p1')], 'i4': [done('i1')], 'i3': [reached(22)], 'w1': [told('TierRaised')],
-    'n1': [reached(15)], 'n2': [said('SeasonIs', season='autumn')],
-    'e1': [told('FindCame', kind='recruit')], 'e2': [said('SkillIsMissing')], 'e4': [reached(143)], 'e5': [reached(143)], 'e6': [reached(77)], 'e7': [reached(22)],
-    'm1': [reached(25)], 'o1': [any_of(told('FindCame', kind='chest'), told('FindCame', kind='relic'))], 'r1': [reached(34)], 'r2': [any_of(*AN_ORB)], 'x1': [reached(28)],
+    'n1': [reached(15)], 'n6': [done('n1')], 'n3': [done('n6')], 'n5': [reached(77)], 'n2': [said('SeasonIs', season='autumn')],
+    'e1': [told('FindCame', kind='recruit')], 'e2': [said('SkillIsMissing')], 'e4': [reached(271)], 'e5': [reached(143)], 'e6': [reached(77)], 'e7': [reached(22)],
+    'm1': [reached(25)], 'o1': [reached(28)], 'r1': [reached(34)], 'r2': [any_of(*AN_ORB)], 'x1': [reached(28)],
     'c1': [reached(77)], 'c2': [HAS_CAPTIVE], 'c4': [a('captive'), said('HereForWeeks', who='A', weeks=1)], 't1': [HAS_CAPTIVE], 't3': [HAS_THRALL], 't2': [told('XpGained', unit='A', why='full'), a('thrall')],
     'f1': [reached(102)], 'f2': [said('FactionsAreAtOdds')],
 }
 FROM_START = 'q1'
-WINS_NOTHING_YET = set()
+WINS_NOTHING_YET = {'n6'}
+# Told in goals.md, and still without their conditions: folder 5 builds what they are about (D-1103 points 4699 to 4711).
+TO_COME = {'p5', 'e8', 'e9'}
 
 # Title, what is added up, who it is for (events.md, "Eight awards").
 AWARDS = [('Best Fighter', 'damageDealt', None, 'idle', 'damage dealt'), ('Best Worker', 'workDone', 'merc', 'work', 'work done'), ('Best Thrall', 'workDone', 'thrall', 'idle', 'work done'), ('Toughest', 'damageTaken', None, 'angry', 'damage taken'), ('Quick Thinker', 'checksPassed', None, 'talk', 'skill checks passed'),
@@ -249,11 +255,11 @@ AWARDS = [('Best Fighter', 'damageDealt', None, 'idle', 'damage dealt'), ('Best 
 
 
 def goals():
-    wins, names = decorations_won_by('goal'), {path[0]: key(path[1]) for path in PATHS.PATHS}
-    if missing := set(names) ^ set(STEPS) | set(names) ^ set(LEADS_TO) | set(PATHS.APPEAR) ^ set(APPEARS) ^ {FROM_START}:
+    wins, names = decorations_won_by('goal'), {path[0]: key(path[1]) for path in PATHS.PATHS if path[0] not in TO_COME}
+    if missing := set(names) ^ set(STEPS) | set(names) ^ set(LEADS_TO) | set(PATHS.APPEAR) - TO_COME ^ set(APPEARS) ^ {FROM_START}:
         stop(f'goals without their conditions, or conditions without a goal: {sorted(missing)}')
     rows, words, steps_in_all = [], {}, 0
-    for order, (short, name, after, is_hard, in_order, steps) in enumerate(PATHS.PATHS, 1):
+    for order, (short, name, after, is_hard, in_order, steps) in enumerate((path for path in PATHS.PATHS if path[0] in names), 1):
         whens, leads, about = STEPS[short], LEADS_TO[short], PATHS.TOP[short]
         # These come at their moment whatever else is done (point 3186).
         by_moment = short in PATHS.EVENT
@@ -270,9 +276,9 @@ def goals():
         words[names[short]] = {'name': name, **({'about': about} if about else {}), 'step': {row['name']: text for row, (text, _) in zip(made, steps)}}
         if how := {row['name']: how for row, (_, how) in zip(made, steps) if how}:
             words[names[short]]['how'] = how
-    if steps_in_all != 188:
-        stop(f'{steps_in_all} steps, not 188')
-    write_rows('records/goals.json', rows, expect=62)
+    if steps_in_all != 192:
+        stop(f'{steps_in_all} steps, not 192')
+    write_rows('records/goals.json', rows, expect=63)
     write_words('records/goals.json', words)
 
 

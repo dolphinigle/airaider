@@ -61,7 +61,7 @@ public sealed partial class FortPage : Screen<FortPageView>
         _stage.IsPressable = at => _layer == Goes.Build ? _build.CanPress(at) : _stage.RoomAt(at)?.Room.Building is not null;
         _stage.Pressed += Press;
         _stage.Opens = Enter;
-        _build.PictureOf = building => PictureOf(_playing!.Game()!, building);
+        _build.PictureOf = (building, where) => PictureOf(_playing!.Game()!, building, where);
         _build.NeedsRoom += Place;
         _build.Built += building => Built?.Invoke(building);
         _bar = new(kit, goes);
@@ -298,7 +298,7 @@ public sealed partial class FortPage : Screen<FortPageView>
         _panel = null;
         if (_picked is null || _layer != Goes.JobsLayer) _tray.Only = null;
         if (_picked is not { } picked || _playing?.Game() is not { } game) return;
-        string picture = PictureOf(game, picked);
+        string picture = PictureOf(game, picked, game.RoomsOf(picked)[0]);
         if (_layer == Goes.JobsLayer && View.Jobs.FirstOrDefault(plate => plate.Building == picked) is { } jobs)
         {
             _panel = new JobsPanel(_kit, jobs, View.Goods.Makers.FirstOrDefault(maker => maker.Building == picked), picture, game.WorkSum(picked), () => Pick(null), _playing.Inside);
@@ -312,7 +312,7 @@ public sealed partial class FortPage : Screen<FortPageView>
         Place();
     }
 
-    private string PictureOf(Reading game, Key<BuildingKind> building) => _rooms.Of(building, game.Standing(building)?.Tier ?? 1, isBelow: game.RoomsOf(building) is [{ Floor: < 0 }, ..], _stage.View!.Season).Key;
+    private string PictureOf(Reading game, Key<BuildingKind> building, Spot where) => _rooms.Of(building, game.Standing(building)?.Tier ?? 1, isBelow: where.Floor < Spot.Ground, _stage.View!.Season).Key;
 
     private void Light(Key<Good> good) => _toggles.Lit = _toggleGoods.Lit = _toggles.Lit == good ? null : good;
 

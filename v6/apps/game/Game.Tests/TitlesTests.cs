@@ -1,5 +1,6 @@
 using System.Text.Json;
 using Misfits.Core;
+using Misfits.Game.Kit.Pieces;
 using Misfits.Game.Playback.Titles;
 using Misfits.Game.Sound;
 using Misfits.Media;

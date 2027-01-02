@@ -19,6 +19,7 @@ internal sealed partial class FlagCloth : FlagDesign
         Position = place.At - Size * Room;
         Visible = false;
         Look("is_hanging", place.IsHanging);
+        Look("phase", (place.At.X + place.At.Y) % MathF.Tau);
         Show(flag);
     }
 

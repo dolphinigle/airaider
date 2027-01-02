@@ -37,7 +37,7 @@ public sealed class HearingTests
     public void TheSkyIsHiddenByRoomsAndByTheGround()
     {
         Spot[] rooms = [.. from column in new[] { 0, 1 } from floor in new[] { 0, 1, 2 } select new Spot(column, floor)];
-        Outline fort = new(rooms, rooms);
+        Outline fort = new(rooms);
         Assert.True(Hearing.IsUnderARoof(new(100, -1500, 2000, 1000), fort));
         Assert.False(Hearing.IsUnderARoof(new(100, -2600, 2000, 1000), fort));
         Assert.False(Hearing.IsUnderARoof(new(-500, -1500, 2000, 1000), fort));

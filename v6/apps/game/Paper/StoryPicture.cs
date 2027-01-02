@@ -13,7 +13,7 @@ internal sealed partial class StoryPicture : Control
     public const float Under = Feet + CastRow.Under;
     /// <summary>So much of that is their feet.</summary>
     public const float Feet = 12;
-    private const float Frame = 3, PersonHigh = .74f, Over = 14, StampWide = 330;
+    private const float Frame = 3, PersonHigh = .52f, Over = 14, StampWide = 330;
     private readonly PictureBox _picture;
     private readonly CastRow _people;
     private readonly Control? _stamp;

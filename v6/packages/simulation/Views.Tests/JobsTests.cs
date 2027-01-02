@@ -54,6 +54,24 @@ public sealed class JobsTests
         Assert.NotNull(game.Now.PlaceFor(ann, Kitchen).WhyNot);
     }
 
+    /// <summary>Whoever is picked goes, also from a quest, and nobody in their stead (point 4769).</summary>
+    [Fact]
+    public void WhoeverIsPickedMakesRoomAndNobodyElse()
+    {
+        TestGame game = With(Kitchen, 1, new Key<UpgradeKind>("kitchen/seat-cook"));
+        Id<Unit> ann = game.Joins(Standing.Merc, "cooking"), bob = game.Joins(Standing.Merc, "cooking"), cid = game.Joins(Standing.Merc, "cooking");
+        game.Must(new GiveJob(ann, Cook));
+        Assert.Equal(ann, Instead().InPlaceOf); // though a place is free
+        Assert.Null(((GiveJob)game.Now.PlaceFor(cid, Kitchen, ann).Does!).InPlaceOf);
+        game.Must(new GiveJob(bob, Cook));
+        game.Do(change => change.SetDuty(ann, new(DutyKind.OnQuest)));
+        Assert.Equal(ann, game.Now.PlaceFor(cid, Kitchen, ann).Out);
+        game.Must(Instead());
+        Assert.Equal((null, Cook, Cook), (game.Now.SeatOf(ann), game.Now.SeatOf(bob), game.Now.SeatOf(cid)));
+
+        GiveJob Instead() => (GiveJob)game.Now.Candidates(Kitchen, Cook.Job, inPlaceOf: ann).First(one => one.Who.Unit == cid).Does;
+    }
+
     /// <summary>The list of who could work there is made without trying anybody out; it may offer nobody whom the building then refuses, and leave nobody out.</summary>
     [Fact]
     public void WhoCouldWorkThereIsWhomTheBuildingTakes()

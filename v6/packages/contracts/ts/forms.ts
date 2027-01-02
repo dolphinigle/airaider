@@ -169,7 +169,7 @@ export interface EventDealt {
 
 export interface NicknameDealt {
   who: Person;
-  /** None: the name says who they are. */
+  /** None: after twenty years the name says who they are, and never comes from the years (D-1103 point 3281). Then who has to have a life. */
   deed?: string;
   /** What else is true of that deed. */
   alsoTrue?: string;
@@ -227,7 +227,7 @@ export interface Room {
   waits: string;
   /** How each of them looks, front to back. Their names are asked for. */
   foes?: readonly string[];
-  /** What came of it. Who speaks before it does not know it. */
+  /** What came of it. Who speaks before it does not know it. How somebody was felled stands in it as it was done: shot with a bow, stabbed, burned. */
   came?: string;
 }
 

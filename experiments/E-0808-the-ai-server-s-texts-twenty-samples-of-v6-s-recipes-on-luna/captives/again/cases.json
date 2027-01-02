@@ -1,0 +1,136 @@
+[
+  {
+    "name": "Thrall 4: fearful",
+    "kind": "thrall-words",
+    "dealt": {
+      "who": {
+        "name": "Pim Oddwick",
+        "gender": "man",
+        "race": "Catfolk",
+        "archetypes": [
+          "coward"
+        ],
+        "traits": [
+          "Quiet"
+        ],
+        "skills": [
+          "cooking",
+          "tailoring"
+        ],
+        "disposition": "fearful",
+        "background": "Cook",
+        "standing": "thrall"
+      }
+    },
+    "fields": [
+      {
+        "name": "speech",
+        "sort": "text",
+        "longest": 140
+      },
+      {
+        "name": "orders/put-to-bed",
+        "sort": "texts",
+        "longest": 140,
+        "most": 1
+      },
+      {
+        "name": "skill/everyday-remark",
+        "sort": "texts",
+        "longest": 140,
+        "most": 2
+      },
+      {
+        "name": "skill/given-a-relic",
+        "sort": "texts",
+        "longest": 140,
+        "most": 2
+      },
+      {
+        "name": "skill/own-page",
+        "sort": "texts",
+        "longest": 140,
+        "most": 2
+      },
+      {
+        "name": "skill/put-to-work",
+        "sort": "texts",
+        "longest": 140,
+        "most": 2
+      },
+      {
+        "name": "skill/sent-on-a-quest",
+        "sort": "texts",
+        "longest": 140,
+        "most": 2
+      }
+    ]
+  },
+  {
+    "name": "Thrall 5: cheerful",
+    "kind": "thrall-words",
+    "dealt": {
+      "who": {
+        "name": "Ragnild Torv",
+        "gender": "woman",
+        "race": "Northerner",
+        "archetypes": [
+          "team-mom-dad"
+        ],
+        "traits": [
+          "Kind"
+        ],
+        "skills": [
+          "mining",
+          "leading people"
+        ],
+        "disposition": "cheerful-survivor",
+        "background": "Miner",
+        "standing": "thrall"
+      }
+    },
+    "fields": [
+      {
+        "name": "speech",
+        "sort": "text",
+        "longest": 140
+      },
+      {
+        "name": "orders/put-to-bed",
+        "sort": "texts",
+        "longest": 140,
+        "most": 1
+      },
+      {
+        "name": "skill/everyday-remark",
+        "sort": "texts",
+        "longest": 140,
+        "most": 2
+      },
+      {
+        "name": "skill/given-a-relic",
+        "sort": "texts",
+        "longest": 140,
+        "most": 2
+      },
+      {
+        "name": "skill/own-page",
+        "sort": "texts",
+        "longest": 140,
+        "most": 2
+      },
+      {
+        "name": "skill/put-to-work",
+        "sort": "texts",
+        "longest": 140,
+        "most": 2
+      },
+      {
+        "name": "skill/sent-on-a-quest",
+        "sort": "texts",
+        "longest": 140,
+        "most": 2
+      }
+    ]
+  }
+]

@@ -17,7 +17,7 @@
           "$ref": "people#/$defs/Person"
         },
         "deed": {
-          "description": "None: the name says who they are.",
+          "description": "None: after twenty years the name says who they are, and never comes from the years (D-1103 point 3281). Then who has to have a life.",
           "type": "string",
           "maxLength": 300
         },

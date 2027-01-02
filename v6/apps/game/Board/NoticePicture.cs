@@ -13,19 +13,20 @@ namespace Misfits.Game.Board;
 internal sealed partial class NoticePicture : Control
 {
     private const float Floor = .945f, TallPerson = .62f, PersonTall = 175;
-    // Its leader in the middle and before the others.
-    private static readonly float[] Along = [.5f, .24f, .77f, .9f];
+    private const int Most = 4;
 
-    /// <param name="along">Where each of them stands, as shares of the width. None: in the middle.</param>
+    /// <param name="along">Where each of them stands, as shares of the width, their leader first. None: evenly apart.</param>
     public NoticePicture(KitTools kit, RoomOnNotice where, Seq<Key<Fight.Enemy>> foes, Key<Season> season, Vector2 size, float sharpness, float[]? along = null)
     {
-        float[] places = along ?? Along;
+        // However many there are, they share the whole width evenly (D-1103 point 4717); their leader stands nearest the middle, and before the others.
+        int many = Math.Min(along?.Length ?? Most, foes.Count);
+        float[] places = along ?? [.. Enumerable.Range(0, many).Select(place => (place + .5f) / many).OrderBy(along => Math.Abs(along - .5f))];
         (ClipContents, MouseFilter, Size, CustomMinimumSize) = (true, MouseFilterEnum.Ignore, size, size);
         SkyPicture sky = new(kit.Pictures, kit.Tables, season);
         sky.Look(size, sharpness);
         AddChild(sky);
         AddChild(new PictureBox(kit, RoomOf(kit, where, season), fills: true) { Size = size });
-        foreach ((int number, Key<Fight.Enemy> drawn) in foes.Take(places.Length).Index().Reverse())
+        foreach ((int number, Key<Fight.Enemy> drawn) in foes.Take(many).Index().Reverse())
             AddChild(new Actor(kit, $"enemies/{drawn.Name}", number, size.Y * TallPerson / PersonTall, looksLeft: true, sharpness) { Position = new(size.X * places[number], size.Y * Floor), ProcessMode = ProcessModeEnum.Disabled });
     }
 

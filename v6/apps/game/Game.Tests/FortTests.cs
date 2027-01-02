@@ -18,15 +18,15 @@ public sealed class FortTests
         public MediaFile? Find(string key) => new(0, 0, () => Encoding.UTF8.GetBytes("{\"pieces\": {" + string.Join(", ", key.EndsWith("/shared", StringComparison.Ordinal) ? [] : Roofs) + "}}"));
     }
 
-    /// <summary>A fort drawn with letters, the top storey first, # a room and o an empty place; the last lines after "-" lie under the ground.</summary>
+    /// <summary>A fort drawn with letters, the top storey first; the last lines after "-" lie under the ground.</summary>
     private static Outline Built(params string[] lines)
     {
         int ground = Array.IndexOf(lines, "-") is var at and >= 0 ? at - 1 : lines.Length - 1;
         Spot[] all = [.. from line in lines.Where(line => line != "-").Index()
                          from room in line.Item.Index()
-                         where room.Item is '#' or 'o'
+                         where room.Item == '#'
                          select new Spot(room.Index, ground - line.Index)];
-        return new(all, all.Where(where => lines.Where(line => line != "-").ElementAt(ground - where.Floor)[where.Column] == '#'));
+        return new(all);
     }
 
     private static IReadOnlyList<Roof> RoofsOf(Outline outline) => Roofs.Of(outline, new(new Tables(new OneTier()), 3, hasSnow: false));
@@ -58,9 +58,6 @@ public sealed class FortTests
 
     [Fact]
     public void ACellarHasNoRoof() => Assert.Equal([1, 1], RoofsOf(Built("# #", "-", "###")).Select(roof => roof.Count));
-
-    [Fact]
-    public void AnEmptyPlaceHasAFloorButNoRoof() => Assert.Equal([1], RoofsOf(Built("#o")).Select(roof => roof.Count));
 
     [Fact]
     public void OneWalksByTheStairs()

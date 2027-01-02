@@ -67,7 +67,7 @@
     { "set": "places", "group": "fort", "from": [
       { "folder": "assets/fort", "files": "(t\\d|shared)/kit\\.json", "key": "places/fort/$1" },
       { "folder": "assets/fort/rooms", "files": "(rooms|effects)\\.json", "key": "places/fort/$1" },
-      { "folder": "assets/quests", "files": "(effects|curio-sizes)\\.json", "key": "places/quests/$1" },
+      { "folder": "assets/quests", "files": "(effects|curio-sizes|curio-edges)\\.json", "key": "places/quests/$1" },
       { "folder": "assets/foyers", "files": "(effects)\\.json", "key": "places/foyers/$1" },
       { "folder": "assets/decorations", "files": "(decorations)\\.json", "key": "places/$1" },
       { "folder": "assets/paper-screens/year", "files": "(frames)\\.json", "key": "places/paper/$1" },

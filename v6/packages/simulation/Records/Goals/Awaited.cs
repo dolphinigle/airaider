@@ -52,7 +52,7 @@ internal static class Waiting
         if (goals.Count == Counting.FromNowOn) change.Set(RecordState.Goals, goals with { Count = Counting.Yes });
         foreach (Awaited one in change.Now.Get(StillToSee))
             if (change.Now.Get(IsSo, one)) one.Comes(change);
-        change.OpenACard();
+        change.OpenCards();
     }
 
     private static IEnumerable<Awaited> All(Reading reading) =>

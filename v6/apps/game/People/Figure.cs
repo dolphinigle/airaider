@@ -109,11 +109,9 @@ public sealed partial class Figure : Control
             (_scale, Position, Scale, Material, Visible) = (scale, at, new(scale, scale), material, true);
             material.SetShaderParameter("box", new Vector4(box.Position.X, box.Position.Y, box.Size.X, box.Size.Y));
             material.SetShaderParameter("area", new Vector4(_area.Position.X, _area.Position.Y, _area.Size.X, _area.Size.Y));
-            if (_of != of)
-            {
-                _of = of;
-                if (IsInsideTree()) Take();
-            }
+            bool isAnother = _of != of;
+            _of = of;
+            if (IsInsideTree()) Look(isAnother);
             Fill();
         }
 
@@ -128,15 +126,25 @@ public sealed partial class Figure : Control
         private void Take()
         {
             LetGo();
-            if (_of is null) return;
+            // Whoever has no size yet takes none, or a copy that is far too small is fetched for nothing.
+            if (_of is null || _scale <= 0) return;
             _picture = Hold(_of.Key);
             _follows = _of.Follows is { } follows ? Hold(follows) : null;
             Fill();
         }
 
+        /// <summary>The same drawing larger than before needs a sharper copy of its picture.</summary>
+        private void Look(bool isAnother)
+        {
+            if (isAnother || _picture is null) Take();
+            else foreach (Picture held in new[] { _picture, _follows }.OfType<Picture>()) held.Drawn = OnTheScreen;
+        }
+
+        private float OnTheScreen => _scale * GetViewport().GetStretchTransform().Scale.X;
+
         private Picture Hold(string key)
         {
-            Picture held = _kit.Pictures.Show(key, _scale * GetViewport().GetStretchTransform().Scale.X);
+            Picture held = _kit.Pictures.Show(key, OnTheScreen);
             held.Changed += Fill;
             return held;
         }

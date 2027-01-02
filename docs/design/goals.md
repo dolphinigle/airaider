@@ -205,7 +205,7 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 "Morale is needed to level up. Serving needs increases it."
 - Serve any need of your mercs. *Build the Mess Hall, Taproom or Wash House.*
 - Serve three needs of your mercs
-- Get a merc to level 4
+- Get a merc to level 2
 
 **Goods for your needs**: after Introduction to Morale; any order. Appears: when “Introduction to Morale” is done.
 "Serving needs uses up goods every week. You can produce these goods in your own buildings."
@@ -218,11 +218,11 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 1. Store enough food before winter
 1. Get through winter with nobody hungry
 
-**A better life**: after Introduction to Morale and The first upgrades; any order.
-"Every new good you serve increases Morale. Turn a good off to save it."
-- Unlock a new good that serves a need
-- Stop serving one good to your mercs
-- Get a merc to level 7
+**A better life**: after Goods for your needs; any order. Appears: when “Goods for your needs” is done.
+"Every new good you serve increases Morale. Higher levels need more of it."
+- Unlock a new good in a Morale building. *For example, buy “Fruit Basket” in the Mess Hall. Then produce fruit in the Farm.*
+- Serve five needs of your mercs
+- Get a merc to level 4
 
 **Morale workers**: from 77 Prestige; in order. Appears: when you reach 77 Prestige.
 "A worker in a Morale building raises the Morale of everybody it serves. Only buildings of tier II and higher have room for one."
@@ -230,6 +230,7 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 1. Assign a worker to a Morale building
 
 **Rising higher** (hard): after A better life; in order.
+1. Get a merc to level 7
 1. Get a merc to level 10
 1. Get a merc to level 15
 1. Get a merc to level 20

@@ -40,8 +40,8 @@ internal abstract partial class LargePaper : PersonPaper
             _splash.Size = new(MathF.Round(splash.Size.Y / Shape), splash.Size.Y);
             _splash.Position = splash.Position + new Vector2(MathF.Round((splash.Size.X - _splash.Size.X) / 2), 0);
         }
-        Stamp(person, splash);
         Rect2 band = new(splash.Position.X, splash.End.Y - Band, splash.Size.X, Band);
+        Stamp(person, splash, corner: band.Position + new Vector2(band.Size.X - 14, -10));
         Between.Frame(band, Colours.Shade with { A = .74f }, Colors.Transparent, 0, 0);
         Over.Disc(LevelOf(person), band.Position + new Vector2(52, 52), 34);
         float left = band.Position.X + 102;
@@ -53,6 +53,6 @@ internal abstract partial class LargePaper : PersonPaper
         if (hasPlace && person.Captive is null) Place(person, words, 22, on: Between, light: true);
         else Between.Text(Say(Line.Of("people/who", ("people", Line.Of($"units/peoples/{person.People}/name")), ("gender", person.Gender == Units.Gender.Man ? Line.Of("people/man") : Line.Of("people/woman")))), words, 22, Colours.OnDark, Weight.Bold);
         Between.Ruler(new(left, band.Position.Y + 101, splash.End.X - left - 28, 10), person.ToNext, Colours.Rarity(5));
-        if (person.IsHurt) Sign(Signs.Is + "hurt", Line.Of("people/hurt"), new(splash.End.X - 62, band.Position.Y - 60, 50, 50));
+        if (person.IsHurt) Sign(Signs.Is + "hurt", Line.Of("people/hurt"), new(person.Stamp is null ? splash.End.X - 62 : splash.Position.X + 12, band.Position.Y - 60, 50, 50));
     }
 }

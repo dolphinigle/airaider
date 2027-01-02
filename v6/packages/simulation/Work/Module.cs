@@ -42,7 +42,7 @@ public sealed class WorkModule : Module
         to.Part(WorkState.Beds.Table);
         to.Part(WorkState.Paintings.Table);
         to.Part(WorkState.Done.Table);
-        to.Part(WorkState.Firsts.Table);
+        to.Part(WorkState.MadeSoFar.Table);
         to.Stat(Manpower);
         to.Stat(UnitWork);
         to.Stat(Effectiveness);
@@ -62,7 +62,7 @@ public sealed class WorkModule : Module
         to.Fact<TreatmentUnpaid>();
         to.Condition<ManpowerAtLeast>((reading, asked, _) => reading.ManpowerLimit().Total >= asked.Limit);
         to.Condition<ManpowerIsUsed>((reading, asked, _) => reading.ManpowerAtWork() >= asked.AtLeast);
-        to.Condition<MadeGood>((reading, asked, _) => reading.EverMade(asked.Good));
+        to.Condition<MadeGood>((reading, asked, _) => reading.MadeInAll(asked.Good) is var made && made > Amount.Zero && made >= (asked.AtLeast ?? Amount.Zero));
         to.Condition<MadeGoodOfTier>((reading, asked, _) => reading.Defs<Good>().Any(good => good.Tier >= asked.Tier && reading.EverMade(good.Key)));
         to.Condition<MadeGoodOutOfAnother>((reading, _, _) => reading.Defs<Recipe>().Any(recipe => recipe.From.Count > 0 && reading.GoodOf(recipe.Makes) is { } good && reading.EverMade(good.Key)));
         Seating.Add(to);

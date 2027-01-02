@@ -17,7 +17,7 @@ namespace Misfits.Game.Gallery;
 /// </summary>
 internal static class KitGallery
 {
-    private const int FramesToSettle = 8;
+    private const int FramesToSettle = 8, LongestName = 200;
 
     /// <param name="views">What to show, with commas between.</param>
     /// <param name="folder">Takes a picture of each into this folder, and ends. Null: shows the first and stays open.</param>
@@ -32,7 +32,7 @@ internal static class KitGallery
             else if (view.StartsWith("effects", StringComparison.Ordinal)) open.Open(EffectTrial.Of(kit, view), Layer.Page);
             else if (view.StartsWith("quest", StringComparison.Ordinal)) open.Open(QuestTrial.Of(kit, view, open.CloseTop), Layer.Page);
             else if (view == "sides") open.Open(SidePapers.Of(kit), Layer.Page);
-            else if (view.Split('@')[0] is "board" or "squad" or "squad-client" or "items" or "send" or "send-soft" || view.StartsWith("side-", StringComparison.Ordinal)) isKnown = BoardTrial.Open(kit, open, view);
+            else if (view.Split('@')[0] is "board" or "board-help" or "squad" or "squad-client" or "items" or "send" or "send-soft" || view.StartsWith("side-", StringComparison.Ordinal)) isKnown = BoardTrial.Open(kit, open, view);
             else if (view.StartsWith("report", StringComparison.Ordinal)) PaperTrial.OpenReport(kit, open, view);
             else if (view.StartsWith("paper", StringComparison.Ordinal)) PaperTrial.Open(kit, open, view);
             else if (view.StartsWith("retired", StringComparison.Ordinal)) RetiredTrial.Open(kit, open, view);
@@ -45,6 +45,7 @@ internal static class KitGallery
             else if (view.StartsWith("topic-", StringComparison.Ordinal)) NumbersTrial.OpenTopic(kit, open, view);
             else if (view.StartsWith("end-week", StringComparison.Ordinal)) NumbersTrial.OpenEndWeek(kit, open, view);
             else if (view.StartsWith("teaching", StringComparison.Ordinal)) TeachingTrial.Open(kit, open, view);
+            else if (view.StartsWith("chooses:", StringComparison.Ordinal)) InsideTrial.Open(kit, open, view);
             else if (view.StartsWith("captives", StringComparison.Ordinal)) CaptivesTrial.Open(kit, open, view);
             else if (view.StartsWith("fortune", StringComparison.Ordinal)) FortuneTrial.Open(kit, open, view);
             else if (view.StartsWith("reveal", StringComparison.Ordinal)) RevealTrial.Open(kit, open, view);
@@ -62,7 +63,7 @@ internal static class KitGallery
             // What has just come may ask for more.
             for (int calm = 0; calm < FramesToSettle; calm += kit.Turns.IsIdle && kit.Pictures.IsComplete && isKnown() ? 1 : 0) await on.ToSignal(on.GetTree(), SceneTree.SignalName.ProcessFrame);
             RenderingServer.ForceDraw();
-            on.GetViewport().GetTexture().GetImage().SavePng(Path.Combine(folder, view + (kit.Book.IsStretched ? "-long.png" : ".png")));
+            on.GetViewport().GetTexture().GetImage().SavePng(Path.Combine(folder, view[..Math.Min(view.Length, LongestName)] + (kit.Book.IsStretched ? "-long.png" : ".png")));
         }
         on.GetTree().Quit();
     }

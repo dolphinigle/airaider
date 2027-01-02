@@ -143,7 +143,7 @@ public static class JobsShown
         Seat seat = new(building, job);
         Job asks = reading.JobOf(seat)!;
         return reading.Roster().Where(person => reading.SeatOf(person.Unit) != seat && (asks.IsWork ? reading.WhyNotHeld(person.Unit) is null : !reading.IsAway(person.Unit)))
-            .Select(person => (person, Way: BestWay(reading, person.Unit, building, inPlaceOf, job))).Where(one => one.Way is not null)
+            .Select(person => (person, Way: BestWay(reading, person.Unit, building, inPlaceOf, ontoGoes: true, job))).Where(one => one.Way is not null)
             .Select(one => (one.person, one.Way, Skill: one.person.Skills.FirstOrDefault(own => own.Skill == asks.Skill)))
             // As people look for somebody (point 1436): the level first, then how far it can go, then what it comes to here.
             .OrderByDescending(one => one.Skill?.Own ?? 0).ThenByDescending(one => one.Skill?.Star.Halves ?? 0).ThenByDescending(one => one.Way!.Value.Work).ThenBy(one => one.person.Unit)
@@ -158,29 +158,33 @@ public static class JobsShown
         reading.WhyOnTheRun(unit)?.Why ?? (reading.IsAway(unit) ? Line.Of("fort-page/hand/away") : reading.IsPatient(unit) || reading.IsLaidUp(unit) ? Line.Of("fort-page/hand/healing") : null);
 
     /// <summary>The place in a building where they get most done, and how much that is. None: it has none for them, or they are there.</summary>
-    private static (GiveJob Does, Amount Work)? BestWay(Reading reading, Id<Unit> unit, Key<BuildingKind> building, Id<Unit>? onto = null, string? only = null)
+    private static (GiveJob Does, Amount Work)? BestWay(Reading reading, Id<Unit> unit, Key<BuildingKind> building, Id<Unit>? onto = null, bool ontoGoes = false, string? only = null)
     {
         if (reading.SeatOf(unit)?.Building == building && (onto is null || onto == unit)) return null;
         (GiveJob Does, Amount Work)? best = null;
         foreach (Job job in reading.Def(building).Jobs.Where(job => (only is null || job.Name == only) && reading.Seats(building, job) > 0))
         {
             Seat seat = new(building, job.Name);
-            if (reading.WhyCantWork(unit, seat) is not null || WayInto(reading, unit, seat, onto) is not { } give) continue;
+            if (reading.WhyCantWork(unit, seat) is not null || WayInto(reading, unit, seat, onto, ontoGoes) is not { } give) continue;
             Amount work = job.Skill is { } skill ? reading.WorkIn(unit, building, skill).Total : Amount.Zero;
             if (best is null || work > best.Value.Work) best = (give, work);
         }
         return best;
     }
 
-    private static GiveJob? WayInto(Reading reading, Id<Unit> unit, Seat seat, Id<Unit>? onto) =>
-        reading.SeatOf(unit) == seat || WhoMakesRoom(reading, unit, seat, onto) is not (true, var other) ? null : new(unit, seat) { InPlaceOf = other };
+    private static GiveJob? WayInto(Reading reading, Id<Unit> unit, Seat seat, Id<Unit>? onto, bool ontoGoes = false) =>
+        reading.SeatOf(unit) == seat || WhoMakesRoom(reading, unit, seat, onto, ontoGoes) is not (true, var other) ? null : new(unit, seat) { InPlaceOf = other };
 
-    /// <summary>A free place goes before pushing somebody out; else whoever does least goes. On a worker who can take the other's place, the two change.</summary>
+    /// <summary>
+    /// A free place goes before pushing somebody out; else whoever does least goes. On a worker who can take the other's place, the two change. Whoever was
+    /// picked goes themselves or nobody does, also while they are on a quest (point 4769).
+    /// </summary>
+    /// <param name="ontoGoes">It was asked who comes in their place, so they go though another place is free.</param>
     /// <returns>That nobody can come, where everybody is away.</returns>
-    private static (bool CanCome, Id<Unit>? Other) WhoMakesRoom(Reading reading, Id<Unit> unit, Seat seat, Id<Unit>? onto)
+    private static (bool CanCome, Id<Unit>? Other) WhoMakesRoom(Reading reading, Id<Unit> unit, Seat seat, Id<Unit>? onto, bool ontoGoes)
     {
         bool isFree = reading.FreeSeats(seat) > 0;
-        if (onto is { } under && reading.SeatOf(under) == seat && !reading.IsAway(under) && (!isFree || reading.SeatOf(unit) is { } old && reading.WhyCantWork(under, old) is null)) return (true, under);
+        if (onto is { } under && reading.SeatOf(under) == seat && (ontoGoes || !isFree || reading.SeatOf(unit) is { } old && reading.WhyCantWork(under, old) is null)) return (true, under);
         if (isFree) return (true, null);
         if (reading.JobOf(seat)!.Skill is not { } skill) return (false, null);
         Seq<Id<Unit>> there = reading.Sitting(seat).Where(one => !reading.IsAway(one)).OrderBy(one => reading.WorkOf(one, seat.Building, skill)).ToSeq();

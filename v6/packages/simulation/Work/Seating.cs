@@ -66,9 +66,9 @@ public static class Seating
     /// <summary>Mercs and thralls who could do something and have nothing to do.</summary>
     public static Seq<Id<Unit>> WithoutJob(this Reading reading) => reading.Here().Where(unit => IsIdle(reading, unit)).ToSeq();
 
-    /// <summary>The skill nobody has for the work of this building, before it is built. Nothing, when somebody could do it, busy or not.</summary>
+    /// <summary>The skill nobody has for the work of this building, also before it is built. Nothing, when somebody could do it, busy or not, or nobody can work there yet.</summary>
     public static Key<Skill>? MissingSkill(this Reading reading, Key<BuildingKind> building) => reading.Def(building).Jobs
-        .Where(job => job.IsWork && !reading.IsEverybodys(job) && !reading.Here().Any(unit => reading.WhyUnfit(unit, job) is null))
+        .Where(job => job.IsWork && reading.SeatsNowOrAtFirst(building, job) > 0 && !reading.IsEverybodys(job) && !reading.Here().Any(unit => reading.WhyUnfit(unit, job) is null))
         .Select(job => job.Skill).FirstOrDefault();
 
     internal static void Add(Registry to)

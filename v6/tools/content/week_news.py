@@ -202,12 +202,15 @@ KINDS = {
     'The new year': ('new-year', 'always', lambda row: [told('WeekTurned'), {'FirstWeekOfYear': {}}]),
 }
 
+# Its stories say "our first quest", not "our first easy one" (D-1103 point 4760).
+THE_VERY_FIRST_WIN = 'n0450'
+
 
 def news(row):
     kind, _, after = KINDS[row['row']]
     cast = of.asked_of({**row, 'when': []})[2]
     return {
-        'key': row['id'], 'kind': kind, 'star': star(row['star']), 'after': after(row), 'cast': cast,
+        'key': row['id'], 'kind': kind, 'star': star(row['star']), 'isOfTheVeryFirst': row['id'] == THE_VERY_FIRST_WIN, 'after': after(row), 'cast': cast,
         'romantic': [part.lower() for part in ROMANCE['roles'].get(row['id'], '') if part.lower() in cast], 'stories': [story(card) for card in row['cards']],
     }
 

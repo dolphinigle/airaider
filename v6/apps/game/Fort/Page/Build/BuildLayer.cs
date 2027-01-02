@@ -73,8 +73,8 @@ internal sealed partial class BuildLayer : Control
     public static float NowHigh => WhatNow.High;
     internal string? SaysNow => _now.Said;
 
-    /// <summary>A building as it will look where it stands.</summary>
-    public Func<Key<BuildingKind>, string>? PictureOf { private get; set; }
+    /// <summary>A building as it will look at this place.</summary>
+    public Func<Key<BuildingKind>, Spot, string>? PictureOf { private get; set; }
 
     /// <summary>Where the panel begins from the top.</summary>
     public float PanelTop { private get; set; }
@@ -241,8 +241,15 @@ internal sealed partial class BuildLayer : Control
             Lay();
         }
         // What was missing came with it.
-        if (((does as BuyMissing)?.For ?? does) is Misfits.Fort.Build build) _coming.Begin(Coming.Building, build.Where, PictureOf?.Invoke(build.Building) ?? "", () => Built?.Invoke(build.Building));
-        else _kit.Sound(SoundOf(does));
+        switch ((does as BuyMissing)?.For ?? does)
+        {
+            case Misfits.Fort.Build build: Comes(build.Building, build.Where, () => Built?.Invoke(build.Building)); break;
+            // One more of what stands comes the same way, and there is no more to say about it.
+            case AddRoom room: Comes(room.Building, room.Where, () => { }); break;
+            default: _kit.Sound(SoundOf(does)); break;
+        }
+
+        void Comes(Key<BuildingKind> building, Spot where, Action over) => _coming.Begin(Coming.Building, where, PictureOf?.Invoke(building, where) ?? "", over);
     }
 
     private static string SoundOf(Command does) => does switch

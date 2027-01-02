@@ -9,7 +9,7 @@ namespace Misfits.Game.Fort.Page.Inside;
 
 /// <summary>
 /// The tiles of a building. With a good in hand as brush one paints by pressing and by drawing over them (point 2484); without one, a press takes up what the
-/// tile is painted with, or carries it off to where it is wanted. After the last stands the one that can be bought, before it as many pale ones as the work of its people would fill.
+/// tile is painted with, or carries it off to where it is wanted. After the last stands the one that can be bought, and after that as many pale ones as the work of its people would fill besides.
 /// </summary>
 internal sealed partial class TileGrid : Control
 {
@@ -71,8 +71,7 @@ internal sealed partial class TileGrid : Control
                 Fill(own);
             });
         }
-        int after = seen + GhostsOf(view, seen), places = plan.OnAPage;
-        _forSale.Show(view, after < places && first + seen == view.Tiles.Count ? plan.Tile(after) : null);
+        _forSale.Show(view, seen < plan.OnAPage && first + seen == view.Tiles.Count ? plan.Tile(seen) : null);
         QueueRedraw();
     }
 
@@ -83,14 +82,14 @@ internal sealed partial class TileGrid : Control
         cell.Show(tile, tile.Brush is { } brush ? _faces[brush] : null, _skill, !ShadesOthers || Brush is null ? TileCell.Light.AsUsual : tile.Brush == Brush ? TileCell.Light.Picked : TileCell.Light.InTheShade);
     }
 
-    // As far as the page has places, with one left for what can be bought.
+    // As far as the page has places after the one that can be bought.
     private int GhostsOf(GridView view, int seen) => _first + seen < view.Tiles.Count ? 0 : Math.Clamp(view.Ghosts - 1, 0, Math.Max(0, _plan!.OnAPage - seen - 1));
 
     public override void _Draw()
     {
         if (_view is not { } view || _plan is not { } plan) return;
         int seen = Math.Clamp(view.Tiles.Count - _first, 0, plan.OnAPage), ghosts = GhostsOf(view, seen);
-        for (int at = 0; at < ghosts; at++) Dashed.Draw(this, plan.Tile(seen + at).Grow(-2), Colours.Faint with { A = .6f });
+        for (int at = 0; at < ghosts; at++) Dashed.Draw(this, plan.Tile(seen + 1 + at).Grow(-2), Colours.Faint with { A = .6f });
         if (HasFocus(true) && _under is { } under) DrawRect(plan.Tile(under).Grow(3), Colours.Focus, false, 3);
     }
 

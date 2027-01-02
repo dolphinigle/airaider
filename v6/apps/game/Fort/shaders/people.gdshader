@@ -1,14 +1,13 @@
-// Somebody in the fort: they breathe, their shadow falls on the wall behind them, and a warm light round them makes them stand out from their room. All in
-// one drawing, so that shadow and light breathe with them. How strong each is: as many soft copies laid over each other as there are taps here.
+// Somebody in the fort: they breathe, and a warm light round them makes them stand out from their room. All in
+// one drawing, so that the light breathes with them. How strong each is: as many soft copies laid over each other as there are taps here.
 shader_type canvas_item;
 
 #include "res://People/breath.gdshaderinc"
 #include "res://People/bend.gdshaderinc"
 
 uniform float fort;                 // how many points of the drawing a unit of the fort has
-uniform float side = 1.0;           // -1: the drawing is mirrored, so that the shadow still falls to the same side
 
-const vec3 DARK = vec3(0.086, 0.039, 0.118), WARM = vec3(1.0, 0.769, 0.439), BRIGHT = vec3(1.0, 0.941, 0.8);
+const vec3 WARM = vec3(1.0, 0.769, 0.439), BRIGHT = vec3(1.0, 0.941, 0.8);
 
 varying flat vec4 ink;
 
@@ -42,14 +41,11 @@ void fragment() {
 	picture.a *= within(at);
 	vec4 seen = vec4(1.0 - (1.0 - picture.rgb) * (1.0 - 0.24 * picture.rgb), picture.a);
 	if (picture.a < 0.99) {
-		float shadow, warm, bright;
-		vec2 behind = q - vec2(46.0 * side, -6.0) * fort;
-		AROUND(shadow, behind, 14.0 * fort, 6, 0.5)
+		float warm, bright;
 		AROUND(warm, q, 11.0 * fort, 10, 0.34)
 		AROUND(bright, q, 4.0 * fort, 8, 0.8)
 		// From back to front: each laid over what is there, colours multiplied by how much is covered.
-		vec4 sum = vec4(DARK * shadow, shadow);
-		sum = vec4(WARM * warm, warm) + sum * (1.0 - warm);
+		vec4 sum = vec4(WARM * warm, warm);
 		sum = vec4(BRIGHT * bright, bright) + sum * (1.0 - bright);
 		sum = vec4(seen.rgb * seen.a, seen.a) + sum * (1.0 - seen.a);
 		seen = vec4(sum.rgb / max(sum.a, 0.001), sum.a);

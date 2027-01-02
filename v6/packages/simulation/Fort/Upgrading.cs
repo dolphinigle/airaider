@@ -46,6 +46,9 @@ public static class Upgrading
     /// <summary>Those that use their good up this week, if it is there.</summary>
     public static Seq<Upgrade> RunningToggles(this Reading reading, Key<BuildingKind> building) => reading.UpgradesOf(building).Where(upgrade => upgrade.Toggle is { Runs: true }).ToSeq();
 
+    /// <summary>Those it has, or will have on the day it is built.</summary>
+    public static int SeatsNowOrAtFirst(this Reading reading, Key<BuildingKind> building, Job job) => reading.Standing(building) is null ? job.Seats : reading.Seats(building, job);
+
     /// <summary>How many can do this job here.</summary>
     public static int Seats(this Reading reading, Key<BuildingKind> building, Job job) => reading.Standing(building) is null ? 0
         : job.Seats + reading.UpgradesOf(building).Where(upgrade => reading.Def(upgrade.Kind).Job == job.Name).Sum(upgrade => upgrade.Copies);

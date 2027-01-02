@@ -86,12 +86,9 @@ public sealed partial class FortLayout
         if (onGround.Count == 0) return;
         float left = onGround[0] * Column, right = (onGround[^1] + 1) * Column;
         Pole(left - 960);
-        // An open place beside the fort lies before the palisade, so that no gap is left there.
-        List<int> walled = onGround.FindAll(column => _outline.HasWalls(column, 0)) is { Count: > 0 } some ? some : onGround;
-        float from = walled[0] * Column, to = (walled[^1] + 1) * Column;
-        Palisade("pal-wide", from, -1, from - (GateAt - LandEnd));
+        Palisade("pal-wide", left, -1, left - (GateAt - LandEnd));
         // The way into the yard.
-        Palisade("pal-gate", to, 1, GateAt + LandEnd - to);
+        Palisade("pal-gate", right, 1, GateAt + LandEnd - right);
         foreach ((string name, float away, bool isFlipped) in OnTheLeft) Stand(name, left - away, isFlipped);
         foreach ((string name, float away, bool isFlipped) in OnTheRight) Stand(name, right + away, isFlipped);
 

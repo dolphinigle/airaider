@@ -21,8 +21,6 @@ public sealed class RecordsModule : Module
     /// <summary>When everything of the new week has come.</summary>
     public static readonly Step Print = new("the newspaper is printed", Printing.Print, ThrowsDice: true);
 
-    /// <summary>Before anything of the week comes that opens another.</summary>
-    public static readonly Step OpenLateGoals = new("goals' cards that waited open", Following.OpenWhatWaited);
 
     public override void Add(Registry to)
     {

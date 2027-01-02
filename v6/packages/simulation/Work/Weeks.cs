@@ -9,8 +9,11 @@ namespace Misfits.Work;
 /// <summary>The fort has once made a good of this tier, or of a higher one.</summary>
 public sealed record MadeGoodOfTier(int Tier) : Condition;
 
-/// <summary>The fort has once made this good.</summary>
-public sealed record MadeGood(Key<Good> Good) : Condition;
+/// <summary>The fort has once made this good, or so much of it in all its weeks.</summary>
+public sealed record MadeGood(Key<Good> Good) : Condition
+{
+    public Amount? AtLeast { get; init; }
+}
 
 /// <summary>And one that other goods go into.</summary>
 public sealed record MadeGoodOutOfAnother : Condition;
@@ -34,7 +37,10 @@ public static class Weeks
 
     public static bool EverMade(this Reading reading, Key<Good> good) => reading.FirstMadeIn(good) is not null;
 
-    public static int? FirstMadeIn(this Reading reading, Key<Good> good) => reading.Row(WorkState.Firsts.Table, good)?.Week;
+    public static int? FirstMadeIn(this Reading reading, Key<Good> good) => reading.Row(WorkState.MadeSoFar.Table, good)?.FirstWeek;
+
+    /// <summary>In all the weeks since the fort stands, used up or not.</summary>
+    public static Amount MadeInAll(this Reading reading, Key<Good> good) => reading.Row(WorkState.MadeSoFar.Table, good)?.HowMuch ?? Amount.Zero;
 
     /// <summary>What work and needs asked for in the last week.</summary>
     internal static Amount UsedInAWeek(this Reading reading, Holding what) => reading.LastWeek(what).Wanted;
@@ -87,9 +93,10 @@ public static class Weeks
         foreach (Made one in made)
         {
             change.Tell(one);
-            if (change.Now.GoodOf(one.What) is not { Key: var good } || change.Now.EverMade(good)) continue;
-            change.Put(WorkState.Firsts, good, new(change.Now.Week()));
-            change.Tell(new GoodFirstMade(good, change.Now.Week()));
+            if (change.Now.GoodOf(one.What) is not { Key: var good }) continue;
+            int? firstWeek = change.Now.FirstMadeIn(good);
+            change.Put(WorkState.MadeSoFar, good, new(firstWeek ?? change.Now.Week(), change.Now.MadeInAll(good) + one.Amount));
+            if (firstWeek is null) change.Tell(new GoodFirstMade(good, change.Now.Week()));
         }
         IEnumerable<PassedOver> starved = plan.PassedOver.Concat(plan.Tiles.Where(tile => tile is { Stop: TileStop.GoodsShort, Makes.Hundredths: 0 }).Select(tile => new PassedOver(change.Now.Def(tile.Recipe!.Value).Makes, tile.Missing)));
         foreach (PassedOver passed in starved.DistinctBy(one => one.What)) change.Tell(new TileStarved(building, passed.What, passed.Missing));

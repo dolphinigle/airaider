@@ -19,12 +19,12 @@ const OfCaptives: Record<string, string> = {
 const Lines: Record<string, string> = {
   'orders/hired': 'what they say as the leader takes them into the company',
   'orders/put-to-bed': 'what they say as they are sent to the sickroom to get well',
-  'skill/everyday-remark': 'what they say now and then in the fort, about some small thing of their day or their work',
-  'skill/given-a-relic': 'what they say as the leader gives them something of their own to wear or use',
-  'skill/greeting': 'their first words to the leader, a stranger, which mention the work they can do, 8 to 18 words',
-  'skill/own-page': 'what they say as the leader looks in on them',
-  'skill/put-to-work': 'what they say as they are given a job, whatever job it is',
-  'skill/sent-on-a-quest': 'what they say as they are picked for a quest, whatever quest it is',
+  'skill/everyday-remark': 'what they say now and then in the fort, about the food, the weather, a chore or somebody of the company',
+  'skill/given-a-relic': 'what they say as the leader gives them something of their own to wear or use: how it fits, or what they think of the gift',
+  'skill/greeting': 'their first words to the leader, a stranger: what they want here, something they have with them, or a remark about what they see; their work is heard in passing; 8 to 18 words',
+  'skill/own-page': 'what they say as the leader looks in on them: what they were just doing, or what they want of the leader',
+  'skill/put-to-work': 'what they say as they are given a job. The same line is said for every job, from cooking to digging, so it fits them all: how they feel about being sent, or what they ask',
+  'skill/sent-on-a-quest': 'what they say as they are picked for a quest, whatever quest it is: about the road, what to pack, who comes along, or getting home',
 };
 
 /** What is asked for, a line each. What nobody told us of is asked for by its name alone. */

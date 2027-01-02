@@ -4,12 +4,12 @@ using Misfits.Game.Pictures;
 
 namespace Misfits.Game.Fort;
 
-/// <summary>Somebody in the fort: one drawing that breathes and moves, with its light and its shadow on the wall (people.gdshader). It holds its sheet only while the camera sees it.</summary>
+/// <summary>Somebody in the fort: one drawing that breathes and moves, with a warm light round it (people.gdshader). It holds its sheet only while the camera sees it.</summary>
 internal sealed partial class Dweller : Node2D
 {
-    // How far shadow and light reach beyond the drawing, in units of the fort; and what the breath needs, as a share of its height.
-    private const float Around = 16, Beside = 64, Breath = .035f, Easy = 10;
-    private static readonly StringName Fort = "fort", Side = "side", Box = "box", Area = "area", Cell = "cell";
+    // How far the light reaches beyond the drawing, in units of the fort; and what the breath needs, as a share of its height.
+    private const float Around = 16, Breath = .035f, Easy = 10;
+    private static readonly StringName Fort = "fort", Box = "box", Area = "area", Cell = "cell";
     private static readonly Shader Look_ = GD.Load<Shader>("res://Fort/shaders/people.gdshader");
 
     private readonly PictureLoader _pictures;
@@ -133,12 +133,11 @@ internal sealed partial class Dweller : Node2D
         Vector2 size = _pose.Box.Size;
         Scale = new((_isMirrored ? -1 : 1) / each, 1 / each);
         float above = Around * each + size.Y * Breath;
-        Rect2 box = new(Vector2.Zero, size), area = box.GrowIndividual((_isMirrored ? Beside : Around) * each, above, (_isMirrored ? Around : Beside) * each, Around * each);
+        Rect2 box = new(Vector2.Zero, size), area = box.GrowIndividual(Around * each, above, Around * each, Around * each);
         // The drawing's own corner is the origin of all places in it; the feet are where the person stands.
         _area = new(area.Position - size * _pose.Feet, area.Size);
         Breathing.Dress(_look, _pose, Person.Who.Unit.Number);
         _look.SetShaderParameter(Fort, each);
-        _look.SetShaderParameter(Side, _isMirrored ? -1f : 1f);
         _look.SetShaderParameter(Box, new Vector4(0, 0, size.X, size.Y));
         _look.SetShaderParameter(Area, new Vector4(area.Position.X, area.Position.Y, area.Size.X, area.Size.Y));
         _bending.Show(_pose, _mover.Now);

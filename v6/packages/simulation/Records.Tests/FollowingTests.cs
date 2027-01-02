@@ -98,17 +98,15 @@ public sealed class FollowingTests
     }
 
     [Fact]
-    public void OfTwoAtTheSameMomentTheSecondComesTheNextWeek()
+    public void AllThatAreDueAtOneMomentOpenOneAfterTheOther()
     {
         Begin();
-        Assert.Equal([Market], CardsOf(change =>
+        Assert.Equal([Market, Relic], CardsOf(change =>
         {
             change.HasReached(34);
             change.HasReached(25);
         }));
         Assert.Empty(CardsOf(_ => { }));
-        Assert.Equal([Relic], NextWeek());
-        Assert.Empty(NextWeek());
     }
 
     [Fact]
@@ -125,8 +123,7 @@ public sealed class FollowingTests
         Assert.Empty(CardsOf(change => change.Tell(new TierRaised(WorkYard, 2))));
         FinishesAll(Recruit);
         FinishesAll(Fame);
-        // A fighter who goes along and the tiles are due as well; they come first, one each week.
-        Assert.Contains(Efficiency, CardsOf(change => FinishAll(change, Production)).Concat(NextWeek()).Concat(NextWeek()));
+        Assert.Contains(Efficiency, CardsOf(change => FinishAll(change, Production)));
     }
 
     /// <summary>A second company knows what the first did, and still nothing comes up before its building can be built.</summary>
@@ -176,8 +173,6 @@ public sealed class FollowingTests
     private Seq<string> StepsOf(Key<Goal> goal) => _game.Now.Def(goal).Steps.Select(step => step.Name).ToSeq();
 
     private Key<Goal>[] CardsOf(Action<Change> does) => CardsIn(_game.Do(does));
-
-    private Key<Goal>[] NextWeek() => CardsIn(_game.Do(RecordsModule.OpenLateGoals));
 
     private static Key<Goal>[] CardsIn(Seq<Fact> told) => [.. told.OfType<GoalOpened>().Select(opened => opened.Goal)];
 

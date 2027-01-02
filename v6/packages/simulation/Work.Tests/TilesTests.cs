@@ -189,5 +189,9 @@ public sealed class TilesTests
         Assert.False(game.Now.Holds([new MadeGoodOfTier(2)], Cast.Nobody));
         Assert.False(game.Now.Holds([new MadeGoodOutOfAnother()], Cast.Nobody));
         Assert.Equal(1, game.Now.FirstMadeIn(new("vegetables")));
+        Amount made = game.Now.MadeInAll(new("vegetables"));
+        Assert.True(made > game.Now.Output(Farm));
+        Assert.True(game.Now.Holds([new MadeGood(new("vegetables")) { AtLeast = made }], Cast.Nobody));
+        Assert.False(game.Now.Holds([new MadeGood(new("vegetables")) { AtLeast = made + Amount.Of(1) }], Cast.Nobody));
     }
 }

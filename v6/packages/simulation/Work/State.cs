@@ -62,8 +62,8 @@ public sealed record Done(Amount Work, Share Effectiveness, Amount Output, Seq<W
 /// <param name="Skill">The one they worked with.</param>
 public sealed record WorkerPart(Id<Unit> Unit, Key<Skill> Skill, Amount Output);
 
-/// <summary>When the fort first made a good.</summary>
-internal sealed record First(int Week);
+/// <summary>What the fort has made of a good since it stands.</summary>
+internal sealed record MadeSoFar(int FirstWeek, Amount HowMuch);
 
 internal static class WorkState
 {
@@ -73,5 +73,5 @@ internal static class WorkState
     /// <summary>A building without a row is as it was built.</summary>
     public static readonly TablePen<Key<BuildingKind>, Painting> Paintings = new("paintings", 1);
     public static readonly TablePen<Key<BuildingKind>, Done> Done = new("done", 1);
-    public static readonly TablePen<Key<Good>, First> Firsts = new("first-made", 1);
+    public static readonly TablePen<Key<Good>, MadeSoFar> MadeSoFar = new("made-so-far", 1);
 }

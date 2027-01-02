@@ -48,7 +48,7 @@ internal static class Hearing
     {
         if (seen.Position.Y >= 0) return true;
         int first = (int)MathF.Floor(seen.Position.X / FortLayout.Column), last = (int)MathF.Floor(seen.End.X / FortLayout.Column), top = (int)MathF.Floor(-seen.Position.Y / FortLayout.Storey);
-        return Enumerable.Range(first, last - first + 1).All(column => outline.HasWalls(column, top));
+        return Enumerable.Range(first, last - first + 1).All(column => outline.HasFloor(column, top));
     }
 
     /// <summary>Who is heard: those at their work, or having a good time.</summary>

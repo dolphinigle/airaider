@@ -9,14 +9,17 @@ using Misfits.Views;
 
 namespace Misfits.Game.Board;
 
+/// <summary>What of a notice the board's help speaks of.</summary>
+internal enum NoticePart { Level, Seats, Win, Hurt, Foes, Route, Rewards }
+
 /// <summary>
 /// A quest's notice, pinned to the board on the paper of whoever asks (picture quest-1-selection). Always the same layout, a raid's too. On the squad's page it
 /// fills the column (quest-2-assignment): larger, with what whoever asks has written, and without the route, which stands over the squad there.
 /// </summary>
 internal sealed partial class NoticeCard : Pressable
 {
-    public static readonly Vector2 Whole = new(376, 470);
-    private const float StampWide = 190, Seal = 92, Pin = 34, PaperShape = 1140f / 872, LargestPrize = 1.3f, LargestInColumn = 1.75f;
+    public static readonly Vector2 Whole = new(400, 462);
+    private const float StampWide = 190, Seal = 92, Pin = 34, PaperShape = 1140f / 872, LargestPrize = 1.2f, LargestInColumn = 1.75f, TitleHigh = 42, SignsHigh = 34;
     private readonly Action<Id<Quest>> _picks;
     private readonly Control _inside = new() { MouseFilter = MouseFilterEnum.Ignore };
     private readonly Words _win, _hurt;
@@ -31,7 +34,7 @@ internal sealed partial class NoticeCard : Pressable
     {
         (_picks, Size, CustomMinimumSize) = (picks, Whole, Whole);
         AddChild(_inside);
-        _win = new("", TextSize.Strong, Weight.Heavy) { Ink = Colours.Card, Align = HorizontalAlignment.Center, GivesWay = true, Size = new(Seal - 18, 34) };
+        _win = new("", TextSize.Heading, Weight.Heavy) { Ink = Colours.Card, Align = HorizontalAlignment.Center, GivesWay = true, Size = new(Seal - 14, 40) };
         _hurt = new("", TextSize.Plain, Weight.Bold) { GivesWay = true, Size = new(64, 30) };
     }
 
@@ -104,7 +107,7 @@ internal sealed partial class NoticeCard : Pressable
             if (old != _win && old != _hurt) old.QueueFree();
         }
         _paper = GiverPaper.Of(notice);
-        float wide = _whole.X - 2 * Edge, title = _isColumn ? 56 : 42, signs = _isColumn ? 44 : 34;
+        float wide = _whole.X - 2 * Edge, title = _isColumn ? 56 : TitleHigh, signs = _isColumn ? 44 : SignsHigh;
         _inside.AddChild(new Ornament(Kit, _paper.Piece) { Size = _whole, Keeps = _isColumn ? [_paper.Side, _paper.From, _paper.Side, 1 - _paper.To] : null });
         _inside.AddChild(new Ornament(Kit, "pin") { Position = new((_whole.X - Pin) / 2, 4 - Pin / 2), Size = new(Pin, Pin) });
         Banner(notice);
@@ -114,9 +117,9 @@ internal sealed partial class NoticeCard : Pressable
 
         float down = PictureEnds + 3;
         if (HasChance) _inside.AddChild(new Ornament(Kit, "win-seal") { Position = new(_whole.X - Seal - 2, PictureEnds - Seal * .64f), Size = new(Seal, Seal) });
-        _win.Position = new(_whole.X - Seal + 7, PictureEnds - Seal * .64f + (Seal - 34) / 2);
+        _win.Position = new(_whole.X - Seal + 5, PictureEnds - Seal * .64f + (Seal - 40) / 2);
         if (HasChance) _inside.AddChild(_win);
-        _inside.AddChild(new Words(Kit, notice.Called, _isColumn ? TextSize.Title : TextSize.Heading, Weight.Heavy) { GivesWay = true, Least = (int)TextSize.Small, Position = new(Edge, down), Size = new(HasChance ? wide - Seal + 8 : wide, title) });
+        _inside.AddChild(new Words(Kit, notice.Called, _isColumn ? TextSize.Title : TextSize.Family, Weight.Heavy) { GivesWay = true, Least = (int)TextSize.Small, Position = new(Edge, down), Size = new(HasChance ? wide - Seal + 8 : wide, title) });
         down += title;
         Foes(notice, down, signs);
         if (HasChance) _inside.AddChild(new Icon(Kit, "quest-and-route/injury-chance", Line.Of("board/injury"), IconSize.Small) { Position = new(_whole.X - Edge - 98, down + 1), Size = new(32, 32) });
@@ -138,9 +141,25 @@ internal sealed partial class NoticeCard : Pressable
         QueueRedraw();
     }
 
+    /// <summary>Where a line to one of its parts ends, as it hangs on the board.</summary>
+    internal Vector2 PointAt(NoticePart part)
+    {
+        float signs = PictureEnds + 3 + TitleHigh + SignsHigh / 2, left = Edge + 2, right = _whole.X - Edge - 2;
+        return part switch
+        {
+            NoticePart.Level => new(Edge + 9, PictureTop + 24),
+            NoticePart.Seats => new(right - 7, PictureTop + 24),
+            NoticePart.Win => new(_whole.X - 12, PictureEnds - Seal * .14f),
+            NoticePart.Hurt => new(right, signs),
+            NoticePart.Foes => new(left, signs),
+            NoticePart.Route => new(left, signs + SignsHigh / 2 + 4 + 23),
+            _ => new(left, _whole.Y - PaperHigh * (1 - _paper.To) - PrizeTile.High * LargestPrize / 2),
+        };
+    }
+
     // The paper's upper edge and foot are as large in a column as on a whole paper of its width.
     private float PaperHigh => _isColumn ? MathF.Round(_whole.X * PaperShape) : _whole.Y;
-    private float PictureEnds => _isColumn ? PictureTop + MathF.Round(_whole.Y * .36f) : 202;
+    private float PictureEnds => _isColumn ? PictureTop + MathF.Round(_whole.Y * .36f) : 206;
     private float Edge => MathF.Round(_whole.X * _paper.Side);
     private float PictureTop => MathF.Round(PaperHigh * _paper.From);
     private bool IsPicked { get; set { field = value; QueueRedraw(); } }
@@ -175,7 +194,7 @@ internal sealed partial class NoticeCard : Pressable
         const float Skull = 24, High = 34;
         string level = Kit.Book.Say(new Line("board/level", [new("level", Amount.Of(notice.Level))]));
         float text = Words.WidthOf(level, TextSize.Plain, Weight.Bold) + 4, wide = notice.Skulls * (Skull + 2) + text + 24;
-        Plate plate = new(Colours.Rarity(Math.Min(5, notice.Skulls + 1)).Darkened(.15f)) { Position = new(Edge + 7, PictureTop + 7), Size = new(wide, High) };
+        NailedPlate plate = new(Colours.Rarity(Math.Min(5, notice.Skulls + 1)).Darkened(.15f)) { Position = new(Edge + 7, PictureTop + 7), Size = new(wide, High) };
         for (int skull = 0; skull < notice.Skulls; skull++) plate.AddChild(new Icon(Kit, "quest-and-route/difficulty", null) { CustomMinimumSize = Vector2.Zero, Position = new(9 + skull * (Skull + 2), 5), Size = new(Skull, Skull) });
         plate.AddChild(new Words(level, TextSize.Plain, Weight.Bold) { Ink = Colours.Card, Position = new(14 + notice.Skulls * (Skull + 2), 0), Size = new(text, High) });
         _inside.AddChild(plate);
@@ -188,7 +207,7 @@ internal sealed partial class NoticeCard : Pressable
     {
         foreach ((int number, ConditionOnNotice on) in notice.Conditions.AsEnumerable().Index())
         {
-            Plate plate = new(Colours.Plate) { Position = new(Edge + 7 + number * 48, PictureEnds - 50), Size = new(43, 43) };
+            NailedPlate plate = new(Colours.Plate) { Position = new(Edge + 7 + number * 48, PictureEnds - 50), Size = new(43, 43) };
             plate.AddChild(new Icon(Kit, People.Signs.Of(on.What), on.About) { CustomMinimumSize = Vector2.Zero, Position = new(4, 4), Size = new(35, 35) }.Asking(Kit, new Topic.OfCondition(on.What)));
             _inside.AddChild(plate);
         }
@@ -207,7 +226,7 @@ internal sealed partial class NoticeCard : Pressable
 
         void Kind(Named<Units.DamageKind> kind, bool isGood)
         {
-            Line says = new(isGood ? "board/weak" : "board/resists", [new("enemy", notice.Enemy.Name), new("kind", kind.Name)]);
+            Line says = new(isGood ? "board/weak" : "board/resists", [new("kind", kind.Name)]);
             _inside.AddChild(new Icon(Kit, "damage-types/" + kind.Key, says) { CustomMinimumSize = Vector2.Zero, Position = new(at, down), Size = new(side, side) }.Asking(Kit, new Topic.OfDamage(kind.Key)));
             _inside.AddChild(new UpOrDown(isGood) { Position = new(at + side, down + side / 2 - 6), Size = new(14, 14) });
             at += side + 24;
@@ -220,10 +239,10 @@ internal sealed partial class NoticeCard : Pressable
     {
         const float Between = 6;
         LootView[] loot = [.. notice.Loot.Take(3)];
-        float coin = _isColumn ? 54 : 44, gold = coin + (_isColumn ? 96 : 84), room = _whole.X - 2 * Edge - gold;
+        float coin = _isColumn ? 54 : 50, gold = coin + (_isColumn ? 96 : 92), room = _whole.X - 2 * Edge - gold;
         float large = Math.Min(_isColumn ? LargestInColumn : LargestPrize, (room / Math.Max(1, loot.Length) - Between) / PrizeTile.Wide), high = PrizeTile.High * large, middle = ends - high / 2;
         _inside.AddChild(new Icon(Kit, "company-numbers/gold", null) { CustomMinimumSize = Vector2.Zero, Position = new(Edge, middle - coin / 2), Size = new(coin, coin) });
-        _inside.AddChild(new Words(Numbers.Rounded(notice.Gold), TextSize.Heading, Weight.Heavy) { GivesWay = true, Position = new(Edge + coin + 6, middle - 21), Size = new(gold - coin - 10, 42) });
+        _inside.AddChild(new Words(Numbers.Rounded(notice.Gold), TextSize.Family, Weight.Heavy) { GivesWay = true, Position = new(Edge + coin + 6, middle - 24), Size = new(gold - coin - 10, 48) });
         foreach ((int number, LootView one) in loot.Index().Reverse())
             _inside.AddChild(new PrizeTile(Kit, one, large) { Position = new(_whole.X - Edge - (loot.Length - number) * (PrizeTile.Wide * large + Between) + Between, ends - high) });
     }

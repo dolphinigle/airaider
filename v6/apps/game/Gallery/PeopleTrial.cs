@@ -25,6 +25,8 @@ internal static class PeopleTrial
         page.AddChild(sheet);
         list.Show(isCaptives ? game.CaptiveList() : game.Roster());
         ShowPicked();
+        // Somebody who isn't to be had, large: where the stamp is.
+        if (view == "people-away" && game.Roster().FirstOrDefault(person => person.Stamp is not null) is { } away) sheet.Show(away, state.By.Sort, isPicked: false);
         return page;
 
         void ShowPicked()

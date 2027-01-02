@@ -18,39 +18,50 @@ internal static class PickNews
     /// <summary>It is told once in a company, and it was.</summary>
     public static bool IsUsedUp(this Reading reading, News news) => reading.Def(news.Kind).Tells switch
     {
-        Tells.OnceEach => reading.Row(RecordState.NewsTold.Table, news.Key) is not null,
-        Tells.OnceInAll => reading.At(ToldOfKind, news.Kind).Any(),
+        Tells.OnceEach when !news.IsOfTheVeryFirst => reading.Row(RecordState.NewsTold.Table, news.Key) is not null,
+        Tells.OnceEach or Tells.OnceInAll => reading.At(ToldOfKind, news.Kind).Any(),
         _ => false,
     };
 
-    /// <summary>One for each thing that happened, the same of the same people once. The most stars first.</summary>
+    /// <summary>What happened, the same of the same people once. The most stars first.</summary>
     public static Seq<(HeardFact Of, SmallNews News)> Today(Change change, Dice dice)
     {
         List<(HeardFact Of, SmallNews News, Star Star)> told = [];
         HashSet<object> saidOf = [];
         foreach (HeardFact fact in change.Now.HeardSoFar().Where(one => one.News.Count > 0).OrderByDescending(one => one.News.Max(news => change.Now.Def(news.News).Star)))
         {
-            if (Pick(change.Now, dice, fact) is not { } news) continue;
-            News row = change.Now.Def(news.News);
-            // Two wounds of one person are one news; two buildings that stand are two.
-            if (!saidOf.Add(news.A is null && news.B is null ? (row.Kind, row.After) : (row.Kind, news.A, news.B))) continue;
-            change.CountTold(news);
-            told.Add((fact, news, row.Star));
+            foreach (SmallNews news in Pick(change.Now, dice, fact))
+            {
+                News row = change.Now.Def(news.News);
+                // Two wounds of one person are one news; two buildings that stand are two.
+                if (!saidOf.Add(news.A is null && news.B is null ? (row.Kind, row.After) : (row.Kind, news.A, news.B))) continue;
+                change.CountTold(news);
+                told.Add((fact, news, row.Star));
+            }
         }
         return told.OrderByDescending(one => one.Star).Select(one => (one.Of, one.News)).ToSeq();
     }
 
-    /// <summary>A kind that is told once goes before one that is always told, then the one with more stars; of all the stories that fit then, one that was told least.</summary>
-    private static SmallNews? Pick(Reading reading, Dice dice, HeardFact fact)
+    /// <summary>
+    /// A fact that is a first in several ways is told in each of them, and now: weeks later it would be no first any more (point 4760). Any other is told once,
+    /// with the most stars.
+    /// </summary>
+    private static Seq<SmallNews> Pick(Reading reading, Dice dice, HeardFact fact)
     {
-        var best = fact.News.Select(fits => (Fits: fits, Row: reading.Def(fits.News)))
-            .Where(one => !reading.IsUsedUp(one.Row) && MayPlay(reading, one.Row, one.Fits))
-            .SelectMany(one => reading.StoriesFor(one.Row.Stories, one.Fits.A, one.Fits.B).Select(number => (one.Fits, one.Row, Number: number, Times: reading.TimesTold(one.Row.Key, number))))
-            .GroupBy(one => (IsOnce: reading.Def(one.Row.Kind).Tells != Tells.Always, one.Row.Star)).MaxBy(group => group.Key);
+        (FittingNews Fits, News Row)[] fitting = [.. fact.News.Select(fits => (fits, reading.Def(fits.News))).Where(one => !reading.IsUsedUp(one.Item2) && MayPlay(reading, one.Item2, one.fits))];
+        (FittingNews Fits, News Row)[][] firsts = [.. fitting.Where(one => reading.Def(one.Row.Kind).Tells != Tells.Always).GroupBy(one => one.Row.Kind).Select(ofKind => ofKind.ToArray())];
+        return (firsts.Length > 0 ? firsts : [fitting]).Select(among => PickOne(reading, dice, among, fact.Of)).OfType<SmallNews>().ToSeq();
+    }
+
+    /// <summary>Of all the stories that fit, with the most stars, one that was told least.</summary>
+    private static SmallNews? PickOne(Reading reading, Dice dice, IEnumerable<(FittingNews Fits, News Row)> among, Fact of)
+    {
+        var best = among.SelectMany(one => reading.StoriesFor(one.Row.Stories, one.Fits.A, one.Fits.B).Select(number => (one.Fits, one.Row, Number: number, Times: reading.TimesTold(one.Row.Key, number))))
+            .GroupBy(one => one.Row.Star).MaxBy(group => group.Key);
         if (best is null) return null;
         int least = best.Min(one => one.Times);
         (FittingNews fits, _, int story, _) = dice.Pick([.. best.Where(one => one.Times == least)]);
-        return new(fits.News, story) { A = fits.A, B = fits.B, With = NamedBy(reading, fact.Of) };
+        return new(fits.News, story) { A = fits.A, B = fits.B, With = NamedBy(reading, of) };
     }
 
     /// <summary>A romance that is about the two of them is told of the player's own person too: the player chose it. In any other they don't play the lover.</summary>

@@ -66,7 +66,7 @@ public static class Picking
         PersonFilter.Thralls => person.Standing == Standing.Thrall,
         PersonFilter.Captives => person.Standing == Standing.Captive,
         PersonFilter.Idle => person.IsIdle,
-        PersonFilter.Away => person.Stamp is { Kind: StampKind.Away },
+        PersonFilter.Away => person.Stamp is { Kind: StampKind.OnQuest or StampKind.OnLoan or StampKind.Away },
         PersonFilter.Hurt => person.IsHurt,
         PersonFilter.Trained => person.Captive is { IsTrained: true },
         PersonFilter.Untrained => person.Captive is { IsTrained: false },

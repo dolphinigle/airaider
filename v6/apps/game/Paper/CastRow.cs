@@ -14,7 +14,7 @@ internal sealed partial class CastRow : Control
     /// <summary>So much their names need below it.</summary>
     public const float Under = 32;
     /// <summary>No higher, or a grown man is larger than he is drawn and looks soft.</summary>
-    public const float Highest = 310;
+    public const float Highest = 217;
     private const float Person = 190, Near = .82f, Outline = 3, ShadowFlat = .22f, Apart = 6;
     private static readonly GradientTexture2D Soft = new() { Width = 64, Height = 64, Fill = GradientTexture2D.FillEnum.Radial, FillFrom = new(.5f, .5f), FillTo = new(1, .5f), Gradient = new() { Colors = [Colours.Dark with { A = .6f }, Colours.Dark with { A = 0 }], Offsets = [.2f, 1] } };
     private readonly Seq<CastView> _cast;

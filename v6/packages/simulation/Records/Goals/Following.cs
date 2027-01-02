@@ -15,8 +15,7 @@ internal enum Counting
 /// <param name="Followed">In the order in which the player took them.</param>
 /// <param name="Called">The moment of their card has come.</param>
 /// <param name="Shown">Their card has opened by itself. It does so once.</param>
-/// <param name="Later">Their card could open, but another one did at the same moment.</param>
-internal sealed record GoalsHere(Counting Count, Seq<Key<Goal>> Followed, Seq<Key<Goal>> Called, Seq<Key<Goal>> Shown, Seq<Key<Goal>> Later);
+internal sealed record GoalsHere(Counting Count, Seq<Key<Goal>> Followed, Seq<Key<Goal>> Called, Seq<Key<Goal>> Shown);
 
 /// <summary>Of one goal. An earlier company may have brought them.</summary>
 internal sealed record StepsDone(Seq<string> Names);
@@ -52,7 +51,7 @@ public static class Following
     public static void BeginGoals(this Change change, IEnumerable<(Key<Goal> Goal, Seq<string> Steps)> before)
     {
         foreach ((Key<Goal> goal, Seq<string> steps) in before) change.Put(RecordState.Steps, goal, new(steps));
-        change.Set(RecordState.Goals, new(Counting.FromNowOn, change.Now.Defs<Goal>().Where(goal => goal.FromStart && !change.Now.IsDone(goal.Key)).Select(goal => goal.Key).ToSeq(), Called: [], Shown: [], Later: []));
+        change.Set(RecordState.Goals, new(Counting.FromNowOn, change.Now.Defs<Goal>().Where(goal => goal.FromStart && !change.Now.IsDone(goal.Key)).Select(goal => goal.Key).ToSeq(), Called: [], Shown: []));
     }
 
     internal static GoalsHere Goals(this Reading reading) => reading.Of(RecordState.Goals.Part);
@@ -67,22 +66,20 @@ public static class Following
         change.Tell(new GoalDone(goal));
     }
 
-    /// <summary>A card opens at its moment, but never two at once: the others wait for the next week. None opens for what is done already. It is followed if there is room.</summary>
-    internal static void OpenACard(this Change change)
+    /// <summary>
+    /// Every card opens at its moment, also where several are due (point 4748): the player reads them one after the other. None opens for what is done
+    /// already. It is followed if there is room.
+    /// </summary>
+    internal static void OpenCards(this Change change)
     {
         Reading now = change.Now;
         GoalsHere goals = now.Goals();
-        Key<Goal>[] due = [.. goals.Called.Where(goal => !goals.Shown.Contains(goal) && !goals.Later.Contains(goal)).Select(now.Def).Where(goal => now.WhyNotOpen(goal) is null).OrderBy(goal => goal.Order).Select(goal => goal.Key)];
-        if (due is not [var next, .. var others]) return;
-        change.Set(RecordState.Goals, goals with { Shown = [.. goals.Shown, next], Later = [.. goals.Later, .. others] });
-        if (now.WhyNotFollow(next) is null) change.Follow(next);
-        change.Tell(new GoalOpened(next));
-    }
-
-    /// <summary>A new week: what waited for it opens, again one at a time.</summary>
-    internal static void OpenWhatWaited(Change change)
-    {
-        if (change.Now.Goals() is { Later.Count: > 0 } goals) change.Set(RecordState.Goals, goals with { Later = [] });
+        foreach (Goal due in goals.Called.Where(goal => !goals.Shown.Contains(goal)).Select(now.Def).Where(goal => now.WhyNotOpen(goal) is null).OrderBy(goal => goal.Order).ToArray())
+        {
+            change.Set(RecordState.Goals, change.Now.Goals() is var before ? before with { Shown = [.. before.Shown, due.Key] } : before);
+            if (change.Now.WhyNotFollow(due.Key) is null) change.Follow(due.Key);
+            change.Tell(new GoalOpened(due.Key));
+        }
     }
 
     internal static void Add(Registry to)

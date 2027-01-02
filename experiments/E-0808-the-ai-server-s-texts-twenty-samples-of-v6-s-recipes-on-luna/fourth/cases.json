@@ -1,0 +1,748 @@
+[
+  {
+    "name": "Card 2: a catfolk man who bargains",
+    "kind": "card",
+    "dealt": {
+      "company": "Brotherhood of Chains",
+      "who": {
+        "name": "Jasper Quill",
+        "gender": "man",
+        "race": "Catfolk",
+        "standing": "mercenary",
+        "archetypes": [
+          "smooth-talker"
+        ],
+        "traits": [
+          "Greedy",
+          "Handsome"
+        ],
+        "skills": [
+          "bargaining",
+          "sneaking and tricks"
+        ]
+      },
+      "from": "hired at the Tavern",
+      "backgrounds": [
+        {
+          "key": "merchant",
+          "jobs": [
+            "carpet seller",
+            "pawnbroker"
+          ]
+        },
+        {
+          "key": "thief",
+          "jobs": [
+            "pickpocket",
+            "smuggler"
+          ]
+        },
+        {
+          "key": "entertainer",
+          "jobs": [
+            "card dealer",
+            "street magician"
+          ]
+        }
+      ]
+    },
+    "fields": [
+      {
+        "name": "background",
+        "sort": "one-of",
+        "of": [
+          "merchant",
+          "thief",
+          "entertainer"
+        ]
+      },
+      {
+        "name": "archetypes",
+        "sort": "some-of",
+        "of": [
+          "smooth-talker",
+          "opportunist",
+          "gambler",
+          "flatterer",
+          "joker",
+          "coward"
+        ],
+        "least": 1,
+        "most": 2
+      },
+      {
+        "name": "about",
+        "sort": "text",
+        "longest": 60
+      },
+      {
+        "name": "biography",
+        "sort": "text",
+        "longest": 480
+      },
+      {
+        "name": "shown-as",
+        "sort": "text",
+        "longest": 30
+      },
+      {
+        "name": "speech",
+        "sort": "text",
+        "longest": 140
+      },
+      {
+        "name": "orders/hired",
+        "sort": "texts",
+        "longest": 140,
+        "most": 1
+      },
+      {
+        "name": "orders/put-to-bed",
+        "sort": "texts",
+        "longest": 140,
+        "most": 1
+      },
+      {
+        "name": "skill/everyday-remark",
+        "sort": "texts",
+        "longest": 140,
+        "most": 2
+      },
+      {
+        "name": "skill/given-a-relic",
+        "sort": "texts",
+        "longest": 140,
+        "most": 2
+      },
+      {
+        "name": "skill/greeting",
+        "sort": "texts",
+        "longest": 140,
+        "most": 1
+      },
+      {
+        "name": "skill/own-page",
+        "sort": "texts",
+        "longest": 140,
+        "most": 2
+      },
+      {
+        "name": "skill/put-to-work",
+        "sort": "texts",
+        "longest": 140,
+        "most": 2
+      },
+      {
+        "name": "skill/sent-on-a-quest",
+        "sort": "texts",
+        "longest": 140,
+        "most": 2
+      }
+    ]
+  },
+  {
+    "name": "Card 4: an eastern scholar",
+    "kind": "card",
+    "dealt": {
+      "company": "Brotherhood of Chains",
+      "who": {
+        "name": "Ren Hayashi",
+        "gender": "man",
+        "race": "Easterner",
+        "standing": "mercenary",
+        "archetypes": [
+          "nerd"
+        ],
+        "traits": [
+          "Dim"
+        ],
+        "skills": [
+          "old books and history",
+          "magic"
+        ]
+      },
+      "from": "hired at the Tavern",
+      "backgrounds": [
+        {
+          "key": "scholar",
+          "jobs": [
+            "temple librarian",
+            "court scribe"
+          ]
+        }
+      ]
+    },
+    "fields": [
+      {
+        "name": "archetypes",
+        "sort": "some-of",
+        "of": [
+          "nerd",
+          "know-it-all",
+          "klutz",
+          "chuunibyou",
+          "old-hand",
+          "kuudere"
+        ],
+        "least": 1,
+        "most": 2
+      },
+      {
+        "name": "about",
+        "sort": "text",
+        "longest": 60
+      },
+      {
+        "name": "biography",
+        "sort": "text",
+        "longest": 480
+      },
+      {
+        "name": "shown-as",
+        "sort": "text",
+        "longest": 30
+      },
+      {
+        "name": "speech",
+        "sort": "text",
+        "longest": 140
+      },
+      {
+        "name": "orders/hired",
+        "sort": "texts",
+        "longest": 140,
+        "most": 1
+      },
+      {
+        "name": "orders/put-to-bed",
+        "sort": "texts",
+        "longest": 140,
+        "most": 1
+      },
+      {
+        "name": "skill/everyday-remark",
+        "sort": "texts",
+        "longest": 140,
+        "most": 2
+      },
+      {
+        "name": "skill/given-a-relic",
+        "sort": "texts",
+        "longest": 140,
+        "most": 2
+      },
+      {
+        "name": "skill/greeting",
+        "sort": "texts",
+        "longest": 140,
+        "most": 1
+      },
+      {
+        "name": "skill/own-page",
+        "sort": "texts",
+        "longest": 140,
+        "most": 2
+      },
+      {
+        "name": "skill/put-to-work",
+        "sort": "texts",
+        "longest": 140,
+        "most": 2
+      },
+      {
+        "name": "skill/sent-on-a-quest",
+        "sort": "texts",
+        "longest": 140,
+        "most": 2
+      }
+    ]
+  },
+  {
+    "name": "Quest 1: won, in the swamp of skulls",
+    "kind": "quest-talk",
+    "dealt": {
+      "company": "Brotherhood of Chains",
+      "quest": "A Hard quest, asked for by the Western Kingdom.",
+      "place": "Skull island. A jungle island under a mountain shaped like a skull.",
+      "against": "Undead: skeletons and worse in rotten sailors' clothes.",
+      "weather": "Thick fog, in the evening.",
+      "squad": [
+        {
+          "who": {
+            "name": "Brakka Stonejaw",
+            "gender": "woman",
+            "race": "Orc",
+            "standing": "mercenary",
+            "archetypes": [
+              "team-mom-dad"
+            ],
+            "traits": [
+              "Kind"
+            ],
+            "skills": [
+              "cooking",
+              "fighting up close"
+            ],
+            "background": "Cook"
+          },
+          "item": "Healing salve"
+        },
+        {
+          "who": {
+            "name": "Jasper Quill",
+            "gender": "man",
+            "race": "Catfolk",
+            "standing": "mercenary",
+            "archetypes": [
+              "coward"
+            ],
+            "traits": [
+              "Greedy"
+            ],
+            "skills": [
+              "bargaining",
+              "sneaking and tricks"
+            ],
+            "background": "Merchant"
+          }
+        },
+        {
+          "who": {
+            "name": "Ylva Thorne",
+            "gender": "woman",
+            "race": "Wolfkin",
+            "standing": "mercenary",
+            "archetypes": [
+              "lone-wolf"
+            ],
+            "traits": [
+              "Quiet"
+            ],
+            "skills": [
+              "shooting",
+              "living in the wild"
+            ],
+            "background": "Hunter"
+          },
+          "item": "Silver arrows"
+        }
+      ],
+      "between": [
+        "Jasper Quill cannot stand Ylva Thorne"
+      ],
+      "rooms": [
+        {
+          "number": 1,
+          "waits": "Two skeletons on the beach.",
+          "foes": [
+            "a skeleton with a rusty cutlass",
+            "a skeleton with a rusty cutlass"
+          ],
+          "came": "They won quickly. Ylva Thorne shot both with her bow."
+        },
+        {
+          "number": 2,
+          "waits": "A locked sea chest half in the sand. It takes sneaking and tricks to open; it is a toss-up, and there is gold in it.",
+          "came": "Jasper Quill tried it and failed. The gold is lost."
+        },
+        {
+          "number": 3,
+          "waits": "The last fight, with the boss.",
+          "foes": [
+            "a skeleton with a harpoon",
+            "the boss, a huge drowned captain with an anchor"
+          ],
+          "came": "They won, and it was very close. Brakka Stonejaw was knocked out. Jasper Quill stabbed the boss down."
+        }
+      ],
+      "end": "They won and are home.",
+      "lines": [
+        {
+          "field": "line-1",
+          "by": "Ylva Thorne",
+          "when": "before",
+          "room": 1,
+          "about": "The fog",
+          "sample": "I don't like this fog."
+        },
+        {
+          "field": "line-2",
+          "by": "Brakka Stonejaw",
+          "when": "after",
+          "room": 1,
+          "about": "Ylva did most of it",
+          "of": "Ylva Thorne",
+          "sample": "Well done. Drink something."
+        },
+        {
+          "field": "line-3",
+          "by": "Jasper Quill",
+          "when": "before",
+          "room": 2,
+          "about": "A locked chest, a toss-up",
+          "sample": "I've opened worse. I think."
+        },
+        {
+          "field": "line-4",
+          "by": "Jasper Quill",
+          "when": "after",
+          "room": 2,
+          "about": "I failed, and the prize is gone",
+          "sample": "It was empty anyway. Probably."
+        },
+        {
+          "field": "line-5",
+          "by": "Brakka Stonejaw",
+          "when": "before",
+          "room": 3,
+          "about": "The boss",
+          "sample": "Stay behind me, both of you."
+        },
+        {
+          "field": "line-6",
+          "by": "Brakka Stonejaw",
+          "when": "after",
+          "room": 3,
+          "about": "I was knocked out",
+          "sample": "I'm fine. Is anybody hungry?"
+        },
+        {
+          "field": "line-7",
+          "by": "Jasper Quill",
+          "when": "after",
+          "room": 3,
+          "about": "I felled the boss",
+          "sample": "Did you see that? I didn't look."
+        },
+        {
+          "field": "line-8",
+          "by": "Ylva Thorne",
+          "when": "home",
+          "about": "Jasper felled the boss",
+          "of": "Jasper Quill",
+          "sample": "He was useful today."
+        },
+        {
+          "field": "line-9",
+          "by": "Brakka Stonejaw",
+          "when": "home",
+          "about": "We won",
+          "sample": "Sit down. There is stew."
+        }
+      ]
+    },
+    "fields": [
+      {
+        "name": "foes-1",
+        "sort": "names",
+        "longest": 24,
+        "words": 3,
+        "most": 2
+      },
+      {
+        "name": "foes-3",
+        "sort": "names",
+        "longest": 24,
+        "words": 3,
+        "most": 2
+      },
+      {
+        "name": "line-1",
+        "sort": "text",
+        "longest": 120,
+        "speakers": [
+          "Ylva Thorne"
+        ]
+      },
+      {
+        "name": "line-1-sounds",
+        "sort": "one-of",
+        "of": [
+          "agreeing",
+          "angry",
+          "annoyed",
+          "asking",
+          "attacking",
+          "calling-out",
+          "flustered",
+          "laughing",
+          "leave-it-to-me",
+          "pleased",
+          "refusing",
+          "sad",
+          "scared",
+          "sighing",
+          "surprised",
+          "telling",
+          "thankful",
+          "thinking",
+          "worried"
+        ]
+      },
+      {
+        "name": "line-2",
+        "sort": "text",
+        "longest": 120,
+        "speakers": [
+          "Brakka Stonejaw"
+        ]
+      },
+      {
+        "name": "line-2-sounds",
+        "sort": "one-of",
+        "of": [
+          "agreeing",
+          "angry",
+          "annoyed",
+          "asking",
+          "attacking",
+          "calling-out",
+          "flustered",
+          "laughing",
+          "leave-it-to-me",
+          "pleased",
+          "refusing",
+          "sad",
+          "scared",
+          "sighing",
+          "surprised",
+          "telling",
+          "thankful",
+          "thinking",
+          "worried"
+        ]
+      },
+      {
+        "name": "line-3",
+        "sort": "text",
+        "longest": 120,
+        "speakers": [
+          "Jasper Quill"
+        ]
+      },
+      {
+        "name": "line-3-sounds",
+        "sort": "one-of",
+        "of": [
+          "agreeing",
+          "angry",
+          "annoyed",
+          "asking",
+          "attacking",
+          "calling-out",
+          "flustered",
+          "laughing",
+          "leave-it-to-me",
+          "pleased",
+          "refusing",
+          "sad",
+          "scared",
+          "sighing",
+          "surprised",
+          "telling",
+          "thankful",
+          "thinking",
+          "worried"
+        ]
+      },
+      {
+        "name": "line-4",
+        "sort": "text",
+        "longest": 120,
+        "speakers": [
+          "Jasper Quill"
+        ]
+      },
+      {
+        "name": "line-4-sounds",
+        "sort": "one-of",
+        "of": [
+          "agreeing",
+          "angry",
+          "annoyed",
+          "asking",
+          "attacking",
+          "calling-out",
+          "flustered",
+          "laughing",
+          "leave-it-to-me",
+          "pleased",
+          "refusing",
+          "sad",
+          "scared",
+          "sighing",
+          "surprised",
+          "telling",
+          "thankful",
+          "thinking",
+          "worried"
+        ]
+      },
+      {
+        "name": "line-5",
+        "sort": "text",
+        "longest": 120,
+        "speakers": [
+          "Brakka Stonejaw"
+        ]
+      },
+      {
+        "name": "line-5-sounds",
+        "sort": "one-of",
+        "of": [
+          "agreeing",
+          "angry",
+          "annoyed",
+          "asking",
+          "attacking",
+          "calling-out",
+          "flustered",
+          "laughing",
+          "leave-it-to-me",
+          "pleased",
+          "refusing",
+          "sad",
+          "scared",
+          "sighing",
+          "surprised",
+          "telling",
+          "thankful",
+          "thinking",
+          "worried"
+        ]
+      },
+      {
+        "name": "line-6",
+        "sort": "text",
+        "longest": 120,
+        "speakers": [
+          "Brakka Stonejaw"
+        ]
+      },
+      {
+        "name": "line-6-sounds",
+        "sort": "one-of",
+        "of": [
+          "agreeing",
+          "angry",
+          "annoyed",
+          "asking",
+          "attacking",
+          "calling-out",
+          "flustered",
+          "laughing",
+          "leave-it-to-me",
+          "pleased",
+          "refusing",
+          "sad",
+          "scared",
+          "sighing",
+          "surprised",
+          "telling",
+          "thankful",
+          "thinking",
+          "worried"
+        ]
+      },
+      {
+        "name": "line-7",
+        "sort": "text",
+        "longest": 120,
+        "speakers": [
+          "Jasper Quill"
+        ]
+      },
+      {
+        "name": "line-7-sounds",
+        "sort": "one-of",
+        "of": [
+          "agreeing",
+          "angry",
+          "annoyed",
+          "asking",
+          "attacking",
+          "calling-out",
+          "flustered",
+          "laughing",
+          "leave-it-to-me",
+          "pleased",
+          "refusing",
+          "sad",
+          "scared",
+          "sighing",
+          "surprised",
+          "telling",
+          "thankful",
+          "thinking",
+          "worried"
+        ]
+      },
+      {
+        "name": "line-8",
+        "sort": "text",
+        "longest": 120,
+        "speakers": [
+          "Ylva Thorne"
+        ]
+      },
+      {
+        "name": "line-8-sounds",
+        "sort": "one-of",
+        "of": [
+          "agreeing",
+          "angry",
+          "annoyed",
+          "asking",
+          "attacking",
+          "calling-out",
+          "flustered",
+          "laughing",
+          "leave-it-to-me",
+          "pleased",
+          "refusing",
+          "sad",
+          "scared",
+          "sighing",
+          "surprised",
+          "telling",
+          "thankful",
+          "thinking",
+          "worried"
+        ]
+      },
+      {
+        "name": "line-9",
+        "sort": "text",
+        "longest": 120,
+        "speakers": [
+          "Brakka Stonejaw"
+        ]
+      },
+      {
+        "name": "line-9-sounds",
+        "sort": "one-of",
+        "of": [
+          "agreeing",
+          "angry",
+          "annoyed",
+          "asking",
+          "attacking",
+          "calling-out",
+          "flustered",
+          "laughing",
+          "leave-it-to-me",
+          "pleased",
+          "refusing",
+          "sad",
+          "scared",
+          "sighing",
+          "surprised",
+          "telling",
+          "thankful",
+          "thinking",
+          "worried"
+        ]
+      }
+    ]
+  }
+]

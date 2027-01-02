@@ -21,7 +21,7 @@ public sealed record WorkThereView(Line Job, Named<Skill> Skill, int Places, boo
 
 /// <summary>A building of the building tree, told at its right side: of one that stands how it is now, of the others what they would be (points 4446, 4447).</summary>
 /// <param name="Rooms">How many of it stand.</param>
-/// <param name="Work">None: nobody works there.</param>
+/// <param name="Work">None: nobody works there, or not yet: its first worker slot has to be bought (point 4733).</param>
 /// <param name="Gives">Empty where it makes goods, or where its sentence says all there is to say.</param>
 public sealed record TreeDetailsView(BuildingToBuildView Build, int Rooms, WorkThereView? Work, Seq<Gift> Gives);
 
@@ -32,7 +32,7 @@ public static class TreeDetailsShown
     public static TreeDetailsView TreeDetails(this Reading reading, Key<BuildingKind> building)
     {
         BuildingKind kind = reading.Def(building);
-        return new(reading.ToBuild(building), reading.RoomsOf(building).Count, kind.Jobs.FirstOrDefault(job => job.IsWork) is { } job ? WorkOf(reading, building, job) : null, kind.Can.Select(can => GiftOf(reading, can)).OfType<Gift>().Distinct().ToSeq());
+        return new(reading.ToBuild(building), reading.RoomsOf(building).Count, kind.Jobs.FirstOrDefault(job => job.IsWork && reading.SeatsNowOrAtFirst(building, job) > 0) is { } job ? WorkOf(reading, building, job) : null, kind.Can.Select(can => GiftOf(reading, can)).OfType<Gift>().Distinct().ToSeq());
     }
 
     private static WorkThereView WorkOf(Reading reading, Key<BuildingKind> building, Job job)
@@ -42,7 +42,7 @@ public static class TreeDetailsShown
         IEnumerable<PersonView> who = stands
             ? reading.Sitting(new(building, job.Name)).Select(reading.PersonView)
             : reading.Roster().Where(person => Of(person) is not null).OrderByDescending(person => Of(person)!.Own).ThenByDescending(person => Of(person)!.Star.Halves).ThenBy(person => person.Unit).Take(Best);
-        return new(reading.WordOf(building, BuildingKind.NameOf(job)), new(skill, reading.NameOf(skill)), stands ? reading.Seats(building, job) : job.Seats, stands, who.Select(person => new WorkerThere(person, Of(person))).ToSeq());
+        return new(reading.WordOf(building, BuildingKind.NameOf(job)), new(skill, reading.NameOf(skill)), reading.SeatsNowOrAtFirst(building, job), stands, who.Select(person => new WorkerThere(person, Of(person))).ToSeq());
 
         SkillView? Of(PersonView person) => person.Skills.FirstOrDefault(own => own.Skill == skill);
     }

@@ -135,7 +135,7 @@ public static class BuildShown
         BuildingKind kind = reading.Def(building);
         SignView sign = reading.BuildView().Sign(building);
         (Seq<ChoiceOfPlace> places, Amount? buys) = PlacesToBuild(reading, building, sign.State);
-        return new(sign, reading.WordOf(building, "about"), kind.Jobs.Select(job => job.Skill).OfType<Key<Skill>>().Distinct().Select(skill => reading.BestWith(skill)).ToSeq(), reading.Get(GoodsByTier, building),
+        return new(sign, reading.WordOf(building, "about"), kind.Jobs.Where(job => reading.SeatsNowOrAtFirst(building, job) > 0).Select(job => job.Skill).OfType<Key<Skill>>().Distinct().Select(skill => reading.BestWith(skill)).ToSeq(), reading.Get(GoodsByTier, building),
             reading.Standing(building) is null && reading.MissingSkill(building) is { } nobodys ? new(nobodys, reading.NameOf(nobodys)) : null,
             places, buys, sign.State == SignState.CanBuild ? NewPlacesFor(reading, building, places) : []);
     }

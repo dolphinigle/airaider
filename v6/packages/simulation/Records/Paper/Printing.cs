@@ -24,9 +24,9 @@ internal static class Printing
                 onTheFront.Add(new(story.Id, remark));
             }
         Seq<(HeardFact Of, SmallNews News)> news = PickNews.Today(change, dice);
-        Seq<(HeardFact On, Remark Says)> comments = change.Now.Comment(dice, news.SelectMany(one => one.Of.Comments.Select(fits => (one.Of, fits))), numbers.CommentsInNews, spoke);
+        Seq<(HeardFact On, Remark Says)> comments = change.Now.Comment(dice, news.Where(IsItsFirst).SelectMany(one => one.Of.Comments.Select(fits => (one.Of, fits))), numbers.CommentsInNews, spoke);
         change.Put(RecordState.Papers, week, new(
-            news.Select(one => one.News with { Comment = comments.FirstOrDefault(comment => ReferenceEquals(comment.On, one.Of)).Says }).ToSeq(),
+            news.Select(one => one.News with { Comment = IsItsFirst(one) ? comments.FirstOrDefault(comment => ReferenceEquals(comment.On, one.Of)).Says : null }).ToSeq(),
             onTheFront.ToSeq(),
             Beside(change.Now, numbers, week) is { } room ? Engravings.Print(change, dice, room).ToSeq() : [],
             numbers.AtTheSide.SelectMany(what => Engravings.Print(change, dice, what)).ToSeq()));
@@ -35,6 +35,9 @@ internal static class Printing
         CommentsFromAi.Ask(change, week);
         StoryFromAi.Ask(change, week);
         change.Tell(new PaperPrinted(week));
+
+        // What is told in two news is commented on beside the upper one.
+        bool IsItsFirst((HeardFact Of, SmallNews News) one) => news.First(other => ReferenceEquals(other.Of, one.Of)) == one;
     }
 
     private static IEnumerable<Id<Unit>> SpokeOfRetirement(RetirementNews news) => new[] { news.Leaver?.Remark, news.Returner?.Remark, news.Returner?.OwnWords }.OfType<Remark>().Select(remark => remark.By);
