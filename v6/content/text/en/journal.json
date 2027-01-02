@@ -35,6 +35,11 @@
     "ties": "Friends and rivals"
   },
   "farther": "Farther",
+  "find": "Find",
+  "find-hint": "Look through everything you ever found.",
+  "find-looking": "Looking...",
+  "find-nothing": "Nothing you found is called that.",
+  "find-what": "Find a name",
   "first-page": "This is the first page",
   "found": "{found} found",
   "found-of": "{found} / {all}",
@@ -60,38 +65,8 @@
   "mercs": "Mercs",
   "nearer": "Nearer",
   "newest": "Newest",
-  "one-skill": {
-    "book-of-skill": {
-      "does": "Trains the skill it is about.",
-      "name": "Skill book"
-    },
-    "raise-skill": {
-      "does": "Adds half a star to the skill it is for, up to {star}.",
-      "name": "Raise a skill"
-    }
-  },
   "page-back": "Page back",
   "page-next": "Next page",
-  "people": {
-    "catfolk-woman": "Catfolk women",
-    "catfolk-man": "Catfolk men",
-    "dragonkin-woman": "Dragonkin women",
-    "dragonkin-man": "Dragonkin men",
-    "easterner-woman": "Eastern women",
-    "easterner-man": "Eastern men",
-    "elf-woman": "Elf women",
-    "elf-man": "Elf men",
-    "northerner-woman": "Northern women",
-    "northerner-man": "Northern men",
-    "orc-woman": "Orc women",
-    "orc-man": "Orc men",
-    "southerner-woman": "Southern women",
-    "southerner-man": "Southern men",
-    "westerner-woman": "Western women",
-    "westerner-man": "Western men",
-    "wolfkin-woman": "Wolfkin women",
-    "wolfkin-man": "Wolfkin men"
-  },
   "rank": {
     "boss": "Boss",
     "elite": "Elite"
@@ -107,7 +82,7 @@
       "birth": "Births",
       "birthday": "First birthdays",
       "return": "Grown and home again",
-      "ownbirth": "Your own child"
+      "own-birth": "Your own child"
     },
     "huge": {
       "good": "Good fortune",
@@ -123,15 +98,15 @@
     },
     "ties": {
       "friends": "Friends",
-      "bestfriends": "Best friends",
+      "best-friends": "Best friends",
       "rivals": "Rivals",
-      "swornenemies": "Sworn enemies",
+      "sworn-enemies": "Sworn enemies",
       "lovers": "Lovers",
       "engaged": "Engaged",
       "married": "Married",
-      "formercouple": "Former couples",
+      "former-couple": "Former couples",
       "siblings": "Siblings",
-      "parentandchild": "Parent and child"
+      "parent-and-child": "Parent and child"
     },
     "goods": {
       "used": "In use",

@@ -22,6 +22,9 @@ public sealed class EventWords(string contentFolder, string language)
 
     public StoryWords? StoryOf(Key<News> row, int number) => Told(_words.Find<Written>(FileOf(row), row.Name)?.Stories, number);
 
+    /// <summary>The titles of all stories, by their event; each file is read once.</summary>
+    public IReadOnlyDictionary<string, string[]> Titles() => _words.FilesOf(Events).SelectMany(file => _words.All<string[][]>(file)).ToDictionary(row => row.Key, row => row.Value.Select(story => story[0]).ToArray());
+
     /// <summary>What stands before the title of small news, and alone in the list: "OUR FIRST BOMBS".</summary>
     public string? HeadOf(Key<News> row) => _words.Find<Written>(FileOf(row), row.Name)?.Head;
 

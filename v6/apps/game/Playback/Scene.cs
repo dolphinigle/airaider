@@ -279,9 +279,9 @@ internal abstract partial class Scene : Control
     protected void Cheer(IEnumerable<int> whom)
     {
         const double Long = 3.6;
-        // Those who did it are among those who celebrate (D-1103, film 4): "people/wolfkin-man/melee-2".
-        Title.Play(Tools, Time, Front, At, "quest-complete", Tools.Kit.Book.Say(Line.Of("playback/won")), stays: Long, among: [.. Tools.Squad.Select(sheet => sheet.Split('/')[1])],
-            treasures: [.. new[] { 1, 2 }.Select(number => $"treasures/{Tools.Show.Quest.Place}-{number}")]);
+        // Those who did it party, each as their own people, gender and skill or style (D-1103 points 4487, 4513), and the place's own treasures lie there.
+        Dictionary<string, string[]> own = new() { ["party"] = [.. Tools.Show.Squad.Select(goer => goer.Parties)], ["hoard"] = [.. new[] { 1, 2 }.Select(number => $"treasures/{Tools.Show.Quest.Place}-{number}")] };
+        Title.Play(Tools, Time, Front, At, "quest-complete", Tools.Kit.Book.Say(Line.Of("playback/won")), stays: Long, own: own);
         Time.At(At, () =>
         {
             Front.AddChild(new Snips());

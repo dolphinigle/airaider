@@ -1,4 +1,5 @@
 using Misfits.Game.Journal;
+using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.Screens;
 using Misfits.Views;
@@ -41,16 +42,29 @@ internal sealed partial class KitTrial
         await Click(Middle(In<JournalPage, LargeThing>()[0]));
         await Settle(10);
         Must(In<JournalPage, SeenLarge>().Count == 1, "its large picture opens over the screen");
+        string first = Large();
+        await Key(Godot.Key.Right);
+        await Settle(10);
+        Must(Large() != first, "an arrow key goes to the next picture", first);
         await Key(Godot.Key.Escape);
         await Settle(10);
         Must(In<JournalPage, SeenLarge>().Count == 0 && Top<JournalPage>() is not null, "Escape puts it back, and the book stays open");
+        await Click(WayBack.Place.GetCenter());
+        await Settle(20);
+        Must(In<JournalPage, SectionTile>().Count > 0, "the arrow goes one level up, to the contents, as Escape does");
+        await Click(Middle(In<JournalPage, SignButton>().First(button => button.Tip?.Name.Key == "journal/find")));
+        await Until(() => Top<JournalPage>()!.HasListed);
+        await Type("gold");
+        await Settle(20);
+        Must(In<JournalPage, IndexButton>().Count > 1 && In<JournalPage, JournalTile>().Count > 0, "Find finds in several chapters what begins with the letters", In<JournalPage, IndexButton>().Count);
         await Key(Godot.Key.Escape);
         await Settle(20);
-        Must(In<JournalPage, SectionTile>().Count > 0, "Escape goes one level up, to the contents");
+        Must(In<JournalPage, SectionTile>().Count > 0, "Escape leads from Find back to where it was opened");
         await Key(Godot.Key.Escape);
         await Settle(10);
         Must(Top<JournalPage>() is null, "and from there out of the book");
 
+        string Large() => Top<SeenLarge>()!.FindChildren("*", owned: false).OfType<PictureBox>().First().Key;
         string Said() => string.Concat(In<JournalPage, FoundPage>().SelectMany(page => page.FindChildren("*", owned: false).OfType<Words>()).Select(words => words.Text));
     }
 }

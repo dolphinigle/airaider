@@ -19,7 +19,7 @@ internal sealed partial class Title : CanvasGroup
     private readonly TitleRow _row;
     private readonly Sheet _sheet;
 
-    private Title(KitTools kit, string name, string says, IReadOnlyList<Under> under, IReadOnlyList<string> among, IReadOnlyList<string> treasures)
+    private Title(KitTools kit, string name, string says, IReadOnlyList<Under> under, IReadOnlyDictionary<string, string[]> own)
     {
         Dictionary<string, TitleRow> rows = kit.Tables.Read<Dictionary<string, TitleRow>>("quest-ui/titles");
         // One drawn for that country, or for any; nobody has drawn it yet: a plate with its words alone.
@@ -27,18 +27,17 @@ internal sealed partial class Title : CanvasGroup
         _row = rows[key];
         Plate plate = kit.Tables.Read<Dictionary<string, Plate>>("quest-ui/plates")[key];
         (Visible, FitMargin, ClearMargin) = (false, 40, 40);
-        AddChild(_sheet = new(kit, _row, plate, says, under, among, treasures));
+        AddChild(_sheet = new(kit, _row, plate, says, under, own));
     }
 
 
     /// <summary>Lays it down on the clock, over the stage and under what is read.</summary>
     /// <param name="stays">How long it stands at least, if it doesn't end by itself: then it is there until its scene is over.</param>
-    /// <param name="among">Who is among those it deals: "wolfkin-man".</param>
-    /// <param name="treasures">What lies there of this place alone, in place of what it deals: "treasures/skull-island-1".</param>
+    /// <param name="own">What is there this time in place of what it deals: "hoard", "treasures/skull-island-1". If there are fewer than places, the others stay empty.</param>
     /// <returns>When it has been seen: as it begins to fade, the next thing may begin.</returns>
-    public static double Play(PlayTools tools, Timeline time, Control front, double at, string name, string says, IReadOnlyList<Under>? under = null, double stays = 4.5, IReadOnlyList<string>? among = null, IReadOnlyList<string>? treasures = null)
+    public static double Play(PlayTools tools, Timeline time, Control front, double at, string name, string says, IReadOnlyList<Under>? under = null, double stays = 4.5, IReadOnlyDictionary<string, string[]>? own = null)
     {
-        Title one = new(tools.Kit, name, says, under ?? [], among ?? [], treasures ?? []);
+        Title one = new(tools.Kit, name, says, under ?? [], own ?? new Dictionary<string, string[]>());
         TitleRow row = one._row;
         // It is there from the beginning, so that its pictures are open when it comes.
         front.AddChild(one);
@@ -71,8 +70,6 @@ internal sealed partial class Title : CanvasGroup
     /// <summary>All of it, drawn anew for each moment.</summary>
     private sealed partial class Sheet : Node2D
     {
-        /// <summary>The deal that a place's own treasures stand in for.</summary>
-        private const string Treasures = "hoard";
         private const float Opens = .19f;
         private static readonly Color Shadow = new(.08f, .04f, .02f, .36f);
         private static readonly Vector2 Falls = new(6, 8);
@@ -84,13 +81,13 @@ internal sealed partial class Title : CanvasGroup
         private readonly Dictionary<string, Picture> _pictures = [];
         private readonly Dictionary<string, Lot[]> _dealt;
 
-        public Sheet(KitTools kit, TitleRow row, Plate plate, string says, IReadOnlyList<Under> under, IReadOnlyList<string> among, IReadOnlyList<string> treasures)
+        public Sheet(KitTools kit, TitleRow row, Plate plate, string says, IReadOnlyList<Under> under, IReadOnlyDictionary<string, string[]> own)
         {
             (_kit, _row, _plate, _says, _under, TextureFilter) = (kit, row, plate, says, under, TextureFilterEnum.LinearWithMipmaps);
-            _dealt = (row.Deals ?? []).ToDictionary(deal => deal.Key, deal => deal.Value.Drawn(among, Random.Shared));
+            _dealt = (row.Deals ?? []).ToDictionary(deal => deal.Key, deal => deal.Value.Drawn(Random.Shared));
             // What flies out of it stays as it was dealt.
-            if (_dealt.TryGetValue(Treasures, out Lot[]? hoard)) _dealt[Treasures] = [.. hoard.Select((lot, number) => number < treasures.Count ? lot with { Picture = treasures[number] } : lot)];
-            string[] all = [.. row.Pieces.Select(piece => NameOf(piece.Picture)), .. row.Pieces.Select(piece => piece.Or).OfType<string>(), .. (row.Throws ?? []).SelectMany(PicturesOf), _plate.Picture];
+            foreach ((string deal, string[] pictures) in own) _dealt[deal] = [.. pictures.Select((picture, number) => new Lot(picture, _dealt.GetValueOrDefault(deal)?.ElementAtOrDefault(number)?.Throws))];
+            string[] all = [.. row.Pieces.Where(IsThere).Select(piece => NameOf(piece.Picture)), .. row.Pieces.Select(piece => piece.Or).OfType<string>(), .. (row.Throws ?? []).SelectMany(PicturesOf), _plate.Picture];
             foreach (string name in all.Distinct()) Hold(KeyOf(name));
             foreach (Under one in under) Hold($"icons/{one.Icon}");
         }
@@ -106,7 +103,16 @@ internal sealed partial class Title : CanvasGroup
 
         /// <summary>A title's pictures lie in its own folder, whatever names another is from there.</summary>
         private static string KeyOf(string name) => name.Contains('/') ? $"quest-ui/{name}" : $"quest-ui/titles/{name}";
-        private Lot? LotOf(string name) => name.Split(':') is [var deal, var number] ? _dealt[deal][int.Parse(number, System.Globalization.CultureInfo.InvariantCulture)] : null;
+        private Lot? LotOf(string name) => name.Split(':') is [var deal, var number] ? _dealt[deal].ElementAtOrDefault(int.Parse(number, System.Globalization.CultureInfo.InvariantCulture)) : null;
+        /// <summary>Fewer than it has places for stand in the middle of them.</summary>
+        private float ToTheMiddle(Piece piece)
+        {
+            if (piece.Picture.Split(':') is not [var deal, _]) return 0;
+            Piece[] all = [.. _row.Pieces.Where(one => one.Picture.StartsWith(deal + ':', StringComparison.Ordinal))];
+            return all.Average(one => one.X) - all.Where(IsThere).Average(one => one.X);
+        }
+
+        private bool IsThere(Piece piece) => !piece.Picture.Contains(':') || LotOf(piece.Picture) is not null;
         private string NameOf(string name) => LotOf(name)?.Picture ?? name;
         private IEnumerable<string> PicturesOf(Throw all) => all.Pictures.SelectMany(name => LotOf(name) is { } lot ? lot.Throws ?? [] : [name]);
 
@@ -121,12 +127,12 @@ internal sealed partial class Title : CanvasGroup
 
         private void Put(Piece piece, float stepped)
         {
-            if (Now <= piece.From || Now >= (piece.Until ?? float.MaxValue)) return;
+            if (Now <= piece.From || Now >= (piece.Until ?? float.MaxValue) || !IsThere(piece)) return;
             string name = piece.Or is { } other && (int)MathF.Floor(Now * piece.Flaps + piece.Flap) % 2 == 0 ? other : NameOf(piece.Picture);
             Vector2 whole = _pictures[KeyOf(name)].Size;
             float large = piece.Wide / whole.X ?? Math.Min(piece.Scale, piece.Most is [var most, var high] ? Math.Min(most / whole.X, high / whole.Y) : piece.Scale), size = Of(What.Size, 1);
             (Vector2 jolt, float turn, float grows) = JoltOf(piece.Shaken);
-            Vector2 at = new(piece.X + Of(What.X, 0), piece.Y + Of(What.Y, 0) - (piece.IsOnFoot ? whole.Y * large * size / 2 : 0));
+            Vector2 at = new(piece.X + ToTheMiddle(piece) + Of(What.X, 0), piece.Y + Of(What.Y, 0) - (piece.IsOnFoot ? whole.Y * large * size / 2 : 0));
             Put(name, at + jolt, large * size * (1 + grows), Of(What.Turn, 0) + turn, Of(What.Clear, 1), piece.Pivot is [var x, var y] ? new(x, y) : new(.5f, .5f), piece.IsTurnedRound, Of(What.High, 1));
 
             float Of(What what, float usual)

@@ -62,6 +62,23 @@ public static class JournalChapters
         _ => throw new ArgumentOutOfRangeException(nameof(chapter), chapter, "No building opens it."),
     });
 
+    /// <param name="chapter">None: the map.</param>
+    public static Line NameOf(JournalChapter? chapter) => Line.Of(chapter switch
+    {
+        null => "journal/chapters/map",
+        JournalChapter.Enemies => "journal/chapters/enemies",
+        JournalChapter.Places => "journal/chapters/places",
+        JournalChapter.Curios => "journal/chapters/curios",
+        JournalChapter.Relics => "journal/chapters/relics",
+        JournalChapter.Events => "journal/chapters/events",
+        JournalChapter.Goods => "journal/chapters/goods",
+        JournalChapter.Buildings => "journal/chapters/buildings",
+        JournalChapter.People => "journal/chapters/people",
+        JournalChapter.Traits => "journal/chapters/traits",
+        JournalChapter.Items => "journal/chapters/items",
+        _ => throw new ArgumentOutOfRangeException(nameof(chapter), chapter, "No name for it."),
+    });
+
     public static JournalContents Journal(this Reading reading, JournalChapter chapter) => chapter switch
     {
         JournalChapter.Enemies => Enemies(reading),
@@ -107,7 +124,23 @@ public static class JournalChapters
         return reading.Defs<Place>().OrderBy(place => sections[place.Country]).SelectMany(place => of(place, sections[place.Country])).ToSeq();
     }
 
-    private static JournalTopic HeldBy(Holds holds) => new($"{(int)holds:00}", Line.Of($"journal/holds/{holds.ToString().ToLowerInvariant()}"), null);
+    private static JournalTopic HeldBy(Holds holds) => new($"{(int)holds:00}", Line.Of(holds switch
+    {
+        Holds.Captive => "journal/holds/captive",
+        Holds.Chest => "journal/holds/chest",
+        Holds.Gate => "journal/holds/gate",
+        Holds.Gold => "journal/holds/gold",
+        Holds.Goods => "journal/holds/goods",
+        Holds.Healing => "journal/holds/healing",
+        Holds.Hurt => "journal/holds/hurt",
+        Holds.Item => "journal/holds/item",
+        Holds.Recruit => "journal/holds/recruit",
+        Holds.Relic => "journal/holds/relic",
+        Holds.Strength => "journal/holds/strength",
+        Holds.Weakness => "journal/holds/weakness",
+        Holds.Wound => "journal/holds/wound",
+        _ => throw new ArgumentOutOfRangeException(nameof(holds), holds, "No name for it."),
+    }), null);
 
     private static JournalContents Relics(Reading reading)
     {
@@ -136,7 +169,7 @@ public static class JournalChapters
         Dictionary<(Standing, Gender, Key<People>), int> places = groups.Index().ToDictionary(one => one.Item, one => one.Index);
         Dictionary<Key<Skill>, JournalTopic> skills = reading.Defs<Skill>().Index().ToDictionary(one => one.Item.Key, one => new JournalTopic($"{one.Index:00}", reading.NameOf(one.Item.Key), Skills + one.Item.Key));
         return new(JournalChapter.People,
-            groups.Select(one => new JournalSection(Line.Of($"journal/people/{one.People}-{one.Gender}".ToLowerInvariant()), null)).ToSeq(),
+            groups.Select(one => new JournalSection(reading.WordOf(one.People, one.Gender == Gender.Woman ? "women" : "men"), null)).ToSeq(),
             reading.Defs<Look>().Where(look => places.ContainsKey((look.For, look.Gender, look.People))).Select(look => (Look: look, Skill: look.Skill ?? reading.Def(look.Style!.Value).Class))
                 .OrderBy(one => places[(one.Look.For, one.Look.Gender, one.Look.People)]).ThenBy(one => skills[one.Skill].Key, StringComparer.Ordinal)
                 .Select(one => new JournalEntry(JournalChapter.People, one.Look.Key.Name, places[(one.Look.For, one.Look.Gender, one.Look.People)], skills[one.Skill], $"people/{one.Look.Key}/splash", null)).ToSeq());
@@ -145,9 +178,21 @@ public static class JournalChapters
     private static JournalContents Traits(Reading reading)
     {
         TraitGroup[] groups = Enum.GetValues<TraitGroup>();
-        return new(JournalChapter.Traits, groups.Select(group => new JournalSection(Line.Of($"journal/traits/{group.ToString().ToLowerInvariant()}"), null)).ToSeq(),
+        return new(JournalChapter.Traits, groups.Select(group => new JournalSection(NameOf(group), null)).ToSeq(),
             reading.Defs<Trait>().OrderBy(trait => trait.Group).Select(trait => new JournalEntry(JournalChapter.Traits, trait.Key.Name, Array.IndexOf(groups, trait.Group), null, null, SignOf(trait))).ToSeq());
     }
+
+    private static Line NameOf(TraitGroup group) => Line.Of(group switch
+    {
+        TraitGroup.Body => "journal/traits/body",
+        TraitGroup.Looks => "journal/traits/looks",
+        TraitGroup.Height => "journal/traits/height",
+        TraitGroup.Mark => "journal/traits/mark",
+        TraitGroup.Personality => "journal/traits/personality",
+        TraitGroup.Mood => "journal/traits/mood",
+        TraitGroup.Orientation => "journal/traits/orientation",
+        _ => throw new ArgumentOutOfRangeException(nameof(group), group, "No name for it."),
+    });
 
     private static string SignOf(Trait trait) => (trait.Group is TraitGroup.Personality or TraitGroup.Mood ? "personality-and-mood/" : "peoples-bodies-marks/") + trait.Key;
 }
