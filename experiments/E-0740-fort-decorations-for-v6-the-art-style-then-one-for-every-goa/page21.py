@@ -1,4 +1,4 @@
-"""page21.py: the six of point 4625, the chosen take large, the others small -> airaider-data/six-decorations-page"""
+"""page21.py: the six of point 4627, the chosen take large, the others small -> airaider-data/six-decorations-page"""
 from PIL import Image
 D='/mnt/work/airaider/airaider-data/six-decorations-page/'
 R=[('lion-shield',2,'Lion Shield','A real fighter'),('fire-arrows',3,'Fire Arrows','Battle items'),('spinning-wheel',2,'Spinning Wheel','More production'),('flower-ladder',1,'Flower Ladder','Production Tiles'),('mug-tree',1,'Mug Tree','More recruits'),('old-book-stand',3,'Old Book Stand','Learning a skill')]; H=''

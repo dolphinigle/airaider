@@ -439,7 +439,7 @@ What surely follows from what the player did or the week brought: a building sta
 
 ### How events are made now (E-0553)
 
-**A dragon man's chest is scaled like the rest of him** (the designer on e5370-3, 2026-12-27: "the dragonkin body is not scaled the chests specifically"). "Scales all over his body" alone gave a human chest, and so did "a lighter shade" for the belly; `art_lean.py` now says "clearly visible overlapping scales of that same colour covering his face, neck, chest, belly and arms, a scaled chest", and it worked in two of two.
+**A dragon man's body has small scales, the chest too; never human skin, and never belly plates** (wide bands across the belly; D-1103 points 4625, 4626). The words in `art_lean.py` give small scales. No finished picture is drawn again for this without the designer's word.
 
 **One picture belongs to one event, never to two** (D-1103 point 2877; the designer: "we NEVER use one image for two events"). When an event is needed for the other kind of unit (a merc's for a thrall, or the other way), write a new event: other stories, its own picture.
 
