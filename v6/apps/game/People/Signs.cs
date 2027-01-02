@@ -13,6 +13,8 @@ internal static class Signs
 
     public static string Of(Key<Skill> skill) => Skills + skill;
     public static string Of(Key<AttributeKind> attribute) => Skills + attribute;
+    /// <summary>What was made. An embassy makes the favour of a country: it has that country's seal.</summary>
+    public static string OfMade(Key<Stock.Good> good) => good.Name.Split('/') is ["favour", var faction] ? "factions/" + faction : "goods/" + good;
     public static string Of(Key<BuildingKind> building) => "buildings/" + building;
     public static string Of(Key<Units.People> people) => Peoples + people.Name switch { "catfolk" => "catkin", var name => name };
     public static string Of(Key<QuestCondition> condition) => "quest-conditions/" + condition.Name switch

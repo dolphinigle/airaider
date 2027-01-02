@@ -3,6 +3,12 @@ using Misfits.Units;
 
 namespace Misfits.Relations;
 
+/// <summary>What there is in the life of the player's own person.</summary>
+public enum OfYours { LoveInterest, Spouse, TryingForAChild, GrownUpChild }
+
+/// <summary>As it is now. A grown-up child is one of them who came home.</summary>
+public sealed record YouHave(OfYours What) : Condition;
+
 /// <summary>The player's own person is in no romance by itself: the player chooses whom to court, and proposes.</summary>
 public static class YourMarriage
 {
@@ -30,6 +36,7 @@ public static class YourMarriage
         to.Command<TryForAChild>(
             (reading, _) => SpouseOf(reading) is null ? Refusal.Because("relations/you-are-not-married") : null,
             (change, set) => Set(change, court => court with { TriesForAChild = set.Try }));
+        to.Condition<YouHave>(Has);
         to.Offer<Id<Unit>>((reading, unit) => reading.Unit(unit) switch
         {
             { IsAvatar: true } => [new TryForAChild(!reading.Courtship().TriesForAChild)],
@@ -37,6 +44,14 @@ public static class YourMarriage
             _ => [],
         });
     }
+
+    private static bool Has(Reading reading, YouHave asked, Cast _) => asked.What switch
+    {
+        OfYours.LoveInterest => reading.Courtship().LoveInterest is not null,
+        OfYours.Spouse => SpouseOf(reading) is not null,
+        OfYours.TryingForAChild => reading.Courtship().TriesForAChild,
+        _ => reading.Avatar() is { } you && reading.PersonOf(you) is { } yours && reading.ChildrenOf(yours).Select(reading.Person).Any(child => child is { SentAway: not null, Unit: { } home } && reading.IsHere(home)),
+    };
 
     /// <summary>The wedding was held, or there will be none.</summary>
     internal static void CourtsNobody(Change change) => Set(change, court => court with { LoveInterest = null, HasProposed = false });

@@ -2,6 +2,7 @@ using Godot;
 using Misfits.Core;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
+using Misfits.Game.People;
 using Misfits.Views;
 
 namespace Misfits.Game.Report;
@@ -128,7 +129,7 @@ internal sealed partial class ReportRight : ReportPart
             foreach ((int i, MadeGood made) in _report.Made.Take(rows * MadeBeside).Index())
             {
                 float x = i % MadeBeside * each, top = y + i / MadeBeside * MadeHigh;
-                Sign("goods/" + made.Good, made.Name, x, top + 5, 52);
+                Sign(Signs.OfMade(made.Good), made.Name, x, top + 5, 52);
                 Write(Numbers.Change(made.HowMuch), TextSize.Strong, new(x + 58, top + 5, each - 62, 52), ink: Colours.Good);
             }
             left -= Divider + rows * MadeHigh;

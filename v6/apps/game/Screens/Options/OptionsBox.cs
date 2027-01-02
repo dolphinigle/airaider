@@ -9,9 +9,8 @@ namespace Misfits.Game.Screens.Options;
 
 /// <summary>The open game, for what is asked of it alone.</summary>
 /// <param name="Reading">None: the title is open.</param>
-/// <param name="Company">Opens the page of its name and flag.</param>
 /// <param name="ForgetsProgress">All that stays across the games is gone.</param>
-internal sealed record OptionsOfGame(Func<Reading?> Reading, Func<Command, bool> Does, Action Company, Action ForgetsProgress);
+internal sealed record OptionsOfGame(Func<Reading?> Reading, Func<Command, bool> Does, Action ForgetsProgress);
 
 /// <summary>
 /// Options (picture screens/dialog-4-options): first what holds for the app, then what is asked of the open game. Language and the AI's switches come when there is a
@@ -37,7 +36,6 @@ internal sealed class OptionsBox(KitTools kit, OpenThings open, KeptOptions kept
         {
             Add(box, Line.Of("options/people"), Button(Line.Of("options/change"), OpenPeople));
             Add(box, Line.Of("options/difficulty"), Says(kit.Book.Say(now.Difficulty)), now.Easier is { } easier ? Button(Line.Of("options/lower"), () => Lower(now, easier)) : null);
-            Add(box, Line.Of("options/company"), Says(now.Company), Button(Line.Of("options/change"), game.Company));
         }
         Add(box, Line.Of("options/progress"), Button(Line.Of("options/reset"), Reset));
         Add(box, Line.Of("options/credits"), Says(BuildNumber.Short), Button(Line.Of("options/show"), credits.Open));

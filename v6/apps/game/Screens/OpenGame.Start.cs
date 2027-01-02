@@ -109,6 +109,7 @@ internal sealed partial class OpenGame
             ProfileRule.On<StepDone>((_, done) => [Kept.NameOf(done)]),
             ProfileRule.On<EpithetEarned>((_, earned) => [Kept.NameOf(earned)]) with { With = NamesFor },
             ProfileRule.On<DecorationWon>((_, won) => [Kept.NameOf(won)]),
+            ProfileRule.On<Prestige.RungReached>((reading, reached) => Kept.NameOf(reading, reached) is { } opened ? [opened] : []),
             .. Found.Facts.Select(fact => new ProfileRule(fact, Found.By) { With = NamesFor }),
         ],
     };

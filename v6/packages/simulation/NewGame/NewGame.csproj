@@ -7,6 +7,7 @@
     <ProjectReference Include="../Quests/Quests.csproj" />
     <ProjectReference Include="../Factions/Factions.csproj" />
     <ProjectReference Include="../Prestige/Prestige.csproj" />
+    <ProjectReference Include="../Relations/Relations.csproj" />
     <ProjectReference Include="../Epithets/Epithets.csproj" />
     <ProjectReference Include="../Records/Records.csproj" />
   </ItemGroup>

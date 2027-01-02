@@ -184,6 +184,7 @@
   {"key": "garden/supplies-3", "building": "garden", "tier": 3, "group": "supplies"},
   {"key": "garden/supplies-4", "building": "garden", "tier": 4, "group": "supplies", "after": "garden/supplies-3"},
   {"key": "garden/t5", "building": "garden", "tier": 4, "group": "special", "needsBlueprint": true, "bonuses": [{"stat": "Effectiveness", "share": 10000}]},
+  {"key": "gate/sign-and-flagpole", "building": "gate", "tier": 2, "group": "special", "can": [{"ChangesNameAndFlag": {}}]},
   {"key": "guild-hall/cushioned-hall-seats", "building": "guild-hall", "tier": 4, "group": "work-toggle", "good": "luxury-furniture"},
   {"key": "guild-hall/fine-carpets", "building": "guild-hall", "tier": 2, "group": "work-toggle", "good": "rugs"},
   {"key": "guild-hall/supplies-3", "building": "guild-hall", "tier": 3, "group": "supplies"},

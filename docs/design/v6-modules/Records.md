@@ -182,7 +182,7 @@ None of them is a home step.
 - **"Hidden until then"** are the four goals that a moment alone opens (Healing wounds, Defend the fort, Runaways, The first winter): they aren't in the menu before it, whatever else is done.
 - **Its card comes at its moment** (`Appears`; 4435, 4437): at that Prestige, when the goal before it is done (`GoalIsDone`), or at a first time. Without a moment it has no card (Well prepared, which The first quest's own card names as unlocked).
 - **Each step's button names a page of the game:** `quests`, `building/war-room`, `build/infirmary`, `jobs/prestige` ... The check knows the list; the screens give each its place (7.3).
-- **Winter's two:** `FoodLastsThrough` and `NobodyWentHungryIn` (part 12). Four steps of "A great name" say `NotYet`, until there are more Prestige tiers (v6-todo C2).
+- **Winter's two:** `FoodInStore` and `NobodyWentHungryIn` (part 12). Four steps of "A great name" say `NotYet`, until there are more Prestige tiers (v6-todo C2).
 - **Five goals win no decoration yet** (Battle items, A real fighter, Learning a skill, More recruits, More production: `WINS_NOTHING_YET` in records.py).
 
 ## 10. Rules and tests

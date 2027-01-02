@@ -1,6 +1,7 @@
 using Godot;
 using Misfits.Core;
 using Misfits.Game.Kit.Pieces;
+using Misfits.Game.People;
 using Misfits.Game.Paper;
 using Misfits.Game.Paper.Retired;
 using Misfits.Game.People.Letters;
@@ -78,6 +79,11 @@ internal sealed partial class KitTrial
         Id<Unit> leaves = game.Reading!.Mercs().First(merc => game.Reading!.Refuse(new Retire(merc)) is null);
         game.OpenPerson(leaves);
         await Settle(40);
+        await Click(Middle(All<PersonPopup>().Single().GetChildren().OfType<WordButton>().Single()));
+        await Settle(40);
+        // On their own page it is a round button that says its name under the pointer; what can't be taken back is asked first.
+        await Click(Middle(All<SignButton>().Last(button => button.Tip?.Name.Key == "people/retire")));
+        await Settle(20);
         await Click(Middle(ButtonOf("people/retire")));
         await Settle(20);
         Must(game.Reading!.WhoRetires() == leaves, "Retire on their own page lets them go with the week");

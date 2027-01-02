@@ -31,8 +31,8 @@ internal sealed partial class GoalHead : Control
         CustomMinimumSize = Size = new(wide, high);
     }
 
-    /// <summary>Printed on the paper it lies on.</summary>
-    public static PictureBox WoodcutOf(KitTools kit, Key<Goal> goal) => new(kit, GoalLook.WoodcutOf(goal)) { Material = Woodcut.Ink };
+    /// <summary>Printed on the paper it lies on. A goal without a drawing of its own yet shows the star.</summary>
+    public static PictureBox WoodcutOf(KitTools kit, Key<Goal> goal) => new(kit, kit.Pictures.Has(GoalLook.WoodcutOf(goal)) ? GoalLook.WoodcutOf(goal) : GoalLook.Star) { Material = Woodcut.Ink };
 
     private void Lie(Control part, Rect2 place)
     {

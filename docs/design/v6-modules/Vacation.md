@@ -65,13 +65,13 @@ From here until the week turns the guests stay as they were counted (`Counted`, 
 
 ## 9. Content
 
-Abilities in the building's rows (Fort): *gives a vacation place* (tiers 1 to 5, one each), *thralls may come too* (the upgrade), *idle people use 25% less* (tier 6). `VacationNumbers`, one row: 10%, 75% (`content/vacation/numbers.json`, written by hand).
+Abilities in the building's rows (Fort): *gives a vacation place* (none at tier 1, one each at tiers 2 to 6: 4699), *thralls may come too* (the upgrade). `VacationNumbers`, one row: 10% (`content/vacation/numbers.json`, written by hand).
 
 ## 10. Rules and tests
 
 - **Idle** = a merc or thrall without a seat (a bed of the Infirmary is a seat) and without a `Duty`. Captives never. *Test:* two of three picked for a squad: End week lets them go, so both are idle and can be on vacation this week.
 - **90% less of every need, last of all factors** (4156). *Test:* a merc on Normal: 1.00 × 0.75 × 0.10 = 0.075, so 0.08. A thrall on Hard with full Control: 1.29 × 0.95 × 0.10 = 0.12.
-- **Tier 6** (4195, 4230). *Test:* an idle merc on Normal: 1.00 × 0.75 × 0.75 = 0.56. An idle thrall likewise, without *Thralls Welcome* too.
+- **Each tier from the second has one place more** (4699). *Test:* 0, 1, 2, 3, 4, 5 places at tiers 1 to 6.
 - **Points stay whole for the small portion** (4192). *Test:* wants 0.10 ale. Got: +1.90. Half of it: 0.95. None, no other drink: −1.90.
 - **No XP and no level-up** (4167). *Test:* Cooking 5, bar full, Morale now enough for 6: on vacation 5; the first week after it 6. An event gives all mercs XP: they get none, and the others no more for it *(Claude's)*. An item that gives XP is refused for them, with the reason.
 - **A thrall's Defiance isn't counted; the wage is paid.**

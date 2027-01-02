@@ -76,6 +76,9 @@ public sealed class PersonPageTests
         game.Becomes(you, who => who with { IsAvatar = true });
         foreach (Id<Unit> unit in new[] { love, other }) game.Becomes(unit, who => who with { Traits = [.. who.Traits.Where(trait => game.Now.Def(trait).Group != TraitGroup.Orientation), new("bisexual")] });
         Assert.DoesNotContain(Deeds(you), deed => deed.Kind is DeedKind.IsCourted or DeedKind.TriesForAChild);
+        // Nobody hears of it before its step of the ladder (D-1103 point 4711).
+        Assert.DoesNotContain(Deeds(love), deed => deed.Kind == DeedKind.IsCourted);
+        game.Do(change => change.HasReached(271));
         game.Must(Assert.Single(Deeds(love), deed => deed.Kind == DeedKind.IsCourted).Does);
         Assert.True(game.Now.PersonPage(love).IsLoveInterest);
         Assert.NotNull(Assert.Single(Deeds(love), deed => deed.Kind == DeedKind.IsProposedTo).WhyNot); // they have only just met

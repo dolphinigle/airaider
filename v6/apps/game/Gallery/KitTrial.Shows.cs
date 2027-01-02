@@ -98,6 +98,7 @@ internal sealed partial class KitTrial
             await Settle(60);
             Must(!open.IsPointing, "and it doesn't come again", building);
         }
+        open.CloseAll();
         game.Leave();
         ground.QueueFree();
         await Settle();

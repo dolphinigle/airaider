@@ -13,13 +13,16 @@ namespace Misfits.Views.Tests;
 public sealed class HolidayTests
 {
     private static readonly Key<BuildingKind> Room = new("holiday-room");
-    private readonly TestGame _game = New(Room);
+    private readonly TestGame _game = New();
+
+    /// <summary>At the second tier, with its first place.</summary>
+    public HolidayTests() => _game.Do(change => change.Place(Room, 2, change.Now.Openable()[^1]));
 
     [Fact]
     public void EveryPlaceOfATierThatCanBeBuiltIsThereAndTheLaterOnesSayWhen()
     {
         HolidayView room = _game.Now.HolidayView();
-        Assert.Equal([(1, null), (2, 2), (3, 3), (4, 4)], room.Places.Select(place => (place.Number, place.FromTier)));
+        Assert.Equal([(1, null), (2, 3), (3, 4)], room.Places.Select(place => (place.Number, place.FromTier)));
         Assert.Equal((0, 1, Share.Percent(90)), (room.Taken, room.Open, room.Saves));
     }
 

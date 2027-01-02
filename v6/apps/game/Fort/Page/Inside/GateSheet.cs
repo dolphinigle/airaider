@@ -14,12 +14,13 @@ internal sealed partial class GateSheet : InsideSheet
     private const float SumHigh = 76, Picture = 200, Edge = 10, BuyWide = 250, TickSide = 44, Gem = 46;
     private readonly KitTools _kit;
     private readonly Action<UpgradeView> _buys;
+    private readonly Action<Goes> _goes;
     private InsideView? _view;
 
     /// <param name="buys">The next tier.</param>
-    public GateSheet(KitTools kit, Action<UpgradeView> buys)
+    public GateSheet(KitTools kit, Action<UpgradeView> buys, Action<Goes> goes)
     {
-        (_kit, _buys, MouseFilter) = (kit, buys, MouseFilterEnum.Ignore);
+        (_kit, _buys, _goes, MouseFilter) = (kit, buys, goes, MouseFilterEnum.Ignore);
         Resized += () => { if (_view is { } view) Lay(view); };
     }
 
@@ -36,6 +37,12 @@ internal sealed partial class GateSheet : InsideSheet
         foreach (Node old in GetChildren()) old.QueueFree();
         Put(this, new Icon(_kit, Signs.Numbers + "prestige", Line.Of("prestige/held")), new(0, 4, 54, 54));
         Put(this, new Words(Numbers.Change(tiers.First(tier => tier.IsNow).Prestige ?? Amount.Zero), TextSize.Key, Weight.Heavy), new(66, 0, 200, 62));
+        if (view.ChangesNameAndFlag)
+        {
+            WordButton renames = new(_kit, Line.Of("fort-page/inside/name-and-flag"), () => _goes(Goes.NameAndFlag), size: ButtonSize.Small);
+            float wide = renames.GetCombinedMinimumSize().X;
+            Put(this, renames, new(Size.X - wide, 8, wide, (float)ButtonSize.Small));
+        }
         float high = (Size.Y - SumHigh) / tiers.Count;
         foreach ((int at, GateTierView tier) in tiers.Index())
         {
@@ -66,6 +73,12 @@ internal sealed partial class GateSheet : InsideSheet
 
     private void LayPrice(Control row, UpgradeView raise, Rect2 place)
     {
+        // Until its step of the Prestige ladder is reached there is nothing to pay.
+        if (raise is { State: UpgradeState.Waits, WhyNot: { } waits })
+        {
+            Put(row, new Words(_kit, waits, TextSize.Strong, Weight.Bold) { Wraps = true, Align = HorizontalAlignment.Center, Ink = Colours.Faint }, place);
+            return;
+        }
         Seq<PriceView> gold = raise.Price.Where(price => price.What == Holdings.Gold).ToSeq(), goods = raise.Price.Where(price => price.What != Holdings.Gold).ToSeq();
         WordButton does = new(_kit, Line.Of("fort-page/inside/improve"), () => _buys(raise), Deed.Main, icon: "buttons/build-here", price: gold is [var costs, ..] ? (Signs.Numbers + "gold", costs.HowMuch) : null);
         if (raise.Does is null && raise.BuysMissing is null) does.WhyNot = raise.State == UpgradeState.Short ? [Lacks.Of(raise.Price)] : raise.WhyNot is { } why ? [why] : [];

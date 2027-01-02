@@ -5,6 +5,7 @@ using Misfits.Game.Board;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
+using Misfits.Game.People;
 using Misfits.Views;
 
 namespace Misfits.Game.Report;
@@ -40,7 +41,7 @@ internal sealed partial class MadeTile : ReportPart
         this.Tells(kit, new Tip(made.Name) { Rows = made.Made is { } row ? [new(row.Name, row.Net)] : [] });
         Put(new RoomTile(kit, made.Building, season), 3, 3, RoomWide, RoomHigh);
         if (made.Made is not { } good) return;
-        Put(new Icon(kit, "goods/" + good.Good, null), Whole.X - Good, RoomHigh - Good * .62f, Good, Good);
+        Put(new Icon(kit, Signs.OfMade(good.Good), null), Whole.X - Good, RoomHigh - Good * .62f, Good, Good);
         Write(Numbers.Change(good.Net), TextSize.Strong, new(0, RoomHigh + 6, RoomWide + 6, 34), HorizontalAlignment.Center, good.Net < Amount.Zero ? Colours.Bad : good.Net > Amount.Zero ? Colours.Good : Colours.Ink);
     }
 }

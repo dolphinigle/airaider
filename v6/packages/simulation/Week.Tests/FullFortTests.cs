@@ -23,7 +23,7 @@ public sealed class FullFortTests
     {
         TestGame game = FullFort.New();
         Assert.Equal((FullFort.Mercs, FullFort.Thralls), (game.Now.Mercs().Count, game.Now.Thralls().Count));
-        Assert.Equal(4, game.Now.OnVacation().Count(guest => game.Now.Unit(guest.Unit).Standing == Standing.Merc));
+        Assert.Equal(3, game.Now.OnVacation().Count(guest => game.Now.Unit(guest.Unit).Standing == Standing.Merc));
         Assert.All(game.Now.Defs<BuildingKind>(), building => Assert.Equal(building.HighestTier, game.Now.Standing(building.Key)?.Tier));
         // There are more seats than people, and nobody for some of the rarest skills.
         Assert.InRange(game.Now.WithoutJob().Count, 4, 10);

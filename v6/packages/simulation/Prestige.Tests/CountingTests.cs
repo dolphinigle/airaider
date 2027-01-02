@@ -39,6 +39,9 @@ public sealed class CountingTests
         TestGame game = Company.New();
         game.Do(change => change.SetHeld(Holdings.Gold, Amount.Of(1_000_000)));
         foreach (Good good in game.Now.Defs<Good>()) game.Hold((good.Key.Name, 1_000_000));
+        // Each tier waits for its step of the ladder (D-1103 point 4702).
+        Assert.Equal("prestige/opens-at", game.Refused(new RaiseTier(Gate)));
+        game.Do(change => change.MayBeRaised(Gate));
         while (game.Now.Standing(Gate)!.Tier < tier) game.Must(new RaiseTier(Gate));
         return game;
     }

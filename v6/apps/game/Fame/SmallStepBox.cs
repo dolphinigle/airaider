@@ -50,10 +50,10 @@ internal sealed partial class SmallStepBox : Control
 
     private void LayCards(KitTools kit, SmallSteps steps)
     {
-        int many = steps.Gives.Count + (steps.Opens.Count > 0 ? 1 : 0);
+        int many = steps.Gives.Count + steps.Opens.Count;
         int rows = (many + InARow - 1) / InARow;
-        Vector2 size = Prize.Large * (many <= 2 ? 1 : rows == 1 ? .82f : .56f);
-        Prize[] all = [.. steps.Gives.Select(loot => Prize.Of(kit, loot, size)), .. steps.Opens.Count > 0 ? new[] { Prize.Opens(kit, steps.Opens, size) } : []];
+        Vector2 size = Prize.Large * (many <= 2 ? 1 : rows == 1 ? .82f : 1.12f / rows);
+        Prize[] all = [.. steps.Gives.Select(loot => Prize.Of(kit, loot, size)), .. steps.Opens.Select(opens => Prize.Opens(kit, opens, size))];
         float gap = rows > 1 ? Gap / 3 : Gap, top = PillHigh / 2 + CardsTop + (CardsHigh - rows * (size.Y + gap) + gap) / 2;
         foreach ((int at, Prize card) in all.Index())
         {

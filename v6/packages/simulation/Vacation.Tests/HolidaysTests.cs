@@ -19,7 +19,7 @@ public sealed class HolidaysTests
     [Fact]
     public void IdleIsWhoeverHasNothingToDo()
     {
-        TestGame game = WithRoom(tier: 1);
+        TestGame game = WithRoom(tier: 2);
         Id<Unit> ann = game.Joins(Standing.Merc), captive = game.Joins(Standing.Captive);
         Assert.Equal((true, false), (game.Now.IsIdle(ann), game.Now.IsIdle(captive)));
         game.Must(new GiveJob(ann, Laborer));
@@ -32,7 +32,7 @@ public sealed class HolidaysTests
     [Fact]
     public void WhoeverIsIdleLongestGoesFirst()
     {
-        TestGame game = WithRoom(tier: 3);
+        TestGame game = WithRoom(tier: 4);
         BuyWelcome(game);
         Id<Unit> ann = game.Joins(Standing.Merc), bob = game.Joins(Standing.Merc), cid = game.Joins(Standing.Thrall), dag = game.Joins(Standing.Thrall);
         game.Must(new GiveJob(ann, Laborer));
@@ -55,7 +55,7 @@ public sealed class HolidaysTests
     [Fact]
     public void AMercWaitsRatherThanTakeHalf()
     {
-        TestGame game = WithRoom(tier: 2);
+        TestGame game = WithRoom(tier: 3);
         BuyWelcome(game);
         Id<Unit> cid = game.Joins(Standing.Thrall), ann = game.Joins(Standing.Merc), bob = game.Joins(Standing.Merc);
         Assert.Equal([new(cid, 1), new(ann, 2)], game.Now.OnVacation());
@@ -71,7 +71,7 @@ public sealed class HolidaysTests
     [Fact]
     public void ThrallsGoOnlyWhereTheyAreWelcome()
     {
-        TestGame game = WithRoom(tier: 2);
+        TestGame game = WithRoom(tier: 3);
         Id<Unit> cid = game.Joins(Standing.Thrall);
         Assert.Empty(game.Now.OnVacation());
         Assert.Equal("vacation/no-thralls", game.Refused(new GiveVacation(cid, 1)));
@@ -84,7 +84,7 @@ public sealed class HolidaysTests
     [Fact]
     public void TheOthersStayWhereTheyWereSeen()
     {
-        TestGame game = WithRoom(tier: 2);
+        TestGame game = WithRoom(tier: 3);
         Id<Unit> ann = game.Joins(Standing.Merc), bob = game.Joins(Standing.Merc), cid = game.Joins(Standing.Merc);
         Assert.Equal("vacation/not-their-place", game.Refused(new GiveVacation(cid, 1) { InPlaceOf = bob }));
         game.Must(new GiveVacation(cid, 1) { InPlaceOf = ann });
@@ -94,7 +94,7 @@ public sealed class HolidaysTests
     [Fact]
     public void APlaceWaitsUntilItIsGivenAway()
     {
-        TestGame game = WithRoom(tier: 2);
+        TestGame game = WithRoom(tier: 3);
         Id<Unit> dan = game.Joins(Standing.Merc), ann = game.Joins(Standing.Merc), bob = game.Joins(Standing.Merc);
         End();
         game.Must(new GiveJob(ann, Laborer));
@@ -119,7 +119,7 @@ public sealed class HolidaysTests
     [Fact]
     public void WhileTheWeekEndsNobodyMovesUp()
     {
-        TestGame game = WithRoom(tier: 1);
+        TestGame game = WithRoom(tier: 2);
         Id<Unit> ann = game.Joins(Standing.Merc), bob = game.Joins(Standing.Merc);
         game.Do(VacationModule.CountIdle);
         game.Do(change => change.Leave(ann, Departure.Hungry));
@@ -131,7 +131,7 @@ public sealed class HolidaysTests
     [Fact]
     public void TheyUseATenthAndLearnNothing()
     {
-        TestGame game = WithRoom(tier: 1);
+        TestGame game = WithRoom(tier: 2);
         Id<Unit> ann = game.Joins(Standing.Merc), bob = game.Joins(Standing.Merc);
         Assert.Equal((Share.Percent(10), Share.All), (game.Now.UseShare(ann), game.Now.UseShare(bob)));
         Assert.Equal((false, true), (game.Now.CanLearn(ann), game.Now.CanLearn(bob)));
@@ -141,19 +141,20 @@ public sealed class HolidaysTests
         Assert.Equal((Share.All, true), (game.Now.UseShare(ann), game.Now.CanLearn(ann)));
     }
 
+    /// <summary>The first tier has none yet, and each after it one more (D-1103 point 4699). Nothing spares whoever is idle without a place.</summary>
     [Fact]
-    public void AtTheSixthTierAllTheIdleUseLess()
+    public void EachTierFromTheSecondHasOnePlaceMore()
     {
-        TestGame game = WithRoom(tier: 6);
-        Id<Unit> thrall = game.Joins(Standing.Thrall), worker = game.Joins(Standing.Merc);
-        game.Must(new GiveJob(worker, Laborer));
-        Assert.Equal((5, Share.Percent(75), Share.All), (game.Now.VacationPlaces(), game.Now.UseShare(thrall), game.Now.UseShare(worker)));
+        Assert.Equal([0, 1, 2, 3, 4, 5], Enumerable.Range(1, 6).Select(tier => WithRoom(tier).Now.VacationPlaces()));
+        TestGame game = WithRoom(tier: 1);
+        Id<Unit> ann = game.Joins(Standing.Merc);
+        Assert.Equal((0, Share.All, "vacation/no-such-place"), (game.Now.OnVacation().Count, game.Now.UseShare(ann), game.Refused(new GiveVacation(ann, 1))));
     }
 
     [Fact]
     public void EachWeekOfItIsTold()
     {
-        TestGame game = WithRoom(tier: 1);
+        TestGame game = WithRoom(tier: 2);
         Id<Unit> ann = game.Joins(Standing.Merc);
         Assert.Equal([new WasOnVacation(ann, 1)], game.Do(VacationModule.CountIdle));
         game.NextWeek();

@@ -52,7 +52,7 @@ public sealed class ConstructingTests
         while (game.Now.Defs<BuildingKind>().FirstOrDefault(kind => game.Now.Standing(kind.Key) is null && CanStand(game, kind)) is { } next)
         {
             // What can stand anywhere leaves the ground to those that can't.
-            game.Must(new Build(next.Key, next.Stands == Stands.OnGround ? game.Now.PlacesFor(next.Key)[0] : Dig(game, next.Stands is Stands.BelowGround or Stands.OnGroundOrBelow)));
+            game.Must(new Build(next.Key, next.Stands == Stands.OnGround ? game.Now.PlacesFor(next.Key)[0] : Dig(game, next.Stands == Stands.BelowGround)));
         }
         Assert.Equal(game.Now.Defs<BuildingKind>().Count, game.Now.Buildings().Count);
 
@@ -74,11 +74,11 @@ public sealed class ConstructingTests
         game.Must(new OpenPlace(At(3, -1)));
         Assert.Equal([At(3, 0), At(4, 0)], game.Now.PlacesFor(Farm));
         Assert.Equal([At(3, -1)], game.Now.PlacesFor(Mine));
-        Assert.Equal([At(3, 0), At(4, 0), At(3, -1)], game.Now.PlacesFor(Port));
+        Assert.Equal([At(3, -1)], game.Now.PlacesFor(Port)); // D-1103 points 2258, 4709
         Assert.Equal([At(3, 0), At(4, 0), At(3, 1), At(3, -1)], game.Now.PlacesFor(Tavern));
         Assert.Equal("fort/on-ground-only", game.Refused(new Build(Farm, At(3, 1))));
         Assert.Equal("fort/below-ground-only", game.Refused(new Build(Mine, At(3, 0))));
-        Assert.Equal("fort/not-upstairs", game.Refused(new Build(Port, At(3, 1))));
+        Assert.Equal("fort/below-ground-only", game.Refused(new Build(Port, At(3, 1))));
         Assert.Equal("fort/not-open", game.Refused(new Build(Tavern, At(4, 1))));
         Assert.Equal("fort/something-stands-there", game.Refused(new Build(Tavern, At(0, 0))));
     }

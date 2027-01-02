@@ -23,9 +23,14 @@ internal static class ContentRules
     private static IEnumerable<string> OfRung(Reading reading, Rung rung)
     {
         if (rung.At <= Amount.Zero) yield return "it must ask for some Prestige.";
-        if (rung.Gives.Count == 0 && rung.Opens.Count == 0) yield return "it gives nothing, and opens nothing.";
+        if (rung.Gives.Count == 0 && rung.Opens.Count == 0 && rung.OpensTiers.Count == 0 && !rung.OpensCourting) yield return "it gives nothing, and opens nothing.";
         if (rung.Gives.Any(gift => gift is not (GiveItem or AddCovered or Gain))) yield return "a rung gives items, finds and goods, and nothing else.";
         if (rung.Opens.FirstOrDefault(building => reading.Defs<Rung>().Any(other => other != rung && other.Opens.Contains(building))) is { Name: not null } twice) yield return $"another one opens {twice}, too.";
+        foreach (TierOfBuilding tier in rung.OpensTiers.AsEnumerable())
+        {
+            if (tier.Tier < 2 || tier.Tier > reading.Def(tier.Building).HighestTier) yield return $"{tier.Building} is never raised to tier {tier.Tier}.";
+            if (reading.Defs<Rung>().Any(other => other != rung && other.OpensTiers.Contains(tier))) yield return $"another one opens tier {tier.Tier} of {tier.Building}, too.";
+        }
         if (reading.Defs<Rung>().Any(other => other != rung && other.At == rung.At)) yield return $"another one is at {rung.At}, too.";
     }
 

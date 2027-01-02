@@ -73,6 +73,7 @@ public static class FullFort
         foreach (BuildingKind building in game.Now.Defs<BuildingKind>().OrderBy(kind => kind.Stands != Stands.OnGround))
         {
             if (game.Now.Standing(building.Key) is null) game.Do(change => Build(change, building.Key));
+            game.Do(change => change.MayBeRaised(building.Key));
             while (game.Now.Refuse(new RaiseTier(building.Key)) is null) game.Must(new RaiseTier(building.Key));
             Stock(game, EnoughForAll); // with each tier of the Gate Prestige is counted anew
             if (building.HasTiles) game.Must(new BuyTiles([new(building.Key, Tiles)]));

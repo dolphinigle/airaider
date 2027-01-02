@@ -37,7 +37,12 @@ TITLES = {"hooves": "effect/hooves-on-the-ground", "lance": "effect/wood-breaks"
           "p-sand": "ambience/sand-blowing", "p-gaps": "ambience/wind-moaning-through-gaps", "p-stream": "ambience/stream-or-river", "p-fish": "ambience/fish-splashing",
           "p-waves": "ambience/waves-on-a-shore", "p-gulls": "ambience/gulls", "p-ice": "ambience/ice-cracking", "p-bats": "ambience/bats",
           "p-pebbles": "ambience/pebbles-or-dust-trickling", "p-torch": "ambience/torch", "p-bell": "ambience/small-bell", "p-church": "ambience/church-bell",
-          "p-flags": "ambience/cloth-or-banners-flapping", "p-shimmer": "ambience/bright-shimmer"}
+          "p-flags": "ambience/cloth-or-banners-flapping", "p-shimmer": "ambience/bright-shimmer",
+          # The toasts' (E-0791 achievement_row.py, toast_rows.py); each was compared with what it was cut from.
+          "achievement-bell": "effect/small-bell", "achievement-horn": "effect/horn-blown", "achievement-firework": "effect/explosion-or-firework",
+          "recruit-tune": "hold-peritune-folk-dance", "recruit-stamp": "stamp", "recruit-mugs": "effect/glass-clinks",
+          "captive-slam": "effect/lid-or-door-slams", "captive-thump": "effect/heavy-thump-on-earth", "captive-chain": "cover-shake-chain",
+          "captive-keys": "effect/keys-or-chain-jingle", "captive-lock": "effect/lock-clicks", "goal-step-bell": "effect/small-bell", "goal-step-pen": "effect/pen-on-paper"}
 
 # Those of a check, made for it (E-0794), and where they are from.
 SARDIN, KENNEY = "BigSoundBank (Joseph Sardin), free and royalty free", "CC0 1.0 (Kenney)"

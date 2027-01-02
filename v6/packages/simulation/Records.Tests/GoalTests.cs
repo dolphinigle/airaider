@@ -4,7 +4,6 @@ using Misfits.Core;
 using Misfits.Finds;
 using Misfits.Fort;
 using Misfits.Modules;
-using Misfits.Needs;
 using Misfits.Stock;
 using Misfits.TestCompany;
 using Misfits.Testing;
@@ -109,23 +108,18 @@ public sealed class GoalTests
         Assert.Equal(isDone, IsDone(game, "the-first-vacation", "have-a-merc-on-vacation-for-a-week", new WasOnVacation(game.JoinsPlain(standing, "melee", 5), 1)));
     }
 
+    /// <summary>From autumn on, and whoever is late can still do it in winter.</summary>
     [Theory]
-    [InlineData("autumn", 1.0, true)]
-    [InlineData("autumn", 0.99, false)]
-    [InlineData("summer", 1.0, false)] // nobody asks yet
-    public void EnoughFoodIsWhatAllEatInAsManyWeeksAsWinterHas(string season, double share, bool isDone)
+    [InlineData("autumn", 20, 10, true)]
+    [InlineData("autumn", 20, 9.99, false)]
+    [InlineData("winter", 20, 10, true)]
+    [InlineData("summer", 20, 10, false)]
+    public void AllFoodTogetherIsCounted(string season, double gruel, double bread, bool isDone)
     {
-        TestGame game = New(Kitchen);
-        foreach (int _ in Enumerable.Range(0, 5)) game.Joins(Standing.Merc, "melee");
+        TestGame game = New();
         while (game.Now.SeasonOf(game.Now.Week()).Key.Name != season) game.NextWeek();
-        Key<Good>[] food = [.. game.Now.Defs<Good>().Where(good => good.IsFood).Select(good => good.Key)];
-        game.Hold([.. food.Select(good => (good.Name, 0.0)), ("gruel", 1000)]);
-        Amount eaten = food.Aggregate(Amount.Zero, (sum, good) => sum + game.Now.DemandFor(good).Wanted);
-        Assert.True(eaten > Amount.Zero);
-        // What isn't cooked yet counts too.
-        double enough = eaten.Hundredths / 100.0 * game.Now.Def(new Key<Season>("winter")).Weeks * share;
-        game.Hold(("gruel", enough));
-        Assert.Equal(isDone, IsDone(game, "the-first-winter", "store-enough-food-before-winter"));
+        game.Hold([.. game.Now.Defs<Good>().Select(good => (good.Key.Name, good.IsFood ? 0.0 : 100.0)), ("gruel", gruel), ("bread", bread)]);
+        Assert.Equal(isDone, IsDone(game, "the-first-winter", "store-30-food"));
     }
 
     [Theory]
