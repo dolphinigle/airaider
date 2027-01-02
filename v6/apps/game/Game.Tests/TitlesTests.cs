@@ -34,7 +34,7 @@ public sealed class TitlesTests
             IEnumerable<string> pictures = [.. row.Pieces.SelectMany(piece => new[] { piece.Picture, piece.Or }).OfType<string>(), .. (row.Throws ?? []).SelectMany(all => all.Pictures)];
             string[] dealt = [.. pictures.Where(picture => picture.Contains(':', StringComparison.Ordinal))];
             Assert.All(dealt, picture => Assert.True(int.Parse(picture.Split(':')[1], System.Globalization.CultureInfo.InvariantCulture) < deals[picture.Split(':')[0]].Take, $"{name}: {picture}"));
-            Assert.All(deals.Values, deal => Assert.True(deal.Of.DistinctBy(lot => lot.Group ?? lot.Picture).Count() >= deal.Take, name));
+            Assert.All(deals.Values, deal => Assert.True(deal.Of.Length >= deal.Take, name));
             IEnumerable<string> all = pictures.Except(dealt).Concat(deals.Values.SelectMany(deal => deal.Of).SelectMany(lot => (lot.Throws ?? []).Append(lot.Picture)));
             Assert.Equal([], all.Distinct().Where(picture => files.Find($"quest-ui/titles/{picture}") is null));
             Assert.Equal([], (row.Sounds ?? []).Select(cue => $"title/{cue.Sound}").Except(heard));

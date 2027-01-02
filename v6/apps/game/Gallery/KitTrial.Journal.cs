@@ -1,4 +1,5 @@
 using Misfits.Game.Journal;
+using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.Screens;
 using Misfits.Views;
@@ -48,9 +49,9 @@ internal sealed partial class KitTrial
         await Key(Godot.Key.Escape);
         await Settle(10);
         Must(In<JournalPage, SeenLarge>().Count == 0 && Top<JournalPage>() is not null, "Escape puts it back, and the book stays open");
-        await Key(Godot.Key.Escape);
+        await Click(WayBack.Place.GetCenter());
         await Settle(20);
-        Must(In<JournalPage, SectionTile>().Count > 0, "Escape goes one level up, to the contents");
+        Must(In<JournalPage, SectionTile>().Count > 0, "the arrow goes one level up, to the contents, as Escape does");
         await Click(Middle(In<JournalPage, SignButton>().First(button => button.Tip?.Name.Key == "journal/find")));
         await Until(() => Top<JournalPage>()!.HasListed);
         await Type("gold");

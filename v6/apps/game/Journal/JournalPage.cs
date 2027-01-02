@@ -2,6 +2,7 @@ using Godot;
 using Misfits.Core;
 using Misfits.Fort;
 using Misfits.Game.Kit;
+using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.Screens;
 using Misfits.Session;
@@ -22,7 +23,7 @@ internal sealed record JournalBook(Reading Reading, Profile Profile, JournalWord
 /// </summary>
 internal sealed partial class JournalPage : Control, IOpenPage
 {
-    private const float Wide = 1920, High = 1080, MarkTop = 74, MarkEach = 82, HeadHigh = 62, Newest = 188, FindWide = 62, Much = 186;
+    private const float Wide = 1920, High = 1080, MarkTop = 118, MarkEach = 82, HeadHigh = 62, Newest = 188, FindWide = 62, Much = 186;
     // The calm paper of the drawn book (experiments/E-0805).
     private static readonly Rect2 Left = new(318, 52, 872, 872), Right = new(1246, 44, 588, 944), Both = new(318, 58, 1516, 880);
     private static readonly JournalChapter?[] Order =
@@ -63,7 +64,7 @@ internal sealed partial class JournalPage : Control, IOpenPage
             _sheet.AddChild(mark);
         }
         _sheet.AddChild(_page);
-        _sheet.AddChild(new SignButton(kit, "cross", Line.Of("kit/close"), closes, 54) { Position = new(Wide - 62, 8), Size = new(54, 54) });
+        AddChild(WayBack.Of(kit, () => { if (!StepBack()) closes(); }));
     }
 
     private ChapterFinds? Open() => _at.Chapter is { } chapter ? _finds.GetValueOrDefault(chapter) : null;
@@ -136,7 +137,6 @@ internal sealed partial class JournalPage : Control, IOpenPage
 
     private void Found()
     {
-        BackArrow();
         JournalChapter? shown = FindHead();
         // Without a new page: it is the same search, shown where something was found.
         if (shown != _at.Chapter && shown is not null) _at = _at with { Chapter = shown };
@@ -186,22 +186,14 @@ internal sealed partial class JournalPage : Control, IOpenPage
 
     private void Head(ChapterFinds finds, Seq<JournalEntry> listed)
     {
-        float from = Left.Position.X;
-        if (Above() is not null)
-        {
-            BackArrow();
-            from += 66;
-        }
         int found = listed.Count(entry => finds.Of(entry) is not null);
         Line name = _at.IsNewest ? Line.Of("journal/newest") : _at.Section is { } section ? finds.Contents.Sections[section].Name : JournalChapters.NameOf(finds.Contents.Chapter);
-        Put(new Words(_kit, name, TextSize.Title, Weight.Heavy) { GivesWay = true, Size = new(Left.End.X - from - Newest - FindWide - Much, 52) }, new(from, Left.Position.Y));
+        Put(new Words(_kit, name, TextSize.Title, Weight.Heavy) { GivesWay = true, Size = new(Left.Size.X - Newest - FindWide - Much, 52) }, Left.Position);
         Words much = new(_kit, _at.IsNewest ? Line.Of("journal/found", ("found", Amount.Of(found))) : Line.Of("journal/found-of", ("found", Amount.Of(found)), ("all", Amount.Of(listed.Count))), TextSize.Strong, Weight.Bold) { Size = new(Much - 12, 52), Ink = Colours.Faint, Align = HorizontalAlignment.Right };
         Put(much, new(Left.End.X - Newest - FindWide - Much, Left.Position.Y));
         Put(new SignButton(_kit, "glass", Line.Of("journal/find"), Find, 50) { Size = new(50, 50) }, new(Left.End.X - Newest - 50, Left.Position.Y + 1));
         if (!_at.IsNewest && finds.Newest.Count > 0) Put(new WordButton(_kit, Line.Of("journal/newest"), () => Open(new(_at.Chapter, IsNewest: true)), size: ButtonSize.Small) { Size = new(176, 46) }, new(Left.End.X - 176, Left.Position.Y + 3));
     }
-
-    private void BackArrow() => Put(new SignButton(_kit, "arrow", Line.Of("kit/back"), () => StepBack(), 52) { Size = new(52, 52) }, Left.Position);
 
     private void Pick(JournalEntry entry, string? part)
     {

@@ -52,7 +52,7 @@ internal sealed partial class JournalPage
     {
         if (_field is null)
         {
-            _field = new(_at.Sought!, Longest, now => Open(new(_at.Chapter, Sought: now))) { Position = Left.Position + new Vector2(66, -5), CustomMinimumSize = Vector2.Zero, Size = new(Left.Size.X - 66, 62) };
+            _field = new(_at.Sought!, Longest, now => Open(new(_at.Chapter, Sought: now))) { Position = Left.Position + new Vector2(0, -5), CustomMinimumSize = Vector2.Zero, Size = new(Left.Size.X, 62) };
             _field.Line.PlaceholderText = _kit.Book.Say(Line.Of("journal/find-what"));
             // The line itself would only stop writing at the first Escape.
             _field.Line.GuiInput += happened =>
