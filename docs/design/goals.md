@@ -219,7 +219,7 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 
 **The first winter**: unlocked when your first autumn begins; in order. Appears: when your first autumn begins.
 "Winter comes after autumn and lasts four weeks. The Farm grows no food then, and the Market is closed. Fill your stores in autumn."
-1. Store enough food before winter
+1. Store 30 food
 1. Get through winter with nobody hungry
 
 **A better life**: after Goods for your needs; any order. Appears: when “Goods for your needs” is done.

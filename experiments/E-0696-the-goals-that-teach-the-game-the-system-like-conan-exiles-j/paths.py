@@ -51,7 +51,7 @@ PATHS=[
 ('w3', 'Gold levels', 'w2', 1, 0, [('Buy a gold level for any building', ''), ('Reach +250% efficiency in any building', '')]),
 ('n1', 'Introduction to Morale', 'b1', 0, 0, [('Serve any need of your mercs', 'Build the Mess Hall, Taproom or Wash House.'), ('Serve three needs of your mercs', ''), ('Get a merc to level 2', '')]),
 ('n6', 'Goods for your needs', 'n1', 0, 0, [('Produce 10 wood', 'The Work Yard makes wood.'), ('Produce 10 vegetables', 'The Farm grows vegetables, but not in winter.'), ('Produce 10 water', 'Unlock water in the Work Yard, then paint a tile with it.')]),
-('n2', 'The first winter', 'n1', 0, 1, [('Store enough food before winter', ''), ('Get through winter with nobody hungry', '')]),
+('n2', 'The first winter', 'n1', 0, 1, [('Store 30 food', ''), ('Get through winter with nobody hungry', '')]),
 ('n3', 'A better life', 'n6', 0, 0, [('Unlock a new good in a Morale building', 'For example, buy “Fruit Basket” in the Mess Hall. Then produce fruit in the Farm.'), ('Serve five needs of your mercs', ''), ('Get a merc to level 4', '')]),
 ('n5', 'Morale workers', '', 0, 1, [('Buy a worker slot in a Morale building', 'Raise a Morale building to tier II, then buy its worker upgrade, such as “One more: Server”.'), ('Assign a worker to a Morale building', '')]),
 ('n4', 'Rising higher', 'n3', 1, 1, [('Stop serving one good to your mercs', 'Turn a good off to save it. You can turn it on again at any time.'), ('Get a merc to level 7', ''), ('Get a merc to level 10', ''), ('Get a merc to level 15', ''), ('Get a merc to level 20', '')]),
