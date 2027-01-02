@@ -4,7 +4,7 @@ using Misfits.Units;
 
 namespace Misfits.Quests;
 
-/// <summary>What is said as they leave: an answer to the envoy. And what one of them could shout as the player sends them (D-1103 points 4339, 4348), which is only heard.</summary>
+/// <summary>What is said as they leave: an answer to the envoy, and what they think of the quest (D-1103 point 4596). And what one of them could shout as the player sends them (D-1103 points 4339, 4348), which is only heard.</summary>
 internal static class Leaving
 {
     public static void Tell(Change change, Walk walk)
@@ -12,18 +12,39 @@ internal static class Leaving
         Reading now = change.Now;
         Dice dice = change.Dice("talk as they leave", walk.Quest.Id.Number);
         Telling telling = new(now, dice, new(walk.Quest.Id, []));
+        Seq<Id<Unit>> squad = walk.Squad.Select(walker => walker.Unit).ToSeq();
+        Id<Unit>? answers = null;
         if (walk.Quest.Client is { } client)
-            telling.Say(SaidWhen.ToEnvoy, dice.Pick(walk.Squad.Select(walker => walker.Unit).Where(unit => now.Unit(unit).Standing == Standing.Merc).ToSeq()), now.Telling().Envoys[client]);
+        {
+            answers = dice.Pick(squad.Where(unit => now.Unit(unit).Standing == Standing.Merc).ToSeq());
+            telling.Say(SaidWhen.ToEnvoy, answers.Value, now.Telling().Envoys[client]);
+        }
+        HashSet<Key<Moment>> said = [];
+        // Whoever has just answered the envoy comes last.
+        foreach (Id<Unit> unit in dice.Shuffle(squad).OrderBy(unit => unit == answers))
+        {
+            Key<Moment>[] about = OfTheQuest(now, walk, unit);
+            Key<Moment>[] other = [.. about.Where(moment => !said.Contains(moment))];
+            Key<Moment> says = dice.Pick(other.Length > 0 ? other : about);
+            said.Add(says);
+            telling.Say(SaidWhen.AsItStarts, unit, says);
+        }
         change.Set(QuestState.Talk, telling.Told);
     }
 
     /// <summary>A plain shout, a word about the quest or about them on it, or one about the land it lies in.</summary>
     public static Seq<Key<Moment>> Shouts(Reading now, Walk walk, Id<Unit> unit)
     {
+        Key<Moment>[] land = now.Def(walk.Quest.Place).Land is { } lies ? [AboutLand(now.Def(lies).Kind)] : [];
+        return [now.Telling().Leaving.Shout, .. OfTheQuest(now, walk, unit), .. land];
+    }
+
+    /// <summary>What this one could say about it. It is never empty: else it is a plain job.</summary>
+    private static Key<Moment>[] OfTheQuest(Reading now, Walk walk, Id<Unit> unit)
+    {
         LeavingMoments moments = now.Telling().Leaving;
         Key<Moment>[] about = [.. AboutIt(now, moments, walk, unit).Distinct()];
-        Key<Moment>[] land = now.Def(walk.Quest.Place).Land is { } lies ? [AboutLand(now.Def(lies).Kind)] : [];
-        return [moments.Shout, .. about.Length == 0 ? [moments.Plain] : about, .. land];
+        return about.Length == 0 ? [moments.Plain] : about;
     }
 
     /// <summary>Every moment that is called after something a quest can have.</summary>

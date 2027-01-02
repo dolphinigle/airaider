@@ -1,5 +1,6 @@
 using Misfits.Content;
 using Misfits.Core;
+using Misfits.Game.Board;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Layers;
 using Misfits.Game.Screens;
@@ -21,6 +22,9 @@ internal sealed class WeekPlayback(KitTools kit, OpenThings open, PeopleWords pe
     /// <summary>None: it is played without a sound.</summary>
     public PlaySounds? Sounds { private get; set; }
 
+    /// <summary>What was heard as the squad was sent: neither it nor whoever shouted it opens the quest.</summary>
+    public Shout? Shouted { private get; set; }
+
     /// <summary>It covers the whole page.</summary>
     public bool IsOpen { get; private set; }
 
@@ -28,7 +32,7 @@ internal sealed class WeekPlayback(KitTools kit, OpenThings open, PeopleWords pe
     public bool IsOver(GameSession game, Seq<Fact> facts)
     {
         if (IsOpen) return false;
-        if (!_isOver && _coming is null && game.Reading.QuestShow(game.WeekReading, facts) is { } show) _coming = (show, ShowWords.Of(show, game.Reading, people, _quests, _enemies));
+        if (!_isOver && _coming is null && game.Reading.QuestShow(game.WeekReading, facts) is { } show) _coming = (show, ShowWords.Of(show, game.Reading, people, _quests, _enemies, Shouted));
         if (!_isOver && _coming is var (watched, words))
         {
             if (!words.IsCompleted) return false;
@@ -40,7 +44,7 @@ internal sealed class WeekPlayback(KitTools kit, OpenThings open, PeopleWords pe
             // A quest that can't be shown must not keep the player from their game.
             game.Report(fault);
         }
-        (_coming, _isOver) = (null, false);
+        (_coming, _isOver, Shouted) = (null, false, null);
         return true;
     }
 

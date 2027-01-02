@@ -115,6 +115,22 @@ public sealed class TalkTests : Going
     }
 
     [Fact]
+    public void AsItStartsEachThinksSomethingElseOfIt()
+    {
+        foreach (Talk talk in Often(Of(Boss(1), Treasure(1)) with { Client = new("elven-woods"), Mods = [new("ironclad")], Odd = new(Share.All, Share.All) { Skill = new("cooking") } }))
+        {
+            (Id<Unit> By, string What)[] said = Said(talk, SaidWhen.AsItStarts);
+            Assert.Equal([_ann, _bob, _cid], said.Select(line => line.By).Order());
+            Assert.Equal(3, said.DistinctBy(line => line.What).Count());
+            Assert.All(said, line => Assert.Matches("^(out|leave)/", line.What));
+            // Whoever answered the envoy has spoken already.
+            Assert.Equal(Assert.Single(Said(talk, SaidWhen.ToEnvoy)).By, said[^1].By);
+        }
+        // Nothing is special about it but that Cid can't fight.
+        foreach (Talk talk in Often(Boss(1), Treasure(1))) Assert.All(Said(talk, SaidWhen.AsItStarts).Where(line => line.By != _cid), line => Assert.Equal("out/plain-job", line.What));
+    }
+
+    [Fact]
     public void WhoFellIsSpokenToFirst()
     {
         foreach (Talk talk in Often(Deadly, Boss(1), Treasure(1)))

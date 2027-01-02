@@ -260,6 +260,7 @@ internal sealed partial class OpenGame : Node
 
     private void Hear(Shout shout)
     {
+        _playback.Shouted = shout;
         if (_game?.Reading.Unit(shout.By).Voice is { } voice && shout.Line.Expression is { } clip) _sounds?.Say(voice.Name, clip.Name, cutsIn: true);
     }
 
