@@ -9345,3 +9345,15 @@ Next: the remaining concept art (concept-art.md section 7).
 4678. **In week 1 the Build menu has one tab and one building to choose: the Map Room** (2 January 2027, the designer, to folder 4; with 4668, 4669, 4676, 4677). Verbatim: "so they really have only one option, and that the build menu only have one tab". *Claude's:* so the Gate and the Dormitory, which stand from the start, aren't listed then, not even under the stamp; a tab appears when the first building in it can be built, and stays.
 
 4679. **The Build menu's tabs look bad, they are clipped** (2 January 2027, the designer, to folder 4, playing 0.6.5; for folder 1). Verbatim: "the tabs look bad btw due to clipping".
+
+4680. **The quest board explains itself: a help popup on the first visit, opened again with [?]** (2 January 2027, the designer, to folder 4; a mock first). Verbatim: "quest board: when you first enter it, it should show a help popup, that can be reopened with [?]. it teaches what the things means, eg the 100% under stamp, etc pls mock this".
+
+4681. **"Weak to Spirit", not a sentence** (2 January 2027, the designer, to folder 4; for folder 1). Verbatim: "instead of saying "Ensorcelled thralls take extra damage from Spriit", just say "weak to Spirit""; "and "reists dark"" "no need to say who". So "Weak to Spirit" and "Resists Dark" (`board/weak`, `board/resists`).
+
+4682. **A battle item's slot, pressed while there is no Supply Room, only says "Locked"** (2 January 2027, the designer, to folder 4, playing 0.6.5; for folder 1). Verbatim: "[battle item slot] when clicked without supply room just say its Locked."
+
+4683. **A merc on a quest is stamped QUEST, not AWAY; and the stamp is blurry at the right of the screen** (2 January 2027, the designer, to folder 4, playing 0.6.5; for folder 1). Verbatim: "for mercs on quests, the brand should not be AWAY but QUEST. also its blurry ont he right screen"; "and too big ont he right one. just put it on the bottom right or something". *Claude's reading:* "the right one" is the large paper of the picked merc at the right: there the stamp is small, sharp, in the picture's bottom right corner, off the face.
+
+4684. **The Dormitory must not say "Nobody works here"** (2 January 2027, the designer, to folder 4, playing 0.6.5; for folder 1). Verbatim: "the "dormitory: nobody works here" is already recorded as a bug yea?" *Found:* 4595 took the line out of "End the week?" only. *Claude's:* nowhere for a building that has no work in it: Dormitory, Gate and the like.
+
+4685. **Mercs often stand too close to the curio they handle** (2 January 2027, the designer, to folder 4, playing 0.6.5). Verbatim: "the mercs are often too close to the curio they are interacting".
