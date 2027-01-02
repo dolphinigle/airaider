@@ -6,7 +6,7 @@
 set -e; cd "$(dirname "$0")"; E37=$(ls -d "$PWD"/../E-0737-*); E44=$(ls -d "$PWD"/../E-0744-*); SET=${SET:-cast}; export SET; [ $# -gt 0 ] || { sed -n 2,6p "$0"; exit 1; }
 aside(){ for f in "$@"; do [ -e "$f" ] || continue; d="$(dirname "$f")-before"; mkdir -p "$d"; mv "$f" "$d/$(basename "$f")"; done; }
 if [ "$SET" = cast ]; then R=$(readlink -f "$E37/raw"); else R=$(readlink -f "$E44/raw")/units; fi
-[ -z "$AGAIN" ] || for u in "$@"; do aside "$([ "$SET" = cast ] && echo raw/columns || echo "$R/columns")"/$u.json; if [ "$SET" = cast ]; then aside "$R"/raw2/$u-[012].json "$R"/moves/$u-[012].json "$R"/closeup/$u.json "$R"/cut2/$u.json "$R"/cut2/$u.png; else aside "$R"/raw/$u-[012].json "$R"/closeup/$u.json "$R"/cut/$u-*.png; fi; aside "$E44"/raw/a/{loose2,seen,still}-$u.json "$E44"/raw/swaycut/$u.json; done
+[ -z "$AGAIN" ] || for u in "$@"; do aside "$([ "$SET" = cast ] && echo raw/columns || echo "$R/columns")"/$u.json; if [ "$SET" = cast ]; then aside "$R"/raw2/$u-[012].json "$R"/moves/$u-[012].json "$R"/closeup/$u.json "$R"/cut2/$u.json "$R"/cut2/$u.png "$R"/pairs/$u.json "$R"/tmp/first-data/$u.json; else aside "$R"/raw/$u-[012].json "$R"/closeup/$u.json "$R"/cut/$u-*.png; fi; aside "$E44"/raw/a/{loose2,seen,still}-$u.json "$E44"/raw/swaycut/$u.json; done
 if [ "$SET" = cast ]; then
   python3 -B - "$@" <<'P' || (cd "$E37" && ROUND=x python3 -B people.py)
 import json, sys; P = json.load(open('raw/people.json')); sys.exit(any(u.replace('--', '/', 1) not in P for u in sys.argv[1:]))
@@ -17,6 +17,7 @@ if [ "$SET" = cast ]; then
   echo "2 cut out (code)";                                    for u in "$@"; do [ -s "$R/cut2/$u.json" ] || echo $u; done | (cd "$E37" && xargs -r python3 -B cutter.py)
   echo "3 where it is: two questions a row (Haiku)";          python3 -B final.py "$@"
   echo "4 close-up of every weapon (Haiku)";                  python3 -B again.py "$@"
+  echo "4b the picture pairs lined up (code), is each effect in its spot (Haiku)"; (cd "$E37" && python3 -B pairs_all.py "$@"); (cd "$E44" && python3 -B merclook.py "$@")
 else
   echo "2 to 4 cut out, two questions a row, weapons";        (cd "$E44" && python3 -B - "$@" <<'P'
 import sys, os, json; sys.path.insert(0, os.getcwd()); A = sys.argv[1:]; sys.argv = sys.argv[:1]; import bulk_units as B; B.everyone(); B.Un.setup(); O = [B.Un.data(u) for u in A if B.Un.one(u)]; B.look(O); f = f'{B.H}/raw/added-{B.SET}.json'; D = json.load(open(f)) if os.path.exists(f) else {}; D.update({o['k']: o for o in O}); json.dump(D, open(f, 'w'), ensure_ascii=False)

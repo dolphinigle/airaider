@@ -1,5 +1,5 @@
 """The second look for mercs and thralls, as the enemies had it (unitcheck.py: "is this the right spot for it?"): the first look's effects, six a sheet, on E-0737's cut pictures. What gets "no" is left out by unitgame.py.
-  SLOTS=10 python3 -u -B merclook.py [--count]   -> raw/bulk/cast-seen/<n>.json {sheet: {picture: [verdict of each effect, in order]}}, 60 sheets a file; goes on after a stop; raw/STOP-merclook ends it"""
+  SLOTS=10 python3 -u -B merclook.py [--count | ID ..]   -> raw/bulk/cast-seen/<n>.json {sheet: {picture: [verdict of each effect, in order]}}, 60 sheets a file; goes on after a stop; raw/STOP-merclook ends it"""
 import os, sys, glob, json, random, time, collections; H = os.path.dirname(os.path.abspath(__file__)); PICS = os.path.realpath(H + '/raw') + '/mercpics'; os.environ['UPICS'] = PICS; os.makedirs(PICS + '/i', exist_ok=True)
 from PIL import Image; Y = glob.glob(H + '/../E-0737-*')[0] + '/raw'; ARG, sys.argv = sys.argv[1:], sys.argv[:1]; import unitcheck as C; from concurrent.futures import ThreadPoolExecutor as X
 N, SL, OUT = 60, int(os.environ.get('SLOTS', '6')), H + '/raw/bulk/cast-seen'; os.makedirs(OUT, exist_ok=True)
@@ -14,7 +14,15 @@ def chunk(n, L):
     assert V.count('?') <= .03 * len(V) + 1, 'the look failed'; O = {u: {} for u in L}
     for (u, p, i, _), v in zip(A, V): O[u['k']].setdefault(p, {})[i] = v
     f = f'{OUT}/{n:03}.json'; json.dump(O, open(f + '.part', 'w')); os.replace(f + '.part', f); [os.remove(p) for u in L for p in glob.glob(f'{PICS}/i/{u}-*.webp')]; return collections.Counter(V)
+def again(L):
+    """people new or drawn again: what was said of their old pictures goes out of its file, the new answer stands in a file of its own"""
+    for f in glob.glob(OUT + '/*.json'):
+        D = json.load(open(f)); old = [D.pop(u) for u in L if u in D]
+        if old: json.dump(D, open(f + '.part', 'w')); os.replace(f + '.part', f)
+    n = 1 + max([9000] + [int(os.path.basename(f)[:-5]) for f in glob.glob(OUT + '/*.json')]); return chunk(n, L)
 if __name__ == '__main__':
+    W = [a for a in ARG if not a.startswith('--')]
+    if W: print(dict(again(W))); sys.exit()
     U = sorted(os.path.basename(f)[:-5] for f in glob.glob(Y + '/data2/*.json')); random.seed(17); random.shuffle(U); P = [U[i:i + N] for i in range(0, len(U), N)]; left = [n for n in range(len(P)) if not os.path.exists(f'{OUT}/{n:03}.json')]; print(len(U), 'sheets,', len(P) - len(left), 'of', len(P), 'files done', flush=True); fails = 0
     while left and '--count' not in ARG:
         if os.path.exists(H + '/raw/STOP-merclook'): sys.exit('stopped')
