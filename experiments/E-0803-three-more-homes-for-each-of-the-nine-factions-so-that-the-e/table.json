@@ -17,9 +17,9 @@
   "concept": "The giant gate where the river enters the royal city.",
   "artConcept": "Two colossal white stone kings, as tall as the castle’s towers, stand one on each bank and hold up one huge arch over a river. Sailing ships pass below it, and behind it the white walls, blue slate roofs and spires of the city rise hill over hill.",
   "grand": "The ships are no higher than the stone kings’ knees.",
-  "view": "from a boat near the right bank, low, slantwise up at both kings",
+  "view": "from a boat near the left bank, low, slantwise up at both kings, the near one at the left, the far one in the middle",
   "light": "Early autumn morning, thin gold mist on the water, trees in red and gold. Ancient, proud and beautiful.",
-  "quiet": "only open river, mist and far hills"
+  "quiet": "only calm water, a low misty bank and far hills"
  },
  {
   "id": "kingdom-4",
@@ -81,7 +81,7 @@
   "faction": "empire",
   "name": "The grand canal",
   "concept": "The widest canal of the city, lined with towers full of lanterns.",
-  "artConcept": "Crimson towers ten floors high, every floor with its own curved black roof and glowing paper screens, line the left bank of a broad canal as far as one can see. One giant red bridge with a gatehouse arches over it, and thousands of lanterns float on the water and up into the sky.",
+  "artConcept": "Crimson towers ten floors high, every floor with its own curved black roof and glowing paper screens, line the left bank of a broad canal as far as one can see. Far down the canal, in the middle of the picture, a giant red bridge with a gatehouse arches over the water, and thousands of lanterns float along the towers and up into the sky.",
   "grand": "The boats are tiny below the towers.",
   "view": "from a boat on the canal, low over the water, looking up",
   "light": "Deep blue night, a huge full moon, red and gold lantern light. Dreamy, rich and beautiful.",
@@ -149,7 +149,7 @@
   "concept": "The road to the village, under the bones of giant mammoths.",
   "artConcept": "A snowy road runs through an endless row of colossal mammoth skeletons, their ribs and tusks arching over it like a high roof. Ox sledges and hunters travel along it toward the great tusked lodge and its village under giant pines.",
   "grand": "The sledges are tiny under the ribs, which are as high as castle towers.",
-  "view": "from the right edge of the road, slantwise along the row of bones, looking up",
+  "view": "from the open snow to the right of the road, outside the bones, slantwise along the row, looking up",
   "light": "Bright cold winter noon, blue sky, glittering snow, long clear shadows. Proud, wild and awe-inspiring.",
   "quiet": "only snowy forest, far pines and pale sky"
  },
@@ -257,9 +257,9 @@
   "faction": "throne",
   "name": "The dragons’ terrace",
   "concept": "The highest terrace of the palace, where the great dragons land.",
-  "artConcept": "A black stone terrace as wide as a battlefield, edged by giant worn dragon statues. An enormous living dragon rests on it. Behind it the gilded palace rises like a second mountain, crowned by three dragon heads, and far below black peaks stand in ash clouds.",
+  "artConcept": "A black stone terrace as wide as a battlefield, edged by giant worn dragon statues. An enormous living dragon rests on it. Behind it the gilded palace rises like a second mountain, crowned by three huge carved dragon heads, and far below black peaks stand in ash clouds.",
   "grand": "The dragon is larger than any ship, and the palace towers far above it.",
-  "view": "from the air just beyond the terrace’s edge, over the dragon, the palace and the drop",
+  "view": "from the air just beyond the terrace’s edge, level with the dragon, looking up at the palace, the drop at the right",
   "light": "Before dawn, a thin line of cold gold light on the horizon, dark storm sky, wind. Lonely, cold and majestic.",
   "quiet": "only clouds, wind and far peaks"
  },
@@ -279,7 +279,7 @@
   "faction": "horde",
   "name": "The fighting pit",
   "concept": "The giant arena where the orcs fight for rank.",
-  "artConcept": "An arena as large as a crater, dug deep into the earth and ringed by rows of black log stands full of roaring orcs. Two huge orc warriors fight an armoured war beast in the sand. A ring of gigantic tusks curves over it all, and striped hide tents crowd the rim.",
+  "artConcept": "An arena as large as a crater, dug deep into the earth and ringed by rows of black log stands full of roaring orcs. Two huge orc warriors fight an armoured war beast in the sand. A ring of gigantic tusks curves over it all, and striped hide tents crowd the far rim.",
   "grand": "Ten thousand orcs fill the stands, and the tusks are higher than any tree.",
   "view": "from the crater’s rim, above the highest stands, down into the arena",
   "light": "Burning hot afternoon, hard sun, clouds of yellow dust. Brutal, wild and thrilling.",

@@ -1,0 +1,16 @@
+{
+ "table": "party.json",
+ "reader": "A fresh Opus reader, 2 January 2027, all 810 rows: 83 with a fault, all written again by the reader (read.json) and put in; nobody else has read the mends",
+ "pilot": {
+  "ids": [
+   "001",
+   "002"
+  ],
+  "point": 4487,
+  "words": "yes drawing per race, gender and style go and d oit. 138 is cheap"
+ },
+ "approved": {
+  "point": 4513,
+  "words": "party people looks fine. just make sure their style is consistent."
+ }
+}

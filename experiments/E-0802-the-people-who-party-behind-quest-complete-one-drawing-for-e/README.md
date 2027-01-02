@@ -22,8 +22,8 @@ The designer's order: D-1103 point 4487. Today 36 people party there, two for ea
 
 ## Result
 
-None yet. Paused on 2 January at 13:11 for the quiet hour of build 0.6.4, in its first race.
+2 January: the table is written, 810 rows, all 165 archetypes used, none more than 7 times, about $4. A fresh reader read it all: 83 rows with a fault, written again (`read.json`, put in). Patterns the reader named and that stay: food or drink on the weapon in about 60 of 252 weapon rows, about 73 people hug something, about 40 have something sitting on the head. The crop stays at the thighs as in the accepted E-0791, as the paper strip hides the legs.
 
 ## Next
 
-Start `write.py` again after the quiet hour; draw two sheets first and show them with the table, then the rest.
+After build 0.6.4 is up: sheets 001 and 002 (`python3 draw.py --sheets 001,002`, allowed as a pilot), cut, Haiku, a page with the table; after the designer's yes `approved` in `art-table.json` and the other 133 sheets.

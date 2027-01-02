@@ -2,11 +2,14 @@
 Each far layer: which of its rows lies at which height of the screen in the Gate view, its size and its factor; its place follows from the one formula."""
 import json,sys,os,numpy as np; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); import see,join,cut as C; from PIL import Image
 G=(4000,-392,1.2); P,sc=see.place(*G)[:2]
-#       SET: row of the picture (0: its middle crest), its height on the screen at the Gate, size, factor, mirrored copies at the sides; MIST: row, height, thickness; SMALL: the side woods' size
+#       SET: row of the picture (0: its middle crest; below 1: that part of its height), its height on the screen at the Gate, size, factor, mirrored copies at the sides; MIST: row, height, thickness; SMALL: the side woods' size
 LANDS={'forest':{'SET':{'back':(150,145,1.45,.04,0),'bowl':(0,262,1.5,.09,0),'r3':(0,310,1.35,.16,1),'r2':(0,362,1.15,.25,1),'r1':(0,425,1.0,.36,1),'woods':(0,480,.78,.5,1)},
 'MIST':{'back':(330,150,.5),'bowl':(420,170,.4),'r3':(480,120,.35),'r2':(560,110,.3),'r1':(640,100,.3),'woods':(760,90,.3)},'SMALL':.58},
 'jungle':{'SET':{'back':(150,120,1.45,.04,0),'bowl':(0,330,1.5,.11,1),'r2':(0,372,1.15,.23,1),'r1':(0,430,1.0,.36,1),'woods':(0,480,.78,.5,1)},
-'MIST':{'back':(420,150,.5),'bowl':(480,150,.4),'r2':(560,110,.35),'r1':(640,100,.3),'woods':(760,90,.3)},'SMALL':.4}}
+'MIST':{'back':(420,150,.5),'bowl':(480,150,.4),'r2':(560,110,.35),'r1':(640,100,.3),'woods':(760,90,.3)},'SMALL':.45},
+'riverlands':{'SET':{'back':(0,150,1.5,.04,0),'river':(0,235,1.5,.09,0),'isles':(.635,505,.6,.2,1),'bank':(.65,625,.5,.45,1)},
+'BRIDGE':(.7,1215,260),'COUNTRY':('river',235,1.5,.02,549,.2,690,.5),   # the layer it stands for, the horizon's height on the screen at the Gate, size, the horizon's factor, then page rows and their factors
+'MIST':{'back':(260,120,.45),'river':(420,130,.3),'isles':(640,90,.3),'bank':(700,70,.25)},'SMALL':.45}}
 AIR=[[0,.26],[.04,.20],[.09,.13],[.16,.10],[.25,.07],[.36,.05],[.5,.03],[.62,.02]]   # lighter than elsewhere: the far forest must not go faint (the designer)
 def use(l):
     global LAND,B,O,HD,SET,MIST,SMALL; LAND=l; B=C.DATA+l+'-bowl/raw/pics/'; O=C.DATA+l+'-summer/out/'; HD=C.DATA+l+'-hi/'; SET,MIST,SMALL=(LANDS[l][k] for k in('SET','MIST','SMALL'))
@@ -44,6 +47,7 @@ Paint the same piece again as a sharp full-size final. Keep the layout exactly: 
 It lies behind brightly painted rooms, so it must be calm: clear simple shapes, soft contrast, clear air. {HI[k][5]} The crowns along the upper line are as deep and green as those below them, with natural leafy edges against the magenta: no light rim, no white edge, no outline, no fringe of another colour. No mist, no path, no clearing. Add nothing else.""")
     open(HD+'todo.txt','w').write('\n'.join(todo)+'\n'); print(len(todo),'pictures')
 def hi(k,x,y,u,f):   # a layer from its large pieces: [{f,at,size,share}], below them the small picture; None while pieces are missing
+    if k not in HI: return None
     T=[t for t in tiles(k) if os.path.exists(HD+f'ask/{t[0]}.png')]
     if not T or not all(join.pic(HD+'raw/pics/'+t[0]) for t in T): return None
     import functools; r0,r1,cw=HI[k][:3]; z=1774/cw; s=join.Job.__new__(join.Job); s.D=HD; s.notes=[]; s.piece=functools.lru_cache(maxsize=10)(s._piece); w=round(1671*z); h=round((r1-r0)*z); o=np.zeros((h,w,4),np.float32)
@@ -58,7 +62,7 @@ def top(a): return np.array([(a[:,x,3]>128).argmax() if (a[:,x,3]>128).any() els
 def go(keep=False):   # keep: the near ground as join.py has just joined it from its large pieces
     R=json.load(open(O+'near.json')); L=[]
     for k,(r,px,b,f,m) in SET.items():
-        a=load(k); t=top(a); r=int(np.median(t[len(t)//4:-len(t)//4])) if k!='back' else int(np.percentile(t,10)); h,w=a.shape[:2]; j=b*1672/w; y=(px-P(0,0,f)[1])/sc(f)-r*j; Image.fromarray(a,'RGBA').save(O+f'n-{k}.webp',quality=92,method=4); x=836-w*j/2
+        a=load(k); t=top(a); r=int(r*a.shape[0]) if 0<r<1 else int(np.median(t[len(t)//4:-len(t)//4])) if k!='back' else int(np.percentile(t,10)); h,w=a.shape[:2]; j=b*1672/w; y=(px-P(0,0,f)[1])/sc(f)-r*j; Image.fromarray(a,'RGBA').save(O+f'n-{k}.webp',quality=92,method=4); x=836-w*j/2
         print(k,a.shape,'upper edge rows',t.min(),int(np.median(t)),t.max(),'solid at the bottom',round(float((a[-3:,:,3]>200).mean()),2),'at',round(x),round(y),'size',round(w*j),round(h*j)); W=[{'f':f'n-{k}.webp','at':[round(x,2),round(y,2)],'size':[round(w*j,2),round(h*j,2)],'share':f}]
         W=hi(k,x,y,j,f) or W
         if m:
@@ -66,11 +70,47 @@ def go(keep=False):   # keep: the near ground as join.py has just joined it from
                 g=p['f'].replace('.webp','-m.webp'); Image.open(O+p['f']).transpose(Image.FLIP_LEFT_RIGHT).save(O+g,quality=90,method=4); q=p['at'][0]+p['size'][0]
                 W+=[{**p,'f':g,'at':[2*e-q,p['at'][1]]} for e in(x+.25,x+w*j-.25)]   # mirrored about the layer's left and right end
         for p in W: p['at']=[round(v,3) for v in p['at']]; p['size']=[round(v,3) for v in p['size']]
-        n,e,o=MIST[k]; L+=[{'name':'close' if k=='woods' else 'far' if k=='back' else 'middle','share':f,'under':None,'pieces':W},{'name':'mist','share':f,'foot':round(y+n*j),'high':e,'thick':o}]
+        n,e,o=MIST[k]; L+=[{'name':'close' if k in('woods','bank') else 'far' if k=='back' else 'middle','share':f,'under':None,'pieces':W},{'name':'mist','share':f,'foot':round(y+n*j),'high':e,'thick':o}]
+    if LANDS[LAND].get('COUNTRY'): L=country(L)
     if keep: L.append(next(l for l in R['layers'] if l['name']=='front'))
     else: f=C.front(LAND,'summer',C.table()['lands'][LAND]); q=1440; f.crop((0,0,3840,q)).save(O+'front-bowl.webp',quality=92,method=4); L.append({'name':'front','share':1,'pieces':[{'f':'front-bowl.webp','at':[-325,-47],'size':[2332,round(q/C.K,3)],'share':1}]})
     L.append(next(l for l in R['layers'] if l['name']=='deep')); R['layers']=L
     R['look']['air']=AIR; json.dump(R,open(O+'near.json','w')); return 'the bowl: '+', '.join(k for k in SET if not os.path.exists(O+f'n-{k}-0.webp'))+' still small'
+def country(L):   # a layer that has no end, the Plains way (the designer: "the 2nd last should be an infinite with stand ins like in plains"): its bare country is a ground whose rows move from the horizon's factor to the front's, and what stands on it are pictures of their own, each at its foot's row
+    from scipy import ndimage as N
+    k,px,b,f0,r1,f1,r2,f2=LANDS[LAND]['COUNTRY']; g=load('ground'); t=top(g); h0=float(np.median(t)); H,W=g.shape[:2]; j=b*1672/W; y=(px-P(0,0,f0)[1])/sc(f0)-h0*j; x=836-W*j/2
+    print('ground horizon row',round(h0),'level within',int(np.percentile(t,95)-np.percentile(t,5)),'page row',round(y+47+h0*j)); rows={'sea':[round(y+47+h0*j,1),r2],'bend':[[round(y+47+h0*j,1),f0],[r1,f1],[r2,f2]]}; Image.fromarray(g,'RGBA').resize((3548,1774),Image.LANCZOS).save(O+'country.webp',quality=92,method=4)
+    c,a=join.split(B+'stand.png',W,H); M,n=N.label(N.binary_dilation(a>.35,np.ones((3,3)))); S=[]; A=np.dstack([c,a]); gc=g[...,:3].astype(int); wet=(gc[...,2]>gc[...,0]+18)&(gc[...,2]>gc[...,1]-6)
+    for i,sl in enumerate(N.find_objects(M),1):
+        q=A[sl].copy(); q[...,3]*=M[sl]==i; m=q[...,3]>.3
+        if m.sum()<40: continue
+        y1=sl[0].start+int(np.where(m.any(1))[0][-1])+1; im=Image.fromarray((q.clip(0,1)*255).round().astype('uint8'),'RGBA'); im=im.resize((im.width*2,im.height*2),Image.LANCZOS); fx=sl[1].start+np.where(m[max(0,len(m)-4):].any(0))[0]; w=wet[min(H-1,y1-1),fx.clip(0,W-1)].mean(); row=max(y1,h0+2)*j+y+47
+        im.save(O+f'on-{i}.webp',quality=92,method=4); S.append({'f':f'on-{i}.webp','s':[0,0,im.width,im.height],'at':[round(x+sl[1].start*j,3),round(y+sl[0].start*j,3)],'size':[round(im.width/2*j,3),round(im.height/2*j,3)],'row':round(row,1),'wet':round(float(w),2)})
+    big=''; moved=[]   # a ground painted anew has its water elsewhere: what stands in it goes to the nearest dry place, not the bridge (the one that is grey stone)
+    def under_(p,dx=0,dr=0): r=int((p['row']+dr-y-47)/j); q0=(p['at'][0]+dx-x)/j; q1=q0+p['size'][0]/j; d=(q1-q0)*.12; q=wet[max(0,r-4):r+1,int(max(0,q0+d)):int(max(1,min(W,q1-d)))]; return float(q.mean()) if q.size else 1.
+    for p in S[:]:
+        im=np.asarray(Image.open(O+p['f'])).astype(int); m=im[...,3]>200; c_=im[m][:,:3].mean(0); stone=p['size'][0]>150 and c_.max()-c_.min()<45
+        if p['size'][0]/j>500:   # the bridge: where the new ground lets it cross from bank to bank (searched: both ends dry, the middle wet)
+            big=p['f']; z,bx,br=LANDS[LAND]['BRIDGE']; w,h=(v*z for v in p['size']); p.update(at=[round(x+bx*j,3),round(y+br*j-h,3)],size=[round(w,3),round(h,3)],row=round(br*j+y+47,1)); print('the bridge',p); continue
+        if stone: continue   # rocks may lie in the water
+        if under_(p)<.12: continue
+        T=sorted((abs(dx)+5*abs(dr),dx,dr) for dx in range(-260,261,6) for dr in range(-24,25,4)); t=next((t for t in T if p['row']+t[2]>rows['sea'][0]+3 and under_(p,t[1],t[2])<.05),None)
+        if not t: S.remove(p); moved.append('gone'); continue
+        p['at']=[round(p['at'][0]+t[1],3),round(p['at'][1]+t[2],3)]; p['row']=round(p['row']+t[2],1); moved.append(abs(t[1]))
+    print('moved to dry land',moved)
+    N_=[]   # far things are small (the designer: "rmb they are FAR"): none higher on the screen than a third of its foot's way down from the horizon; a wood that shrinks is several small ones over the same stretch
+    for p in S:
+        f=see.share(rows,p['row']); yy=P(0,p['row']-47,f)[1]; z=min(1,(.33*(yy-px)+10)/(p['size'][1]*sc(f)))
+        if p['size'][0]/j>220 and p['f']==big or z>=1: N_.append(p); continue
+        w,h=(v*z for v in p['size']); n=max(1,min(5,round(.8/z))); x0,w0=p['at'][0],p['size'][0]; foot=p['at'][1]+p['size'][1]
+        for i in range(n):
+            dr=((i*7)%5-2)*1.6*j if n>1 else 0; c={**p,'at':[round(x0+(w0-w)*((i+.5)/n if n>1 else .5)+((i*5)%3-1)*w*.15,3),round(foot+dr-h,3)],'size':[round(w,3),round(h,3)],'row':round(p['row']+dr,1)}
+            if c['row']>rows['sea'][0]+2 and (n==1 or under_(c)<.2): N_.append(c)
+    print(len(S),'things are now',len(N_)); S=N_
+    S.sort(key=lambda p:p['row']); print(len(S),'things stand on it, feet in water:',[(p['f'],round(p['at'][0]),p['row'],p['wet']) for p in S if p['wet']>.5]); [p.pop('wet') for p in S]
+    i=next(i for i,l in enumerate(L) if l.get('pieces') and l['pieces'][0]['f'].startswith(f'n-{k}')); L[i:i+1]=[{'name':'ground','rows':rows,'pieces':[{'f':'country.webp','at':[round(x,3),round(y,3)],'size':[round(W*j,3),round(H*j,3)]}]},{'name':'standing','pieces':S}]
+    for l in L[:i]: l['share']=f0; [p.update(share=f0) for p in l.get('pieces',[])]
+    return L
 def wood(f):   # the two side pictures in place of the old tall trees, on the same ground: smaller, and a mirrored copy of the dense half fills the outer side
     o=np.asarray(f,np.float32).copy(); o[...,:3]*=o[...,3:]/255; w=o.shape[1]; n=round(1254*SMALL); line=1187
     for k,x0 in(('Ls',0),('Rs',w-1254)):
