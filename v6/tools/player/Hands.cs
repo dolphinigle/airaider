@@ -5,7 +5,7 @@ using Misfits.Session;
 namespace Misfits.Player;
 
 /// <summary>Does what a button would do, and notes that somebody has done it.</summary>
-internal sealed class Hands(GameSession session, Reached reached)
+internal sealed class Hands(GameSession session, Reached reached, Action<string> writes)
 {
     private static readonly TimeSpan LongestAnswer = TimeSpan.FromSeconds(30);
 
@@ -19,6 +19,7 @@ internal sealed class Hands(GameSession session, Reached reached)
         reached.Took(command, takes.Elapsed);
         if (done.Refused is not null) return false;
         reached.Did(Now, command, done.Facts);
+        writes($"  {command}");
         return true;
     }
 

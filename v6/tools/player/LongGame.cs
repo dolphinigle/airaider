@@ -23,11 +23,20 @@ internal sealed class LongGame : IDisposable
     private readonly Reached _reached;
     private readonly Random _random;
     private readonly Tally _tally = new();
+    private readonly string _diary;
     private GameSession _session;
 
-    public LongGame(Rules rules, SessionPlace place, Profile profile, int seed, Reached reached)
+    /// <param name="from">A company that is played on. None: a new one.</param>
+    public LongGame(Rules rules, SessionPlace place, Profile profile, int seed, Reached reached, GameState? from)
     {
         (_rules, _place, _profile, _reached, _random) = (rules, place, profile, reached, new(seed));
+        // Beside its saves: what was done in which week.
+        _diary = Path.Combine(Path.GetDirectoryName(place.SaveFolder)!, "diary.txt");
+        _session = new(rules, from ?? Begun(rules, seed, reached), new(), profile, place);
+    }
+
+    private static GameState Begun(Rules rules, int seed, Reached reached)
+    {
         GameState start = rules.Start((ulong)seed);
         // While it is chosen it lies on no disk, as in the app.
         foreach (Command command in new Command[] { new NewCompany(PlayedBefore.Nothing), new Begin() })
@@ -37,7 +46,7 @@ internal sealed class LongGame : IDisposable
             start = done.State;
             reached.Did(rules.Read(start), command, done.Facts);
         }
-        _session = new(rules, start, new(), profile, place);
+        return start;
     }
 
     /// <returns>What broke. None: nothing did.</returns>
@@ -48,7 +57,7 @@ internal sealed class LongGame : IDisposable
             int all = years * _session.Reading.WeeksInYear();
             for (int week = 1; week <= all; week++)
             {
-                new Steward(new(_session, _reached), _random).PlansTheWeek();
+                PlanTheWeek();
                 EndTheWeek();
                 if (week % _session.Reading.WeeksInYear() != 0) continue;
                 Say();
@@ -63,6 +72,14 @@ internal sealed class LongGame : IDisposable
     }
 
     public void Dispose() => _session.Dispose();
+
+    private void PlanTheWeek()
+    {
+        Reading now = _session.Reading;
+        List<string> did = [$"Week {now.Week()}: {now.Held(Holdings.Gold).Whole} gold, {now.Mercs().Count} mercs, {now.Thralls().Count} thralls, {now.TierNow().Key}"];
+        new Steward(new(_session, _reached, did.Add), _random).PlansTheWeek();
+        File.AppendAllLines(_diary, did);
+    }
 
     private void EndTheWeek()
     {

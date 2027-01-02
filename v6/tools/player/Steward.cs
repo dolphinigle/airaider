@@ -25,6 +25,7 @@ internal sealed class Steward(Hands hands, Random random)
     {
         OpenWhatCame();
         TakeIn();
+        FollowGoals();
         new Mason(hands, _purse).Builds();
         PutToWork();
         new Foreman(hands, _purse).Paints();
@@ -34,7 +35,6 @@ internal sealed class Steward(Hands hands, Random random)
         AnswerSideQuests();
         new Captain(hands).SendsASquad();
         new Curious(hands, random).TriesSomethingNew();
-        FollowGoals();
         StayWithinManpower();
     }
 
@@ -61,7 +61,7 @@ internal sealed class Steward(Hands hands, Random random)
                            from job in Now.Def(building.Kind).Jobs
                            where job.IsWork
                            let seat = new Seat(building.Kind, job.Name)
-                           orderby Now.Sitting(seat).Count
+                           orderby Now.Def(building.Kind).Can.OfType<FindsRecruits>().Any() ? 0 : 1, Now.Sitting(seat).Count
                            select seat];
         foreach (Seat seat in seats)
         {
