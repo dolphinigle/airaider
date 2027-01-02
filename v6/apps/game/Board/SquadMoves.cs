@@ -9,7 +9,7 @@ using Misfits.Views;
 namespace Misfits.Game.Board;
 
 /// <summary>Moving people into the squad, within it, and out of it again.</summary>
-internal sealed class SquadMoves(SquadPage page, SquadPicker picker, Playing playing) : IGround
+internal sealed class SquadMoves(SquadPage page, UnitSelector picker, Playing playing) : IGround
 {
     private const string TheList = "list";
     private PersonView? _who;

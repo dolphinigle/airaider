@@ -47,7 +47,7 @@ internal sealed partial class InsidePage : Control, IOpenPage
     private Part? _sheetIs;
     private Key<BuildingKind>? _sheetOf;
     private (Key<BuildingKind>, int Tier)? _framed;
-    private Chooser? _chooser;
+    private UnitSelector? _chooser;
     private UpgradeOpened? _opened;
     private UpgradeView? _shown;
     private SeatView? _asked;
@@ -325,8 +325,23 @@ internal sealed partial class InsidePage : Control, IOpenPage
         (_chooser, _asked) = (null, seat);
         if (seat is not { Job: { } job } || _playing.Game() is not { } game) return;
         Line title = seat.IsBed ? Line.Of("fort-page/inside/who-heals") : seat.Who is { } now ? Line.Of("fort-page/inside/who-instead", ("who", now.Name)) : Line.Of("fort-page/inside/who-works");
-        AddChild(_chooser = new(_kit, title, game.Def(_building).Jobs.First(one => one.Name == job).Skill, game.Candidates(_building, job, seat.Who?.Unit), one => game.PlaceFor(one.Who.Unit, _building, seat.Who?.Unit, job).Gain, seat.Who is { } works ? game.ToNoJob(works.Unit) : null, Do, () => Choose(null)));
+        Key<Units.Skill>? skill = game.Def(_building).Jobs.First(one => one.Name == job).Skill;
+        Seq<CandidateView> could = game.Candidates(_building, job, seat.Who?.Unit);
+        _chooser = new(_kit, Picking.OfLent, one => Do(could.First(who => who.Who.Unit == one.Who.Unit).Does))
+        {
+            Title = title,
+            Closes = () => Choose(null),
+            Under = skill is null ? CardFoot.Nothing : CardFoot.StarsAndStrip,
+            Finds = skill is null ? null : Gains,
+            Beside = seat.Who is { } works && game.ToNoJob(works.Unit) is { } leaves ? new(_kit, Line.Of("fort-page/hand/no-job"), () => Do(leaves), size: ButtonSize.Small) : null,
+        };
+        _chooser.Show(could.Select(one => new Choosable(one.Who) { Beside = one.Cap is { } cap ? new(null, $"{one.Skill?.Own ?? 0}/{cap}") : null }).ToSeq(),
+            PickedBy.Everybody with { Sort = skill is { } asked ? new(SortKind.Skill, asked.Name) : SortBy.Level });
+        AddChild(_chooser);
         Place();
+
+        // What the building puts out more with them.
+        CardSays? Gains(PersonView who) => game.PlaceFor(who.Unit, _building, seat.Who?.Unit, job).Gain is var gain && gain != Amount.Zero ? new(Signs.Numbers + "work", Numbers.Change(gain), IsBad: gain < Amount.Zero) : null;
     }
 
     private void Place()
@@ -351,9 +366,8 @@ internal sealed partial class InsidePage : Control, IOpenPage
         Lie(_auto, new(Size.X - Edge - 160, TopBar.High + 8, 160, 48));
         Lie(_sheet, new(from, TopBar.High + Head + 6, wide, high - Head - Edge - 6));
         _opened?.Stand(left, Size.Y, _building);
-        const float Least = 3 * 148;
-        float chooser = _chooser is null ? 0 : Math.Min(room - 20, _chooser.HighFor(left - 28));
-        Lie(_chooser, new(14, TopBar.High + room - chooser - 8, Math.Max(Least, left - 28), chooser));
+        // At the right, so that the room and its crew are still seen.
+        Lie(_chooser, new(Size.X - UnitSelector.Wide, TopBar.High, UnitSelector.Wide, high));
     }
 
     private static void Lie(Control? part, Rect2 where)

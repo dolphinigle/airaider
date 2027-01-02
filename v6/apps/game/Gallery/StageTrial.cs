@@ -36,6 +36,8 @@ internal sealed partial class StageTrial : Control
             CheckPlace place = CheckPlace.Of(by, curio, parts.Length > 2 ? Enum.Parse<CurioPose>(parts[2], ignoreCase: true) : CurioPose.Talk);
             by.Position = by.Position with { X = place.X };
             by.Take(place.Doing);
+            // As the blow lands, not as they wind up for it.
+            by.Pass(2);
         }
     }
 }

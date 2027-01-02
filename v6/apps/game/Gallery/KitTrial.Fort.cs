@@ -191,7 +191,7 @@ internal sealed partial class KitTrial
         int people = Working();
         await Click(Middle(page.FindChildren("*", owned: false).OfType<EmptyPlace>().First()));
         await Settle();
-        await Click(Middle(page.FindChildren("*", owned: false).OfType<Chooser>().First(one => !one.IsQueuedForDeletion()).FindChildren("*", owned: false).OfType<WorkerCard>().First()));
+        await Click(Middle(page.FindChildren("*", owned: false).OfType<UnitSelector>().First(one => !one.IsQueuedForDeletion()).FindChildren("*", owned: false).OfType<UnitCard>().First()));
         await Settle(20);
         Must(Working() == people + 1, "a free place pressed, and somebody in it", Working());
 

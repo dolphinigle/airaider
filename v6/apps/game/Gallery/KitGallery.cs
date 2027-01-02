@@ -45,6 +45,7 @@ internal static class KitGallery
             else if (view.StartsWith("topic-", StringComparison.Ordinal)) NumbersTrial.OpenTopic(kit, open, view);
             else if (view.StartsWith("end-week", StringComparison.Ordinal)) NumbersTrial.OpenEndWeek(kit, open, view);
             else if (view.StartsWith("teaching", StringComparison.Ordinal)) TeachingTrial.Open(kit, open, view);
+            else if (view.StartsWith("chooses:", StringComparison.Ordinal)) InsideTrial.Open(kit, open, view);
             else if (view.StartsWith("captives", StringComparison.Ordinal)) CaptivesTrial.Open(kit, open, view);
             else if (view.StartsWith("fortune", StringComparison.Ordinal)) FortuneTrial.Open(kit, open, view);
             else if (view.StartsWith("reveal", StringComparison.Ordinal)) RevealTrial.Open(kit, open, view);

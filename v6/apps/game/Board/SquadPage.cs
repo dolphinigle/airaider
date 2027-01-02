@@ -5,6 +5,7 @@ using Misfits.Game.Fort.Page.Held;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
+using Misfits.Game.People;
 using Misfits.Quests;
 using Misfits.Session;
 using Misfits.Units;
@@ -18,7 +19,7 @@ namespace Misfits.Game.Board;
 /// </summary>
 internal sealed partial class SquadPage : Screen<SquadSheet>
 {
-    private const float Edge = 16, Gap = 14, HeadHigh = 122, BarHigh = 174, SeatGap = 11, Inside = 24, NoticeWide = 426;
+    private const float Edge = 16, Gap = 14, HeadHigh = 66, BarHigh = 174, SeatGap = 11, Inside = 24, NoticeWide = 426;
     private static readonly Vector2 SendSize = new(184, 126);
     private readonly KitTools _kit;
     private readonly Playing _playing;
@@ -29,11 +30,11 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
     private readonly SignButton _back;
     private readonly WordButton _clear, _auto, _send;
     private const double StampIsSeen = .6;
-    private readonly QuestTabs _tabs;
+    private readonly Words _called;
     private readonly NoticeCard _notice;
     private readonly Control _middle = new() { MouseFilter = MouseFilterEnum.Ignore };
     private readonly Gauge _win, _hurt;
-    private readonly SquadPicker _picker;
+    private readonly UnitSelector _picker;
     private readonly ItemsPanel _items;
     private readonly Hand _hand;
     private readonly ItemHand _itemHand;
@@ -47,7 +48,7 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
     public SquadPage(KitTools kit, Playing playing, QuestAnswers answers, Action sent, Action back)
     {
         (_kit, _playing, _answers, _sent) = (kit, playing, answers, sent);
-        _wood = new(kit, BoardPage.Wood, fills: true);
+        _wood = new(kit, BoardPage.Wood, fills: true) { Modulate = BoardPage.Dark };
         (_bar, _frame) = (new(kit, "seat-bar"), new(kit, "map-frame") { ZIndex = 1 });
         _back = WayBack.Of(kit, back, TopBar.High);
         _clear = new(kit, Line.Of("board/clear"), () => playing.Does(new ClearSquad()));
@@ -56,18 +57,18 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
         _notice = new(kit, _ => { }) { HasChance = false };
         _win = new(kit, null, Line.Of("board/win"));
         _hurt = new(kit, "quest-and-route/injury-chance", Line.Of("board/injury"));
-        _picker = new(kit, columns: 4);
+        _picker = new(kit, Picking.OfCompany, _ => { });
         _itemHand = new(kit, playing, Ask);
         _items = new(kit, playing, _itemHand, () => OpenItems(null)) { Visible = false };
         _hand = new(kit, new SquadMoves(this, _picker, playing));
-        _tabs = new(kit, quest => playing.Does(new PickQuest(quest)));
+        _called = new("", TextSize.Key, Weight.Heavy) { IsSign = true, Ink = Colours.OnDark, GivesWay = true };
         _route = new(kit);
         _middle.AddChild(_route);
     }
 
     public override void _Ready()
     {
-        foreach (Control part in new Control[] { _wood, _back, _tabs, _notice, _bar, _middle, _frame, _win, _hurt, _clear, _auto, _send, _picker, _items, _hand, _skip }) AddChild(part);
+        foreach (Control part in new Control[] { _wood, _back, _called, _notice, _bar, _middle, _frame, _win, _hurt, _clear, _auto, _send, _picker, _items, _hand, _skip }) AddChild(part);
         _skip.GuiInput += happened =>
         {
             if (happened is InputEventMouseButton { Pressed: true }) Sent();
@@ -83,8 +84,9 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
         Answer<QuestChance?> chance = _answers.Chance(sheet.Notice.Id);
         _win.Show(chance.Last?.Won, chance.IsKnown);
         _hurt.Show(chance.Last?.Hurt, chance.IsKnown);
-        _picker.Show(game.Roster(), sheet.Notice.Squad);
-        _tabs.Show(game.QuestBoardView().Notices.Select(notice => (notice, _answers.Chance(notice.Id).Last)).ToSeq(), sheet.Notice.Id);
+        _called.Text = _kit.Book.Say(sheet.Notice.Called);
+        List<Id<Unit>> squad = [.. sheet.Notice.Squad];
+        _picker.Show(game.Roster().Select(who => new Choosable(who) { Seat = squad.IndexOf(who.Unit) + 1 }).ToSeq());
         _items.Show(sheet);
         bool isEmpty = sheet.Notice.Squad.Count == 0;
         _clear.Visible = !isEmpty;
@@ -205,9 +207,9 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
         (_wood.Size, _skip.Size) = (Size, Size);
         (_bar.Position, _bar.Size) = (new(middle - 6, Size.Y - BarHigh + 2), new(seats + 12, BarHigh - 6));
         (_frame.Position, _frame.Size) = (new(middle, HeadHigh), new(seats, stageHigh));
-        (_tabs.Position, _tabs.Size) = (new(WayBack.Ends, 0), new(Size.X - WayBack.Ends - Edge, HeadHigh));
-        _notice.Position = new(Edge, HeadHigh + 10);
-        _notice.Fills(new(NoticeWide, Size.Y - HeadHigh - 10 - Edge));
+        (_called.Position, _called.Size) = (new(WayBack.Ends + 4, 0), new(Size.X - WayBack.Ends - Edge, HeadHigh - 4));
+        _notice.Position = new(Edge, HeadHigh + 6);
+        _notice.Fills(new(NoticeWide, Size.Y - HeadHigh - 6 - Edge));
         (_middle.Position, _middle.Size) = (new(middle, HeadHigh), new(seats, Size.Y - HeadHigh));
         (_picker.Position, _picker.Size) = (new(right, HeadHigh), new(Size.X - right - Edge, Size.Y - HeadHigh - Edge));
         (_items.Position, _items.Size) = (_picker.Position, _picker.Size);

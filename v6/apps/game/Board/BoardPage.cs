@@ -22,7 +22,7 @@ namespace Misfits.Game.Board;
 internal sealed partial class BoardPage(KitTools kit, Playing playing, QuestAnswers answers, Func<Key<Good>, GoodView?> stock, Action<Id<Quest>> opens, Action helps, Action closes) : Screen<QuestBoardView>
 {
     private const int Across = 3;
-    private const float Edge = 16, Gap = 10, HeadHigh = 66, Bar = 26, MapShape = 9f / 16, Frame = 18, HelpSide = 52;
+    private const float Edge = 16, Gap = 10, HeadHigh = 66, Bar = 26, MapShape = 9f / 16, Frame = 18;
     private static readonly Vector2 Plaque = new(206, 62);
     /// <summary>The round cross in the corner, at the same place on the board and on the squad's page (D-1103 point 4391).</summary>
     internal const float CloseSide = 52;
@@ -33,8 +33,9 @@ internal sealed partial class BoardPage(KitTools kit, Playing playing, QuestAnsw
     private readonly WordButton _help = new(kit, Line.Of("board/help/open"), helps, size: ButtonSize.Small);
     private readonly Icon _sign = WayBack.SignOf(kit, "menus-and-layers/quests", TopBar.High);
     private readonly Ornament _plaque = new(kit, "week-plaque"), _frame = new(kit, "map-frame");
-    // Darker than it is drawn, so that the papers stand out.
-    private readonly PictureBox _wood = new(kit, Wood, fills: true) { Modulate = new(.62f, .52f, .47f) };
+    /// <summary>Darker than the wood is drawn, so that the papers stand out.</summary>
+    internal static readonly Color Dark = new(.62f, .52f, .47f);
+    private readonly PictureBox _wood = new(kit, Wood, fills: true) { Modulate = Dark };
     private readonly SideBoard _sides = new(kit, playing, stock);
     private ScrollList? _list;
 
@@ -84,7 +85,8 @@ internal sealed partial class BoardPage(KitTools kit, Playing playing, QuestAnsw
         _wood.Size = Size;
         (_title.Position, _title.Size) = (new(WayBack.TitleFrom, 0), new(560, HeadHigh - 2));
         // The [?] in the corner, and the week beside it.
-        (_help.Position, _help.Size) = (new(Size.X - Edge - HelpSide, (HeadHigh - HelpSide) / 2), new(HelpSide, HelpSide));
+        Vector2 help = _help.GetCombinedMinimumSize();
+        (_help.Position, _help.Size) = (new(Size.X - Edge - help.X, MathF.Round((HeadHigh - help.Y) / 2)), help);
         (_plaque.Position, _plaque.Size) = (new(_help.Position.X - 10 - Plaque.X, 3), Plaque);
         (_week.Position, _week.Size) = (_plaque.Position, _plaque.Size);
         (_list.Position, _list.Size) = (new(Edge, HeadHigh), new(left, Size.Y - HeadHigh));
