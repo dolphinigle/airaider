@@ -18,6 +18,7 @@ internal sealed partial class SearchSheet : InsideSheet
     private readonly KitTools _kit;
     private readonly Playing _playing;
     private readonly Action<Goes> _goes;
+    private readonly List<Opening> _openings = [];
     private InsideView? _view;
     private float _y, _side;
 
@@ -26,6 +27,8 @@ internal sealed partial class SearchSheet : InsideSheet
         (_kit, _playing, _goes, MouseFilter) = (kit, playing, goes, MouseFilterEnum.Ignore);
         Resized += () => { if (_view is { } view) Lay(view); };
     }
+
+    public override IReadOnlyList<Opening> Openings => _openings;
 
     public override void Show(InsideView view)
     {
@@ -38,6 +41,7 @@ internal sealed partial class SearchSheet : InsideSheet
     {
         if (Size.X <= 0 || view.Search is not { } search) return;
         foreach (Node old in GetChildren()) old.QueueFree();
+        _openings.Clear();
         _y = 4;
         _side = SideFor(search);
         bool isRecruits = search.Finds == FindKind.Recruit;
@@ -48,12 +52,12 @@ internal sealed partial class SearchSheet : InsideSheet
         if (notice.SkillSurely is not null)
         {
             Head("prizes-and-items/skill-training", Line.Of("fort-page/search/skill"), notice.SkillSurely);
-            Rows(notice.Skills.Select(skill => Tile(Signs.Of(skill.Key), skill.Name, notice.Now.Skill == skill.Key, notice.Turned(skill.Key), null)));
+            Opens("skill", Line.Of("fort-page/new/ask-skill"), notice.Skills.Select(skill => Tile(Signs.Of(skill.Key), skill.Name, notice.Now.Skill == skill.Key, notice.Turned(skill.Key), null)));
         }
         if (notice.Surely is not null)
         {
             Head("menus-and-layers/roster", Line.Of("fort-page/search/people"), notice.Surely);
-            Rows(notice.Peoples.Select(people => Tile(Signs.Of(people.People), people.Name, notice.Now.Peoples.Contains(people.People), notice.Turned(people.People), people.WhyNot))
+            Opens("people", Line.Of("fort-page/new/ask-people"), notice.Peoples.Select(people => Tile(Signs.Of(people.People), people.Name, notice.Now.Peoples.Contains(people.People), notice.Turned(people.People), people.WhyNot))
                 .Concat(new[] { (Gender.Woman, Line.Of("people/woman")), (Gender.Man, Line.Of("people/man")) }.Select(gender => Tile(Signs.Of(gender.Item1), gender.Item2, notice.Now.Genders.Contains(gender.Item1), notice.Turned(gender.Item1), null))));
             Put(new Tick(_kit, isRecruits ? Line.Of("fort-page/search/all-recruits") : Line.Of("fort-page/search/all-captives"), notice.Now.ForAll, () => Asks(notice.TurnedForAll())), new(0, _y, Size.X, RowHigh));
             _y += RowHigh + Gap;
@@ -61,6 +65,7 @@ internal sealed partial class SearchSheet : InsideSheet
         Found(search);
 
         Toggle Tile(string icon, Line name, bool isOn, Wish to, Line? whyNot) => new(_kit, icon, name, () => Asks(to), _side) { IsOn = isOn, HasEdge = true, WhyNot = whyNot is null ? [] : [whyNot] };
+        void Opens(string what, Line says, IEnumerable<Toggle> tiles) => _openings.Add(new($"{search.Building}/{what}", says, Rows(tiles)));
         void Asks(Wish to) => _playing.Does(new SetWish(search.Building, to));
     }
 
@@ -92,12 +97,13 @@ internal sealed partial class SearchSheet : InsideSheet
         _y += ChanceHigh + Gap;
     }
 
-    private void Rows(IEnumerable<Toggle> tiles)
+    private Toggle[] Rows(IEnumerable<Toggle> tiles)
     {
         int inARow = InARow(_side);
         Toggle[] all = [.. tiles];
         foreach ((int at, Toggle tile) in all.Index()) Put(tile, new(at % inARow * (_side + Gap), _y + at / inARow * (_side + Gap), _side, _side));
         _y += Rows(all.Length, _side) * (_side + Gap);
+        return all;
     }
 
     private int InARow(float side) => Math.Max(1, (int)((Size.X + Gap) / (side + Gap)));

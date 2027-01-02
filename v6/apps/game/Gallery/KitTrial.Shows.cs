@@ -59,8 +59,6 @@ internal sealed partial class KitTrial
         ground.QueueFree();
         await Settle();
 
-        Spotlight? Light() => All<Spotlight>() is [var light, ..] ? light : null;
-
         async Task ShowMe()
         {
             List<WordButton> buttons = In<GoalBox, WordButton>();
@@ -68,5 +66,31 @@ internal sealed partial class KitTrial
             await Click(Middle(buttons[0]));
             await Settle(10);
         }
+    }
+
+    private Spotlight? Light() => All<Spotlight>() is [var light, ..] ? light : null;
+
+    /// <summary>What upgrades have opened is shown the first time the player comes to it, and never again (D-1103 point 4577).</summary>
+    private async Task WhatUpgradesOpen()
+    {
+        (Control ground, OpenGame game) = await Opened(SavedIn("openings", of: "full"));
+        game.SpeaksUp = true;
+        foreach ((string building, int most) in new[] { ("war-room", 3), ("inn", 2), ("warehouse", 1) })
+        {
+            open.CloseAll();
+            game.Inside(new(building));
+            await Until(() => open.IsPointing);
+            Must(Light() is { Bright.Count: > 0 } light && light.Bright.Count <= most && light.Labels.Count == light.Bright.Count, "what its upgrades opened is bright, each with its label", (building, Light()?.Bright.Count));
+            await Look("opened-in-" + building);
+            await Key(Godot.Key.Escape);
+            Must(!open.IsPointing && !open.IsGroundOnTop, "Escape ends only the light", building);
+            open.CloseAll();
+            game.Inside(new(building));
+            await Settle(60);
+            Must(!open.IsPointing, "and it doesn't come again", building);
+        }
+        game.Leave();
+        ground.QueueFree();
+        await Settle();
     }
 }

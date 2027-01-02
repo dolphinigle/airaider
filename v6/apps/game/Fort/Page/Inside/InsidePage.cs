@@ -74,6 +74,9 @@ internal sealed partial class InsidePage : Control, IOpenPage
         PictureBox Print() => new(kit, $"paper/buildings/{building}/br") { Modulate = Colors.White with { A = .27f } };
     }
 
+    /// <summary>Its sheet lies there, with all that is on it.</summary>
+    public event Action<InsidePage>? SheetLies;
+
     internal InsideView? View => _view;
     internal InsideSheet? Sheet => _sheet;
     internal Hand Hand => _hand;
@@ -273,6 +276,7 @@ internal sealed partial class InsidePage : Control, IOpenPage
         {
             _sheet!.Show(view);
             if (_faction is { } wanted) (_sheet as EmbassySheet)?.Take(wanted);
+            SheetLies?.Invoke(this);
         });
     }
 
