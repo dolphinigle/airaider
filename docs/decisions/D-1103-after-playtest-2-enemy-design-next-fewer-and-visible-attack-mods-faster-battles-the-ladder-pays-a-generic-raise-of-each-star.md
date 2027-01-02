@@ -9116,3 +9116,7 @@ Next: the remaining concept art (concept-art.md section 7).
 4567. **An empty relic slot says "No relic"** (2 January 2027, the designer, to folder 4, playing 0.6.4). Verbatim: "the relic slot, when empty, should say [no relic]". On a person's page and in their popup.
 
 4568. **A click beside a popup closes it, on most popups** (2 January 2027, the designer, to folder 4, playing 0.6.4). Verbatim: "on most popups cliking outisde oit should close it". *Claude's reading of "most":* every popup that only shows or explains something closes so, like with Escape. Not those in which the click would lose or decide something: a question that wants an answer, a box with words being typed or things half chosen, the moments (a prize, a story with choices).
+
+4569. **A Goal at the top right opens its popup when pressed** (2 January 2027, the designer, to folder 4, playing 0.6.4). Verbatim: "clicking a Goal on the top right should open its popup or soething". The same popup as the first Goal's at the start (4564): what to do, how, how far it is, what it gives.
+
+4570. **The newspaper is locked in week 1 and opens in week 2** (2 January 2027, the designer, to folder 4). Verbatim: "newspaper should be locked on week 1 and unlocked on week 2". *Claude's:* in week 1 its entry is shown locked with "Opens in week 2", like the other locked places.
