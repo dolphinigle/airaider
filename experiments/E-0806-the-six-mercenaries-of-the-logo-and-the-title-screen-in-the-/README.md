@@ -81,6 +81,20 @@ One drawing each; the white wolf's laughing and shocked portraits were mended by
 
 So in both refused pictures the edge points down along the trunk, which is what the designer sees. `-side-2` has the same fault and is not shown; the other three are on the page. Blind pairs beside the refused ones (Haiku picks who really cuts): 3 of 4 for each of the three, 2 of 4 for `-side-2`.
 
+### Fifth round: he splits firewood (point 4585)
+
+The designer: "do codex just cant draw a man chopping wood??? if so just make him chop firewood." `orc_firewood.py`, by words alone: the top of the swing (`up`), and the blow landed (`down`), two takes each. Checks: `edge.py` (degrees off, as above), `shape.py` (is the blade set sideways on the handle as on an axe, or on its tip like a spade, or metal at both ends; five readings) and `swing.py` (both hands, the joint).
+
+| take | shape | degrees off | |
+|---|---|---|---|
+| up-1, up-2 | spade, or two heads | 10; 60 | out: a hammer block at the other end of the handle |
+| down-1 | axe, 5 of 5 | 3 | on the page, second |
+| down-2 | spade, 5 of 5 | 90 | out |
+| up-3 (plainer words) | axe, 5 of 5 | 14 | on the page, first |
+| up-4 (plainer words) | axe, 5 of 5 | 7 | out: only one hand on the handle |
+
+*Learned:* the long words about the sharp edge on one side and the blunt back on the other made the painter put metal at both ends of the handle. "A felling axe with one broad blade", and "the blade sticks out sideways from the top of the handle to the right; the other end of the handle is bare wood" gave a right axe twice. An axe held still and clear of everything is drawn rightly more often than one in the wood.
+
 ### The five accepted, into the cast (point 4583)
 
 With E-0763's own scripts, as E-0784 did it (`join.py`, `with763.py`, `sprites.sh`, `sheets.sh`, `effects.sh`; the woodcutter stands in `HELD`).
