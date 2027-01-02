@@ -13,12 +13,13 @@ using Misfits.Views;
 namespace Misfits.Game.Board;
 
 /// <summary>
-/// The squad for the picked quest (picture quest-2-assignment): the other quests as tabs, its notice at the left, the squad on the stage over their seats, two
-/// gauges that answer every change, and everybody who could go at the right.
+/// The squad for the picked quest (picture quest-2-assignment): the other quests as tabs, its notice in the whole left column, the squad on the stage over their
+/// seats, two gauges that answer every change, and everybody who could go at the right.
 /// </summary>
 internal sealed partial class SquadPage : Screen<SquadSheet>
 {
-    private const float Edge = 16, Gap = 14, HeadHigh = 102, BarHigh = 172, SeatGap = 11, Inside = 24;
+    private const float Edge = 16, Gap = 14, HeadHigh = 122, BarHigh = 174, SeatGap = 11, Inside = 24, NoticeWide = 426;
+    private static readonly Vector2 SendSize = new(184, 126);
     private readonly KitTools _kit;
     private readonly Playing _playing;
     private readonly QuestAnswers _answers;
@@ -27,9 +28,8 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
     private readonly Ornament _bar, _frame;
     private readonly SignButton _back;
     private readonly WordButton _clear, _auto, _send;
-    private const int TabGap = 8;
     private const double StampIsSeen = .6;
-    private readonly HBoxContainer _tabs = new() { ClipContents = true, MouseFilter = MouseFilterEnum.Pass };
+    private readonly QuestTabs _tabs;
     private readonly NoticeCard _notice;
     private readonly Control _middle = new() { MouseFilter = MouseFilterEnum.Ignore };
     private readonly Gauge _win, _hurt;
@@ -41,7 +41,8 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
     /// <summary>Over everything while they leave: a press anywhere ends it.</summary>
     private readonly Control _skip = new() { Visible = false };
     private SquadStage? _stage;
-    private RouteRow? _route;
+    private readonly RouteMedals _route;
+    private Id<Quest>? _asked;
 
     public SquadPage(KitTools kit, Playing playing, QuestAnswers answers, Action sent, Action back)
     {
@@ -59,7 +60,9 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
         _itemHand = new(kit, playing, Ask);
         _items = new(kit, playing, _itemHand, () => OpenItems(null)) { Visible = false };
         _hand = new(kit, new SquadMoves(this, _picker, playing));
-        _tabs.AddThemeConstantOverride("separation", TabGap);
+        _tabs = new(kit, quest => playing.Does(new PickQuest(quest)));
+        _route = new(kit);
+        _middle.AddChild(_route);
     }
 
     public override void _Ready()
@@ -81,7 +84,7 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
         _win.Show(chance.Last?.Won, chance.IsKnown);
         _hurt.Show(chance.Last?.Hurt, chance.IsKnown);
         _picker.Show(game.Roster(), sheet.Notice.Squad);
-        Tabs(game);
+        _tabs.Show(game.QuestBoardView().Notices.Select(notice => (notice, _answers.Chance(notice.Id).Last)).ToSeq(), sheet.Notice.Id);
         _items.Show(sheet);
         bool isEmpty = sheet.Notice.Squad.Count == 0;
         _clear.Visible = !isEmpty;
@@ -135,6 +138,8 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
         {
             _stage?.QueueFree();
             _stage = null;
+            _route.Show();
+            FindWhatTheyAsk();
         }
         while (_seats.Count > View.Seats.Count)
         {
@@ -160,7 +165,7 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
         Shout? shout = await _answers.Shouts();
         if (!IsInstanceValid(this) || !IsLeaving || _stage is not { } stage) return;
         // The route makes room for what is said.
-        _route?.GetParent<Control>().Hide();
+        _route.Hide();
         stage.Leave(shout, View.Notice.Step, _answers.Hears, () =>
         {
             _notice.Send();
@@ -184,33 +189,33 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
         if (_answers.Fits(View.Notice.Id) is { IsKnown: true, Last: { } squad }) _playing.Does(new AutoSquad(squad.Select(goer => goer.Unit).ToSeq()));
     }
 
-    private void Tabs(Reading game)
+    /// <summary>What whoever asks has written lies on the disk.</summary>
+    private async void FindWhatTheyAsk()
     {
-        foreach (Node old in _tabs.GetChildren()) old.QueueFree();
-        Seq<QuestNotice> notices = game.QuestBoardView().Notices;
-        float wide = QuestTab.WideOf(notices.Count, _tabs.Size.X, TabGap);
-        foreach (QuestNotice notice in notices)
-            _tabs.AddChild(new QuestTab(_kit, notice, _answers.Chance(notice.Id).Last, notice.Id == View.Notice.Id, wide, () => _playing.Does(new PickQuest(notice.Id))));
+        if (_playing.Game()?.PlannedQuest() is not { } quest || _asked == quest.Id) return;
+        (_asked, _notice.Asks) = (quest.Id, null);
+        string? says = await _answers.Asks(quest);
+        if (IsInstanceValid(this) && _asked == quest.Id) _notice.Asks = says;
     }
 
     private void Place()
     {
         if (!IsInsideTree() || Size.X <= 0) return;
-        float middle = Edge + NoticeCard.Whole.X + Gap, seats = 3 * SeatColumn.Whole.X + 2 * SeatGap, right = middle + seats + Gap, seatTop = Size.Y - BarHigh - SeatColumn.Whole.Y, stageHigh = seatTop - HeadHigh - 10;
+        float middle = Edge + NoticeWide + Gap, seats = 3 * SeatColumn.Whole.X + 2 * SeatGap, right = middle + seats + Gap, seatTop = Size.Y - BarHigh - SeatColumn.Whole.Y, stageHigh = seatTop - HeadHigh - 10;
         (_wood.Size, _skip.Size) = (Size, Size);
         (_bar.Position, _bar.Size) = (new(middle - 6, Size.Y - BarHigh + 2), new(seats + 12, BarHigh - 6));
         (_frame.Position, _frame.Size) = (new(middle, HeadHigh), new(seats, stageHigh));
-        float room = _tabs.Size.X;
-        (_tabs.Position, _tabs.Size) = (new(WayBack.Ends, 7), new(Size.X - WayBack.Ends - Edge, QuestTab.High));
-        if (_tabs.Size.X != room && HasView && _playing.Game() is { } now) Tabs(now);
-        _notice.Position = new(Edge, HeadHigh + 8);
+        (_tabs.Position, _tabs.Size) = (new(WayBack.Ends, 0), new(Size.X - WayBack.Ends - Edge, HeadHigh));
+        _notice.Position = new(Edge, HeadHigh + 10);
+        _notice.Fills(new(NoticeWide, Size.Y - HeadHigh - 10 - Edge));
         (_middle.Position, _middle.Size) = (new(middle, HeadHigh), new(seats, Size.Y - HeadHigh));
         (_picker.Position, _picker.Size) = (new(right, HeadHigh), new(Size.X - right - Edge, Size.Y - HeadHigh - Edge));
         (_items.Position, _items.Size) = (_picker.Position, _picker.Size);
         float bar = Size.Y - BarHigh + (BarHigh - Gauge.Wide) / 2;
         (_win.Position, _hurt.Position) = (new(middle + 14, bar), new(middle + Gauge.Wide + 26, bar));
         // Send at the end, and before it Clear over Auto-Pick.
-        foreach (WordButton button in new[] { _send, _auto, _clear }) button.Size = button.CustomMinimumSize;
+        foreach (WordButton button in new[] { _auto, _clear }) button.Size = button.CustomMinimumSize;
+        _send.Size = SendSize;
         float end = middle + seats - 18 - _send.Size.X, half = bar + Gauge.Wide / 2, wide = Math.Max(_auto.Size.X, _clear.Size.X);
         _send.Position = new(end, half - _send.Size.Y / 2);
         (_clear.Size, _auto.Size) = (new(wide, _clear.Size.Y), new(wide, _auto.Size.Y));
@@ -236,12 +241,10 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
                 _stage = new(_kit, now.QuestBoardView().Season);
                 _middle.AddChild(_stage);
                 _middle.MoveChild(_stage, 0);
-                _route?.GetParent().QueueFree();
-                Ornament paper = new(_kit, "slip") { Position = new(Inside + 8, Inside + 6), Size = new(seats - 2 * Inside - 16, 66) };
-                paper.AddChild(_route = new(_kit, View.Notice, skill => now.NameOf(skill), new(seats - 2 * Inside - 76, 50)) { Position = new(30, 8) });
-                _middle.AddChild(paper);
             }
             (_stage.Position, _stage.Size) = (new(Inside, Inside), size - 2 * new Vector2(Inside, Inside));
+            (_route.Position, _route.Size) = (new(Inside + 16, Inside + 10), new(seats - 2 * Inside - 32, RouteMedals.High));
+            _route.Show(View.Notice, View.Seats.SelectMany(seat => seat.Who?.Checks ?? []).Select(check => (check.Stop, check.Chance)).ToSeq(), skill => now.NameOf(skill));
             _stage.Show(View, now.QuestBoardView().Season, place => Along(place) - Inside, sharp);
         }
     }

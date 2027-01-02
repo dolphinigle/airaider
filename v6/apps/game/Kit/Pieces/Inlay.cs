@@ -20,9 +20,11 @@ public sealed class Inlay : IDisposable
     /// <param name="name">"ribbon-small": a row of quest-ui/pieces.json.</param>
     /// <param name="changed">It is there, or sharper: draw it again.</param>
     /// <param name="large">How many points of the page one of the picture has.</param>
-    public Inlay(KitTools kit, string name, Action changed, float large = .6f) : this(kit, name, CutOf(kit, name).Size is [var wide, var high] ? new(wide, high) : default, changed, large)
+    /// <param name="ends">In the place of the table's: how much at the left, top, right and bottom is never stretched, as shares of the picture.</param>
+    public Inlay(KitTools kit, string name, Action changed, float large = .6f, float[]? ends = null) : this(kit, name, CutOf(kit, name).Size is [var wide, var high] ? new(wide, high) : default, changed, large)
     {
-        if (CutOf(kit, name).Stretch is [var left, var top, var right, var bottom]) (_left, _top, _right, _bottom) = (left, top, right, bottom);
+        if (ends is [var atLeft, var above, var atRight, var below]) (_left, _top, _right, _bottom) = (atLeft * Whole.X, above * Whole.Y, atRight * Whole.X, below * Whole.Y);
+        else if (CutOf(kit, name).Stretch is [var left, var top, var right, var bottom]) (_left, _top, _right, _bottom) = (left, top, right, bottom);
     }
 
     /// <summary>A piece of a table of its own, which is never stretched.</summary>
@@ -104,7 +106,10 @@ public partial class Ornament : Control
     /// <summary>How large the ends of a frame are, of their size in the picture. None: it goes by the place.</summary>
     public float? Ends { get; init; }
 
-    public override void _EnterTree() => _piece = new(_kit, _name, QueueRedraw);
+    /// <summary>What is never stretched at the left, top, right and bottom, as shares of the picture. None: what its table says.</summary>
+    public float[]? Keeps { get; init; }
+
+    public override void _EnterTree() => _piece = new(_kit, _name, QueueRedraw, ends: Keeps);
 
     public override void _ExitTree()
     {

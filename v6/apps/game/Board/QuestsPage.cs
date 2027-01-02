@@ -18,7 +18,8 @@ namespace Misfits.Game.Board;
 /// <param name="Fits">That squad.</param>
 /// <param name="Shouts">What one of the planned squad shouts as it is sent. None: nothing.</param>
 /// <param name="Hears">Their voice with it.</param>
-internal sealed record QuestAnswers(Func<Id<Quest>, Answer<QuestChance?>> Chance, Func<Id<Quest>, Answer<Seq<Goer>>> Fits, Func<Task<Shout?>> Shouts, Action<Shout> Hears);
+/// <param name="Asks">What whoever asks for a quest has written on its notice.</param>
+internal sealed record QuestAnswers(Func<Id<Quest>, Answer<QuestChance?>> Chance, Func<Id<Quest>, Answer<Seq<Goer>>> Fits, Func<Task<Shout?>> Shouts, Action<Shout> Hears, Func<Quest, Task<string?>> Asks);
 
 /// <summary>The quest board, and over it the page of the squad for the quest that is picked.</summary>
 internal sealed partial class QuestsPage : Control, IOpenPage
