@@ -26,7 +26,7 @@ internal sealed partial class RevealPage : Control, IOpenPage
     private readonly CoverSounds _sounds;
     private readonly IReadOnlyDictionary<Id<Unit>, Greeting> _greetings;
     private readonly Timeline _time = new();
-    private readonly PictureBox _hall;
+    private readonly Hall _hall;
     /// <summary>Laid out for 1920 x 1080: in the middle, and on the lower edge of the screen.</summary>
     private readonly Control _stage = new() { MouseFilter = MouseFilterEnum.Ignore, Size = new(Wide, High) }, _plates = new() { MouseFilter = MouseFilterEnum.Ignore }, _spots = new() { MouseFilter = MouseFilterEnum.Ignore }, _over = new() { MouseFilter = MouseFilterEnum.Ignore };
     private readonly List<Stand> _stands = [];
@@ -38,7 +38,7 @@ internal sealed partial class RevealPage : Control, IOpenPage
     public RevealPage(KitTools kit, RevealView view, IReadOnlyDictionary<Id<Unit>, Greeting> greetings, Heard? heard, Action closes)
     {
         (_kit, _sounds, _greetings, MouseFilter) = (kit, new(kit.Tables, heard), greetings, MouseFilterEnum.Stop);
-        AddChild(_hall = new(kit, $"foyers/t{view.Hall}", fills: true));
+        AddChild(_hall = new(kit, view.Hall));
         AddChild(_stage);
         foreach ((int number, RevealedView find) in view.Finds.Index())
         {
