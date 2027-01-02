@@ -445,6 +445,7 @@ Rules:
 - **Haiku judges where people stand in a room well when it compares two to four finished pictures of the same room.** Facing (each place turned both ways) and order (best pair, then the third) for 419 rooms; numbers alone only sort out the worst. (E-0796, D-1103)
 - **One enemy, one height: a writer gives each of thousands of figures a height from what it is, a cheap viewer says how upright it stands, code multiplies.** Two rules were needed on top: a limit on width and full height for beasts, and the whole figure's height where the head is below the chest. (E-0795, D-1103)
 - **A painted backdrop looks grand when the words name what towers to the top of the picture.** Great things rise to the top of the picture, layer behind layer fades into haze, tiny windows and people show the size; that line lifted a gate from 6 to 9. A ship behind a pier seems to stand on it: say that nothing stands between us and the ship. A crowd of small dancers gives plain faces: fewer, larger figures, the nearest seen from behind, draw better. The designer still chose otherwise than Haiku in two of four, so show every take. (E-0803)
+- ****A tool's hold is fixed by plainer words or a plainer act, and is checked by measuring.** An orc's felling axe kept its edge 78 to 117 degrees off; long words about edge and back made it worse, and Haiku, asked which side touches the wood, passed faulty axes.** Having him chop firewood, in plain words, with the edge's angle measured, gave the accepted drawing. (E-0806)
 
 ## Doesn't work
 

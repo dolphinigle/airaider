@@ -2,10 +2,10 @@
 id: E-0806
 title: the six mercenaries of the logo and the title screen, in the cast
 date: 2027-01-02
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Can the five people of the accepted logo, and the one of the title screen who was nobody yet, join the cast as the same persons?
-verdict:                  # one line, filled in when done: the answer
+verdict: "yes: all six accepted (points 4583, 4617), finished and on folder 1's pack list"
 decisions: [D-1103]             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -118,6 +118,8 @@ With E-0763's own scripts, as E-0784 did it (`join.py`, `with763.py`, `sprites.s
 *A trap:* the environment variable `ONE` belongs to E-0744's `swaycut.py`; with it set for the woodcutter his topknot was not cut. Ours is called `WHO` now.
 
 ## Verdict
+
+Yes. All six are in the cast as the persons of the two pictures, accepted by the designer (points 4583, 4617), with splash, face, background, look-like, sounds, sheet, effects and sway. Folder 1 only packs them.
 
 ## Next
 
