@@ -61,7 +61,7 @@ The popups stay as accepted ([concept-art.md](concept-art.md): "Smithy built!", 
 
 ## The banner for a new Prestige tier
 
-**Accepted (4641); sample: https://claude.ai/artifact/ADV7i6gJaZCGt7xXafJUpe.** The plate over the foot of the painting, 740 wide of 1600, a trumpeter at each end blowing outwards, rays behind them, petals. **What the tier brings lies on loot cards left and right of the painting** (the designer, 4641): the quests' level (8 → 9), manpower, and whatever else is shown, such as new buildings.
+**Accepted (4641); sample: https://claude.ai/artifact/ADV7i6gJaZCGt7xXafJUpe.** The plate over the foot of the painting, 740 wide of 1600, a trumpeter at each end blowing outwards, rays behind them, petals. **What the tier brings lies on loot cards left and right of the painting** (the designer, 4641): the quests' level (8 → 9), manpower, and whatever else is shown, such as new buildings. **They are the game's own `LootCard`, never a copy for this page** (the designer, 4644).
 
 By [banners.md](banners.md). It comes over the gallery as the cloth falls off the fort's painting, with the tier's name. *Claude's:* the plate grows with the twenty tiers, in the manner of the twenty papers of the small steps (grey twigs at Unknown to gold phoenixes at Legendary); the people of the company are the figures.
 
