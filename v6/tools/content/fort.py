@@ -9,9 +9,11 @@ OLD = {building['name']: building for building in V5['buildings']}
 NEW = {'Holiday Room': 'holiday-room.md', 'Mail Room': 'mail-room.md'}  # Priced as the Inn is: their pages, "Price and words".
 ORDER = [*V5['workOrder'], *NEW]
 TIERS_NAMED = 6
+# v5 had them open at tier 2 and priced so; now Prestige holds them back, and they cost what all others do (D-1103 point 4700).
+OPENED_LATE = {'Training Ground', 'Embassy', "Broker's Hall"}
 
 FROM_START = {'Dormitory', 'Gate'}  # D-1103 point 4406; v5 had the Work Yard and the War Room too
-STANDS = {'Farm': 'on-ground', 'Mine': 'below-ground', 'Port': 'on-ground-or-below', 'Gate': 'in-the-middle'}
+STANDS = {'Farm': 'on-ground', 'Mine': 'below-ground', 'Port': 'below-ground', 'Gate': 'in-the-middle'}
 ONLY_MERCS = {'Torture Chamber', 'Pillory Hall', 'Watchtower', 'Inn', 'Captive Market', "Broker's Hall"}
 # Fort.md part 9, "What must stand first". A list in the list: any one of them.
 NEEDS = {
@@ -48,7 +50,7 @@ CAN = {
     'Market': [{'SellsGoods': {}}],
     'Contracts Office': [{'BringsSideQuests': {}}],
     'Embassy': [{'MeetsFactions': {}}],
-    'Holiday Room': [{'GivesVacation': {'byTier': [1, 2, 3, 4, 5]}}, {'SparesTheIdle': {'fromTier': 6}}],
+    'Holiday Room': [{'GivesVacation': {'byTier': [0, 1, 2, 3, 4, 5]}}],  # The first tier has none (D-1103 point 4699).
     'Mail Room': [{'KeepsRetired': {'byTier': [10, 20, 30, 100]}}],
 }
 NEED_KEYS = {'ThrallFood': 'thrall-food'}
@@ -82,6 +84,10 @@ SPECIAL = {
 }
 # A place of its own among v5's upgrades; the Infirmary's beds need none any more (3845), and all requests come from the Contracts Office (2437).
 GONE, MOVED = {('Infirmary', 'Patient beds')}, {("Broker's Hall", 'Second Request'): 'Contracts Office'}
+
+
+# D-1103 point 4702: an upgrade of its tier's upper half in the Gate's line, which is what the Gate's own second tier costs. It holds no Prestige.
+FLAGPOLE = {'tier': 2, 'costs': next(up['costs'] for up in OLD['Gate']['upgrades'] if up['kind'] == 'tier'), 'does': "Change your company's name and flag at the Gate"}
 
 
 def cost(of_v5):
@@ -162,7 +168,9 @@ def buildings():
                             **({'gold-level': gold[name]} if has_gold else {})}
         if len(names[name]) != TIERS_NAMED + 1:
             stop(f'{name} has {len(names[name]) - 1} names')
-        prices[key(name)] = {'build': cost(priced['build']), 'raise': [cost(up['costs'][0]) for up in priced['upgrades'] if up['kind'] == 'tier']}
+        tiers, usual = ([cost(up['costs'][0]) for up in one['upgrades'] if up['kind'] == 'tier'] for one in (priced, OLD['Inn']))
+        late = name in OPENED_LATE
+        prices[key(name)] = {'build': cost((OLD['Inn'] if late else priced)['build']), 'raise': [usual[0], *tiers[1:]] if late else tiers}
     write_rows('fort/buildings.json', rows, expect=55)
     write_words('fort/buildings.json', words)
     write_balance('fort/buildings', prices)
@@ -218,13 +226,14 @@ def upgrades():
             stop(f'{name}: names without an upgrade: {left}')
     like = next(up for up in OLD['Common Room']['upgrades'] if up['id'] == 'special:place')
     add('Holiday Room', {**like, 'id': 'thralls-welcome'}, 'thralls-welcome', 'Thralls Welcome', group='special', can=[{'TakesThrallsOnVacation': {}}])
+    add('Gate', {**FLAGPOLE, 'id': 'sign-and-flagpole'}, 'sign-and-flagpole', 'Sign and Flagpole', group='special', can=[{'ChangesNameAndFlag': {}}])
     # Toggles, goods, seats, rooms, supplies, T5 upgrades, specials.
-    write_rows('fort/upgrades.json', rows, expect=195 + 105 + 31 + 2 + 66 + 50 + 40)
+    write_rows('fort/upgrades.json', rows, expect=195 + 105 + 31 + 2 + 66 + 50 + 41)
     # What it does in words of its own; for the others the game says it by their group (D-1103 point 4382).
     says = json.loads((experiment('E-0685') / 'upgrade-words.json').read_text())['own']
     for row in rows:
         if row.get('can') or row['group'] == 'room':
-            words.setdefault(row['key'], {})['does'] = '\n'.join(says[row['key']])
+            words.setdefault(row['key'], {})['does'] = FLAGPOLE['does'] if row['building'] == 'gate' else '\n'.join(says[row['key']])
     write_words('fort/upgrades.json', words)
     write_balance('fort/upgrades', prices)
 

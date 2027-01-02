@@ -378,7 +378,7 @@ What surely follows from what the player did or the week brought: a building sta
 
 ### A building's tier-up (points 3263, 3287, 3296, 3322, 3370, 3399, 3400, 3413)
 
-**1★ minor news (small news above):** it stands in the newspaper's left column the week the building reaches tier 2, 3 or 4, and never takes the week's event slot. **Two events a tier-up, each with the usual four variants** (men only, women only, a man leads, a woman leads; points 3400, 3413). They fit any fort and give nothing; the land's story with its gift is out (point 3399). Every player sees these in every game, so no two of them, at any building, tell the same joke. In the final list: 318 events, 1,272 stories, `one.jsonl` row "A building reaches tier 2, 3 or 4", ids `n0161t2` and `n0161t2b` (`tiers4_in.py`), one picture an event, of a variant with men and women. The rooms are the accepted ones (E-0691 `layouts.txt`). Made by `tiers4.py` and `tiers8*.py` in E-0553.
+**2★ minor news (small news above; 1★ until point 4817):** it stands in the newspaper's left column the week the building reaches tier 2, 3 or 4, and never takes the week's event slot. **Two events a tier-up, each with the usual four variants** (men only, women only, a man leads, a woman leads; points 3400, 3413). They fit any fort and give nothing; the land's story with its gift is out (point 3399). Every player sees these in every game, so no two of them, at any building, tell the same joke. In the final list: 318 events, 1,272 stories, `one.jsonl` row "A building reaches tier 2, 3 or 4", ids `n0161t2` and `n0161t2b` (`tiers4_in.py`), one picture an event, of a variant with men and women. The rooms are the accepted ones (E-0691 `layouts.txt`). Made by `tiers4.py` and `tiers8*.py` in E-0553.
 
 ### The year's first week has no events (v6, points 3419 to 3440)
 
@@ -388,8 +388,9 @@ What surely follows from what the player did or the week brought: a building sta
 - **A MUST still comes** (point 3434): it takes the main story's place, and the year becomes a band under it. QUEUED waits a week, RANDOM is not rolled.
 - **The year's page scrolls down through every week, with few and large things on a screen** (points 3440, 3445, 3446, 3463), **laid out like a newspaper** (points 3458, 3460): every article has its headline in print, never on its picture; what happened is the headline ("Mess Hall Built"), the story's title a lighter line under it.
   - **The stars alone decide how loud a story is,** the week's event and the small news alike, so breaking news is seen while scrolling (point 3467). A week goes from the most stars down; on a tie the week's event comes first.
-    - **5★:** the picture is the whole screen, the headline in huge cream capitals on a black band from edge to edge, the story in two columns.
-    - **4★:** the black band with a very large headline, a picture as wide as the page, the story in two columns.
+    - **No event picture is ever cut** (points 4686, 4815): it keeps its 3:2 at every size.
+    - **5★:** the picture is as high as the screen, whole, black at both sides, the headline in huge cream capitals on a black band from edge to edge, the story in two columns.
+    - **4★:** the black band with a very large headline, the picture as large as fits whole on the screen, the story in two columns.
     - **3★:** large, heavy headline, in colour, with its story; alone beside its picture, or two side by side.
     - **1★ and 2★:** small, four in a row, picture and headline only, thin type (2★ bolder), the picture in brown ink like the paper's filler; its colours come back under the pointer and when opened.
   - **The quest is a story like them, by its difficulty** (easy 1, medium 2, hard 3, nightmare 4): the place, who went, against whom, Won or Lost, who was hurt, what it paid.

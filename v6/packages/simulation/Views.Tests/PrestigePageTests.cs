@@ -44,6 +44,22 @@ public sealed class PrestigePageTests
 
     private static void Reaches(TestGame game, Tier tier) => game.Do(change => change.HasReached((int)(change.Now.Def(tier.From!.Value).At.Hundredths / 100)));
 
+    /// <summary>What a step opens is named, never counted (D-1103 point 4721).</summary>
+    [Theory]
+    [InlineData(10, "farm", "work-yard", "Prestige")]
+    [InlineData(15, "Morale")]
+    [InlineData(22, "inn", "Workshops", "Gatherers")]
+    [InlineData(77, "prison", "training-ground", "Captives", "gate")]
+    [InlineData(271, "holiday-room", "love")]
+    public void AStepNamesWhatItOpens(int at, params string[] opens)
+    {
+        TestGame game = Company.New();
+        Reaches(game, game.Now.Tiers()[^1]);
+        RungView step = game.Now.PrestigePage().Tiers.SelectMany(tier => tier.Rungs).Single(rung => rung.At == Amount.Of(at));
+        Assert.Equal(opens, step.Opens.Select(one => one.Building?.Name ?? one.Group?.ToString() ?? "love"));
+        Assert.All(step.Opens, one => Assert.Equal(one.Group is not null, one.All.Count > 0));
+    }
+
     /// <summary>In a fort with everything there are as many sums as in the top bar.</summary>
     [Fact]
     public void WhatIsUsedAddsUp()
@@ -108,7 +124,9 @@ public sealed class PrestigePageTests
         TestGame game = Company.New(Library);
         Seq<GateTierView> gate = game.Now.GateView(Gate, game.Now.UpgradesView(Gate))!;
         Assert.Equal((1, Amount.Of(10)), (gate.Single(tier => tier.IsNow).Tier.Tier, gate[0].Prestige));
-        Assert.NotNull(gate[1].Tier.Raise);
+        Assert.Equal((UpgradeState.Waits, "prestige/opens-at", null), (gate[1].Tier.Raise!.State, gate[1].Tier.Raise!.WhyNot?.Key, gate[1].Tier.Raise!.BuysMissing));
+        game.Do(change => change.MayBeRaised(Gate));
+        Assert.Equal(UpgradeState.Short, game.Now.GateView(Gate, game.Now.UpgradesView(Gate))![1].Tier.Raise!.State);
         Assert.Null(game.Now.GateView(Library, game.Now.UpgradesView(Library)));
     }
 }

@@ -30,7 +30,7 @@ internal sealed partial class UpgradeTile : Pressable
         bool isCounted = upgrade.Of > 1;
         float icon = side - (isCounted ? 32 : 18);
         bool isPale = upgrade.State is UpgradeState.Later or UpgradeState.Waits;
-        AddChild(new Icon(kit, UpgradeSigns.Of(upgrade, building), null) { CustomMinimumSize = Vector2.Zero, Position = new((Size.X - icon) / 2, isCounted ? 4 : 8), Size = new(icon, icon), IsGrey = isPale });
+        AddChild(UpgradeSigns.PictureOf(kit, upgrade, building, new((Size.X - icon) / 2, isCounted ? 4 : 8, icon, icon), isPale));
         if (isCounted) AddChild(new Words(kit, Line.Of("fort-page/inside/of", ("has", Amount.Of(upgrade.Has)), ("of", Amount.Of(upgrade.Of!.Value))), TextSize.Small, Weight.Heavy) { Align = HorizontalAlignment.Center, GivesWay = true, Position = new(3, side - 27), Size = new(Size.X - 6, 24) });
         if (IsForSale(upgrade))
         {

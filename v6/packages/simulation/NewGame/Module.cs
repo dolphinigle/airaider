@@ -26,6 +26,8 @@ public sealed class NewGameModule : Module
         Founding.Add(to);
         Choosing.Add(to);
         Naming.Add(to);
+        Courting.Add(to);
+        to.Says<ChangesNameAndFlag>();
     }
 
     private static IEnumerable<string> WithoutPrice(Reading reading, SelfPrices prices)

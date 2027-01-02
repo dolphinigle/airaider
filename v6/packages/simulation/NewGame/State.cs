@@ -12,7 +12,11 @@ public sealed record Flag(Key<FlagPattern> Pattern, Key<FlagEmblem> Emblem, Key<
 
 /// <summary>What the company is called and how hard its game is. It is there as soon as the player begins to choose.</summary>
 /// <param name="Dealt">How often an idea was dealt, for a name or a flag: the next one is another.</param>
-internal sealed record TheCompany(Key<Scenario> Scenario, Key<GameDifficulty> Difficulty, string Name, Flag Flag, int Dealt);
+internal sealed record TheCompany(Key<Scenario> Scenario, Key<GameDifficulty> Difficulty, string Name, Flag Flag, int Dealt)
+{
+    /// <summary>In an earlier company the ladder opened it.</summary>
+    public bool MayCourtFromStart { get; init; }
+}
 
 /// <summary>What the player wants of the next person they roll. None: whoever comes.</summary>
 public sealed record Wish(Gender? Gender, Key<People>? People);
@@ -32,6 +36,9 @@ public sealed record PlayedBefore(Seq<GoalSteps> Goals, int Epithets, Seq<Key<De
 
     /// <summary>All of one goal, in any company: from then on they may make a person of their own.</summary>
     public bool HasDoneAGoal { get; init; }
+
+    /// <summary>They may choose a Love Interest from the first day.</summary>
+    public bool MayCourt { get; init; }
 
     /// <summary>What they said of the last person they made their own.</summary>
     public Flavor LastSelf { get; init; } = Flavor.None;

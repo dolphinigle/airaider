@@ -1,6 +1,7 @@
 using Misfits.Core;
 using Misfits.Fort;
 using Misfits.Modules;
+using Misfits.Prestige;
 using Misfits.Records;
 using Misfits.TestCompany;
 using Misfits.Testing;
@@ -35,6 +36,25 @@ public sealed class KeptTests
         Assert.Null(before.LastSelf.Archetype);
         Assert.Null(before.LastSelf.Name);
         Assert.Empty(before.LastSelf.Texts);
+    }
+
+    /// <summary>Once the ladder has opened it, every later company has it from the first day (D-1103 point 4711).</summary>
+    [Fact]
+    public void TheLoveInterestStaysOpen()
+    {
+        Rung opens = _game.Now.Rungs().Single(rung => rung.OpensCourting);
+        string name = Kept.NameOf(_game.Now, new RungReached(opens.Key, IsWaiting: false))!;
+        Assert.Null(Kept.NameOf(_game.Now, new RungReached(_game.Now.Rungs()[0].Key, IsWaiting: false)));
+        Assert.Equal((false, true), (Begun([]).Now.MayCourt(), Begun([name]).Now.MayCourt()));
+
+        static TestGame Begun(string[] names)
+        {
+            TestGame game = new(GameModules.All());
+            game.Must(new NewCompany(Kept.Of(game.Now, names, null)));
+            game.Must(new Begin());
+            game.SaveAndLoad();
+            return game;
+        }
     }
 
     [Fact]

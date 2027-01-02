@@ -90,7 +90,7 @@ internal sealed partial class OpenGame
             case Goes.Quests when Beneath<QuestsPage>() is not null: _open.CloseTop(); break;
             case Goes.Quests:
                 OpenBoard();
-                if (_profile.Find(BoardHelp.Shown) is null) ExplainBoard();
+                if (SpeaksUp && _profile.Find(BoardHelp.Shown) is null) ExplainBoard();
                 break;
             // Once a year lies in the cellar, all of them are there, this week's with them.
             case Goes.Newspaper when game.Reading.HasOldPapers(): OpenPage(() => new OldPapersPage(_kit, _paper, week => OpenPaper(week), _open.CloseTop)); break;
@@ -108,6 +108,7 @@ internal sealed partial class OpenGame
                 break;
             case Goes.Journal: OpenJournal(game); break;
             case Goes.Prestige: OpenPage(() => new PrestigeMenu(_kit, _playing, _paintings, Inside, Go, _open.CloseTop)); break;
+            case Goes.NameAndFlag: OpenCompany(); break;
             case Goes.Fortune: OpenPage(() => new FortunePage(_kit, _playing, Uncover, WhoStays, Go, _open.CloseTop)); break;
             default: NotYet(); break;
         }
@@ -155,10 +156,9 @@ internal sealed partial class OpenGame
         };
     }
 
-    /// <summary>The name and the flag, from the options: these close, and the page lies over the fort.</summary>
+    /// <summary>The name and the flag, from the Gate (D-1103 point 4702).</summary>
     private async void OpenCompany()
     {
-        _open.CloseAll();
         await Kit.Printed.ReadNewCompany();
         if (_game is not null) OpenPage(() => new CompanyPage(_kit, () => _game!.Reading, command => Do(command), _open.CloseTop));
     }

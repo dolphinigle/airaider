@@ -11,7 +11,36 @@ public sealed class YourMarriageTests
     private readonly TestGame _game = Company.New();
     private readonly Id<Unit> _you, _love;
 
-    public YourMarriageTests() => (_you, _love) = (_game.YouCome(Gender.Man), _game.Comes(Gender.Woman, "straight"));
+    public YourMarriageTests()
+    {
+        (_you, _love) = (_game.YouCome(Gender.Man), _game.Comes(Gender.Woman, "straight"));
+        _game.Do(change => change.HasReached(271));
+    }
+
+    /// <summary>Nobody has to wait for it but the player's own person (D-1103 point 4711).</summary>
+    [Fact]
+    public void TheLoveInterestWaitsForItsStepOfTheLadder()
+    {
+        TestGame game = Company.New();
+        (Id<Unit> _, Id<Unit> love) = (game.YouCome(Gender.Man), game.Comes(Gender.Woman, "straight"));
+        Assert.Equal("prestige/opens-at", game.Refused(new ChooseLoveInterest(love)));
+        game.Do(change => change.HasReached(271));
+        game.Must(new ChooseLoveInterest(love));
+        Assert.True(game.Now.Holds([new YouHave(OfYours.LoveInterest)], Cast.Nobody));
+    }
+
+    /// <summary>It is the player's own person alone who waits: mercs love and marry each other from the first week, and nobody's wedding counts as the player's.</summary>
+    [Fact]
+    public void MercsLoveEachOtherBeforeThat()
+    {
+        TestGame game = Company.New();
+        Id<Unit> you = game.YouCome(Gender.Man), her = game.Comes(Gender.Woman), his = game.Comes(Gender.Man);
+        game.Are(her, his, game.Lovers());
+        Assert.Equal(his, game.Now.PartnerOf(her));
+        game.Do(change => change.Marry(her, his));
+        Assert.Equal((RomanceStage.Married, null), (game.Now.PairAt(her, his).Romance?.Stage, game.Now.PartnerOf(you)));
+        Assert.False(game.Now.Holds([new YouHave(OfYours.Spouse)], Cast.Nobody));
+    }
 
     [Fact]
     public void OnlyWhoCouldBeYourPartnerCanBeCourted()

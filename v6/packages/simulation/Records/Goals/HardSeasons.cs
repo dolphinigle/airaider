@@ -5,7 +5,7 @@ using Misfits.Stock;
 namespace Misfits.Records;
 
 /// <summary>There is so much food in the stores, whatever it is.</summary>
-public sealed record FoodIsStored(Amount AtLeast) : Condition;
+public sealed record FoodInStore(Amount AtLeast) : Condition;
 
 /// <summary>Told as this season ends: the company was here from its first week, and nobody went hungry in any.</summary>
 public sealed record NobodyWentHungryIn(Key<Season> Season) : Condition
@@ -20,7 +20,7 @@ public static class HardSeasons
 
     internal static void Add(Registry to)
     {
-        to.Condition<FoodIsStored>((reading, asked, _) => reading.FoodStored() >= asked.AtLeast);
+        to.Condition<FoodInStore>((reading, asked, _) => reading.FoodStored() >= asked.AtLeast);
         to.Condition<NobodyWentHungryIn>((reading, asked, cast) => cast.Told is SeasonTurned && IsOverWithoutHunger(reading, reading.Def(asked.Season)));
     }
 

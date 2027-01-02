@@ -36,6 +36,7 @@ public sealed class PrestigeModule : Module
         to.Condition<OwnBonusAtLeast>((reading, asked, _) => reading.Able<EarnsPrestige>().Any(able => reading.OwnBonusOf(able.Building.Kind)!.Share >= asked.Share));
         to.Forbid<OpenPlace>((reading, _) => reading.WhyNotGrow());
         to.Forbid<AddRoom>((reading, _) => reading.WhyNotGrow());
+        to.Forbid<RaiseTier>(Ladder.WhyNotRaise);
         Collecting.Add(to);
         // Prestige comes with the week's end, so a company begins with none (D-1103 point 4410). What gives it by standing there gives more at once when it is raised.
         to.Hear<TierRaised>((change, raised) => CountIfItGives(change, raised.Building));

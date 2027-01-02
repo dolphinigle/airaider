@@ -71,7 +71,7 @@ internal sealed partial class TierRow : Control
         QueueRedraw();
     }
 
-    private static int CardsOf(RungView rung) => rung.Gives.Count + (rung.Opens.Count > 0 ? 1 : 0);
+    private static int CardsOf(RungView rung) => rung.Gives.Count + rung.Opens.Count;
 
     /// <summary>Two stand beside each other; more lie on each other.</summary>
     private static float WideOf(RungView rung) => CardsOf(rung) switch { <= 1 => Prize.Small.X, 2 => Prize.Small.X * 2 + CardGap, var many => Prize.Small.X * (1 + (many - 1) * Overlap) };
@@ -82,7 +82,7 @@ internal sealed partial class TierRow : Control
         float step = cards < 2 ? 0 : (wide - Prize.Small.X) / (cards - 1);
         Line? when = comesWithNews ? Line.Of("prestige/with-its-news") : null;
         bool isPast = rung.IsPaid && !comesWithNews, isFar = !rung.IsPaid && !isNext;
-        Prize[] all = [.. rung.Gives.Select(loot => Prize.Of(_kit, loot, Prize.Small, when, isPast, isFar)), .. rung.Opens.Count > 0 ? new[] { Prize.Opens(_kit, rung.Opens, Prize.Small, rung.IsPaid, isFar) } : []];
+        Prize[] all = [.. rung.Gives.Select(loot => Prize.Of(_kit, loot, Prize.Small, when, isPast, isFar)), .. rung.Opens.Select(opens => Prize.Opens(_kit, opens, Prize.Small, rung.IsPaid, isFar))];
         foreach ((int at, Prize prize) in all.Index())
         {
             prize.Position = new(x + at * step, CardTop);

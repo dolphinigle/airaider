@@ -21,9 +21,11 @@ internal sealed partial class KitTrial
     {
         (Control ground, OpenGame game) = await Opened(SavedIn("chosen"));
         int week = game.Week;
+        game.SpeaksUp = true;
         game.Go(Goes.Quests);
         await Settle(20);
         await TheBoardExplained(game);
+        game.SpeaksUp = false;
         QuestsPage page = All<QuestsPage>().Single();
         Must(Sent() is not null, "the company has somebody to call back");
         await Click(Middle(Within<WordButton>()[0]));

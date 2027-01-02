@@ -41,6 +41,7 @@ internal sealed partial class BoardPage(KitTools kit, Playing playing, QuestAnsw
     private readonly NewMark _new = new(kit) { Visible = false };
     private readonly SideBoard _sides = new(kit, playing, stock);
     private ScrollList? _list;
+    private bool _hasToReveal;
 
     /// <summary>Nobody has been there yet.</summary>
     public bool IsWarRoomNew { set => _new.Visible = value; }
@@ -72,8 +73,17 @@ internal sealed partial class BoardPage(KitTools kit, Playing playing, QuestAnsw
         _week.Text = kit.Book.Say(new Line("board/week", [new("week", Amount.Of(View.Week))]));
         _map.Show(View);
         _list?.Show(View.Notices.Count);
-        // The one whose squad is sent is never out of sight.
-        if (before?.Sent != View.Sent && View.Notices.Index().FirstOrDefault(one => one.Item.Id == View.Sent) is { Item: not null } sent) _list?.Reveal(sent.Index);
+        _hasToReveal |= before?.Sent != View.Sent;
+        Reveal();
+    }
+
+    /// <summary>The one whose squad is sent is never out of sight. Opened anew, the board knows its quests before it has its size.</summary>
+    private void Reveal()
+    {
+        if (!_hasToReveal || !HasView || _list is null || _list.Size.Y < NoticeSlot.High) return;
+        _hasToReveal = false;
+        if (_list.Count != View.Notices.Count) _list.Show(View.Notices.Count);
+        if (View.Notices.Index().FirstOrDefault(one => one.Item.Id == View.Sent) is { Item: not null } sent) _list.Reveal(sent.Index);
     }
 
     private float Sharpness => GetViewport().GetStretchTransform().Scale.X;
@@ -100,10 +110,12 @@ internal sealed partial class BoardPage(KitTools kit, Playing playing, QuestAnsw
         (_frame.Position, _frame.Size) = (new(right, Size.Y - Edge - high), new(wide, high));
         (_map.Position, _map.Size) = (_frame.Position + new Vector2(Frame, Frame), _frame.Size - 2 * new Vector2(Frame, Frame));
         Vector2 room = _warRoom.GetCombinedMinimumSize();
-        (_warRoom.Position, _warRoom.Size) = (new(right + MathF.Round((wide - room.X) / 2), _frame.Position.Y - room.Y - 4), room);
+        // Across the map's frame: above it the notes need the wood for their two rows, and below it lies the map.
+        (_warRoom.Position, _warRoom.Size) = (new(right + MathF.Round((wide - room.X) / 2), _frame.Position.Y + Frame + 16 - room.Y), room);
         _new.Position = new(room.X - _new.Size.X + 8, -6);
         // The side quests hang over the map, and their drawer comes in under the title.
         (_sides.Position, _sides.Size) = (new(0, HeadHigh), new(Size.X, Size.Y - HeadHigh));
-        _sides.Wood = new(right, 0, wide, _warRoom.Position.Y - HeadHigh - 4);
+        _sides.Wood = new(right, 0, wide, _warRoom.Position.Y - HeadHigh);
+        Reveal();
     }
 }

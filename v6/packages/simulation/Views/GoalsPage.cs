@@ -99,7 +99,7 @@ public static class GoalsShown
         (Amount Has, Amount Asks)? soFar = step.When switch
         {
             [Work.MadeGood { AtLeast: { } asks } made] => (reading.MadeInAll(made.Good), asks),
-            [FoodIsStored stored] => (reading.FoodStored(), stored.AtLeast),
+            [FoodInStore stored] => (reading.FoodStored(), stored.AtLeast),
             _ => default((Amount, Amount)?),
         };
         // Rounded down: "30 of 30" is said of nothing that is still missing.

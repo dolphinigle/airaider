@@ -31,14 +31,26 @@ internal sealed partial class Prize : Control
         return new(kit, size, LootSigns.GainOf(loot) with { Sign = PictureOf(loot) }, tip) { IsPast = isPast, IsFar = isFar };
     }
 
-    /// <summary>What can be built from now on: one building by its sign, several as their number.</summary>
-    public static Prize Opens(KitTools kit, Seq<Named<BuildingKind>> buildings, Vector2 size, bool isPast = false, bool isFar = false)
+    /// <summary>What there is from now on. Under the pointer a group names all its buildings.</summary>
+    public static Prize Opens(KitTools kit, OpenedView opens, Vector2 size, bool isPast = false, bool isFar = false) =>
+        new(kit, size, GainOf(opens), new(opens.Says) { Rows = opens.All.Select(one => new TipRow(one)).ToSeq() }) { IsPast = isPast, IsFar = isFar };
+
+    public static Gain GainOf(OpenedView opens) => new("icons/" + SignOf(opens), opens.Says, Colours.Gilt, HowMuch: null, Star: null);
+
+    private static string SignOf(OpenedView opens) => opens switch
     {
-        bool isOne = buildings.Count == 1;
-        Line name = isOne ? Line.Of("prestige/opens-one", ("building", buildings[0].Name)) : Line.Of("prestige/opens-many", ("many", Amount.Of(buildings.Count)));
-        Gain gain = new("icons/" + (isOne ? Signs.Of(buildings[0].Key) : "menus-and-layers/build"), name, Colours.Gilt, isOne ? null : Amount.Of(buildings.Count), Star: null);
-        return new(kit, size, gain, new(name) { Rows = isOne ? [] : buildings.Select(one => new TipRow(one.Name)).ToSeq() }) { IsPast = isPast, IsFar = isFar };
-    }
+        { Building: { } building } => Signs.Of(building),
+        { Group: { } group } => "parts-of-the-build-menu-and-tabs/" + group switch
+        {
+            BuildingGroup.Prestige => "prestige-buildings",
+            BuildingGroup.Gatherers => "gatherers",
+            BuildingGroup.Workshops => "workshops",
+            BuildingGroup.Morale => "morale-buildings",
+            BuildingGroup.Captives => "captive-buildings",
+            _ => "quest-buildings",
+        },
+        _ => "bonds/lovers",
+    };
 
     /// <summary>It was given: it has its tick.</summary>
     public bool IsPast { private get; init; }

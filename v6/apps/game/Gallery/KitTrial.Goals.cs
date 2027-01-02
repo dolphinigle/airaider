@@ -1,10 +1,12 @@
 using Godot;
 using Misfits.Core;
+using Misfits.Game.Board;
 using Misfits.Game.Fort.Page;
 using Misfits.Game.Fort.Page.Build;
 using Misfits.Game.Goals;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.Screens;
+using Misfits.Records;
 using Misfits.Views;
 
 namespace Misfits.Game.Gallery;
@@ -35,18 +37,21 @@ internal sealed partial class KitTrial
         await Click(Middle(In<GoalBox, SmallButton>()[0]));
         await Settle(40);
         Must(Top<GoalBox>() is null, "its arrow leads there, and the card closes");
+        // The board explains itself the first time.
+        if (All<BoardHelp>().Any()) await Key(Godot.Key.Escape);
         await ToTheFort();
         if (fort.FindChildren("*", owned: false).OfType<BuildLayer>().Any(layer => layer.Visible)) await Key(Godot.Key.Escape);
 
         game.Go(Goes.Goals);
         await Settle(20);
         int onList = game.Reading!.GoalsView().Followed.Count;
+        // In its first weeks a company may have no other goals than those on its list.
         await Click(Middle(In<GoalOnList, SmallButton>()[^1]));
         await Settle();
         Must(game.Reading!.GoalsView().Followed.Count == onList - 1, "a flag takes a goal off the list", game.Reading!.GoalsView().Followed.Count);
         await Click(Middle(All<GoalCard>()[0].FindChildren("*", owned: false).OfType<SmallButton>().Last()));
         await Settle();
-        Must(game.Reading!.GoalsView().Followed.Count == onList, "and puts one there", game.Reading!.GoalsView().Followed.Count);
+        Must(game.Reading!.GoalsView().Followed.Count == onList, "and puts one on it", game.Reading!.GoalsView().Followed.Count);
         await Click(Middle(In<GoalsPage, Tab>()[1]));
         await Settle();
         Must(All<WaxSeal>().Count == game.Reading!.GoalsView().Done.Count, "the second tab shows those that are completed, each with its seal", All<WaxSeal>().Count);
@@ -62,7 +67,7 @@ internal sealed partial class KitTrial
     /// <summary>What it opened can be looked at, and closing that leads back; Continue closes the whole.</summary>
     private async Task AGoalIsDone(Reading game)
     {
-        GoalView[] next = [.. game.GoalsView().Others.Concat(game.GoalsView().Followed.Skip(1)).Take(2)];
+        GoalView[] next = [.. game.Defs<Goal>().Select(goal => goal.Key).Except(game.FollowedGoals()).Take(2).Select(game.GoalView)];
         GoalDoneBox.Open(kit, open, new(game.GoalsView().Followed[0], next.ToSeq()), goal => GoalBox.Open(kit, open, new(_ => { }, _ => { }, () => { }), () => game.GoalView(goal)));
         await Until(() => In<GoalDoneBox, WordButton>().Count == 3);
         await Settle(200);

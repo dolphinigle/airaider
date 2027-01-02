@@ -61,7 +61,7 @@ No companions: the one scenario gives none (4403). They come with a scenario tha
 
 | Command | Refused when |
 |---|---|
-| `NameCompany(name)`, `DealCompanyName` | nothing left after cleaning |
+| `NameCompany(name)`, `DealCompanyName` | nothing left after cleaning; once the company has begun, these and the flag's commands want the Gate's upgrade "Sign and Flagpole" (4702) |
 | `SetFlag(flag)`, `DealFlag` | |
 | `LowerDifficulty(to)` | it isn't lower than now. Never up again (906) |
 

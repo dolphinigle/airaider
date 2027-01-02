@@ -146,7 +146,6 @@ public static class Constructing
         {
             Stands.OnGround => (where.Floor == Spot.Ground, "fort/on-ground-only"),
             Stands.BelowGround => (where.Floor < Spot.Ground, "fort/below-ground-only"),
-            Stands.OnGroundOrBelow => (where.Floor <= Spot.Ground, "fort/not-upstairs"),
             Stands.InTheMiddle => (where == new Spot(reading.The<FortNumbers>().Middle, Spot.Ground), "fort/in-the-middle-only"),
             _ => (true, ""),
         };

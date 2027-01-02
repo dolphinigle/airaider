@@ -54,7 +54,7 @@ public enum Goes
 {
     Build, Goods, Quests, People, Goals, Newspaper, Captives, MailRoom, Teaching, Fortune, Market, Inventory, Relics, Embassy, WarRoom, Journal,
     Calendar, Raid, Prestige, WeekReport, Jobs, Morale, Terror, Injured, Leaving, Menu, EndWeek,
-    Rooms, DataView, JobsLayer, Toggles, Decorate, BuildingTree,
+    Rooms, DataView, JobsLayer, Toggles, Decorate, BuildingTree, NameAndFlag,
 }
 
 /// <param name="Waiting">How many wait there. 0: no number.</param>

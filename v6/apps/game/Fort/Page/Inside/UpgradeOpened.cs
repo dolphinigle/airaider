@@ -89,7 +89,7 @@ internal sealed partial class UpgradeOpened : Control
         bool hasRight = HasRight(view);
         float text = hasRight ? LeftWide : _wide - 2 * Edge - Picture - 30, from = hasRight ? Edge : Edge + Picture + 30, y = 22;
         // Alone it stands beside its words, with all that is beside it below its picture.
-        Put(new Icon(_kit, UpgradeSigns.Of(view.Upgrade, building), null), new(hasRight ? Edge + (LeftWide - Picture) / 2 : Edge, y, Picture, Picture));
+        AddChild(UpgradeSigns.PictureOf(_kit, view.Upgrade, building, new(hasRight ? Edge + (LeftWide - Picture) / 2 : Edge, y, Picture, Picture)));
         if (hasRight) y += Picture + 8;
         Put(new TierBanner(view.Tier, 40), new(from, y, 40, 56));
         Put(new Words(_kit, view.Upgrade.Name, TextSize.Heading, Weight.Heavy) { IsSign = true, GivesWay = true, Least = 20 }, new(from + 54, y + 2, text - 54, 44));

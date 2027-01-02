@@ -23,10 +23,16 @@ public sealed record PrestigeThere(Key<BuildingKind> Building, Line Name, int Ti
 /// <param name="IsWaiting">What its first step gives comes with its news.</param>
 public sealed record TierOnWall(Key<Tier> Key, Line Name, int Order, int? Week, bool IsWaiting, Seq<RungView> Rungs);
 
+/// <summary>Something a step of the ladder opens, by its name and never as a number (D-1103 point 4721): a building, a group of them, a tier of one, the Love Interest.</summary>
+/// <param name="Building">Of its picture. None: it is a group or the Love Interest.</param>
+/// <param name="Group">None: it is no group.</param>
+/// <param name="All">Each building of a group by its name.</param>
+public sealed record OpenedView(Line Name, Line Says, Key<BuildingKind>? Building, BuildingGroup? Group, Seq<Line> All);
+
 /// <summary>A step of the ladder.</summary>
-/// <param name="Opens">What can be built from then on.</param>
+/// <param name="Opens">What there is from then on.</param>
 /// <param name="IsPaid">It was reached once, and gave what it gives.</param>
-public sealed record RungView(Key<Rung> Key, Amount At, Amount Manpower, Seq<LootView> Gives, Seq<Named<BuildingKind>> Opens, bool IsPaid);
+public sealed record RungView(Key<Rung> Key, Amount At, Amount Manpower, Seq<LootView> Gives, Seq<OpenedView> Opens, bool IsPaid);
 
 /// <summary>What the last week reached for the first time.</summary>
 /// <param name="Small">The steps that begin no tier, the lowest first: one sheet over the report shows them together.</param>
@@ -36,7 +42,7 @@ public sealed record StepsReached(SmallSteps? Small, NewTier? Tier);
 /// <param name="Of">The tier on whose paper they are printed.</param>
 /// <param name="At">The highest of them.</param>
 /// <param name="Manpower">None: they bring nobody.</param>
-public sealed record SmallSteps(Key<Tier> Of, Amount At, Seq<LootView> Gives, Seq<Named<BuildingKind>> Opens, (Amount From, Amount To)? Manpower);
+public sealed record SmallSteps(Key<Tier> Of, Amount At, Seq<LootView> Gives, Seq<OpenedView> Opens, (Amount From, Amount To)? Manpower);
 
 /// <param name="Week">In which it was reached, as on its painting.</param>
 /// <param name="Was">The level of the world until now. None: nobody had heard of the company.</param>
@@ -94,7 +100,51 @@ public static class PrestigeShown
 
     private static RungView Shown(Reading reading, Rung rung) => new(rung.Key, rung.At, rung.Manpower, Gives(reading, rung), Opens(reading, rung), reading.Paid(rung.Key) is not null);
 
-    private static Seq<Named<BuildingKind>> Opens(Reading reading, Rung rung) => rung.Opens.Select(kind => new Named<BuildingKind>(kind, reading.BuildingName(kind))).ToSeq();
+    /// <summary>So many of a group at one step stand on one card.</summary>
+    private const int IsAGroup = 3;
+
+    private static Seq<OpenedView> Opens(Reading reading, Rung rung)
+    {
+        List<OpenedView> all = [];
+        foreach (IGrouping<BuildingGroup, Key<BuildingKind>> some in rung.Opens.GroupBy(kind => reading.Def(kind).Group))
+            if (some.Count() >= IsAGroup) all.Add(GroupOf(reading, some.Key, some.ToSeq()));
+            else all.AddRange(some.Select(kind => Built(reading.BuildingName(kind), kind, null, [])));
+        // What nothing holds back but one of these buildings comes with it, as the captives' buildings do with the Prison.
+        if (ComeWith(reading, rung.Opens) is { Count: >= IsAGroup } after) all.Add(GroupOf(reading, after.GroupBy(kind => reading.Def(kind).Group).MaxBy(some => some.Count())!.Key, after));
+        foreach (TierOfBuilding tier in rung.OpensTiers)
+            all.Add(new(reading.NameAtTier(tier.Building, tier.Tier), Line.Of("prestige/opens-tier", ("building", reading.NameAtTier(tier.Building, 1)), ("tier", Amount.Of(tier.Tier))), tier.Building, null, []));
+        if (rung.OpensCourting) all.Add(new(Line.Of("people/love-interest"), Line.Of("prestige/opens-courting"), null, null, []));
+        return all.ToSeq();
+    }
+
+    private static OpenedView GroupOf(Reading reading, BuildingGroup group, Seq<Key<BuildingKind>> buildings) => Built(NameOf(group), null, group, buildings.Select(reading.BuildingName).ToSeq());
+
+    private static OpenedView Built(Line name, Key<BuildingKind>? building, BuildingGroup? group, Seq<Line> all) => new(name, Line.Of("prestige/opens-one", ("building", name)), building, group, all);
+
+    /// <summary>Every building that no step holds back, and that can't stand before one of these does, be it over others.</summary>
+    private static Seq<Key<BuildingKind>> ComeWith(Reading reading, Seq<Key<BuildingKind>> opened)
+    {
+        HashSet<Key<BuildingKind>> held = [.. reading.Rungs().SelectMany(rung => rung.Opens)], with = [.. opened];
+        List<Key<BuildingKind>> found = [];
+        BuildingKind[] free = [.. reading.Defs<BuildingKind>().Where(kind => !held.Contains(kind.Key)).OrderBy(kind => kind.Order)];
+        for (int before = -1; before != found.Count;)
+        {
+            before = found.Count;
+            foreach (BuildingKind kind in free)
+                if (kind.Needs.Any(anyOf => anyOf.All(with.Contains)) && with.Add(kind.Key)) found.Add(kind.Key);
+        }
+        return found.ToSeq();
+    }
+
+    private static Line NameOf(BuildingGroup group) => group switch
+    {
+        BuildingGroup.Prestige => Line.Of("prestige/group/prestige"),
+        BuildingGroup.Gatherers => Line.Of("prestige/group/gatherers"),
+        BuildingGroup.Workshops => Line.Of("prestige/group/workshops"),
+        BuildingGroup.Morale => Line.Of("prestige/group/morale"),
+        BuildingGroup.Captives => Line.Of("prestige/group/captives"),
+        _ => Line.Of("prestige/group/quests"),
+    };
 
     private static Seq<LootView> Gives(Reading reading, Rung rung) => reading.GivesOf(rung).Select(loot => LootView.Of(reading, loot)).ToSeq();
 }

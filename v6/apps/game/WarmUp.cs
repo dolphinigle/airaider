@@ -114,7 +114,7 @@ internal static class WarmUp
         RoomView Room(string building, int column, params Seq<ResidentView> people) => new(new(column, Spot.Ground), new(building), name, 1, people, [], null, null);
         return new(
             new(1, "forest", new("spring"), HasSnow: false, [Room("dormitory", 0), Room("work-yard", 1, works), Room("gate", 2)], [], new("sun-rays", "lark", "#2f6fc0", "#f0b52c", "#f7f2e6", 100)),
-            new(1, new("spring"), new(new SeasonBegins(3, new("summer")), Line.Of("fort-page/bar/calendar")), Tier: 1, some, new(some, some, Grace: 2, new(Share.Percent(20), Share.Percent(40))), new(some, some), some, some, new(some, -some), new(1, 4), new(some, some), 1, 1),
+            new(1, new("spring"), new(new SeasonBegins(3, new("summer")), Line.Of("paper/coming/collectors", ("who", Amount.Of(3)))), Tier: 1, some, new(some, some, Grace: 2, new(Share.Percent(20), Share.Percent(40))), new(some, some), some, some, new(some, -some), new(1, 4), new(some, some), 1, 1),
             [new(Goes.Build), new(Goes.Fortune, 2), new(Goes.Market, 0, name)],
             new([new(new("work-yard"), name, [new(new("wood"), name, some, some, Amount.Zero), new(new("water"), name, Amount.Zero, Amount.Zero, some), new(new("clay"), name, some, -some, some * 2)])]),
             Anybody().ToSeq(),

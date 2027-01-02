@@ -40,7 +40,7 @@ internal abstract partial class InsideSheet : Control
         { Embassy: not null } => new EmbassySheet(kit, playing, opens),
         { Contracts: not null } => new ContractsSheet(kit, playing, goes),
         { Fame: not null } => new FameSheet(kit, playing),
-        { Gate: not null } => new GateSheet(kit, buys),
+        { Gate: not null } => new GateSheet(kit, buys, goes),
         { Search: not null } => new SearchSheet(kit, playing, goes),
         _ => new PlainSheet(kit, playing),
     };

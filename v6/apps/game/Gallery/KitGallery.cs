@@ -71,7 +71,7 @@ internal static class KitGallery
 
     /// <summary>Of a whole fort. What is changed is written nowhere that anybody looks.</summary>
     private static OptionsBox SomeOptions(KitTools kit, OpenThings open) =>
-        new(kit, open, new(Path.Combine(Path.GetTempPath(), $"options-{System.Environment.ProcessId}.json")), new(() => SomeCompany.Of("full"), _ => true, () => { }, () => { }), SomeCredits(kit, open));
+        new(kit, open, new(Path.Combine(Path.GetTempPath(), $"options-{System.Environment.ProcessId}.json")), new(() => SomeCompany.Of("full"), _ => true, () => { }), SomeCredits(kit, open));
 
     private static CreditsBox SomeCredits(KitTools kit, OpenThings open) => new(kit, open, () => Sound.SoundTables.Recordings(MediaHere.Open(out _)));
 

@@ -64,6 +64,13 @@ public static class Company
         change.Tell(new RungReached(rung, IsWaiting: false));
     }
 
+    /// <summary>Whatever Prestige its tiers wait for was reached long ago: nobody hears of it now.</summary>
+    public static void MayBeRaised(this Change change, Key<BuildingKind> building)
+    {
+        foreach (Rung rung in change.Now.Rungs().Where(rung => rung.OpensTiers.Any(tier => tier.Building == building)))
+            if (change.Now.Paid(rung.Key) is null) change.Put(PrestigeState.Rungs, rung.Key, new(change.Now.Week(), IsWaiting: false));
+    }
+
     /// <summary>Both steps of Auto are bought, though the building's tier wouldn't allow it yet. It isn't on.</summary>
     public static void HasAutoWithLimits(this Change change, Key<BuildingKind> building) => change.Put(FortState.Buildings, building, change.Now.Standing(building)! with { AutoLevel = 2 });
 
@@ -74,6 +81,7 @@ public static class Company
         bool stands = game.Now.Standing(building) is not null;
         if (!stands) game.Do(change => change.Place(building, tier, change.Now.Def(building).Stands == Stands.BelowGround ? new(0, -2) : change.Now.PlacesFor(building)[0]));
         game.Hold([("gold", 1_000_000), ("prestige", 1_000_000), .. game.Now.Defs<Good>().Select(good => (good.Key.Name, 1_000_000.0))]);
+        game.Do(change => change.MayBeRaised(building));
         while (game.Now.Standing(building)!.Tier < tier) game.Must(new RaiseTier(building));
         foreach (Key<UpgradeKind> upgrade in upgrades) game.Must(new BuyUpgrade(upgrade));
         game.Hold([.. game.Now.Defs<Good>().Select(good => (good.Key.Name, 0.0))]);

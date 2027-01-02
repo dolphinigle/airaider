@@ -145,7 +145,8 @@ def tie(row):
 def rare_find(row):
     if row['thing'] == 'an item':
         return [told('ItemGained', item__star=at_least(4))]
-    return [told('RareFound', star=at_least(4), find__kind=RARE[row['thing']])]
+    # A recruit only at 5 stars (point 4821).
+    return [told('RareFound', star=at_least(5 if RARE[row['thing']] == 'recruit' else 4), find__kind=RARE[row['thing']])]
 
 
 def epithet_again(row):
@@ -165,7 +166,7 @@ KINDS = {
     'Somebody rare joins (4★ or 5★)': ('rare-merc-joins', 'always', lambda row: [JOINS, {'HasStars': {'who': 'A', 'atLeast': 4}}]),
     'A captive agrees to join us as a merc': ('captive-joins', 'always', lambda row: [told('Converted', unit='A', **{'as': 'merc'})]),
     'A captive becomes a thrall, by disposition': ('captive-becomes-thrall', 'always', lambda row: [told('Converted', unit='A', **{'as': 'thrall'}), {'HasDisposition': {'who': 'A', 'disposition': of.disposition(row['thing'])}}]),
-    'A rare captive is taken (4★ or 5★)': ('rare-captive', 'always', lambda row: [told('UnitJoined', unit='A', **{'as': 'captive'}), {'HasStars': {'who': 'A', 'atLeast': 4}}]),
+    'A rare captive is taken (4★ or 5★)': ('rare-captive', 'always', lambda row: [told('UnitJoined', unit='A', **{'as': 'captive'}), {'HasStars': {'who': 'A', 'atLeast': 5}}]),
     'How an escape ended': ('escape-ends', 'always', lambda row: [told('UnitCaughtAgain', unit='A') if row['thing'] == 'brought back' else told('UnitLeft', unit='A', by='escaped')]),
     'A merc walks out': ('merc-walks-out', 'always', lambda row: [told('UnitLeft', unit='A', by={'no drink': 'thirsty', 'no food': 'hungry'}[row['thing']])]),
     'We send a merc away': ('merc-sent-away', 'always', lambda row: [told('UnitLeft', unit='A', was='merc', by='dismissed')]),

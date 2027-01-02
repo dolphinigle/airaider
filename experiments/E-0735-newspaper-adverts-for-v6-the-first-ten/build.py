@@ -11,8 +11,8 @@ def key(t, pre=''):
         if k not in ids: ids.add(k); return k
 def add(file, table, have, per, head, kind='', pre=''):
     rows = [r for r in read(f'tables/{table}.txt') if r[0] not in have and r[0] not in drop]; random.Random(735).shuffle(rows)
-    n = max([int(x) for x in re.findall(rf'^## {head}(\d+)', open(file).read(), re.M)] or [3]) ; out = ''; full = len(rows) // per * per
+    n = max([int(x) for x in re.findall(rf'^## {head}(\d+)', open(file).read(), re.M)] or [0 if head == 'newyear' else 3]) ; out = ''; full = len(rows) // per * per
     for i in range(0, full, per):
         n += 1; out += f'## {head}{n}\n' + ''.join(f'{key(r[0], pre)} | {r[0]} | {r[1]}{kind}\n' for r in rows[i:i + per])
     open(file, 'a').write(out); print(table, full, 'rows on', full // per, 'sheets, up to', f'{head}{n};', len(rows) - full, 'left over')
-if __name__ == '__main__': add('adverts.txt', 'adverts', lines, 9, 'sheet'); add('adverts.txt', 'news', lines, 9, 'news', ' | news', 'n-'); add('large.txt', 'large', names, 4, 'sheet', '', 'l-')
+if __name__ == '__main__': add('adverts.txt', 'adverts', lines, 9, 'sheet'); add('adverts.txt', 'news', lines, 9, 'news', ' | news', 'n-'); add('large.txt', 'large', names, 4, 'sheet', '', 'l-'); add('adverts.txt', 'newyear', lines, 9, 'newyear', ' | newyear', 'y-')

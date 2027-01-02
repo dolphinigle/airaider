@@ -1,5 +1,8 @@
+using Godot;
 using Misfits.Core;
 using Misfits.Fort;
+using Misfits.Game.Kit;
+using Misfits.Game.Kit.Pieces;
 using Misfits.Game.People;
 using Misfits.Views;
 
@@ -52,6 +55,15 @@ internal static class UpgradeSigns
 
     /// <summary>What mercs wish for themselves, by tier.</summary>
     public static string Comforts(int tier) => Own + tier switch { 2 => "own-comforts", 3 => "fine-own-comforts", _ => "lavish-own-comforts" };
+
+    /// <summary>Its picture at this place: the icon or, where the flag itself is the thing, the company's own.</summary>
+    public static Control PictureOf(KitTools kit, UpgradeView upgrade, Key<BuildingKind> building, Rect2 place, bool isGrey = false)
+    {
+        if (upgrade.Flag is not { } flag) return new Icon(kit, Of(upgrade, building), null) { CustomMinimumSize = Vector2.Zero, Position = place.Position, Size = place.Size, IsGrey = isGrey };
+        const float Tall = 2 / 3f;
+        float wide = place.Size.X;
+        return new FlagCloth(kit.Pictures, flag, new(place.Position + new Vector2(0, (place.Size.Y - wide * Tall) / 2), wide, IsHanging: false, 0)) { SelfModulate = isGrey ? new(1, 1, 1, .5f) : Colors.White };
+    }
 
     public static string Of(UpgradeView upgrade, Key<BuildingKind> building) => upgrade switch
     {

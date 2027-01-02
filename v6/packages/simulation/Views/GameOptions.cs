@@ -10,7 +10,7 @@ namespace Misfits.Views;
 /// <param name="Easier">It goes down one step at a time, and never up again. None: it can't get any easier.</param>
 /// <param name="Steps">For every orientation the same, from almost none to extreme.</param>
 /// <param name="Shown">Who may be in the game's pictures, one line each; the one that holds now is at ShownNow.</param>
-public sealed record GameOptionsView(string Company, Line Difficulty, Lowered? Easier, Seq<OrientationRow> Orientations, Seq<Line> Steps, Seq<Line> Shown, int ShownNow, bool HasChildren);
+public sealed record GameOptionsView(Line Difficulty, Lowered? Easier, Seq<OrientationRow> Orientations, Seq<Line> Steps, Seq<Line> Shown, int ShownNow, bool HasChildren);
 
 public sealed record Lowered(Line To, LowerDifficulty Does);
 
@@ -31,7 +31,7 @@ public static class GameOptionsShown
         Seq<Commonness> steps = Steps(reading);
         GameDifficulty now = reading.GameDifficulty();
         GameDifficulty? easier = reading.Defs<GameDifficulty>().Where(one => one.Order > now.Order).MinBy(one => one.Order);
-        return new(reading.CompanyName(), reading.NameOf(now.Key), easier is null ? null : new(reading.NameOf(easier.Key), new(easier.Key)),
+        return new(reading.NameOf(now.Key), easier is null ? null : new(reading.NameOf(easier.Key), new(easier.Key)),
             Orientations(reading).Select(trait => new OrientationRow(trait, reading.NameOf(trait), steps.ToList().FindIndex(step => step.Key == reading.CommonnessOf(trait)))).ToSeq(), steps.Select(step => reading.NameOf(step.Key)).ToSeq(),
             WhoIsShown.Select(one => one.Says).ToSeq(), WhoIsShown.ToList().FindIndex(one => one.Are.ToHashSet().SetEquals(reading.ShownPeople())), reading.ChildrenAreWanted());
     }

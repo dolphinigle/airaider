@@ -2,6 +2,9 @@
 import html,os
 from spring import SP
 from more import M,FIRST
+from spring_prompts import P as PS
+from spring_more import SM,SFIRST
+PIL={l:(v,f'spring-{l.lower()}-{v}') for l,v in PS}
 from PIL import Image
 e=html.escape; E='/mnt/work/airaider/airaider-data/event-mend/raw/pics/'; W=os.path.dirname(os.path.abspath(__file__))+'/'
 T=[
@@ -22,12 +25,15 @@ T=[
 ]
 for t in T:
     pass
+SALL={}
+for t in SP:
+    k=t[0].lower(); SALL[t[0]]=[(v,p if os.path.exists(E+p+'.png') else '',a,b,t[4]) for v,p,a,b in sorted([(SFIRST[k],f'spring-{k}-{SFIRST[k]}',t[2],t[3])]+[(m[1],f'spring-{k}-{m[1]}',m[2],m[3]) for m in SM if m[0]==k])]
 ALL={}
 WHO={1:'Men only',2:'Women only',3:'A man leads',4:'A woman leads'}
 for t in T:
     k=t[0].lower(); ALL[t[0]]=sorted([(FIRST[k],t[1],t[2],t[3],t[4])]+[(m[1],f'winter-{k}-{m[1]}',m[2],m[3],t[4]) for m in M if m[0]==k])
-for l in ALL:
-    for v,p,*_ in ALL[l]:
+for p in [x[1] for l in ALL for x in ALL[l]]+[x[1] for l in SALL for x in SALL[l] if x[1]]:
+    if 1:
         o=W+p+'.webp'; i=E+p+'.png'
         if not os.path.exists(i): print('no picture yet',p); continue
         if not os.path.exists(o) or os.path.getmtime(o)<os.path.getmtime(i): Image.open(i).convert('RGB').save(o,quality=88)
@@ -41,5 +47,5 @@ header p{max-width:66ch;margin:12px 0 0}.grid{display:grid;gap:20px;grid-templat
 article{background:var(--card);display:flex;flex-direction:column}article>div{padding:18px 20px 20px}article img{width:100%;display:block;aspect-ratio:3/2;object-fit:cover;cursor:zoom-in}article p{margin:8px 0 0}.land{color:var(--soft);margin:0 0 2px!important;font-weight:500}.gift{color:var(--red);font-weight:700}
 .spring{background:var(--sp);margin:0 0 40px;padding:12px 0 48px}.spring p{max-width:66ch}.spring .grid{margin-top:20px}footer{padding:8px 0 64px}footer li{margin:6px 0;max-width:72ch}dialog{border:0;padding:0;max-width:96vw;max-height:96vh;background:#000}dialog img{display:block;max-width:96vw;max-height:96vh}dialog::backdrop{background:#000c}
 @media(max-width:900px){.small{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:640px){.grid,.small{grid-template-columns:minmax(0,1fr)}main,header,footer>div,.spring>div{padding-inline:16px}}
-h3.l{font-size:clamp(24px,3vw,32px);margin:36px 0 12px}@media(min-width:1100px){.grid.four{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}}</style></head><body><header><h1>Our first winter and spring</h1><p>One event for each land, 2★, when a company meets winter for the first time. Nobody is used to it. Each one says that the Farm grows no food and the Market is shut, and then the land helps us a little.</p></header><section class="spring"><div><h2>Spring: to decide</h2><p>2★, one for each land, never any goods. Each one stands alone: the first winter was a struggle, it is over and we celebrate, but it comes every year, so next time we must be prepared.</p><div class="grid small">'''+''.join(card(*t) for t in SP)+'''</div></div></section><main><h2>Winter: accepted, in four versions</h2><p>The same gift in all four. The game picks the version that fits who is in the company.</p>'''+''.join(f'<h3 class="l">{l}</h3><div class="grid four">'+''.join(card(WHO[v],p,t,x,g) for v,p,t,x,g in ALL[l])+'</div>' for l in ALL)+'''</main><footer><div><h2>How they come</h2><ul><li><b>Winter:</b> in the first week of the first winter, at the front of the queue. Only a MUST event can push it back.</li><li><b>No small news that week:</b> “Winter Begins” doesn’t come in the first winter, and “Spring Begins” doesn’t come in the first spring. Both come every year after that.</li><li><b>Spring:</b> in the second week of spring, because the first week is the special edition about the past year, where only a MUST event comes.</li><li><b>10 of a good in winter:</b> my suggestion, as Prestige tier 2 gives. An ordinary 2★ event would give only 3 to 5 this early.</li><li><b>Four versions of each, as usual:</b> men only, women only, a man leads, a woman leads, each with its own story and picture.</li></ul></div></footer><dialog id="d"><img alt=""></dialog><script>{const d=document.getElementById('d');document.querySelectorAll('article img').forEach(i=>i.onclick=()=>{d.firstChild.src=i.src;d.showModal()});d.onclick=()=>d.close()}</script></body></html>''')
+h3.l{font-size:clamp(24px,3vw,32px);margin:36px 0 12px}@media(min-width:1100px){.grid.four{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}}</style></head><body><header><h1>Our first winter and spring</h1><p>One event for each land, 2★, when a company meets winter for the first time. Nobody is used to it. Each one says that the Farm grows no food and the Market is shut, and then the land helps us a little.</p></header><section class="spring"><div><h2>Spring: the six pilot pictures</h2><p>One version each, from six lands.</p><div class="grid small">'''+''.join(card(f'{l} · {WHO[v].lower()}',p,t,x,g) for l in SALL for v,p,t,x,g in SALL[l] if p)+'''</div></div><div><h2>Spring: all four versions of each</h2><p>One story of each was on this page before; the other three are new. The effect is the same in all four.</p>'''+''.join(f'<h3 class="l">{l}</h3><div class="grid four">'+''.join(card(WHO[v],'',t,x,g) for v,p,t,x,g in SALL[l])+'</div>' for l in SALL)+'''</div></section><main><h2>Winter: accepted, in four versions</h2><p>The same gift in all four. The game picks the version that fits who is in the company.</p>'''+''.join(f'<h3 class="l">{l}</h3><div class="grid four">'+''.join(card(WHO[v],p,t,x,g) for v,p,t,x,g in ALL[l])+'</div>' for l in ALL)+'''</main><footer><div><h2>How they come</h2><ul><li><b>Winter:</b> in the first week of the first winter, at the front of the queue. Only a MUST event can push it back.</li><li><b>No small news that week:</b> “Winter Begins” doesn’t come in the first winter, and “Spring Begins” doesn’t come in the first spring. Both come every year after that.</li><li><b>Spring:</b> in the second week of spring, because the first week is the special edition about the past year, where only a MUST event comes.</li><li><b>10 of a good in winter:</b> my suggestion, as Prestige tier 2 gives. An ordinary 2★ event would give only 3 to 5 this early.</li><li><b>Four versions of each, as usual:</b> men only, women only, a man leads, a woman leads, each with its own story and picture.</li></ul></div></footer><dialog id="d"><img alt=""></dialog><script>{const d=document.getElementById('d');document.querySelectorAll('article img').forEach(i=>i.onclick=()=>{d.firstChild.src=i.src;d.showModal()});d.onclick=()=>d.close()}</script></body></html>''')
 for t in T: print(len(t[3].split()),t[2])

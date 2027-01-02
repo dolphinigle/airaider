@@ -52,6 +52,7 @@ public static class Founding
     private static void Open(Change change, PlayedBefore before)
     {
         change.Christen();
+        change.SetCompany(company => company with { MayCourtFromStart = before.MayCourt });
         Reading now = change.Now;
         Key<Place> home = change.Dice("where the fort stands").Pick([.. now.Defs<Place>().Select(place => place.Key).Where(place => now.CantSettle(place) is null)]);
         Dice dice = change.Dice("the first choices");
