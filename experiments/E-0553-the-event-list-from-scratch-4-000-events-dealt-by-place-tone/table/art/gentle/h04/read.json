@@ -1,0 +1,63 @@
+[
+ {
+  "id": "e8126-1",
+  "fault": "The view is from behind the fire, so the painting above the fireplace, which the story turns on and the cook points at, cannot be seen.",
+  "set": {
+   "view": "from the hall, facing the fireplace, slightly upwards, the two men in front and the whole painting clear above the fire"
+  },
+  "serious": 3
+ },
+ {
+  "id": "e8138-3",
+  "fault": "The soldier is a man, but the cast makes everybody except Matteo a woman and the story never calls a soldier he.",
+  "set": {
+   "people": [
+    [
+     "Isilme, the merc stepping out dripping with a bag of gold",
+     "elf",
+     "woman",
+     "curvy",
+     ""
+    ],
+    [
+     "a soldier on patrol, staring",
+     "northerner",
+     "woman",
+     "toned",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e8138-4",
+  "fault": "The envoy is a man, but the cast makes everybody except Jiro a woman and the story never calls the envoy he.",
+  "set": {
+   "people": [
+    [
+     "Freya, the retired merc on a fine, richly harnessed horse",
+     "wolfkin",
+     "woman",
+     "curvy",
+     "golden wolf, long blonde braid"
+    ],
+    [
+     "Jiro, the merc catching the bag of gold",
+     "easterner",
+     "man",
+     "bara",
+     ""
+    ],
+    [
+     "an envoy in travel clothes, pointing at the horse",
+     "dragonkin",
+     "woman",
+     "slender",
+     "short black hair, dark dragon horns and a thick blue dragon tail covered in scales, with fins along the top"
+    ]
+   ]
+  },
+  "serious": 4
+ }
+]
