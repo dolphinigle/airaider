@@ -204,7 +204,26 @@ Godot glides from the old values to the new over a few seconds, so nothing ever 
 
 **Fog comes in layers (pt 3163):** "every parallax becomes fainter and fainter". Each layer is painted over with more of the fog's colour the further back it lies; in the demo (C): fort none, front 0.2, middle 0.6, back 0.86, and none down in the cut earth. **The clouds sit high in the sky (pt 3164)**, in the demo with their foot 80 to 210 units from the top of 941 (C).
 
-**The weather is dealt once a week** from the country's list for that season, clear about half the time (C). It is looks and sound only; no rule of the game reads it (C). Winter's stop on food belongs to the calendar ([base.md](base.md)).
+**The fort's weather is chosen anew each week, at random with weights, from all the weathers its land can have (the designer, point 4636).** It is looks and sound only; no rule of the game reads it (C). It follows from the company's own seed and the week's number, so a loaded game shows the same weather and nothing new is saved (C). The weights (C), by the names in the game:
+
+| Land | Spring, summer, autumn: clear 5 and | Winter: clear 5 and |
+|---|---|---|
+| plains | rain 3, storm 1, fog 1 | snowfall 3, fog 1 |
+| forest | rain 3, storm 1, fog 1 | snowfall 3, fog 1 |
+| jungle | downpour 3, storm 1, fog 1 | snowfall 2, fog 2 |
+| riverlands | rain 3, storm 1, fog 2 | fog 2 |
+| savanna | downpour 1, storm 1, dusty 2 | dusty 2 |
+| hills | rain 3, storm 1, fog 2 | snowfall 3, fog 1 |
+| mountains | rain 2, storm 1, fog 1 | snowfall 2, blizzard 2, fog 1 |
+| waterside | rain 3, storm 1, fog 2 | fog 2 |
+| marsh | rain 2, storm 1, fog 3 | fog 3 |
+| taiga | rain 3, fog 1 | snowfall 3, blizzard 1, fog 1 |
+| tundra | fog 2 | snowfall 3, blizzard 2, fog 1 |
+| desert | sandstorm 2, downpour 1 | sandstorm 2 |
+| volcanic | ashfall 3, storm 1 | ashfall 2, snowfall 2 |
+| wasteland | rain 2, storm 1, fog 2 | fog 3 |
+
+Winter's stop on food belongs to the calendar ([base.md](base.md)).
 
 | Weather | Sky and clouds | Mist | In the air | On the fort |
 |---|---|---|---|---|
