@@ -30,6 +30,10 @@ Run on 2 January 2027 with every recipe at version 1: 20 answers, $0.0063 in all
 - A captive's life said that the company bought him: it now asks how they were caught, by somebody else.
 - "I gained a star in cooking" in a letter: the game must send such facts as people say them (S3; said in the contract's form).
 
+### The ten asked anew (2 January 2027)
+
+The designer allowed real calls up to $1 in all (told by folder 4). After folder 4's reading the recipes were changed (card 3, nickname 2, quest-talk 2), and five cards, three nicknames and two quests were asked anew: 10 answers, $0.0035, every field good. Given, first and new answer side by side: [second/to-read.md](second/to-read.md). Spent so far: $0.0098.
+
 ## Verdict
 
 Open: the designer reads them.
