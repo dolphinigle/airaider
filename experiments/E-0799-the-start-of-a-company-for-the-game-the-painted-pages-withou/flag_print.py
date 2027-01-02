@@ -1,6 +1,6 @@
-"""flag_print.py <flat design.png> <out.webp>: the company's design printed on the blank woodcut flag (raw/pics/flag-cloth.png, drawn on magenta): design times cloth, its black lines on top, the cream paper edge kept. Also raw/final/flag-cloth.webp (blank) and flag-cloth-where.png (where the cloth lies)."""
+"""flag_print.py <flat design.png> <out.webp>: the company's design printed on the blank woodcut flag (raw/pics/flag-cloth-2.png, drawn on magenta): design times cloth, its black lines on top, the cream paper edge kept. Also raw/final/flag-cloth.webp (blank) and flag-cloth-where.png (where the cloth lies)."""
 import sys,os; from PIL import Image; import numpy as np; from scipy import ndimage as nd
-a=np.asarray(Image.open('raw/pics/flag-cloth.png').convert('RGB')).astype(float); H,W=a.shape[:2]
+a=np.asarray(Image.open((sys.argv[3] if len(sys.argv)>3 else 'raw/pics/flag-cloth-2.png')).convert('RGB')).astype(float); H,W=a.shape[:2]
 mag=np.minimum(a[...,0],a[...,2])-a[...,1]; al=1-np.clip((mag-30)/150,0,1); l,_=nd.label(al>.5); al*=nd.binary_dilation(l==np.bincount(l[l>0]).argmax(),iterations=3); al=nd.grey_erosion(al,3)
 edge=al<1; idx=nd.distance_transform_edt(mag>18,return_distances=False,return_indices=True); rgb=a[idx[0],idx[1]]   # the nearest clean colour under the soft rim
 dark=(rgb.max(2)<120)&(al>.5); l,_=nd.label(dark); line=l==np.bincount(l[l>0]).argmax(); inside=nd.binary_fill_holes(line)&~nd.binary_dilation(~nd.binary_fill_holes(line),iterations=2)
