@@ -40,7 +40,7 @@ internal sealed partial class WhoGets : Control
         Put(new SignButton(_kit, "arrow", Line.Of("kit/back"), _closes, 44), new(Edge, 9, 44, 44));
         if (view.Good is { } good) Put(new Icon(_kit, "goods/" + good.Key, good.Name), new(Edge + 54, 6, 50, 50));
         float left = view.Good is null ? Edge + 56 : Edge + 112;
-        Put(new Words(_kit, view.Name, TextSize.Heading, Weight.Heavy) { GivesWay = true }, new(left, 6, Size.X - left - 150, 50));
+        Put(new Words(_kit, view.Name, TextSize.Heading, Weight.Heavy) { IsSign = true, GivesWay = true }, new(left, 6, Size.X - left - 150, 50));
         Put(new Icon(_kit, spirits, null), new(Size.X - 138, 12, 38, 38));
         Put(new Words(Numbers.Change(gives), TextSize.Strong, Weight.Heavy) { Ink = Colours.Good }, new(Size.X - 96, 8, 90, 46));
 

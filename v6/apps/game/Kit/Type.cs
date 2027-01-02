@@ -8,11 +8,12 @@ public enum TextSize { Small = 18, Plain = 22, Strong = 26, Heading = 32, Title 
 /// <summary>How dark and wide the letters are.</summary>
 public enum Weight { Plain = 500, Bold = 700, Heavy = 800 }
 
-/// <summary>The one font (D-1103 point 2770).</summary>
+/// <summary>The two fonts: one to read, one for titles and signs (D-1103 points 2770, 4465). What is set in which: docs/design/ui-language.md.</summary>
 public static class Type
 {
     private const string Folder = "res://fonts/merriweather/";
     private static readonly Dictionary<(Weight, bool), Font> Made = [];
+    private static readonly Dictionary<Weight, Font> Signs = [];
 
     public static Font Of(Weight weight, bool isSlanted = false)
     {
@@ -22,8 +23,26 @@ public static class Type
         {
             BaseFont = GD.Load<FontFile>(Folder + (isSlanted ? "Merriweather-Italic[opsz,wdth,wght].ttf" : "Merriweather[opsz,wdth,wght].ttf")),
             VariationOpentype = new() { [writing.NameToTag("wght")] = (int)weight, [writing.NameToTag("wdth")] = 100, [writing.NameToTag("opsz")] = 18 },
-            // Digits of one height; and of one width, so that a number that counts up doesn't tremble.
-            OpentypeFeatures = new() { [writing.NameToTag("lnum")] = 1, [writing.NameToTag("tnum")] = 1 },
+            OpentypeFeatures = EvenDigits(writing),
         };
     }
+
+    /// <summary>Titles, banners, plates, signs, seals and big buttons; nothing one reads a sentence of.</summary>
+    /// <param name="weight">Heavy for titles, bold for small headings.</param>
+    public static Font Sign(Weight weight = Weight.Heavy)
+    {
+        if (Signs.TryGetValue(weight, out Font? made)) return made;
+        TextServer writing = TextServerManager.GetPrimaryInterface();
+        return Signs[weight] = new FontVariation
+        {
+            BaseFont = GD.Load<FontFile>("res://fonts/grenze/Grenze[wght].ttf"),
+            VariationOpentype = new() { [writing.NameToTag("wght")] = (int)weight },
+            OpentypeFeatures = EvenDigits(writing),
+            // It has no Russian letters.
+            Fallbacks = [Of(Weight.Heavy)],
+        };
+    }
+
+    // Digits of one height; and of one width, so that a number that counts up doesn't tremble.
+    private static Godot.Collections.Dictionary EvenDigits(TextServer writing) => new() { [writing.NameToTag("lnum")] = 1, [writing.NameToTag("tnum")] = 1 };
 }

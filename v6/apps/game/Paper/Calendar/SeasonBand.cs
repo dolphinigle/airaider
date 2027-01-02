@@ -49,7 +49,7 @@ internal sealed partial class Signboard : Control
     {
         (Size, MouseFilter) = (size, MouseFilterEnum.Ignore);
         AddChild(new PrintedBox("sign", size.Y) { CustomMinimumSize = Vector2.Zero, Size = size });
-        AddChild(new Words(name, TextSize.Title, Weight.Heavy) { Align = HorizontalAlignment.Center, GivesWay = true, Position = new(Edge, 0), Size = new(size.X - 2 * Edge, size.Y) });
+        AddChild(new Words(name, TextSize.Title, Weight.Heavy) { IsSign = true, Align = HorizontalAlignment.Center, GivesWay = true, Position = new(Edge, 0), Size = new(size.X - 2 * Edge, size.Y) });
     }
 }
 

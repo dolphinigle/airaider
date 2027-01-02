@@ -74,6 +74,6 @@ internal sealed partial class FamilyName : Control
         float high = place.Size.Y, from = high + 8;
         (Position, Size, MouseFilter) = (place.Position, place.Size, MouseFilterEnum.Ignore);
         AddChild(new Icon(kit, FamilyTab.IconOf(family.Family), null) { CustomMinimumSize = Vector2.Zero, Size = new(high, high) });
-        AddChild(new Words(kit, family.Name, TextSize.Heading, Weight.Heavy) { Ink = Colours.Family((int)family.Family), GivesWay = true, Least = 16, CustomMinimumSize = Vector2.Zero, Position = new(from, 0), Size = new(place.Size.X - from, high) });
+        AddChild(new Words(kit, family.Name, TextSize.Heading, Weight.Heavy) { IsSign = true, Ink = Colours.Family((int)family.Family), GivesWay = true, Least = 16, CustomMinimumSize = Vector2.Zero, Position = new(from, 0), Size = new(place.Size.X - from, high) });
     }
 }

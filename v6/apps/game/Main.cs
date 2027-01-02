@@ -42,7 +42,7 @@ public sealed partial class Main : Control
         await WarmUp.Of(this, kit, saves);
 
         if (piece is not null) KitGallery.Open(this, kit, open, toasts, piece, After(asked, "--pictures="));
-        else if (asked.Contains("--try")) KitTrial.Run(this, kit, open);
+        else if (asked.Contains("--try")) KitTrial.Run(this, kit, open, After(asked, "--pictures="));
         else if (asked.Contains("--lag")) LagTest.Run(this, kit, open);
         else
         {

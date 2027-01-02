@@ -38,7 +38,7 @@ internal sealed partial class Treasure : Node2D
 
     /// <summary>It crouches, leaps up, is open, and everything in it is launched into the strip.</summary>
     /// <returns>When the last of it has landed.</returns>
-    public double Opens(PlayTools tools, Timeline time, Control front, TreasureStop stop, double at)
+    public double Opens(PlayTools tools, Timeline time, FrontLayer front, TreasureStop stop, double at)
     {
         time.Over(at, Crouches, share => _chest.Scale = new Vector2(1 + .09f * Curves.Lands(share), 1 - .13f * Curves.Lands(share)));
         at += Crouches;
@@ -58,7 +58,7 @@ internal sealed partial class Treasure : Node2D
     }
 
     /// <summary>One after the other out of the chest, each to its own place over it, and into the strip.</summary>
-    private static double Launch(PlayTools tools, Timeline time, Control front, TreasureStop stop, double at)
+    private static double Launch(PlayTools tools, Timeline time, FrontLayer front, TreasureStop stop, double at)
     {
         LootView[] all = [.. stop.Gold > Amount.Zero ? [new LootView(LootKind.Gold, "gold", Line.Of("playback/gold"), stop.Gold, null, null)] : Array.Empty<LootView>(), .. stop.Loot];
         float wide = Math.Min(LootCard.Large.X + Apart, 2 * (BattleStage.Wide - Middle) / all.Length), first = Middle - (all.Length - 1) * wide / 2;

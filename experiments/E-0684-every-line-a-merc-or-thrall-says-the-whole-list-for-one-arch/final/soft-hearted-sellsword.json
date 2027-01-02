@@ -851,432 +851,936 @@
 "man": [
 "Drop the purses and run. I'll tell the guard I saw nobody.",
 "If there's medicine in that loot, hand it over now.",
-"My fee's ten silver a bandit. ...Five, if you surrender."
+"My fee's ten silver a bandit. ...Five, if you surrender.",
+"I charge by the hour, bandits. Run now and it's free.",
+"Twenty silver to clear this lot. ...Ten. Oh, never mind, come on.",
+"I've slept in ditches too. I never robbed anybody over it.",
+"Any of them barely grown? Leave that one to me.",
+"There's a bounty on bandits. I keep forgetting to collect it.",
+"Tie them up loosely. Rope burns take weeks to heal.",
+"I'd have lent you the coin, you idiots!"
 ],
 "woman": [
 "Robbing carters? They've got less than you do, you fools.",
 "Hand over what you took. I'll carry it back. For a fee.",
-"If you're hungry, say so now. I've got bread. It's stale."
+"If you're hungry, say so now. I've got bread. It's stale.",
+"That was somebody's rent you stole, bandit. I want it back.",
+"Don't tell me your reasons. I'll only end up believing them.",
+"Who did you rob last? I need to know where they live.",
+"I've got friends on these roads, bandits. Customers. I meant customers.",
+"Blades down, and I'll forget your faces. Five silver. ...Three. Just go!",
+"Go for the legs. I'll settle up with the healer myself.",
+"No share of the loot for me. It's got owners."
 ]
 },
 "foes/Beasts": {
 "man": [
 "Make a racket! I'd sooner scare them off than bill for them.",
 "If one's limping, let it past. I'm not fussy.",
-"Go and chase a deer! Some shepherd needs that flock."
+"Go and chase a deer! Some shepherd needs that flock.",
+"Somebody's goats will be safer for this. That's business, that is.",
+"I'm not skinning them, whatever the furrier's offering.",
+"Easy, now. Nobody's told me you did anything wrong.",
+"I've got dried beef. I'll throw it, you lot back off.",
+"I pulled a wolf out of a snare once. It bit me.",
+"Is it hunger, you lot? I know how that goes.",
+"Aim to frighten them. I sleep badly otherwise."
 ],
 "woman": [
 "Go home! I'm not hired to hurt you!",
 "If there's a little one with them, I'm not swinging.",
-"Teeth cost double. ...Half, if they run off now."
+"Teeth cost double. ...Half, if they run off now.",
+"They pay by the pelt. I think I'll miss a lot today.",
+"If there's a den nearby, we fight well away from it.",
+"Smack them on the nose. They'll run, and they'll live.",
+"I fed a stray once. Once! It told all its friends.",
+"A child could've met you instead of us, beasts. Clear off!",
+"Bites need cleaning straight away. I've brought salve. It was cheap.",
+"I hate this sort of job. They never picked a side."
 ]
 },
 "foes/Celestials": {
 "man": [
 "Folk pray to you all night, and this is why you come down?",
 "Is it a sin, losing your pay on purpose? Asking for nobody.",
-"Mind their wings, would you? They've got to fly back."
+"Mind their wings, would you? They've got to fly back.",
+"Hire yourselves out, angels. The sick house is short of hands.",
+"I'm a bad man, I tell you. Ask anybody I've charged.",
+"Judge me if you like. This squad's done nothing to you.",
+"I buried a good priest once. Did any of you meet him?",
+"Fifty gold to fight heaven. ...For this lot, I'll do it free.",
+"Who sent you to hurt us? I'd like a word with them.",
+"Spend one night at the poorhouse, angels. Then come and preach."
 ],
 "woman": [
 "Don't you dare read out my good deeds up there.",
 "You've got wings. Ever carried anybody's gran out of a flood?",
-"Heaven never came when the well went dry. I did. By accident."
+"Heaven never came when the well went dry. I did. By accident.",
+"So bright, and you never noticed the folk sleeping in doorways?",
+"If they offer you a place up there, take it. I'll manage.",
+"You call this justice? I've had fairer from a moneylender.",
+"They said light you a candle. I bought next door some firewood.",
+"I don't want a halo. I want you to leave us alone.",
+"Somebody pray for them to stop. I'll pay for the candle.",
+"Those feathers would stuff forty pillows. The foundlings... never mind. Fight!"
 ]
 },
 "foes/Constructs": {
 "man": [
 "Clockwork can't beg. I might actually finish this job.",
 "How many weavers did you put out of work, machine?",
-"Stop, machine! There, I asked nicely. No charge."
+"Stop, machine! There, I asked nicely. No charge.",
+"Does it hurt, being wound up? ...Why am I asking a machine?",
+"Scrap sells well. That's somebody's winter sorted. Mine. I meant mine.",
+"Fingers clear of those gears! I can't buy you new ones.",
+"No supper to get home to, have you? Good. Easy job.",
+"I mended a toy soldier once. Took all night. Charged nothing, stupidly.",
+"Ten silver a machine, and this time I mean it. Probably.",
+"If one stops moving, leave it be. I know, it's metal."
 ],
 "woman": [
 "Good. Nobody inside to feel sorry for. I did check.",
 "Finally, a fight I can take my full wages for.",
-"Save me the brass. I know a widow who needs a kettle."
+"Save me the brass. I know a widow who needs a kettle.",
+"Machines never say thank you. I like them already.",
+"Who winds you up and leaves you? That's no way to behave.",
+"That's good metal wasted. You'd make a dozen ploughs, machine.",
+"Mind their feet. I'm not paying for crutches. ...I would, though.",
+"Break them up small. I've got to carry it to the smith.",
+"They'd march straight through a nursery. We stop them here.",
+"Have you got names, machines? No, don't tell me. Don't."
 ]
 },
 "foes/Cultists": {
 "man": [
 "Anybody under a robe want out? I know a farm that's hiring.",
 "Kneeling on cold stone all night. Haven't you got beds?",
-"Come quietly and I'll walk you to the village. Usual rate."
+"Come quietly and I'll walk you to the village. Usual rate.",
+"Which of you joined because you were lonely? Be honest.",
+"Did they take your savings? I'll fetch them back. Ten percent. ...None.",
+"That dark god of yours, does he ever visit the sick?",
+"I don't save souls. Five silver. ...Fine, I'll have a go.",
+"The nuns only ever asked me for firewood. Try them instead.",
+"Those robes are thin, cultists. I know a weaver who owes me cloth.",
+"Seven coppers to hear your sermon, cultist. ...Fine, I'll listen for free."
 ],
 "woman": [
 "Who feeds you lot? Does anybody? Not that I care.",
 "I'll smash their altar for nothing. I mean, for ten coins.",
-"Your mothers are worried sick. I'm not hired to say so."
+"Your mothers are worried sick. I'm not hired to say so.",
+"Whoever you meant to sacrifice, I'm seeing them home.",
+"I've no quarrel with the followers. I want whoever's preaching.",
+"Did they take your houses too? Oh, you poor... you idiots!",
+"What do black candles cost? You could've fed a whole street!",
+"Curse me if you like. It's blessings I can't stand.",
+"Mind the ones who only came for the singing.",
+"He won't cry over you, your dark lord. Go home!"
 ]
 },
 "foes/Demons": {
 "man": [
 "If a demon flattens you, I'm not carrying you. ...I am. Obviously.",
 "My knees are knocking. Put that on the bill.",
-"Stay off the village, demons. I've only just mended their fence."
+"Stay off the village, demons. I've only just mended their fence.",
+"Pick on me, demons. I'm the expensive one.",
+"I told a child demons weren't real. Now I'll have to apologise.",
+"Fifty gold a demon. ...Stay alive and we'll call it even.",
+"Anybody want to sit this one out? I won't tell.",
+"Big strong lot like you. Couldn't you dig wells?",
+"If I fall, my purse goes to the ferryman's widow. I owe her.",
+"I'm scared as well. Stand by me. No charge for standing."
 ],
 "woman": [
 "Roar all you like. It's crying I can't stand.",
 "Danger pay, for horns. ...Keep it. Buy yourselves thicker shields.",
-"One step towards anybody's home, demon, and I'll work unpaid!"
+"One step towards anybody's home, demon, and I'll work unpaid!",
+"If you're hurt, stay back. I'm not being paid to worry.",
+"I asked for a quiet job. Guarding turnips. Not demons.",
+"You'd kick in a door with a family behind it. Not today.",
+"Forty silver to take the biggest one. ...I was going to anyway.",
+"I can't find one thing to pity in them. It's almost restful.",
+"Do they ache, those horns? I'm only asking.",
+"Everybody comes home from this, and supper's on me. Just this once."
 ]
 },
 "foes/Devils": {
 "man": [
 "Whatever they owe you, devil, put it on my slate.",
 "Very polite, aren't you? So was the landlord who threw us out.",
-"Don't sign anything. I can't afford to buy you all back."
+"Don't sign anything. I can't afford to buy you all back.",
+"Everybody gets a discount from me. Not you, devil.",
+"You can't tempt me with gold. I only lose it.",
+"You find folk when they're desperate, don't you? I hate that.",
+"I lend without interest. Don't you dare spread that about, devils.",
+"Some poor farmer can't read, so you smile and hand them a pen?",
+"Here's my bargain, devil. You go home and I don't bill you.",
+"A devil asked my heart's desire once. I said blankets. Forty of them."
 ],
 "woman": [
 "Which poor fool signed with you? Give me the paper.",
 "Don't let me haggle with them. I always come out poorer.",
-"I've torn up plenty of contracts, devil. Mostly ones that favoured me."
+"I've torn up plenty of contracts, devil. Mostly ones that favoured me.",
+"You'd charge a beggar for the smell of bread, devil.",
+"I know a false smile. I wear one when I'm doing favours.",
+"What's your price for leaving? I'll pay... no. No, I won't.",
+"I call myself heartless too, devil. You actually manage it.",
+"Be rude to me, devil. Your sort of kindness turns my stomach.",
+"Me, sell my soul? I can't even charge properly for eggs.",
+"Widows' debts, orphans' debts. You'd collect them all, wouldn't you?"
 ]
 },
 "foes/Dragons": {
 "man": [
 "Eat one more cow, dragon, and I'm the fool replacing it!",
 "Dragon rates are triple. ...Normal rates. Just don't die.",
-"I've got buckets ready, if a barn catches. Never mind why."
+"I've got buckets ready, if a barn catches. Never mind why.",
+"All that gold and you lie on it? Folk are starving!",
+"They offered me a thousand for a dragon. I said forty would do.",
+"You servants, clear off! I bet it doesn't even pay you.",
+"Breathe that at me, dragon. There's a harvest to think of.",
+"One coin from your hoard would mend a bridge, dragon. One!",
+"Behind me when it breathes in. That's an order, not a favour.",
+"I said no to dragons. Then they showed me the little school."
 ],
 "woman": [
 "If there's a hoard, I'm keeping it. Most of it. Some.",
 "Burns cost extra. Yours, I mean. So don't get any.",
-"I've thatched enough burnt roofs. I mean, I've watched it done."
+"I've thatched enough burnt roofs. I mean, I've watched it done.",
+"Is there an egg somewhere? Tell me before I start swinging.",
+"Folk sleep in damp cellars because of you, dragon.",
+"I can be bribed, dragon. Stop burning villages. That's my price.",
+"Dragonslayers get songs. Leave me out of them, I mean it.",
+"Mind my purse doesn't melt. It's the miller's. Long story.",
+"I told them I'd only come for the hoard. I lied.",
+"Sixty silver to go at a dragon first. ...Put it away, I'm going."
 ]
 },
 "foes/Eldritch": {
 "man": [
 "If I start babbling, don't listen. Especially about the orphanage.",
 "Look at my boots, not at it. Come on, all of you.",
-"Is it hurt, or angry? I hate not knowing."
+"Is it hurt, or angry? I hate not knowing.",
+"It's in my head. It knows where my coin goes!",
+"Whatever it shows you, it isn't true. I'll keep telling you.",
+"I haven't got a price for this. I've always got a price.",
+"It might only be lost. Don't let me go near it.",
+"Anybody feeling dizzy, lean on me. Two coppers. ...Just lean.",
+"Is somebody crying, or is that it? I have to check.",
+"Go back where you came from! I'll even pay the fare."
 ],
 "woman": [
 "Quit staring! I didn't do anything kind!",
 "What does a thing like that want? I'd probably give it.",
-"My skull's splitting. That's extra. ...Forget it, how's yours?"
+"My skull's splitting. That's extra. ...Forget it, how's yours?",
+"Stay out of my memories. Some of those are nice.",
+"Shut your eyes. I'll look at it for both of us.",
+"Is that thing thanking me? Make it stop!",
+"Does it need feeding? No. No! Don't let me ask it.",
+"I sat up with fever patients once. They saw things like this.",
+"All those arms, and it's never held anybody, I'll bet.",
+"If I forget who I am, tell me I was mean."
 ]
 },
 "foes/Ensorcelled thralls": {
 "man": [
 "Pull your blows. I'll take the bruises, I'm hired for bruises.",
 "Whoever enchanted them is getting a visit from me. No charge.",
-"I can't take a fee for this. I'll say I dropped it."
+"I can't take a fee for this. I'll say I dropped it.",
+"You in there! It's not your fault. I won't charge you.",
+"I can't look at their faces. I can't do this for coin.",
+"If one of them cuts me, nobody tells them later.",
+"That could be somebody's midwife. Hold back, all of you!",
+"Where's home for you lot? I'm walking you there. I'm going that way.",
+"I was marched into an army once. I didn't want to either.",
+"Try calling out names. One of them might hear theirs."
 ],
 "woman": [
 "Nobody's paying me to hurt them. Nobody could.",
 "No killing these ones. I'll cover the loss myself.",
-"Hold on in there. I'm getting you out. It's only work."
+"Hold on in there. I'm getting you out. It's only work.",
+"I'm sorry. I'm so... I'm a professional. I'm sorry.",
+"Tie their hands with something soft. I'll pay for the cloth.",
+"Ten silver for each one alive. I'm paying. Don't argue.",
+"Nobody touches their purses. They'll need the fare home.",
+"Leave me the fiercest ones. They'll be the most frightened.",
+"When they come round, tell them they never hurt anybody.",
+"I had a nasty speech ready. I can't say it to them."
 ]
 },
 "foes/Fae": {
 "man": [
 "If a fairy starts crying, hold me back. It's a trick.",
 "I bought a beggar supper, and it was a fairy. Still cross.",
-"Play your nasty games on me. I'm hired to look stupid."
+"Play your nasty games on me. I'm hired to look stupid.",
+"You made somebody's cow dance till it dropped. That's not funny, fairies.",
+"A fairy asked my price once. I said nothing. Nearly lost my name.",
+"Don't eat what they offer. I've brought pies. They were going spare.",
+"Fairy gold turns to leaves. I'd paid somebody's rent with that!",
+"I always let children win at games. You lot, I won't.",
+"They'll look for what you're soft about. I'm soft about nothing. Nothing!",
+"Which of you pinches babies at night? Step forward."
 ],
 "woman": [
 "Don't thank them for anything. Don't thank me, either.",
 "You trick lonely folk for fun? Right. I'll do this one free.",
-"If you've got anybody trapped in your court, I want them back."
+"If you've got anybody trapped in your court, I want them back.",
+"You do one favour and want somebody's firstborn? Shame on you.",
+"I do favours too, fairies. I never send a... I always send a bill!",
+"Don't you whisper to them where that purse went, fairy.",
+"If I wander off dancing, drag me back. I'll owe you.",
+"The little ones get a warning first. Off you go, little ones!",
+"You stole somebody's friend for seven years. I sat with them, waiting.",
+"I won't bargain with fairies. I'm terrible at getting paid."
 ]
 },
 "foes/Gargoyles": {
 "man": [
 "Some mason went hungry carving you, and this is how you behave?",
 "If one drops on us, I'll shove you clear. Don't thank me.",
-"Folk walk under these statues. With babies. Right, forget the fee."
+"Folk walk under these statues. With babies. Right, forget the fee.",
+"I bet you frightened some poor bell ringer half to death.",
+"I'm selling your rubble. Somebody needs a wall. Cheap. Very cheap.",
+"Get back up on your ledge and we'll say no more.",
+"Birds nest on you lot. Did anybody move the eggs?",
+"Cover your eyes, chips will fly. I can't buy you new ones.",
+"I slept under a stone saint one winter. Better company than you.",
+"If one's somebody's memorial, tell me. I'll go round it."
 ],
 "woman": [
 "Stone doesn't bleed. That saves me a sleepless night.",
 "Weren't you meant to keep the rain off somebody? Go and do it!",
-"My wrists will ache for a week. That's extra. ...It isn't, really."
+"My wrists will ache for a week. That's extra. ...It isn't, really.",
+"Somebody spent years carving you. I feel rotten about this.",
+"You can't hurt a statue's feelings. Can you? Somebody say no.",
+"A hundred years guarding a door, and nobody thanked you? Lucky.",
+"Don't punch stone! I'm not splinting fingers. ...I did bring splints.",
+"One silver for every chip I knock off. ...No, don't bother counting.",
+"Save me a flat piece. I know a grave without a stone.",
+"Leave me the heavy ones. You've got your back to think of."
 ]
 },
 "foes/Ghosts": {
 "man": [
 "I'll sit with you till morning, ghost. My night rate's... oh, never mind.",
 "Does anyone tend your grave? I could pull a weed or two.",
-"Died owing, did you? It's settled. Go and rest."
+"Died owing, did you? It's settled. Go and rest.",
+"Stop that wailing. You'll have me in tears, and I'm on duty.",
+"Six coppers to lay a ghost. ...They've got no pockets. Forget it.",
+"If there's a little one among them, I'll do the talking.",
+"I'd lend you my coat, ghost, if it'd stay on you.",
+"Nobody swing till I've asked them nicely. It's procedure.",
+"A ghost followed me about for a month. I rather missed it.",
+"I paid for a stranger's coffin. I hope you're not that stranger."
 ],
 "woman": [
 "I don't work for the dead. ...What did you need?",
 "Is there a message? I'll take it. I'm going that way anyway.",
-"Did somebody cheat you, ghost? I'll collect it. I'm good at collecting."
+"Did somebody cheat you, ghost? I'll collect it. I'm good at collecting.",
+"Whose name are you wailing? I'll go and find them.",
+"You must be frozen, ghosts. Is there nowhere warm for the dead?",
+"I don't believe in ghosts. I left supper out for one, that's all.",
+"If it's revenge you want, I'm cheap. If it's sleep, cheaper.",
+"Did nobody come to your funeral? I go to those. For the food.",
+"Haunt me instead of some poor family. I'm up all night anyway.",
+"I rented a haunted cottage. I let the ghost have the good bedroom."
 ]
 },
 "foes/Golems": {
 "man": [
 "Did your maker even name you, golem? That's shabby.",
 "It won't tire, so shout when you do. I'll take over.",
-"I'll hold it still, you lot hit it. Don't argue, it's my back."
+"I'll hold it still, you lot hit it. Don't argue, it's my back.",
+"Whoever made you should be carrying their own bricks.",
+"Rub out the runes and let it lie down. It's earned that.",
+"Two gold to stand in front of a golem. ...Move over, I'm standing.",
+"No heart in there, they say. They say that about me.",
+"If one topples, drop your packs and run. I'll replace the packs.",
+"I carried sacks for a cruel miller, golem. I know that plod.",
+"Stop it quickly. I don't want to see it crawl."
 ],
 "woman": [
 "Working without wages, golem? You must be soft in the head.",
 "It'll go for whoever's slowest. So I'm slow today.",
-"You could've been hauling stone for a bridge. What a waste."
+"You could've been hauling stone for a bridge. What a waste.",
+"Who do I see about you, golem? I've got a complaint.",
+"Stand down, golem! Your master's not worth breaking for.",
+"I'd buy your freedom, golem, if I knew who to pay.",
+"Anybody gets squashed, I'm paying the healer. So don't.",
+"I want a full day's hire for golems. ...Half. I like the exercise.",
+"I'll walk out first. See how it swings, then come.",
+"Could it learn to carry water, do you think? Before we break it?"
 ]
 },
 "foes/Greenskins": {
 "man": [
 "Have you orcs got a healer? ...No reason. Come on, then!",
 "I'll take the small goblins. I'll just shout at them a bit.",
-"I lent an orc five silver in a tavern. Never chased it."
+"I lent an orc five silver in a tavern. Never chased it.",
+"Not so loud, you lot! There'll be babies asleep somewhere!",
+"Beat me and you can have my lunch, orcs. Just leave the village.",
+"First orc to fall gets carried into the shade. My rules.",
+"I'll fight your biggest, orcs. The rest of you can sit down.",
+"Three coppers a goblin. ...That's an insult to the goblin. Forget it.",
+"I can set a broken nose. Try not to need it, squad.",
+"Save your breath, squad. I'll do the yelling back at those orcs."
 ],
 "woman": [
 "Brawl with me, orcs! Farmers can't afford it!",
 "You do this for fun? I'd want wages. I would!",
-"Any goblin who wants to run, run. I didn't see you."
+"Any goblin who wants to run, run. I didn't see you.",
+"I used to break up tavern fights. I paid for the chairs, too.",
+"Do the orcs take your share, goblins? Come and stand over here.",
+"I hate a cheerful orc. Makes it harder to hit them.",
+"Any teeth I knock out, orcs, you can have back.",
+"Double rate for orcs. ...Fine, the usual. Fine, buy me an onion.",
+"Did you eat the village pigs? Those were for the winter!",
+"Have your fun, squad. Just don't let an orc sit on you."
 ]
 },
 "foes/Inquisitors": {
 "man": [
 "Never seen a witch. Never hid one in a hay cart, either.",
 "Firewood's dear, inquisitor. There's cold houses could use it.",
-"What's the fine for witchcraft? I'll pay it. Stop burning folk."
+"What's the fine for witchcraft? I'll pay it. Stop burning folk.",
+"Search my pack, inquisitors. It's only children's shoes. For resale.",
+"Somebody's forging papers for your witches. Terrible handwriting. Not mine.",
+"Swear to anything they like, squad. I'll lie for all of you.",
+"Who speaks up for the accused? Nobody? Right. I'm hired.",
+"Who feeds the children when you take their mother? Well?",
+"Two gold to cross an inquisitor. ...No, I'd have paid to.",
+"I stood by at a burning when I was young. Never again."
 ],
 "woman": [
 "How many old women have you frightened this week?",
 "If you want somebody guilty, take me. I'm very greedy.",
-"I've bought three poor souls out of your cells. Terrible investment."
+"I've bought three poor souls out of your cells. Terrible investment.",
+"I've got a key to your cells, inquisitor. I found it. In a pocket.",
+"Everybody's a sinner, are they? Then leave the midwives be.",
+"You call it mercy. I've bandaged some of your mercy.",
+"They had me witness at a witch trial. I forgot every word.",
+"If they ask, you're all my cousins. Simple, honest cousins.",
+"I don't care what you believe. Who have you got locked up?",
+"Question me, inquisitors. I can bore you till morning."
 ]
 },
 "foes/Insects": {
 "man": [
 "I felt bad about a moth last week. This is different. It is.",
 "Bitten? Shout. I've brought the good ointment. It was going cheap.",
-"Scared of crawlers? Stand behind me. No charge, and no talking about it."
+"Scared of crawlers? Stand behind me. No charge, and no talking about it.",
+"They're only hungry, I suppose. So's the village. Village wins.",
+"If one makes honey, spare that one. The sick house likes honey.",
+"That silk would do for a poor girl's wedding dress. To sell!",
+"I sat up with a spider bite victim. They sweat, then they're fine.",
+"Make it quick for them. I can't stand the twitching.",
+"Back down your holes, bugs! I won't block them up. I promise.",
+"A spider that size would take the lamb and the shepherd."
 ],
 "woman": [
 "I carry the small ones outside. Not you.",
 "That many legs is extra. ...No, stay there, I'll go.",
-"If they've wrapped anybody up, cut them loose first. Fight after."
+"If they've wrapped anybody up, cut them loose first. Fight after.",
+"I left a web up all winter. Small spider. Very polite.",
+"Don't scream, it's only a big beetle. I'm saying that for you.",
+"Do spiders miss their young? No. Don't answer that.",
+"Anybody stung, I'll carry you. You can owe me. You won't.",
+"They'll strip a field by morning. Somebody planted that field.",
+"A gold piece a bug, in advance. ...Later's fine. Never's fine.",
+"If one's stuck on its back, leave it. I can't watch that."
 ]
 },
 "foes/Mermen": {
 "man": [
 "Is it the nets? I'll talk to the fishermen. For a small fee.",
 "Can't swim, any of you? Say so now. I'll stay close.",
-"Won't you dry out up here? Go back under, you fools."
+"Won't you dry out up here? Go back under, you fools.",
+"Did we foul your water? I'll have it seen to. Quietly.",
+"Leave the lighthouse keeper alone, mermen. I take them soup. Took. By mistake.",
+"I can't read a fish's face. Are you angry or frightened?",
+"Five gold to fight fish folk. ...Fine, buy me a herring.",
+"I bailed out a ferry all night for strangers. My poor back.",
+"Anybody gets soaked, I've got dry socks. They don't fit me anyway.",
+"Sink a rich man's boat, mermen. Leave the ferry alone."
 ],
 "woman": [
 "Fishermen have to eat as well, you know. Share the water!",
 "If they've sunk a boat, I want the planks. For a friend.",
-"I pulled a stranger out of the sea once. Lost my purse."
+"I pulled a stranger out of the sea once. Lost my purse.",
+"Mind their gills. They can't breathe with those squashed.",
+"I buy fish I hate so somebody's boat stays afloat. Don't sink it!",
+"I don't want pearls. Promise me you'll leave the divers alone.",
+"I want two gold to fight anything with fins. ...One. Oh, none.",
+"Has one of you got a hook stuck in you? Let me see.",
+"I paid a fairground to open its tank. One of your folk swam off.",
+"Shallow cuts only, squad. Scales must take months to grow back."
 ]
 },
 "foes/Plants": {
 "man": [
 "Don't trample the little sprouts. They'll... fetch a good price.",
 "Can I keep a cutting? To sell. Obviously to sell.",
-"Thorns cost double. ...Give me the prickly side, then."
+"Thorns cost double. ...Give me the prickly side, then.",
+"Sorry, flower. I'm sorry. Nobody heard that.",
+"They'll choke somebody's bean rows. Those beans are a whole winter.",
+"I water my neighbour's roses at night. They think it rains.",
+"I'll pick the thorns out of you all tonight. My needle's clean.",
+"A gold piece a weed. ...I can't bill you for gardening.",
+"Nobody light a fire till I've looked for nests in there.",
+"Would you grow somewhere else, please? I know a marsh nobody wants."
 ],
 "woman": [
 "Roots and all, squad. Some child might come picking flowers here.",
 "I'll go in front and get scratched. Follow where I've trampled the thorns.",
-"I can't even pull up a daisy. These ones bite, so that's different."
+"I can't even pull up a daisy. These ones bite, so that's different.",
+"Can't you just be a hedge? Somebody could use a hedge.",
+"Bad plant! There, I've been harsh. Now go and root somewhere.",
+"If there's fruit, I'm having it. The almshouse likes jam. I hear.",
+"Mind the blossom if you can. I did say if you can.",
+"Those vines would have a goat. Or whoever's minding it.",
+"Let it bite my arm. I was getting tired of that arm.",
+"Is it thirsty or wicked? I'd like to be sure first."
 ]
 },
 "foes/Skeletons": {
 "man": [
 "Did your families ever get your last pay, soldiers?",
 "Keep each one's bones together. It's tidier, that's all.",
-"Still soldiering without a coin? That's robbery."
+"Still soldiering without a coin? That's robbery.",
+"Did they feed you properly, soldiers? Before all this?",
+"I brought a shovel, for the bones. I mean for treasure.",
+"Somebody knitted socks for every one of these. I can't think about it.",
+"Hit them clean. No kicking the bones about.",
+"A gold piece a skeleton. ...They were soldiers. Nothing, then.",
+"If there's a last order you never finished, I'll finish it.",
+"Nobody's taking a skull for a trophy. I'll buy it off you."
 ],
 "woman": [
 "See a ring on one? Give it here. Some widow might want it.",
 "My old sergeant promised us a pension. Did yours, bones?",
-"You've served long enough, soldiers. Lie down. I'll square it with somebody."
+"You've served long enough, soldiers. Lie down. I'll square it with somebody.",
+"You're cold and you're tired and you're dead. Stop it, all of you.",
+"Somebody laid a place at table for you, bones. For years.",
+"I'm not paid to mourn skeletons. I'll do it on my own time.",
+"At ease, soldiers! That's an order. Please.",
+"You don't need to hold this ground, bones. Let somebody plant it.",
+"Did they march you in bad boots, soldiers? I'd have complained for you.",
+"I still buy a round for my old company. Have mine tonight, bones."
 ]
 },
 "foes/Slavers": {
 "man": [
 "No fee today. Slavers I do for nothing.",
 "Cost me a year's pay, buying a stranger free. Terrible bargain.",
-"I'll take nearly any job going. I'd starve before I took yours."
+"I'll take nearly any job going. I'd starve before I took yours.",
+"Run, slavers. I'm slow, but I don't get bored.",
+"I learned to pick locks for profit. It's never made me any.",
+"If anybody's chained up in there, shout! We're coming!",
+"I lose sleep over somebody's late rent. How do you sleep, slavers?",
+"Their purses go to whoever they sold. Every coin. I'm counting.",
+"I usually go easy. I'm not going easy on slavers.",
+"I say I'd sell anything. I never meant that, slavers."
 ],
 "woman": [
 "I was offered triple to guard a slave cart. I opened it.",
 "Where are they, the ones you caught? Have they eaten?",
-"I packed spare blankets for whoever they've got. They were cheap."
+"I packed spare blankets for whoever they've got. They were cheap.",
+"I'm as greedy as they come, slavers. You still make me sick.",
+"Spare whoever does their books. I need to know where folk were sent.",
+"I cooked on a slave ship to get the hatch open. Awful stew.",
+"Leave one able to talk. I've got families asking me for names.",
+"There's a bounty on slavers. It can go on shoes for the captives.",
+"You put a number on somebody's child. Don't you speak to me.",
+"I'm shaking. It isn't fear. Stand clear of me, squad."
 ]
 },
 "foes/Slimes": {
 "man": [
 "I've got burn salve. Two coins a dab. ...Oh, just take it.",
 "Nobody tell me slimes have feelings. I've got a job to do.",
-"I go near that goo first. It's in my contract."
+"I go near that goo first. It's in my contract.",
+"Has it swallowed anybody? Check before you stab. Please.",
+"That goo would take a donkey's hooves off. Poor donkey. Get it!",
+"It's only jelly. So why do I feel like a bully?",
+"Ooze off somewhere, would you? I'll look the other way.",
+"If it gets your sleeve, tear it off. I'll sew you another.",
+"Two gold to fight jelly. ...I'd be ashamed to take it.",
+"Swallowed somebody's wedding ring, have you? I'm getting that back."
 ],
 "woman": [
 "Slime ruins good boots. I'll buy you new ones. As a loan!",
 "Get that slime before it finds a village well.",
-"I turned down a nice dry warehouse for this goo. Somebody begged."
+"I turned down a nice dry warehouse for this goo. Somebody begged.",
+"Do slimes get lonely? They do clump together.",
+"If it gets on your skin, shout. I've brought clean water.",
+"It'll be in somebody's cellar next, eating the winter apples.",
+"I'm wading in. You lot stay on the dry bits.",
+"I scrubbed out a flooded cottage for a week. Slime doesn't scare me.",
+"For slime, my fee's a hot bath. ...You lot go first.",
+"Don't poke it for fun. Finish it quickly or leave it be."
 ]
 },
 "foes/Soldiers": {
 "man": [
 "I quit soldiering over the pay. And they burned a farm. Mostly the pay.",
 "Break ranks and run, soldiers. I don't chase for free.",
-"Go easy on the frightened recruits. They're... worth more alive."
+"Go easy on the frightened recruits. They're... worth more alive.",
+"Is your pay late, soldiers? I've got some coppers on me.",
+"Forget the flag, soldiers. When did you last see your families?",
+"Leave the drummer alone. There's always some frightened drummer.",
+"Any soldier with a bad chest, fall out. I won't report it.",
+"I used to write to the families, soldiers. Don't make me start again.",
+"Ask me for terms, soldiers. I'm a terrible bargainer. You'd do well.",
+"Three gold to face a whole company. ...Stand close. Forget the gold."
 ],
 "woman": [
 "Did they make you sign up, soldiers? I can tear up a contract.",
 "If they drop their weapons, hands off them. That's just professional.",
-"They had me drilling recruits once. I let them sleep in."
+"They had me drilling recruits once. I let them sleep in.",
+"I sold my medal. It bought a cow. Not for me.",
+"Where's your general, soldiers? Somewhere warm? Mine always was.",
+"Go now, soldiers. I'll swear you fought like lions.",
+"Flatten them, don't finish them. Somebody's waiting on letters from these.",
+"A gold piece a row. ...That's too many rows. Forget it.",
+"I marched past a beggar under orders. I went back that night.",
+"You'd better not have marched through anybody's barley, soldiers."
 ]
 },
 "foes/Spirits": {
 "man": [
 "If one looks like a fawn, I'm not hitting it.",
 "I left my last coin at a spirit shrine. It fell out.",
-"I don't fight anybody's grandmother. Check which spirit is which."
+"I don't fight anybody's grandmother. Check which spirit is which.",
+"Sorry about the noise, old ones. We won't stay long.",
+"If we've trodden on a grave, somebody say. I'll put it right.",
+"Your families still light candles for you, spirits. I've seen them.",
+"Bread and honey, spirits, if you'll settle down. It was my lunch.",
+"I don't bill for sacred things. It's a rule. I just made it.",
+"I'm not kneeling to any spirits. There's a stone in my boot.",
+"They were here before any of us. I feel like a bailiff."
 ],
 "woman": [
 "Did somebody cut down your trees, spirits? Who? I'll have a word.",
 "My usual rate doesn't cover ancestors. ...Go gently with them, squad.",
-"Don't look at me like that, spirits. I'm hired help."
+"Don't look at me like that, spirits. I'm hired help.",
+"Has nobody swept your shrine? I do one on Mondays. For exercise.",
+"I put a fallen nest back up. Does that count, spirits?",
+"If it's the mill upsetting you, spirits, let's talk. Folk need flour.",
+"Mind your language, squad. They're very old. Be civil.",
+"Who made you this angry, spirits? You used to bless the lambs.",
+"An old spirit led me out of the snow. I never paid it.",
+"Ten coppers to fight a spirit. ...I'd only bury them under an oak."
 ]
 },
 "foes/Tribesmen": {
 "man": [
 "I took a job clearing a tribe off its land. Lasted one morning.",
 "Nobody burns their tents after. It's not in my contract.",
-"What would this land cost, for them to keep? ...Forget I asked."
+"What would this land cost, for them to keep? ...Forget I asked.",
+"I was turned out of a house as a boy. I hate this.",
+"Are your old folk somewhere safe? Move them first. We'll wait.",
+"Ten coppers a warrior. ...They were born here. I can't take that.",
+"Don't trample their cooking fires. That's somebody's dinner.",
+"If the tribe backs off, we back off. I'll explain it to whoever's paying.",
+"I'd sooner build you a good fence, warriors. At a loss.",
+"Who speaks for your tribe? Talk to me. I'm cheaper than a war."
 ],
 "woman": [
 "You're doing this for nothing, warriors? For home? ...Damn. I like you.",
 "Knock them down, don't finish them. Dead ones are more trouble.",
-"A tribe fed me once when I was lost. I still owe them."
+"A tribe fed me once when I was lost. I still owe them.",
+"Is it the hunting you're afraid of losing? We don't want your deer.",
+"Nobody sets foot on their burial ground. I'll fine you. I will.",
+"I drew a greedy lord's map. I marked the tribe's valley as swamp.",
+"If the tribe asks who struck first, it was me. Understood, squad?",
+"My fee's one goat. ...No, the tribe will need their goats.",
+"They'd have shared their fire with us any other day. I hate today.",
+"Bandages are in my pack, warriors. Help yourselves when we've finished."
 ]
 },
 "foes/Vampires": {
 "man": [
 "Get bitten and I'm carrying you. That costs. ...No, it doesn't.",
 "I guarded a stranger's window from vampires all winter. For soup.",
-"All your riches, vampires, and you drink from poor farmhands?"
+"All your riches, vampires, and you drink from poor farmhands?",
+"Go and bite a moneylender, vampires! They can spare it.",
+"How many chambermaids have you drained? I'd like their names.",
+"I hung garlic on every door in a village. Forgot to send the bill.",
+"Drink mine, vampire. The others taste worse. I've heard.",
+"Seven coppers for a garlic string. ...Take it. Take two, they're quick.",
+"If one of us gets turned, I'm finding the cure. However long it takes.",
+"A whole village sleeps behind locked shutters because of you lot."
 ],
 "woman": [
 "My blood's not for sale, vampires. ...How long since you've eaten?",
 "A vampire nearly hired me. Then I asked how the servants were.",
-"They're too quick for me, probably. Get behind me anyway."
+"They're too quick for me, probably. Get behind me anyway.",
+"The butcher sells pig's blood, vampires. I'd even fetch it.",
+"Don't you dare stare at my squad, vampire. Look at me.",
+"Can a vampire stop, if it wants to? I'd help one stop.",
+"I rented a vampire's cellar. I let the prisoners out. Lost my deposit.",
+"Five coppers and I'll be the bait. ...Fine, I'm the bait. Stay back.",
+"Stay in pairs. If your partner goes pale, shout for me.",
+"I'll make it quick for you, vampires. Don't ask me why."
 ]
 },
 "foes/Zombies": {
 "man": [
 "Check their pockets after. For names, I mean. Some family's still looking.",
 "I'll bury them after. Don't help, and don't tell anyone.",
-"That smell costs double. ...Poor devils. Let's be quick."
+"That smell costs double. ...Poor devils. Let's be quick.",
+"I wish they'd close their eyes. I'd feel better about this.",
+"Who dug you up? They'll be hearing from me.",
+"The gravedigger will be in tears. I'll lend a hand. Rent a hand.",
+"They're slow. We've got time to do this kindly.",
+"I've got a clean sheet for each of them. Bought too many. Again.",
+"Two coppers a corpse. ...I can't take coins off the dead.",
+"I helped at a plague pit. I said a few words. Nobody heard."
 ],
 "woman": [
 "If there's a small one, look away. I'll do it.",
 "Don't kick them. They can't help it. And it's unprofessional.",
-"Somebody loved that lot once. Get on with it, before I think."
+"Somebody loved that lot once. Get on with it, before I think.",
+"Nobody say rotten. They might still hear us.",
+"Breathe through a cloth. I put lavender on mine. Here, have it.",
+"I shan't eat tonight. One of you can have my supper.",
+"Dodge the hands. If one holds on to me, I'm finished.",
+"I washed the dead for a season. I used to talk to them.",
+"I'm sending a priest for these. I'll say the cook paid.",
+"They're not wicked. They just never got to rest."
 ]
 },
 "foes/Northern Jarldom": {
 "man": [
 "I won a longship at dice. The crew looked sad. I lost it.",
 "Sail back north, and I'll tell everyone you won.",
-"Axes are double my rate. ...Oh, leave the biggest Northerner to me."
+"Axes are double my rate. ...Oh, leave the biggest Northerner to me.",
+"All this way by sea and nobody fed you? Typical jarl.",
+"I rowed for a Northern crew. I did the old fellow's share.",
+"Your jarl gets the loot. You get the frostbite. Is that fair?",
+"If one falls, they'll want a burning boat. I'll find a boat.",
+"Let us by, Northerners. I'll swear you were terrifying.",
+"Nine coppers to take an axe for you. ...Pay me in turnips. Or don't.",
+"Did the harvest fail up north? Say so. I know a grain merchant."
 ],
 "woman": [
 "Proud lot. If one wants to yield, look the other way.",
 "Round shields fetch good silver. ...Let them have theirs back, though.",
-"Northerners hired me to raid a village once. I rang its bell."
+"Northerners hired me to raid a village once. I rang its bell.",
+"You'd rather die than say sorry, Northerners. I'm the same. Let's not.",
+"Watch the axes, squad. I only know how to sew small cuts.",
+"Do your servants sleep near the fire, Northerners? I'm asking nicely.",
+"I'll fight your champion alone. Everyone else gets to sit down.",
+"A Northerner knitted me mittens. I said they itched. I've still got them.",
+"If they sing something sad, I'm done for. Start before they sing.",
+"When it's over, get the fallen warm. The Northerners as well."
 ]
 },
 "foes/Western Kingdom": {
 "man": [
 "A knight's ransom would set me up. I'd only let them go.",
 "Go easy on the foot soldiers. It's the knights who wanted this.",
-"A knight called me honourable. I've never been so insulted."
+"A knight called me honourable. I've never been so insulted.",
+"Does your king know the millers are eating acorns, knights?",
+"Who polishes all that armour, knights? Do they get Sundays?",
+"Aim at me, archers. I'm paid to be in the way.",
+"I'd yield to a knight if it got you lot past. Don't repeat that.",
+"I sold a lord's deer to his hungry village. Sold. Yes.",
+"Any foot soldier who falls over and stays down, I'll believe them.",
+"Don't you call me sir, knight. I'm here for the coin."
 ],
 "woman": [
 "Do you knights eat the same supper as your archers? Well?",
 "If there's a squire, just take their sword away. Gently.",
-"They'd never have knighted me. I'd have given the horse away."
+"They'd never have knighted me. I'd have given the horse away.",
+"I guarded a castle's grain store. It had a hole. I never said.",
+"Whoever carries the knights' bags is excused from this.",
+"Lower ranks to the back! I only want the ones with castles.",
+"You hang poachers, knights. Did you ask who the rabbits were for?",
+"Your fingers must be raw, archers. I've got goose fat. Stand down!",
+"A bag of coins per knight. ...Half a bag. Oh, an apple.",
+"Don't let the Kingdom thank me for anything. I'd have to move."
 ]
 },
 "foes/Eastern Empire": {
 "man": [
 "The Empire's guard turned me down. I kept letting beggars through the gate.",
 "If your feet hurt, Imperials, sit down. I won't tell your captain.",
-"That Imperial calm worries me. Stay close. No fee."
+"That Imperial calm worries me. Stay close. No fee.",
+"Blink or something, Imperials. I need to know you're all right.",
+"You'd stand in snow all night if they ordered it. That bothers me.",
+"They won't cry out when they're hit. So check on them.",
+"An Imperial guard slipped me a dumpling on duty. Broke every rule.",
+"I bill by the rank for Imperials. ...Just buy me some tea.",
+"Don't copy their neat line. Just stay where I can reach you.",
+"If they punish you for losing, Imperials, say I cheated."
 ],
 "woman": [
 "I collected taxes for the Empire. One village. I came back empty-handed.",
 "If an Imperial goes down, I'm fetching them water. It's regulations. Mine.",
-"Somebody drilled you till you stopped complaining. I'd like a word with them."
+"Somebody drilled you till you stopped complaining. I'd like a word with them.",
+"I stamped papers at an Imperial gate. My stamp was very generous.",
+"What happens if you step out of line? I'd take you in. Hire you!",
+"Go for the commander. Then the rest might get some sleep.",
+"It's impressive, Empire. I'd still rather see you slouch.",
+"The Empire's paying for my bruises. ...No, they'd dock the guards. Forget it.",
+"You guard an emperor. Who's guarding the rice farmers?",
+"I don't like hitting somebody so polite. I'll apologise later."
 ]
 },
 "foes/Southern Isles": {
 "man": [
 "Rob somebody rich next time, islanders! Fishermen have nothing!",
 "I covered a whole deck's passage to the Isles. Counting mistake.",
-"Anyone harpooned gets carried. I'm not haggling over it."
+"Anyone harpooned gets carried. I'm not haggling over it.",
+"You've got fruit on the trees, islanders. Why take a poor man's goat?",
+"My lunch for any prisoners you've got, islanders. Good lunch. Cheese.",
+"Curved swords make nasty cuts. I've got my needle threaded already.",
+"Take me for ransom, islanders. Nobody'll pay, but take me.",
+"Eleven coppers a raider. ...I like their songs. Make it none.",
+"Never pull a harpoon out yourself. Call me. I'll come.",
+"I hate fighting islanders. I'd sooner lose to them at cards."
 ],
 "woman": [
 "Hand back what you raided, islanders, and I'll stand you supper.",
 "Harpoons! Behind me, all of you. No, I'm not being nice.",
-"I bought a fishing net back from islanders. It wasn't even mine."
+"I bought a fishing net back from islanders. It wasn't even mine.",
+"Who's feeding your ship's cat, islanders? Somebody should be.",
+"Take the merchant's wine, islanders. Put the village's seed corn back.",
+"You're a long way from the sun. Are you warm enough?",
+"Did storms flatten your houses, islanders? I can hammer a nail.",
+"Harpoons put my rate up. ...Don't fret about it, you're covered.",
+"Don't sink their ship, squad. They'd be stranded. That's untidy.",
+"I can't swim well, islanders. I'd still jump in for you. Blast it."
 ]
 },
 "foes/Wolfkin Tribes": {
 "man": [
 "Don't tell me about your pups, wolfkin. I'm under contract.",
 "I freed a wolfkin from a trap, strictly for coin. Forgot to ask.",
-"If one drops, let the pack carry them off. Understood?"
+"If one drops, let the pack carry them off. Understood?",
+"Which of you hunts for the sick ones? You can go. Now.",
+"No pulling tails. I'll dock your share. ...I'll dock mine.",
+"They've got sharp ears, so I'll say it loudly. I despise this squad!",
+"I hunted wolfkin for a lord. I was remarkably bad at it.",
+"Stick close, like they do. I'm not asking because I care.",
+"Poach what you need, wolfkin. I'll swear I ate it.",
+"A copper a howl. ...No, it's sad when they howl. I can't."
 ],
 "woman": [
 "Is your pack going hungry, wolfkin? There's easier game than us.",
 "They'll go for the weakest. That's me, if they ask.",
-"I nursed a wolfkin through a fever once. The invoice got lost."
+"I nursed a wolfkin through a fever once. The invoice got lost.",
+"If you're beaten, wolfkin, howl for your friends. I'll let them come.",
+"Somebody posted a bounty on wolfkin tails. I tore down every notice.",
+"No traps and no snares. I won't fight wolfkin that way.",
+"You'd take in a stray, wouldn't you? Don't answer. I'd join.",
+"If I go down, don't come back for me. The pack would surround you.",
+"Double rate against a pack. ...You're my pack. Ugh. Forget it.",
+"I've got furs I never sold, wolfkin. Stop this and take them."
 ]
 },
 "foes/Catfolk Bazaar": {
 "man": [
 "Name your price to leave, cats. I'll... owe you.",
 "I haggled at the Bazaar all day. Somehow I gave them more.",
-"Rob me, cats. My squad's saving up for things."
+"Rob me, cats. My squad's saving up for things.",
+"A cat at the Bazaar sold me medicine cheap. I hope it's not you.",
+"Do you pay your apprentices, cats? In coins, not fish heads?",
+"Pick my pocket, cats. It's all unpaid bills. Other folk's.",
+"Hands on your purses, squad. If one goes, I'll make it good.",
+"I bid against myself at the Bazaar. The seller had a cough.",
+"Fourteen coppers a cat. ...Thirteen. Twelve. I'm useless at this.",
+"If I drop my purse, cats, take it and run. I'm very careless."
 ],
 "woman": [
 "I bought a caged songbird at the Bazaar. The door was faulty.",
 "Is this job worth bleeding for, cats? Ask for more. Seriously.",
-"Careful with those knives, cats! You'll hurt somebody. One of mine."
+"Careful with those knives, cats! You'll hurt somebody. One of mine.",
+"How do you say no to a hungry customer, cats? Teach me.",
+"I had a blanket stall at your Bazaar. Sold none. They all went.",
+"Sell me a truce, cats. I'll overpay. I always do.",
+"Don't chase a quick one alone. I can't be in two places.",
+"If a cat's cornered, step back. Let it slip past. Clumsy us.",
+"Don't let those cats see my account book. It's embarrassing.",
+"I taught a Bazaar pickpocket to read. Now I get letters. Dreadful."
 ]
 },
 "foes/Elven Woods": {
 "man": [
 "I took a job felling elven trees. Ended up planting some.",
 "We'll step round your saplings, elves. It's quicker. No other reason.",
-"Do you ever help lost travellers, elves? Or just watch them?"
+"Do you ever help lost travellers, elves? Or just watch them?",
+"The villagers only want fallen branches, elves. Let them have those.",
+"Say something, elves. All this quiet makes me want to apologise.",
+"An elf let me slip past with medicine. I never told on them.",
+"No torches near those trees. I'm fining you a copper.",
+"Can druids cure a sick cow? I'm asking for a business acquaintance.",
+"I double my rate for elves. ...They've got saplings to raise. Forget it.",
+"Pick up their arrows when we've won. They'll want them back."
 ],
 "woman": [
 "Don't be so proud, elves. If you're hurt, shout. I've got bandages.",
 "You guard trees for free, elves? Ridiculous. ...Which one's your favourite?",
-"I walked a lost elf home once. No thanks given. Perfect customer."
+"I walked a lost elf home once. No thanks given. Perfect customer.",
+"If a child ate your berries, elves, I'll pay for the berries.",
+"I pick herbs in elven woods for a sick neighbour. For profit. Obviously.",
+"If an arrow gets you, sit down. I'll come to you.",
+"Elves remember everything. I hope they forget what they saw me do.",
+"Step round those seedlings. Some druid sat up nights with them.",
+"Five coppers for each arrow I stop. ...Don't bother. Just stay low.",
+"Let the mushroom pickers through, elves, and I'll go. That's my fee."
 ]
 },
 "foes/Dragon Throne": {
 "man": [
 "I'd make a terrible hoard guard. First beggar, and it's gone.",
 "One handful of that hoard would feed a town all winter.",
-"Dragon fire's not in my contract. ...I'll still go in first."
+"Dragon fire's not in my contract. ...I'll still go in first.",
+"Take one coin each from the hoard, dragonkin. I'll say it was me.",
+"I guarded a rich man's vault. The foundling house got a new stove.",
+"Your backs must ache, guarding that throne all day. Go and lie down.",
+"Triple pay for dragonkin. ...You've all got dependants. I've got soup. Forget it.",
+"They'll breathe smoke. I've brought a wet cloth for each of you.",
+"Who looks after your families if you fall? Not your lord, I'll bet.",
+"Your lord's got a hoard. I've got debts. Mostly other folk's."
 ],
 "woman": [
 "Roll if you catch fire! I'll put you out. No fee.",
 "Walk off now, dragonkin, and I'll say you fought like heroes.",
-"I've seen what dragon fire does to a thatched village. No discounts today."
+"I've seen what dragon fire does to a thatched village. No discounts today.",
+"I asked your lord to pay for a village well. I got thrown downstairs.",
+"A big dragonkin held a door for me. I still think about that.",
+"Scales must itch in the cold. I know a good oil, dragonkin.",
+"Any treasure we win goes to me. I know who needs... I need it.",
+"Fetch your lord out here. You shouldn't be bleeding for him.",
+"I'd rather get scorched than watch it happen to you. Stay back.",
+"Resign, dragonkin! I'll write you a reference. A good one."
 ]
 },
 "foes/Orc Horde": {
 "man": [
 "I stole a cow back from orcs. Kept it a whole hour.",
 "Whatever you took last, orcs, I'm taking it back. To sell.",
-"Orcs that big are triple. ...Forget it. Stay on my left."
+"Orcs that big are triple. ...Forget it. Stay on my left.",
+"Those were somebody's winter boots you took, orcs. In winter!",
+"An orc knocked me flat, then helped me up. Confusing day.",
+"Do your old warriors get a share, orcs? They'd better.",
+"I'd teach you to farm, orcs. Just don't thank me for it.",
+"Drop an orc and I'll buy you a pie. ...Two pies. Be careful.",
+"A village paid me in eggs to stop orcs. I took them back.",
+"My rate's one cow an orc. ...Where would I put a cow? Forget it."
 ],
 "woman": [
 "Did you burn somebody's barn, orcs? Answer me. I've rebuilt enough barns.",
 "I've nothing worth taking, orcs. I gave it all... I spent it.",
-"You're strong, orcs. You could've carried things for people. What a waste."
+"You're strong, orcs. You could've carried things for people. What a waste.",
+"Take from me, orcs, not from folk who can't hit back.",
+"Who taught you to just take things? I'd like to shout at them.",
+"I can't lift an orc. Fall somewhere comfortable, will you?",
+"Go near the next village, orcs, and I'll be there. Unpaid. Furious.",
+"Those orcs frighten me. For you lot, I mean. Forget I said it.",
+"I want danger pay for orcs. ...Buy the stable hand a coat instead.",
+"Pick up your wounded before you run, orcs. I'll count to a hundred."
 ]
 },
 "boss/Bandits": {

@@ -103,7 +103,7 @@ internal sealed partial class UpgradesSheet : InsideSheet
     {
         float picture = MathF.Max(LeastNext, MathF.Round(side * NextShare)), left = picture + Beside, wide = Size.X - left, y = top + 6;
         Seq<PriceView> gold = raise.Price.Where(price => price.What == Holdings.Gold).ToSeq(), goods = raise.Price.Where(price => price.What != Holdings.Gold).ToSeq();
-        Words name = new(_kit, tier.Name, TextSize.Heading, Weight.Heavy) { Wraps = true };
+        Words name = new(_kit, tier.Name, TextSize.Heading, Weight.Heavy) { IsSign = true, Wraps = true };
         float nameHigh = name.HighAt(wide);
         if (!isLaid) name.Free();
         else

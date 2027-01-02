@@ -851,432 +851,936 @@
 "man": [
 "The road has a champion now, bandits! It's me!",
 "Surrender, outlaws! I'll speak up for you at the trial!",
-"I used to walk dark roads hoping bandits would jump out!"
+"I used to walk dark roads hoping bandits would jump out!",
+"Did you choose this life, bandits? You could still choose better!",
+"Nobody pays your toll today!",
+"My heart's pounding. That's how it knows they're villains!",
+"Travellers will sleep soundly tonight because of us!",
+"Ambush me, would you? I've dreamed of this!",
+"I rehearsed this ambush in our orchard! I played both sides!",
+"Coin Returning Fist! It knocks the loot right out of you!"
 ],
 "woman": [
 "Halt, road robbers! Your wicked days end with me!",
 "Did you rob anyone today? Give it back and I'll spare you!",
-"Moonlight Purse Rescue! I invented that one just for bandits!"
+"Moonlight Purse Rescue! I invented that one just for bandits!",
+"Somebody has to stand up to them. I've always known it's me!",
+"Highway Thunder Kick! Stand back, I need a run up!",
+"I'll return every stolen coin myself, door to door!",
+"Are you afraid yet, bandits? You may say so!",
+"Justice has found your hiding place!",
+"At ten I guarded our lane from robbers. None ever came!",
+"Squad, look fearless! Bandits can smell doubt!"
 ]
 },
 "foes/Beasts": {
 "man": [
 "Beast Taming Stare! It worked on next door's goat.",
 "Send out your strongest, beasts! I'll wrestle it alone!",
-"If I get a scar, let it be from claws!"
+"If I get a scar, let it be from claws!",
+"Thundering Hoof Dodge! Left! No, the other left!",
+"They fight for their own. I respect that, wild ones!",
+"Does the wild know a hero when it smells one?",
+"I shall not run! You shouldn't run from animals anyway.",
+"Noble beasts, forgive me!",
+"I wanted to be raised by wolves. My brother said no.",
+"Hear me, creatures! This ground is defended!"
 ],
 "woman": [
 "Kings of the wild, I salute you! Now shoo!",
 "Could one of them be my fated companion? I'd share my blanket.",
-"Howling Fang Kick! It's my animal one!"
+"Howling Fang Kick! It's my animal one!",
+"My wild blood is waking! I can feel it in my knees!",
+"Go back to your forest, and we'll part with honour!",
+"Fangs don't frighten me!",
+"Wild Queen's Roar! Raaah! Did they flinch?",
+"If they all leap at once, leap at me!",
+"I talked to every animal as a girl. I'm sure they listened.",
+"Steady, friends! They'll feel my calm and borrow it!"
 ]
 },
 "foes/Celestials": {
 "man": [
 "Check your scrolls again, angels! The chosen one is me!",
 "Heaven Climbing Uppercut! Come down a little, would you?",
-"I prayed for a sign from heaven! Not this one!"
+"I prayed for a sign from heaven! Not this one!",
+"I'll stand before heaven itself and not kneel!",
+"Is this my trial, shining ones? Then I accept it!",
+"Falling Star Throw! Somebody get me nearer the sky!",
+"Such wings! Such glory! Such bad timing!",
+"Even angels must get past me!",
+"Blow your trumpets, angels! A battle this grand deserves music!",
+"Does heaven take challengers? I'm putting my name forward!"
 ],
 "woman": [
 "Heaven has sent for me at last! Wait, why are you angry?",
 "I've wanted wings like those since I was six!",
-"Radiant ones, look closer! I'm on your side!"
+"Radiant ones, look closer! I'm on your side!",
+"Your light is bright, but mine is stubborn!",
+"I practised bowing to angels. I never practised this.",
+"Dawn Piercing Leap! I need something to stand on!",
+"If heaven won't choose me, I'll choose myself!",
+"Who sent you, bright ones? I demand to speak to them!",
+"Halo Breaking Cry! Forgive me, it's only the name!",
+"Holy or not, you won't harm my squad!"
 ]
 },
 "foes/Constructs": {
 "man": [
 "Have you no souls, machines? Then I'll fight with mine!",
 "Final Overwinding Twist! Which way do they wind?",
-"Metal warriors, do you ever dream of glory?"
+"Metal warriors, do you ever dream of glory?",
+"No fear, no pity, no hearts. I'll have to bring all three!",
+"Iron Silencing Strike! It'll still be quite loud, sorry!",
+"Can a machine know it's been beaten by a hero?",
+"They never tire? Neither do I! I had a nap!",
+"I wish they'd shout something back. It feels lonely.",
+"Face me, tin champions!",
+"As a boy I marched about pretending to be one of these!"
 ],
 "woman": [
 "Heartless machines! My burning spirit will melt your gears!",
 "Gear Breaker Spin! Ooh, I'm dizzy already.",
-"They can't even hear my speech. I practised it all week!"
+"They can't even hear my speech. I practised it all week!",
+"I am flesh and fury! What are you, machines?",
+"Obey your new commander, machines! Halt! I said halt!",
+"Thousand Rivet Rain! Watch your toes, everyone!",
+"No villain to hate, only springs. I'll hate the springs!",
+"Your metal will remember my name!",
+"Could I keep one afterwards? Every heroine needs a metal guardian!",
+"Who commands you? Let them come out and face me!"
 ]
 },
 "foes/Cultists": {
 "man": [
 "Am I in your dark prophecies? What do they say?",
 "Shadow Banishing Light! Squint, everyone, it's very bright!",
-"I made up dark chants too, cultists. I was only lonely."
+"I made up dark chants too, cultists. I was only lonely.",
+"Is there a chosen one among you? Then we must duel!",
+"I won't let the dark have one single person today!",
+"Dawn Breaking Chop! It works best before breakfast!",
+"Chant louder! I want a worthy battle song!",
+"Step into the light, all of you! There's room!",
+"They truly believe. So do I, and I believe in us!",
+"Your shadows don't scare me!"
 ],
 "woman": [
 "Cease your dark ritual! I've come to ruin it!",
 "Is it me you want to sacrifice? I knew I was special!",
-"The darkness sealed in my left hand beats yours, cultists!"
+"The darkness sealed in my left hand beats yours, cultists!",
+"I know a dark destiny when I see one. Turn back!",
+"Ritual Scattering Whirlwind! Hold on to your candles!",
+"If something rises from below, I get to fight it!",
+"Your prophecy forgot about me!",
+"Doubt your master, cultists! It only takes one brave question!",
+"Evil Eye, be blind! I've waited years to say that!",
+"Stay close, squad! My spirit wards off curses!"
 ]
 },
 "foes/Demons": {
 "man": [
 "Demon Toppling Headbutt! No, wait, they've got horns.",
 "Over here, demons! I'm the one you were warned about!",
-"The big lads laughed at my battle stance. You won't, demons!"
+"The big lads laughed at my battle stance. You won't, demons!",
+"The pit sent its strongest? Good! So did we!",
+"Roar at me, demons! I've been roared at by my aunt!",
+"Strength without honour is nothing, brutes!",
+"All my press-ups were for this moment!",
+"Does anyone down there speak of me yet?",
+"My knees say run. My soul says charge!",
+"No demon passes while I'm breathing!"
 ],
 "woman": [
 "Come, horned fiends! Your fated rival is here!",
 "Back below with you! Crimson Gate Slam!",
-"Leave the angriest demon to me. I've trained for that one!"
+"Leave the angriest demon to me. I've trained for that one!",
+"Bigger demons have fallen in my dreams! Dozens of them!",
+"Abyss Sealing Stomp! Stay down there where you belong!",
+"I'm not trembling! That's my aura warming up!",
+"They said a heroine needs patience. Today I need fury!",
+"Are you the best the pit has? I was promised a warlord!",
+"When they charge, shout with me! Courage spreads!",
+"Your rage is mighty, fiends! My cause is mightier!"
 ]
 },
 "foes/Devils": {
 "man": [
 "I've practised my signature for years, devils. You're not getting it!",
 "Truth Flame Palm! Now say something honest, devils!",
-"Bow all you like, fiends! I won't bow back!"
+"Bow all you like, fiends! I won't bow back!",
+"No bargain you offer could match my friends, devil!",
+"Silver Tongue Tying Strike! I'll aim for the chin!",
+"Why so polite, devils? Fight me like proper villains!",
+"I want to win this honestly, or not at all!",
+"Smile while you can, fiends!",
+"What would a devil pay for a hero? I'm only curious!",
+"I refuse! Whatever it is, I refuse!"
 ],
 "woman": [
 "Keep your bargains! I'll earn my glory myself!",
 "Contract Shredding Claw! I cut my nails, but it still works!",
-"Don't offer me a legend of my own, devil. I might listen."
+"Don't offer me a legend of my own, devil. I might listen.",
+"I see through your courtesy, fiends! It's my second sight!",
+"Your sweetest lie can't bend my will! Try one!",
+"Oath of Iron! I swear no oaths today! Except that one!",
+"I already have a destiny, devils. I don't need yours!",
+"Flattery won't work! Though you may call me mighty.",
+"Once I'd have signed anything to be special. Not now!",
+"Draw your weapons, devils, not your papers!"
 ]
 },
 "foes/Dragons": {
 "man": [
 "Behind me, everyone! I was born for dragons!",
 "Tell my brother I didn't run from a dragon!",
-"So that's what dragons smell like. Magnificent!"
+"So that's what dragons smell like. Magnificent!",
+"Scale Splitting Comet! I've saved that name since boyhood!",
+"Breathe deep, mighty one! I'm not afraid of your flame!",
+"If it takes flight, I'm jumping on!",
+"My hands are sweating with destiny!",
+"I promised myself I'd never run from this. I'm staying!",
+"Save some of that fire for me!",
+"Hide behind something stone, friends! I'll keep it busy!"
 ],
 "woman": [
 "Finally! Breathe your fire on me, not on them!",
 "I've drawn this battle a hundred ways. I win in most.",
-"Frost Shield, hold! Please hold. It's mostly my arm."
+"Frost Shield, hold! Please hold. It's mostly my arm.",
+"I am your fated slayer, winged terror! Bow your head!",
+"Sky Tyrant's Fall! Everyone out from underneath!",
+"I used to roar at the chimney to practise for this!",
+"Oh, it's beautiful! Why must it be my nemesis?",
+"My whole life has been walking towards those teeth!",
+"Would you ever let a heroine ride you, great one?",
+"Aim for the belly! Every legend says the belly!"
 ]
 },
 "foes/Eldritch": {
 "man": [
 "Go back beyond the stars! This world has a defender!",
 "Inner Fortress Technique! Think of soup, everybody! Only soup!",
-"I used to draw monsters like these. Mine had fewer eyes."
+"I used to draw monsters like these. Mine had fewer eyes.",
+"I don't understand what you are! I'll fight you anyway!",
+"Look at me, friends, not at them! I'm easier to look at!",
+"Void Closing Clap! Close! Why won't it close?",
+"How many eyes? Let them all witness my courage!",
+"My mind is a locked gate! Mostly locked!",
+"I wanted a foe beyond imagining. I should've imagined smaller.",
+"Begone, nameless thing! Or I'll name you!"
 ],
 "woman": [
 "Sealed eye, open! No, close, close! It's looking back!",
 "Horrors from beyond, I'll stare you down! I may blink a lot.",
-"Tentacle Knot Technique! I'm good at knots, truly."
+"Tentacle Knot Technique! I'm good at knots, truly.",
+"I called to the stars every night. Did these things answer?",
+"Madness can't take me! I was odd before it came!",
+"Star Sealing Circle! Nobody step on my circle!",
+"Shout your own names, everyone! Loudly! Don't let it have them!",
+"You don't belong under our sky!",
+"Is it speaking to me? I refuse the call! This one, anyway!",
+"Cover your eyes and follow my battle cry!"
 ]
 },
 "foes/Ensorcelled thralls": {
 "man": [
 "Cowardly enchanter! Let these people go and fight me!",
 "Gentle Comet Tap! It's my softest move, I swear!",
-"You're not our enemies! I'll tell everyone so afterwards!"
+"You're not our enemies! I'll tell everyone so afterwards!",
+"Chain of Will, shatter! It didn't work. We'll do it by hand!",
+"I can't bear it. They never chose this battle!",
+"Fight it from inside! I'll fight it from out here!",
+"Strike me if you must, friends! I'll forgive you!",
+"Where's the coward who holds your minds?",
+"This isn't glory. It's a rescue, and that's better!",
+"Squad, gentle hands! Brave hearts!"
 ],
 "woman": [
 "Hear my voice, poor souls, and awaken! Please awaken!",
 "Spell Breaking Palm! It's only a small slap, I promise.",
-"If I'm ever enchanted, tickle me. That'll bring me back."
+"If I'm ever enchanted, tickle me. That'll bring me back.",
+"Nobody should be made a villain against their will!",
+"Dream Ending Bell! Ding! Did anyone blink?",
+"Forgive me for this, good people! I'm your rescuer!",
+"What were your names before this? I want to call them!",
+"Enchanter! Steal my mind, if you can lift it!",
+"I can see someone in those eyes. I'm coming!",
+"They'd do the same for us! Free them!"
 ]
 },
 "foes/Fae": {
 "man": [
 "Moonpetal Counter Dance! I know the steps, just not the order.",
 "Take me to your court, and let my friends go!",
-"Fair ones, your beauty won't sway me! It's swaying me a bit."
+"Fair ones, your beauty won't sway me! It's swaying me a bit.",
+"Thorn Crown Breaker! It rhymes better in the old tongue!",
+"Glamour can't fool a pure heart! Is that one real?",
+"I waited at the forest's edge all summer for you!",
+"If I vanish, I'm being heroic somewhere. Come and fetch me!",
+"Riddle me, fairies! I've been sharpening my wits since spring!",
+"I ate a strange berry once, hoping to see you!",
+"Cheat all you like, tricksters! Fate's on my team!"
 ],
 "woman": [
 "Fair folk! Have you come to crown me at last?",
 "No tricks, fairies! Face me honestly and loudly!",
-"Illusion Piercing Gaze! Everyone, stay where I can see you."
+"Illusion Piercing Gaze! Everyone, stay where I can see you.",
+"I'd make a splendid fairy queen! A much kinder one!",
+"Name your game, fair ones! I'll win it with honour!",
+"Silver Thistle Storm! Petals everywhere, just imagine them!",
+"I thought you'd be kind. All my stories had you kind.",
+"No fairy gift will buy me! Keep your crowns!",
+"Did you swap me at birth? I've always wondered!",
+"Giggle now, little tyrants! My turn comes next!"
 ]
 },
 "foes/Gargoyles": {
 "man": [
 "I knew it! I always said statues were watching me!",
 "Granite Shattering Shout! Haaa! Ow, my throat.",
-"Who woke you, stone guardians? Was it my destiny?"
+"Who woke you, stone guardians? Was it my destiny?",
+"Stone hearts, meet a burning one!",
+"Mountain Humbling Shoulder! This may hurt me more!",
+"Don't trust anything stone! Not even the doorstep!",
+"I won't crumble before you do!",
+"Were you heroes once, turned to stone? Nod if so!",
+"I've practised on walls for years! Today the walls hit back!",
+"Climb down and face me, statues!"
 ],
 "woman": [
 "Cursed stone, return to your slumber! I command it!",
 "Boulder Splitting Fist! No, I'd better use my elbow.",
-"Stay by me! No stone claw will touch you!"
+"Stay by me! No stone claw will touch you!",
+"Pebble Making Smash! I want them all very small!",
+"Your claws are stone! My will is harder!",
+"How long have you waited for a worthy foe? I've waited too!",
+"Petrify me, and I'll still be posing!",
+"I greeted every statue in town, just in case. I was right!",
+"Gravel Rain Waltz! Cover your heads, it's about to work!",
+"Can you feel the sun on you, stone ones? I hope so!"
 ]
 },
 "foes/Ghosts": {
 "man": [
 "Soul Lantern Flash! Go towards it, ghosts! It's nice there!",
 "I'm not scared! I always sleep with a candle lit!",
-"Were any of you warriors? Then I'll fight you with honour!"
+"Were any of you warriors? Then I'll fight you with honour!",
+"Your haunting ends tonight, pale ones! I've sworn it!",
+"Grave Wind Palm! It went straight through them!",
+"If I fall, I'm coming back as the loudest ghost!",
+"Did nobody remember you? I will!",
+"Your wailing shakes my ribs! Not my resolve!",
+"I held a funeral for a beetle once. I know the words!",
+"Rise against me, phantoms!"
 ],
 "woman": [
 "Restless spirits, tell me your regrets! I'll put them all to rest!",
 "Spirit Sealing Salt! Oh. I put it all on my eggs.",
-"Wail at me! I can carry your sorrow!"
+"Wail at me! I can carry your sorrow!",
+"I see you, lost ones! I've always felt I could!",
+"Twilight Farewell Slash! Go gently, and quite quickly!",
+"Don't possess my friends! I'm far roomier!",
+"Back to your rest, by my command!",
+"That chill is only destiny breathing on my neck!",
+"I sat in graveyards at midnight, waiting to meet you!",
+"Sing with me, squad! Drown out the wailing!"
 ]
 },
 "foes/Golems": {
 "man": [
 "You needn't obey anybody, golems! Choose your own destiny!",
 "Mountain Lifting Throw! Somebody get the other leg!",
-"At last, something big enough for my full power!"
+"At last, something big enough for my full power!",
+"You never tire, giants? Then we'll battle until sunrise!",
+"Even a mountain must kneel before me!",
+"Clay Heart Awakening! Did you feel anything, big one?",
+"I've dreamed of standing on a giant's shoulder, pointing at the horizon!",
+"Was I made for a purpose too? I hope so!",
+"Who carved those runes? I want mine just as grand!",
+"Crush me, and you'll get a sore foot!"
 ],
 "woman": [
 "Giant, we were fated to meet! Could you bend down a bit?",
 "Rune Erasing Thumb! Somebody lift me up there!",
-"I'll take the biggest golem! You can have its feet."
+"I'll take the biggest golem! You can have its feet.",
+"Kneel, colossus! It's the only way I'll reach your face!",
+"My will against your master's, giants! Begin!",
+"Titan Tripping Ribbon! I need someone to hold the far end!",
+"When it falls, run sideways! I'll run heroically sideways too!",
+"My fists are small! My name is enormous!",
+"Let it step towards me! I won't flinch!",
+"Could a golem carry me into battle someday? I long for that!"
 ]
 },
 "foes/Greenskins": {
 "man": [
 "One at a time, orcs! It's more dramatic!",
 "Horde Breaking Charge! Follow me! Is anyone following me?",
-"You love a good battle too, greenskins? I almost like you!"
+"You love a good battle too, greenskins? I almost like you!",
+"Thunder Drum Stomp! That got their attention!",
+"I'll fight your mightiest, and we'll be rivals forever!",
+"What a din! It's glorious!",
+"None of you hides how much you love this. I envy that!",
+"Hold the line with me, friends! Let the green tide break!",
+"Do orcs choose their heroes by shouting? I'd do well!",
+"Come, horde! My blood's singing!"
 ],
 "woman": [
 "Listen to that crowd! I've never had a crowd.",
 "Goblin Scattering Whirlwind! Stand back, I swing wide!",
-"Laugh at me, goblins! I'm used to it, and I'm still here!"
+"Laugh at me, goblins! I'm used to it, and I'm still here!",
+"I challenge the whole horde! Yes, even the ones at the back!",
+"Is that your best roar, orcs? Mine's been through training!",
+"I was always told to sit quietly. Nobody told orcs that!",
+"Cheer for whoever you like, goblins! I'll win you over!",
+"Stand back to back with me! I've always wanted to!",
+"A noble foe would bow first. I'll bow. There!",
+"Remember this face, greenskins! It belongs to your nemesis!"
 ]
 },
 "foes/Inquisitors": {
 "man": [
 "Verdict Reversing Slash! We're all free to go!",
 "People whispered about me, too. You won't touch anyone here!",
-"Put me on trial, witch hunters! I've written my speech!"
+"Put me on trial, witch hunters! I've written my speech!",
+"I am guilty of one thing, inquisitors! Being magnificent!",
+"You hunt for evil and walk right past your own!",
+"Righteous Thunder Rebuke! I'm pointing at you very hard!",
+"I wanted to join an order like yours. I'm glad I didn't!",
+"Nobody here stands accused while I'm standing!",
+"Yes, I speak in strange tongues! I invented them myself!",
+"Arrest my shadow, if you can catch it!"
 ],
 "woman": [
 "If you want a witch, inquisitors, come through me!",
 "Unjust judges! I stand for everyone you've dragged away!",
-"Blazing Innocence Stance! See? Not guilty!"
+"Blazing Innocence Stance! See? Not guilty!",
+"I do have secret powers, inquisitors! Good ones!",
+"Name my crime! I'd like it to sound impressive!",
+"False Flame Snuffer! Your pyres go out here!",
+"They once said my eyes were uncanny. I was so proud!",
+"How can you be so sure, and so wrong?",
+"I judge you, judges!",
+"Faith should make you braver than this, hunters!"
 ]
 },
 "foes/Insects": {
 "man": [
 "Hundred Leg Sweep! That's a lot of legs to sweep.",
 "Is there one on my back? Tell me bravely!",
-"That wasn't a squeal! That was my anti-spider battle cry!"
+"That wasn't a squeal! That was my anti-spider battle cry!",
+"Giant spiders! The trial every hero must endure! Why, though?",
+"Webs can't bind a burning spirit!",
+"I freed a moth once. Doesn't your kind remember me?",
+"Come, many-legged menace!",
+"I'll go first. My legs will follow shortly!",
+"Which of you is the queen? I demand an audience!",
+"If it bites me, I might gain its powers!"
 ],
 "woman": [
 "Crawling horrors! Why couldn't my great trial have fur?",
 "I always caught the bugs for everyone. Step back, I've got this!",
-"How many legs is that? Never mind, I'll fight every one!"
+"How many legs is that? Never mind, I'll fight every one!",
+"Scuttle back to your darkness, vile swarm!",
+"Silk Severing Crescent! Don't let the threads touch me!",
+"I raised a caterpillar once. I called it my apprentice.",
+"Their feet make such a horrible sound. Shout over it with me!",
+"I won't look away! I want to, but I won't!",
+"Web me up, and I'll burst out gloriously!",
+"Do your worst, mandibles!"
 ]
 },
 "foes/Mermen": {
 "man": [
 "Sea folk, do you tell tales of a chosen one too?",
 "I can't swim, but I'd still dive in for you lot!",
-"Back to the waves, fish warriors! I guard the shore!"
+"Back to the waves, fish warriors! I guard the shore!",
+"Does your king know you're fighting a legend, sea folk?",
+"Whirlpool Reversing Spin! I'm the whirlpool!",
+"I threw a bottle in the sea once. Did you read it?",
+"The tide obeys the moon, mermen! I obey nobody!",
+"Fight with me on dry ground, like rivals!",
+"Your scales shine like proper armour. I'm jealous!",
+"Plant your feet, friends! No wave moves us!"
 ],
 "woman": [
 "Warriors of the deep, your tide turns here!",
 "Sea Parting Chop! It worked in the washtub.",
-"Have you a palace down there? I'd come as a guest!"
+"Have you a palace down there? I'd come as a guest!",
+"I am the storm your sailors' songs warned you about!",
+"Pearl Lightning Thrust! It's fiercer than it sounds!",
+"I used to sing to the sea and wait for an answer.",
+"Guard the ones who can't swim! I'll guard you!",
+"Is the deep so dark that you've come looking for my light?",
+"Salt, spray and destiny! Come on!",
+"Rise, sea warriors! I want a battle worth a shanty!"
 ]
 },
 "foes/Plants": {
 "man": [
 "Secret art, Autumn Comes Early! Mind the thorns!",
 "I've trained against hedges for this!",
-"Is there a princess in there? Thorns usually mean a princess."
+"Is there a princess in there? Thorns usually mean a princess.",
+"Wicked garden, your reign is over!",
+"A thousand thorns can't pierce my conviction! A few might!",
+"Weed of Doom, be uprooted! I say it with respect!",
+"Don't grab my friends, vines! Wrestle me!",
+"Was it dark magic that woke you, or the rain?",
+"Even flowers want to fight me! It must be fate!",
+"Wither before me!"
 ],
 "woman": [
 "Crimson Petal Storm! Oh, you've got petals already.",
 "A bramble beat me when I was ten. Rematch!",
-"What are you called, toothy flower? A hero should know."
+"What are you called, toothy flower? A hero should know.",
+"I am the frost you fear, foul blossoms!",
+"I won't be tangled! I've a destiny to get to!",
+"So lovely, and so hungry. What happened to you?",
+"Cut me free if they catch me! I'll be posing bravely!",
+"Bite me, briars!",
+"I told all my secrets to a rosebush. Not one of these, I hope!",
+"Follow in my footsteps! I'll trample us a path!"
 ]
 },
 "foes/Skeletons": {
 "man": [
 "Brave soldiers, your watch is over! I'll take it from here!",
 "Did your side win? I'd want to know.",
-"I practised this on a coat stand!"
+"I practised this on a coat stand!",
+"Salute, fallen soldiers! Now have at you!",
+"Your war is over! I declare it, as a hero!",
+"No flesh, no fear! What's your secret?",
+"When I'm bones, I hope I'm still this determined!",
+"Rattle forward, warriors! I'm waiting!",
+"Did they ever sing about you? They should have.",
+"Steady, friends! We've got muscles, and they haven't!"
 ],
 "woman": [
 "Bones! Real walking bones! Get behind me, everyone!",
 "Holy Lantern Sweep! Rattle all you like, I'm not scared!",
-"Who commands you, soldiers? Tell me and I'll free you!"
+"Who commands you, soldiers? Tell me and I'll free you!",
+"Who dared wake the brave dead? I'll make them answer!",
+"Ivory Tower Topple! Aim for the knees!",
+"One more battle, soldiers! I'll make it a worthy one!",
+"Back to your graves, with full honours!",
+"Empty eyes, yet I feel you measuring me!",
+"Were you chosen ones too? Is this what happens?",
+"My bones are braver than yours! They've got me in them!"
 ]
 },
 "foes/Slavers": {
 "man": [
 "Take me instead! Then just try and hold me!",
 "Where are the keys, villains?",
-"Slavers! I've no fancy name for this move. I'm too angry."
+"Slavers! I've no fancy name for this move. I'm too angry.",
+"I'll open every cage you own! Every single one!",
+"People aren't yours to sell! I'll shout it until you hear!",
+"As a boy I swore I'd find slavers and stop them. Found you!",
+"Run, villains! I'll chase you to the world's edge!",
+"No mercy speech! You don't deserve my good one!",
+"Freedom's champion stands before you!",
+"Whoever they've taken, hear my voice! We're coming!"
 ],
 "woman": [
 "Chain Shatter Kick! Every last chain, I swear it!",
 "This is why I became a hero. People like you.",
-"If they catch me, don't pay. I'll break out heroically!"
+"If they catch me, don't pay. I'll break out heroically!",
+"You'll never put a chain on anyone again!",
+"Shackle Melting Glare! I mean this one with all my heart!",
+"Look at me, slavers! I'm the day you've been dreading!",
+"I don't want glory for this. I just want them stopped.",
+"Count your coins, cowards! They won't save you!",
+"I used to play at rescuing prisoners. This time it's real!",
+"Kneel, and give back every life you stole!"
 ]
 },
 "foes/Slimes": {
 "man": [
 "Frozen Moon Strike! Why isn't it freezing?",
 "It always begins with slimes! My legend starts today!",
-"Burn me, you jelly, not them!"
+"Burn me, you jelly, not them!",
+"Formless fiend, take a shape and face me!",
+"Jelly Parting Slash! It's closed up again!",
+"Swallow me, slime, and I'll shine from the inside!",
+"Where's its heart? A hero must strike the heart!",
+"Don't laugh, friends! This is a deadly foe!",
+"I respect you, slime! You never lose your shape! Or find it!",
+"Back, wobbling doom!"
 ],
 "woman": [
 "Heavenly Ladle Scoop! I'm still working on the name.",
 "Do slimes have a king? I'd like a word.",
-"Nobody gets swallowed today! Hold on to me!"
+"Nobody gets swallowed today! Hold on to me!",
+"Ooze of the abyss, you shall not spread!",
+"Crystal Prison! Harden! I said harden!",
+"It has no face! Where do I aim my glare?",
+"Quiver before me! Oh, you already are!",
+"Does it hurt you, being cut? I do wonder.",
+"Even the lowliest slime gets my full battle stance!",
+"Let it burn my sleeves! It won't touch my spirit!"
 ]
 },
 "foes/Soldiers": {
 "man": [
 "A whole company against me? Finally, proper odds!",
 "Send out your champion! I've got a speech ready.",
-"The recruiter said I was too loud for the ranks. Ha!"
+"The recruiter said I was too loud for the ranks. Ha!",
+"You march to orders, soldiers! I march to fate!",
+"Shield Wall Shattering Cry! Yaaah! Did a shield wobble?",
+"I don't hate you, soldiers. I simply can't lose!",
+"Where's your captain? Heroes speak to captains!",
+"I marched alone round our field for years. I was the whole army!",
+"Form up, squad! Let's look like a legend!",
+"Is your cause just? Mine is! I checked!"
 ],
 "woman": [
 "Halt, army! You face the chosen one!",
 "Falling Comet Charge! Everyone shout it with me!",
-"Would any of you rather be a hero? Come over!"
+"Would any of you rather be a hero? Come over!",
+"One heroine is worth a hundred spears! Count me again!",
+"Banner of Dawn, rise! Imagine a banner, everyone!",
+"They've drilled for this. I've dreamed for this!",
+"Lower your weapons, and I'll praise your courage!",
+"I want a salute when this is over!",
+"Let them keep in step! We'll keep faith!",
+"I never could march in time. My destiny has its own beat!"
 ]
 },
 "foes/Spirits": {
 "man": [
 "Ancient ones! Was it me you were waiting for?",
 "Spirit Seal, open! Sorry, was that rude?",
-"Could one of you live in my right arm?"
+"Could one of you live in my right arm?",
+"Ancestral Echo Strike! Forgive me, whoever's ancestors you are!",
+"Are my forefathers among you? Am I doing well?",
+"I used to leave acorns for you and ask for powers!",
+"We mean your land no harm! I give my hero's word!",
+"The air is humming! It knows my name!",
+"Lend me your strength, ancients! After this, I mean!",
+"Your anger is old. My courage is brand new!"
 ],
 "woman": [
 "Moonlit Offering Dance! I hope I've got the steps right.",
 "I've got goosebumps. Real spirits, and they're looking at me!",
-"Whatever angered you, I'll put it right."
+"Whatever angered you, I'll put it right.",
+"Great spirits, look into my soul! It's quite tidy!",
+"Sacred Wind, take my side! Any side! Just blow!",
+"Which of you is my guardian? Give me a sign!",
+"Mind your manners, squad! These are older than kings!",
+"I spoke to the river every morning. It was one of you, wasn't it?",
+"Awaken my bloodline, ancestors! I'm ready!",
+"If you're guarding this land, so am I! Must we fight?"
 ]
 },
 "foes/Tribesmen": {
 "man": [
 "One duel, me and your best, then we all go home!",
 "Roaring Mountain Stance! Ooh, my knee clicked.",
-"Do I have to wrestle somebody to join your tribe?"
+"Do I have to wrestle somebody to join your tribe?",
+"Warriors, I bring no conquest! Only my unbeatable spirit!",
+"Ancestral Drumbeat Fist! I'll keep the rhythm myself!",
+"How does your tribe choose its champion? I want to know!",
+"I drew a border round my bed once and defended it nightly!",
+"Come at me with your whole heart, tribesmen!",
+"We're not thieves! A hero never takes another's home!",
+"Such fierce eyes! I've practised for that look all my life!"
 ],
 "woman": [
 "Hear me, warriors! I'd defend my home like this too!",
 "Thunder Drum Kick! Go on, shout yours back!",
-"Tell them at your fires that I fought fairly!"
+"Tell them at your fires that I fought fairly!",
+"I honour your courage, wild ones! Now witness mine!",
+"Untamed Heart Strike! It has to come from the belly!",
+"Let me pass your trial, whatever it is! I'm ready!",
+"Don't hate them, squad! They're the heroes of their own story!",
+"If I win, call me friend of the tribe!",
+"Your land raised you strong! I can feel it!",
+"One step back, warriors, and nobody need bleed!"
 ]
 },
 "foes/Vampires": {
 "man": [
 "Dawn Breaker Flash! It works better in the mornings.",
 "My blood is cursed! Drink it and be sorry!",
-"Fiends of the night! I stayed up late training for you!"
+"Fiends of the night! I stayed up late training for you!",
+"Ancient bloodsuckers, your long night ends with me!",
+"Crimson Moon Parry! I've only practised it on gnats!",
+"Guard your necks, friends! I'll guard the rest of you!",
+"Your elegance is nothing beside my passion!",
+"Would I be a nobler sort of vampire? No! Away, temptation!",
+"I challenge the eldest! Age before glory!",
+"Too quick for my eyes! I'll fight with my instincts!"
 ],
 "woman": [
 "Silver Rose Barrier! Nobody's neck gets bitten today!",
 "Creatures of darkness, I sleep without a candle now!",
-"I used to practise being a vampire. I'm sorry I ever did!"
+"I used to practise being a vampire. I'm sorry I ever did!",
+"Don't try to charm me, night lords! My heart is armoured!",
+"Scarlet Thorn Waltz! I'll lead, vampire!",
+"My blood burns too hot for you!",
+"If I turn pale and mysterious, squad, fetch help!",
+"I'm the sunrise you forgot to fear!",
+"They move like whispers. Then I'll move like a shout!",
+"No more victims, vampires! I forbid it!"
 ]
 },
 "foes/Zombies": {
 "man": [
 "If I turn, strike me down! Do check first, though.",
 "Slow ones! I've got time for my whole speech!",
-"These frighten me. There, I've said it. Charge!"
+"These frighten me. There, I've said it. Charge!",
+"Rise no more, fallen ones! Your hero commands it!",
+"Grave Returning Push! Firm, but respectful!",
+"Shamble closer! My courage isn't going anywhere!",
+"Hold your noses and your nerve, squad!",
+"Is anyone still in there? Raise a hand! A different hand!",
+"I planned for this as a boy! I had a hideout ready!",
+"What villain did this to you? I'll avenge you all!"
 ],
 "woman": [
 "Purifying Breeze Palm! Ugh, stronger breeze. Stronger!",
 "My legs want to run. Legs, we're heroes!",
-"Keep behind me! Destiny won't let me get bitten!"
+"Keep behind me! Destiny won't let me get bitten!",
+"Poor cursed souls, I'll free you from those bodies!",
+"Eternal Rest Hammer! Goodnight, and I mean it kindly!",
+"I'll remember you as you were! I'll imagine it nobly!",
+"That smell can't defeat me! It's trying, though!",
+"They never give up. I wish they'd give up!",
+"Back into the earth, by my sacred order!",
+"Stay with me, squad! The living stand together!"
 ]
 },
 "foes/Northern Jarldom": {
 "man": [
 "Does your Jarl need a rival? I'm free most days.",
 "Round shields! I trained with a pot lid just like that.",
-"I swore to cross your frozen sea. I get seasick, though."
+"I swore to cross your frozen sea. I get seasick, though.",
+"Frozen Thunder Clap! My hands sting already!",
+"Will your poets sing of me? I'll spell my name for them!",
+"Is there a hero's hall up north? I'd like a seat!",
+"Form your shield wall! I've dreamed of leaping over one!",
+"I stood in the snow all night once to grow stronger!",
+"Ho, sons and daughters of winter!",
+"Send me home on a longship if I fall! Burning, of course!"
 ],
 "woman": [
 "Avalanche Heel Drop! Watch your toes, Northerners!",
 "Have any of you fought a sea serpent? Tell me after!",
-"Throw your best axe, Northerner! I'm not moving!"
+"Throw your best axe, Northerner! I'm not moving!",
+"Glacier Cleaving Cry! Mind the splinters!",
+"Do you give warriors grand names up there? I need a second one!",
+"Your axes sing of battle! Let me join the chorus!",
+"I grew up on sagas like yours. I always played the hero!",
+"Bang your shields for me! I want a proper entrance!",
+"Cold hands, burning heart! Have at you!",
+"Has your Jarl ever met a chosen one?"
 ]
 },
 "foes/Western Kingdom": {
 "man": [
 "I waited years for a knight to pick me. Look now!",
 "Archers, aim at me! I'm the loud one!",
-"I challenge your finest knight! Do I throw a glove?"
+"I challenge your finest knight! Do I throw a glove?",
+"Castle Toppling Thrust! Imagine I'm taller!",
+"Honour binds us both, Westerners! Let's fight beautifully!",
+"I knighted myself with a broom! It still counts!",
+"Who outranks a chosen one? Nobody, I think!",
+"Lower your visors! My glory may dazzle you!",
+"Does your king need saving from anything?",
+"For honour! You can shout it too, we'll share!"
 ],
 "woman": [
 "Knights! At last, somebody who'll do the bow properly!",
 "They made me play the lady in the tower. Never again!",
-"Radiant Gate Crash! Raise your shields, I'll wait!"
+"Radiant Gate Crash! Raise your shields, I'll wait!",
+"Ranks mean nothing to fate, Westerners!",
+"Rose Lance Charge! I'll be my own horse!",
+"I recited the knight's vows every night until I knew them!",
+"May the truest heart win! It's mine, I'm certain!",
+"Is rescuing people still part of your code, knights?",
+"Salute me, and I'll salute you back!",
+"Arrows can't pierce my resolve! Everyone else, take cover!"
 ]
 },
 "foes/Eastern Empire": {
 "man": [
 "Not even a gasp? I did the whole pose!",
 "Silent Lotus Palm! I know, I shouted it.",
-"My old teacher begged me to stand still like that."
+"My old teacher begged me to stand still like that.",
+"Perfect discipline, meet boundless passion!",
+"Jade Mountain Breaker! Did my foot look right?",
+"Is there a hidden master among you? There's always one!",
+"I meditated under a waterfall once. I caught a cold.",
+"Guard of the Empire, I'll make you remember this battle!",
+"Don't let their silence shake you, squad! I'll fill it!",
+"I bow to your training! Now face my instinct!"
 ],
 "woman": [
 "Nine Heavens Flurry! I can only do four so far.",
 "Calm, me. Calm like them. No, I can't! Charge!",
-"I'll make one of you smile before this ends!"
+"I'll make one of you smile before this ends!",
+"You've drilled a thousand forms! I invent mine on the spot!",
+"Falling Plum Blossom Kick! It's supposed to be graceful!",
+"I long to fight that beautifully. I'll fight loudly instead!",
+"Nobody moves before they do! Except me! I can't wait!",
+"I balanced on fence posts for a year to become like you!",
+"Under that calm, your hearts are racing! Admit it!",
+"Empire, you've met your first storm!"
 ]
 },
 "foes/Southern Isles": {
 "man": [
 "Great Tidal Crash! I can't actually swim, mind.",
 "Finally, a foe as loud as me!",
-"Raiders! Does your treasure map say anything about me?"
+"Raiders! Does your treasure map say anything about me?",
+"Raiders of the sun, your voyage stops at me!",
+"Harpoon Catching Hand! I'd better use both!",
+"Does every island have a legend? I could be yours!",
+"I built a raft to find your isles. It reached the duck pond.",
+"Sing while you fight, sailors! I'll take the chorus!",
+"Curved swords, straight courage! Come!",
+"Nothing of ours goes aboard your ship, raiders!"
 ],
 "woman": [
 "Sea Dragon Uppercut! You must've seen a sea dragon, surely?",
 "I named my bathtub after a warship. Fear me, sailors!",
-"Go and raid the wicked! I'll even come along!"
+"Go and raid the wicked! I'll even come along!",
+"Monsoon Spinning Blade! Duck, friends! It spins both ways!",
+"I'd have made a fearsome pirate, if I weren't so righteous!",
+"Your sun made you bold! My destiny made me bolder!",
+"Swear on the sea you'll fight me fairly!",
+"Is there a lost temple on your islands? I need to know!",
+"Raise your voices, squad! We can't be outshouted by sailors!",
+"I kept a shell by my bed, listening for adventure!"
 ]
 },
 "foes/Wolfkin Tribes": {
 "man": [
 "Lone Wolf Fang! Er, no offence meant.",
 "Hunt me, wolves! Leave the others out of it!",
-"Can you smell my hidden strength from there?"
+"Can you smell my hidden strength from there?",
+"Which of you leads the hunt? I challenge you!",
+"I'm nobody's prey, hunters!",
+"Form a circle, friends! They'll try to split us up!",
+"You'd never leave one another. That's a hero's way!",
+"Could an outsider ever join your pack? One with a destiny?",
+"Your ears heard me coming! Good! I wanted them to!",
+"Chase me, and I'll lead you into legend!"
 ],
 "woman": [
 "A pack! I've got one too, you know. Right here!",
 "Your ears are noble, wolfkin! I had to say it.",
-"Nobody gets picked off while I breathe!"
+"Nobody gets picked off while I breathe!",
+"Hunters, tonight's moon belongs to me!",
+"Silver Fang Reversal! I learned it from a stray!",
+"I was always picked out as the odd one. Then I found my pack!",
+"Howl for me, wolfkin! I'll answer!",
+"Do you hunt heroines? How bold of you!",
+"Your noses can't sniff out my next move! Neither can I!",
+"I'll wear you out, hunters! My spirit never tires!"
 ]
 },
 "foes/Catfolk Bazaar": {
 "man": [
 "My honour's not for sale! My lunch might be.",
 "I bought a magic ring at your bazaar. It's gone green!",
-"Midnight Shadow Step! Don't laugh, cats, I'm still learning."
+"Midnight Shadow Step! Don't laugh, cats, I'm still learning.",
+"Nine Lives Countdown! That's one! Stand still for two!",
+"Come out of the shadows and fight like heroes!",
+"I'm far too noble to be tricked! What was that?",
+"I tried walking like a cat for a month. I respect you!",
+"Quick paws won't save you!",
+"Sharpen your claws, cats! I want a duel on the rooftops!",
+"I'd never haggle over a friend's life, Bazaar! Never!"
 ],
 "woman": [
 "What's a hero worth at your Bazaar? Be honest, cats!",
 "I see you sneaking, cats! I think I do!",
-"Keep your knives off my friends' backs!"
+"Keep your knives off my friends' backs!",
+"Knives of the Bazaar, I am beyond your means!",
+"Whisker's Breadth Dodge! It should be that close!",
+"Sly ones, meet the most honest blade alive!",
+"No haggling, cats! Justice has one price!",
+"Were you hired against me in particular? I'd be honoured!",
+"They'll come from behind! I'll face backwards!",
+"Hiss at me, and I'll hiss back!"
 ]
 },
 "foes/Elven Woods": {
 "man": [
 "Wise elves, is there a prophecy? Does it mention my elbows?",
 "Which of you guards the sacred sword? I'm here for it!",
-"Whispering Gale Strike! Sorry, trees."
+"Whispering Gale Strike! Sorry, trees.",
+"Proud wardens, one day your songs will include me!",
+"Thousand Leaf Cyclone! I'll sweep up afterwards!",
+"Your silence speaks! It says you're impressed!",
+"Loose your arrows! I shall stand here nobly! Briefly!",
+"We mean no harm to your woods! I swear on my name!",
+"Druids, do the trees know who I am?",
+"Face me, ageless ones!"
 ],
 "woman": [
 "Starlight Arrow Catch! I've never actually caught one.",
 "I'm not playing a game, elves. I mean every word!",
-"Come out, wardens! I won't hurt your trees!"
+"Come out, wardens! I won't hurt your trees!",
+"Elves, have you ever seen a destiny burn this brightly?",
+"Moonbough Breaking Kick! No real boughs, I promise!",
+"They're so graceful. I'll be glorious instead!",
+"I made up my own elvish. May I try it on you?",
+"Look for the glint of an arrow, squad! Trust your hero!",
+"You've watched many heroes pass. Watch this one stay!",
+"Your pride against mine, wardens!"
 ]
 },
 "foes/Dragon Throne": {
 "man": [
 "Scale Piercing Comet! I've waited years to shout that one.",
 "Your lord is next! After a little sit down.",
-"Scaled ones, why serve a hoard? Serve justice with me!"
+"Scaled ones, why serve a hoard? Serve justice with me!",
+"Guards of the hoard, I've come for honour, not gold!",
+"Throne Shaking Uppercut! I'll need a little jump!",
+"You have horns and I have destiny! It's even!",
+"I wore a saucepan with horns to look like you!",
+"Your loyalty's splendid! I only wish your lord deserved it!",
+"Bring out your captain, dragonkin! I'll kneel to nobody!",
+"Your lord will hear me from here!"
 ],
 "woman": [
 "Real horns! Real scales! Oh, I'm so happy!",
 "Everyone said I'd end up a dragon's lunch. Watch me!",
-"Heavenly Horn Splitter! Only the tips, I promise."
+"Heavenly Horn Splitter! Only the tips, I promise.",
+"Dragonkin, I was born to face you! Look proud of me!",
+"Ember Crown Strike! Aim high, everyone! Higher!",
+"Does your lord fear a chosen one? Is that why you're here?",
+"I begged the moon for scales! I still check my elbows!",
+"They tower like gates. Then I'll be the battering ram!",
+"I could have served beside you, if your lord were just!",
+"Flare your nostrils all you want!"
 ]
 },
 "foes/Orc Horde": {
 "man": [
 "Strongest orc, to me! I had two breakfasts for this!",
 "Mountain Splitting Roar! Ooh, my throat.",
-"You'll take nothing while I stand here!"
+"You'll take nothing while I stand here!",
+"Tusk Rattling Haymaker! I'm swinging from the heart!",
+"Is taking things all you dream of, orcs? Dream bigger!",
+"I was the smallest in every fight. I still stood up!",
+"Let them come, squad! We'll break them like a wave!",
+"Your strength is glorious! Use it for good!",
+"Want my courage, orcs? You can't carry it!",
+"Hear that roar? They've noticed me!"
 ],
 "woman": [
 "Louder, orcs! I can't hear your war cry!",
 "Titan Toss! Somebody help me lift one!",
-"I've never once run from a bully, orcs!"
+"I've never once run from a bully, orcs!",
+"Orcs, you've raided your way to the wrong heroine!",
+"Who's the strongest here? Wrong! It's me!",
+"Everything you've stolen, I'll win back! I swear it!",
+"I want to earn a horde's respect! Starting with yours!",
+"They once said I fought like an orc. I was thrilled!",
+"Could you lift a friend as gladly as you lift plunder?",
+"Charge me, Horde! I'm wide awake!"
 ]
 },
 "boss/Bandits": {

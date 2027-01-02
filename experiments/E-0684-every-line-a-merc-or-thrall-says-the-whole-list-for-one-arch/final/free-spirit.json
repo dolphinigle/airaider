@@ -851,432 +851,936 @@
 "man": [
 "You make travelling a misery. I take that personally.",
 "I've slept in ditches with better company than you.",
-"Let folk travel in peace, can't you?"
+"Let folk travel in peace, can't you?",
+"No road belongs to you. Not one.",
+"Somebody like you took my boots once. I walked home barefoot.",
+"Try wandering instead. You'd still get to sleep outdoors.",
+"I used to share my fire with any stranger. You spoiled that.",
+"Let us by, and we'll all enjoy the day. Why not?",
+"Watch the sides, friends. Robbers love a hedge.",
+"Who knows? They might step aside. Ask them once."
 ],
 "woman": [
 "You're why everyone told me not to travel alone.",
 "All that open country, and you chose robbing people?",
-"Pay you to pass? Never."
+"Pay you to pass? Never.",
+"Waiting by one road all day? How do you bear it?",
+"I'll still talk to strangers. You won't cure me of it.",
+"Because of you, people stay at home. I hate that.",
+"Do outlaws have to obey a chief? That's not very free.",
+"Spread out, everyone. Don't let them herd us.",
+"Know any good shortcuts? I'm asking before we start.",
+"I hid from your sort in a barley field once. All night."
 ]
 },
 "foes/Beasts": {
 "man": [
 "Easy now. We're only crossing your patch.",
 "Which way's the wind? They'll have our scent.",
-"I've slept rough near your sort. We managed fine."
+"I've slept rough near your sort. We managed fine.",
+"No fences, no masters. I know how you feel.",
+"Is there a good stream near here? You'd know.",
+"I followed tracks like those once, just to see where they went.",
+"You go over that hill, we'll go over this one. Why not?",
+"I hope they've got somewhere better to be.",
+"Who knows what upset them? I'd growl too, if I were crowded.",
+"I'll give you the whole valley. Just let us through."
 ],
 "woman": [
 "You get to live out here always? I'm a bit jealous.",
 "Nobody's putting one in a cage. I mean it.",
-"Shoo! Go and be wild over there!"
+"Shoo! Go and be wild over there!",
+"Did we walk into your home? Sorry. I never look.",
+"Oh, listen to them. Nobody ever taught them to be quiet.",
+"Keep moving, but gently. No sudden dashes.",
+"Go on, the whole country's yours. Pick another bit!",
+"I'd hate to be the one who tames you.",
+"Something howled near my camp once. I howled back all night.",
+"Who knows, they may get bored and leave. I would."
 ]
 },
 "foes/Celestials": {
 "man": [
 "With wings like those, I'd be over the sea by now.",
 "Don't you tell me where I belong, feathers.",
-"Keep looking up, everybody. I usually do anyway."
+"Keep looking up, everybody. I usually do anyway.",
+"What's the weather like above the clouds?",
+"I don't take orders from up there either.",
+"You flew all this way just to scold us?",
+"I've never kept a holy day. I never know what day it is.",
+"Come down and walk with us a while. Why not?",
+"Stern lot. Has the wind never made you laugh?",
+"If I end up in heaven, I'm not staying in."
 ],
 "woman": [
 "I'm not kneeling. Not for anybody.",
 "Is heaven fenced in? I've always wondered.",
-"I've slept under your sky for years. Nobody complained."
+"I've slept under your sky for years. Nobody complained.",
+"Do they let you fly wherever you like?",
+"I've been told to behave by better than you.",
+"Get under something! They can't dive through a roof.",
+"You've seen every road from above, and you're still cross?",
+"I'll be good some days. Who knows which?",
+"They all look so sure of the way. I never ask it.",
+"I used to wish on lights in the sky. Was that you?"
 ]
 },
 "foes/Constructs": {
 "man": [
 "Rain would rust them. Come on, clouds!",
 "Same steps, over and over. I'd go mad.",
-"Is it muddy anywhere? Let's get them stuck."
+"Is it muddy anywhere? Let's get them stuck.",
+"Not one of them ever had a day off.",
+"Wander about a bit. Let's see if they can follow.",
+"I worked beside a machine for one morning. Then I left.",
+"They'll never once stop to look at a view.",
+"Lead them uphill. Metal must be heavy to carry.",
+"Do you even know there's a world out here?",
+"Listen to that clanking. I miss birds already."
 ],
 "woman": [
 "I can't stand ticking. It's like being late.",
 "Zigzag! I bet they only know straight lines.",
-"Nobody inside? Good. I shan't feel bad, then."
+"Nobody inside? Good. I shan't feel bad, then.",
+"If I ever get that regular, wake me up.",
+"Nobody asked them if they wanted to fight.",
+"Turn round and walk the other way! Just once! Why not?",
+"I was told to be steady. Steady like that? No, thanks.",
+"What happens if you get lost? Do you just stop?",
+"Who knows what they'll do? They do, sadly.",
+"Don't keep time with them. Be as messy as you like."
 ]
 },
 "foes/Cultists": {
 "man": [
 "Do they let you out for fresh air?",
 "You could just go, you know. Today. Run!",
-"A preacher tried to keep me too. I climbed out."
+"A preacher tried to keep me too. I climbed out.",
+"Do you all have to believe the same thing every morning?",
+"Keep your dark. I've got a whole sky.",
+"Does your god ever let you sleep in?",
+"Nobody tells me what's coming. I like not knowing.",
+"Keep the door behind us open, somebody. I mean any door.",
+"I walked with pilgrims once. They sang. You lot just mutter.",
+"Who knows what's true? Not them, and they'd kill for it."
 ],
 "woman": [
 "Come out with us! We've hardly any rules.",
 "They never wonder about anything. That scares me.",
-"Don't you dare pick me for your altar."
+"Don't you dare pick me for your altar.",
+"Don't stare at me like that. I'm not joining.",
+"Who was the last one of you to say no?",
+"I met a friend on the road who joined something like this.",
+"If any of you want to leave, walk behind me.",
+"So many rules, and all of them gloomy.",
+"I pray to nobody and sleep beautifully. Try it. Why not?",
+"Who knows what they've called up? Let's not stay to see."
 ]
 },
 "foes/Demons": {
 "man": [
 "Go round them, not at them.",
 "Is it always hot down there? No breeze at all?",
-"You want me to stand still and trade blows? No thanks."
+"You want me to stand still and trade blows? No thanks.",
+"You came up all this way and never looked at the flowers?",
+"I'm quick, and I'm leaving whenever I like.",
+"Get them chasing us. They'll tire before I do.",
+"First time up here? Try the hills. They're lovely.",
+"There's room up here for everybody. Why spoil it?",
+"Keep some open ground behind you, friends.",
+"My legs say run. I usually listen to them."
 ],
 "woman": [
 "Stay loose, everyone. Don't let them pin you.",
 "Is fighting all you do? Don't you ever wander?",
-"Honestly, I'd rather be up a tree."
+"Honestly, I'd rather be up a tree.",
+"No sky at all down there? I'd be angry too.",
+"Don't block them, just drift aside. Let them stumble past.",
+"All that strength, and nowhere nice to go.",
+"I'm frightened. I'm staying anyway, and that's my own choice.",
+"Who sent you? You don't have to do it, you know.",
+"I want to be miles from here by supper. Who's coming?",
+"Be a leaf, everybody. Nobody ever punched a leaf."
 ]
 },
 "foes/Devils": {
 "man": [
 "I won't promise my friends next week. You've no chance.",
 "Keep your offer. I like my pockets empty.",
-"Don't let them talk. I nearly like them."
+"Don't let them talk. I nearly like them.",
+"For ever? I can't even say yes to Thursday.",
+"What would you give me? I've already got the whole road.",
+"Keep walking if they call your name.",
+"Tear up all your contracts and go fishing. Why not?",
+"Who knows what I'll want tomorrow? You can't bargain with that.",
+"I've slipped off from politer hosts than you.",
+"I don't owe anybody anything. It's a lovely feeling."
 ],
 "woman": [
 "However long your contract is, it's too long.",
 "Does anyone ever get out of your bargains?",
-"Don't sign. I don't even sign inn books."
+"Don't sign. I don't even sign inn books.",
+"Is there a chain in it somewhere? There usually is.",
+"Anyone who signs, I'm stealing the paper back.",
+"A man offered me a house once. I ran from that, too.",
+"Don't even say maybe to them. I say it too often.",
+"You can't sell me freedom. I've got it already.",
+"Poor things, counting what everybody owes. Go for a walk!",
+"Give everyone their names back. Just for fun. Why not?"
 ]
 },
 "foes/Dragons": {
 "man": [
 "How far have you flown? Have you seen the ice?",
 "I'd love a river to jump in about now.",
-"All that sky, dragons, and you picked here?"
+"All that sky, dragons, and you picked here?",
+"I'd never sit on gold if I could fly.",
+"Scatter, friends! It can't breathe on all of us.",
+"I watched one cross the moon once. I didn't sleep after.",
+"What do the clouds feel like? Quick, tell me.",
+"You little ones, do you get to leave when you want?",
+"Who knows how this ends? I'm glad I saw a dragon.",
+"Stay out of the dry grass, everybody."
 ],
 "woman": [
 "Oh, you're gorgeous. Please don't burn me.",
 "Would you ever carry a rider? Just over the mountains?",
-"Duck behind something, quick, before they breathe!"
+"Duck behind something, quick, before they breathe!",
+"I left home hoping I'd see one of you.",
+"Does the whole world look small from up there?",
+"You could live on any mountain. Which one's the best?",
+"Somebody told me dragons were just stories. Ha!",
+"Let's both go our own way. Why not?",
+"If it takes off, get under cover. Don't stand and gaze.",
+"All that treasure to guard. You can't ever go anywhere."
 ]
 },
 "foes/Eldritch": {
 "man": [
 "Wherever that's from, I don't want to visit.",
 "I can't tell which way is north any more.",
-"Go home! Have you got one?"
+"Go home! Have you got one?",
+"I've gone past the edge of every map. Never saw this.",
+"Don't follow it anywhere. Even I wouldn't.",
+"Look at your feet, friends. Feet are good. Feet are normal.",
+"Who knows what it wants? I don't even want to guess.",
+"For once, I'd like a wall between us.",
+"I got lost in fog for days. This feels worse.",
+"Let's go and look at some cows after this. Why not?"
 ],
 "woman": [
 "I like strange places. Not this strange.",
 "My thoughts are wandering off without me.",
-"Somebody talk to me about meadows. Quickly, please."
+"Somebody talk to me about meadows. Quickly, please.",
+"I can't tell if it's near or far.",
+"Stop looking in my head. That's my place.",
+"What's the sky like where you live? No, don't tell me.",
+"I've never once wanted to go home. I do now.",
+"Hum something, anybody. Any old walking song.",
+"Who knows how many eyes? Please don't count them.",
+"It's all wrong, like a river running uphill."
 ]
 },
 "foes/Ensorcelled thralls": {
 "man": [
 "They can't even choose to run. That's horrible.",
 "Hold on. We'll try to get you loose.",
-"Think of somewhere you love! A river, a street, anywhere!"
+"Think of somewhere you love! A river, a street, anywhere!",
+"I'd sooner be locked up than have that done to me.",
+"Go gently. They didn't pick this road.",
+"You had plans today, didn't you? I'm so sorry.",
+"Just take one step your own way. Any way!",
+"I'll walk you home after, wherever it is. Why not?",
+"Who knows how long they've been held? One day's too long.",
+"Make me angry? That does it. That really does it."
 ],
 "woman": [
 "Fight it! It's your own head, not theirs!",
 "If that's ever me, please come and get me.",
-"When you're free, come and see the coast with us."
+"When you're free, come and see the coast with us.",
+"Somebody's taken their whole day away. Their whole life, maybe.",
+"Say no! Just say it! It feels wonderful!",
+"I won't hurt you if I can help it.",
+"I've been told what to think. Never like this.",
+"Who knows, a good shout might wake them. Shout!",
+"Once you're loose, go anywhere you fancy. Why not?",
+"Their feet are walking and it isn't them. I feel ill."
 ]
 },
 "foes/Fae": {
 "man": [
 "I followed pretty lights into a bog. Never again.",
 "However nice the music is, don't follow it.",
-"How long do you keep your guests? Be honest."
+"How long do you keep your guests? Be honest.",
+"I'll dance when I feel like it, not when you do.",
+"If I wander off, somebody fetch me back. Please.",
+"Is this your wood? You might put up a sign.",
+"I picked a flower once, and the path disappeared. Was that you?",
+"A game? Why not? No, wait. I take that back.",
+"Who knows what year it'd be when they let us go?",
+"You live by moonlight and still have a court? What a shame."
 ],
 "woman": [
 "People used to say I was one of yours.",
 "I'd dance with nearly any stranger. Not you lot.",
-"Watch for mushroom rings, everybody."
+"Watch for mushroom rings, everybody.",
+"I looked for you every summer. I thought you'd be kinder.",
+"Do you have to bow to somebody? Even you?",
+"I nearly said yes to them just now. Hold my sleeve.",
+"You play with people, and you never let them go home.",
+"Let's just share the woods. Why not?",
+"Laugh all you like. I'm leaving when I please.",
+"I slept on a fairy hill once. My hair was all knots."
 ]
 },
 "foes/Gargoyles": {
 "man": [
 "All those years stuck in one spot. I'd be furious.",
 "You can move now! Go and see something!",
-"I've sheltered from the rain under faces like yours."
+"I've sheltered from the rain under faces like yours.",
+"First day on your feet, and you want a fight?",
+"Keep dancing about. They've had no practice at walking.",
+"What did you watch, all that time? Birds, I hope.",
+"I can't stand still for a minute. How did you manage?",
+"Go and find the sea. Why not? You've waited long enough.",
+"Nobody ever carve me, please. I'd hate it.",
+"Don't get backed against a wall. Walls might join in."
 ],
 "woman": [
 "Mind your toes. Stone feet don't look where they're going.",
 "I was always told to sit still as a statue. Ha!",
-"Don't trust any statue. Even little ones."
+"Don't trust any statue. Even little ones.",
+"Does the rain feel nice, or don't you notice?",
+"You're free now! Why are you still guarding things?",
+"I'd have climbed down years ago and never gone back.",
+"They wanted me settled in one place. Look how that ends!",
+"I always pat statues when I pass. I may stop.",
+"Who knows which ones are still asleep? Tread softly.",
+"So many pigeons, and you never once got to chase them."
 ]
 },
 "foes/Ghosts": {
 "man": [
 "What's keeping you here? Can we untie it?",
 "That chill isn't the wind, is it?",
-"I camped in a graveyard. They were quieter there."
+"I camped in a graveyard. They were quieter there.",
+"You can walk through walls, and you're still here?",
+"Come along with us as far as the crossroads. Why not?",
+"When I go, don't wait for me to haunt you.",
+"Tell me where you wanted to go. I'll go there for you.",
+"Don't let them drift in behind us.",
+"I'm sorry you ran out of summers.",
+"No body to carry, no boots to mend. And still so sad."
 ],
 "woman": [
 "Are you lost? I get lost all the time.",
 "Aren't you curious where you'd go next? I would be.",
-"Haunting the same old spot forever... I'd wail too."
+"Haunting the same old spot forever... I'd wail too.",
+"The wind could carry you anywhere. Let it!",
+"Did you leave something undone? I leave everything undone. It's fine.",
+"Brr. I want sunshine on my face after this.",
+"My gran's stories said ghosts can't cross running water.",
+"Was it a good life? Did you get about much?",
+"Spread out, and keep talking so I can hear you.",
+"Forget the old house. Try a hilltop. Why not?"
 ]
 },
 "foes/Golems": {
 "man": [
 "I'd sooner be clay in a riverbank than that.",
 "People keep telling me to be solid. Like that?",
-"Big as a barn, and never been anywhere."
+"Big as a barn, and never been anywhere.",
+"Your maker isn't looking. Slip away!",
+"I get tired, and I'm glad. That's when I stop and look.",
+"Lead them round in circles. They won't complain.",
+"I don't want to be that useful to anybody.",
+"Rub out those runes and see what they do. Why not?",
+"No use waiting for them to tire. Keep light on your feet.",
+"Somebody dug up a good hillside to make those."
 ],
 "woman": [
 "Say no! Just try it, it's lovely!",
 "Somebody says march and you march? Every time?",
-"Skip out of reach. Those hands are heavy."
+"Skip out of reach. Those hands are heavy.",
+"Whoever gave you legs should've let you use them.",
+"I'd have made you a garden to walk in.",
+"Is there any little bit of you that wants to wander?",
+"Don't try to hold them. You can't hold a landslide.",
+"I was called lazy all my life. Look at the other choice.",
+"I'm glad nobody made me for a reason.",
+"Duck under, dance past, don't stop to admire them."
 ]
 },
 "foes/Greenskins": {
 "man": [
 "I bet they can hear you on the coast!",
 "Do you lot camp out? Where's good?",
-"Don't let them crowd me. I need elbow room."
+"Don't let them crowd me. I need elbow room.",
+"You didn't plan this either, did you? I can tell.",
+"I'd travel with you lot for a day. One day.",
+"Fine, a scrap, and then we all go our ways.",
+"Which way did you come? Is the road any good?",
+"No drill, no tidy lines. I can't help liking that.",
+"Fight us, then share a fire with us. Why not?",
+"Too much noise for me. I'm leaving straight after."
 ],
 "woman": [
 "You'd be great fun round a campfire. Shame about this.",
 "Yes, I'm shouting too! It feels wonderful!",
-"I came out here for some quiet, you know!"
+"I came out here for some quiet, you know!",
+"I want to laugh like that. Right from the belly.",
+"At last, somebody who didn't wait for a good reason!",
+"Do you have a home, or do you just roll along?",
+"Let them rush past us. They won't look where they're going.",
+"My mother would say I've found my own sort.",
+"You woke up and fancied a fight. I fancied a swim.",
+"If I get carried off by that crowd, shout for me."
 ]
 },
 "foes/Inquisitors": {
 "man": [
 "A man with no address always gets the blame.",
 "I'm not going in any cell. Not for you.",
-"Take a day off. Go and paddle in something."
+"Take a day off. Go and paddle in something.",
+"I did nothing today. Is that the crime?",
+"You've walked every road in the land and only looked for sinners.",
+"I can't tell you where I was last week. I honestly can't.",
+"Don't explain yourselves to them. Just keep moving.",
+"I worship a good breeze. Put that in your book.",
+"Let people be odd. Why not? It doesn't hurt you.",
+"Nobody here has to prove anything to you."
 ],
 "woman": [
 "Yes, I talk to the moon. What of it?",
 "Nobody ties me up. Nobody.",
-"Don't you ever have doubts, even on a lovely morning?"
+"Don't you ever have doubts, even on a lovely morning?",
+"I live how I like. That's what really bothers you.",
+"I picked herbs by the roadside and somebody shouted witch.",
+"Who asked you to go round checking on everyone?",
+"I'll say I'm sorry when I am. I'm not.",
+"You'd lock up the wind if you could catch it.",
+"Look at me properly. Do I seem wicked to you?",
+"I left one village for whispers like yours. I'm not leaving today."
 ]
 },
 "foes/Insects": {
 "man": [
 "I've shared my blanket with smaller ones. Much smaller.",
 "And I was going to nap in the grass...",
-"All those legs! Think how far you could go."
+"All those legs! Think how far you could go.",
+"I sleep on the ground. I'm rethinking that.",
+"Look up as well, friends. Some of them may climb.",
+"Do any of you sing at dusk? I like the ones that sing.",
+"We're not food! We're only wandering through!",
+"What do they eat when there's no traveller about?",
+"Something's crawling up my back. Please say it isn't.",
+"Turn over a log and live under it. Why not?"
 ],
 "woman": [
 "I'll be shaking out my bedroll for a month.",
 "Go and find some enormous flowers, will you?",
-"Bees I like. You, I'm not sure about."
+"Bees I like. You, I'm not sure about.",
+"I lie in long grass all summer. Was I near those?",
+"Can any of them fly? I'd be jealous and terrified.",
+"Go on, there's a whole forest floor for you!",
+"I let a beetle ride on my sleeve all day. A little one.",
+"Get round the side of them. They're all front.",
+"Be butterflies instead. Why not? I'd sit and watch.",
+"I don't mind how you look. I mind the biting."
 ]
 },
 "foes/Mermen": {
 "man": [
 "You've got the whole sea. What's wrong with it?",
 "What's it like out past the last island?",
-"Draw them inland. They'll hate it."
+"Draw them inland. They'll hate it.",
+"I've followed rivers all the way down to your front door.",
+"Does the sea have roads? I'd love to walk one.",
+"I only paddle, I promise. I never go past my knees.",
+"Take the next tide out. Why not? It's going your way.",
+"I slept in an upturned boat for a month. Best bed I've had.",
+"What's it like when a storm goes over your heads?",
+"No fences in the sea, and you still want more?"
 ],
 "woman": [
 "I'd swap you my legs for a week.",
 "Any shore in the world, and you picked a fight here?",
-"Would you show me a shipwreck, after this?"
+"Would you show me a shipwreck, after this?",
+"I float on my back for hours. Was that rude?",
+"Can you hear rain from down there?",
+"You can go round the whole world without a boat!",
+"Keep them off their feet, if they've got feet.",
+"Nobody owns the beach. Let's share it. Why not?",
+"I ran away to sea, you know. I got as far as the harbour.",
+"I keep a shell by my bed. I'll give it back."
 ]
 },
 "foes/Plants": {
 "man": [
 "Even the brambles have gone wandering? Good for them.",
 "I panic when I'm tangled. Cut me out fast.",
-"I'll never nap beside a hedge again."
+"I'll never nap beside a hedge again.",
+"You've got feet now. Don't waste them on us.",
+"That's what happens when nobody keeps a path open.",
+"Keep walking. Stand still and they'll grow over you.",
+"Which of you has berries? I'm only asking.",
+"I always sleep under the nearest tree. I'll have to ask first.",
+"Go and find a sunny bank to sit on. Why not?",
+"Thorns on both sides is no way to travel. Spread out!"
 ],
 "woman": [
 "Don't let them wrap round you. Stay loose.",
 "Let me by, flowers. I won't pick any.",
-"I've napped in meadows for years. Nothing bit me!"
+"I've napped in meadows for years. Nothing bit me!",
+"You finally got out of the flowerbed! Be happy!",
+"I blow dandelion seeds everywhere. Are you cross about that?",
+"I never could keep a potted plant. I kept leaving.",
+"Stay out of the thick of it, everybody. Find a clearing.",
+"Is it rain you want? I want some too.",
+"They grab because they can't bear you leaving. I've met people like that.",
+"I still think you smell wonderful. Is that a trick?"
 ]
 },
 "foes/Skeletons": {
 "man": [
 "How far did they march you, soldiers?",
 "Don't bury me in a row. Somewhere windy, all right?",
-"You're dismissed, bones! Off you go!"
+"You're dismissed, bones! Off you go!",
+"Nobody's paying you any more. Walk off!",
+"I dodged the army. I'd be standing with you otherwise.",
+"Is there a road you remember? Take that one home.",
+"They don't need sleep or supper. We do. Let's be quick.",
+"Knock them apart and let the wind have them.",
+"I hope you had some good days before the war.",
+"Listen to that rattle. I'll hear it all the way home."
 ],
 "woman": [
 "Did nobody let you go home, soldiers?",
 "The war's over, bones. Go and see the sea.",
-"Still following orders, even dead? That frightens me."
+"Still following orders, even dead? That frightens me.",
+"Who won, in the end? Did it matter?",
+"You were somebody before you were a soldier. Remember that bit.",
+"I'd like to be flowers afterwards. Just flowers.",
+"Did you get to see anything nice on the march?",
+"Let the grass have you. Why not? It's soft.",
+"I'm going to live so much after this. All week.",
+"Don't get hemmed in. There's always more bones than you think."
 ]
 },
 "foes/Slavers": {
 "man": [
 "I spent one night locked in a cellar. Never again.",
 "How many never got home because of you?",
-"I walk alone a lot. I've hidden from your sort."
+"I walk alone a lot. I've hidden from your sort.",
+"You see a traveller and think of money. That's rotten.",
+"I won't walk away from this one. I usually would.",
+"What did you tell yourself the first time?",
+"I'd die in a cage. I mean that. I'd just stop.",
+"Let everybody go, and start running. Why not?",
+"I've met folk who got away from you. They still can't sleep indoors.",
+"You'll never own so much as my shadow."
 ],
 "woman": [
 "No ropes. Not on me, not on anyone.",
 "Who's got the keys? I want every key.",
-"Whoever you've caught, I'm opening the door."
+"Whoever you've caught, I'm opening the door.",
+"Nobody belongs to anybody. How is that hard?",
+"A girl from my road didn't come home. Was that you?",
+"If they take me, I'll run. And I'll run again.",
+"Break the wagons, break the locks, break all of it.",
+"You could've had any life. You chose this.",
+"Show me your hands, slavers. Empty. Now let everybody loose.",
+"I sleep under open sky because of people like you."
 ]
 },
 "foes/Slimes": {
 "man": [
 "Does it dry up in the sun? I hope so.",
 "Give it room. Lots of room.",
-"It just goes wherever it fancies. I almost like it."
+"It just goes wherever it fancies. I almost like it.",
+"Look at that. No bones, no plans, no worries.",
+"Which end's the front? It can't have decided.",
+"I drink from puddles. I'm going to look harder first.",
+"Ooze off and find a nice pond. Why not?",
+"Poke it from far away, and be ready to hop.",
+"It just takes in whatever it meets. I used to travel like that.",
+"Spoil a good meadow, would you? Get off the grass!"
 ],
 "woman": [
 "Shut up inside one of them? No. Not me.",
 "No bare feet near that slime, please.",
-"Trickle off downhill, slime. We won't follow."
+"Trickle off downhill, slime. We won't follow.",
+"It wobbles so nicely. I do wish it didn't burn.",
+"Did you start as rain? You should've stayed rain.",
+"If anybody gets stuck, we all pull. Agreed?",
+"It doesn't want anything but lunch. That's nearly peaceful.",
+"Let's get to high ground and let it slide past. Why not?",
+"No shape, no name, no home. And I thought I was free.",
+"Has it got frogs in there? Let the frogs out!"
 ]
 },
 "foes/Soldiers": {
 "man": [
 "Fall out, all of you! Go fishing!",
 "All day staring at the neck in front? Poor things.",
-"I'll take the edge. Too many elbows in there."
+"I'll take the edge. Too many elbows in there.",
+"Somebody's drawn you a map. Mine's always blank.",
+"Come at them crooked. They've only practised straight.",
+"Who do you miss? Go and see them. We won't tell.",
+"I took the coin and gave it back by noon.",
+"We've got no quarrel with you. Do you have one with us?",
+"Break step, just for today. Why not?",
+"I can't walk in time with anyone. I've tried."
 ],
 "woman": [
 "Does anyone in that line want to wander off?",
 "A recruiter wanted me. I went out the window.",
-"Who decides when you lot can sit down?"
+"Who decides when you lot can sit down?",
+"Are you allowed to pick your own bed?",
+"I bet one of you writes poems. Go and do that.",
+"All that polish, and you'll only get rained on.",
+"If I had to salute every morning, I'd weep.",
+"Don't stand and face them. Run about, make them turn.",
+"Step out of line and breathe. Why not? It's nice here.",
+"Somebody a long way off wants this. They should've come themselves."
 ]
 },
 "foes/Spirits": {
 "man": [
 "Which of you minds the crossroads? I owe you thanks.",
 "I whistle when I pass your stones. Do you hear?",
-"Go back to the wind, spirits."
+"Go back to the wind, spirits.",
+"I leave a bit of bread wherever I camp. Was it enough?",
+"We only want the path. The land's all yours.",
+"I've drunk from your springs all my life. Thank you for that.",
+"Were you wanderers too, old ones? Somebody must've been.",
+"Take me for a long run over the hills. Why not?",
+"Is it the new fences? I don't like them either.",
+"I'd like to be a spirit of somewhere breezy."
 ],
 "woman": [
 "Was that you, singing in the wind at night?",
 "Please, ancestors, don't ask when I'm settling down.",
-"Let us by, old ones. We're not staying."
+"Let us by, old ones. We're not staying.",
+"Are you the reason I always find my way?",
+"Don't shout at them. Would you shout at a mountain?",
+"Could I be a hare when I'm dead? Is that allowed?",
+"I don't pray, but I do say good morning to trees.",
+"Calm down, and I'll sit and listen all night. Why not?",
+"I left the old ways at home. I didn't mean you.",
+"Has somebody hurt your woods? Tell us. We'd help."
 ]
 },
 "foes/Tribesmen": {
 "man": [
 "Point us to the path and we'll be gone.",
 "You don't bother with fences, do you? I like that.",
-"They'll know every short cut. Watch behind us."
+"They'll know every short cut. Watch behind us.",
+"I didn't see a border. I never do.",
+"Nobody rules you from a castle. Good. Stay that way.",
+"Show me how you live out here. I'd really like that.",
+"Let's sit down and share some bread first. Why not?",
+"They were here before us. I don't feel right about this.",
+"I move on every time. You won't even find my ashes.",
+"I left my people. You'd die for yours. I do wonder."
 ],
 "woman": [
 "I don't want land. I'd only wander off it.",
 "Could I come back as a guest, some summer?",
-"You know every hill here. I envy you that."
+"You know every hill here. I envy you that.",
+"Which stars do you steer by? Mine might be different.",
+"I'd have run off to join you when I was younger.",
+"Don't trample anything. It might matter to them.",
+"Could we just swap songs instead? Why not?",
+"Somebody wronged you before we came. I can hear it.",
+"I don't believe in yours and mine. You clearly do.",
+"Be ready to bolt, all of you. They're fast over rough ground."
 ]
 },
 "foes/Vampires": {
 "man": [
 "Have you seen the whole world by now? Was it good?",
 "I sleep with my window open. Not tonight.",
-"Don't invite me in. I won't come."
+"Don't invite me in. I won't come.",
+"I'd spend for ever walking. You spend it indoors?",
+"Stay out in the open. They like corners.",
+"You must've seen some wonderful summers, back before.",
+"Don't look for them where they were. They've moved.",
+"Take up stargazing. Why not? You've got the hours.",
+"So that's why the birds went quiet.",
+"Do you still get hungry for plain bread and cheese?"
 ],
 "woman": [
 "No sunny mornings at all? I couldn't bear it.",
 "Forever's too long for me, thanks.",
-"I'm seeing the sunrise tomorrow, bloodsuckers. Stay back."
+"I'm seeing the sunrise tomorrow, bloodsuckers. Stay back.",
+"They're lovely to look at. That's how they get you.",
+"I hitched a ride with a pale stranger. I got off early.",
+"You can't make me one of you. I'd never stay put.",
+"Come and watch the dawn with me. Why not?",
+"I like my heart going thump. It's good company.",
+"Do you miss the smell of warm hay?",
+"Bite me and you'll only get restless feet."
 ]
 },
 "foes/Zombies": {
 "man": [
 "Don't let one hold on to you. Shake it off!",
 "I've passed tanneries in midsummer. This is worse.",
-"I'll lead a few astray. I'm good at that."
+"I'll lead a few astray. I'm good at that.",
+"If I end up like that, push me in a river.",
+"We can outwalk them. Let's not get cornered, that's all.",
+"Where were you all off to, before?",
+"Poor souls. They should be under a nice tree by now.",
+"I'm breathing in the next field, not this one.",
+"Lie down, have a rest. Why not? You've earned it.",
+"It's the shuffling I can't stand. Pick up your feet!"
 ],
 "woman": [
 "Stay upwind of them, everybody.",
 "Did you get lost on your way home, loves?",
-"They can't turn quickly. Dance round them!"
+"They can't turn quickly. Dance round them!",
+"You had a favourite place. I hope somebody still goes there.",
+"Leave gaps between us. We'll need room to slip through.",
+"I want to jump in a cold lake after this.",
+"Don't go quiet on me, anyone. I want living voices.",
+"I've woken up in a field feeling like that.",
+"I'd sooner be ash on the wind than that.",
+"Oh, that smell. I want mint. Handfuls of mint."
 ]
 },
 "foes/Northern Jarldom": {
 "man": [
 "Is it true your sky turns green at night?",
 "Those axes come down hard. Jump sideways!",
-"I'm not proud, northerners. I'll happily step aside."
+"I'm not proud, northerners. I'll happily step aside.",
+"I've always meant to go north. I got distracted by spring.",
+"What's a jarl do if you just say no?",
+"I'd love to sleep on a deck under your stars.",
+"You came all this way by water? Well done, honestly.",
+"Is there anywhere up there nobody's set foot?",
+"I'd never manage your winters. I'd be off by autumn.",
+"Proud folk don't back off. We might have to."
 ],
 "woman": [
 "Where do your longships go in summer? Take me!",
 "Is the north as wide as people say?",
-"Don't run at the shields. Drift round the side."
+"Don't run at the shields. Drift round the side.",
+"Snow up to the roof? Where do you all walk?",
+"I wanted to stow away on a longship. I still might.",
+"Do you get homesick, or do you love being off?",
+"Your winters must make you mad for spring.",
+"Let them roar. We'll be round behind by then.",
+"Let's race instead. First to the next hill. Why not?",
+"I've heard your sagas. They always leave out the scenery."
 ]
 },
 "foes/Western Kingdom": {
 "man": [
 "I've slept in your ditches, knights. Very comfortable.",
 "I haven't got a rank. Can we still fight?",
-"I'd have lasted one morning as a squire."
+"I'd have lasted one morning as a squire.",
+"Let your horses go. They'd love it.",
+"Honour's fine. Does it let you lie in?",
+"Knights want somebody to charge at. Don't be there.",
+"Your castles are best from a distance, at sunset.",
+"Foot soldiers, this isn't your quarrel. Go and pick apples!",
+"Loosen a buckle and stroll with us. Why not?",
+"I don't serve a crown. I don't even own a hat."
 ],
 "woman": [
 "How do you sleep with the drawbridge up?",
 "Archers! Scatter, and don't run straight.",
-"Do you choose where you ride, knights?"
+"Do you choose where you ride, knights?",
+"I was meant to curtsey to people like you. I climbed trees.",
+"How many people are above you? It sounds tiring.",
+"I'd have let down the drawbridge and gone dancing.",
+"Get in close. Long lances need a long run.",
+"Duel? No, thank you. I might leave halfway through.",
+"Call in sick tomorrow, all of you. Why not?",
+"I'm nobody's lady and nobody's servant. It suits me."
 ]
 },
 "foes/Eastern Empire": {
 "man": [
 "So calm. I only get like that beside a river.",
 "One of you, wave at me. Go on!",
-"Don't let them set the pace. Dawdle, then dash."
+"Don't let them set the pace. Dawdle, then dash.",
+"Do they ring a bell for you to blink?",
+"I left before breakfast. You probably planned this for a month.",
+"Your roads are so straight. I missed the bends.",
+"I can't read what they're thinking. Stay loose.",
+"Sit under a willow and let the empire wait. Why not?",
+"I respect it. I'd wither in a week, but I respect it.",
+"Somebody stamped my hand at your gate. I washed it off."
 ],
 "woman": [
 "Guards, when did you last get rained on for fun?",
 "Do something they haven't practised. Anything!",
-"I crossed your Empire without papers. Lovely plums!"
+"I crossed your Empire without papers. Lovely plums!",
+"Is anybody in there bored? Just blink.",
+"They learned this step by step. I'm making mine up.",
+"Don't line up opposite them. That's what they want.",
+"I'd muddle your whole parade just by joining in.",
+"Take your shoes off and wander in the grass. Why not?",
+"Were you good at this, or just told to be?",
+"I hope you get one whole day with nothing in it."
 ]
 },
 "foes/Southern Isles": {
 "man": [
 "Warm nights all year! What are you doing here?",
 "They'll come in like a squall. Hold on!",
-"Tell me where the wind's best, sailors."
+"Tell me where the wind's best, sailors.",
+"I'd trade you my whole winter for one of your beaches.",
+"You go where the wind blows? Me too. We should be friends.",
+"How many islands are there? Has anybody been to all of them?",
+"I'd sail with you. I wouldn't raid with you.",
+"Don't get hooked, friends. I'd hate being dragged.",
+"Drop anchor and have a swim with us. Why not?",
+"Your life sounds perfect, apart from the robbing."
 ],
 "woman": [
 "Any room aboard for me, after this?",
 "Mind the harpoons. I won't be reeled in.",
-"Sailors! Now I'm missing the sea."
+"Sailors! Now I'm missing the sea.",
+"I want to sleep in a hammock. Is it nice?",
+"Is it true you steer by the birds?",
+"You had the whole warm sea and got bored?",
+"I'd make a dreadful pirate. I'd give it all back.",
+"Bring your drums next time and I'll dance.",
+"Sway when they swing. Like standing on a boat.",
+"Let's call it a draw and go fishing. Why not?"
 ]
 },
 "foes/Wolfkin Tribes": {
 "man": [
 "People call me a lone wolf. They've never met wolves.",
 "How far do you roam in a night?",
-"They've got our scent already. No use creeping about."
+"They've got our scent already. No use creeping about.",
+"I'd love a nose like yours. Every breeze would be a story.",
+"Don't scatter too far. They'll pick one of us.",
+"Do you follow one leader? Even on a full moon?",
+"I've crossed your tracks for years. I always felt safer.",
+"Let's run together and forget this. Why not?",
+"Never turn and run from a pack. It hurts me to say it.",
+"The woods would be dull without you lot."
 ],
 "woman": [
 "Do any of you wolves go off alone sometimes?",
 "I've dozed off to your howling. I liked it.",
-"Would a pack mind if I came and went?"
+"Would a pack mind if I came and went?",
+"Which of you strayed the furthest? I want to meet that one.",
+"I'd wag, if I had a tail. All the time.",
+"I'm no good at packs. I'm trying, with this lot.",
+"Watch behind. The one you see isn't the one hunting you.",
+"Race you to the river, wolves! Why not?",
+"Is there a howl that just means hello?",
+"You can smell that I'm nervous. Fine. I am."
 ]
 },
 "foes/Catfolk Bazaar": {
 "man": [
 "I'm not buying, cats. I'd only have to carry it.",
 "What are the rooftops like at night?",
-"Eyes up! Cats drop in from anywhere."
+"Eyes up! Cats drop in from anywhere.",
+"The sunset's free, cats. Doesn't that bother you?",
+"I come and go like a cat. You should like me.",
+"I got lost in your market for two days. Happily.",
+"They'll want us looking the wrong way. Look everywhere.",
+"Curl up somewhere warm, cats. Why not? It's a nice day's work.",
+"I can't be bribed. I'd forget what I agreed to.",
+"Soft feet, sharp knives. Listen hard, friends."
 ],
 "woman": [
 "I own nothing worth pinching, cats. Have a look!",
 "Cats never ask where I've been. I like that.",
-"Don't shake on anything. Cats remember a bargain."
+"Don't shake on anything. Cats remember a bargain.",
+"Cats shouldn't have bosses. It isn't natural.",
+"I followed a cat all day, to see where it went.",
+"Dangle something shiny. Why not? It might work.",
+"I'd love your balance. I fall out of trees.",
+"I give things away, cats. Does that make you itch?",
+"Can you nap anywhere? I can. We've that in common.",
+"Don't chase one. It's leading you to the others."
 ]
 },
 "foes/Elven Woods": {
 "man": [
 "I whistled in your woods once. Somebody shot my hat.",
 "Can a wood really belong to somebody?",
-"I don't carry a map, elves. Was that your border?"
+"I don't carry a map, elves. Was that your border?",
+"You've had centuries. Did you visit anywhere else?",
+"The birds fly in and out of your woods. Shoot them too?",
+"I'll leave by the way I came, if I can find it.",
+"Zigzag from trunk to trunk, friends. Give them nothing to aim at.",
+"Open the woods for one day. Why not? People would love them.",
+"I've nodded off against your oldest oak. I felt so looked after.",
+"Being proud for that long must make your neck ache."
 ],
 "woman": [
 "I only camped under your trees, elves. I lit no fire.",
 "Stay moving! Elves don't miss.",
-"Could I see the far side of your woods?"
+"Could I see the far side of your woods?",
+"It's so beautiful where you live. Why are you so cross?",
+"I hum when I walk. I expect you heard.",
+"Do you remember when these hills had no name?",
+"I'd never fence off a forest. I'd want everyone in it.",
+"Come down and get your feet muddy. Why not?",
+"They were watching us for miles. I felt it.",
+"Be a bit careful of the saplings, everybody."
 ]
 },
 "foes/Dragon Throne": {
 "man": [
 "Tell your lord the gold's safe. It's too heavy for me.",
 "What would you do with a day off, guards?",
-"Duck under the horns and come up behind."
+"Duck under the horns and come up behind.",
+"I've got one coin. I'd give it to get past.",
+"I serve whoever I like, for as long as I like.",
+"They're big. Let's be quick and elsewhere.",
+"Throw the gold in the air. Why not? Just for fun.",
+"I'd feel sick, sleeping next to that much treasure.",
+"Were you born to this, or did you get a choice?",
+"Your lord's got a hoard. Have you got a single free morning?"
 ],
 "woman": [
 "Can any of you fly? I'd be so jealous.",
 "Guarding one chair all your life? Come outside!",
-"Scales must be lovely in the rain."
+"Scales must be lovely in the rain.",
+"Does your lord count it every night? How sad.",
+"I've never bent the knee. It doesn't seem to bend.",
+"Have you seen the sea shine? That beats gold.",
+"Did dragons really raise you? Did they let you roam?",
+"Nothing I love would fit in a hoard.",
+"Don't get stuck in a doorway with one of them.",
+"I'd give that whole hoard away by teatime."
 ]
 },
 "foes/Orc Horde": {
 "man": [
 "Have the road, orcs. I'll find another one.",
 "Let them charge. I'll be somewhere else by then.",
-"I'd share a bonfire with you, orcs. Not a tent."
+"I'd share a bonfire with you, orcs. Not a tent.",
+"I travel light, orcs. You'd be robbing a breeze.",
+"Where's the horde off to next? I'll go the other way.",
+"You could be anywhere by now, orcs. Somewhere with waterfalls.",
+"Does a horde stop to look at things? It should.",
+"Let them get tired shouting. Why not? We've got all day.",
+"I've seen a valley after you'd been through. It was so quiet.",
+"I don't want to be strong. I want to be let alone."
 ],
 "woman": [
 "You're louder than thunder, orcs. I like thunder.",
 "Have my blanket, orcs. You can't have me.",
-"I'd like a big hill between us and them."
+"I'd like a big hill between us and them.",
+"Can an orc leave the horde? Just wander off one morning?",
+"Stamp like that in the rain, orcs. It's wonderful.",
+"I'd be squashed in a horde. I need air round me.",
+"Get them running downhill. They won't be able to stop.",
+"Want something? Ask me. I nearly always say yes.",
+"I feel very small. Small can slip through gaps.",
+"I've hidden in a hayloft while your lot went past."
 ]
 },
 "boss/Bandits": {

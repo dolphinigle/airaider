@@ -19,7 +19,7 @@ internal abstract partial class RoomPanel : SidePanel
     protected RoomPanel(KitTools kit, Key<BuildingKind> building, Line name, int tier, string picture, WorkSumView? sum, Action closes, Action<Key<BuildingKind>> inside) : base(kit, picture, Line.Of("kit/close"), closes)
     {
         (_kit, _building, _inside) = (kit, building, inside);
-        Rows.AddChild(Row(new TierBanner(tier, 34), new Words(kit, name, TextSize.Heading, Weight.Heavy) { Ink = Colours.OnDark, GivesWay = true, SizeFlagsHorizontal = SizeFlags.ExpandFill }));
+        Rows.AddChild(Row(new TierBanner(tier, 34), new Words(kit, name, TextSize.Heading, Weight.Heavy) { IsSign = true, Ink = Colours.OnDark, GivesWay = true, SizeFlagsHorizontal = SizeFlags.ExpandFill }));
         if (sum is null) return;
         HBoxContainer line = Row(new Icon(kit, sum.Skill is { } skill ? Signs.Of(skill.Key) : Signs.Numbers + "manpower", sum.Skill?.Name), Number(Numbers.Exact(sum.Work)), Number(Numbers.Times(sum.Effectiveness)), Number("="),
             new Icon(kit, Signs.Numbers + "work", null), Number(Numbers.Exact(sum.Output)));

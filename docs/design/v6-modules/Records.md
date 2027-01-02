@@ -227,7 +227,7 @@ None of them is a home step.
 
 **Nothing told twice:** the report leaves out what the paper tells (2134).
 
-**Who says what of a week:** each row of the comments has a moment, a rank and conditions: `A` says it (named by nothing: anybody here), `B` is whom it is about and never says it. The highest rank first, by chance among the same rank; nobody speaks twice, and no moment is heard twice. What is so without a fact (no work, a good running low) is asked as the week closes. A thing with small news is left to the paper, with its comment. *(Claude's:)* 1 point of Morale or Terror in a week is worth a word (v5 `P.ai.moraleSwing`); `week/news` has no row: the week's event has its own comment on the front.
+**Who says what of a week:** each row of the comments has a moment, a rank and conditions: `A` says it (named by nothing: anybody here), `B` is whom it is about and never says it. The highest rank first, by chance among the same rank; nobody speaks twice, and no moment is heard twice. What somebody said in last week's report they don't say again in this one (*Claude's*: in a company of two or three it was the same remark every week). What is so without a fact (no work, a good running low) is asked as the week closes. A thing with small news is left to the paper, with its comment. *(Claude's:)* 1 point of Morale or Terror in a week is worth a word (v5 `P.ai.moraleSwing`); `week/news` has no row: the week's event has its own comment on the front.
 
 > *Test:* seven things happen, one is a level: first who is held back by Morale, then the level, a healing, a better skill; four people.
 

@@ -51,7 +51,7 @@ internal sealed partial class EnemyPopup : Control
         float top = Whole.Y - Shade;
         AddChild(new ColorRect { Color = Colours.Shade with { A = .74f }, Position = new(0, top), Size = new(Splash, Shade), MouseFilter = MouseFilterEnum.Ignore });
         AddChild(new Words($"{_enemy.Level}", TextSize.Title, Weight.Heavy) { Ink = Colours.Picked, Align = HorizontalAlignment.Center, Position = new(Edge, top + 22), Size = new(76, 56) });
-        AddChild(new Words(name, TextSize.Title, Weight.Heavy) { Ink = Colours.OnDark, GivesWay = true, Position = new(Edge + 92, top + 14), Size = new(Splash - 2 * Edge - 92, 54) });
+        AddChild(new Words(name, TextSize.Title, Weight.Heavy) { IsSign = true, Ink = Colours.OnDark, GivesWay = true, Position = new(Edge + 92, top + 14), Size = new(Splash - 2 * Edge - 92, 54) });
         string fights = _kit.Book.Say(_enemy.Class);
         string rank = _enemy.Rank == Rank.Normal ? fights : $"{_kit.Book.Say(Line.Of(_enemy.Rank == Rank.Boss ? "enemy/boss" : "enemy/elite"))} · {fights}";
         AddChild(new Words(rank, TextSize.Strong, Weight.Bold) { Ink = Colours.OnDark, GivesWay = true, Position = new(Edge + 92, top + 66), Size = new(Splash - 2 * Edge - 92, 36) });
@@ -92,7 +92,7 @@ internal sealed partial class EnemyPopup : Control
     private float Rows(Line head, Seq<FactView> facts, float down)
     {
         if (facts.Count == 0) return down;
-        AddChild(new Words(_kit, head, TextSize.Heading, Weight.Heavy) { Position = new(Left, down), Size = new(Wide, 40) });
+        AddChild(new Words(_kit, head, TextSize.Heading, Weight.Heavy) { IsSign = true, Position = new(Left, down), Size = new(Wide, 40) });
         float wide = (Wide - 12) / 2;
         foreach ((int at, FactView fact) in facts.AsEnumerable().Index())
             AddChild(new FactRow(_kit, fact, new(wide, High), fact.Is is { } thing ? () => _kit.Asks(thing) : null) { Position = new(Left + at % 2 * (wide + 12), down + 44 + at / 2 * (High + 8)) });

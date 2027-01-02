@@ -37,7 +37,7 @@ public sealed partial class WoodenBoard : Pressable
         DrawTextureRect(_board, box, false, light);
 
         // Between the two wolves; a longer word in another language gets smaller.
-        Font font = Type.Of(Weight.Heavy);
+        Font font = Type.Sign();
         float room = Size.X * Across;
         int size = (int)TextSize.Heading;
         while (size > (int)TextSize.Small && font.GetStringSize(_words, fontSize: size).X > room) size--;

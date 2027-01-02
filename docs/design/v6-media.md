@@ -91,7 +91,7 @@ Tiers 5 and 6 have outside pieces but no rooms (C1 of [v6-todo.md](../v6-todo.md
 | **Voices of the envoys; what enemies cry and how they fall; grunts at the curios** | 18 voices, 612 clips; 23 kinds, 74 recordings; 12 | Ogg | small | `A/sound/cry`, `fall`; the envoys: E-0770 | the last envoys' clips (B39) | [voices.md](voices.md) section 11 |
 | **Music that plays** | 623: 394 at home, 180 in quests, 38 victories, raids | Ogg, 48 kHz, two channels, about 171 kbit/s | 2,135 | `A/apps/game/music` | names (part 5) | `library.json`, `CREDITS.txt` |
 | **Music that doesn't play** | 165 exploration pieces (1837), 5 raid pieces in no list | the same | 605 | the same | leave out | |
-| **Fonts** | Merriweather, Old Standard | TTF, free licence (OFL) | under 2 | `A/apps/game/fonts` | nothing | |
+| **Fonts** | Merriweather, Grenze, Old Standard | TTF, free licence (OFL) | under 2 | `A/apps/game/fonts` | nothing | |
 | **The list of effects** | 59 kinds, attacks, weather, states, traits, items | JSON | 0.04 | [particles.json](particles.json) | one scene a kind (C42) | itself |
 
 ### In the folders, but not in v6
@@ -510,7 +510,7 @@ Paper drawings, building woodcuts, relics and the pictures of the next tier have
 
 - **505 sounds** of the older set: interface, footsteps, weather, fight outcomes. Picked by the designer; they stay. Its `units.json` and `work.json` belong to v5's looks and go.
 - **Enemies' cries and falls** are sound effects: `v6/sound/cry` and `fall`, 23 kinds (point 4120).
-- **Fonts:** only Merriweather and Old Standard. JetBrains Mono, Source Sans 3, Spectral SC and the emoji font are v5's.
+- **Fonts:** only Merriweather, Grenze (4465) and Old Standard. JetBrains Mono, Source Sans 3, Spectral SC and the emoji font are v5's.
 
 ### Licences that need a credit
 

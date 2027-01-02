@@ -851,432 +851,936 @@
 "man": [
 "I own three things. Come and try.",
 "Check their packs after. Bandits hoard food.",
-"I've been robbed by hungrier than you."
+"I've been robbed by hungrier than you.",
+"I ate out of ditches. Never robbed anyone.",
+"Where's your lookout, bandits?",
+"You picked poor people to rob.",
+"Bandits. Watch the ditches.",
+"Spot a way off this road. Just in case.",
+"I'd sooner starve than rob with you.",
+"I've slept in robbers' caves. Damp, all of them."
 ],
 "woman": [
 "I sleep in my boots because of you.",
 "Not one crust, bandits.",
-"Let the runners go. Roads are hard enough."
+"Let the runners go. Roads are hard enough.",
+"When did you last eat, bandits?",
+"Thieves. I'd sooner meet wolves.",
+"I hid from your kind for weeks.",
+"Drop it all and walk. I'd let you.",
+"Their camp will have a back way.",
+"Nothing on me worth dying for, robbers.",
+"You won't last a winter at this."
 ]
 },
 "foes/Beasts": {
 "man": [
 "Easy, beast. I'm mostly gristle.",
 "Back to back. Let them circle.",
-"I've shared a cave with worse."
+"I've shared a cave with worse.",
+"One bit me once. I bit back.",
+"Guard your throats.",
+"Waste nothing after. Hide, fat, bones.",
+"They're not getting my supper.",
+"I won't be eaten. Not after everything.",
+"I've nowhere to run to either, beasts.",
+"Arm up. Let it bite that, not your face."
 ],
 "woman": [
 "Don't run. Running makes you supper.",
 "Shout. Make yourselves big.",
-"I've slept up trees because of your sort."
+"I've slept up trees because of your sort.",
+"They'll pick the weakest. Don't look it.",
+"I followed a pack once. Ate their scraps.",
+"Mind your ankles.",
+"Go on, find a rabbit. We're trouble.",
+"There's a week of stew in that lot.",
+"I'd let them go, if they'd let us.",
+"Bites go bad. Wash them straight after."
 ]
 },
 "foes/Celestials": {
 "man": [
 "Where were you when I was starving?",
 "Heaven never sent me so much as soup.",
-"Not today, angels."
+"Not today, angels.",
+"I stole bread once. Is that it?",
+"Get under something. They'll come from above.",
+"Wings. We won't outrun those.",
+"Can angels bleed? We'll find out.",
+"Go back up. It's safer there.",
+"They'll have to land some time. Wait.",
+"Snow comes from up there too, angels. Thanks."
 ],
 "woman": [
 "Bright as snow. Squint.",
 "Get them on the ground. I'm good there.",
-"Judge me after a winter outdoors."
+"Judge me after a winter outdoors.",
+"Don't kneel. You'll not get up again.",
+"I did what I had to, angels.",
+"Watch for shadows. They'll swoop.",
+"Those feathers would stuff a good mattress.",
+"No mercy? I'm used to that.",
+"You had it warm up there. Why leave?",
+"I've buried kinder folk than you."
 ]
 },
 "foes/Constructs": {
 "man": [
 "Jam the gears. Anything will do.",
 "Save me a spring. Good for snares.",
-"Metal dents. Hit it again."
+"Metal dents. Hit it again.",
+"They won't tire. Let's finish this early.",
+"Can they climb? I'd like to know.",
+"That much metal would buy a winter's food.",
+"Do they stop when we're dead?",
+"Get them in mud. They'll stick.",
+"Got caught in a trap once. Hate gears.",
+"Never hungry. Lucky things."
 ],
 "woman": [
 "They don't even shiver. I'm jealous.",
 "Tip them over. See if they get up.",
-"I don't trust things that can't bleed."
+"I don't trust things that can't bleed.",
+"No good begging this lot.",
+"I'd make a stove out of one.",
+"Watch how they turn. Then get behind.",
+"They don't want to live. I do.",
+"Noisy things. At least they can't sneak.",
+"I've seen frost snap iron. They'll break.",
+"Nobody get caught underneath one."
 ]
 },
 "foes/Cultists": {
 "man": [
 "You'd die for that? I wouldn't.",
 "Watch their sleeves. Knives live there.",
-"Those robes would make good blankets."
+"Those robes would make good blankets.",
+"Does your god feed you, at least?",
+"I've slept in dark places. Nobody spoke.",
+"If something answers them, we run.",
+"I'm not going on any altar.",
+"Go home, cultists. Eat something.",
+"They're not afraid to die. I don't like that.",
+"I've eaten with madmen. Never joined them."
 ],
 "woman": [
 "I only ever prayed for dry wood.",
 "When you were ill, did your god come?",
-"You could just live, you know."
+"You could just live, you know.",
+"I've been desperate. Never that desperate.",
+"They won't run. Plan for it.",
+"Any candles after, I'm having them.",
+"Your dark doesn't bother me. I've lived there.",
+"Don't listen. Just breathe and hit.",
+"Do they fast on purpose? Fools.",
+"I walked out on worse company, cultists."
 ]
 },
 "foes/Demons": {
 "man": [
 "Always me for the big brutes. Fine.",
 "Mind the horns. A goat taught me that.",
-"Warm down there, is it? Sounds all right."
+"Warm down there, is it? Sounds all right.",
+"I've no pride. Hit them from behind.",
+"Anyone frightened? Good. Stay that way.",
+"Broke three ribs once. Walked home.",
+"If I go down, wait. I'll get up.",
+"Their eyes are still soft.",
+"You're strong. I'm hard to finish.",
+"What do they eat down there?"
 ],
 "woman": [
 "Brutes always laugh at me first. Let them.",
 "Winter frightened me more, demons.",
-"When one drops, get clear. They land hard."
+"When one drops, get clear. They land hard.",
+"You won't be what kills me, demon.",
+"I've been thrown before. Go limp.",
+"All that muscle needs feeding. Wear them out.",
+"There's a way back down, demons. Use it.",
+"Don't let them back you into a corner.",
+"Do they ever get sick of fighting?",
+"Nobody thought I'd live this long, demons."
 ]
 },
 "foes/Devils": {
 "man": [
 "What would I sell you? My spoon?",
 "I was starving once. You should've asked then.",
-"No bargain. I've got enough."
+"No bargain. I've got enough.",
+"My soul? It's seen hard wear.",
+"Wherever they point, go the other way.",
+"Say it plainly, devil, or shut up.",
+"Everything I own, I paid for.",
+"Bow all you like. I'm watching your hands.",
+"I've shaken on a bad deal. Lost a winter's pay.",
+"Ask me for my name, devil. You'll get nothing."
 ],
 "woman": [
 "Nobody's that nice for free.",
 "Bring your contract, devil. Paper burns well.",
-"I went hungry before I'd owe anybody."
+"I went hungry before I'd owe anybody.",
+"A warm bed won't buy me, devil.",
+"Whatever they promise you, tell me first.",
+"I owe nobody. I sleep well.",
+"Nobody takes a gift from them. Nobody.",
+"I'd trust spring ice before you.",
+"Stop smiling, devil. Let's get on.",
+"I only want tomorrow. You can't sell that."
 ]
 },
 "foes/Dragons": {
 "man": [
 "Stay low. Smoke gets you before fire does.",
 "Spread out. Don't share one flame.",
-"I want a scale. Just one."
+"I want a scale. Just one.",
+"Which way's water? Remember it.",
+"I outran a forest fire once. Barely.",
+"There's a month's meat on a dragon.",
+"Get behind something that won't burn.",
+"Forget the gold. I want to get out.",
+"Not the boots, dragon. I need those.",
+"Do dragons sleep? We should've waited."
 ],
 "woman": [
 "I'd have loved that fire last winter.",
 "Been burned. It heals ugly. Stay clear.",
-"Nobody cooks me, dragon."
+"Nobody cooks me, dragon.",
+"I'm scared of fire. I'll still go.",
+"Mind the tail as well.",
+"I lived on lizards once, dragon.",
+"Count between flames. That's when we go.",
+"Anyone burned, shout. I know what helps.",
+"I've dug people out of burnt villages, dragon.",
+"Drop your pack if you must. Run light."
 ]
 },
 "foes/Eldritch": {
 "man": [
 "Hunger showed me stranger things than that.",
 "Pinch yourself hard. It helps.",
-"Could you eat that? I'd try."
+"Could you eat that? I'd try.",
+"Seen things in the snow. Never you.",
+"Anyone hears voices, tell me.",
+"Too many eyes. Poke some.",
+"Look, hit, look away. Don't stare.",
+"Where did you even crawl in from?",
+"My head hurts. I've had worse heads.",
+"Is that a mouth? Stay clear of it."
 ],
 "woman": [
 "I had a fever like this. It passed.",
 "Does it bleed? Then fine.",
-"I don't need to understand it. Just hit it."
+"I don't need to understand it. Just hit it.",
+"I talked to a rock once. For weeks.",
+"Think about bread. It helps.",
+"Shut one eye. Hurts half as much.",
+"That's wrong. All of that's wrong.",
+"Hold my arm if it gets bad.",
+"I won't dream about you. I refuse.",
+"I've been alone too long to fear voices."
 ]
 },
 "foes/Ensorcelled thralls": {
 "man": [
 "I've lost plenty. Never my own head. Poor devils.",
 "Fight it, if you can hear me.",
-"Hit the legs. They didn't choose this."
+"Hit the legs. They didn't choose this.",
+"Sorry about this. It'll bruise.",
+"I'd rather starve than be led like that.",
+"If that's ever me, sit on me.",
+"There's a way out. Hold on in there.",
+"They took nothing but your mind. Filthy trick.",
+"Get their weapons off them. Then sit on them.",
+"They'll need water first. Small sips."
 ],
 "woman": [
 "I've walked about that empty. You come back.",
 "They'll wake up cold. Save them some blankets.",
-"Nobody kills them. Knock them down."
+"Nobody kills them. Knock them down.",
+"When did anyone last feed them?",
+"I was held once. I remember the door.",
+"Use rope, if you've got it.",
+"I want whoever's holding the leash.",
+"They might not feel it. Go careful.",
+"I'll walk you home after. I know roads.",
+"You're still in there. Dig your heels in."
 ]
 },
 "foes/Fae": {
 "man": [
 "If I start smiling, hit me.",
 "Lost three days in a wood. Was that you?",
-"Pretty. So are most poison berries."
+"Pretty. So are most poison berries.",
+"If it sounds like home, it's them.",
+"Mark the way back. They'll move it.",
+"I never had time for games, fairies.",
+"Is that path real? Test it first.",
+"Laugh, then. I've starved to worse noises.",
+"I've eaten bark, fairies. Your tricks don't frighten me.",
+"Tie a rope between us. I mean it."
 ],
 "woman": [
 "If you hear me calling, don't follow it.",
 "The cold never did it for fun, fairies.",
-"Don't follow any lights. Stay by me."
+"Don't follow any lights. Stay by me.",
+"Your feasts are only leaves. I've checked.",
+"If I'm gone by morning, come looking.",
+"Step round any mushroom rings.",
+"I've no luck left to steal, fairies.",
+"Don't thank them. Don't promise. Just fight.",
+"Do you ever get hungry, fairies? Really hungry?",
+"I can't stand cruelty for fun."
 ]
 },
 "foes/Gargoyles": {
 "man": [
 "Look for cracks. Rain always finds some.",
 "Don't punch them. I've broken that hand already.",
-"Been under a rockfall. This is slower."
+"Been under a rockfall. This is slower.",
+"Any other statues about? Watch those too.",
+"I've broken stone for bread. Long days.",
+"Cover your eyes. Chips fly.",
+"Frost splits rock. Wish we had some.",
+"Rain, snow, centuries. You've done well, stone.",
+"Get them near a drop. Stone doesn't bounce.",
+"I've carried stones your size uphill, gargoyle."
 ],
 "woman": [
 "I've napped against statues. No more of that.",
 "Use the heavy end.",
-"Don't get pinned. Stone won't shift for you."
+"Don't get pinned. Stone won't shift for you.",
+"I've chewed bread harder than you.",
+"Dug through a wall once. With a spoon.",
+"Hit the same spot. Then again.",
+"Lead them somewhere soft. They'll sink.",
+"My hands will ache tonight. Fine.",
+"If they won't break, we leave. No shame.",
+"I liked you better standing still."
 ]
 },
 "foes/Ghosts": {
 "man": [
 "Nearly joined you lot. Twice.",
 "What got you? Hunger?",
-"Howl away. I've camped in louder wind."
+"Howl away. I've camped in louder wind.",
+"You can't starve any more. Be glad.",
+"If you hear your name, don't turn.",
+"Walls won't stop them. Watch everywhere.",
+"I've talked to the dead on long nights.",
+"Not ready to go see-through.",
+"I ate a dead man's rations. Was that you?",
+"Light a fire after. A big one."
 ],
 "woman": [
 "It's only a chill. Stamp your feet.",
 "My dead friends never came back angry.",
-"You had your turn. I'm having mine."
+"You had your turn. I'm having mine.",
+"Is there anyone there I knew?",
+"Breathe slowly. That cold gets in your chest.",
+"The dead never stole my food.",
+"Nobody follow them into the dark.",
+"Rest, ghosts. I would, if I could.",
+"I wore a dead woman's coat all winter. Thank you.",
+"If you're lost, ghosts, so was I."
 ]
 },
 "foes/Golems": {
 "man": [
 "Big feet. Get round behind them.",
 "No food, no rest, just orders? Grim.",
-"I've shifted boulders on an empty stomach. Come on."
+"I've shifted boulders on an empty stomach. Come on.",
+"Nobody made me obey for long, golem.",
+"One slap from that and you're done.",
+"Find a narrow gap. They won't fit.",
+"Don't hide behind walls. They'll walk through.",
+"I'm not worth your trouble, golem.",
+"Can we trip one?",
+"Golems don't get bored. We can't wait here."
 ],
 "woman": [
 "I've had masters like yours. Walk off.",
 "An avalanche missed me. So will you.",
-"Don't get stepped on."
+"Don't get stepped on.",
+"I've been worked like that. I ran.",
+"Climb on one. It can't reach its back.",
+"No use playing dead with golems.",
+"They turn like carts. Stay moving.",
+"Don't stand where it's going to fall.",
+"If you're hurt, shout early. They won't stop.",
+"I want a clear path out past those feet."
 ]
 },
 "foes/Greenskins": {
 "man": [
 "Let them shout. It wastes their breath.",
 "Shame. Goblins fed me once.",
-"Watch behind us. Goblins like behind."
+"Watch behind us. Goblins like behind.",
+"What's in your pot tonight, orcs?",
+"Mind your packs. Goblins have quick hands.",
+"Don't run from orcs. They love that.",
+"I've wintered near orcs. They snore.",
+"Drop the loudest. The rest might think again.",
+"I'd take orcs over bandits any day.",
+"Orcs fight on when they're bleeding. So watch."
 ],
 "woman": [
 "Nobody's that cheerful hungry. They've got food.",
 "Count the goblins. Then count again.",
-"Don't trade blows with orcs. Duck."
+"Don't trade blows with orcs. Duck.",
+"Orcs feed their old ones. I respect that.",
+"If it goes bad, find a goblin hole.",
+"I'm too tired for your fun, orcs.",
+"That's a lot of orcs. Don't get surrounded.",
+"I've nothing to prove, orc. Move.",
+"Could we just eat together instead, orcs?",
+"An orc pulled me out of a river, years back."
 ]
 },
 "foes/Inquisitors": {
 "man": [
 "I lived. That's not witchcraft, that's turnips.",
 "Guilty of what? Eating?",
-"I've sat in your cells. Decent straw."
+"I've sat in your cells. Decent straw.",
+"You burned a healer who fed me.",
+"Ever been wrong, hunters?",
+"I'd hide a witch from you. Gladly.",
+"I won't kneel for you, hunters.",
+"They never drop a trail. Finish it here.",
+"Hide your charms. They've hanged people for less.",
+"I slept in your chapel, hunters. You threw me out."
 ],
 "woman": [
 "I lived alone in the woods. So what?",
 "You're not tying me up, hunters.",
-"Search me, hunters. I own three things."
+"Search me, hunters. I own three things.",
+"A witch got me through a fever.",
+"I know herbs. That's all it was.",
+"Who did you come for? You can't have them.",
+"They always want names. Give none.",
+"I've run from hunters like you. Not today.",
+"Nobody gets left for them to question.",
+"They want us frightened. I'm only cold."
 ]
 },
 "foes/Insects": {
 "man": [
 "I've eaten the small kind. Crunchy.",
 "Lice were worse. Lice stayed.",
-"Tuck your trousers in. Trust me."
+"Tuck your trousers in. Trust me.",
+"Smoke shifts bees. Might shift these.",
+"Go for the feelers.",
+"There'll be a nest. I want it found.",
+"They can climb. Don't trust the walls.",
+"I've had ticks with better manners.",
+"Cover your ears tonight. Small ones crawl in.",
+"Whatever they've stored, I'm not eating it."
 ],
 "woman": [
 "One hard frost would've finished you lot.",
 "Go for the soft bit underneath.",
-"Nice shells. I could sleep under one."
+"Nice shells. I could sleep under one.",
+"I'm not being stored for winter.",
+"If your fingers go numb, tell me.",
+"Maggots cleaned my leg. I don't hate you all.",
+"I hate the way they run.",
+"Stings hurt most on the second day.",
+"What do they eat when we're not here?",
+"Bees gave me honey. What do you give?"
 ]
 },
 "foes/Mermen": {
 "man": [
 "I've nearly drowned. Didn't care for it.",
 "Go for the gills. Works on supper.",
-"Got any fish on you? I'd trade."
+"Got any fish on you? I'd trade.",
+"Which way's the tide going?",
+"I lived on limpets. Sorry if they're yours.",
+"If there's a net, cut it.",
+"Salt in a cut stings. You'll live.",
+"The sea spat me out, mermen. Ask it.",
+"They can swim home. We can't.",
+"Going in? Boots off first."
 ],
 "woman": [
 "I've drunk seawater. How do you stand it?",
 "Careful. Fins cut.",
-"Stay dry if you can. Wet kills."
+"Stay dry if you can. Wet kills.",
+"Is it our fishing you're angry about?",
+"I gutted fish for a whole winter, mermen.",
+"I held on to driftwood for two days.",
+"You've got a whole sea. Leave us land.",
+"Any shellfish after, don't waste them.",
+"If you get soaked, tell me. I'll light a fire.",
+"Go home, mermen. We'll walk away."
 ]
 },
 "foes/Plants": {
 "man": [
 "I slept in a thornbush for a week.",
 "Caught? Pull slowly. Yanking drives the thorns in.",
-"You won't take root in me, weeds."
+"You won't take root in me, weeds.",
+"Don't touch the sap. It blisters.",
+"Nettles fed me. What use are you?",
+"Dig it out, or it's back by spring.",
+"Stand on bare rock. Nothing roots there.",
+"Plants shouldn't have teeth. I don't like it.",
+"One hungry winter and I'd boil you.",
+"I'm not camping anywhere near these."
 ],
 "woman": [
 "I've eaten worse weeds than you.",
 "Thorns? That's all?",
-"Think they'll burn? We could use firewood."
+"Think they'll burn? We could use firewood.",
+"Vines go for the neck. Chin down.",
+"I slept under trees for years. Why now?",
+"Are the roots worth eating?",
+"You'll wither come winter. I won't.",
+"I could plait good rope out of you.",
+"Leave us alone, weeds, and you can grow.",
+"I know which plants heal. None of these."
 ]
 },
 "foes/Skeletons": {
 "man": [
 "No lungs. We'll tire before they do.",
 "I've counted my own ribs, bones.",
-"Not joining your company, soldiers."
+"Not joining your company, soldiers.",
+"Did they ever pay you, soldiers?",
+"Smash them. Blades slide between ribs.",
+"Who left you lying out there?",
+"I saw a field of you, one spring.",
+"Nothing hurts them now. Remember that.",
+"You can stop now, bones. I'd let you.",
+"When I drop, leave me dropped."
 ],
 "woman": [
 "Not even marrow left.",
 "I nearly ended up like that.",
-"Still on your feet, soldiers? I understand."
+"Still on your feet, soldiers? I understand.",
+"I took boots off a dead soldier. Sorry.",
+"Did you starve, or was it quick?",
+"Break the arms first.",
+"Nobody came back for you, did they?",
+"I've set bones. I can break them too.",
+"I'm not leaving my bones here.",
+"They died for somebody's war. I won't."
 ]
 },
 "foes/Slavers": {
 "man": [
 "Going to check my teeth, slaver?",
 "I know how those ropes feel.",
-"You sold me. I walked home."
+"You sold me. I walked home.",
+"What did I fetch, slaver? I never heard.",
+"I'm not going back in a cage.",
+"If they're holding people, find them first.",
+"They feed you just enough to walk.",
+"No deals with these. None.",
+"I had a number, slaver. Want to hear it?",
+"I can pick those locks. I had time to learn."
 ],
 "woman": [
 "I'd chew through the rope, slaver.",
 "Search them for keys after.",
-"Too much trouble to sell, they said."
+"Too much trouble to sell, they said.",
+"They took the one who slept beside me.",
+"Do you eat well on it, slavers?",
+"Nobody gets dragged off. Watch each other.",
+"Tie them up after. See how they like it.",
+"Anyone you've caught comes home with us.",
+"Run, slavers. I'd still find you.",
+"I don't forgive this trade."
 ]
 },
 "foes/Slimes": {
 "man": [
 "Burnt? Rinse it, wrap it, carry on.",
 "I've crawled out of bogs like you.",
-"Don't kneel in it. Not even after."
+"Don't kneel in it. Not even after.",
+"Where does it end? I can't tell.",
+"Scrape it off quickly. Don't rub.",
+"Don't drink any water near here.",
+"Throw dirt on it. See if it dries.",
+"Food in your pack? Hold it high.",
+"I don't want to be swallowed. Not that.",
+"Nobody step in it to be brave."
 ],
 "woman": [
 "Could you eat it? Just asking.",
 "If it gets your boot, lose the boot.",
-"Stay off its middle. Work the edges."
+"Stay off its middle. Work the edges.",
+"Salt kills slugs. Anyone got salt?",
+"If it's got you, reach for me.",
+"Mind your hands. You need those.",
+"Get uphill. Slime runs down.",
+"I hate losing good things to muck.",
+"Don't breathe it in.",
+"Go slowly. Slip here and you're in it."
 ]
 },
 "foes/Soldiers": {
 "man": [
 "Boots rubbing yet, soldiers?",
 "Somebody in those ranks wants to go home.",
-"Split them up. They're only used to rows."
+"Split them up. They're only used to rows.",
+"You're allowed to run, soldiers. I did.",
+"Who's paying you? Is it enough?",
+"I don't care whose soldiers you are.",
+"Take them onto rough ground. They'll trip.",
+"If we're split up, go to ground.",
+"There'll be food carts somewhere. Find them after.",
+"They've got more of everything. Move fast."
 ],
 "woman": [
 "Do they feed you lot properly?",
 "Soldiers ate our whole harvest once.",
-"Armies come and go. I'm still here."
+"Armies come and go. I'm still here.",
+"Don't fight fair. They've trained for fair.",
+"I hid down a well from soldiers.",
+"Does anyone at home know you're here, soldiers?",
+"Drop your gear and go. I won't tell.",
+"Nobody's ordering me to die here.",
+"I still want to hide when I see ranks.",
+"They're tired too, under all that drill. Push."
 ]
 },
 "foes/Spirits": {
 "man": [
 "Do you feel the cold, spirits?",
 "I slept in your woods. Took only firewood.",
-"If they beckon, don't follow."
+"If they beckon, don't follow.",
+"I never hunted for sport, spirits.",
+"Any of you mine, ancestors? I never knew.",
+"This place was yours first. I know.",
+"I left you half my fish, spirits. Remember?",
+"Your river nearly had me, spirits. I don't hold grudges.",
+"Some winters you were my only company, spirits.",
+"No campfire tonight. They've seen woods burn."
 ],
 "woman": [
 "Was that you, that night in the snow?",
 "Hungry, spirits? I've got crusts.",
-"I prayed to you once. Nothing came."
+"I prayed to you once. Nothing came.",
+"I gave thanks for every rabbit, spirits.",
+"What would settle you, spirits?",
+"Don't stroke any of them.",
+"You watched us starve, old ones.",
+"Did I drink from your spring? I was thirsty.",
+"I've no quarrel with trees.",
+"Show us the way out and we'll go."
 ]
 },
 "foes/Tribesmen": {
 "man": [
 "Where's the good water round here, tribe?",
 "They won't give up easily. I wouldn't.",
-"I never touched your snares, tribe."
+"I never touched your snares, tribe.",
+"They know every path here. Watch the bushes.",
+"Might be poison on those points. Don't get scratched.",
+"I ate what I found here. I'm sorry.",
+"I'd fight for a dry cave too.",
+"Who taught you to live out here?",
+"I wish somebody here spoke their tongue.",
+"If they back off, let them."
 ],
 "woman": [
 "You live wild? So did I.",
 "Let us by. You'll still have your land.",
-"Fiercer tribes have chased me."
+"Fiercer tribes have chased me.",
+"Did somebody take your land before us?",
+"Look out for pits. I'd have dug some.",
+"They've got people to feed behind them.",
+"Strangers never brought me any good either.",
+"I'd trade you salt for safe passage.",
+"Leave their food stores alone. All of you.",
+"We're lost, tribe. That's all this is."
 ]
 },
 "foes/Vampires": {
 "man": [
 "I plan on getting old too, vampires.",
 "Bitten? Press hard and shout for me.",
-"I need that blood, thanks."
+"I need that blood, thanks.",
+"You've never had to chew acorns, vampires.",
+"Garlic. I've eaten plenty. Come and smell.",
+"Don't follow one indoors.",
+"I'd want daylight for this.",
+"I sleep lightly, vampires. You'd get nowhere.",
+"I've gone nine days without food. You can wait.",
+"Don't look for them in a mirror. Look behind you."
 ],
 "woman": [
 "Leeches have had more off me.",
 "Quick ones. Backs together.",
-"My blood's thin. You'll be disappointed."
+"My blood's thin. You'll be disappointed.",
+"There's easier blood than mine, vampires.",
+"Have they got a cellar? Block it.",
+"I don't want forever. I want spring.",
+"Who did you leave empty last night?",
+"Sharpen a stake. Any wood will do.",
+"I've slept in a crypt, vampires. Nobody bothered me.",
+"Eat liver tonight if they've had your blood."
 ]
 },
 "foes/Zombies": {
 "man": [
 "What finished you, friend? The cold?",
 "Not my turn yet, you lot.",
-"They're slow. Just don't get cornered."
+"They're slow. Just don't get cornered.",
+"Don't let them bite. Wash it if they do.",
+"I can outwalk these. I've outwalked plenty.",
+"Go for the head. Make sure.",
+"One down isn't done. Check it.",
+"They don't sleep. We'll need a watch tonight.",
+"I dragged myself about like that, one February.",
+"Don't let them grab hold. They won't let go."
 ],
 "woman": [
 "I've slept next to worse smells.",
 "Any of you got decent boots left?",
-"They left me for dead, too."
+"They left me for dead, too.",
+"Stay upwind. I want to eat later.",
+"They're hungry. I can't even blame them.",
+"Don't trip. That's how they'd get you.",
+"Was there a sickness? Nobody touch your face.",
+"Leave any food they've touched. Even I would.",
+"I've crawled further than you've shambled.",
+"Lead them in circles. They'll follow."
 ]
 },
 "foes/Northern Jarldom": {
 "man": [
 "Your north owes me two toes.",
 "Hook the shield down, then hit.",
-"Proud lot. Don't expect them to run."
+"Proud lot. Don't expect them to run.",
+"Got any dried fish, northerners?",
+"I've cut ice for your longships. Poor pay.",
+"I'd like to get south before the snow.",
+"An axe sticks in wood. Use that.",
+"Who taught you to sleep in snow? I guessed.",
+"They grew up hard. Don't go easy.",
+"Your dogs were kinder to me, Jarldom."
 ],
 "woman": [
 "I walked out of your north once. Barefoot.",
 "Get in close. Axes need room.",
-"What do you live on up there?"
+"What do you live on up there?",
+"Frostbite took friends of mine up there.",
+"Watch that shield rim. It breaks teeth.",
+"Who's tending your fires while you're here?",
+"Your fishwives fed me. I'd rather not fight.",
+"Burn a longship, you'd be warm a week.",
+"They won't slip on ice. We might.",
+"I slept between your goats, Jarldom. Good goats."
 ]
 },
 "foes/Western Kingdom": {
 "man": [
 "Your castle shut its gates on me.",
 "Get the knights down. Getting up's hard work.",
-"I don't bow, knights. Never learned how."
+"I don't bow, knights. Never learned how.",
+"Archers. Find something thick to stand behind.",
+"I poached your king's deer. I'd do it again.",
+"What does a knight eat on a Tuesday?",
+"Mud's our friend. Knights hate mud.",
+"I dug your moat, Kingdom. Never got paid.",
+"Would any of you share a fire with me?",
+"If a knight offers terms, hear them out."
 ],
 "woman": [
 "A knight came to rescue me once. Late.",
 "I've slept against your castle walls. Draughty.",
-"Honour? Never kept me warm."
+"Honour? Never kept me warm.",
+"Let the arrows land, then move.",
+"I begged at your kitchens, Kingdom. Cook was decent.",
+"Look for gaps in the armour. Armpits, knees.",
+"I've been called peasant by better, knights.",
+"I know a drain out of every castle.",
+"They won't hit you lying down. I might.",
+"Never mind your titles. Can you light a fire?"
 ]
 },
 "foes/Eastern Empire": {
 "man": [
 "Pace yourselves. This lot won't tire soon.",
 "Nobody drilled me, Empire. I just didn't die.",
-"Shove one out of line. Then another."
+"Shove one out of line. Then another.",
+"Scatter. They can't march six ways.",
+"Don't rush them. They'd like that.",
+"Do they let you eat when you're hungry?",
+"Your border guards took my only coat, Empire.",
+"Throw something. Anything to spoil that line.",
+"I ate your army's leftovers, Empire. Good barley.",
+"Kick dust up. They can't march blind."
 ],
 "woman": [
 "Calm, aren't they? So am I.",
 "Fight dirty. They won't have drilled for that.",
-"I've stood longer watches than you, guards."
+"I've stood longer watches than you, guards.",
+"I slipped past your walls, Empire. Twice.",
+"Good rice you've got. I remember it.",
+"They'll step where they're told. Trip them.",
+"Are you frightened, guards? You can say.",
+"Nobody here's perfect. We'll manage.",
+"Don't copy them. Fight how you fight.",
+"I've slept standing up too, guards."
 ]
 },
 "foes/Southern Isles": {
 "man": [
 "Drank rain off a sail, islanders. You?",
 "Raiders left me one blanket. Still got it.",
-"Your sea spat me out, islanders."
+"Your sea spat me out, islanders.",
+"I'd take your sun over any winter.",
+"Did you leave anyone to mind your boat?",
+"Get past the point of that harpoon.",
+"I ate gull for a month, islanders. Never again.",
+"They'll run for the boat. Let them go.",
+"You've robbed villages poorer than me, raiders.",
+"Hot weather never killed me either, islanders."
 ],
 "woman": [
 "Three days adrift, once. I still hate boats.",
 "Harpoon gets you? Don't pull it out.",
-"Loud, aren't they? I've slept through storms."
+"Loud, aren't they? I've slept through storms.",
+"Who do you raid in a bad year?",
+"I'd want your oranges, not your gold.",
+"Cut the line on those harpoons.",
+"You pulled a stranger from the sea. Me.",
+"You've got fish and sun. Why rob people?",
+"They fight on rolling decks. They won't stumble.",
+"I'm staying on land, islanders. Make me move."
 ]
 },
 "foes/Wolfkin Tribes": {
 "man": [
 "If you go down, get up fast.",
 "Would you leave a lame one behind, wolfkin?",
-"You can smell I've got nothing, wolfkin."
+"You can smell I've got nothing, wolfkin.",
+"They hear everything. Point, don't talk.",
+"We've eaten from the same woods, wolfkin.",
+"One limps, they'll all go for it. Hide it.",
+"Walk through a stream after. Lose our scent.",
+"Which one's the leader? Start there.",
+"I've robbed your kills, wolfkin. I was starving.",
+"They hunt in turns. Rest when you can."
 ],
 "woman": [
 "Don't run. They like that.",
 "Do your old ones get fed first?",
-"I managed without a pack, wolfkin."
+"I managed without a pack, wolfkin.",
+"Stay in a ring. Nobody gets cut out.",
+"How many mouths have you got to feed?",
+"Your howling told me where not to sleep.",
+"Did you take in strays, ever?",
+"I've been tracked before. I know how this goes.",
+"Leave them a way home. They've got pups.",
+"Hunt something fatter, wolfkin."
 ]
 },
 "foes/Catfolk Bazaar": {
 "man": [
 "Sold my boots to a cat. Bad week.",
 "Small cuts add up. Bind them quickly.",
-"Bargain with me, cats. I'm patient."
+"Bargain with me, cats. I'm patient.",
+"I've got a button and some string, cats.",
+"Who paid you? We could ask them nicely.",
+"They'll be on the roof before you turn.",
+"Don't chase a cat down an alley.",
+"You sold me mouldy flour, Bazaar. I ate it.",
+"Tie your bag shut. Two knots.",
+"I don't buy what I can find, cats."
 ],
 "woman": [
 "What's your price for walking away?",
 "Count their knives. Then add one.",
-"Better thieves have robbed me, cats."
+"Better thieves have robbed me, cats.",
+"Cats don't fight losing fights. Show them one.",
+"I slept behind your stalls, Bazaar. Warm bricks.",
+"They'll feint. Don't swing at the first one.",
+"I've only got my skin to sell. No.",
+"Somebody fed me scraps at your Bazaar. Was it you?",
+"I've caught quicker things for supper.",
+"Put sand in their eyes if you must."
 ]
 },
 "foes/Elven Woods": {
 "man": [
 "Move about. A still man's easy to shoot.",
 "Too proud to beg, elves? I wasn't.",
-"You'll outlive me, elves. Not today, though."
+"You'll outlive me, elves. Not today, though.",
+"Get among the trees. Spoil their aim.",
+"I only burned fallen branches, elves. Ask around.",
+"Pick up their arrows. Good arrows, those.",
+"Did you watch me starve in there, elves?",
+"Druids. Don't trust the ground either.",
+"Let us through, elves. We'll leave no mess.",
+"Arrows come down as well. Watch above you."
 ],
 "woman": [
 "Ever gone hungry, elves? In all those years?",
 "Your woods fed me once. Thanks for that.",
-"I've dug out elf arrows. Stay low."
+"I've dug out elf arrows. Stay low.",
+"Your wardens chased me off a dry spot.",
+"Get close before they loose again.",
+"They'll count their shots. So will I.",
+"You could've left a lamp out, elves.",
+"Silence doesn't scare me. I lived alone.",
+"What do you do when somebody's lost in there?",
+"Don't stand against the sky."
 ]
 },
 "foes/Dragon Throne": {
 "man": [
 "I've nothing your lord would want, guards.",
 "Horns. Grab one and hang on.",
-"Must be warm, having scales."
+"Must be warm, having scales.",
+"Nobody touch the gold. They'd never stop hunting us.",
+"Scales don't cover the eyes.",
+"I'd guard a warm hall too. I understand.",
+"Big lot. They'll be slow through a doorway.",
+"Would your lord go hungry for you?",
+"Dragonkin can't squeeze through small gaps. I can.",
+"I slept outside your lord's gate. Nobody brought soup."
 ],
 "woman": [
 "Scales. Aim where they bend.",
 "Does any of that gold reach you, guards?",
-"I'd swap that whole hoard for soup."
+"I'd swap that whole hoard for soup.",
+"I don't like serving lords. Never lasted.",
+"Do dragonkin feel the winter? I've wondered.",
+"Does he know your names, that lord?",
+"They won't leave that hoard. We can.",
+"Stay off their horns. Come from the side.",
+"Sell one cup and feed a village, guards.",
+"Any shed scales lying about? They'd mend a roof."
 ]
 },
 "foes/Orc Horde": {
 "man": [
 "Bullies got bored of me, orcs. You will.",
 "Wear them out. Big bodies need feeding.",
-"Don't block that. Get out of its way."
+"Don't block that. Get out of its way.",
+"They'll want our food first. Hide it.",
+"Orcs took my winter stores. I lived.",
+"You can't take what I've already eaten.",
+"Roll when you're hit. It hurts less.",
+"I've been under an orc's boot. Got out.",
+"Let me go low. They never look down.",
+"Leave something for the villages, orcs. People starve."
 ],
 "woman": [
 "Bigger ones have tried, orcs.",
 "You're loud, orcs. So are avalanches.",
-"Let them shout. Get your breath now."
+"Let them shout. Get your breath now.",
+"You burned a barn I was sleeping in.",
+"I hid my seed corn from you, orcs.",
+"If one grabs you, go for the thumb.",
+"I'm not handing over my bread, Horde.",
+"Did you ever have to ask for anything?",
+"Get up a slope. Make them climb.",
+"I've started from nothing before. You won't scare me."
 ]
 },
 "boss/Bandits": {

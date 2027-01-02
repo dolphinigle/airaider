@@ -93,6 +93,7 @@ internal sealed partial class CheckScene : StopScene
         CheckGlow glow = new(work, thing.GetCenter(), between, blade ?? (hand, hand), hard, _stop.IsPassed, _pieces.Bursts);
         CheckBits bits = new(CheckShowers.InTheRoom(work, thing, _stop.Skill.Name is "melee" or "survival" ? blade : null, hard, isWood, _stop.IsPassed), _pieces.Chips);
         ColorRect flash = new() { Size = new(BattleStage.Wide, BattleStage.High), Color = new("#fff6d8"), Modulate = Colors.Transparent, MouseFilter = MouseFilterEnum.Ignore };
+        foreach (Node one in new Node[] { glow, bits, flash, bars, band }) Front.Later(one);
         Time.At(begins, () =>
         {
             Stage.AddOver(glow);

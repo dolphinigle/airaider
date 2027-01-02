@@ -851,432 +851,936 @@
 "man": [
 "You're blocking the road. Stand over there.",
 "I planned this route for a week, bandits!",
-"Tuck your purses away. Deeper."
+"Tuck your purses away. Deeper.",
+"Bandits, who's in charge here? I've got complaints.",
+"Leave this road by noon, all of you.",
+"I hate surprises. Robbers are nothing but surprises.",
+"What time do you start robbing? Roughly?",
+"My brother lent things out. I still can't.",
+"Don't chase them into the trees. Stay together.",
+"Terrible ambush. Who planned this?"
 ],
 "woman": [
 "Put everything back where you stole it from!",
 "I label my things because of thieves like you.",
-"Purses counted. I'll count them again later."
+"Purses counted. I'll count them again later.",
+"Form a queue, bandits! One robber at a time!",
+"I packed those bags myself. Nobody's emptying them.",
+"Thieves. My stomach's in knots already.",
+"Stay by the baggage. Left side, right side, back.",
+"Once they're beaten, search every pocket. Twice.",
+"You'd only put my things in the wrong place.",
+"Robbing people at this hour?"
 ]
 },
 "foes/Beasts": {
 "man": [
 "Shoo. Back where you live.",
 "Spread out slowly. Two steps, then stop.",
-"I can't reason with animals. I hate that."
+"I can't reason with animals. I hate that.",
+"Keep your voices low. Move when I nod.",
+"Wild things don't keep to a plan. I do.",
+"Which one will jump? I need to know now.",
+"Back to back, everyone. Closer. Closer than that.",
+"I kept bees once. They had proper order.",
+"Stay! Oh, why do I bother?",
+"Any bites, report to me straight after."
 ],
 "woman": [
 "Sit! All of you, sit!",
 "No feeding them. No petting them. No names.",
-"I trained a dog once. One week. Perfect manners."
+"I trained a dog once. One week. Perfect manners.",
+"Who left food uncovered? They can smell it!",
+"No, no, no. Not all at once!",
+"I'd feed you at six sharp, if you'd behave.",
+"Don't stare at them. Look slightly to the right.",
+"They've got no manners and I've got no whistle.",
+"Bites get washed within the hour. Promise me.",
+"Even my hens went to bed on time."
 ]
 },
 "foes/Celestials": {
 "man": [
 "Heaven should've sent word. I'd have prepared.",
 "Wings folded, feet down, then we'll talk.",
-"You three watch the sky. I'll watch you."
+"You three watch the sky. I'll watch you.",
+"I keep every rule there is. Ask anyone!",
+"Stay under cover until they come down.",
+"You're certain you're right. So am I. Awkward.",
+"Is there a list up there? Am I on it?",
+"Shade your eyes. Left hand, not your good one.",
+"Don't kneel. We haven't time.",
+"Angels, this can be settled by lunchtime. Talk to me."
 ],
 "woman": [
 "Angels, land over there. In pairs, please.",
 "I know that stern look. I practise it.",
-"Does heaven let you plan anything yourselves?"
+"Does heaven let you plan anything yourselves?",
+"Show me what we did wrong. Point to it.",
+"Don't argue with them. That's my job.",
+"I pray at seven every night. Did nobody write it down?",
+"Aim for the wings. Keep them on the ground.",
+"Judge me, angels, but leave my squad be.",
+"Oh, they're so neat. I could cry.",
+"When they swoop, duck. I'll say when."
 ]
 },
 "foes/Constructs": {
 "man": [
 "Machines, halt! Halt, I said!",
 "Somebody built these and just let them wander? Shameful.",
-"Go for the small cogs. Then the big ones."
+"Go for the small cogs. Then the big ones.",
+"Count the ticks. They'll strike in time with them.",
+"Was there a manual? There must be a manual.",
+"Something that does as it's told. I'd love one.",
+"Who winds you up, and how often?",
+"I wind our clock myself. Nobody else may.",
+"Listen for grinding. That's the weak spot.",
+"You're due for repairs, machine. Hold still."
 ],
 "woman": [
 "Which lever turns you off? Show me.",
 "Every cog in its place. Oh, that's lovely.",
-"Pick up the loose screws later. All of them."
+"Pick up the loose screws later. All of them.",
+"They won't get tired. So we take turns.",
+"Who oils you? They've missed a bit.",
+"I can't talk them round. There's nobody in there.",
+"Hit the joints. Knee, elbow, neck, in that order.",
+"Stop! Off! Down! One of those must work.",
+"I took a mill apart once. Nothing left over.",
+"Same swing every time. Learn it, then move."
 ]
 },
 "foes/Cultists": {
 "man": [
 "Your ritual's cancelled. Tidy up.",
 "You let your god decide for you? All of it?",
-"Keep them apart. They're worse in a group."
+"Keep them apart. They're worse in a group.",
+"Who's the head priest? I'll speak to them only.",
+"Stay out of any circles. Walk round them.",
+"What time is your dark god due? Exactly?",
+"Robes off, go home, get some sleep.",
+"I can't hand a whole life over. I can't hand over keys.",
+"Watch their sleeves. I don't trust big sleeves.",
+"Somebody told you what to think. That makes me sad."
 ],
 "woman": [
 "Don't touch their holy things. Not even to tidy.",
 "I tried obeying once, cultists. It lasted a morning.",
-"Does your god plan your evenings too?"
+"Does your god plan your evenings too?",
+"No candles near dry grass, cultists! Honestly!",
+"Whoever leads you isn't looking after you.",
+"Break up that chant. Left half, then right half.",
+"Did you even read the rules before joining?",
+"Put your hoods down when I'm talking to you.",
+"I ran a choir once. This is painful.",
+"I worry who's feeding them. Is anyone?"
 ]
 },
 "foes/Demons": {
 "man": [
 "Back down below. That's your place.",
 "Mind the horns. Come at them from the side.",
-"When they charge, step aside on my shout."
+"When they charge, step aside on my shout.",
+"No shouting back. They enjoy it.",
+"Demon! Stop stamping!",
+"Tire them out. Ten minutes, then we strike.",
+"I've never won by strength. I win by being ready.",
+"I've drawn up a plan for brutes. Page nine, squad.",
+"I can't bear breakages. Demons are nothing but breakages.",
+"Save your breath for dodging, squad. I'll do the yelling."
 ],
 "woman": [
 "Horns down! You'll have an eye out!",
 "Please, nobody wrestle the demons. Please.",
-"I've bossed about bigger brutes than you."
+"I've bossed about bigger brutes than you.",
+"Stand up straight, demons. You're all slouching.",
+"Do you ever think before you hit things?",
+"Lungs full, everyone. Now let it out slowly.",
+"Stay out of their reach. It's further than you think.",
+"I want everyone home with both arms. Both.",
+"Roar when I've finished speaking, please.",
+"People call me fierce. They should see this lot."
 ]
 },
 "foes/Devils": {
 "man": [
 "I'll do the talking. Lips shut, all of you.",
 "I read contracts for pleasure, devil. Be careful.",
-"What's the catch? Tell me all of it."
+"What's the catch? Tell me all of it.",
+"No, devil. And no to the next one.",
+"So polite. I've checked my pockets twice.",
+"I'd never sell my soul. I'd miss looking after it.",
+"If they agree with you, step away.",
+"Strike out clause four, devil. And the rest.",
+"Cross me off your list, devil. In ink. I'll watch.",
+"Devil, I've found three mistakes in your offer already."
 ],
 "woman": [
 "My terms, devil. Page one, you leave.",
 "My old landlord smiled like that. I saved every receipt.",
-"I'd want that promise written twice, with dates."
+"I'd want that promise written twice, with dates.",
+"Cover your ears when they start being nice.",
+"Who checks your contracts? I'd like a word.",
+"You'd offer me a perfect day. Don't. Please don't.",
+"Anything they give you, hand it straight back.",
+"Lovely manners. I don't believe a single one.",
+"Did anyone make a bargain already? Tell me now.",
+"I've haggled over turnips for two hours, devil. Begin."
 ]
 },
 "foes/Dragons": {
 "man": [
 "I asked for six buckets. Six!",
 "No fire! I mean it, dragon!",
-"Burn my maps and I'll never forgive you."
+"Burn my maps and I'll never forgive you.",
+"Small ones on the right, big ones to me.",
+"Dragon, you're a danger to every roof for miles.",
+"I check the hearth three times a night. And now this.",
+"Anyone on fire, drop and roll. Left, then right.",
+"I'm sweating, and nothing's even burning yet.",
+"Dragon, who swept your cave last? Be truthful.",
+"Wet your scarves, squad. Over the nose, knot behind."
 ],
 "woman": [
 "Tie back anything that burns. Quickly!",
 "Do you sort your gold, dragon? By size?",
-"When a chest swells, jump left. Left!"
+"When a chest swells, jump left. Left!",
+"Nobody goes near the gold until I've checked it.",
+"Point that mouth somewhere else!",
+"Check above you. Now check again.",
+"Keep low, keep apart, keep listening to me.",
+"I planned for rain. I didn't plan for dragons.",
+"Poke the soft bits. Belly, throat, under the arms.",
+"Burns go in cool water. Not butter. Remember that."
 ]
 },
 "foes/Eldritch": {
 "man": [
 "Where does it start? I can't find the start.",
 "Eyes on your feet. I'll call the steps.",
-"Nothing on you is in the right place."
+"Nothing on you is in the right place.",
+"Stop moving about! I've lost my place!",
+"What day is it? Quick, everyone answer.",
+"I had a plan. It was here a moment ago.",
+"Hold the next person's sleeve. Don't let go.",
+"Recite the alphabet. It helps. A, B, keep going.",
+"I want my room, and my shelf, and my door.",
+"Hit whatever's nearest. Don't try to understand it."
 ],
 "woman": [
 "Count your fingers. Yes, now. Aloud.",
 "Don't you dare rearrange my head.",
-"I can't even make a list of this."
+"I can't even make a list of this.",
+"Too many eyes. Shut some of them!",
+"If I give a strange order, don't follow it.",
+"Short looks only. One breath, then look away.",
+"Tonight I'm folding things until my head's quiet.",
+"Where do you belong? Nowhere? Oh, that's horrid.",
+"Tell me what you had for breakfast. In order.",
+"I always know what's next. I don't now."
 ]
 },
 "foes/Ensorcelled thralls": {
 "man": [
 "Go for the legs, gently. They're not themselves.",
 "I'm bossy, I know. I'd never do this.",
-"You'll be home by Thursday. I'll arrange it."
+"You'll be home by Thursday. I'll arrange it.",
+"Flat of the blade only. Show me you understand.",
+"This is theft. Somebody's stolen their whole day.",
+"Have I ever made you feel like that? Tell me.",
+"Bring rope. Soft rope, loose knots.",
+"I'll write to your families tonight, I promise.",
+"Careful of their heads. That's where they're hiding.",
+"Let go of them, enchanter! They aren't yours!"
 ],
 "woman": [
 "Learn their faces. We're bringing every one of them home.",
 "They can't choose a single step. That frightens me.",
-"No broken bones, please. They didn't choose this."
+"No broken bones, please. They didn't choose this.",
+"I give orders. People can still say no.",
+"We'll need blankets, soup and somewhere quiet by nightfall.",
+"Your own hands, doing that. I'd be sick.",
+"Wake up, please! You've got things to do!",
+"Don't blame them later. Not one word.",
+"I'll walk each of you home myself. To the door.",
+"Take their weapons, gently, and stack them behind me."
 ]
 },
 "foes/Fae": {
 "man": [
 "Tell me the rules, fairy. All of them.",
 "No games. We've got a schedule.",
-"Don't you dare swap my things about."
+"Don't you dare swap my things about.",
+"Fairies. Right. Check your laces, all of you.",
+"Stay on the path. The middle of the path.",
+"You changed the rules just now. I saw you.",
+"Don't tell them what you like. They'll use it.",
+"How long is an hour, where you're from?",
+"Put that back how it was, fairy!",
+"I've never enjoyed a trick. Not one. Not ever."
 ],
 "woman": [
 "Answer no riddles. Accept no gifts. Don't dance.",
 "Nobody picked me for games. I corrected people.",
-"Hands out, fairies. Turn them over. Slowly."
+"Hands out, fairies. Turn them over. Slowly.",
+"They'll make it look fun. It isn't fun.",
+"Who's the grown-up in your court?",
+"No whispering, fairies! Share it with everyone.",
+"Agree on a password. Quickly. Something dull. Turnip.",
+"I tidy when I'm frightened. Fairies make me tidy.",
+"Is being cruel the whole game? Who taught you?",
+"If I suddenly seem relaxed, that isn't me."
 ]
 },
 "foes/Gargoyles": {
 "man": [
 "Back on your ledges. Quickly, now.",
 "Same crack, same spot, until it breaks.",
-"I used to like statues. They never wandered."
+"I used to like statues. They never wandered.",
+"Check every statue. Yes, that one too.",
+"Who's keeping the rain off that roof now?",
+"Hammers in front, if we've got hammers.",
+"Were you awake the whole time? Listening?",
+"Don't punch the stone. Somebody always does.",
+"Gargoyles, which ledge is whose? I'll put you back myself.",
+"I had the garden statues facing east. Now I'm worried."
 ],
 "woman": [
 "Hold that pose! No, the old one!",
 "Arms off, then legs. Stone won't grow back.",
-"Mind the rubble. Somebody always trips on rubble."
+"Mind the rubble. Somebody always trips on rubble.",
+"Stop flapping! You're made of stone!",
+"Put those wings away before you chip something.",
+"I've dusted things like you. I feel betrayed.",
+"Get them on soft ground. Let them sink.",
+"Which building are you missing from?",
+"Gargoyles, I want you down here where I can supervise.",
+"Chisels, squad! Did nobody pack a chisel? I wrote it down!"
 ]
 },
 "foes/Ghosts": {
 "man": [
 "Back to your graves. Your own graves.",
 "Walls won't stop them. Close in around me.",
-"I worry I'll end up like that, still fussing."
+"I worry I'll end up like that, still fussing.",
+"Nobody walk through one. I don't care who dares you.",
+"Stop wailing. Use words.",
+"Breathing, everyone? Let me hear it.",
+"Light every lamp we own. Corners too.",
+"Will steel even touch them? I need an answer.",
+"You've missed your own ending. That'd madden me.",
+"If you go cold, tell me at once."
 ],
 "woman": [
 "Wail one by one. I can't follow this.",
 "Did nobody see to your burial properly?",
-"I've planned my own funeral, ghosts. Six pages."
+"I've planned my own funeral, ghosts. Six pages.",
+"Somebody must have a register of these dead.",
+"You can't just drift about like that!",
+"I'd haunt the kitchen. They'd ruin it without me.",
+"Stay solid, squad. That's an order.",
+"If a ghost speaks sweetly, don't follow it.",
+"Salt. Did anyone pack the salt?",
+"I'll have your graves swept by Sunday. Now rest."
 ]
 },
 "foes/Golems": {
 "man": [
 "What were you told, exactly? Word for word.",
 "Keep them turning. Heavy things turn slowly.",
-"I'd love one of those for the storeroom."
+"I'd love one of those for the storeroom.",
+"Find out who gave the orders. I want them.",
+"Halt! Kneel! Sit! What's the word?",
+"It'll never ask why. That bothers me.",
+"One ankle, everybody on the same ankle.",
+"Were you told when to stop, golem?",
+"I've handed out bad orders. Never to something this strong.",
+"Lift your feet, golems! You're wrecking the ground!"
 ],
 "woman": [
 "Smudge the runes. Top row, then the bottom.",
 "Never tired, never late. I'm a bit jealous.",
-"I'd have written you better instructions, golem."
+"I'd have written you better instructions, golem.",
+"Golem, I'm cancelling your last order.",
+"I want three of us on each. No heroes.",
+"Somebody made these, then walked off. Unforgivable.",
+"Watch the fists. Forget everything else.",
+"Can you read, golem? I'll write you something.",
+"Rest in turns. They won't, so we must.",
+"Look for cracks. Call them out, top to bottom."
 ]
 },
 "foes/Greenskins": {
 "man": [
 "Quiet! One orc at a time!",
 "Hold your places. Let them do the running.",
-"So much shouting, and no plan at all."
+"So much shouting, and no plan at all.",
+"Who's counting these orcs? They won't stand still!",
+"Don't join in the shouting. Yes, you.",
+"Pick one orc each. Tell me which.",
+"Goblins, out of our bags! Out!",
+"Ignore the insults. I'll answer them in writing.",
+"You came all this way without a rota?",
+"I've got a headache already, orcs."
 ],
 "woman": [
 "Orcs, hands up if you're listening!",
 "I could have that lot marching in a week.",
-"Look down as well. Goblins get behind you."
+"Look down as well. Goblins get behind you.",
+"Somebody small is always behind somebody big. Look there.",
+"No dares. No bets. No showing off for orcs.",
+"Watch my hand, squad. You won't hear me.",
+"They love this. I've had cramps since dawn.",
+"Take the loudest. The others will lose their place.",
+"Orcs, that is not a formation!",
+"I'd give you chores, goblins. You'd be happier."
 ]
 },
 "foes/Inquisitors": {
 "man": [
 "My records are spotless. Pick any Tuesday.",
 "Wrong company, inquisitor. Go through your notes again.",
-"I was that sure of myself once. It went badly."
+"I was that sure of myself once. It went badly.",
+"Answer with your name. Add nothing.",
+"Who inspects you, inquisitor?",
+"I've got witnesses. I've got them in order.",
+"You skipped the part where you ask us.",
+"Hide nothing, squad. Hiding looks worse.",
+"Put that down as false. I'll wait.",
+"Somebody reported us? I want to see the letter."
 ],
 "woman": [
 "Where's your warrant? Signed? Dated?",
 "I sort my herbs by name. That's not witchcraft!",
-"Leave my squad's sins to me. I've a list."
+"Leave my squad's sins to me. I've a list.",
+"One question each, inquisitors. Then you go home.",
+"I like rules. You've made me ashamed of it.",
+"Spell my name properly, if you're accusing me.",
+"Who decided you were the clean ones?",
+"No jokes about witches. Not today. Please.",
+"I had a neighbour who watched everyone. You'd get along.",
+"You've searched my drawers, haven't you? I can always tell."
 ]
 },
 "foes/Insects": {
 "man": [
 "Stay out of my larder, you crawling horrors!",
 "Shake your blankets out later. I'll be watching.",
-"Keep your feet moving. Don't let them climb."
+"Keep your feet moving. Don't let them climb.",
+"Mouths shut. I mean it. Things fly in.",
+"Ants have a system. I respect ants. Not this.",
+"Two legs off one side, then it tips over.",
+"Anyone bitten, hand up straight away.",
+"I stuffed every crack in my room. Every crack.",
+"Lids on everything tonight. Jars, barrels, boots. Bugs get in.",
+"You're meant to be small, bugs! Small, and outside!"
 ],
 "woman": [
 "Couldn't you crawl in a line, at least?",
 "Not down my collar. Please, not down my collar.",
-"Backs together! Look up, look down, look behind."
+"Backs together! Look up, look down, look behind.",
+"I can't abide scuttling. Walk properly!",
+"If there are eggs, tell me. Calmly.",
+"Aim where the legs join. Work along the row.",
+"One spider in a jar, fine. Not this.",
+"Who's allergic? Speak up before it matters.",
+"I'll be scrubbing until midnight after this.",
+"Stand still, bug. I'm trying to count your legs."
 ]
 },
 "foes/Mermen": {
 "man": [
 "The sea's yours. Stay in it.",
 "Three paces from any water. Big paces.",
-"I never liked the sea. It won't keep still."
+"I never liked the sea. It won't keep still.",
+"When's high tide? Does nobody know?",
+"Mermen, where does your sea stop? Show me the line.",
+"Boots off if you fall in. Practise the buckles.",
+"I don't trust anything I can't see the bottom of.",
+"Drag them inland. Ten steps, then ten more.",
+"Say what you want, mermen. Plainly. No bubbling.",
+"Damp gets into everything. I'll be airing things for weeks."
 ],
 "woman": [
 "You're dripping everywhere. Go home!",
 "I learned the tide tables by heart, mermen.",
-"I can't swim. There's nothing to hold on to."
+"I can't swim. There's nothing to hold on to.",
+"Nobody paddles. Nobody even dips a toe.",
+"Who's our best swimmer? You stand by me.",
+"Mermen, did we cross a border? Nobody put up a sign!",
+"I was on a boat once. I told everyone where to sit.",
+"Grab them behind the fins. Both hands.",
+"You can't arrange waves. I tried, as a girl.",
+"Stay where your feet touch the bottom, please."
 ]
 },
 "foes/Plants": {
 "man": [
 "Who was supposed to be weeding here?",
 "Sleeves down, collars up. Mind those thorns.",
-"Plants belong in pots!"
+"Plants belong in pots!",
+"Don't sniff the flowers. I shouldn't have to say it.",
+"I measure my seedlings every morning. They never bit me.",
+"Chop from the outside in. Don't wander into the middle.",
+"Vine behind you. Step over. Good.",
+"Bag the seeds, every one, or they'll be back.",
+"You're overgrown, and it's making me anxious.",
+"I'd have staked you up as seedlings. Firmly. With labels."
 ],
 "woman": [
 "Thorns first, then vines, then the teeth.",
 "Back in the flowerbed! Tallest at the rear!",
-"I'd have pruned you lot in early spring."
+"I'd have pruned you lot in early spring.",
+"Stand on bare earth. Not grass. Bare earth.",
+"Who planted you there? It's far too close together!",
+"Shears would be better. Swords will have to do.",
+"I like a garden with string and pegs.",
+"No picking any for your room. I know you.",
+"Are you poisonous? Somebody look it up. Quickly.",
+"Burn the cuttings tonight. I'll stand over the fire."
 ]
 },
 "foes/Skeletons": {
 "man": [
 "Smash them small. Smaller than that!",
 "Is that all your bones? Did you check?",
-"Who's in charge of you, bones? Nobody? I thought so."
+"Who's in charge of you, bones? Nobody? I thought so.",
+"Which regiment, soldiers? I'll have you struck off.",
+"They'll get up again. Plan for twice.",
+"Knees. Knock out the knees.",
+"You've turned up for duty dead. I might, too.",
+"Don't poke swords through ribs. You'll get stuck.",
+"All that rattling. It's going right through me.",
+"Stop fighting, and I'll get you proper headstones."
 ],
 "woman": [
 "Skulls here, ribs there. Don't mix them!",
 "You were dismissed, soldiers. Did nobody say?",
-"Somebody buried you badly. I'd have checked."
+"Somebody buried you badly. I'd have checked.",
+"Whose leg is that? Is that even your leg?",
+"Blunt things to the front. Blades behind.",
+"I hate that nobody came to collect them.",
+"No souvenirs. Not a finger. Not a tooth.",
+"Do you remember your orders? Tell me, and I'll end them.",
+"Stamp on the hands. They carry on without the rest.",
+"I want everybody in my squad staying in one piece."
 ]
 },
 "foes/Slavers": {
 "man": [
 "I once waved a slavers' cart through. Never again.",
 "Keys on the ground, slavers. Now step back.",
-"Get behind them. No slaver leaves."
+"Get behind them. No slaver leaves.",
+"Cages opened before anything else. Understood?",
+"Who buys from you? Write it down. All of it.",
+"Don't let them bargain. I'm not listening.",
+"Every person you sold, slaver, I'm going to find.",
+"Watch for chains. They throw them at your feet.",
+"I'm too angry to make a list.",
+"Block the road, both ends. Nobody drives off."
 ],
 "woman": [
 "Nobody moves my people but me.",
 "I boss them about. I'd never sell them.",
-"They call me bossy. You, I call filth."
+"They call me bossy. You, I call filth.",
+"People aren't stock. Don't you dare count them.",
+"You two, find the captives. Stay with them.",
+"I ask before I move somebody's chair. Mostly.",
+"Stay in sight of me. They snatch people.",
+"Burn the bills of sale. After I've copied the names.",
+"Did you ever ask a single one of them?",
+"Lay down your whips. In a pile. There."
 ]
 },
 "foes/Slimes": {
 "man": [
 "Hold one shape, will you?",
 "Rings off, sleeves rolled. Nobody touches the slime.",
-"Slime gets into hinges. I've lost days to hinges."
+"Slime gets into hinges. I've lost days to hinges.",
+"Long poles. Has anybody got long poles?",
+"What have you swallowed? I want it all back.",
+"It's oozing into the cracks. Stop it oozing!",
+"Wipe your blade after every cut. It eats metal.",
+"No, you can't have some in a jar.",
+"I need things to have corners. I really do.",
+"Herd it somewhere flat. Away from our packs."
 ],
 "woman": [
 "Don't let it split, I'll lose count!",
 "Where does it end? It has no edges!",
-"I want a bucket with a tight lid."
+"I want a bucket with a tight lid.",
+"Who's going to mop this?",
+"Sand. Pour sand round it in a ring.",
+"Throw things from there. No closer.",
+"It just goes wherever it likes. I can't bear it.",
+"Do not prod it. Who prodded it?",
+"I once spilled honey in a drawer. I still dream.",
+"Hands out of its way. I like you with fingers."
 ]
 },
 "foes/Soldiers": {
 "man": [
 "They wouldn't make me sergeant. They said I fussed.",
 "Don't march to their count. Use mine!",
-"Who packs your wagons, soldiers? Do they label?"
+"Who packs your wagons, soldiers? Do they label?",
+"Whose soldiers are you? I need it for my records.",
+"Spoil their spacing. That's all they've got.",
+"I iron my bedsheets, and even I'm impressed.",
+"Not one of them is scratching. Look and learn.",
+"Wait for their signal, then do something else.",
+"I planned for a rabble. Give me a minute.",
+"Shields together. Closer. I can see daylight."
 ],
 "woman": [
 "Who drills you? I have questions.",
 "Their captain gives orders. I get called bossy.",
-"See, squad? That's what I mean by a line!"
+"See, squad? That's what I mean by a line!",
+"Somebody in that rank's out of step. Third along.",
+"Have you got written orders? May I see them?",
+"We drilled this on Monday. Who was listening?",
+"Take out whoever's shouting the commands.",
+"They look tidy. I feel sick.",
+"You could simply march round us, soldiers.",
+"I'd have made a good captain. Nobody asked."
 ]
 },
 "foes/Spirits": {
 "man": [
 "Am I doing this properly, ancestors? Be honest.",
 "Nobody promise the spirits anything! Ask me before.",
-"I left an offering. Was it the wrong day?"
+"I left an offering. Was it the wrong day?",
+"Hats off. Voices down. Weapons low, for now.",
+"Tell me the custom, spirits. I'll follow it exactly.",
+"My grandfather's in there, probably. Still correcting people.",
+"Don't pick anything. Not a leaf, not a pebble.",
+"I can't plan around something that old.",
+"Which offering do you prefer? I'll make a note.",
+"Spirits, we'll be gone by sundown. You have my word."
 ],
 "woman": [
 "Which of you spirits is in charge?",
 "Is there a right order for bowing? Quick!",
-"How do I move a spirit?"
+"How do I move a spirit?",
+"Nobody point at them. It's rude.",
+"What upset you? Start from the beginning.",
+"You've run this place for ages. I only want to help.",
+"Don't hurt the animal ones unless I say.",
+"I talk to my ancestors nightly. I give them updates.",
+"Were we meant to knock?",
+"Bow lower. Lower. Now stay there."
 ]
 },
 "foes/Tribesmen": {
 "man": [
 "Which rule did we break, tribe? List them all.",
 "We'll be gone by sundown, tribe. I've planned it.",
-"Don't pick up so much as a pebble here."
+"Don't pick up so much as a pebble here.",
+"Talk to me, tribe. I've moved borders before. Politely.",
+"Mind where you tread. This is somebody's home.",
+"Who told us this path was free? Who?",
+"They know these hills. I've only got a map.",
+"We'll pay a toll. Name it, and I'll count it.",
+"I hate strangers in my room. I do understand.",
+"Watch the high ground. Now the bushes."
 ],
 "woman": [
 "Show me your border. Exactly where.",
 "Put up a sign next time! A big one!",
-"I'd fight for my corner too. I have."
+"I'd fight for my corner too. I have.",
+"Is there somebody I can apologise to? Formally?",
+"Draw me a way round, tribe. I'll follow it.",
+"Once they give ground, we stop. Agreed?",
+"We're the mess in their garden today.",
+"No trampling, squad! Single file!",
+"Don't touch anything carved. Or painted. Or stacked.",
+"Aim to scare them. We're the visitors."
 ]
 },
 "foes/Vampires": {
 "man": [
 "Garlic, top left pocket. I packed yours too.",
 "I check the window latches because of you.",
-"Work in pairs. Vampires are quick."
+"Work in pairs. Vampires are quick.",
+"Stakes. Who's carrying the stakes? Hands up!",
+"Any scratch gets covered. They smell it.",
+"They're too quick. I can't give orders that fast.",
+"Don't look them in the eye. Look at their chins.",
+"I'd use centuries properly. I'd finish my filing.",
+"Show me your necks after. All of you. No excuses.",
+"Vampires, you're up past any decent bedtime."
 ],
 "woman": [
 "My blood goes where I say.",
 "What time is sunrise? Somebody must know!",
-"I don't sleep either. I don't bite people."
+"I don't sleep either. I don't bite people.",
+"Collars up. Higher. Let me do yours.",
+"If they call you over, sit down. Just sit.",
+"Nobody else gets inside my head. It's full.",
+"Go for the heart. Slightly left of the middle.",
+"So elegant. I bet their cellars are filthy.",
+"Where do you sleep, vampires? I want the address.",
+"Stand in the light. Any light. Shuffle up."
 ]
 },
 "foes/Zombies": {
 "man": [
 "Who left the graves open? Whose job was that?",
 "Scarves over noses. Tighter. Now go.",
-"No bites today. It's not in the plan."
+"No bites today. It's not in the plan.",
+"They're slow. So we walk, we don't run.",
+"Heads, squad. Nothing else stops them.",
+"Don't let them fence us in. Count the gaps.",
+"Gloves on. If you've no gloves, borrow some.",
+"Does anyone know them? Tell me now, not halfway through.",
+"They just wander. No purpose at all. It's awful.",
+"If I turn, you've got my written permission."
 ],
 "woman": [
 "Back in your graves. The same ones!",
 "Upwind, all of you. Over there. Quick.",
-"That smell! Boots off at the gate later."
+"That smell! Boots off at the gate later.",
+"Arm's length. Longer. Use the long weapons.",
+"Who's got a weak stomach? Stand behind me.",
+"Trip them up. They take ages to rise.",
+"Show me your hands after. Both sides.",
+"Shuffle somewhere else! Shoo!",
+"Hot water, soap, more hot water. That's tonight settled.",
+"Don't get cornered because they're slow. People always do."
 ]
 },
 "foes/Northern Jarldom": {
 "man": [
 "Does your Jarl check the ropes? I would.",
 "Hook the shield, pull it down, then hit.",
-"Who sleeps where on a longship? Is it marked?"
+"Who sleeps where on a longship? Is it marked?",
+"Northerners, have you got permission to land?",
+"Don't let them lock shields. Get in there now.",
+"I packed a boat once. It took nine days.",
+"Duck the axe, then step in. Duck. Step. Practise it.",
+"Your Jarl must be a nightmare to organise.",
+"Never mind their pride. Watch their feet.",
+"Warm your fingers, squad. Stiff fingers drop swords."
 ],
 "woman": [
 "Who calls the strokes on a longship? I'd be good.",
 "Round shields don't stack properly. It bothers me.",
-"Northerners swing wide. Two steps back, then in."
+"Northerners swing wide. Two steps back, then in.",
+"Nobody accept a challenge. No duels. None.",
+"Axes stick in wood. Get a tree between you.",
+"I pack for winter in June, northerners. You'd approve.",
+"No boasting back at them. It takes all day.",
+"Who's minding your ships?",
+"Push them sideways. Shields only cover the front.",
+"I admire cold people. They plan their firewood."
 ]
 },
 "foes/Western Kingdom": {
 "man": [
 "Who's locking up the castle while you're out?",
 "Squire for one week. I moved the whole armoury.",
-"Not there, sir knight. Over there."
+"Not there, sir knight. Over there.",
+"Who outranks whom? Line up and show me.",
+"Get in close. Archers won't shoot their own.",
+"Joints in the armour. Armpit, knee, neck. Say it back.",
+"Somebody fetch their herald. I want this done correctly.",
+"I know my table manners, knights. Test me.",
+"A whole kingdom of ranks. I'd be up all night.",
+"Horses or no horses? I planned for both."
 ],
 "woman": [
 "Archers first. Then the knights. Then the rest.",
 "How many keys does one castle have?",
-"I don't curtsy, knights. I give directions."
+"I don't curtsy, knights. I give directions.",
+"Sir knight, who signed off on this fight?",
+"Under cover when the bows go up. I'll shout.",
+"Foot soldiers, do they ever ask your opinion?",
+"No fancy duels, squad. Two on one is fine.",
+"Castles have such good cupboards. Shame about the knights.",
+"Take prisoners politely. There'll be letters about this.",
+"Your king can write to me. I answer promptly."
 ]
 },
 "foes/Eastern Empire": {
 "man": [
 "Who writes your rota, guards? I'd like a word.",
 "Look calm, squad. Calmer. No, like them!",
-"The Empire has a plan. Mine has more pages."
+"The Empire has a plan. Mine has more pages.",
+"Be untidy, squad. I can't believe I'm saying it.",
+"Empire, I don't want to spoil that formation. Please go.",
+"They don't blink. I've been watching.",
+"I practise being calm at dawn. It doesn't take.",
+"Hit one corner, all together, on my word.",
+"How long did that take you to learn? Years?",
+"No gaps. Not one. I'm honestly upset."
 ],
 "woman": [
 "I'd sleep so well with guards like that.",
 "Don't be calm at me!",
-"They've drilled. So have we. Places!"
+"They've drilled. So have we. Places!",
+"I was told to relax once. Look at them. Relaxed!",
+"Throw dust, shout, anything. Spoil their rhythm.",
+"Which post have you abandoned to be here?",
+"Shoulders down, squad. You're giving us away.",
+"I'd give my best ledger for one afternoon's training there.",
+"Does anybody in the Empire ever run late?",
+"Don't copy them. You'll only get muddled."
 ]
 },
 "foes/Southern Isles": {
 "man": [
 "Quieter, islanders! I'm giving orders!",
 "Harpoons reach far. Two steps back, all of you.",
-"Who ties your knots, islanders? I'd like a word."
+"Who ties your knots, islanders? I'd like a word.",
+"Does anyone on your ship write up the log?",
+"They'll laugh at you. Carry on as instructed.",
+"Curved swords slide round a block. Elbows in!",
+"Islanders, this isn't a party!",
+"I booked a sea crossing once. They sailed early.",
+"What have you raided already? I want it itemised.",
+"After a throw, they've one hand empty. Go then."
 ],
 "woman": [
 "One islander at a time! I can't think!",
 "Cover those harpoon points! Someone could trip!",
-"I'd have your ship tidy by noon, islanders."
+"I'd have your ship tidy by noon, islanders.",
+"No singing along, squad. I saw your foot.",
+"Islanders, who's steering while you're all here?",
+"Stand sideways to a harpoon. Thinner. Thinner than that.",
+"You're very friendly for raiders. It's muddling me.",
+"I can't relax in the sun. I've tried. Twice.",
+"Do you plan your raids, or just turn up?",
+"Get them away from their boats. Inland, nice and steady."
 ]
 },
 "foes/Wolfkin Tribes": {
 "man": [
 "If they howl, don't answer. That's an order.",
 "Who hunts, who cooks, who sleeps? Tell me, wolfkin.",
-"A whole pack to look after. Who does the worrying?"
+"A whole pack to look after. Who does the worrying?",
+"Wolfkin, my squad's not prey. Write that down.",
+"Tails give them away. Watch which way they swing.",
+"They can hear me whispering. This is unbearable.",
+"I'd like a pack. I'd want it in writing.",
+"Split the pair on the end. Then the next pair.",
+"They never have to call a meeting, do they?",
+"What ground is yours, wolfkin? I'll mark my map."
 ],
 "woman": [
 "Which wolf decides? I'll talk to that one.",
 "No circling! Come from the front!",
-"Does your pack listen first time? How?"
+"Does your pack listen first time? How?",
+"Form a ring. Shoulders touching. I'll go round and look.",
+"Wolfkin, have your young ones been fed tonight?",
+"They've smelled us for miles. I should've planned for wind.",
+"Howling after dark? People have work in the morning!",
+"If one limps, don't follow. It's bait.",
+"I fuss over mine as well, wolfkin. Let's stop here.",
+"Say my orders with your hands. They've got ears."
 ]
 },
 "foes/Catfolk Bazaar": {
 "man": [
 "I'll do the haggling. Nobody else talk to them.",
 "Can you cats walk in a line? Just once?",
-"Eight, nine... stand still, cats, I'm counting you!"
+"Eight, nine... stand still, cats, I'm counting you!",
+"Buttons done up, purses inside. Show me.",
+"No bargains on the side. I'll find out.",
+"Do you give receipts, cats? You should.",
+"Knives come low. Guard your belly.",
+"They never walk where I expect. I'm sweating.",
+"I bought a lamp at that bazaar. Wrong wick.",
+"Who's paying you, cats? I'll ask for their invoice."
 ],
 "woman": [
 "I know exactly what's in my pockets, cats.",
 "Write your prices down! Big numbers!",
-"Cats knock things off shelves. I can't forgive it."
+"Cats knock things off shelves. I can't forgive it.",
+"Rings, buckles, buttons. Say what you've got. Aloud.",
+"Cats, get down from wherever you're thinking of climbing.",
+"Was that price the same yesterday? I doubt it.",
+"Somebody face backwards. They love a back.",
+"Quick hands. I'd have them sorting beans.",
+"Don't chase one. Another will be behind you.",
+"I'm sewing our pockets shut after this."
 ]
 },
 "foes/Elven Woods": {
 "man": [
 "An elf told me to let go. Of what?",
 "Don't snap any twigs. They'll take it badly.",
-"Don't sigh at me, elves. I've planned this carefully."
+"Don't sigh at me, elves. I've planned this carefully.",
+"Wardens! Is there a form for crossing your woods?",
+"Put a trunk between you and the bows. A thick one.",
+"How do you run a forest without one label?",
+"They're judging my posture. I can feel it.",
+"No fires. No carving initials. No whistling.",
+"Listen for the string, then drop. Instantly.",
+"I shout when I'm nervous. They don't even cough."
 ],
 "woman": [
 "Say something, elves! I hate not knowing.",
 "Your woods aren't even in rows!",
-"Elven archers. Spread out, four paces apart."
+"Elven archers. Spread out, four paces apart.",
+"Someone swept this forest. I respect that, wardens.",
+"Look up, squad. Branch by branch. Report.",
+"Wait until they've loosed, then run at them.",
+"I'm forty winters behind on everything, elves. How do you cope?",
+"Get the druids talking. They can't chant and argue.",
+"Too quiet. Somebody rustle. No, not you.",
+"Proud, are you? I alphabetised a whole market."
 ]
 },
 "foes/Dragon Throne": {
 "man": [
 "One key to that hoard, I hope. Who has it?",
 "Aim under the scales. Under! I'll point.",
-"I've a cupboard I guard like that hoard."
+"I've a cupboard I guard like that hoard.",
+"Has anybody ever counted that hoard? Properly?",
+"Your lord should thank you more, guards. Does he?",
+"We're not here to touch a single coin. Pockets shut.",
+"Big guards tire quickly. Make them walk.",
+"I need to see their shift pattern. There's always a gap.",
+"Dragonkin, where does your lord write it all down?",
+"Shields wet, if you've got water. Hurry."
 ],
 "woman": [
 "Coins in a heap? Stack them by size!",
 "If the horns go down, jump right. Right!",
-"Sitting on it all day. I understand your lord."
+"Sitting on it all day. I understand your lord.",
+"Gold needs airing. Does nobody tell your lord?",
+"Don't hack at scales. You'll ruin a good blade.",
+"One of you distract, two of you strike. Swap after.",
+"Would your lord notice if you went home early?",
+"Stand apart, in case they breathe. Further. Further!",
+"I guard biscuits harder than most people guard gold.",
+"They're loyal. I do wish it was to me."
 ]
 },
 "foes/Orc Horde": {
 "man": [
 "Form a queue, orcs!",
 "They're loud, so watch my hand for orders.",
-"Orcs got into my store once. I still recount."
+"Orcs got into my store once. I still recount.",
+"Stand firm until they're close. Then sidestep. Together.",
+"I've locked the strongbox. I've locked the lock in another.",
+"Your warlord and I need to discuss manners.",
+"They hit hard once. Strike before the second swing.",
+"Don't drop your pack. They'll have it.",
+"I lie awake over people like you, orcs.",
+"What do you need, exactly? Give me quantities."
 ],
 "woman": [
 "Don't grab, orcs! Things have places!",
 "Two of us to each orc. Pair up, now.",
-"You break it, orcs, you mend it."
+"You break it, orcs, you mend it.",
+"Put it down. Gently. Where you found it.",
+"Who shares out the loot, orcs? Is it fair?",
+"Strong arms, no footwork. Make them turn.",
+"I saved all year for those supplies, orcs!",
+"Stuff your ears if you must. Watch my signals.",
+"No. That's my answer, orcs. Whatever you want, no.",
+"If one grabs you, bite. I'll allow it."
 ]
 },
 "boss/Bandits": {

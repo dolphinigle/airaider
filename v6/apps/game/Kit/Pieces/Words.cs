@@ -7,7 +7,7 @@ namespace Misfits.Game.Kit.Pieces;
 public sealed partial class Words : Control
 {
     private const int Smallest = 13, MostWidths = 5000;
-    private static readonly Dictionary<(string, TextSize, Weight), float> Widths = [];
+    private static readonly Dictionary<(string, TextSize, Weight, bool), float> Widths = [];
     private const float LeastBeforeBreaking = .72f;
     private readonly TextParagraph _set = new();
     private TextSize _size;
@@ -34,6 +34,8 @@ public sealed partial class Words : Control
     /// <summary>In one line that may be shorter than the text: the text gives way, not what stands beside it.</summary>
     public bool GivesWay { get; init; }
     public bool IsSlanted { get; init; }
+    /// <summary>A title, a sign, a big button: in the other font. Nothing one reads a sentence of.</summary>
+    public bool IsSign { get; init; }
     /// <summary>How small the letters may get before a line is broken. None: not very small. For a name that has one line and no more.</summary>
     public int? Least { get; init; }
     /// <summary>How much of it is written already, 0 to 1, letter by letter. Its place is that of the whole text.</summary>
@@ -64,10 +66,10 @@ public sealed partial class Words : Control
         }
     }
 
-    public static float WidthOf(string text, TextSize size, Weight weight) =>
-        Widths.TryGetValue((text, size, weight), out float known) ? known : Remember((text, size, weight), MathF.Ceiling(Type.Of(weight).GetStringSize(text, HorizontalAlignment.Left, -1, (int)size).X) + 1);
+    public static float WidthOf(string text, TextSize size, Weight weight, bool isSign = false) => Widths.TryGetValue((text, size, weight, isSign), out float known) ? known
+        : Remember((text, size, weight, isSign), MathF.Ceiling((isSign ? Type.Sign(weight) : Type.Of(weight)).GetStringSize(text, HorizontalAlignment.Left, -1, (int)size).X) + 1);
 
-    private static float Remember((string, TextSize, Weight) of, float width)
+    private static float Remember((string, TextSize, Weight, bool) of, float width)
     {
         // The same words are asked for again and again; names and numbers come and go.
         if (Widths.Count > MostWidths) Widths.Clear();
@@ -83,11 +85,13 @@ public sealed partial class Words : Control
 
     public override Vector2 _GetMinimumSize()
     {
-        float line = Type.Of(_weight, IsSlanted).GetHeight((int)_size);
-        if (!Wraps) return new(GivesWay ? 0 : WidthOf(_text, _size, _weight), Math.Max(line, _needs));
+        float line = Writing.GetHeight((int)_size);
+        if (!Wraps) return new(GivesWay ? 0 : WidthOf(_text, _size, _weight, IsSign), Math.Max(line, _needs));
         Set((int)_size, Math.Max(Size.X, CustomMinimumSize.X));
         return new(0, Math.Max(line, _set.GetSize().Y));
     }
+
+    private Font Writing => IsSign ? Type.Sign(_weight) : Type.Of(_weight, IsSlanted);
 
     public override void _Ready() => Fit();
 
@@ -138,6 +142,6 @@ public sealed partial class Words : Control
         _set.Clear();
         _set.Alignment = Align;
         _set.BreakFlags = TextServer.LineBreakFlag.Mandatory | TextServer.LineBreakFlag.WordBound | TextServer.LineBreakFlag.Adaptive;
-        _set.AddString(_text, Type.Of(_weight, IsSlanted), size);
+        _set.AddString(_text, Writing, size);
     }
 }

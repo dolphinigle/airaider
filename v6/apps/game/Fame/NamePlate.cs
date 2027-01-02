@@ -17,7 +17,7 @@ internal sealed partial class NamePlate : Control
     {
         MouseFilter = MouseFilterEnum.Ignore;
         Color ink = isReached ? Colours.Ink : Colours.OnDark;
-        _name = new(kit, name, TextSize.Heading, Weight.Heavy) { Ink = ink };
+        _name = new(kit, name, TextSize.Heading, Weight.Heavy) { IsSign = true, Ink = ink };
         _says = new(kit, says, TextSize.Plain, Weight.Bold) { Ink = ink };
         _plate = new(kit, "week-plaque") { Dye = isReached ? Colors.White : new(.5f, .42f, .36f) };
         foreach (Control part in new Control[] { _plate, _name, _says }) AddChild(part);

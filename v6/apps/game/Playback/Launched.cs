@@ -34,9 +34,9 @@ internal sealed partial class Launched : Control
     /// <param name="shows">Where it hangs to be read.</param>
     /// <param name="lands">It is in the strip.</param>
     /// <returns>When it has landed.</returns>
-    public static double Fly(PlayTools tools, Timeline time, Control front, LootView loot, double at, Vector2 from, Vector2 shows, Action lands)
+    public static double Fly(PlayTools tools, Timeline time, FrontLayer front, LootView loot, double at, Vector2 from, Vector2 shows, Action lands)
     {
-        Launched one = new(tools.Kit, loot);
+        Launched one = front.Later(new Launched(tools.Kit, loot));
         double springs = at + Shoots, snaps = springs + Springs + Hangs, landed = snaps + Snaps;
         time.At(at, () =>
         {

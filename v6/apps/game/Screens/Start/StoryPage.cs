@@ -20,7 +20,7 @@ internal sealed partial class StoryPage : StartPage
     public StoryPage(StartTools tools) : base(tools.Kit, "story")
     {
         _tools = tools;
-        _title = Put(new Words("", TextSize.Title, Weight.Heavy) { Align = HorizontalAlignment.Center, GivesWay = true }, new(640, 30, 640, 76));
+        _title = Put(new Words("", TextSize.Title, Weight.Heavy) { IsSign = true, Align = HorizontalAlignment.Center, GivesWay = true }, new(640, 30, 640, 76));
         const float Wide = 300;
         Put(new OpenButton(Kit, Line.Of("start/next"), tools.Next), new(1920 - Wide - 40, 1000, Wide, OpenButton.HighAt(Wide)));
     }
@@ -37,7 +37,7 @@ internal sealed partial class StoryPage : StartPage
     {
         private const float Seal = 74;
         private readonly Action<Command> _does;
-        private readonly Words _name = new("", TextSize.Title, Weight.Heavy) { Align = HorizontalAlignment.Center };
+        private readonly Words _name = new("", TextSize.Title, Weight.Heavy) { IsSign = true, Align = HorizontalAlignment.Center };
         private DifficultyCard? _card;
 
         public DifficultyPlace(KitTools kit, Action<Command> does) : base(kit, () => { })

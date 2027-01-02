@@ -478,7 +478,7 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 
 **Fortune** · step 5 · `opening/fortune` · [Fortune, where everything unopened waits](concept-art.md#fortune-where-everything-unopened-waits-1-notes-for-the-v6-implementor)
 - **Reads:** what waits, best first: cover or chest, stars, leans with chances, where from; how many people wait for an answer. **Sends:** `OpenFinds`. **Full:** five large, about six small, "+N".
-- **As built** (`Fortune/FortunePage`, `FindCard`, `Covers`; `Views/Fortune`; to see it: `--kit=fortune`). *Claude's:* a small card names at most two leans; nothing waiting, the woodcut stands alone.
+- **As built** (`Fortune/FortunePage`, `FindCard`, `Covers`; `Views/Fortune`; to see it: `--kit=fortune`). *Claude's:* a small card names at most two leans; nothing waiting, one line says where more comes from; once the last who waits on "Who stays" has an answer, that page closes itself.
 
 **Reveal** · step 5 · `opening/reveal-1-before` to `opening/reveal-6-end`; chests `opening/reveal-chest-1-before`, `opening/reveal-chest-2-burst`, `opening/reveal-chest-3-end`, `lootbox/open-1-lands` to `lootbox/open-9-one-star-only-gold`; rooms `opening/foyer-T1` to `opening/foyer-T6` · [Opening an unknown](concept-art.md#opening-an-unknown-the-reveal-screen-who-stays-the-covers-of-mercs-captives-and-relics-and-the-foyer-28), [The lootbox](concept-art.md#the-lootbox-notes-for-the-v6-implementor-ft-118)
 - **Reads:** the finds as facts: everybody's card, relics, a chest's contents; the Gate's tier. **Sends:** nothing. **Moves:** everything; times in the notes. **Full:** five at once, one with eight traits and six skills.
@@ -530,6 +530,7 @@ Every piece that two or more screens use. It takes a part of a view and draws it
 | Piece | Shows | States and sizes | Used on | Picture |
 |---|---|---|---|---|
 | **Words** | live text from the string table, in two fonts (2770, 4465): **Grenze** (800, small headings 700) where it should look cute: the title screen, titles of pages and buildings, headings on paper, banners and plates, signs, seals, big buttons; **Merriweather** for all one reads: sentences, lists, numbers, popups; Cyrillic and Greek always Merriweather, Grenze has none | six sizes, and three the newspaper alone has (its title, and two headlines of the year's page by how loud a story is); flavor text small, dark grey; shrinks for a long name, never cut | all | have: `v6/apps/game/fonts/merriweather/`; Grenze: google/fonts `ofl/grenze` |
+| **Onward** | the button of a screen that only waits until one has seen enough (4479): 320 x 96, words in Grenze | the same place on every screen, 36 from the right and 30 from the bottom | a new tier, the quest | have: `Kit/Pieces/Onward.cs` |
 | **Number** | a rounded number, "<1" above zero (3744); its change; from ▸ to | plain, green, red; counting up | all | code |
 | **Icon** | one word of the game as a woodcut; says its name under the pointer (4121) | four sizes; plain or with a paper rim on dark; grey when locked | all | have: E-0670, listed in its `where.json` |
 | **Paper** | the sheet everything lies on; one colour (3713) | page, sheet, small card; with or without a woodcut behind it | all but the fort | code: one even colour (2439; *Claude's*); the woodcuts: [woodcuts.md](woodcuts.md) |

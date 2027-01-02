@@ -59,7 +59,7 @@ internal sealed partial class StoresSheet : InsideSheet
 
     private void LaySpoils(StoresView stores, float high)
     {
-        Put(new Words(_kit, Line.Of("fort-page/inside/spoils"), TextSize.Heading, Weight.Heavy), new(0, 0, Size.X, 46));
+        Put(new Words(_kit, Line.Of("fort-page/inside/spoils"), TextSize.Heading, Weight.Heavy) { IsSign = true }, new(0, 0, Size.X, 46));
         Seq<SpoilView> all = stores.Gold.Gone > Amount.Zero ? [stores.Gold, .. stores.Spoils] : stores.Spoils;
         if (all.Count == 0) Put(new Words(_kit, Line.Of("fort-page/inside/nothing-spoils"), TextSize.Strong), new(0, 50, Size.X, 40));
         int inARow = all.Count <= InARow * (int)((high - 50) / Cell) ? InARow : InARow + 2, rows = (int)((high - 50) / Cell);

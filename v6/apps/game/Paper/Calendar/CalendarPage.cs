@@ -17,7 +17,7 @@ internal sealed partial class CalendarPage : Control, IOpenPage
     private readonly PaperTools _tools;
     private readonly Action<int> _opens;
     private readonly TextureRect _scroll = new() { Texture = Printed.Of("parchment"), ExpandMode = TextureRect.ExpandModeEnum.IgnoreSize, MouseFilter = MouseFilterEnum.Ignore, TextureFilter = TextureFilterEnum.LinearWithMipmaps };
-    private readonly Words _title = new("", TextSize.Title, Weight.Heavy) { Align = HorizontalAlignment.Center, GivesWay = true };
+    private readonly Words _title = new("", TextSize.Title, Weight.Heavy) { IsSign = true, Align = HorizontalAlignment.Center, GivesWay = true };
     private readonly SignButton _before, _after, _close;
     private readonly InkButton _review;
     private readonly Control _bands = new() { MouseFilter = MouseFilterEnum.Ignore };

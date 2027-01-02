@@ -731,432 +731,936 @@
 "man": [
 "Um. Which one do I... which one's mine?",
 "I'd have handed it all over. Without a word.",
-"You don't... you don't have to shout."
+"You don't... you don't have to shout.",
+"They'd find nothing on me. I don't own anything.",
+"I hid my coins in my shoe. Robbers still knew.",
+"Stopping strangers on the road... I'd never dare.",
+"You tell them we've no gold. I'd only whisper it.",
+"Don't look in my pockets. There's only string.",
+"I hate being followed. Did you follow us for long?",
+"Leave our purses alone. There. I... I said it."
 ],
 "woman": [
 "Um. Could you... let us past?",
 "Robbers. I always walked the long way round.",
-"You could just go. We wouldn't follow you."
+"You could just go. We wouldn't follow you.",
+"Every bush on this road had me worried. I was right.",
+"I'd never get a word out, robbing somebody.",
+"Do bandits remember faces? I hope they forget mine.",
+"You've frightened so many travellers. It... it isn't fair.",
+"I was robbed once. I thanked them. I was that scared.",
+"After the robbers, could we take a quieter road home?",
+"You can shout, robbers. I'm... I'm still not moving."
 ]
 },
 "foes/Beasts": {
 "man": [
 "I'm good at keeping still. I'll keep still.",
 "Could we clap? Some animals run from clapping.",
-"I talked to our goat more than to people."
+"I talked to our goat more than to people.",
+"If they growl, I'll jump. Just so you know.",
+"They've got a whole pack. I never had one.",
+"Go back to your woods. I want to go home too.",
+"A dog lived on our lane. I used the hedge.",
+"Can they hear my heart? Animals hear everything.",
+"Could I climb a tree? If they get too close?",
+"Nobody run. Animals chase you if you run."
 ],
 "woman": [
 "Um. Nice... nice animals.",
 "Can I be in the middle?",
-"Maybe they're more frightened than me. Maybe."
+"Maybe they're more frightened than me. Maybe.",
+"They don't need words with each other. That must be lovely.",
+"I've never been this near to wild teeth.",
+"If I throw my supper, will they go after it?",
+"Animals were never the ones I was scared of. Until now.",
+"Don't let the pack get round behind me.",
+"I used to leave crumbs for foxes. They never came close.",
+"Wild things always bolt when I sneeze. Why won't these?"
 ]
 },
 "foes/Celestials": {
 "man": [
 "Don't... don't judge me in front of everyone.",
 "Could you fold your wings? Um. You're frightening me.",
-"They've never been scared of anybody, have they?"
+"They've never been scared of anybody, have they?",
+"Heaven's looking right at me. I can't bear it.",
+"I only ever prayed in a whisper. Did you hear?",
+"They shine so much. There's no dark corner left.",
+"I'm told to fight you, angels. I don't decide.",
+"Can angels hear what I'm thinking? I'm thinking I'm scared.",
+"I sat at the very back of the temple. Always.",
+"If an angel falls, I... I'd rather not see it."
 ],
 "woman": [
 "I'm sorry. Whatever we did, I'm sorry.",
 "Wings. Um. There's nowhere they can't reach me.",
-"Angels. I... I always hoped they'd be kind."
+"Angels. I... I always hoped they'd be kind.",
+"They're so sure they're right. I'm never sure.",
+"I lit a candle every week. Doesn't that count?",
+"Don't shine on me. I don't like being lit up.",
+"Does heaven have a quiet corner? I always wondered.",
+"Angels, could you tell me what we did? Quietly?",
+"Is it my fault heaven's angry? It's usually my fault.",
+"Don't... don't call my name out, angels. Not from up there."
 ]
 },
 "foes/Constructs": {
 "man": [
 "At least they won't laugh at me.",
 "Where do you even hit one?",
-"It doesn't get scared. I wish I didn't."
+"It doesn't get scared. I wish I didn't.",
+"I can't tell a machine I give up, can I?",
+"It's the ticking. I can't even sleep near a clock.",
+"Somebody sat alone and built these. I'd have liked that.",
+"Nobody's inside? You're sure? Could somebody knock?",
+"Mind your fingers. Gears don't let go.",
+"It's odd. I'm less shy with metal ones.",
+"Could I wedge a stick in the cogs? From behind?"
 ],
 "woman": [
 "No faces. That's... a bit easier.",
 "They won't stop if I cry, will they?",
-"All that clanking. I can't think."
+"All that clanking. I can't think.",
+"I won't feel so bad, breaking one of these.",
+"Where do they go at night? Do they just stand somewhere?",
+"They'll be so loud when they fall over.",
+"They never have to blink. I can't stare back at that.",
+"I'll look for a loose screw. You do the hitting.",
+"Do they run down in the end? I could hide until then.",
+"It won't matter how small I make myself. Machines don't care."
 ]
 },
 "foes/Cultists": {
 "man": [
 "Don't... don't make me chant with you.",
 "One of them knocked at ours once. I hid.",
-"Leave us be. Um. If that's allowed."
+"Leave us be. Um. If that's allowed.",
+"Robes like that would be good to hide in.",
+"They even pray in a crowd. I couldn't.",
+"I don't want to be chosen. Not for your god.",
+"Their prayers make me cold. Mine never did that.",
+"Would they make me stand up and confess? Out loud?",
+"They're not afraid to die for it, are they? I am.",
+"Your god scares me. You... you scare me too."
 ],
 "woman": [
 "I was lonely enough to join them, back then.",
 "Um. Is somebody making you do this?",
-"All that praying... for something so cruel."
+"All that praying... for something so cruel.",
+"They'd be kind to me until I joined. I know that.",
+"Were they ordinary once? Somebody's neighbours?",
+"If they stare at me, I'll forget my own prayers.",
+"I don't want saving. Not... not by you.",
+"What do cults do with quiet ones? Don't tell me.",
+"Dark temples used to feel safe to me. Not now.",
+"Nobody light a candle for me. Not their sort."
 ]
 },
 "foes/Demons": {
 "man": [
 "Um. That's a lot of horns.",
 "Boys like that used to wait for me.",
-"Don't roar. I'll... I'll fall over."
+"Don't roar. I'll... I'll fall over.",
+"Demons like fighting. I can't understand that. I can't.",
+"Don't pick me. Demons always pick the quiet one.",
+"My knees are knocking. Can demons hear that?",
+"I'd like a wall between me and those horns.",
+"They came all the way up from below. For us?",
+"If I shout at a demon, will you shout too?",
+"I was always good, so demons wouldn't come. They came."
 ],
 "woman": [
 "You go first. I'll... I'll be behind you.",
 "Um. Why are they always so angry?",
-"Demons. I'd hoped they weren't real."
+"Demons. I'd hoped they weren't real.",
+"I flinch when a door bangs. And now demons.",
+"Nobody call them names. Demons are angry enough.",
+"They can have my supper if they'll go back down.",
+"Do demons get scared? Even a little? I'd feel better.",
+"Demons go for whoever's shaking. I can't stop shaking.",
+"Tell me when the demons are gone. My eyes are shut.",
+"Hold the demons off a moment. I... I need to breathe."
 ]
 },
 "foes/Devils": {
 "man": [
 "They talk so easily. I never could.",
 "Um. If a devil asks my name, must I answer?",
-"Devils want you talking. I'll... I'll stay quiet."
+"Devils want you talking. I'll... I'll stay quiet.",
+"I'm slow at reading contracts. Don't let them rush me.",
+"You wouldn't want my soul. It's... it's only small.",
+"What if they offer to make me brave?",
+"I can't bargain. I always paid what was asked.",
+"You can't buy me, devils. I'm not mine to sell.",
+"They'll ask what I want. Nobody ever asks me that.",
+"Don't bow to me. I... I don't trust it."
 ],
 "woman": [
 "I say yes too easily. Keep them off me.",
 "The polite ones frighten me most.",
-"Don't be nice to me. Not if it's false."
+"Don't be nice to me. Not if it's false.",
+"If a devil praises me, I'll believe it for weeks.",
+"Devils listen so nicely. It's a trick, isn't it?",
+"I said no to a pedlar once. Devils will be worse.",
+"You'd promise me a quiet life. I'd believe you, too.",
+"I don't understand contracts. I'd be too shy to say so.",
+"They always know what to say. How do they know?",
+"Could you talk for me? Devils twist every word."
 ]
 },
 "foes/Dragons": {
 "man": [
 "My legs want to run. I'm... I'm holding them.",
 "Nobody at home would believe I stood here.",
-"Um. I think it's seen me."
+"Um. I think it's seen me.",
+"I'd hide, but dragons burn the hiding places.",
+"A dragon could swallow me. I wouldn't even scream properly.",
+"I bet dragons never have to speak up.",
+"I can feel how hot it'll be already.",
+"I had a picture of a dragon. I turned it round.",
+"Scales all over. I wish I had scales.",
+"We won't touch your gold, dragons. We'll... we'll tiptoe."
 ],
 "woman": [
 "Fire. Oh no. Not fire.",
 "Um, dragons? We could just go.",
-"I only liked them in stories."
+"I only liked them in stories.",
+"My mouth's dry, and they haven't even breathed fire yet.",
+"I liked the story where the dragon was lonely. Are you?",
+"I was scared of our oven at home. Just the oven.",
+"They don't even have to come close to burn me.",
+"Do dragons like being talked to? Somebody else try.",
+"I can't face a dragon. I can't even outstare a cat.",
+"I'll smell of smoke for weeks. If I get home."
 ]
 },
 "foes/Eldritch": {
 "man": [
 "I'll hum. It keeps my head mine.",
 "I've had bad dreams. Never this bad.",
-"Don't make me look up. Please."
+"Don't make me look up. Please.",
+"How do you hide from that many eyes?",
+"I'm counting my fingers. It helps my head. Still ten.",
+"Not the tentacles. I don't even like handshakes.",
+"I'm thinking about my blanket. Only my blanket. Not them.",
+"They don't belong here. I... I know how that feels.",
+"I only looked for a second. It still hurts.",
+"Where do they come from? No. I don't want to know."
 ],
 "woman": [
 "One pair of eyes on me is plenty.",
 "Um. It's in my head. Make it go.",
-"Are they... lost, do you think?"
+"Are they... lost, do you think?",
+"I look at the floor anyway. It's safer with these.",
+"Don't touch me. Not with any of those arms.",
+"Which eyes do I look away from?",
+"I'll dream about them tonight. I know I will.",
+"My thoughts were the only private thing I had.",
+"They make the corners look wrong. I like corners.",
+"I want to cry and I don't know why. It's them."
 ]
 },
 "foes/Ensorcelled thralls": {
 "man": [
 "Whoever did this... I'm angry. I really am.",
 "They'll feel so ashamed when they wake.",
-"Um. Could we catch them, instead of hitting?"
+"Um. Could we catch them, instead of hitting?",
+"Where's the one controlling them? I'd... I'd shout at that one.",
+"Will they remember us? I'd want to forget.",
+"Can they feel how scared they are? Or is that gone?",
+"I'll take the gentlest one. If... if any are gentle.",
+"Wake up. You don't have to do what that voice says.",
+"I don't know how to hit someone who isn't cross.",
+"Look at me. I'm not the one hurting you."
 ],
 "woman": [
 "They can't say no either.",
 "Um. We'll try not to hurt you.",
-"Are they shouting, inside? Where nobody hears?"
+"Are they shouting, inside? Where nobody hears?",
+"I wish I knew their names. I'd call them softly.",
+"Don't be rough. They didn't choose to stand there.",
+"When they wake, don't crowd them. Give them some room.",
+"Somebody else's voice in your head. I couldn't bear it.",
+"Somebody took even their thoughts. They left me mine.",
+"They'll need blankets after. And nobody asking questions.",
+"Could that spell work on me? I'm so easily told."
 ]
 },
 "foes/Fae": {
 "man": [
 "No games. I... I don't want to play.",
 "They can't have my name. Um. I'll mumble it.",
-"Somebody pretty asked me to dance once. For a bet."
+"Somebody pretty asked me to dance once. For a bet.",
+"They'll laugh at me. Fairies do. I hate that most.",
+"Nobody that lovely ever spoke to me to be kind.",
+"I left milk out for fairies. I thought they liked me.",
+"What are the rules? Fairies never tell you the rules.",
+"You can't make me dance. I'll... I'll sit down.",
+"I'd lose any riddle. I panic when I'm asked things.",
+"Don't be charming at me. I... I go to pieces."
 ],
 "woman": [
 "Girls like that never let me play.",
 "Um. Don't trick me. I always believe it.",
-"They're so lovely. I don't know where to look."
+"They're so lovely. I don't know where to look.",
+"I used to wish fairies would fetch me. Not any more.",
+"Stay where I can see you. Fairies can copy faces.",
+"Don't eat fairy food. Not even to be polite.",
+"How can they be so pretty and so mean?",
+"They'll copy my voice. Everyone always copies my voice.",
+"I'm no fun to tease, fairies. I just go quiet.",
+"I'd say thank you to a fairy and be stuck forever."
 ]
 },
 "foes/Gargoyles": {
 "man": [
 "My hands hurt already, just thinking of hitting them.",
 "I liked statues. They let me be.",
-"Um. Are there more? In the walls?"
+"Um. Are there more? In the walls?",
+"Statues stand so still. I thought I was good at it.",
+"Go back to being statues. Nobody will bother you.",
+"Stone all the way through. Do they feel sorry for anyone?",
+"Can they turn me to stone too? Can they?",
+"Stone fists. I... I can't even take a pat on the back.",
+"Living stone, coming at us. And I... I can't move.",
+"Do gargoyles sleep in the daytime? Could... could we come back then?"
 ],
 "woman": [
 "It moved. Um. The statue moved.",
 "I'll never sit under a statue again.",
-"Stone hands. I don't want them to touch me."
+"Stone hands. I don't want them to touch me.",
+"I'll check every carving from now on. All of them.",
+"It'll make such a noise, hitting stone. I hate that.",
+"Somebody carved them to look frightening. Why would you?",
+"Even rain doesn't hurt them. What am I meant to do?",
+"Don't stand under any ledges. Gargoyles drop on you.",
+"Stone faces don't change. I can't tell what they want.",
+"Which is just a statue, and which is one of you?"
 ]
 },
 "foes/Ghosts": {
 "man": [
 "That wailing. It makes me want to cry too.",
 "Can it go through me? Don't let it.",
-"Um. I see you. I do see you."
+"Um. I see you. I do see you.",
+"Um. Were you shy too? Before?",
+"I'd hide under my blanket, if I had it here.",
+"Do they know they're dead? Should... should somebody say?",
+"You can have my corner, ghosts. I'll move over.",
+"They let everybody hear it. I never could.",
+"Ghosts. Real ones. Oh no.",
+"I said good evening to an empty room once. Something answered."
 ],
 "woman": [
 "Um. Did somebody leave you all alone?",
 "You can cry. I don't mind it.",
-"I slept with a candle because of you."
+"I slept with a candle because of you.",
+"I used to wish I was see-through. Not now.",
+"Is it... is it me you're looking at?",
+"What were your names? You can whisper them.",
+"I cry into my sleeve. So nobody hears.",
+"Go gently with them. They look so thin.",
+"I won't sleep tonight. I know I won't.",
+"Nobody listened to you, did they? Um. I'm listening."
 ]
 },
 "foes/Golems": {
 "man": [
 "If it picks me up, somebody shout. I can't.",
 "Somebody made that. And then sent it at us.",
-"Um. It won't hear me say stop."
+"Um. It won't hear me say stop.",
+"At least it won't laugh at me.",
+"It doesn't get tired. I'm... I'm tired already.",
+"Don't send me in first. It's so big.",
+"I'll watch its feet. I'm good at watching feet.",
+"It'll tread on me and never even know.",
+"Um. I can't see its eyes. Has it got any?",
+"I made a mud man once. I was scared of him after."
 ],
 "woman": [
 "They only do as they're told. Like me.",
 "Um. Could you not step on me?",
-"I'll go round behind. They might not notice me."
+"I'll go round behind. They might not notice me.",
+"It doesn't stare. It just... comes.",
+"I can't push that. I can't even push past people.",
+"Whoever made you, were they kind to you?",
+"Tell me where to stand. Quickly. Before it walks.",
+"I broke a clay jug once. I hid all day.",
+"Um. The ground's going to shake, isn't it?",
+"Um. Those runes... is it rude to read them?"
 ]
 },
 "foes/Greenskins": {
 "man": [
 "Could you fight... um. A bit quieter?",
 "I can't shout back. I've tried. It squeaks.",
-"They look like back slappers. I hate that."
+"They look like back slappers. I hate that.",
+"Um. There's such a lot of you.",
+"How do they not mind being looked at?",
+"I want my cell. It's got a door.",
+"Goblins get in close. I don't like close.",
+"Um. You go on without me. Have your fun.",
+"Orcs slap the table when they talk. I'd spill everything.",
+"Um. They'll want me to join in. I know they will."
 ],
 "woman": [
 "So much shouting. Um. My ears.",
 "I hated fairs. This is worse.",
-"Don't pick me first."
+"Don't pick me first.",
+"They all talk at once. I'd never get a word in.",
+"I always left before the dancing. And the fighting.",
+"I'll need a whole day of quiet after this.",
+"Stop grinning at me. Um. If you don't mind.",
+"Oh. They've seen us.",
+"I've got my fingers in my ears. I can still hear goblins.",
+"Um. An orc asked my name once. I forgot it."
 ]
 },
 "foes/Inquisitors": {
 "man": [
 "Um. I stammer. It doesn't mean I'm lying.",
 "Don't ask me things. I'll get it wrong.",
-"They'd think I'm hiding something. I'm only hiding."
+"They'd think I'm hiding something. I'm only hiding.",
+"I go red when I'm asked things. They'll say guilty.",
+"They look at you until you own up.",
+"I pray in a whisper. Is that wrong too?",
+"How can they be so sure? I'm never sure.",
+"I practised my answers, for hunters. Um. They've all gone.",
+"My ears burn when somebody says sinner.",
+"What if they read out everything I've ever done?"
 ],
 "woman": [
 "Nobody tell them I talk to myself.",
 "Um. I go to prayers. I sit at the back.",
-"Don't point at me, hunters. I'm not a witch."
+"Don't point at me, hunters. I'm not a witch.",
+"They took my neighbour. She was only quiet. Like me.",
+"Um. Is it a sin, not looking up?",
+"What if I am guilty? Of something small?",
+"They ask so loudly. Then everyone turns round.",
+"I once took an extra candle. They'll know.",
+"No questions. Um. Can we have no questions?",
+"My voice will go. It always goes, with priests."
 ]
 },
 "foes/Insects": {
 "man": [
 "Go away. Shoo. Um. Shoo?",
 "They made me hold a beetle once. Everyone watched.",
-"I can feel them on my neck already."
+"I can feel them on my neck already.",
+"There's one in my cell. A small one. We're friends.",
+"Don't let it drop on me.",
+"I'd scream, but... but then you'd all look.",
+"What does it want? Is it just hungry?",
+"They hide in corners. That's my place.",
+"Um. Those feelers. They keep... they keep reaching for my face.",
+"It rustles. I'll hear that in my straw tonight."
 ],
 "woman": [
 "Too many legs. I can't. I can't.",
 "I never screamed at spiders. I just went stiff.",
-"Do they bite? Does it hurt much?"
+"Do they bite? Does it hurt much?",
+"It's so quick. Nothing that big should be quick.",
+"Um. I don't think a slipper will do it.",
+"Little ones run from me. I liked that about them.",
+"I'll be shaking my blanket out for weeks.",
+"Somebody hold on to my sleeve. Um. Would you?",
+"I'd rather scrub every floor in the fort.",
+"Moths are all right. Those... those aren't moths."
 ]
 },
 "foes/Mermen": {
 "man": [
 "I never learned to swim. I didn't dare say.",
 "Don't take me down there. Not in the dark.",
-"I liked the sea. It never wanted to talk."
+"I liked the sea. It never wanted to talk.",
+"Um. Are you far from home as well?",
+"I'd hide under water too. If I could breathe there.",
+"Is it cold where you live? Is it quiet?",
+"Um. Was it us? Did we fish too much?",
+"Um. Do I talk to you in bubbles?",
+"I got pushed off a jetty once. Everybody clapped.",
+"Their hands are webbed. I... I don't want to be held."
 ],
 "woman": [
 "Um. We didn't mean to bother the sea.",
 "The fish at market stared like that, too.",
-"Go back under. It's nicer there... isn't it?"
+"Go back under. It's nicer there... isn't it?",
+"Oh. They've got scales. All over.",
+"I only ever paddled. When the beach was empty.",
+"Do you have shy ones? Down there?",
+"I thought mermen sang. In the stories they sang.",
+"If you let us by, we'll stay off your beach.",
+"They'll be slippery. What if I can't hold on?",
+"Um. I'll never eat fish again. I promise you."
 ]
 },
 "foes/Plants": {
 "man": [
 "Um. Flowers never used to look at me.",
 "I kept a fern. It was... it was gentler.",
-"Could I take a small one? A bud?"
+"Could I take a small one? A bud?",
+"I used to hide in hedges. Hedges were safe.",
+"Um. Which end does it see with?",
+"It moved. I said hello and it moved.",
+"Don't pull me in. I'll... I'll snap your stem.",
+"I was going to ask for a garden job. Not now.",
+"Is it the noise? Do we walk too loudly?",
+"Um. I feel bad, cutting something that's growing."
 ],
 "woman": [
 "Um. Please don't grab. I hate being grabbed.",
 "I sang to plants at home. Only very quietly.",
-"Are the thorns... are they poisonous?"
+"Are the thorns... are they poisonous?",
+"I thought plants were the safe ones.",
+"Um. You're quite pretty. Apart from the biting.",
+"It reaches for you. Like people at market do.",
+"Could we go round? There must be a path round.",
+"Did somebody forget to look after you?",
+"Um. That leaf just turned to look at me.",
+"No sudden moves. I never make them anyway."
 ]
 },
 "foes/Skeletons": {
 "man": [
 "They've got no eyes. That's... a bit easier.",
 "Um. Do bones still feel it?",
-"Did anybody cry for you, soldiers?"
+"Did anybody cry for you, soldiers?",
+"I'd have been a bad soldier. Worse than them.",
+"It's so thin. Like it could just... fall over.",
+"Don't click at me like that.",
+"When it's done, can we put them back tidy?",
+"Um. I can hear its knees.",
+"Nobody's got a name left. Not one of them.",
+"I'd feel awful if I broke somebody's ribs. Even those."
 ],
 "woman": [
 "You can stop now, soldiers. It's over.",
 "My teeth are chattering. Or... is that them?",
-"Who's still giving them orders?"
+"Who's still giving them orders?",
+"I can't tell if they're angry. There's no face.",
+"Did you want to be soldiers? Did anyone ask?",
+"I walked past graves every day. I always nodded.",
+"They don't whisper about you, at least.",
+"Somebody's been waiting at home for that one.",
+"Um. What if the bits keep moving?",
+"Stay down when you fall. That's all I ask."
 ]
 },
 "foes/Slavers": {
 "man": [
 "Um. Could I stay yours? Not theirs.",
 "They count you like sheep. I hate the counting.",
-"They won't get you. I'll... I'll try."
+"They won't get you. I'll... I'll try.",
+"Don't let them see my teeth. They always check teeth.",
+"I know that voice they use. The friendly one.",
+"They made me stand on a box. Everybody looked.",
+"Um. I don't want to be looked over again.",
+"You'd... you'd fight for me? Even me?",
+"Don't sell me to them. I'll work harder.",
+"My knees have gone. They remember, I think."
 ],
 "woman": [
 "I'm... I'm not going with you.",
 "One of your sort said quiet women sell well.",
-"I still dream about people like you."
+"I still dream about people like you.",
+"They turn your face to the light. I hate that.",
+"Um. Keep me in the middle. Could you?",
+"I know my cell now. I want to go back there.",
+"I didn't scream, last time. I will now.",
+"Is anyone crying back there? Has anybody checked?",
+"I kept my eyes shut, the whole way in their cart.",
+"Um. My legs want to go and line up. Stop me."
 ]
 },
 "foes/Slimes": {
 "man": [
 "Um. Does it know we're here?",
 "Is anybody... is anybody still inside it?",
-"Keep your hands back. It, um, burns."
+"Keep your hands back. It, um, burns.",
+"Um. It's coming over. Why's it coming over?",
+"It's so quiet. I thought I'd like that more.",
+"I can't run if it gets my feet.",
+"Tell me when to jump back. I'll freeze.",
+"I'd hate to be inside anything that close.",
+"Um. I dropped my spoon in something like that once.",
+"What if it drips on me from above?"
 ],
 "woman": [
 "It just swallows you? Without a sound?",
 "I'll go round it. Slowly. Round the edge.",
-"Don't touch me. Please don't touch me."
+"Don't touch me. Please don't touch me.",
+"It wobbles when it's cross. Or is that me?",
+"Um. I don't think it means any harm. Does it?",
+"You go in, and everyone can see you. Horrible.",
+"There's no bones in it. How does it stand?",
+"I used to like frogspawn. I've gone off it.",
+"Keep talking, so I know it hasn't got you.",
+"Um. It sort of sighed. Did you hear that?"
 ]
 },
 "foes/Soldiers": {
 "man": [
 "All those boots. I feel them in my stomach.",
 "Could I have the one at the end?",
-"My brother wanted me to enlist. I hid."
+"My brother wanted me to enlist. I hid.",
+"They all look the same way. At us. At me.",
+"I can't march. I get the wrong foot and everyone sees.",
+"Somebody shouts and they all move. I'd just cry.",
+"Are any of them scared? I can't tell.",
+"They'd have to share a tent. With everybody.",
+"I'll keep by you. If you don't mind me there.",
+"There's no gap in them. I always look for the gap."
 ],
 "woman": [
 "Rows of strangers. It's, um, it's my bad dream.",
 "Soldiers on the road always called things at me.",
-"Couldn't you just... march past us?"
+"Couldn't you just... march past us?",
+"One of them looks as frightened as I am.",
+"Um. We could stand aside and let you by.",
+"Don't let them get all round us.",
+"How do they stand so close together? I couldn't.",
+"I counted the first row. I wish I hadn't.",
+"When they shout together, I... I might drop something.",
+"Um. Tell me again what I do. Quietly."
 ]
 },
 "foes/Spirits": {
 "man": [
 "Did we wake you? We, um, we can whisper.",
 "I used to leave you berries. By the stream.",
-"They see straight through me. Spirits do."
+"They see straight through me. Spirits do.",
+"My gran's people... no. They wouldn't be cross with me.",
+"They feel old. I feel like I should kneel.",
+"You don't have to show yourselves. I understand that.",
+"I never broke a branch. Not on purpose.",
+"Could somebody tell them we'll be gone soon?",
+"I talked to a fox once. It stayed. Was that you?",
+"Um. I don't think we were invited."
 ],
 "woman": [
 "Don't be cross. Um. Please don't be cross.",
 "I never minded spirits. It's people, mostly.",
-"If we've moved something, I'll put it back."
+"If we've moved something, I'll put it back.",
+"I'd sooner listen to them than fight them.",
+"Are you somebody's grandmother? You feel like it.",
+"I told a tree all my secrets. Did you hear?",
+"Nobody shout. I don't think they like shouting.",
+"We always left milk out for you. Did you get it?",
+"Um. Will it be bad luck, after this?",
+"You hide from people too. I know why."
 ]
 },
 "foes/Tribesmen": {
 "man": [
 "Um. They don't like strangers either.",
 "Can't we just... leave them their land?",
-"They've all known each other since they were small."
+"They've all known each other since they were small.",
+"They know every path here. We'll get lost.",
+"They're looking at us like we're thieves. Are we?",
+"I'd give it back. If it were up to me.",
+"Do they have a word for people like me?",
+"Somebody wave. Um. Slowly. With an open hand.",
+"They're so brave about it. It's only ground.",
+"I got chased off a field once. I still dream it."
 ],
 "woman": [
 "Couldn't we go round? Um. Quietly?",
 "I'd guard my little corner, too.",
-"Please don't do the war cry."
+"Please don't do the war cry.",
+"Um. Their children might be watching.",
+"Is there a line? I'll step back over it.",
+"I never had anything I'd fight this hard for.",
+"What if this is where their dead are buried?",
+"They don't look down. Not even one of them.",
+"I could learn how they say hello. Um. Too late?",
+"I'd be so angry if I were them."
 ]
 },
 "foes/Vampires": {
 "man": [
 "Look at their shoes. That's... that's what I do.",
 "Um. Not my neck.",
-"Don't smile at me. I can see the teeth."
+"Don't smile at me. I can see the teeth.",
+"Um. Don't they need to be asked inside first?",
+"I bet they remember every silly thing you say.",
+"Is it true they sleep all day? Alone?",
+"I blinked and that one moved.",
+"I've gone dizzy. Is that them doing it?",
+"I'd make a poor meal. I'm mostly nerves.",
+"Hundreds of years of parties. I'd be so tired."
 ],
 "woman": [
 "No, thank you. Um. Whatever you're offering, no.",
 "My heart's too fast. Can they hear it?",
-"It's the charming ones that frighten me most."
+"It's the charming ones that frighten me most.",
+"Um. They look at you like you're supper.",
+"I blush so easily. They'll... they'll like that.",
+"What if they're polite? I can't be rude back.",
+"I want the sun up. Right now.",
+"One kissed my hand, in a dream. It was freezing.",
+"Have they got anyone left who knew them before?",
+"I'm going to sleep in a scarf."
 ]
 },
 "foes/Zombies": {
 "man": [
 "They're slow. I can, um, I can manage slow.",
 "Does anybody know who they were?",
-"That smell... I'll hold my breath."
+"That smell... I'll hold my breath.",
+"Um. That one's lost a shoe.",
+"They just keep coming up to you. I can't bear that.",
+"I froze when one grabbed my sleeve, years ago.",
+"They all go about together. Even dead.",
+"Um. Is it catching?",
+"Um. It's got its mouth open. Is it trying to say something?",
+"I keep stepping aside to let them pass."
 ],
 "woman": [
 "Um. Excuse me. Could you stop there?",
 "They don't know they're frightening. Do they?",
-"We could walk away faster. Um. Couldn't we?"
+"We could walk away faster. Um. Couldn't we?",
+"Somebody combed that one's hair once. For the burying.",
+"Um. I need a cloth for my nose.",
+"They don't stop when you back away. I've backed away.",
+"Is there anything left in there that's sad?",
+"I'll say a little prayer first. Under my breath.",
+"Not the face. I can't hit it in the face.",
+"Oh, they're reaching. They're all reaching."
 ]
 },
 "foes/Northern Jarldom": {
 "man": [
 "Um. Those are very big axes.",
 "I'd like a round shield. To hide behind.",
-"A longship has no corners. Where do you hide?"
+"A longship has no corners. Where do you hide?",
+"Um. Is it true they're not afraid of anything?",
+"Months on a boat with those people. I'd jump.",
+"I'd like the snow. Nobody goes out in snow.",
+"They bang on their shields first. I always jump.",
+"My brother would've liked them. He was the bold one.",
+"Um. I can't fight somebody who's looking forward to it.",
+"Do we wait for them? Or... or do we go?"
 ],
 "woman": [
 "So proud. I wonder how that feels.",
 "When the shields close up... what do I do?",
-"They'd call me a mouse up there. People do."
+"They'd call me a mouse up there. People do.",
+"They sleep in one big hall. All of them. Together.",
+"A northerner laughed at my handshake once.",
+"They look you right in the eye. I can't.",
+"Is it very dark up there, in winter? I'd like that.",
+"I can't be as brave as they want.",
+"Watch for the axe. Um. It hooks your shield.",
+"Northerners bellow when they're happy, too. I never know which."
 ]
 },
 "foes/Western Kingdom": {
 "man": [
 "Knights. Um. Do I kneel, or... or fight?",
 "The other boys played knights. I held the coats.",
-"Archers. They can see me from there, can't they?"
+"Archers. They can see me from there, can't they?",
+"Um. Do we have to say our names first?",
+"A knight rode past me once. I fell in the ditch.",
+"I don't know the rules. What if I break one?",
+"Is there a low rank? I'll... I'll take that one.",
+"They've got a king to be proud of them.",
+"An arrow's coming. I can feel it between my shoulders.",
+"Um. If I yield, do they really stop?"
 ],
 "woman": [
 "Um. I never know how deep to curtsey.",
 "Is it still honourable if I'm shaking?",
-"So many ranks. Um. Which do I talk to?"
+"So many ranks. Um. Which do I talk to?",
+"They practise this. Every day. In front of people.",
+"Um. Are you allowed to be scared, in a castle?",
+"I used to want a knight to notice me. Not now.",
+"Don't challenge anyone. What if they say yes?",
+"I'll look out for the archers. I notice who's watching.",
+"Your kingdom must be so crowded.",
+"They're so sure they're the good ones."
 ]
 },
 "foes/Eastern Empire": {
 "man": [
 "Um. How do they keep their hands still?",
 "Empire guards. I dropped all my papers, last time.",
-"I'd like to be that calm. Just one morning."
+"I'd like to be that calm. Just one morning.",
+"Nobody's even coughed. I need to cough now.",
+"Um. Does somebody check them every morning?",
+"I'd be the one who sneezed. And ruined it.",
+"They don't look angry. That's worse, somehow.",
+"How do you get picked for that? I'd never.",
+"I want to straighten up. I can't help it.",
+"They've done this a hundred times. I can see it."
 ],
 "woman": [
 "I practised standing like that. In my cell.",
 "If I slip, they'll all see it.",
-"Do they ever blink?"
+"Do they ever blink?",
+"Um. I've started breathing when they breathe.",
+"Nobody stands out. I'd have liked that, I think.",
+"Is one of them counting? I think somebody's counting.",
+"Make them look the other way. Just for a moment.",
+"Do you get to be by yourselves, ever?",
+"Um. They make me feel like my buttons are done up wrong.",
+"An Empire guard picked up my glove once. I ran."
 ]
 },
 "foes/Southern Isles": {
 "man": [
 "An islander hugged me at a market. I froze.",
 "Those swords are bent. Which way do I duck?",
-"Sailors make you sing along. I only hum."
+"Sailors make you sing along. I only hum.",
+"Um. They'll want to be friends after. I know it.",
+"Everyone's so at ease there. I'd spoil it.",
+"Will they take me away on a ship?",
+"A sailor bought me a drink. I hid it.",
+"They wink at you. Um. What does it mean?",
+"Don't let that harpoon have a rope on it.",
+"They'd give me a nickname. Um. I'd have to answer to it."
 ],
 "woman": [
 "Um. Harpoons. Aren't those for fish?",
 "I'd like your sea. Early, with nobody there.",
-"Please don't sing at me."
+"Please don't sing at me.",
+"They all call you darling. I never know what to do.",
+"Um. I had an island picked out. With nobody on it.",
+"Can they throw those? How far?",
+"An islander taught me one word. I think it's rude.",
+"You're so cheerful. Doesn't it wear you out?",
+"Um. I don't want to go in the net.",
+"I like how you talk. Just... not so near."
 ]
 },
 "foes/Wolfkin Tribes": {
 "man": [
 "Could I go in the middle? Wolves take the edges.",
 "A whole pack. They never eat alone, do they?",
-"I never had a pack. I wouldn't know how."
+"I never had a pack. I wouldn't know how.",
+"Um. Their ears move. They've heard my stomach.",
+"If I run, they'll chase. So... I can't run.",
+"Dogs always liked me. Do I hold my hand out?",
+"They only have to look at each other. And they know.",
+"They go for the weak one. Um. That's me.",
+"I'd like ears like that. I'd hear people coming.",
+"I won't stare at your tails. I know how it feels."
 ],
 "woman": [
 "Is there a quiet one in your pack?",
 "They can smell I'm frightened. Um. Can't they?",
-"Please, please don't howl."
+"Please, please don't howl.",
+"They've been following us. I felt it. I should've said.",
+"A wolf watched me from the trees once. It let me be.",
+"I've gone all stiff. Like a rabbit does.",
+"Which one leads? I don't want to look at them wrong.",
+"I'd never get lost, with a nose like that.",
+"Do they ever let somebody new in?",
+"Um. Their tails are down. Is that bad?"
 ]
 },
 "foes/Catfolk Bazaar": {
 "man": [
 "I always paid double at the Bazaar. I couldn't argue.",
 "They're so quick. Is one... is one behind me?",
-"Um. I haven't any money. Tell them?"
+"Um. I haven't any money. Tell them?",
+"Um. What would I even be worth?",
+"Cats used to sit with me. Just sit. It was nice.",
+"They see you're nervous and the price goes up.",
+"I bought a rug I didn't want. Twice.",
+"They never say what they mean. I can't keep up.",
+"Is there a knife I haven't seen? There is, isn't there?",
+"You could have my button. It's a good button."
 ],
 "woman": [
 "One said I was pretty. Then my purse was gone.",
 "I can't hear their feet. Can you?",
-"Um. Don't tell me a price. I'll panic."
+"Um. Don't tell me a price. I'll panic.",
+"They can see in the dark. So nowhere's safe.",
+"I can't haggle. I go hot and give it back.",
+"Those ears. They catch everything you mumble.",
+"They're looking us over. Like a stall.",
+"I like cats. I do. This is different.",
+"Um. What does it cost for you to go home?",
+"I walked round the Bazaar. Right round the outside."
 ]
 },
 "foes/Elven Woods": {
 "man": [
 "Um. I think we're too loud for elves.",
 "Are there more of them? Up in the trees?",
-"I'd have liked your woods. I'd have walked softly."
+"I'd have liked your woods. I'd have walked softly.",
+"Um. I stepped on a twig. Was it that?",
+"They walk like they've never tripped in their lives.",
+"We must seem like babies to them.",
+"I can't see half of them. They can see me.",
+"If a druid wakes the trees, um, what then?",
+"An elf said good morning to me. I thought about it all year.",
+"Would they let me sweep the leaves? I'd be careful."
 ],
 "woman": [
 "They could have shot us already. Why haven't they?",
 "Elves make me forget how to walk.",
-"I haven't picked anything, elves. I promise."
+"I haven't picked anything, elves. I promise.",
+"Don't touch the trees. They'll know. They always know.",
+"Um. I hope they don't think I smell.",
+"They don't need to say a thing. You just feel small.",
+"Was this all yours once? Everywhere?",
+"If I hear the arrow, is it too late?",
+"I'd be proud too, if I could walk like that.",
+"Um. We'll put out our fires. We'll mind the roots."
 ]
 },
 "foes/Dragon Throne": {
 "man": [
 "Um. One of them would fill my cell.",
 "Fire. I, um, I don't like fire.",
-"They're so big. My voice has gone."
+"They're so big. My voice has gone.",
+"Um. Do the horns go right through you?",
+"How do you ask a dragon for a day off?",
+"Somebody that big never has to step aside.",
+"I'd polish the coins. In a corner. I'd be happy.",
+"Is it getting warm? Or is it only me?",
+"I can't reach any higher than the belt.",
+"Um. They puff up before the fire. Watch for that."
 ],
 "woman": [
 "Is their lord awake? Please say no.",
 "I couldn't keep a hoard. People would visit.",
-"Can a blade even get through scales?"
+"Can a blade even get through scales?",
+"I burned my hand once. I didn't say for days.",
+"Do the scales itch? I always wondered.",
+"What if their lord wants to see us? In person?",
+"All that gold, and they just stand beside it.",
+"Get behind a rock. Um. If there is a rock.",
+"I'd never dare serve a dragon. I drop things.",
+"Do you get cold at night, with no fire lit?"
 ]
 },
 "foes/Orc Horde": {
 "man": [
 "Orcs. Um. Can I go behind you?",
 "When they roar, my legs just... stop.",
-"You can have my supper, orcs. Just... go."
+"You can have my supper, orcs. Just... go.",
+"Um. They took my seat once. Orcs. I let them.",
+"They only respect you if you hit back. I never do.",
+"They never wonder if they're allowed. Do they?",
+"I can't say no to people. Not even small ones.",
+"Would they laugh if I fell over? They would.",
+"What is it they want? Can't we just... find it?",
+"Um. Count me as half a person for this."
 ],
 "woman": [
 "Um. No. You... you can't have it.",
 "Stand near me? They're so big.",
-"Um. If they roar, I might cry. Carry on."
+"Um. If they roar, I might cry. Carry on.",
+"I gave an orc my lunch. They hadn't even asked.",
+"Um. I'm going to stand my ground. I think.",
+"What if they take our people? I've only just learned the names.",
+"I practised saying no. To the wall.",
+"That's a whole horde. I can't manage a whole room.",
+"They're not even nervous. Not one little bit.",
+"You must break so many cups, orcs."
 ]
 },
 "boss/Bandits": {

@@ -6,6 +6,8 @@ namespace Misfits.Game.Gallery;
 /// <summary>What the player's hands and eyes do: press, drag, scroll, type, wait, and find something on the screen.</summary>
 internal sealed partial class KitTrial
 {
+    private int _looks;
+
     private static Vector2 Middle(Control of) => of.GetGlobalRect().GetCenter();
 
     // So many pictures and the time they take at sixty a second: what moves goes by the clock, what is laid out by the picture.
@@ -15,12 +17,22 @@ internal sealed partial class KitTrial
         for (int frame = 0; frame < frames || clock.Elapsed.TotalSeconds < frames / 60f || !kit.Turns.IsIdle; frame++) await on.ToSignal(on.GetTree(), SceneTree.SignalName.ProcessFrame);
     }
 
+    /// <summary>What the player sees at this moment, for whoever asked for pictures.</summary>
+    private async Task Look(string name)
+    {
+        if (seen is null) return;
+        await Until(() => kit.Pictures.IsComplete && kit.Turns.IsIdle);
+        await Settle(60);
+        on.GetViewport().GetTexture().GetImage().SavePng(Path.Combine(seen, $"{++_looks:00}-{name}.png"));
+    }
+
     /// <summary>Whatever lies over the fort is put away: the report, then the newspaper.</summary>
     private async Task ToTheFort()
     {
         const int Most = 20;
         for (int press = 0; press < Most && !open.IsGroundOnTop; press++)
         {
+            await Look("before-the-fort");
             await Key(Godot.Key.Escape);
             await Settle();
         }

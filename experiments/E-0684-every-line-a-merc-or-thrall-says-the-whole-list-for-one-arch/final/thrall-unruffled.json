@@ -731,432 +731,936 @@
 "man": [
 "Oh, robbers. Fair enough.",
 "Search me. My pockets are empty.",
-"Got robbed once. Still had a lovely walk home."
+"Got robbed once. Still had a lovely walk home.",
+"Hey, bandits. How's it going?",
+"You can rob me last. I'll wait.",
+"Do you outlaws sleep outdoors? Sounds nice.",
+"I've been caught before, bandits. You get used to it.",
+"Too much running about, robbing.",
+"I shared a cell with an outlaw. Quiet sleeper.",
+"No need for shouting, robbers."
 ],
 "woman": [
 "Oh, a hold-up. Okay.",
 "You could still just let us by.",
-"I shared a fire with robbers once. Decent stew."
+"I shared a fire with robbers once. Decent stew.",
+"Bandits. All right. Where do you want me?",
+"Hi, outlaws. Don't mind me.",
+"Cells aren't so bad, outlaws. You'd settle in.",
+"I'm having a long sleep after these robbers.",
+"Must be tiring, robbing people all day.",
+"I'd share my supper with you, bandits.",
+"Rob us slowly. I bruise when I'm rushed."
 ]
 },
 "foes/Beasts": {
 "man": [
 "They're probably hungry. I get grumpy too.",
 "Big teeth. Huh.",
-"No sudden moves. Suits me."
+"No sudden moves. Suits me.",
+"Hey there, beasts. Nice day for it.",
+"Just breathe slow. Animals like that.",
+"Can't we let them wander off?",
+"Easy, now. Easy.",
+"I like animals. Shame about this.",
+"Wild things never bothered me much.",
+"You live here, don't you? We're only visiting."
 ],
 "woman": [
 "Go on. Shoo.",
 "Maybe they've got little ones nearby.",
-"I've stared down a bull. This is similar."
+"I've stared down a bull. This is similar.",
+"Oh, look. Wildlife.",
+"Talk softly to them. It can't hurt.",
+"I used to nap among the cows.",
+"Are they always this cross with strangers?",
+"They smell us, that's all. Stay loose.",
+"I'll hum something. It used to settle the goats.",
+"We're in their way, I think. No harm meant."
 ]
 },
 "foes/Celestials": {
 "man": [
 "Wings, huh? Must be handy.",
 "Guilty, am I? Yeah, probably.",
-"All the way from heaven? You must be tired."
+"All the way from heaven? You must be tired.",
+"Hey, angels. What did we do?",
+"You can judge me. I don't mind.",
+"Is there good sleeping up in heaven?",
+"I've been sentenced before. It was quick.",
+"Huh. Real angels.",
+"Don't kneel, anyone. It's hard to get up.",
+"Maybe they'll feel better after a sit down."
 ],
 "woman": [
 "Oh. Angels. Hm.",
 "I thought heaven would be calmer.",
-"So much light. I'll just squint."
+"So much light. I'll just squint.",
+"I'm not sorry, angels. I'm not cross either.",
+"You're allowed to be wrong, angels. Everyone is.",
+"Heaven can wait. I'm comfortable here.",
+"What's it like, sleeping on a cloud?",
+"Relax those wings a bit.",
+"I was told off in temple for yawning.",
+"Stay calm. They're only people with wings."
 ]
 },
 "foes/Constructs": {
 "man": [
 "Huh. It goes all by itself.",
 "I could watch those cogs all day.",
-"Bit of oil wouldn't hurt you."
+"Bit of oil wouldn't hurt you.",
+"Does anyone know how they stop?",
+"Hey, machines. Slow down a little.",
+"I lived by a mill. Same racket.",
+"No rush, tin things.",
+"I worked a pump once. It squeaked like that.",
+"You can't talk to a machine. Shame.",
+"Somebody gave them orders too, I suppose."
 ],
 "woman": [
 "So nobody's cross in there. Good.",
 "Clank away. My cell door's louder.",
-"Just stay clear of the moving bits."
+"Just stay clear of the moving bits.",
+"Oh. Metal people.",
+"Whoever winds you up should come and say hello.",
+"Let it clatter past, then give it a shove.",
+"A loom caught my sleeve once. I just waited.",
+"I can't be cross with a lot of cogs.",
+"Would a stick in the wheels do it?",
+"So much metal, and nowhere to be."
 ]
 },
 "foes/Cultists": {
 "man": [
 "Dark god, eh? Suit yourselves.",
 "You lot seem worked up. Breathe.",
-"Is it always this gloomy with you?"
+"Is it always this gloomy with you?",
+"Robes look comfy. I'll say that.",
+"Chanting never bothered me. I nod off.",
+"A dark god? I like the dark.",
+"Did somebody tell you to do this, cultists?",
+"Let them pray first. We've got time.",
+"I'd forget the words to all that chanting.",
+"You can have my soul later, cultists. After supper."
 ],
 "woman": [
 "You can just stop going, you know.",
 "I never got that excited about anything.",
-"Stand by me if they give you shivers."
+"Stand by me if they give you shivers.",
+"Oh, cultists. Hello.",
+"A preacher tried me once. I fell asleep.",
+"I already do as I'm told, cultists.",
+"Doom can come. I'm not busy.",
+"You'd feel better after some sun, cultists.",
+"They're only people in robes. Don't fret.",
+"Must be hard, being that devoted."
 ]
 },
 "foes/Demons": {
 "man": [
 "Horns and all. Okay.",
 "Angry already? We only just got here.",
-"Big fellows always want to fight me. No idea why."
+"Big fellows always want to fight me. No idea why.",
+"Hey, demons. Long climb up?",
+"I don't need to win, demon. You can.",
+"Unclench, demon. You'll hurt your jaw.",
+"Is it all fighting, where you're from?",
+"They'll tire themselves out. Just wait.",
+"I slept fine after the last scary thing.",
+"Stay behind me if the demons worry you."
 ],
 "woman": [
 "Let them roar. It's only noise.",
 "I don't scare much. Put me in front.",
-"Loom all you want. Bigger folk always have."
+"Loom all you want. Bigger folk always have.",
+"Oh, demons. That's new.",
+"Breathe out, everyone. They're just big and cross.",
+"You can growl, demon. I'm listening.",
+"Hell must be awfully noisy.",
+"I've had guards who stomped about like that.",
+"Save your strength, demons. What's the hurry?",
+"Should I be frightened of demons? I'm not."
 ]
 },
 "foes/Devils": {
 "man": [
 "Talk all you want, devil. I'm easy.",
 "I don't own anything, devil. Ask the leader.",
-"My horse dealer was polite too, devils."
+"My horse dealer was polite too, devils.",
+"Hey, devils. No contracts today, thanks.",
+"I can't be bothered with bargains.",
+"Devils, huh? They sound pleasant enough.",
+"I never read what I signed. Keep it away.",
+"Don't argue with devils. It takes all day.",
+"What do you do with souls, anyway?",
+"I've got dry straw, devil. I'm set."
 ],
 "woman": [
 "Suitors talked like that. I just kept eating.",
 "Say no and keep walking. Devils hate that.",
-"You're lying, devils. That's all right."
+"You're lying, devils. That's all right.",
+"Hello, devils. What's the offer?",
+"Nice voice, devil. I could doze off.",
+"You could offer me a crown. I'd still yawn.",
+"I'm not mine to sell, devil.",
+"Must be tiring, smiling all the time.",
+"No, thank you. Still no.",
+"I shrugged at a judge, devils. You're easier."
 ]
 },
 "foes/Dragons": {
 "man": [
 "Dragons, huh? Well, I was getting chilly.",
 "If it spits fire, just step aside.",
-"All those scales. Bet that itches."
+"All those scales. Bet that itches.",
+"Hey, dragon. Did we wake you?",
+"Dragons sleep for years. I'd like that.",
+"Breathe your fire, dragon. I'll be over here.",
+"No sense running. They've probably got wings.",
+"I always liked sitting by a fire.",
+"Spread out a bit. It's cooler.",
+"I won't touch your gold, dragon."
 ],
 "woman": [
 "So that's what dragons look like.",
 "I'd like to touch the scales, after.",
-"Hot, are we? Take your time, dragon."
+"Hot, are we? Take your time, dragon.",
+"Oh, wow. Dragons. Okay.",
+"If I were a dragon, I'd never get up.",
+"Could somebody tell me where to stand? Dragons, right?",
+"Lizards like a warm rock. Maybe dragons do.",
+"Roar away, dragon. I've got good ears.",
+"I thought I'd mind dragons more than this.",
+"Can you do a small flame first, dragon?"
 ]
 },
 "foes/Eldritch": {
 "man": [
 "Huh. What's that, then?",
 "Bit of a headache. It'll pass.",
-"Maybe it's lost. It's a long way from home."
+"Maybe it's lost. It's a long way from home.",
+"Hey. Can you understand us?",
+"Look at your feet if it hurts.",
+"It doesn't make sense. That's okay.",
+"Hum if you're humming, thing. I don't mind.",
+"My head's all fuzzy. Feels like Sunday.",
+"Wave back. One of those arms might be friendly.",
+"My ears are ringing. Sort of pretty, really."
 ],
 "woman": [
 "Hm. Lots of arms.",
 "My thoughts went funny. They're settling now.",
-"Ugh. Looking at it itches, behind my eyes."
+"Ugh. Looking at it itches, behind my eyes.",
+"Does it want something, do you think?",
+"I'll look at the sky instead of that.",
+"Blink, would you? All of them.",
+"It's only different. Stay easy.",
+"I'll count its eyes. That'll settle me.",
+"Does it have a name we could manage?",
+"If your head swims, lean on me."
 ]
 },
 "foes/Ensorcelled thralls": {
 "man": [
 "Easy, friend. It'll wear off.",
 "Let's just sit them down, gently.",
-"Somebody else decides for you too, huh?"
+"Somebody else decides for you too, huh?",
+"Don't fight it so hard, friends. Rest.",
+"They don't mean it. I'm not cross.",
+"Who's holding you? They should let go.",
+"Let them swing. Just stay out of reach.",
+"You'll sleep for days once that spell's gone.",
+"Slow down, friend. Nobody's blaming you.",
+"It's like sleepwalking, I think. Don't startle them."
 ],
 "woman": [
 "They were made to come. So was I.",
 "No hard feelings, whatever you do to me.",
-"Just go limp, friends. It helped me."
+"Just go limp, friends. It helped me.",
+"At least my head's still my own.",
+"Hold them still till the spell goes.",
+"That enchanter could've just asked them.",
+"I'll take the bruises. They didn't pick this.",
+"Drop your shoulders, friends. Let the spell slide off.",
+"I hope someone's got soup on for them afterwards.",
+"Bump into me if you have to, friends. I'm soft."
 ]
 },
 "foes/Fae": {
 "man": [
 "You win, fairies. Can we go now?",
 "Tease away. The guards do it too.",
-"No riddles, please. I never get them."
+"No riddles, please. I never get them.",
+"Hey, fairies. Nice to meet you.",
+"Turn me into something sleepy, then.",
+"I don't mind losing to fairies.",
+"Trick me if you want. I won't notice.",
+"Huh. Fairies are real.",
+"Don't get cross. Fairies like it when you're cross.",
+"I'd have danced, fairies. You only had to ask."
 ],
 "woman": [
 "Tricks already? Okay.",
 "Prettier than me? Sure. That's fine.",
-"If I vanish, don't fret. I'll turn up."
+"If I vanish, don't fret. I'll turn up.",
+"Oh, fairies. Aren't you pretty.",
+"Go on, then. What are the rules?",
+"Somebody tell me if I grow a tail.",
+"Does your queen ever let you rest?",
+"Pinch me all you like, fairies.",
+"They called me fairy-struck. I was just resting.",
+"Fairy gifts? No, thanks. I'm fine."
 ]
 },
 "foes/Gargoyles": {
 "man": [
 "Huh. The statue moved.",
 "Standing still all day. Why give that up?",
-"Go back to your ledge. We'll go round."
+"Go back to your ledge. We'll go round.",
+"Stone's slow. So am I. Good.",
+"I could've been a statue. I'd have liked it.",
+"Were you up there long, gargoyles?",
+"Don't punch them. They're stone.",
+"Sit back down, gargoyle. No one minds.",
+"I leaned on a statue once. Nice and cool.",
+"Living stone. Okay, then."
 ],
 "woman": [
 "Go still again. It looked peaceful.",
 "I've eaten lunch under statues like you.",
-"The pigeons will wonder where you went, statues."
+"The pigeons will wonder where you went, statues.",
+"Oh. You're awake, statues.",
+"Does it feel good to stretch, gargoyles?",
+"Rain never bothered you, did it, gargoyles?",
+"I modelled for a carver. I dozed off.",
+"Who woke you up, gargoyles? That's rude.",
+"Scowl away, stone face. I'm all right.",
+"My cell wall's stone. It's never any trouble."
 ]
 },
 "foes/Ghosts": {
 "man": [
 "Oh, you're dead. Sorry about that.",
 "Bit of a draught. Only ghosts.",
-"What's keeping you here? You can go."
+"What's keeping you here? You can go.",
+"Hey, ghosts. Rough night?",
+"Wail if it helps. I've slept through worse.",
+"I don't mind dying much. You managed it.",
+"They were people once. Go gently.",
+"Our old house had a ghost. Nice enough.",
+"Tell me what happened, ghosts. I'll listen.",
+"It's fine. They only want some rest."
 ],
 "woman": [
 "Did it hurt much, dying?",
 "There's room in my cell, if you're lonely.",
-"Only the dead. Nobody panic."
+"Only the dead. Nobody panic.",
+"Oh, ghosts. Evening.",
+"I'd make a lazy ghost. No wailing.",
+"Poor loves. All that crying wears you out.",
+"If one goes through me, I'll just shiver.",
+"Let go, dead ones. It's easier.",
+"I'd like them to sleep properly, for once.",
+"Wail a bit lower, ghosts. It's easier on the throat."
 ]
 },
 "foes/Golems": {
 "man": [
 "No rush. We'll walk round behind it.",
 "Take a day off, big fellow.",
-"Runes, huh? Can't read a word."
+"Runes, huh? Can't read a word.",
+"Hey, golem. You can put your feet up.",
+"Huh. Somebody made that.",
+"Never tired? I can't picture that.",
+"I made mud bricks one summer. Slow work.",
+"Just let the golems come. They will anyway.",
+"Duck when it swings. Then have a breather.",
+"I hope its maker's kind to it."
 ],
 "woman": [
 "You don't mind orders either, do you?",
 "If it's clay, we could wait for rain.",
-"I'll just keep out from under its feet."
+"I'll just keep out from under its feet.",
+"You could do it slower, golem. I do.",
+"Golems don't get hungry. That'd be sad.",
+"Mind your fingers. They're hard all over.",
+"I had a boss like that. Never sat down.",
+"Can we tip it over, gently?",
+"I wonder if the maker gave them names.",
+"I'll tap one and see if it's hollow."
 ]
 },
 "foes/Greenskins": {
 "man": [
 "You'll go hoarse, you know.",
 "Sure, orcs. We can fight.",
-"Noisy lot. Sounds like market day back home."
+"Noisy lot. Sounds like market day back home.",
+"Hey, orcs. Having a good day?",
+"You want it more than I do, orcs.",
+"Hit me if you like, orc. No grudge.",
+"Goblins too? The more the merrier.",
+"I lived over a tavern. I'm used to orcs.",
+"I hope they're this cheerful when they lose.",
+"No rush, goblins. Everyone gets a go."
 ],
 "woman": [
 "Okay, okay. We heard you.",
 "You start, orcs. I'll join in.",
-"They'd call me dull. Lively folk always do."
+"They'd call me dull. Lively folk always do.",
+"Oh, it's a party.",
+"Can I fight a sleepy one, please?",
+"You look after your goblins, orcs?",
+"I don't get worked up, orcs. Sorry.",
+"Orcs snore beautifully. I had one next door.",
+"I sort of like how happy they are.",
+"Show me how it's done, then, orcs."
 ]
 },
 "foes/Inquisitors": {
 "man": [
 "I've been caught already, thanks.",
 "Witches? Haven't seen any. Sorry.",
-"Ask away. I'm in no hurry."
+"Ask away. I'm in no hurry.",
+"Hey, inquisitors. Who is it this time?",
+"Sure, I'm guilty. What happens now?",
+"I confessed once to get some sleep.",
+"Huh. Witch hunters. Long way to come.",
+"I don't know any prayers, inquisitors. Teach me one.",
+"They're scared of witches. I never was.",
+"I slept fine after my last sentence, inquisitors."
 ],
 "woman": [
 "Preach if you like.",
 "Doesn't it tire you, being so sure?",
-"I didn't cry for the last judge either."
+"I didn't cry for the last judge either.",
+"What if there aren't any witches today?",
+"Your cells can't beat mine, inquisitors.",
+"You don't have to save me. I'm okay.",
+"Nobody confess to anything. Just breathe.",
+"Judge me sitting down, at least.",
+"I don't know any spells. I barely know recipes.",
+"Let them point. It's only a finger."
 ]
 },
 "foes/Insects": {
 "man": [
 "Oh, bugs. Big ones.",
 "I had a beetle in my cell. Quiet fellow.",
-"Keep still. Maybe they'll crawl past."
+"Keep still. Maybe they'll crawl past.",
+"Hey, little fellows. Not so little.",
+"Spiders never hurt me. I'll be polite.",
+"How many legs is that?",
+"I let moths sleep on my blanket.",
+"They're only bugs. Same as ever, just bigger.",
+"Don't flap at them. Bugs hate flapping.",
+"Could I ride one, do you think?"
 ],
 "woman": [
 "Everybody's waiting for me to scream. I won't.",
 "One of those shells would make a good bowl.",
-"If one grabs you, stay calm. I'll come over."
+"If one grabs you, stay calm. I'll come over.",
+"Oh, hello, legs.",
+"Spiders eat flies. I've always been grateful.",
+"Does it tickle, when they walk on you?",
+"Buzz all you like. I sleep through it.",
+"Just brush them off. Well, try.",
+"So many knees. I'd get muddled.",
+"A spider shared my window for years. We got on."
 ]
 },
 "foes/Mermen": {
 "man": [
 "Go on back in. The water's lovely.",
 "Fins, huh? I just float on my back.",
-"Fish with spears. Okay, then."
+"Fish with spears. Okay, then.",
+"Hey, sea folk. How's the tide?",
+"I'd live in the sea, if I could breathe.",
+"Do you sleep floating, mermen?",
+"Huh. They've got gills.",
+"I fished for years. Never caught much. Sorry, mermen.",
+"Fight them like you swim. Nice and loose.",
+"I wish we'd met you on a beach."
 ],
 "woman": [
 "Oh. I thought sailors made those up.",
 "Don't stay out too long. You'll dry up.",
-"So we might get wet. Okay."
+"So we might get wet. Okay.",
+"Oh, mermen. You're real.",
+"The sea's big enough, mermen. Let's share.",
+"Waves put me to sleep. Do they you?",
+"If they splash, let them splash.",
+"I'd swap a day with you, sea folk.",
+"Did our boats bother you, sea folk?",
+"Slippery or not, they've got to come to us."
 ]
 },
 "foes/Plants": {
 "man": [
 "So the weeds grab back now. Fair enough.",
 "Easy, flowers. We're not picking you.",
-"I've napped in hedges. Not this kind."
+"I've napped in hedges. Not this kind.",
+"Hey, bush. Let go, all right?",
+"I never weeded anything. Now I feel bad.",
+"Don't tug if a vine gets you. Wriggle.",
+"Plants used to be so restful.",
+"Do they sleep in winter? We could wait.",
+"I'd have liked to sit in your shade, plants.",
+"Grow somewhere else, thorns. There's plenty of room."
 ],
 "woman": [
 "Go round the thorns. No rush.",
 "I picked brambles every autumn. Scratches fade.",
-"Are you just thirsty, plants?"
+"Are you just thirsty, plants?",
+"Oh. The garden's cross.",
+"Who planted you lot?",
+"I've talked to flowers before. They never bit.",
+"Go limp if it grabs you. Vines get bored.",
+"Can I pick one, when we're done?",
+"You were happier standing still, plants.",
+"Leaves are soft, at least. Mostly."
 ]
 },
 "foes/Skeletons": {
 "man": [
 "Rattle away, skeletons. I don't mind.",
 "You lot must be worn out, skeletons.",
-"Nothing to be scared of. They're just thin."
+"Nothing to be scared of. They're just thin.",
+"Hey, bones. Who's in charge?",
+"I'd be annoyed too, getting woken up.",
+"That'll be me someday. That's all right.",
+"Huh. They still remember how to march.",
+"No need to hate them. They're just dead.",
+"Your war's over, skeletons. Nobody told you?",
+"I wonder what they all did before the war."
 ],
 "woman": [
 "Is that what my ribs look like? Huh.",
 "You can stop soldiering now, you know.",
-"They're only bones. We've all got some."
+"They're only bones. We've all got some.",
+"Oh, you poor tired things.",
+"Push them over. They look easy to push.",
+"Once I'm buried, please let me sleep.",
+"They were somebody's soldiers. Be nice about it.",
+"I don't mind the grinning. It's friendly.",
+"Go back to bed, skeletons.",
+"Don't be shy, skeletons. I've seen bones before."
 ]
 },
 "foes/Slavers": {
 "man": [
 "You're a bit late, slavers. I'm already caught.",
 "I'd rather stick with this lot, slavers.",
-"Slavers shout a lot. Let them."
+"Slavers shout a lot. Let them.",
+"Hey, slavers. Slow day?",
+"You'd get bored of selling me, slavers.",
+"Did you ever let anyone sleep, slavers?",
+"Don't be scared of slavers. They can smell it.",
+"I hope nobody's waiting in their cages.",
+"I've got my own cell, slavers. It's nice.",
+"You could do something else, slavers. Anything."
 ],
 "woman": [
 "They hate it when you yawn at them.",
 "What would I sell for now? Just curious.",
-"Don't let slavers rush you."
+"Don't let slavers rush you.",
+"Nobody here's for sale, slavers. Off you go.",
+"They told me to weep. Buyers like it.",
+"I don't get angry much. Slavers come close.",
+"If they catch you, eat and sleep. It helps.",
+"I sat in a slaver's cart once. Bumpy.",
+"I'm spoken for, slavers.",
+"Let's do this one properly. They're slavers."
 ]
 },
 "foes/Slimes": {
 "man": [
 "Huh. It wobbles.",
 "Poke the slime from far back. No fuss.",
-"Does slime know it's in a fight?"
+"Does slime know it's in a fight?",
+"Hey, slime. You all right?",
+"I could watch it ooze all day.",
+"It's in no hurry. I respect that.",
+"Let it ooze past. We've got time.",
+"No eyes, no worries. Lucky slime.",
+"I ate something like that in a cell.",
+"Huh. Living jelly."
 ],
 "woman": [
 "It's only slime. Walk round it.",
 "Slowly, now. It burns if it splashes.",
-"No bones at all? Must be comfy."
+"No bones at all? Must be comfy.",
+"Oh, that's a bit sticky.",
+"Where does a slime sleep, I wonder?",
+"Step back when it bulges. No need to run.",
+"If it swallows you, we'll fish you out.",
+"It's sort of soothing, all that jiggling.",
+"Is there one slime, or lots?",
+"Trickle off home, slime."
 ]
 },
 "foes/Soldiers": {
 "man": [
 "All that drilling, just for us?",
 "Recruiters gave up on me, soldiers. Twice.",
-"Loosen your shoulders, soldiers. It helps."
+"Loosen your shoulders, soldiers. It helps.",
+"Hey, soldiers. Who do you belong to?",
+"Huh. Very tidy.",
+"We don't need to line up, do we?",
+"Soldiers caught me once. They were decent about it.",
+"Let them come. Marching's tiring.",
+"Which one of you tells the jokes, soldiers?",
+"I'd lose my place in a line like that."
 ],
 "woman": [
 "At ease, soldiers.",
 "Don't your backs ache, standing in rows?",
-"I'll take the end of their row."
+"I'll take the end of their row.",
+"Oh, a whole company. Hello.",
+"Does your captain shout at you, soldiers?",
+"I was told the army would wake me up.",
+"Nobody here salutes, soldiers. It's lovely.",
+"Don't let the neat rows worry you.",
+"I'd fall asleep on watch. I know it.",
+"I like a uniform. Shame to fight one."
 ]
 },
 "foes/Spirits": {
 "man": [
 "Don't mind us, spirits.",
 "If you know my ancestors, say I'm fine.",
-"So that's a spirit. Huh. Pretty."
+"So that's a spirit. Huh. Pretty.",
+"Hey, old spirits. Did we disturb you?",
+"Huh. It feels peaceful, even now.",
+"Do spirits get tired of us?",
+"I don't feel scared of them. Just small.",
+"Let the spirits have their say first.",
+"My voice goes quiet around spirits. Funny, that.",
+"Was this all forest when you were young, spirits?"
 ],
 "woman": [
 "Hello, old ones. Just passing through.",
 "Don't shout at spirits. Just nod.",
-"Could we sit with you instead, spirits?"
+"Could we sit with you instead, spirits?",
+"We'll be gone soon, old ones. Promise.",
+"What did we do, spirits? I'll say sorry.",
+"You've got forever, spirits. Why fight today?",
+"Walk softly. This is their home.",
+"I'd like to come back as a spirit cat.",
+"I'd leave you some honey, spirits, if I had any.",
+"Be as cross as you like, old ones. I'll listen."
 ]
 },
 "foes/Tribesmen": {
 "man": [
 "You really love this place, don't you, tribe?",
 "I never minded sharing a field, tribe.",
-"They call you wild? You seem fine."
+"They call you wild? You seem fine.",
+"Show me the path out, tribe. I'll take it.",
+"They're only worried about their home.",
+"Don't trample anything. It matters to them.",
+"We're lost, tribe. It happens to me a lot.",
+"Is there a chief I should say sorry to?",
+"I'd be grumpy too, with us tramping through.",
+"I've lived all over, tribe. Never fought for any."
 ],
 "woman": [
 "Let them yell. They'll need a breath soon.",
 "We won't be long, tribe.",
-"Does your tribe ever just sit about?"
+"Does your tribe ever just sit about?",
+"You can have it, tribe. All of it.",
+"Is there good berry picking round here, tribe?",
+"I'd have let us through, but that's me.",
+"Strangers turned up at ours once. We fed them.",
+"Wild folk, they said. They're just folk.",
+"Fair enough, tribe. We did walk in.",
+"I wonder who's minding their little ones."
 ]
 },
 "foes/Vampires": {
 "man": [
 "So that's a vampire. Huh.",
 "A horse bit me once, vampire. I managed.",
-"No sudden moves. Let the vampires come close."
+"No sudden moves. Let the vampires come close.",
+"Evening, vampires. You're up late.",
+"Mine's probably thin stuff, vampire. Prison food.",
+"I don't mind the dark either, vampires.",
+"Quick won't help them if we don't chase.",
+"What do vampires do all winter?",
+"Bitten? Sit down and press on it.",
+"I gave blood to a leech once. Didn't feel it."
 ],
 "woman": [
 "Vampires want you scared. Just breathe.",
 "Go on, stare, vampire. I don't blush.",
-"Quick, aren't they? Oh well."
+"Quick, aren't they? Oh well.",
+"So you never see a sunrise, vampires? Shame.",
+"My pulse is slow, vampire. You'll be waiting.",
+"Does blood taste different on a lazy day?",
+"Nobody look impressed. Vampires love that.",
+"I'd hate to be thirsty for that long.",
+"A pale stranger courted me once. Just pale, though.",
+"Not the neck, please. I'm ticklish."
 ]
 },
 "foes/Zombies": {
 "man": [
 "Put them down gently. They look tired.",
 "Stand upwind. That's all I'd ask.",
-"Nobody would've blamed you for staying dead."
+"Nobody would've blamed you for staying dead.",
+"Breathe through your mouth. You stop noticing.",
+"One bump and they'll topple, I reckon.",
+"I dug graves one spring. They stayed put then.",
+"No need to run. They never do.",
+"Whoever woke them should be ashamed.",
+"Let's dig them a proper hole later.",
+"Just sidestep the dead ones. They don't turn well."
 ],
 "woman": [
 "They're slow. We can walk.",
 "I've smelled worse. Fish market, high summer.",
-"Should somebody say something nice to them first?"
+"Should somebody say something nice to them first?",
+"Mind your step. Bits come off them.",
+"Shuffle home, loves. It's over.",
+"I don't think they're angry. Just lost.",
+"Are they hungry, or only wandering?",
+"Take your time, zombies. I'm not going anywhere.",
+"I hope they had a good long life first.",
+"Was it a good funeral, at least?"
 ]
 },
 "foes/Northern Jarldom": {
 "man": [
 "Are longships comfy, northerners?",
 "I tried growling like a northerner. Felt silly.",
-"Round shields. Try their feet, maybe."
+"Round shields. Try their feet, maybe.",
+"What's the fishing like up north?",
+"I don't need a song about me, northerners.",
+"You came a long way by boat, Jarldom.",
+"Axe stuck in a shield? Just let go.",
+"Snow's so quiet. Why are northerners so loud?",
+"All right, northerners. In your own time.",
+"I'd join your crew, northerners, but I row badly."
 ],
 "woman": [
 "Big axes. Wait for the swing, then step.",
 "Cold never bothered me, northerners. You'd like me.",
-"Afternoon, Jarldom. Or whatever it is."
+"Afternoon, Jarldom. Or whatever it is.",
+"I don't know your jarl. No offence meant.",
+"Shields up, is it? I can wait.",
+"They can have the glory. I don't want any.",
+"A northerner taught me to skate. I mostly sat.",
+"Let them boast. It's how northerners say hello.",
+"I'd be a hopeless shield maiden. Too comfortable.",
+"No shame in going home, northerners."
 ]
 },
 "foes/Western Kingdom": {
 "man": [
 "Knights outrank me. Everybody does. It's fine.",
 "Do you knights get to sit down much?",
-"Let the knights tire. I've got all day."
+"Let the knights tire. I've got all day.",
+"Good day, knights. Which one's the important one?",
+"I've never had any honour to lose, knights.",
+"Is your king well, soldiers?",
+"Let the knights go first. They like that.",
+"I'll bow if it helps, sir knights.",
+"Arrows come down eventually. Just look up.",
+"I've only seen castles from the dungeon."
 ],
 "woman": [
 "I never learned to curtsy, sir knights.",
 "Is it draughty in a castle?",
-"Let the archers shoot. Then we'll stroll over."
+"Let the archers shoot. Then we'll stroll over.",
+"Hello, Kingdom. Do we do introductions?",
+"Who decides which of you goes in front?",
+"If a knight falls over, give them a minute.",
+"A lord shouted at me once. I waved.",
+"They're fighting for a king. I hope he's grateful.",
+"Ranks confuse me. I call everybody friend.",
+"I watched a joust once. I liked the pies."
 ]
 },
 "foes/Eastern Empire": {
 "man": [
 "Go on, Empire. After you.",
 "The Empire won't rush us. Suits me.",
-"Is all that drill restful, Empire? Looks it."
+"Is all that drill restful, Empire? Looks it.",
+"Good morning, Empire. You're very punctual.",
+"Let the Empire do its steps. We'll wander.",
+"Is your emperor calm too?",
+"No shouting at all. I appreciate that, Empire.",
+"I watched a heron fish once. Same feeling.",
+"Which foot do you start on, Empire? I never know.",
+"I'd like to see the Empire's gardens. Tidy, I bet."
 ],
 "woman": [
 "Calm lot, the Empire. I like them.",
 "Do you ever slouch, Empire guards?",
-"The Empire's not worried. Nor am I."
+"The Empire's not worried. Nor am I.",
+"We're a bit scruffy for the Empire. Never mind.",
+"You can wobble a little, Empire. I won't laugh.",
+"I had Empire tea once. I think about it.",
+"I hope your emperor lets you have holidays.",
+"I'd be the one facing the wrong way, Empire.",
+"Somebody in that row must have an itch.",
+"I'd sooner lose to the Empire than practise that much."
 ]
 },
 "foes/Southern Isles": {
 "man": [
 "Does a curved sword cut better, islanders?",
 "Mind the harpoons. Otherwise, lovely lot.",
-"Islanders. Loud, but cheerful."
+"Islanders. Loud, but cheerful.",
+"Ahoy, or whatever you islanders say.",
+"I'd raid one beach and never leave it.",
+"Do you catch whales with those harpoons?",
+"Let the islanders shout. It's the sun in them.",
+"I rowed a ferry once. We mostly drifted.",
+"Any room in a hammock, islanders?",
+"They look at the sea all day. Lucky people."
 ],
 "woman": [
 "Hello, islanders. Is it warm back home?",
 "Harpoon coming? Just step left.",
-"I could live on your islands. Easily."
+"I could live on your islands. Easily.",
+"What fruit grows on your islands?",
+"You've got sunshine, islanders. What else do you need?",
+"Tie up the boat and sit a while, islanders.",
+"Sailors always wink at me. I wink back.",
+"I don't get seasick, islanders. I don't get anything.",
+"Raiding sounds hot and sweaty, islanders.",
+"Warm people. I hope we don't hurt many."
 ]
 },
 "foes/Wolfkin Tribes": {
 "man": [
 "Do your ears get cold, wolfkin?",
 "Let the pack circle. We'll wait here.",
-"Hear my heart, wolfkin? Still slow."
+"Hear my heart, wolfkin? Still slow.",
+"Good evening, pack.",
+"Is it me you can smell, wolfkin? Sorry.",
+"Ignore the howling. Wolves did it back home.",
+"I'm no fun to hunt. I don't run.",
+"I had a dog with ears like that.",
+"Nobody wander off. Packs like a straggler.",
+"Howl if you want, wolfkin. I like it."
 ],
 "woman": [
 "Don't run. Wolfkin like it when you run.",
 "Do you all nap in one heap, wolfkin?",
-"Tails aren't wagging. Oh well."
+"Tails aren't wagging. Oh well.",
+"I won't growl back. I'm not cross.",
+"A stray followed me for a year. Good company.",
+"If they knock you over, just roll.",
+"You hunt together every day? That's sweet, wolfkin.",
+"I fell behind on hunts. I liked it there.",
+"Sniff away, wolfkin. There's no fear on me.",
+"Let's make a pack too. Come in close."
 ]
 },
 "foes/Catfolk Bazaar": {
 "man": [
 "Haggle if you like, cats. I've got time.",
 "What would I fetch, cats? Not much, I bet.",
-"Cats back home just slept. Nice cats."
+"Cats back home just slept. Nice cats.",
+"They'll come from the side. Cats do.",
+"Cats and me usually get along.",
+"What's the cheapest thing in your bazaar?",
+"I got cheated at a market once. Good hat, though.",
+"Scratches sting for a day. That's all.",
+"Do you cats purr when you win?",
+"I never could tell a bargain, cats."
 ],
 "woman": [
 "Let the cats come to us.",
 "My pockets are empty, cats. Have a look.",
-"Cats always pick my lap. Not you lot, though."
+"Cats always pick my lap. Not you lot, though.",
+"I've never hurried for a cat yet.",
+"Does the bazaar ever shut, cats?",
+"Steal what you like, cats. I'll manage.",
+"Sly's fine. I don't mind being tricked.",
+"Is a kind word free, at your bazaar?",
+"Don't follow the tail. Watch the paws.",
+"I talked a cat down from a roof once."
 ]
 },
 "foes/Elven Woods": {
 "man": [
 "I napped in elf woods once. Nobody minded.",
 "Which tree's your favourite, elves?",
-"Heads low. Elves don't miss much."
+"Heads low. Elves don't miss much.",
+"Hello, elves. Are we being too loud?",
+"Didn't hear them coming. Never mind.",
+"We won't break any branches, elves.",
+"Is that a tree, or an elf?",
+"Do elves count birthdays? I've stopped.",
+"I chopped firewood once. Sorry, elves.",
+"It's very green where elves live. I like green."
 ],
 "woman": [
 "Is it peaceful in your woods, elves?",
 "Elves shoot when they're ready. Just breathe.",
-"What's your hurry, elves? You've got centuries."
+"What's your hurry, elves? You've got centuries.",
+"You'll remember this longer than I will, elves.",
+"Graceful, aren't they? I trip over buckets.",
+"Can the trees hear us, druids?",
+"I sat with an oak every day, elves.",
+"An arrow's only a stick. Breathe.",
+"Teach me to be that quiet, elves.",
+"I'd make a good warden. I'd never leave."
 ]
 },
 "foes/Dragon Throne": {
 "man": [
 "Big, aren't they? Fine.",
 "How do you lie down with horns, dragonkin?",
-"I'll take whichever dragonkin nobody wants."
+"I'll take whichever dragonkin nobody wants.",
+"Hello, scales. Is your lord in?",
+"Who polishes those horns for you?",
+"I won't wake your lord, dragonkin. I'm quiet.",
+"I guarded a turnip store once. Good job.",
+"They're strong. I'll just lean out of the way.",
+"No hurry, dragonkin. The hoard's not going anywhere.",
+"Somebody's got to guard it. Poor things."
 ],
 "woman": [
 "Are dragonkin warm? I'd sit by one.",
 "Keep your gold, dragonkin. I've nowhere to put it.",
-"I serve somebody too, dragonkin. It's not hard."
+"I serve somebody too, dragonkin. It's not hard.",
+"Sitting on gold sounds cold and knobbly.",
+"I saw one gold coin once. It was all right.",
+"Your scales are lovely, dragonkin. Truly.",
+"Horns down means step aside. That's all.",
+"You're very loyal, dragonkin. I hope they notice.",
+"I've been guarded by worse than dragonkin.",
+"Do you get bored, guarding the same pile?"
 ]
 },
 "foes/Orc Horde": {
 "man": [
 "The Horde, is it? Fine.",
 "What are you after, Horde? I've a spoon.",
-"Loud bunch, the Horde. My ears'll manage."
+"Loud bunch, the Horde. My ears'll manage.",
+"Help yourself, orcs. I don't own much.",
+"You could ask first, Horde. People say yes.",
+"Let an orc shove you. Then get up.",
+"I'm not strong, orcs. It's never bothered me.",
+"An orc stole my lunch once. I had breakfast.",
+"I won't fight you over who's toughest, orcs.",
+"Right, then. The Horde. Any orders?"
 ],
 "woman": [
 "No need to yell, orcs. I'm right here.",
 "Orcs always expect me to scream. Why?",
-"Whenever you're ready, orcs."
+"Whenever you're ready, orcs.",
+"Have you got enough now, Horde? Ever?",
+"Big arms. I bet you give good hugs, orcs.",
+"Who carries it all home for you, Horde?",
+"I don't flinch, orcs. It's not rudeness.",
+"They took our goats once. We ate beans.",
+"Everybody breathe. It's a lot of orc.",
+"You'd like our fort, orcs. It's loud too."
 ]
 },
 "boss/Bandits": {

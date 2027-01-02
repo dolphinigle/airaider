@@ -731,432 +731,936 @@
 "man": [
 "I waited beside roads too. Longer than you.",
 "Which of you counts the money? Come closer.",
-"You should have let us pass, friends."
+"You should have let us pass, friends.",
+"Good day, robbers.",
+"Which of you is newest to thieving? You'll talk first.",
+"Somebody will miss you, robber. Who?",
+"Please, rob me. I'd enjoy that.",
+"I could use a neighbour in the cells, bandits.",
+"Tell me where you sleep, outlaws.",
+"Empty your own pockets, robber. Slowly. I'm curious."
 ],
 "woman": [
 "Which road do you take home, bandits?",
 "Don't go yet, thieves. I've only just arrived.",
-"Keep the purses, robbers. I'd like your names."
+"Keep the purses, robbers. I'd like your names.",
+"Has anyone ever robbed you back?",
+"Don't apologise, bandits. Not yet.",
+"If a bandit runs, may I go after them?",
+"Thieves. How lovely.",
+"You frighten travellers, I hear. Show me how.",
+"Stand closer together, bandits. You'll feel safer.",
+"Robbers listen for footsteps. They won't hear mine."
 ]
 },
 "foes/Beasts": {
 "man": [
 "No growling. I never needed to.",
 "Hello, hungry ones.",
-"Let them come to us. I'm in no hurry."
+"Let them come to us. I'm in no hurry.",
+"You can smell what I am, can't you?",
+"I fed a wild thing once. It never came back.",
+"Animals don't lie to me. I like that.",
+"They'll go for the throat. So would I.",
+"Tonight I'll listen for the rest of them howling.",
+"Growl at me again, beast. A little closer.",
+"I don't want the fur. Only the quiet, when they stop."
 ],
 "woman": [
 "Animals always know about me. Watch their ears.",
 "Good teeth. I'd like them closer.",
-"I'll be kind to the beasts. Kinder than usual."
+"I'll be kind to the beasts. Kinder than usual.",
+"Come here, sweet beast. Come.",
+"Put me in front. Animals hesitate with me.",
+"Such quick hearts, these animals. I can hear them.",
+"Hush now, beasts.",
+"Don't look away from them. Animals notice that.",
+"I'd love a beast outside my cell at night.",
+"Bite me, and I'll remember which one you were."
 ]
 },
 "foes/Celestials": {
 "man": [
 "You know what I did, angel. Don't you?",
 "I'd like a feather.",
-"I've often wondered if angels bleed."
+"I've often wondered if angels bleed.",
+"Have you come to judge me? Do begin.",
+"So much light. You've nowhere to hide, angel.",
+"I've been very good lately, angel. Ask the guards.",
+"Heaven sent you. Will it send anyone after?",
+"Bring one down to me. Gently.",
+"I called for angels as a boy. Nobody came.",
+"Such clean consciences, angels."
 ],
 "woman": [
 "Do wings grow back, angel?",
 "I'd hate to see those wings get dirty.",
-"Come lower, angel. I can't hear your heart."
+"Come lower, angel. I can't hear your heart.",
+"Don't forgive me, angel. I'd rather you didn't.",
+"How far did you fly to find me?",
+"Shade your eyes, everyone. I'll listen for the wings.",
+"Oh. Heaven noticed me.",
+"Your wings are trembling, holy one. Is it the wind?",
+"Does heaven watch while you do this? I hope so.",
+"Such bright creatures. I'll put them out one by one."
 ]
 },
 "foes/Constructs": {
 "man": [
 "Nobody inside. What a pity.",
 "It can't be afraid. I don't like that.",
-"May I take one apart? Slowly?"
+"May I take one apart? Slowly?",
+"No breath. I don't know where to listen.",
+"I'd like to meet whoever winds them up.",
+"Machines don't remember faces. I'd want it to.",
+"Keep the machine busy. I'll walk round behind.",
+"Have you ever been lonely, machine?",
+"I prefer a throat. Gears will have to do.",
+"Metal gets warm if you hold it long enough."
 ],
 "woman": [
 "It won't beg. I'll miss that.",
 "There's a soft spot somewhere. I'll find it.",
-"Run as long as you like, machine. I'll wait."
+"Run as long as you like, machine. I'll wait.",
+"I can't whisper to a machine. What's left?",
+"It never sleeps either. I'd have liked the company.",
+"Which piece would it miss most? Let's see.",
+"People step back from me. Machines don't. How odd.",
+"Metal screams when it bends. I've heard it.",
+"If that machine has a key, I'd like it.",
+"Tell me when it's broken. I may not stop."
 ]
 },
 "foes/Cultists": {
 "man": [
 "I sit in the dark too. Nobody answered me.",
 "Let me speak to your priest. Alone.",
-"Ask your god about me."
+"Ask your god about me.",
+"What did you promise your god, cultist?",
+"My cell's darker than your temple, I think.",
+"A priest blessed me once. His hands shook.",
+"You prayed for something terrible. Good day.",
+"Which of you believers has begun to doubt?",
+"Fanatics don't scream at first. I'm patient.",
+"Hiding under robes. How shy."
 ],
 "woman": [
 "Lower your hood, dear.",
 "What do you ask for, in the dark?",
-"Leave one who can still pray. I'm curious."
+"Leave one who can still pray. I'm curious.",
+"Pray louder, dear. I like to listen.",
+"I do like a believer. They last longer.",
+"Watch the cultist who isn't praying. I would.",
+"I wonder what these cultists would confess to me.",
+"So this is devotion. Hm.",
+"Whisper me your god's name. I'll keep it safe.",
+"Don't kneel to me, cultists. Not yet."
 ]
 },
 "foes/Demons": {
 "man": [
 "At home they called me a demon. I'm flattered.",
 "Mind your horns. I want those whole.",
-"Are you strong, demon? Show me."
+"Are you strong, demon? Show me.",
+"Such a temper, demon. I put mine away years ago.",
+"Shout, demon. Everyone who shouted at me stopped.",
+"Let the demon tire itself. Then send me.",
+"I'm told I'll be joining you below. Not today.",
+"All that strength. This could take a lovely while.",
+"Stand behind me. Demons look at me first.",
+"I want to see one of these demons hesitate."
 ],
 "woman": [
 "Roar all you like. I'm listening.",
 "Does anything frighten you, demon? Think carefully.",
-"I'd like the angriest demon, if nobody minds."
+"I'd like the angriest demon, if nobody minds.",
+"Would they teach me manners in hell, do you think?",
+"Lower your horns, demon. Good.",
+"Who do demons call for when they're hurt?",
+"I'd like to hold one by the horns.",
+"No need to rush, demon. I'm staying.",
+"Demons are so warm. My cell never is.",
+"Demons go quiet so suddenly. Listen for it."
 ]
 },
 "foes/Devils": {
 "man": [
 "You smile the way I do, devil.",
 "What would you offer me? I'm only curious.",
-"Don't bargain with them. Give them to me."
+"Don't bargain with them. Give them to me.",
+"After you, devil. I insist.",
+"I never sign, devil. I only remember.",
+"Somebody already owns me, devil. You'll have to ask them.",
+"They're being polite. That's when I'd worry.",
+"What happens to the contract when the devil's gone?",
+"Such good manners, devils. I'm almost homesick.",
+"A bargain, devil? You first."
 ],
 "woman": [
 "Lovely voice, devil. I'll be sorry to lose it.",
 "Keep talking. I'm only coming closer.",
-"Let the devils be charming. I've got time."
+"Let the devils be charming. I've got time.",
+"Did you come for my soul? Look closely.",
+"Let's not pretend, devil. Not you and I.",
+"I can hear a devil lie. There's a tiny breath.",
+"I've been told I'd make a good devil.",
+"Don't listen to the devils. Listen to me.",
+"So polite. Which of you devils is frightened?",
+"I once kept a bargain. They wished I hadn't."
 ]
 },
 "foes/Dragons": {
 "man": [
 "Breathe out. Then it's my turn.",
 "I've always wanted to touch a dragon.",
-"Burns heal so slowly. I don't mind slowly."
+"Burns heal so slowly. I don't mind slowly.",
+"Nobody's ever been rude to you, have they, dragon?",
+"How old are you, dragon? Did you expect more?",
+"Spread out, slowly. Dragons notice hurry.",
+"You guard your gold, dragon. What else do you love?",
+"Warm me, dragon.",
+"Let one scaly thing crawl home. Somebody should tell them.",
+"Lower your head, dragon. I've something to whisper."
 ],
 "woman": [
 "Where are you soft, dragon? Under the chin?",
 "I'd like a tooth. A back one.",
-"Fire doesn't bother me. Ask who tried it."
+"Fire doesn't bother me. Ask who tried it.",
+"I hear dragons never forget anyone. Neither do I.",
+"Don't burn these people, dragon. I'm watching over them.",
+"Count the dragon's breaths. I already am.",
+"A dragon, and you brought me. How thoughtful.",
+"What's a dragon like once its fire's gone?",
+"Do dragons have nightmares? They could.",
+"I'd like to hold its jaw shut and wait."
 ]
 },
 "foes/Eldritch": {
 "man": [
 "It looked into me. Then it looked away.",
 "Which eye closes last, I wonder?",
-"My head hurts. It's rather pleasant."
+"My head hurts. It's rather pleasant.",
+"Don't look at those eyes. Look at mine. Better?",
+"So many eyes. Where shall I begin?",
+"I've worse in my head than you.",
+"Will it scream? I honestly don't know.",
+"I want to know what that thing's afraid of.",
+"It doesn't belong here. People said that about me.",
+"Welcome, whatever you are."
 ],
 "woman": [
 "Stare all you want. I'll stare back.",
 "I dreamt of you. You were smaller.",
-"All those arms, and nobody to hold."
+"All those arms, and nobody to hold.",
+"Close your eyes, everyone. I'll say when it's over.",
+"Do come into my mind. Nobody stays long.",
+"Something's thinking about us. Can you feel it?",
+"Blink for me. Every eye.",
+"I don't often feel small. I want it gone.",
+"Let me touch a tentacle. Just the tip.",
+"What do they call us, where you come from?"
 ]
 },
 "foes/Ensorcelled thralls": {
 "man": [
 "They'll wake up, enchanter. I'd worry about that.",
 "The leader only has my hands. Yours took everything.",
-"Hold still. I'll try not to like this."
+"Hold still. I'll try not to like this.",
+"I'm told what to do as well. I still think.",
+"Enchanter, you like other people's heads. Try mine.",
+"They don't want this fight. It spoils it for me.",
+"Don't hurt them much. Save it for the enchanter.",
+"They may remember our faces. Be nice.",
+"I like people frightened. Not empty.",
+"I know that look. Somebody's holding their mind shut."
 ],
 "woman": [
 "Poor dears. I'll be nearly gentle.",
 "Even I never climbed inside somebody's head.",
-"Leave me the enchanter. I've some questions."
+"Leave me the enchanter. I've some questions.",
+"I'm sorry, dears. I don't often say that.",
+"I only ever needed to talk. Spells are cheating.",
+"Knock them down softly. I'll sit with them.",
+"Is your enchanter listening through you? Hello.",
+"At night my thoughts are mine. Theirs aren't.",
+"Fight the spell, dear. Bite your tongue.",
+"I'd know if somebody moved my hands. I'd never forgive it."
 ]
 },
 "foes/Fae": {
 "man": [
 "Hide, little fairies. I'll count slowly.",
 "Pretty things. Do you break?",
-"I'll play. Don't cry when it's my turn."
+"I'll play. Don't cry when it's my turn.",
+"Do your worst, fairies. I'd like some ideas.",
+"Are you cruel because you're bored, fairies? I was.",
+"A trick? Show me again. Slower.",
+"They steal people, don't they? I'd like to ask how.",
+"Tell your fairy court I was polite.",
+"Stay still, pretty fairy.",
+"I was told fairies would take me. They didn't dare."
 ],
 "woman": [
 "What does a fairy sound like when it's sorry?",
 "Which of you fairies is the favourite?",
-"I'd like to keep one of these fairies."
+"I'd like to keep one of these fairies.",
+"Let's play a quiet game, fairies. You first.",
+"Fairies giggle when they're nervous. Listen for it.",
+"Come and whisper to me, fairy. I won't bite.",
+"Sweet, lovely liars.",
+"I pulled a fairy's hair once. It apologised.",
+"Which game do you fairies always lose? We'll start there.",
+"Smile, fairy. It'll be harder in a moment."
 ]
 },
 "foes/Gargoyles": {
 "man": [
 "Stone doesn't bruise. How disappointing.",
 "I always thought statues were listening.",
-"Stone faces. I can't tell if they're frightened."
+"Stone faces. I can't tell if they're frightened.",
+"You watched people from the roof. I used the window.",
+"How long did you stand there waiting? I understand.",
+"Crumble for me.",
+"What did you see up there, gargoyle? Tell me.",
+"There's nothing warm in stone. I'll look anyway.",
+"Don't turn your back on a statue. Or on me.",
+"You should have stayed still, gargoyle."
 ],
 "woman": [
 "Go on, statue. Blink.",
 "Do you feel it when a piece comes off?",
-"They call me cold too, gargoyle. Come and feel."
+"They call me cold too, gargoyle. Come and feel.",
+"I stare at stone every night. It never stared back.",
+"Who carved you, gargoyle? Were they frightened?",
+"I can't hear a heart. Only grinding.",
+"Back to sleep, stone.",
+"There'll only be dust on my hands. What a shame.",
+"Somebody woke these statues. I'd like to meet them.",
+"Did it hurt, gargoyle, waking up?"
 ]
 },
 "foes/Ghosts": {
 "man": [
 "You came back. That's very inconvenient.",
 "Hush, ghosts. The worst is over for you.",
-"Can the dead still be hurt? I'd like to know."
+"Can the dead still be hurt? I'd like to know.",
+"Who are you waiting for, ghost? I could fetch them.",
+"I can see right through you. Most people hide more.",
+"Wail a little lower, please. I like it low.",
+"I'd haunt people quietly. They'd never be sure.",
+"Good evening, dead ones.",
+"Even the dead keep their distance from me.",
+"Let the ghosts come through me. I'm curious."
 ],
 "woman": [
 "I looked for ghosts at home. Nobody dared come.",
 "Don't wail, dears. Tell me how it happened.",
-"Do I know any of you ghosts? Don't be shy."
+"Do I know any of you ghosts? Don't be shy.",
+"Which of you ghosts died angry? Stand by me.",
+"Somebody kept you from resting. Give me their name.",
+"I'd miss having a pulse to listen to.",
+"Come and wail outside my cell, ghost. I'm awake.",
+"Don't pity these ghosts. They can smell it.",
+"I've whispered to the dead before. They never answered.",
+"What frightens you now, ghost? There must be something."
 ]
 },
 "foes/Golems": {
 "man": [
 "Let me find the rune that hurts.",
 "It never sleeps. I hardly do, either.",
-"Who made you? I'd like to visit them."
+"Who made you? I'd like to visit them.",
+"You obey so beautifully, golem. They must be proud.",
+"Clay remembers fingers. I'd like to leave mine.",
+"Golem, were you ever told to stop?",
+"Let it swing. I'll be standing somewhere else.",
+"I asked a golem a question once. I'm still waiting.",
+"Good day, big one.",
+"It won't hate us for this. I'd prefer it did."
 ],
 "woman": [
 "Start with its knees. I always do.",
 "You can't even be sorry, can you, golem?",
-"Fall over, big one. I'll wait."
+"Fall over, big one. I'll wait.",
+"Who whispers your orders, golem? I'd whisper better.",
+"Those runes are somebody's handwriting. I'd know it again.",
+"It doesn't shiver when I get close. I feel ignored.",
+"Gently, golem. You'll crack.",
+"I'll scratch out one rune. Then we'll see.",
+"They built it so they'd feel safe. From whom?",
+"It'll keep coming until it's in pieces. Small ones, please."
 ]
 },
 "foes/Greenskins": {
 "man": [
 "They think it's a party. Bless them.",
 "Orcs always laugh at the quiet man.",
-"Send me your bravest, orcs. I'll wait."
+"Send me your bravest, orcs. I'll wait.",
+"Don't stop singing on my account, orcs.",
+"Goblins whisper about me already. Good.",
+"I never learned to enjoy a fight loudly.",
+"Which goblin is hiding at the back? Hello.",
+"So much noise. I'll take it away slowly.",
+"Let them charge. I'll be here when they're tired.",
+"Lovely evening for it, greenskins."
 ],
 "woman": [
 "Which orc laughs the loudest? That one's mine.",
 "Save me a goblin. A talkative one.",
-"I do like a cheerful crowd. At the start."
+"I do like a cheerful crowd. At the start.",
+"Who do you orcs tell scary stories about?",
+"Hush, goblin. I'm choosing.",
+"Orcs like a good fight. I'll give them another kind.",
+"Come and boast to me, orc. I'm a good listener.",
+"I was never invited to anything this loud.",
+"Watch the orc who's stopped smiling. They've seen me.",
+"You may have the first blow, orc. Only one."
 ]
 },
 "foes/Inquisitors": {
 "man": [
 "You're right about me, inquisitor. Does that help?",
 "Does the smoke stay in your clothes, witch hunter?",
-"I've been questioned before. They got tired."
+"I've been questioned before. They got tired.",
+"Do search my soul, inquisitor. Mind the stairs.",
+"I know what you do in those little rooms.",
+"You enjoy it too, inquisitor. I can always tell.",
+"Leave their captain of questions to me, please.",
+"I was never a witch. They were disappointed.",
+"Everyone's guilty, you say. Start with yourself.",
+"Good day, inquisitors. I've kept a list too."
 ],
 "woman": [
 "Ask me nicely, witch hunter. I might confess.",
 "Do you sleep well, holy ones? I do wonder.",
-"My turn to ask the questions, inquisitor."
+"My turn to ask the questions, inquisitor.",
+"They called me a witch. I let them.",
+"How many confessed just to make you stop?",
+"Pray for me, inquisitor. Do it out loud.",
+"So certain. I'd love to plant one little doubt.",
+"Don't let them see you're nervous. They feed on it.",
+"I'd like to read what they've written about me.",
+"Bless you, inquisitors."
 ]
 },
 "foes/Insects": {
 "man": [
 "How many legs does it really need?",
 "There's a spider in my cell. We get along.",
-"You'll feel them crawling on you for days."
+"You'll feel them crawling on you for days.",
+"Insects don't plead. I'll have to imagine it.",
+"I admire a spider. It sits, and it waits.",
+"I used to let wasps walk on my hand.",
+"Listen to all those little feet.",
+"Don't slap at them. Press, slowly.",
+"It wraps its food up for later. How sensible.",
+"Good morning, crawlers."
 ],
 "woman": [
 "Here, spider. I'm perfectly still.",
 "I always hoped something lived under my bed.",
-"I fed spiders as a girl. Flies, mostly."
+"I fed spiders as a girl. Flies, mostly.",
+"Do they feel it when a leg goes?",
+"Let it climb on me. I want to see its face.",
+"Spiders keep a tidy house. I've always respected that.",
+"I'd like some of that silk. It's very strong.",
+"Nobody scream, please. They feel it through the ground.",
+"Moths used to land on me. They stayed too long.",
+"Something that big must have a heartbeat. I'll find it."
 ]
 },
 "foes/Mermen": {
 "man": [
 "Do you drown in air? Slowly?",
 "Fish go so quiet at the end.",
-"I hear scales come off one by one."
+"I hear scales come off one by one.",
+"I held my breath once until everyone panicked.",
+"Keep them from the water. I want them to stay.",
+"What do mermen whisper about, down there in the dark?",
+"You're a long way from deep water, friends.",
+"Slippery. I'll need a better grip.",
+"The sea never gives anybody back. I respect that.",
+"I'd like one fin. They won't need it."
 ],
 "woman": [
 "Don't thrash, fish folk. It only takes longer.",
 "Are those gills? I'd love a look inside.",
-"Will the sea miss you, I wonder?"
+"Will the sea miss you, I wonder?",
+"Sing me something from the sea bed, merman.",
+"Your scales will dry out, dear. I can wait.",
+"Do you have prisons under the sea? What are they like?",
+"Cold blood. We may have something in common.",
+"Take a hook to them. They'll understand a hook.",
+"Such round eyes, merman. Don't close them.",
+"Nets are cruel, fish folk. I'd use my fingers."
 ]
 },
 "foes/Plants": {
 "man": [
 "Hello, thorns. May I come closer?",
 "Do flowers scream? I've always wondered.",
-"Grab my wrist, vine. I'll hold on too."
+"Grab my wrist, vine. I'll hold on too.",
+"Which root would you miss most?",
+"Thorns only work on people who pull away.",
+"It bleeds sap. I'll pretend.",
+"Don't run from the vines. They like that. So do I.",
+"I'd press one of these flowers in a book.",
+"You grow so slowly. I'll be much quicker.",
+"Good evening, weeds."
 ],
 "woman": [
 "Go on, little flower. Bite me first.",
 "You smell lovely. What have you eaten?",
-"I'm very patient with roots."
+"I'm very patient with roots.",
+"I'd like a cutting for my cell. A biting one.",
+"I used to pull petals off. I never counted.",
+"Wrap around me, vine. See who tires first.",
+"Flowers shouldn't have teeth. I'll take them out.",
+"Pretty thing. Snip.",
+"I'll start at the tips and work down.",
+"People brought me flowers, hoping I'd go away."
 ]
 },
 "foes/Skeletons": {
 "man": [
 "Somebody killed you already. Was it slow?",
 "So quiet, these bones. We'll get along.",
-"You may stop fighting now, soldiers. I insist."
+"You may stop fighting now, soldiers. I insist.",
+"You've kept all your teeth, soldier. May I?",
+"Bones click when they're nervous. Mine never have.",
+"Who gives a dead man orders? I'd like to know.",
+"I'll take you apart in order. Small bones first.",
+"Good evening, soldiers. You look rested.",
+"They don't bleed, so nobody knows when to stop.",
+"Did you forgive whoever killed you, soldier?"
 ],
 "woman": [
 "I do miss the faces.",
 "Get up again, dear. I don't mind repeating myself.",
-"Nothing left to frighten. What a pity."
+"Nothing left to frighten. What a pity.",
+"You're smiling, soldier. You can't help it, I suppose.",
+"I can hear every joint. That one's loose.",
+"Did they send word home about you, soldier?",
+"No heartbeat anywhere. It's like standing in an empty house.",
+"Lie down, dear. I'll arrange you nicely.",
+"They died afraid. I think bones keep it.",
+"Rattle for me."
 ]
 },
 "foes/Slavers": {
 "man": [
 "Do you sleep well, slavers?",
 "Strong back, the slavers said. They never mentioned my hands.",
-"May I have a quiet word with that slaver?"
+"May I have a quiet word with that slaver?",
+"What would I fetch, slaver? Look me over properly.",
+"I remember every slaver's voice. Say something.",
+"Don't kill that one quickly. I'm asking politely.",
+"You sold somebody who smiled a lot. Remember?",
+"Slavers always check the teeth. I'll check theirs.",
+"I know how your cages lock. From inside.",
+"Good day, slaver. Turn round for me."
 ],
 "woman": [
 "Somebody like you once called me docile.",
 "Would you like to sell me? Do try.",
-"I'd like the one who does the counting."
+"I'd like the one who does the counting.",
+"I learned patience from people like you, slaver.",
+"You look at my hands first. Everyone in your trade does.",
+"I won't shout at a slaver. They'd enjoy that.",
+"Put me near them, please. I'll behave.",
+"How much are you worth, slaver? I'll be fair.",
+"I still dream about a slaver's footsteps. I'll stop them.",
+"Hello again. You all look the same to me."
 ]
 },
 "foes/Slimes": {
 "man": [
 "It doesn't blink. Neither do I.",
 "Burn me, slime. I won't pull away.",
-"Did your last meal struggle, slime?"
+"Did your last meal struggle, slime?",
+"I wonder what it keeps inside. Shall we look?",
+"Nothing to hold, nothing to break. This needs thought.",
+"It eats slowly. I can't fault that.",
+"Don't step in it. It's still hungry.",
+"You left nothing of them, slime. Not even a button.",
+"I'd keep some in a jar, if I may.",
+"Ooze this way, please."
 ],
 "woman": [
 "Swallow me, then. See how you feel.",
 "No bones. I'll have to think.",
-"I'd like to put my hand in. Just once."
+"I'd like to put my hand in. Just once.",
+"It makes such a soft sound. I could sleep to it.",
+"Feed it something small first. I want to watch.",
+"Poor slime. It can't even scream.",
+"Salt, perhaps. Slowly.",
+"Cut it smaller and smaller. I'll say when.",
+"Does it remember what it swallowed? I would.",
+"It has no face. I'll have to talk to all of it."
 ]
 },
 "foes/Soldiers": {
 "man": [
 "At ease, soldiers. I'm only looking.",
 "A sergeant sent me home. He wouldn't say why.",
-"Close up the gap, soldiers. There'll be another."
+"Close up the gap, soldiers. There'll be another.",
+"Which of you soldiers writes letters home? Don't say.",
+"You march so well. Who taught you to be afraid?",
+"I'll speak to the officer last.",
+"Soldiers sleep badly after meeting me. I've been told.",
+"They've been told not to look at me. Look.",
+"I've stood guard with men like these. They asked to move.",
+"Good day, soldiers. Who's in charge of you?"
 ],
 "woman": [
 "One of you will run first. I'll wait.",
 "Lovely straight backs. It won't last.",
-"Soldiers always call me miss. At first."
+"Soldiers always call me miss. At first.",
+"You in the second row. Yes. You.",
+"Do they tell you who you're fighting, soldiers? They should.",
+"One whisper goes down a whole line of soldiers.",
+"They all breathe together. I'd like to spoil that.",
+"Did you draw lots to stand in front?",
+"Soldiers used to guard my door. They asked for two.",
+"Stand easy, dears. It'll be a while."
 ]
 },
 "foes/Spirits": {
 "man": [
 "Old ancestors. I believe I've met your grandchildren.",
 "Can a spirit be hurt? I'm willing to learn.",
-"Don't look inside me, spirit. It's dark."
+"Don't look inside me, spirit. It's dark.",
+"I kept still in the woods once. Something bowed to me.",
+"I won't kneel, old one. I'll lower my voice.",
+"What do spirits dread? Being forgotten? I could help.",
+"My ancestors never visit. I think they know.",
+"Take whatever shape you like, spirit. I'll find you.",
+"Good evening, old ones.",
+"It smells of rain and old graves. I like it."
 ],
 "woman": [
 "Animals used to go still around me. Will you?",
 "Finally, somebody older than my grudges.",
-"Show me your real face, spirit. I'll show mine."
+"Show me your real face, spirit. I'll show mine.",
+"Who wakes a spirit, and then leaves it to us?",
+"Tell my grandmother's people I turned out quiet.",
+"Come closer, old one. I want to hear you breathe.",
+"Spirits know what I've buried. Don't tell the others.",
+"Run, little spirit. I'd like to see you run.",
+"So old, and still angry. That gives me hope.",
+"Don't apologise to the spirits. They'll want more."
 ]
 },
 "foes/Tribesmen": {
 "man": [
 "Teach me your word for mercy. I'll listen for it.",
 "Good day, tribe. I do hope we're trespassing.",
-"Your tribe will sing about today. Quietly."
+"Your tribe will sing about today. Quietly.",
+"Which of you is the chief? Don't all look.",
+"I learn faces quickly, tribe. I have yours now.",
+"This is your land? It's very lonely here.",
+"Let them shout first. It uses up their breath.",
+"Gently, wild ones.",
+"My village held a feast when I left.",
+"They'd die for this ground. I want to see it."
 ],
 "woman": [
 "Shout it again, please. Slower.",
 "So angry. I never am. It's easier.",
-"Which way are your homes? I only wondered."
+"Which way are your homes? I only wondered.",
+"You know every path here. I'll need a guide.",
+"Do your elders warn you about strangers? They should.",
+"Leave me their best hunter. I like being hunted.",
+"Such brave warriors. Come.",
+"Is there a tribe that would have had me?",
+"Your tribe has buried strangers here, I expect. So have I.",
+"Don't wave at the tribesmen. Let them wonder about us."
 ]
 },
 "foes/Vampires": {
 "man": [
 "My blood never hurries, vampire. Listen to it.",
 "May I see those teeth? I'll give them back.",
-"Watch my hands, vampire. Not my throat."
+"Watch my hands, vampire. Not my throat.",
+"You were invited in everywhere, vampire. I never was.",
+"Vampires choose the weakest first. Stand next to me.",
+"Show me how you move so quietly.",
+"After so many years, does anything still thrill you?",
+"Good evening, vampire. You've excellent manners.",
+"Were you ever buried, vampire? Did you scratch at the lid?",
+"Sunrise is hours of pain, I hear. I'd sit with you."
 ],
 "woman": [
 "At last, somebody who takes their time.",
 "Drink, if you like. I won't agree with you.",
-"What does fear taste like? Do be honest."
+"What does fear taste like? Do be honest.",
+"Don't rush, vampire. We both know how this goes.",
+"I bit someone once. I didn't see the appeal.",
+"I thought I'd envy them. They look so hungry.",
+"Elegant. I'll try not to crease you.",
+"I wonder how long a vampire takes to beg.",
+"Have you ever been the one who's followed home?",
+"I'd like to hold a mirror up and watch you look."
 ]
 },
 "foes/Zombies": {
 "man": [
 "Do you still feel it? Nod if you do.",
 "Something still moves in there. I'll look for it.",
-"You stare nicely, corpse. Most look away from me."
+"You stare nicely, corpse. Most look away from me.",
+"Who were you afraid of, when you were alive?",
+"Rot is very honest. I don't mind it.",
+"They follow noise. I've never made much.",
+"This way, dead things. Mind your feet.",
+"I sat with a body all night once. It was restful.",
+"Which part stops last, I wonder?",
+"I'll do it carefully. Once should be enough, this time."
 ],
 "woman": [
 "Come along. I can wait.",
 "So slow. I could do this for hours.",
-"The smell doesn't trouble me. Should it?"
+"The smell doesn't trouble me. Should it?",
+"You've dropped something, dear. Leave it.",
+"I wonder if they're hungry, or only lonely.",
+"Moan again. I nearly heard a word.",
+"It doesn't know me. I'll introduce myself.",
+"Let the slow ones reach us. I've grown fond of them.",
+"I was told the dead lie still. I checked, sometimes.",
+"Will they go on twitching after? I'd stay for that."
 ]
 },
 "foes/Northern Jarldom": {
 "man": [
 "Does anybody up north know you're here?",
 "Stay behind your round shields. I'll come round.",
-"You're used to the cold, northerners. Good. That'll help."
+"You're used to the cold, northerners. Good. That'll help.",
+"Your gods like a brave death. I can't promise one.",
+"A northman taught me to wait beside a hole in the ice.",
+"Roar, northerner. Get it over with.",
+"Cold hands are steady hands. You'll see mine shortly.",
+"Will your jarl pay to have you back? All of you?",
+"I'd sail home with them. Nobody would sleep.",
+"Such fine axes. May I?"
 ],
 "woman": [
 "You'll need your fingers to row home. Careful.",
 "Axes are so hasty.",
-"You're proud, northerners. I like to start there."
+"You're proud, northerners. I like to start there.",
+"Do they sing about you up north? Hum it for me.",
+"Your nights last all winter. I'd be happy there.",
+"Lower the shield, northerner. Just to your chin.",
+"I'll send your jarl something to remember you by.",
+"Snow hides so much. You must find things every spring.",
+"They row together and sleep together. They'll notice an empty bench.",
+"An axe needs room. I'll stand very close."
 ]
 },
 "foes/Western Kingdom": {
 "man": [
 "Who inherits your castle, sir knight?",
 "Kneel, knight. You're used to it.",
-"I bow very nicely, knights. Come and see."
+"I bow very nicely, knights. Come and see.",
+"I served at a castle table once. Nobody finished eating.",
+"Do you have a dungeon, knights? I could advise you.",
+"Lift your visor. I like to be introduced.",
+"Honour makes them come one at a time. How helpful.",
+"Steady, archers. Your fingers will cramp.",
+"I want the knight who's never lost.",
+"Take off your gauntlet, knight. I'd like to shake hands."
 ],
 "woman": [
 "A knight once swore to protect me. Poor man.",
 "Yield politely, and I'll think about it.",
-"Do you write home, knights? You should have."
+"Do you write home, knights? You should have.",
+"I was taught to curtsey. My eyes stayed up.",
+"What would you do for honour, knight? Would you crawl?",
+"Which castle has the deepest cellar? I might visit.",
+"So much steel. Are you shy?",
+"I'll unbuckle you myself, sir knight. Strap by strap.",
+"Archers of the west, aim carefully. I do.",
+"They bow to a better name. Mine should do."
 ]
 },
 "foes/Eastern Empire": {
 "man": [
 "You may blink, guards. I won't mind.",
 "Which of you guards has the quickest heart?",
-"I'd hate to spoil that neat row. Truly."
+"I'd hate to spoil that neat row. Truly.",
+"I stand that still too, guards. Shall we compare?",
+"What's the punishment in your Empire for running?",
+"Your discipline is beautiful. I'd like to be careful with it.",
+"Good. Nobody's shouting.",
+"I once stood by a door until the guard wept.",
+"Does your emperor ever count you? They may want to.",
+"Wait for them to breathe out. Then go."
 ],
 "woman": [
 "So calm. I'd love to see it slip.",
 "I'll go along the row. No rush.",
-"Somebody trained you not to scream. Let's see."
+"Somebody trained you not to scream. Let's see.",
+"I'd have done well in your guard. Too well, perhaps.",
+"You may speak, guards. I shan't report you.",
+"I'll whisper something to the one on the end.",
+"They look straight past me. I find that hurtful.",
+"Lovely posture, easterners.",
+"Take one out of the row. I want to watch the others.",
+"Did it take years to hide your fear? It shows."
 ]
 },
 "foes/Southern Isles": {
 "man": [
 "Drowned sailors come back up. I've watched for them.",
 "So warm. Give me your hand, sailor.",
-"Sing something, islanders. I'll remember it for you."
+"Sing something, islanders. I'll remember it for you.",
+"Your harpoons have a rope, sailor. I'll be holding it.",
+"Who's the captain? I'd like the captain to wait.",
+"A curved blade leaves a pretty scar. Show me.",
+"How loud you are, sailors. Nobody'd hear just one.",
+"Is there somewhere on your islands that's always dark?",
+"Easy, sailor. You're ashore now.",
+"They throw their dead to the sharks, I hear. Sensible."
 ],
 "woman": [
 "Can all of you swim? I only ask.",
 "Such a warm sea. One sinks so slowly.",
-"I can gut a fish very neatly, sailor."
+"I can gut a fish very neatly, sailor.",
+"Do sailors still fear a woman aboard? They feared me.",
+"So friendly, and so many knives. I feel at home.",
+"Raiders never expect someone waiting up for them.",
+"I'd like to see who your shipmates would trade for you.",
+"Which of you is the cheerful one? I'll begin there.",
+"I've smelled the sea on a man's last breath.",
+"Come here, sunshine."
 ]
 },
 "foes/Wolfkin Tribes": {
 "man": [
 "Ears up, wolfkin. I speak quietly.",
 "How many of you make a pack? How few?",
-"Don't tuck your tail in. I haven't done anything."
+"Don't tuck your tail in. I haven't done anything.",
+"Howl for your friends, wolfkin. I'd like more.",
+"You hunt by scent. You'll have noticed something's wrong.",
+"I followed a wolf for three days once. It knew.",
+"Leave the youngest hunter to me. I'll be very fatherly.",
+"Which ear do you hear me with?",
+"Sit, wolfkin. Good.",
+"You can run all night, hunters. I only walk."
 ],
 "woman": [
 "Smell me. I'm not afraid, am I?",
 "Which one would the pack miss most?",
-"Let them circle. I'd like to meet everyone."
+"Let them circle. I'd like to meet everyone.",
+"Your hackles are up, dear. So you do know me.",
+"Who sleeps at the edge of the pack? They're mine.",
+"I scratched a wolf behind the ears once. It trembled.",
+"Turn your back on me, hunters. I'd be honoured.",
+"They'll come from the sides. I'd be disappointed otherwise.",
+"I left no trail to my door, wolfkin. Try and sniff.",
+"Your tail's gone still, wolfkin. Sensible."
 ]
 },
 "foes/Catfolk Bazaar": {
 "man": [
 "Soft feet, cats. I still heard you.",
 "I collected debts in your Bazaar. Everybody paid.",
-"Here, puss. I've got all day."
+"Here, puss. I've got all day.",
+"What's the price on me, cats? I hope it's insulting.",
+"I had a cat. It brought me things, out of respect.",
+"Cats play with what they catch. We'll understand each other.",
+"Everything's for sale? I'll take your left hand.",
+"Mind your pockets. I'll mind their throats.",
+"Purr for me.",
+"I've seen your knife already. Where's the other one?"
 ],
 "woman": [
 "I'd like a tail. Name your price.",
 "Curious, aren't you? Come and see.",
-"Do your ears twitch when you're frightened, cat?"
+"Do your ears twitch when you're frightened, cat?",
+"Who would buy your secrets, cat? I'd only listen.",
+"I haggle very slowly. Most cats give in.",
+"Don't slink off, kitty. We haven't agreed on anything.",
+"They see well in the dark. I've nothing to hide there.",
+"How much for the one you like best?",
+"Stroke a cat backwards and it shows you everything.",
+"Claws in, darling."
 ]
 },
 "foes/Elven Woods": {
 "man": [
 "Do elves scream, or is that beneath you?",
 "Hit my shoulder, archer. I'll still reach your tree.",
-"Trees burn, wardens. I only mention it."
+"Trees burn, wardens. I only mention it.",
+"You've outlived everyone who hurt you, elf. I envy that.",
+"Silence doesn't trouble me, wardens. I was raised in it.",
+"What does an elf regret, after so long?",
+"Look at me down the arrow, archer.",
+"I walked your woods one night. The owls stopped.",
+"Pride cracks beautifully. I want to be near it.",
+"Come down, graceful ones. Slowly."
 ],
 "woman": [
 "So many years to lose. Doesn't that worry you?",
 "Hide in your trees. I'll sit underneath.",
-"Look down on me. Yes, just like that."
+"Look down on me. Yes, just like that.",
+"I hear you, warden. Third breath, on the left.",
+"Your druids talk to trees. What do they say of me?",
+"You're older than me, elf. You should know better.",
+"Don't be fooled by grace. They bruise like pears.",
+"Sing, elf. Something sad.",
+"They think we're mayflies. I don't mind being underestimated.",
+"Somebody let me into these woods, wardens. Who was it?"
 ]
 },
 "foes/Dragon Throne": {
 "man": [
 "Thank you for the horns. Something to hold.",
 "I stood behind a lord's chair too. He sweated.",
-"Come closer, dragonkin. I want to hear you swallow."
+"Come closer, dragonkin. I want to hear you swallow.",
+"Your lord counts coins at night. Does he count guards?",
+"How does a dragonkin kneel? Show me.",
+"Big guards are rarely asked if they're scared. Are you?",
+"Aim for the eyes. They've no scales there.",
+"I guarded something once. Nobody came near it. Not ever.",
+"Deep breath, dragonkin.",
+"Your lord should have sent more of you. I'm flattered."
 ],
 "woman": [
 "Do the scales come off one at a time?",
 "Breathe on me, dear. I'm always cold.",
-"You're soft somewhere. I'll find it."
+"You're soft somewhere. I'll find it.",
+"Will your lord weep, dragonkin, or just hire more?",
+"I'd sleep so soundly on somebody else's treasure.",
+"Turn your head, dear. I want to see the throat.",
+"I'll leave a horn on your lord's doorstep.",
+"They're proud of those scales. I'll be careful which I choose.",
+"Has anyone ever stolen from your hoard, and been thanked?",
+"They expect us to go for the gold. I'd rather them."
 ]
 },
 "foes/Orc Horde": {
 "man": [
 "Lower your voice, orc. I'm right here.",
 "Squeeze my hand, orc. Everybody strong tries it.",
-"How heavy you'll be, orcs. We'll manage."
+"How heavy you'll be, orcs. We'll manage.",
+"Strong ones always trust their arms. I look at the knees.",
+"Who eats last in your Horde? They'd talk to me.",
+"Enjoy the noise, orcs. I'm very patient with endings.",
+"I want their warlord to see me coming.",
+"Sit down, big fellow.",
+"Let the Horde come. I've an evening to fill.",
+"You've never been asked politely to die, orc. I'm asking."
 ],
 "woman": [
 "So much noise. Are you frightened?",
 "The loud ones always cry so softly.",
-"Reach for me, orc. I'd like you to."
+"Reach for me, orc. I'd like you to.",
+"What did you last take, orc? I'd like it returned.",
+"Strength is lovely. I do enjoy watching it leave.",
+"I'd walk through your Horde in the dark. Just once.",
+"Closer, big one.",
+"They don't look down, orcs. I'll be down there.",
+"Does your warlord know the small scared sounds you make?",
+"Pick your strongest. I'd hate you to feel cheated."
 ]
 },
 "boss/Bandits": {

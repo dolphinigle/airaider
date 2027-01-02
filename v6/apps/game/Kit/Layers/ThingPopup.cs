@@ -86,7 +86,7 @@ public sealed partial class ThingPopup(KitTools kit, OpenThings open) : VBoxCont
         }
         VBoxContainer says = new() { SizeFlagsHorizontal = SizeFlags.ExpandFill, SizeFlagsVertical = SizeFlags.ShrinkCenter };
         says.AddThemeConstantOverride("separation", 4);
-        says.AddChild(what.Tier is { } tier ? WithTier(what.Name, tier) : new Words(kit, what.Name, TextSize.Title, Weight.Heavy) { GivesWay = true });
+        says.AddChild(what.Tier is { } tier ? WithTier(what.Name, tier) : new Words(kit, what.Name, TextSize.Title, Weight.Heavy) { IsSign = true, GivesWay = true });
         if (what.Kind is { } kind) says.AddChild(new Words(kit, kind, TextSize.Plain, Weight.Bold) { GivesWay = true });
         if (what.Flavor is { } flavor) says.AddChild(new Words(kit, flavor, what.Kind is null ? TextSize.Plain : TextSize.Small) { Wraps = true, IsSlanted = true, Ink = Colours.Faint });
         head.AddChild(says);
@@ -99,7 +99,7 @@ public sealed partial class ThingPopup(KitTools kit, OpenThings open) : VBoxCont
     {
         HBoxContainer both = new();
         both.AddThemeConstantOverride("separation", 16);
-        both.AddChild(new Words(kit, name, TextSize.Title, Weight.Heavy));
+        both.AddChild(new Words(kit, name, TextSize.Title, Weight.Heavy) { IsSign = true });
         both.AddChild(new TierBanner(tier, 34) { SizeFlagsVertical = SizeFlags.ShrinkCenter });
         return both;
     }

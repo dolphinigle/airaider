@@ -30,7 +30,7 @@ internal sealed partial class TreePanel : SidePanel
     {
         (_kit, _ways) = (kit, ways);
         SignView sign = view.Build.Sign;
-        Words name = new(kit, sign.Name, TextSize.Heading, Weight.Heavy) { GivesWay = true, SizeFlagsHorizontal = SizeFlags.ExpandFill };
+        Words name = new(kit, sign.Name, TextSize.Heading, Weight.Heavy) { IsSign = true, GivesWay = true, SizeFlagsHorizontal = SizeFlags.ExpandFill };
         Rows.AddChild(sign.Tier is { } tier ? Row(new TierBanner(tier, 30), name) : name);
         if (view.Rooms > 1) Rows.AddChild(new Words(kit, Line.Of("fort-page/tree/count", ("many", Amount.Of(view.Rooms))), TextSize.Small, Weight.Bold) { Ink = Colours.Faint });
         Rows.AddChild(new Words(kit, view.Build.About, TextSize.Small, Weight.Plain) { Wraps = true });

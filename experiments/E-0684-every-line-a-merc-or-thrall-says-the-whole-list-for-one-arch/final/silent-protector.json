@@ -851,432 +851,936 @@
 "man": [
 "I guarded a cart. Bandits still got through.",
 "Nobody chase them. They want us apart.",
-"Give up robbing. You'd be safer."
+"Give up robbing. You'd be safer.",
+"Watch behind us. Robbers leave one hiding.",
+"Purses can go. You can't.",
+"Did the last travellers live, bandit?",
+"You'll have to rob me first.",
+"Some traveller needed me here yesterday.",
+"I still check roads for bandits. Every night.",
+"Robbers. Let me go ahead."
 ],
 "woman": [
 "You've robbed enough travellers. Not these ones.",
 "Keep close. Bandits like a straggler.",
-"You won't rob my friends."
+"You won't rob my friends.",
+"Give up. I'll see nobody harms you.",
+"Eyes on me, robber.",
+"Knife at your throat? Stay still. I'm coming.",
+"Nobody fetches firewood alone after this.",
+"I was late to a robbery once.",
+"Don't turn round for anything they shout.",
+"Bandits want the heaviest pack. Give me yours."
 ]
 },
 "foes/Beasts": {
 "man": [
 "They'll pick the slowest. I'll go slowest.",
 "Who's bleeding? They can smell it.",
-"Here, beasts. This way."
+"Here, beasts. This way.",
+"Bite my arm. Leave theirs.",
+"Stay on your feet. They go for throats.",
+"Is there one behind us?",
+"I'll take the biggest.",
+"Count the beasts. Then count again.",
+"Any gap between us, I'll fill it.",
+"Up a tree, if I go down. Promise."
 ],
 "woman": [
 "Limping? Get in the middle.",
 "Shoulders together. Don't let them split us.",
-"I looked away from a wolf once. Never again."
+"I looked away from a wolf once. Never again.",
+"One always waits its turn. Find it.",
+"Go round us, beasts. Please.",
+"Frightened of animals? Stay by me.",
+"Beasts come back. I'll sit up tonight.",
+"I want those teeth nowhere near you.",
+"Knocked down? Curl up. I'll get there.",
+"They guard their own. So do I."
 ]
 },
 "foes/Celestials": {
 "man": [
 "Somebody fell. Where were your wings?",
 "Don't kneel to them. You can't dodge.",
-"They'll dive. Get in under me."
+"They'll dive. Get in under me.",
+"Too bright? Look at my back instead.",
+"Judge me. Let the others go.",
+"If they lift you, I'll grab your legs.",
+"What did my friends do to heaven?",
+"As a boy I thought angels watched my door.",
+"Come to me, angel. Not them.",
+"Any prayers? Say them behind me."
 ],
 "woman": [
 "You were meant to look after us.",
 "Mind above you. They have wings.",
-"I begged heaven to save someone once."
+"I begged heaven to save someone once.",
+"Feeling guilty? Don't. They'll use it.",
+"Somebody needs you elsewhere, angels. Go to them.",
+"Lend me your wings. I'd never lose anyone.",
+"Shade your eyes. I'll call the blows.",
+"Those are my friends, angel. Look properly.",
+"Tonight I'm watching the sky too.",
+"Have you never lost one, angel?"
 ]
 },
 "foes/Constructs": {
 "man": [
 "Metal doesn't care who's down. I do.",
 "You can't beg a machine. Shout for me.",
-"Dent me, clockwork. I'll mend."
+"Dent me, clockwork. I'll mend.",
+"Don't trip. They'll walk straight over you.",
+"They never need sleep. I envy that.",
+"Gears are loud. Wave if you need me.",
+"Never get between two of them.",
+"One of those could guard a door. Pity.",
+"No one inside to save. Good.",
+"I'll hold its arm. You get clear."
 ],
 "woman": [
 "Hands clear of the gears, all of you.",
 "Tired? Swap with me. Clockwork won't wait.",
-"Long hair tied back? Those gears grab."
+"Long hair tied back? Those gears grab.",
+"Watch your toes. Machines won't.",
+"Our village mill took a man's arm.",
+"It can't feel sorry for you. Careful.",
+"Machines don't blink. I'll try not to.",
+"What were you built to look after?",
+"Stay close enough for me to grab.",
+"Metal bits fly. Cover your eyes."
 ]
 },
 "foes/Cultists": {
 "man": [
 "They'll want one of us alive. No.",
 "Somebody's missing you, cultist. Go back.",
-"Don't drink anything of theirs."
+"Don't drink anything of theirs.",
+"Have you got anyone locked up, cultists?",
+"Would your god step in front of you?",
+"Don't tell them where you sleep.",
+"If they chant, talk to me.",
+"I've been that lost, cultist. Nobody came.",
+"Cultists like the dark. I'm sitting up tonight.",
+"Robes hide knives. Watch their sleeves."
 ],
 "woman": [
 "None of mine goes on your altar.",
 "Want to leave them? Come to me.",
-"Does your god keep you safe?"
+"Does your god keep you safe?",
+"Which of us is youngest? Stay back.",
+"If they carry you off, bite.",
+"Somebody should've stopped you joining. I'm sorry.",
+"They go after lonely ones. Sit with me later.",
+"Pray, then. I'm watching your hands.",
+"If a cultist gives up, I'll guard them.",
+"I don't want them even looking at you."
 ]
 },
 "foes/Demons": {
 "man": [
 "That roar's to frighten you. Look at me.",
 "If a demon floors you, roll to me.",
-"Tire yourself on me, demon."
+"Tire yourself on me, demon.",
+"If one lifts you, go for its eyes.",
+"I won't move, demon. Try.",
+"Don't be brave with demons. Please.",
+"Give me the first blow. Just the first.",
+"Did nobody ever look out for you, demon?",
+"A demon got past me once. Once.",
+"Which one's after you? Show me."
 ],
 "woman": [
 "Too strong to block. Get out of their way.",
 "You like breaking things. Not my friends.",
-"Demons. If your knees shake, hold my arm."
+"Demons. If your knees shake, hold my arm.",
+"Don't get angry. Breathe, then move.",
+"Over here, you brute.",
+"I'll be sore tomorrow. You won't.",
+"Can you all run? Good. Remember that.",
+"Leave that one, demon. I'm nearer.",
+"Heads down. Those horns swing wide.",
+"Demon, whatever they did to you, my friends didn't."
 ]
 },
 "foes/Devils": {
 "man": [
 "I'd have signed, that night. To save them.",
 "If I agree to anything, stop me.",
-"Too polite. Get behind me."
+"Too polite. Get behind me.",
+"Any talking, devil, you do to me.",
+"If it sounds kind, look at me first.",
+"Signed something already? Tell me. I won't shout.",
+"I want them safe. You can't sell that.",
+"If they say I'm dead, don't believe it.",
+"Read me the part about my friends, devil.",
+"Need something that badly? Ask me, not a devil."
 ],
 "woman": [
 "Did they promise you something? Say no.",
 "No bargain. You'd want one of us.",
-"Smile at me, devil. Not them."
+"Smile at me, devil. Not them.",
+"They whisper to whoever's alone. Close up.",
+"You always pick the frightened one, devil.",
+"Nobody go over and talk. Nobody.",
+"Somebody's stuck in your contract. Let them out.",
+"I trusted a smooth one once. Others paid.",
+"Polite ones get let in. Not past me.",
+"They'll set us arguing. Don't let them."
 ]
 },
 "foes/Dragons": {
 "man": [
 "In the smoke, shout your names.",
 "Breathe this way, dragon.",
-"I've carried somebody out of fire. I can again."
+"I've carried somebody out of fire. I can again.",
+"Cover your mouths. Smoke's as bad as fire.",
+"Watch for small ones round our feet.",
+"I can't block fire. I'll try.",
+"Want a meal, dragon? Start with me.",
+"I smelt burning once, and slept on.",
+"Get clear of the wings.",
+"Leave, dragon. Nobody will follow."
 ],
 "woman": [
 "Spread out. One flame mustn't catch us all.",
 "Anything on you that burns? Drop it.",
-"When one breathes in, you run."
+"When one breathes in, you run.",
+"Did one of us take its egg?",
+"You don't have to go near it.",
+"I'll take the front. Fire and all.",
+"Dragons burn villages. We can't let this by.",
+"I'm filling every bucket tonight.",
+"Deaf from the roar? Watch my hand.",
+"If it swallows someone, we cut them out."
 ]
 },
 "foes/Eldritch": {
 "man": [
 "Hearing voices? Listen to mine.",
 "What's your name? Good. Don't lose it.",
-"Nightmares tonight? Wake me."
+"Nightmares tonight? Wake me.",
+"Do you still know me?",
+"Where's its front? I need to be there.",
+"So many arms. I've only two for you.",
+"If it grabs several of us, free me last.",
+"I'll do the looking. You just hit.",
+"It may look like someone you lost.",
+"Nobody sleeps alone after seeing that."
 ],
 "woman": [
 "Eyes down. I'll say where to step.",
 "Head aching? Hold my arm.",
-"All those eyes. Keep them on me."
+"All those eyes. Keep them on me.",
+"Feeling sick? Be sick. I'll cover you.",
+"I hear somebody I lost. I'm not listening.",
+"Laughing for no reason? Tell me.",
+"Things like that get under beds. I'll check.",
+"Watch each other's ankles. Those arms creep.",
+"Don't answer it. Whatever it asks.",
+"Back to your own world. You're scaring them."
 ]
 },
 "foes/Ensorcelled thralls": {
 "man": [
 "If the enchanter gets me, tie me up.",
 "Somebody's out looking for each of them.",
-"They'll wake frightened. Be gentle then."
+"They'll wake frightened. Be gentle then.",
+"Hit low. I want them walking after.",
+"Find the enchanter. Leave these to me.",
+"Pin them. Don't cut them.",
+"They'll need water and blankets after this.",
+"Anyone you know among them? Tell me first.",
+"Somebody should have been guarding them.",
+"Catch them when the spell breaks. They'll drop."
 ],
 "woman": [
 "They need protecting too. Even from us.",
 "Fight it. I'll catch you.",
-"I've seen that empty look. I came too late."
+"I've seen that empty look. I came too late.",
+"Come out, enchanter. Try me.",
+"If you wake, drop down. I'll cover you.",
+"I can't call them enemies.",
+"Hate me later. I'm getting you out.",
+"I'll sit with them till they remember.",
+"They can't ask for help. I heard it anyway.",
+"Enchanter, you've had them long enough."
 ]
 },
 "foes/Fae": {
 "man": [
 "If you hear me calling, make sure it's me.",
 "Fairies took a child from my village. I'd dozed.",
-"Hear music? Take my hand."
+"Hear music? Take my hand.",
+"Nobody eats what fairies offer.",
+"No bets with them. Not even small ones.",
+"Fairies fit through keyholes. I'll stuff ours.",
+"Fairies hate iron. A nail by every bed tonight.",
+"Mushroom rings? Walk round them.",
+"Tease me, fairies. I'm used to it.",
+"They'd have you a hundred years. No."
 ],
 "woman": [
 "If one of us wanders off, grab them.",
 "No dancing with them. Promise me.",
-"Pretty faces get trusted. Don't trust these."
+"Pretty faces get trusted. Don't trust these.",
+"It's a game to them. Not to me.",
+"I sat by a cradle once, watching for fairies.",
+"Don't thank them. Then you'd owe them.",
+"Need a plaything, fairy? Take me.",
+"The tiny ones bite. Mind your necks.",
+"Don't wish for anything near them.",
+"After this, I'm checking you're all really you."
 ]
 },
 "foes/Gargoyles": {
 "man": [
 "I can stand still too, gargoyle. For them.",
 "They like to drop. Look up.",
-"I used to feel safe under statues."
+"I used to feel safe under statues.",
+"I always watched doors. Never the roof.",
+"Stay away from anything they could topple.",
+"If one lands on you, I'll lift it.",
+"Go back to your ledge. Watch over someone.",
+"If your weapon breaks, come to me.",
+"Better my arm breaks than yours.",
+"Listen for scraping."
 ],
 "woman": [
 "Don't lean on any statues.",
 "Stone fists. Let me take those.",
-"Is that one moving? Get back from it."
+"Is that one moving? Get back from it.",
+"No one sleeps near a statue tonight.",
+"I can't bandage a crushed hand. Careful.",
+"They don't bleed. You do. Step back.",
+"I passed one every day. Never checked it.",
+"I'm softer than you, gargoyle. I'm staying.",
+"Leave the heaviest to me.",
+"Stone won't feel you tremble. I will."
 ]
 },
 "foes/Ghosts": {
 "man": [
 "Haunt me instead. I'm up all night.",
 "They'll pass straight through me. Get further back.",
-"Cover your ears. That wailing isn't yours."
+"Cover your ears. That wailing isn't yours.",
+"Ghosts. So a locked door's no good.",
+"Who were you watching over, ghost?",
+"I'd wander too, if I'd left someone.",
+"If one gets into you, I'll talk it out.",
+"Don't go to it, even if it cries.",
+"I'm sorry nobody reached you in time.",
+"Be kind about it. They were alive."
 ],
 "woman": [
 "There's one face I'm afraid to see here.",
 "Feeling cold? Come closer. Let them wail.",
-"You can't have my friends. They're living."
+"You can't have my friends. They're living.",
+"Ghosts, did somebody fail you?",
+"Feeling faint? Hold my shoulder.",
+"I can't grab a ghost. That worries me.",
+"Don't let one touch your chest.",
+"Don't stare at the dead. Look at us.",
+"Watch the ground. They come through that, too.",
+"Tell me who to look in on, ghost."
 ]
 },
 "foes/Golems": {
 "man": [
 "Too heavy to lift off you. Stand back.",
 "Nobody ordered me here, golem. I'm guarding them.",
-"Catch your breath. The golem can have me."
+"Catch your breath. The golem can have me.",
+"Fists that size break shields. Dodge.",
+"Did they tell you to spare anyone, golem?",
+"Lie flat if it swings high.",
+"I can't push it over alone. Help me.",
+"Stop, golem. You're allowed.",
+"Those hands could've carried somebody out, golem.",
+"Trapped by a golem? Crawl between its legs."
 ],
 "woman": [
 "It won't get tired. You will. Say so.",
 "Keep clear of its feet.",
-"Who sent you after my friends?"
+"Who sent you after my friends?",
+"Let it follow me. You hit it.",
+"I was given one order once. I failed.",
+"It'll fall hard. Mind which way.",
+"One punch could kill you. Please be careful.",
+"Golem, they're my friends. Can't you see?",
+"If I'm under it, get the others out.",
+"I've got to be quicker than it. I am."
 ]
 },
 "foes/Greenskins": {
 "man": [
 "What a crowd. Are we all here?",
 "No showing off for the orcs. Please.",
-"Who's got our backs? Goblins creep round."
+"Who's got our backs? Goblins creep round.",
+"Have your fun with me, orcs. Not them.",
+"Goblins would carry one of us off. Watch.",
+"Mind the quiet goblin.",
+"Pick one orc each. I'll take two.",
+"Will you stop when one of us falls?",
+"I lost someone in a crowd once.",
+"Let the orcs insult you. Don't go over."
 ],
 "woman": [
 "Goblins go low. Guard your knees.",
 "Want a good fight? Leave them. Try me.",
-"Don't get pulled into that crowd."
+"Don't get pulled into that crowd.",
+"Which orc's the meanest? I'll have that one.",
+"Goblins throw things. Heads down.",
+"I've never liked fighting. I like you lot.",
+"Orcs come back drunk at night. I'll wait up.",
+"Do you carry your wounded, orcs?",
+"If they cheer, someone's down. Look round.",
+"One good hit, then come back to me."
 ]
 },
 "foes/Inquisitors": {
 "man": [
 "I'll vouch for them all, inquisitor.",
 "You did nothing wrong. Stand behind me.",
-"You frighten folk, inquisitor. I guard them."
+"You frighten folk, inquisitor. I guard them.",
+"Don't tell them who your friends are.",
+"Write my name down. Only mine.",
+"I'm guilty of plenty, inquisitor. They're not.",
+"You came to my village. I hid someone.",
+"They'll go for whoever's different. Close round them.",
+"Who checks on the ones you lock up?",
+"I'd lie to a priest for any of you."
 ],
 "woman": [
 "You burned our midwife. Not one more.",
 "You need someone guilty? Take me.",
-"Don't answer them. They'll twist it."
+"Don't answer them. They'll twist it.",
+"What did your last witch do, inquisitor?",
+"I'll swear to anything. Let them go.",
+"Any magic in you? Stay by me.",
+"They usually come at night. I listen for it.",
+"Nobody here gets tied to a stake.",
+"Tear up your list, inquisitor.",
+"Did you protect anyone today, inquisitor?"
 ]
 },
 "foes/Insects": {
 "man": [
 "Cover your neck. They bite there.",
 "If your legs go numb, I'll carry you.",
-"Here, crawlers. Eat me."
+"Here, crawlers. Eat me.",
+"They feel you walking. Tread softly.",
+"I'll shake out your blankets tonight. Spiders.",
+"So many legs. I can't tell who they're after.",
+"Any of you swell up from stings?",
+"They drag food away alive. Stay near.",
+"I found someone in a web once. Breathing.",
+"Listen for buzzing."
 ],
 "woman": [
 "Stung? Shout. Don't be brave.",
 "Check each other's backs. They climb.",
-"Afraid of spiders? Stand by me."
+"Afraid of spiders? Stand by me.",
+"Spiders wait in doorways. So do I.",
+"Feeling drowsy? That's venom. Tell me.",
+"Don't get wrapped up. I'd never find you.",
+"I don't mind spiders. Give me yours.",
+"Stay out of their holes. All of you.",
+"Watch the tail. That's the sting.",
+"If I'm bitten, don't stop for me."
 ]
 },
 "foes/Mermen": {
 "man": [
 "I pulled somebody out of the sea. Just.",
 "I swim badly. I'd still come for you.",
-"They might have nets. Knives ready."
+"They might have nets. Knives ready.",
+"Stay away from any water.",
+"Did you ever save a sailor, mermen?",
+"Wet hands slip. I'll grip you harder.",
+"I never trusted boats. Mermen are why.",
+"Take me under, mermen. Not them.",
+"I count heads on every ferry.",
+"We didn't come for your young, mermen."
 ],
 "woman": [
 "Can you all swim? I should've asked.",
 "Don't let them drag you under.",
-"You have a whole sea. Leave us be."
+"You have a whole sea. Leave us be.",
+"I waited on a beach once. One boat short.",
+"They're quick in water. Draw them out.",
+"If you're soaked, I'll build a fire.",
+"Nobody swims alone. Not with mermen about.",
+"Scales turn a blade. Let me go first.",
+"If I go under, don't jump in.",
+"I learned to swim for someone. Too late."
 ]
 },
 "foes/Plants": {
 "man": [
 "Thorns. Cover your eyes, all of you.",
 "Anything with teeth, send it to me.",
-"Don't step over roots. Go round."
+"Don't step over roots. Go round.",
+"Vine round your ankle? Don't pull. Call me.",
+"Plants don't breathe. I can't hear them coming.",
+"Hold your breath near the flowers.",
+"Grab me instead, weeds.",
+"If anyone goes quiet, look in the vines.",
+"I slept under a tree, on watch. Once.",
+"Burrs and seeds. Check your hair tonight."
 ],
 "woman": [
 "Did a thorn break off in you?",
 "Don't sniff the flowers. Please.",
-"I pulled somebody from brambles. Too slowly."
+"I pulled somebody from brambles. Too slowly.",
+"No eyes. I can't tell who it wants.",
+"Brambles made us a safe fence. Not these.",
+"Scratched? Don't suck it. Could be poison.",
+"They'll grow in behind you. I'll look back.",
+"Let go of whatever you've caught, weeds.",
+"No fire. Not with us this close.",
+"I'll clear the thorns. Walk where I walk."
 ]
 },
 "foes/Skeletons": {
 "man": [
 "Never turn your back on fallen bones.",
 "They lost their whole squad. I won't.",
-"Somebody waited up for those bones."
+"Somebody waited up for those bones.",
+"Who ordered you to stay, soldiers?",
+"Leave my squad alone. They're still breathing.",
+"I'd get up too, for my friends.",
+"Skulls never shut their eyes. Careful.",
+"Don't go near any open grave.",
+"Did your guard fall asleep, soldiers?",
+"I don't want your bones left here."
 ],
 "woman": [
 "Did nobody carry you back, soldiers?",
 "I'd have buried you properly.",
-"Broken ones still grab. Mind your feet."
+"Broken ones still grab. Mind your feet.",
+"Bones walk at night. I'll sit by the door.",
+"I couldn't bring one of ours back, once.",
+"No throat to grab. I'll take the legs.",
+"Found a ring? Someone should have it back.",
+"Bone splinters. Mind your face.",
+"Did you die guarding something?",
+"I see them, and I count us."
 ]
 },
 "foes/Slavers": {
 "man": [
 "They took a neighbour once. I was asleep.",
 "How many did you sell? Where are they?",
-"Slavers. Nobody lags behind today."
+"Slavers. Nobody lags behind today.",
+"None of these is for sale.",
+"Slavers come while you sleep. I don't sleep.",
+"Nobody surrenders to them. Not ever.",
+"They begged you to stop, didn't they?",
+"Any of you been sold before? Stay close.",
+"If they took you, I'd search for years.",
+"They want you alive. Fight dirty."
 ],
 "woman": [
 "Everybody, hold on to somebody.",
 "Slavers, is anyone chained up back there?",
-"I still check doors because of slavers."
+"I still check doors because of slavers.",
+"How old was the youngest you sold?",
+"Ropes, nets, sacks. Watch for all of it.",
+"I'd have come sooner if I'd known, slavers.",
+"I knew a girl who went for water. Slavers.",
+"You'll not get one of us. Not one.",
+"I'll bite through rope if I must.",
+"Somebody still lays a place for whoever you took."
 ]
 },
 "foes/Slimes": {
 "man": [
 "Slime makes no footsteps. I hate that.",
 "Did it splash you? Show me.",
-"Watch your feet. Slime gets under you."
+"Watch your feet. Slime gets under you.",
+"Don't touch it. Not with a finger.",
+"I'd reach in for you. Burns or not.",
+"Water, quickly, if it burns you.",
+"It might split. Watch both halves.",
+"It's only slime. You can always step back.",
+"Come on, slime. I'm nearest.",
+"Nobody sleeps on the ground tonight. Slime."
 ],
 "woman": [
 "Can you see anybody inside it?",
 "Swallowed? Hold your breath. I'm coming.",
-"Slime. Check above you."
+"Slime. Check above you.",
+"Hit it from further off. Please.",
+"I can't tell if it's looking at you.",
+"Don't wipe it off with your bare hand.",
+"Shut your mouth when it bursts.",
+"Hold my ankles if I go in.",
+"Leave its puddles alone. Even dry ones.",
+"You don't get to melt my friends."
 ]
 },
 "foes/Soldiers": {
 "man": [
 "You count their rows. I'll count us.",
 "They've drilled. Nobody goes in alone.",
-"Soldiers, does your captain know who's missing?"
+"Soldiers, does your captain know who's missing?",
+"You're somebody's friends too, soldiers. Go.",
+"I've been a sentry. You must be tired.",
+"When their officer shouts, get down.",
+"If we're captured, I'll say it was me.",
+"More will come. We leave quickly.",
+"Let us by, soldiers. No one need fall.",
+"Look out for the one beside you, soldier."
 ],
 "woman": [
 "Don't let them get round us.",
 "Soldiers, put your youngest at the back.",
-"They move together. So do we."
+"They move together. So do we.",
+"I nearly enlisted. Somebody needed me more.",
+"Do you know why you're here, soldiers?",
+"Arrows come first, usually. Get behind something.",
+"We can't march. Fine. Just stay together.",
+"Who writes to your families, soldiers?",
+"Someone falls, pull them back. Then close up.",
+"They can't run. You can, if I say."
 ]
 },
 "foes/Spirits": {
 "man": [
 "Be angry at me, spirits. Spare them.",
 "Don't follow it, however kind it looks.",
-"Did you guard somebody too, once?"
+"Did you guard somebody too, once?",
+"If this is your ground, we'll go round.",
+"Don't stroke any animals. They may be spirits.",
+"I used to ask spirits to watch my friends.",
+"How do you guard something forever, old one?",
+"They meant no harm, spirits. I'd know.",
+"Can spirits follow us back? I'll sit up.",
+"I can't see all of them. Can you?"
 ],
 "woman": [
 "Is anybody I lost with you, spirits?",
 "If it knows your name, don't answer.",
-"Suddenly cold? Tell me."
+"Suddenly cold? Tell me.",
+"Someone watched over me once. Was it you?",
+"I'll bring you an offering. Let them by.",
+"Breathing all right? Spirits sit on your chest.",
+"You've your woods to guard. I've them.",
+"Those are somebody's ancestors. I hate this.",
+"Don't promise it anything.",
+"We'll put our fires out, spirits. Just go."
 ]
 },
 "foes/Tribesmen": {
 "man": [
 "Are your children out of the way? Good.",
 "Don't chase them. They know the wild.",
-"Your families need you. Go back to them."
+"Your families need you. Go back to them.",
+"We only want to get through, tribe.",
+"Did somebody else come and rob your village?",
+"Nobody goes into their huts.",
+"Hit to stop them, not to kill.",
+"They're guarding something. I know how that feels.",
+"If we hear drums tonight, wake me first.",
+"I wish I spoke their tongue."
 ],
 "woman": [
 "Easy. They're frightened for somebody.",
 "Scratched? Tell me. Could be poison.",
-"Fetch your wounded, tribe. I won't stop you."
+"Fetch your wounded, tribe. I won't stop you.",
+"My village had a fence, and me.",
+"Your sick can have our medicine, tribe.",
+"If they take one of us, I'm trading places.",
+"Don't step on their graves.",
+"Spears, maybe. Heads low.",
+"No village gets burned. Understood?",
+"If the tribe lets us go, we go."
 ]
 },
 "foes/Vampires": {
 "man": [
 "Thirsty? Drink mine. Not theirs.",
 "I don't sleep nights either, vampire.",
-"They pick whoever's alone. Nobody be alone."
+"They pick whoever's alone. Nobody be alone.",
+"Don't look in its eyes. Look at me.",
+"I'll do the windows tonight. Every latch.",
+"Feeling weak? It may have bitten you already.",
+"Was there anyone you wouldn't bite, vampire?",
+"If I turn, don't let me in.",
+"I'm slower than them. I'll start sooner.",
+"Our neighbour let a vampire in. Such nice manners."
 ],
 "woman": [
 "Blink in turns. They're quick.",
 "You outlived everyone, vampire? I couldn't bear it.",
-"Hurt already? Stay behind. They'll smell it."
+"Hurt already? Stay behind. They'll smell it.",
+"Don't let one kiss your hand.",
+"Come on, vampire. I'm wide awake.",
+"Nobody opens the door tonight. Even to me.",
+"I hate anything that creeps up on sleepers.",
+"You've had centuries, vampire. They've had hardly any.",
+"If one calls you sweetly, grab my arm.",
+"I want to hear you all breathing. Vampires don't."
 ]
 },
 "foes/Zombies": {
 "man": [
 "Bitten? Show me. Don't hide it.",
 "They're slow. If I fall, run.",
-"Somebody should have sat with them."
+"Somebody should have sat with them.",
+"Don't let them bunch up round you.",
+"If I get bitten, tie me down.",
+"If you know one, look away. I'll do it.",
+"Arms in. They grab whatever's nearest.",
+"I barred a door against them for three nights.",
+"This way, dead ones. Follow me.",
+"Rest in turns. They never will."
 ],
 "woman": [
 "Slow ones still catch people. Keep moving.",
 "Smell making you sick? Swap with me.",
-"Check the ones lying down."
+"Check the ones lying down.",
+"Not so near. Let them come to me.",
+"That could've been one of us.",
+"Go for the head. Be quick.",
+"Zombies wander. I'm checking the gate twice tonight.",
+"I shut somebody outside with them. I had to.",
+"If one gets hold of you, don't freeze.",
+"They don't know they're dead. Be kind."
 ]
 },
 "foes/Northern Jarldom": {
 "man": [
 "Axes. Get under my arm.",
 "That shield covers your neighbour too? Good.",
-"Did all your ships make it here?"
+"Did all your ships make it here?",
+"Northerners, is there a boat for your wounded?",
+"I've seen an axe come through a door.",
+"Proud ones don't give up. Give them room.",
+"They might throw those axes. Watch their shoulders.",
+"Did you swear to guard each other, northerners?",
+"Axe blows numb your arm. Swap with me.",
+"They'd sing about you dying. I wouldn't."
 ],
 "woman": [
 "Axe coming? Duck. Don't block it.",
 "They've got shields. You've got me.",
-"Does somebody watch the sea for you?"
+"Does somebody watch the sea for you?",
+"No glory today. Just all of us, walking.",
+"I know what waiting for a longship's like.",
+"They share blankets up north. I like that.",
+"I'll meet the first axe. You go past.",
+"Let the north be proud. You can run.",
+"I'd like you all to die old, northerners.",
+"If a northerner calls you coward, let them."
 ]
 },
 "foes/Western Kingdom": {
 "man": [
 "I wanted to be a knight. To guard somebody.",
 "Sir knight, your quarrel's with me.",
-"Archers. Don't stop moving, any of you."
+"Archers. Don't stop moving, any of you.",
+"If they've horses, get off the road.",
+"Fight me alone, knight. Let that settle it.",
+"Honour won't stop their arrows. I might.",
+"Knights take prisoners. Better that than dead.",
+"They'll want our leader. I'm right beside you.",
+"I've no title, knight. I've got them.",
+"Those knights have rules. Don't count on them."
 ],
 "woman": [
 "Archers first. They can reach all of us.",
 "Knights, stand in front of your foot soldiers.",
-"Yield, knights. I'll see you're safe."
+"Yield, knights. I'll see you're safe.",
+"You swore to protect the weak, knight. Do it.",
+"Knights take oaths. I just turned up.",
+"If a knight falls, don't get underneath.",
+"Want a ransom, knights? Take me.",
+"Your king's not here. My friends are.",
+"Wait for the arrows to land. Then run.",
+"No kneeling to lords. I need you up."
 ]
 },
 "foes/Eastern Empire": {
 "man": [
 "Their guard never nods off. I did, once.",
 "They won't tire. Call me when you do.",
-"Too calm. Nobody rush at them."
+"Too calm. Nobody rush at them.",
+"They'll all step at the same time. Watch.",
+"One falls, the next steps in. Careful.",
+"I'd have liked to train with their guard.",
+"They don't get angry. Don't you, either.",
+"You left somebody unguarded to come here, Empire.",
+"Never mind neat rows. Lost? Come to me.",
+"The Empire misses nothing. If I nod, run."
 ],
 "woman": [
 "I'd trust the Empire to watch you sleep.",
 "If one of you is ill, Empire, say.",
-"They'll spot a limp. Don't show it."
+"They'll spot a limp. Don't show it.",
+"They're trained to face front. Try the side.",
+"Your captain would let you fall, guard.",
+"Somebody taught them well. Nobody taught me.",
+"The Empire can be perfect. You just come back.",
+"They'll find our weakest side. I'll be there.",
+"They don't look frightened. You're allowed to be.",
+"We're sharing the watch tonight. Like they do."
 ]
 },
 "foes/Southern Isles": {
 "man": [
 "Harpooned? Don't pull. Wait for me.",
 "Sailors, did you lose any at sea?",
-"Curved swords. I'll cover your side."
+"Curved swords. I'll cover your side.",
+"I like how islanders laugh. Be careful, though.",
+"They swing wide. Step back, then in.",
+"If a harpoon's roped, I'll cut it.",
+"Raiders burned our harbour. I carried buckets.",
+"Nobody follow them down to the beach.",
+"I'll take the harpoons. You take the rest.",
+"They came by sea. More may land behind us."
 ],
 "woman": [
 "The loud ones distract. Check your sides.",
 "I pulled a sailor out, breathing. Just.",
-"See a harpoon? Push somebody clear."
+"See a harpoon? Push somebody clear.",
+"Sailors don't abandon each other. Nor do we.",
+"Who holds the rope for you, sailor?",
+"Harpoons have barbs. Let me do the pulling.",
+"They're so loud, I might miss you calling.",
+"Aim for me, harpooner. I'm not moving.",
+"Raiders like dawn. I'll be up before it.",
+"Let them shout themselves tired. Wait with me."
 ]
 },
 "foes/Wolfkin Tribes": {
 "man": [
 "One howls, they all come. Call me like that.",
 "Wolfkin, is your whole pack here? Count.",
-"They smell blood. Cover any cuts."
+"They smell blood. Cover any cuts.",
+"They'll hunt whoever runs. Walk.",
+"We're a pack too. Nobody gets cut out.",
+"Who minds the cubs while you hunt, wolfkin?",
+"If one falls, the rest go mad. Careful.",
+"In a wolf pack, I'd walk last.",
+"They can follow our smell. I'm sitting up.",
+"Wolfkin remind me of my dog. He guarded me."
 ],
 "woman": [
 "Limping? Don't let the wolfkin see.",
 "Backs together. They circle.",
-"You sleep in a heap, wolfkin? Sounds safe."
+"You sleep in a heap, wolfkin? Sounds safe.",
+"Take your wounded, wolfkin. We won't follow.",
+"I'd have liked a pack. I've got you.",
+"If you hear panting behind you, duck.",
+"I want us closer together than they are.",
+"Hungry, wolfkin? I'd share. Just back off.",
+"I can't smell you out like wolfkin. Answer me.",
+"If a wolfkin leaps at you, drop flat."
 ]
 },
 "foes/Catfolk Bazaar": {
 "man": [
 "Quiet feet. I'll listen for you all.",
 "Knives. Cover your ribs.",
-"If one smiles at you, step back."
+"If one smiles at you, step back.",
+"Name a price for their lives. I'll pay.",
+"Cats see in the dark. Lamps lit tonight.",
+"A cat got past me at a gate. Smiling.",
+"Don't reach for a dropped coin.",
+"Get your back against mine. Cats are sly.",
+"Cats might poison their knives. Show me any scratch.",
+"Follow one cat and you'll meet three."
 ],
 "woman": [
 "Can you see every cat? I can't.",
 "Nobody bargains with them alone.",
-"Cats land softly. Look round. Often."
+"Cats land softly. Look round. Often.",
+"Lost its knife? It's got another.",
+"I hired a cat as a guard. Never again.",
+"If it purrs, don't relax.",
+"I can't catch a cat. I'll block it.",
+"Don't let one link arms with you.",
+"Does anyone look out for you for free, cat?",
+"No secrets near the cats. They sell those."
 ]
 },
 "foes/Elven Woods": {
 "man": [
 "Aim at me, elf. I'm easier.",
 "Can't see all their archers. Get low.",
-"We won't touch your trees. Let them by."
+"We won't touch your trees. Let them by.",
+"Arrow in you? Don't pull it. Shout.",
+"Don't break a branch. Not one.",
+"They could've shot us already. Go gently.",
+"Druids can move roots. Lift your feet.",
+"Single file, behind me. Arrows.",
+"I'd guard your trees, elf, if you asked.",
+"I'll make some noise. They'll shoot at that."
 ],
 "woman": [
 "Heard a bowstring? Drop.",
 "Trees can't run. I see why you watch.",
-"Don't be proud, elves. See to your wounded."
+"Don't be proud, elves. See to your wounded.",
+"Have you lost many wardens, elf? I'm sorry.",
+"An arrow's quicker than I am. Spread out.",
+"Druids may call the beasts. Look behind.",
+"I wish I walked like elves. I'd never wake you.",
+"Hands where the elves can see them.",
+"You'd shoot someone over a tree? I couldn't.",
+"If an arrow gets me, don't stop here."
 ]
 },
 "foes/Dragon Throne": {
 "man": [
 "Your lord guards gold. I've got them.",
 "Would your lord carry you out wounded?",
-"Nobody touches the hoard. It isn't worth you."
+"Nobody touches the hoard. It isn't worth you.",
+"I guarded a rich man. He never learned my name.",
+"Go round the side. I'll face the horns.",
+"Don't get between them and their lord.",
+"Would you die for coins, dragonkin? I wouldn't.",
+"I know that job, guards. Long nights.",
+"Scales will turn your blade. Don't panic.",
+"Help me push, if I can't hold them."
 ],
 "woman": [
 "Horns lowered? Jump aside.",
 "Dragonkin are heavy. Don't get pinned.",
-"You watch your lord. Does anyone watch you?"
+"You watch your lord. Does anyone watch you?",
+"I won't touch your lord. Don't touch my friends.",
+"They'd go through a wall for their lord. Careful.",
+"Find a gap in the scales. I'll take the blows.",
+"Hot breath on your neck? Drop.",
+"I was offered gold to look away. I didn't.",
+"Does it get lonely, guarding coins?",
+"Fight far from the hoard. They're fiercer near it."
 ]
 },
 "foes/Orc Horde": {
 "man": [
 "Orcs. Pick on me.",
 "They're strong. Two of us to every orc.",
-"You can't have them, orcs."
+"You can't have them, orcs.",
+"Take my things, orcs. Not my friends.",
+"Orcs emptied our village. I hid the small ones.",
+"You're stronger, orc. I'm still not moving.",
+"If an orc throws you, tuck your head in.",
+"I'd like an orc on our gate. Truly.",
+"All that roaring covers footsteps. I'll watch behind.",
+"Nobody wrestles an orc. Promise me."
 ],
 "woman": [
 "Grabbed by an orc? Go limp.",
 "Laugh at me, orcs. You're not past me.",
-"Frightened of them? Hold my sleeve."
+"Frightened of them? Hold my sleeve.",
+"So many orcs. Pull in tight.",
+"I pushed a cupboard against the door. Orcs outside.",
+"I'm in your way, orcs. I know.",
+"Blocking orcs wears your arms out. Drop back.",
+"They can have our food. I'll go without.",
+"I was told to hide from orcs. I didn't.",
+"Give me the loud orc. You take the tired one."
 ]
 },
 "boss/Bandits": {

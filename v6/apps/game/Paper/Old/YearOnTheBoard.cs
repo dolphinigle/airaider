@@ -24,7 +24,7 @@ internal sealed partial class YearOnTheBoard : Pressable
 
     public YearOnTheBoard(KitTools kit, PaperTools tools, EditionView review) : base(kit, () => tools.ToYear(review.Year))
     {
-        _title = new(kit, Line.Of("paper/year-in-review"), TextSize.Heading, Weight.Heavy) { Align = HorizontalAlignment.Center, GivesWay = true };
+        _title = new(kit, Line.Of("paper/year-in-review"), TextSize.Heading, Weight.Heavy) { IsSign = true, Align = HorizontalAlignment.Center, GivesWay = true };
         _name = new(kit, ToldWords.TitleOf(review.Year), TextSize.Strong, Weight.Heavy) { Align = HorizontalAlignment.Center, GivesWay = true };
         foreach (Control part in new Control[] { _sheet, _title, _name, _head }) AddChild(part);
         _small = [.. review.Seasons.Select(best => ToldPicture.Of(kit, best.Story, best.Season, staysInside: true))];

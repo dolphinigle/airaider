@@ -851,432 +851,936 @@
 "man": [
 "Which sheriff takes a cut of this, bandits?",
 "Don't say you share it with the poor.",
-"One of you will run. I'm watching which."
+"One of you will run. I'm watching which.",
+"Look behind us. There's bound to be a second lot.",
+"I was nearly one of you, bandits. The pay was worse.",
+"Your chief takes the biggest share, I suppose?",
+"Robbers. On a road we pay tolls for.",
+"They'll offer to let us pass. Don't believe it.",
+"I'd like to hear your excuse. I've heard most.",
+"I'd surrender the purse, if I thought you'd stop there."
 ],
 "woman": [
 "Which innkeeper sends you your travellers, bandits?",
 "If they surrender, count the knives yourself.",
-"Watch the polite robber. That's the nasty one."
+"Watch the polite robber. That's the nasty one.",
+"Somebody told them we were coming.",
+"Guard our packs. That's all they really want.",
+"Your money or your life, is it? Get on, then.",
+"What were you promised, bandits? An equal share?",
+"I'd hoped for one quiet road. Silly of me.",
+"They've robbed here before. Nobody bothered to stop them.",
+"I've known magistrates who stole more than you will."
 ]
 },
 "foes/Beasts": {
 "man": [
 "If one backs off, it's circling round.",
 "I suppose somebody called this road safe.",
-"No speeches from this lot. I rather like that."
+"No speeches from this lot. I rather like that.",
+"Count them again. I doubt we've seen them all.",
+"Some furrier will do well out of this.",
+"Teeth. I expected teeth.",
+"I was told wild animals keep away from us.",
+"I'd let you go, beasts. You won't return the favour.",
+"I never did sleep well in the wild. That's why.",
+"Don't try making friends with one. Please."
 ],
 "woman": [
 "Don't watch the growler. Watch the quiet one.",
 "Hungry, or did something drive them here?",
-"At least a beast only wants my leg."
+"At least a beast only wants my leg.",
+"Shout at them. It won't work, but try.",
+"Whose land is this? They should've warned us.",
+"They'll go for our legs first. Watch.",
+"I hate this. You can't even bribe them.",
+"Don't climb anything. I've seen that go wrong.",
+"Go on, shoo. Well, I had to ask.",
+"I'd bet the villagers knew about these beasts."
 ]
 },
 "foes/Celestials": {
 "man": [
 "Funny how heaven always sends soldiers.",
 "I used to look up to your sort.",
-"Did you even check what we've done? Thought not."
+"Did you even check what we've done? Thought not.",
+"I'd kneel, but I've tried that.",
+"Don't look for pity there. I did, once.",
+"Has heaven ever admitted a mistake?",
+"Wings. So they'll leave when it goes badly.",
+"I gave your temple good money, you know.",
+"Nobody apologise to them. They'll only want more.",
+"I'm not angry, angels. I expected you sooner."
 ],
 "woman": [
 "I prayed for one of you. Now you come?",
 "Careful. They won't feel guilty about this.",
-"Who profits if you smite us, angel?"
+"Who profits if you smite us, angel?",
+"So that's what was listening all those years.",
+"Is there anyone up there I can complain to?",
+"Watch above you. They won't fight fair.",
+"You could still be wrong, angels. Think about it.",
+"The priests will say we deserved this.",
+"Where were you when it was the wicked ones?",
+"All that light, and not one kind word."
 ]
 },
 "foes/Constructs": {
 "man": [
 "Some workshop got paid nicely for these.",
 "If one stops moving, don't believe it.",
-"Clockwork never lied to me, at least."
+"Clockwork never lied to me, at least.",
+"I'd like a word with whoever winds them up.",
+"Who were these meant for, before us?",
+"They'll keep coming until they're in bits.",
+"No use surrendering to that. It can't hear you.",
+"I wonder whose job these machines took.",
+"You can't shame a machine. I'll miss that.",
+"Finest craft in the land, and it's for killing."
 ],
 "woman": [
 "And who's to blame when clockwork kills someone?",
 "I doubt the maker planned how to stop them.",
-"It won't hesitate. Don't you, either."
+"It won't hesitate. Don't you, either.",
+"Who sends machines? Someone who doesn't want to be seen.",
+"There'll be a second batch. There always is.",
+"I mended clocks for a while. I trusted them, too.",
+"Look for a key. I doubt they left one.",
+"They were probably sold as guards. For our safety.",
+"It follows orders perfectly. I knew a captain like that.",
+"Nothing to talk round. I don't like that."
 ]
 },
 "foes/Cultists": {
 "man": [
 "Does your high priest ever do the dying?",
 "I know that look. I had it at twenty.",
-"Walk out now. It gets harder every year."
+"Walk out now. It gets harder every year.",
+"What did they tell you we were? Monsters?",
+"Did you hand over your savings, too?",
+"They mean every word. That's what worries me.",
+"I threw my own robe in a river.",
+"Your god won't thank you for this, you know.",
+"Watch the young ones. They've still something to prove.",
+"I'd argue, but they've an answer for everything."
 ],
 "woman": [
 "Don't bother arguing. I never listened either.",
 "I'd have made a good cultist. That frightens me.",
-"Who holds the purse in your cult?"
+"Who holds the purse in your cult?",
+"They'll be smiling when they hit you. Be ready.",
+"I still know how to kneel. I hate that.",
+"Somebody was kind to them once. That's how it starts.",
+"Has your god answered any of you? Honestly?",
+"I won't be saved today, thank you.",
+"They won't run. I wouldn't have.",
+"Dark faith, bright faith. They both wanted my money."
 ]
 },
 "foes/Demons": {
 "man": [
 "Brutes in front. So where's the clever one?",
 "Somebody sent them up here. I'd like a name.",
-"Don't count on them getting tired."
+"Don't count on them getting tired.",
+"Don't taunt them. They'd enjoy it.",
+"I was warned about demons. By liars, mostly.",
+"Let them charge, then get out of the way.",
+"I'd hoped hell would keep its own in.",
+"No offers, no lies. Just fists, I expect.",
+"If there's a gate open, nobody's shut it.",
+"They like this work. I never trust that."
 ],
 "woman": [
 "I'd rather hoped demons were made up.",
 "Let the brutes think I'm the easy one.",
-"Who's glad to be rid of you, down there?"
+"Who's glad to be rid of you, down there?",
+"Is it my soul you want? You're late.",
+"So the priests were right about one thing. Annoying.",
+"I doubt they even know why they're here.",
+"Horns. Well, nobody can say we weren't warned.",
+"Who's going to send you back? Us, I suppose.",
+"I've been threatened with you since I was small.",
+"Don't show them you're hurt. They'll all come over."
 ]
 },
 "foes/Devils": {
 "man": [
 "Save the smile. I've worked for worse.",
 "And what do you lose by this bargain?",
-"I don't like how reasonable they sound."
+"I don't like how reasonable they sound.",
+"What's the catch, devil? Read me that part first.",
+"I sold my good name once. Poor price.",
+"They'll tell you I've already agreed. I haven't.",
+"Ask who signed before us. Ask where they are.",
+"You need us to say yes. Why's that?",
+"Lovely manners. I'm holding on to my purse.",
+"They'll lie about me. Some of it'll be true."
 ],
 "woman": [
 "Don't call me clever, devil. I know what follows.",
 "One of us is tempted. I'd like to know who.",
-"Just fight us, devil. It's more honest."
+"Just fight us, devil. It's more honest.",
+"Whatever they say it's worth, it's worth more.",
+"If one of them surrenders, get it in writing. Actually, don't.",
+"They'll be fair to us at first. Hate that.",
+"I know what I'd ask for. So do they.",
+"I'd want witnesses, devil. Ones you didn't bring.",
+"What happens to those who can't pay you, devil?",
+"Why us, devil? There's greedier folk in any town hall."
 ]
 },
 "foes/Dragons": {
 "man": [
 "The songs about this never mention the burns.",
 "Forget the hoard. It'll be half what people say.",
-"Fire. Of course there's fire."
+"Fire. Of course there's fire.",
+"Who woke the dragon? It's never the ones who pay.",
+"Some king will claim he killed it.",
+"Keep apart from me. I'm not being rude.",
+"Don't look at the gold. That's how it gets you.",
+"The little ones do the dying, I see.",
+"Can we leave? I thought I'd ask.",
+"Watch its chest. That's your only warning."
 ],
 "woman": [
 "The stories would have me chained up for the dragon.",
 "I'll bet our fee didn't allow for dragon fire.",
-"Don't trust your shield. Fire goes round."
+"Don't trust your shield. Fire goes round.",
+"Get behind rock, if there is any.",
+"I don't believe in the soft spot. Look anyway.",
+"It's cleverer than us. Assume that.",
+"Every hero in those tales had a better horse.",
+"I'm frightened. I'd worry if you weren't.",
+"Somebody's lord will want the head. He can fetch it.",
+"If the dragon flies off, don't cheer. It's coming back."
 ]
 },
 "foes/Eldritch": {
 "man": [
 "So it's no better beyond the world, either.",
 "What could it possibly want with us?",
-"Somebody invited these. Things like that don't just turn up."
+"Somebody invited these. Things like that don't just turn up.",
+"I stopped believing in things. Now this turns up.",
+"Don't try to understand it. It won't help.",
+"I'd settle for an ordinary monster.",
+"Does it bleed? I'm not betting on it.",
+"Some scholar will say it's harmless. From far away.",
+"My head hurts already. That'll be it, then.",
+"I doubt it even knows we're here."
 ],
 "woman": [
 "Which eye is it really using?",
 "Somebody will start worshipping that. Wait and see.",
-"If it promises you answers, don't listen."
+"If it promises you answers, don't listen.",
+"I asked for a sign once. Not that.",
+"Who's going to believe us about this?",
+"Watch my face. If I smile, worry.",
+"Cut whatever's reaching. Think about it later.",
+"I won't sleep tonight. I'd planned to, as well.",
+"It wants us staring. Look at your boots.",
+"If I go quiet, shake me. I might be listening to it."
 ]
 },
 "foes/Ensorcelled thralls": {
 "man": [
 "The enchanter's somewhere safe, naturally.",
 "Careful. One of them might be faking it.",
-"They won't thank us. Spare them anyway."
+"They won't thank us. Spare them anyway.",
+"I did this willingly, once. They've a better excuse.",
+"Can you hear me in there? No. I see.",
+"They'll hit as hard as anyone. Don't go soft.",
+"I've seen that stare on parade.",
+"Somebody's missing them at home. Or I'd hope so.",
+"I can't even blame them. I do like having someone to blame.",
+"Who'll explain this to their families? Not the enchanter."
 ],
 "woman": [
 "When they wake, somebody will blame them for it.",
 "If I'm enchanted next, don't trust my voice.",
-"I hope they won't remember this. They probably will."
+"I hope they won't remember this. They probably will.",
+"How do we know none of us is enchanted?",
+"Who picked them? Whoever wouldn't be missed, I'd guess.",
+"Don't trust it if one begs for help.",
+"That's my worst fear, standing right there.",
+"Tie them up. Apologise later.",
+"Cheap soldiers. No wages, no questions.",
+"I'm sorry about this. I don't say that often."
 ]
 },
 "foes/Fae": {
 "man": [
 "Whose rules are these? Yours, I bet.",
 "If they let you win, start worrying.",
-"I fell for a lovely voice. Never again."
+"I fell for a lovely voice. Never again.",
+"Whatever they give you, give it back.",
+"They're bored. That's all this is, to them.",
+"Don't dance. I mean it. Not one step.",
+"Check it's really me before you follow me.",
+"I don't play where I can't see the cards.",
+"If the path home looks shorter, don't take it.",
+"I'd sooner be robbed, fairies. Robbers get to the point."
 ],
 "woman": [
 "What does the loser pay, fairy?",
 "I wanted to meet a fairy, as a girl. Idiot.",
-"Don't laugh along with them. It's at us."
+"Don't laugh along with them. It's at us.",
+"The little ones are worse. Watch your ankles.",
+"Does your queen know you're here? Did she send you?",
+"I'd love to be charmed. I can't manage it.",
+"They'll keep their word. Listen to how it's worded.",
+"How many have you done this to, fairy?",
+"They cheat. I'd be insulted if they didn't.",
+"Don't make a wish near them. Don't even hum one."
 ]
 },
 "foes/Gargoyles": {
 "man": [
 "Even the statues, now. I'm not surprised.",
 "I never trusted a statue. People laughed at me.",
-"Who woke you up, and what for?"
+"Who woke you up, and what for?",
+"Who paid to have those carved? I'd like to know.",
+"Hit one twice. Then hit it again.",
+"I suppose prayers won't send them back to sleep.",
+"I've stood guard for nothing, too. Go back to sleep.",
+"Don't shelter under anything. They like a drop.",
+"Solid stone, I bet. They'd never skimp on that.",
+"That's the trouble with temples. Look what's on the roof."
 ],
 "woman": [
 "Hitting stone hurts us more. I'm just saying.",
 "They're meant to guard something. What aren't we being told?",
-"From now on I'm checking every statue we pass."
+"From now on I'm checking every statue we pass.",
+"Did a mason make you, or something worse?",
+"I used to pray under faces like those.",
+"They've had centuries to get angry. Wonderful.",
+"Hammers, if anyone has one. I doubt it.",
+"If it crumbles, watch the pieces.",
+"I said that stonework was watching us. I was told to rest.",
+"Mind my sword arm. Stone jars you to the teeth."
 ]
 },
 "foes/Ghosts": {
 "man": [
 "So there's no rest even then. I suspected.",
 "Who buried you so badly? Go and haunt them.",
-"Were you promised somewhere better? So was I."
+"Were you promised somewhere better? So was I.",
+"Who stands to gain from you walking about, ghosts?",
+"Can they even be hurt? Nobody ever says.",
+"Don't tell me what comes after. I'd rather not know.",
+"I owe a few dead men. Not you, I hope.",
+"The heirs did well out of you, I suppose?",
+"Don't follow one, however sadly it looks back.",
+"Dead, and still not done with us."
 ],
 "woman": [
 "If one looks like someone you miss, it isn't.",
 "Wailing doesn't work, ghost. I've tried.",
-"I'd counted on being dead and left alone."
+"I'd counted on being dead and left alone.",
+"Was it worth dying for, whatever it was?",
+"See-through, and I still don't know what they're after.",
+"Don't pity them yet. Pity gets you close.",
+"Keep talking, all of you. I want to hear living voices.",
+"Some priest was paid to lay these to rest.",
+"I won't join you. Not today, anyway.",
+"Ghosts. And I'd talked myself out of them."
 ]
 },
 "foes/Golems": {
 "man": [
 "Does your maker even know you're out here, golem?",
 "Go for the runes. Somebody will have skimped.",
-"Every lord's dream, a soldier who can't complain."
+"Every lord's dream, a soldier who can't complain.",
+"Were you built to protect someone? They all say that.",
+"Don't stand behind a wall. It'll come through.",
+"I obeyed like that for years, golem. Stop while you can.",
+"We'll be tired long before they are.",
+"I don't fancy our chances of pushing one over.",
+"If it kneels, stay back. It's only reaching lower.",
+"That's what a perfect servant looks like. Horrible."
 ],
 "woman": [
 "They used to call me the golem. Unfair, really.",
 "Make it turn round. I'm hoping it's slow.",
-"Whoever made it won't be sorry about us."
+"Whoever made it won't be sorry about us.",
+"One good blow from that and I'm finished.",
+"Don't plead with it. I've pleaded with softer stone.",
+"Find whoever wrote those runes. I've some questions.",
+"I envy it a little. It never has to wonder.",
+"The maker will say it got out by accident.",
+"Chip at one leg, all of us. The same leg.",
+"It doesn't even dislike us. That's what bothers me."
 ]
 },
 "foes/Greenskins": {
 "man": [
 "At least they admit they like it.",
 "That much noise means somebody's sneaking round.",
-"Who gets the loot, goblins? The orcs, I suppose?"
+"Who gets the loot, goblins? The orcs, I suppose?",
+"Who stirred you up, orcs? Someone wanted this.",
+"Never mind the big ones. Where did that goblin go?",
+"Is there a price for leaving us alone? Name it.",
+"If they start running, don't chase. It's an old trick.",
+"Cheer all you like, orcs. I've heard crowds turn.",
+"So nobody here wants to talk first. I'm shocked.",
+"Goblins bite. I found that out the slow way."
 ],
 "woman": [
 "Where's your chief, orcs? At the back, I expect.",
 "Orcs never mind fighting a woman. I'll grant them that.",
-"Don't let the noise hurry you. It's meant to."
+"Don't let the noise hurry you. It's meant to.",
+"Are you all friends, or does that come and go?",
+"I'd hoped they'd be drunk. I don't think they are.",
+"You'd fight for nothing, orcs? Somebody's cheating you.",
+"No cause, no flag. I almost respect it.",
+"Go on, goblin, tell me the orcs treat you fairly.",
+"Let them wear themselves out. It might even work.",
+"I've had worse welcomes. Quieter ones, mostly."
 ]
 },
 "foes/Inquisitors": {
 "man": [
 "How much does a witch fetch these days?",
 "I was as sure as you are. It passes.",
-"Don't confess, any of you. It never helps."
+"Don't confess, any of you. It never helps.",
+"Who inquires into you, inquisitor? No one? I see.",
+"I burned a book for your kind once. I'd read it, too.",
+"Is there a verdict of innocent? I've never heard one.",
+"They need us guilty. Think what it'd mean otherwise.",
+"If one offers you mercy, ask what kind.",
+"Save your sermon. I know how it ends.",
+"Of course it's us. Who else would be handy?"
 ],
 "woman": [
 "Which neighbour named us, inquisitor? It's always a neighbour.",
 "A woman with opinions. That's usually enough for them.",
-"Who gets the house when you've burned the witch?"
+"Who gets the house when you've burned the witch?",
+"And if you're wrong about us, who says sorry?",
+"What did you do, inquisitor, that you need us burned?",
+"They really do think they're helping. Be careful.",
+"I've nothing to hide. I'm hiding it anyway.",
+"Show me your proof, inquisitor. Any proof. Take your time.",
+"Nobody swear on anything. They'd only twist it.",
+"I was devout, you know. You'd have liked me."
 ]
 },
 "foes/Insects": {
 "man": [
 "Where there's this many, there's a nest.",
 "Look up. That's where I'd be.",
-"Somebody's been feeding these. I'd like to know who."
+"Somebody's been feeding these. I'd like to know who.",
+"That shell's thicker than it looks. I'd count on it.",
+"Something's eaten well to get that size.",
+"Don't let one behind you. They don't make a sound.",
+"I miss when I could step on them.",
+"Is it poisonous? Let's say it is.",
+"They want us alive for later. Spiders do that.",
+"Some alchemist will pay for the venom. We won't see it."
 ],
 "woman": [
 "If a bug plays dead, hit it again.",
 "Crush them now. Eggs come next, you'll see.",
-"Don't touch anything sticky. It's there for you."
+"Don't touch anything sticky. It's there for you.",
+"Who let bugs get this big and said nothing?",
+"If you're bitten, say so. Don't be brave about it.",
+"It's the waiting I can't stand. Spiders are good at that.",
+"Too many eyes, and I can't read one of them.",
+"I was told they'd be the size of dogs. Liars.",
+"Don't trust the floor. Some of them dig.",
+"They've no grudge. We're just meat. Fine."
 ]
 },
 "foes/Mermen": {
 "man": [
 "What did some lord dump in your sea?",
 "Sailors said you'd be friendly. I had my doubts.",
-"Some king broke a treaty with you, didn't he?"
+"Some king broke a treaty with you, didn't he?",
+"What's under the sea that's worth all this?",
+"Don't chase them into the shallows. That's the plan.",
+"We get blamed for every ship, I suppose?",
+"Would you take an apology, mermen? I wouldn't.",
+"If one starts singing, sing louder. Badly will do.",
+"They know the tides. We don't. I don't like it.",
+"Is this your war, or your king's?"
 ],
 "woman": [
 "I've heard what mermen promise girls on the beach.",
 "How much of the shore do you want, mermen?",
-"Mind the fins. I'm assuming they're sharp."
+"Mind the fins. I'm assuming they're sharp.",
+"I don't like fighting anyone who can just swim off.",
+"I went to sea to forget something. It didn't take.",
+"So it's the sea that's angry now, too.",
+"You could've sent a letter, mermen. We'd have ignored it.",
+"Keep your footing. They're counting on us to slip.",
+"They probably think we're the monsters. I can't swear otherwise.",
+"Is there treasure in this? There's always treasure in this."
 ]
 },
 "foes/Plants": {
 "man": [
 "Which one's pretending to be a hedge?",
 "I expect the harmless ones bite hardest.",
-"Don't sniff anything. That's what it wants."
+"Don't sniff anything. That's what it wants.",
+"Cut it low. It'll only grow back otherwise.",
+"I retired to a garden once. I had my suspicions.",
+"What's it been growing on? No, don't tell me.",
+"I don't see a heart to aim for. Typical.",
+"Would fire help? It'd probably help them, too.",
+"Even the weeds want us dead. All right.",
+"If you feel sleepy, blame the flowers. Then shout."
 ],
 "woman": [
 "Somebody planted this lot. I'd like to know why.",
 "Pretty flowers. So where are the teeth?",
-"I never trusted a bouquet either."
+"I never trusted a bouquet either.",
+"Mind the thorns. I'm sure there's something on them.",
+"Is that one rooted? I wouldn't bet on it.",
+"I came outdoors for some peace. More fool me.",
+"Don't eat the fruit afterwards, whatever it smells like.",
+"They were here first, I expect. It won't save us.",
+"I had one plant. It died. I'm less sorry now.",
+"It's moving against the wind. I hate being right."
 ]
 },
 "foes/Skeletons": {
 "man": [
 "Did they tell you it'd be a short war?",
 "Check the ones already lying down.",
-"I believed my recruiter too, you poor fools."
+"I believed my recruiter too, you poor fools.",
+"Who called you up, soldier? You'd earned your rest.",
+"Smash the skulls. I don't know that it helps.",
+"Don't look for anyone you know. I'm trying not to.",
+"They can't bleed, so don't wait for it.",
+"I swore to serve until death. I should've asked about after.",
+"Scatter the bones. They've got up once already.",
+"You've done enough, soldiers. Nobody will tell you, so I am."
 ],
 "woman": [
 "Whatever they promised you, it isn't coming.",
 "I bet there's no general among those bones.",
-"Hit them twice. I don't trust dead."
+"Hit them twice. I don't trust dead.",
+"Did anyone ever pay your widows, soldiers?",
+"Someone's too mean to hire the living.",
+"Was there a monument, at least? I'd guess not.",
+"They still keep in step. Somebody beat that into them.",
+"Keep hold of your blade. It'll catch in the ribs.",
+"You lost, soldiers. Or you won. It looks the same.",
+"Who has your boots now, soldiers? The quartermaster?"
 ]
 },
 "foes/Slavers": {
 "man": [
 "Which fine house buys from you? Tell me.",
 "Don't surrender. Their word's worth nothing.",
-"I looked away from this, years back. Not today."
+"I looked away from this, years back. Not today.",
+"How much for your own freedom, slaver? Think carefully.",
+"Who takes your bribes at the gate?",
+"I'm past being shocked by this. I wish I weren't.",
+"I'd call the law, but I think they've met.",
+"Don't let any of them slip off. They start again.",
+"I won't lose sleep over you, slavers. I lose enough already.",
+"Call it trade if you like. I've heard it called worse."
 ],
 "woman": [
 "They'd sell me as obedient. Good luck with that.",
 "They'll have papers for it. All stamped, all proper.",
-"Stay close. They'd rather take us than kill us."
+"Stay close. They'd rather take us than kill us.",
+"Were you sold yourself, slaver? Some of you were.",
+"They'll say they feed them well. Don't let them start.",
+"I'd sooner die here. I'm not being dramatic.",
+"Someone respectable lent you the money for this.",
+"Don't take a deal. We'd be the next ones in chains.",
+"I used to think this was against the law. Sweet.",
+"You won't get a fair trial. I'd hate to promise one."
 ]
 },
 "foes/Slimes": {
 "man": [
 "What did it swallow last? Nobody ever asks.",
 "Harmless, I was told. By somebody who stayed home.",
-"I don't believe that's all of it."
+"I don't believe that's all of it.",
+"Does it think? I'd feel better if it didn't.",
+"Don't use your favourite blade on that.",
+"There'll be some of it in my boots for weeks.",
+"It's slow until it isn't. Keep back.",
+"I can't see what it gets out of this.",
+"Nobody will believe slime gave us trouble.",
+"Don't wipe it with your hand. I know you want to."
 ],
 "woman": [
 "It looks soft. That'll be the catch.",
 "At least slime doesn't pretend to like me.",
-"And who pays for the burns? We do."
+"And who pays for the burns? We do.",
+"Did it just get bigger? Don't spare me.",
+"If it goes through a crack, don't relax.",
+"No face. How am I meant to know when it's lying?",
+"We won't be finding any loot in that. Nothing whole.",
+"I've scraped worse out of a barracks kitchen. Barely.",
+"I had plans for these boots.",
+"Somebody's going to say it's clean work. It isn't."
 ]
 },
 "foes/Soldiers": {
 "man": [
 "Which lord do we thank for this?",
 "You at the front, did you volunteer? I did.",
-"They look sure of themselves. I remember that feeling."
+"They look sure of themselves. I remember that feeling.",
+"What were you told about us? I'm curious how bad.",
+"I know that drill. It falls apart on the left.",
+"Go home, soldiers. The pension isn't real.",
+"I've marched like that, for a man who forgot us.",
+"Did anyone tell you why you're here? Me neither.",
+"I took my badge off years ago. I recommend it.",
+"Those ranks look neat. So did ours, that morning."
 ],
 "woman": [
 "Have any of you actually been paid?",
 "Their officer will be at the back. Look there.",
-"Whoever you serve, they won't learn your names."
+"Whoever you serve, they won't learn your names.",
+"Who's making money on this war, soldiers? Ask around.",
+"There'll be archers somewhere. There always are.",
+"I had a uniform. It fitted better than the cause.",
+"Don't meet them head on. That's what they practise.",
+"Is this lawful? I'm only asking so I can laugh.",
+"Half of them want to be elsewhere. Find that half.",
+"If we win, they were deserters. If not, heroes."
 ]
 },
 "foes/Spirits": {
 "man": [
 "Which of you answers prayers? I've got a complaint.",
 "I really hoped you weren't real.",
-"Don't trust the gentle ones."
+"Don't trust the gentle ones.",
+"Who's upset you, spirits? It can't only be us.",
+"If one shows you the past, look away.",
+"I left an offering once. A fox had it.",
+"Are you really our ancestors? You'd say so anyway.",
+"Don't follow the white stag. There's usually a white stag.",
+"You had centuries to speak up. Why now?",
+"I don't think we can kill it. Annoy it, maybe."
 ],
 "woman": [
 "What do you want from us, spirits? The truth.",
 "I stopped praying years ago. Did you notice?",
-"Don't promise the spirits anything. They'll collect."
+"Don't promise the spirits anything. They'll collect.",
+"Don't be fooled by the animal. That's just its manners.",
+"I wanted to see you so badly, once. Too late.",
+"Could we just leave, spirits? Would you let us?",
+"What did our ancestors promise you? Nobody wrote it down.",
+"Don't ask it for a blessing. Ask what it costs.",
+"Wise old spirits. Then why are we fighting?",
+"I'm not sorry yet, spirits. Ask me afterwards."
 ]
 },
 "foes/Tribesmen": {
 "man": [
 "Who told you we were coming, tribe?",
 "I can't swear we're in the right here.",
-"Fall back, tribe. No one will thank you for dying."
+"Fall back, tribe. No one will thank you for dying.",
+"Which map says this is ours? Yours doesn't, I'd guess.",
+"I've defended worse ground for worse reasons.",
+"We could go round, tribe. No? It was worth asking.",
+"Mind the brush. This is their ground, not ours.",
+"Did traders come here before us? I can imagine.",
+"I don't enjoy being the invader. I've noticed we are.",
+"Whoever wins, some baron builds a mill here."
 ],
 "woman": [
 "Somebody wants this land cleared. I wonder who gains.",
 "They believe in something. I'd forgotten how that looks.",
-"If a lord offers you a treaty, don't sign."
+"If a lord offers you a treaty, don't sign.",
+"What were you promised by the ones before us, tribe?",
+"I'd fight us too, if I lived here.",
+"Watch for pits. They've had time to prepare.",
+"Was it really empty land? That's what we always hear.",
+"They know every path here. We know one.",
+"Someone will call this bringing order. Not me.",
+"Wild, are they? I've met our own nobles."
 ]
 },
 "foes/Vampires": {
 "man": [
 "Don't listen when they say it won't hurt.",
 "Who cleans up after you? Some poor servant?",
-"Whatever they offer you, ask what they're leaving out."
+"Whatever they offer you, ask what they're leaving out.",
+"Don't accept an invitation. Not even to sit down.",
+"They're quicker than they look. They want us to forget that.",
+"Garlic, silver, sunlight. One of those had better be true.",
+"I was flattered into ruin once. I know the tune.",
+"All those years, and you still need us. Interesting.",
+"I suppose the magistrate dines with you, vampire?",
+"If I start admiring them, drag me out of here."
 ],
 "woman": [
 "Live forever? And what's that going to cost me?",
 "You'll say I'm different from the others. Don't bother.",
-"Nobody's that charming for nothing. Stay back."
+"Nobody's that charming for nothing. Stay back.",
+"Does the village know what you are? They must.",
+"I've known landlords who took more blood than you.",
+"Don't look for a pulse. Go for the heart anyway.",
+"If I wake up pale, don't let me in.",
+"You're bored of living, vampire. I can see why.",
+"Did you agree to it, or did nobody ask you?",
+"If one vanishes, turn round at once."
 ]
 },
 "foes/Zombies": {
 "man": [
 "If I get up afterwards, don't hesitate.",
 "Check behind us. It's never only the slow ones.",
-"That smell will follow us home. Just watch."
+"That smell will follow us home. Just watch.",
+"Who's emptying the graveyards? There's money in it somewhere.",
+"Slow, yes. So is drowning.",
+"They went to their graves believing something. Poor devils.",
+"I'd hoped to rot in private, myself.",
+"Is it catching? I notice no one's answered.",
+"Don't check their pockets. I mean it.",
+"I've worked beside livelier. Not by much."
 ],
 "woman": [
 "Don't get bitten. I doubt there's a cure.",
 "They were promised rest, weren't they? So much for that.",
-"Even dead, somebody's got them working."
+"Even dead, somebody's got them working.",
+"Did the gravedigger hear nothing? How convenient.",
+"Leave room to back away. They won't get tired.",
+"If you knew one of them, look somewhere else.",
+"Burn what we cut down. I don't trust it otherwise.",
+"There was a proper funeral for that one, I expect.",
+"Do you remember anything? No. Perhaps that's kinder.",
+"I want to be burned, when it's my turn. Promise me."
 ]
 },
 "foes/Northern Jarldom": {
 "man": [
 "Brave, all of them. Somebody's made use of that.",
 "Proud people hate to retreat. Expect the worst.",
-"Who gets your longship if you fall, Northerner?"
+"Who gets your longship if you fall, Northerner?",
+"What did your jarl say we'd stolen, Northerner?",
+"I drank to a jarl's health once. He didn't drink to mine.",
+"Is it the silver you're after, or just the song?",
+"So the cold makes you honest? I've heard that one.",
+"They won't yield. Someone at home would hear of it.",
+"You'd follow your jarl anywhere. I know how that ends.",
+"Don't wait for the shield wall. Hit it early."
 ],
 "woman": [
 "How much of the plunder does your jarl keep?",
 "Watch the shields. There's always an axe behind.",
-"A feast after death? Did your jarl promise that?"
+"A feast after death? Did your jarl promise that?",
+"Don't insult their mothers. They take it personally.",
+"I wintered up north. The welcome ran out by spring.",
+"Who feeds the farm while you're raiding, Northerners?",
+"Your poets lie about you. I've met poets.",
+"If they throw the first axe, there's a second.",
+"You could turn that longship round. I wouldn't mock you.",
+"I'd like to be that proud of anywhere."
 ]
 },
 "foes/Western Kingdom": {
 "man": [
 "I carried a lord's banner. He forgot my name.",
 "Knights, which of you bought the title?",
-"Mind the archers. Honour's only for knights."
+"Mind the archers. Honour's only for knights.",
+"Who pays for all that honour? The farmers, I suppose?",
+"Look at the foot soldiers. They know how this goes.",
+"I knelt to your king's sort. My knees still ache.",
+"What's the ransom on a knight these days?",
+"It's a noble cause, is it? It was last time.",
+"Which marriage went wrong to start this war, knights?",
+"I polished armour for knights. The dents were mostly from stairs."
 ],
 "woman": [
 "If a knight kisses my hand, count my fingers.",
 "Honour, they'll say. Watch their hands.",
-"Don't you dare yield. I've seen a knight's mercy."
+"Don't you dare yield. I've seen a knight's mercy.",
+"Were you knighted for courage, or for your uncle?",
+"I wanted a castle once. Then I saw the kitchens.",
+"Don't bow. It only encourages them.",
+"They have rules for this. We won't be told them.",
+"I used to cry at tournaments. Happy tears. Imagine.",
+"Is this your quarrel, knight, or your king's debts?",
+"If we lose, the heralds will say we cheated."
 ]
 },
 "foes/Eastern Empire": {
 "man": [
 "So calm. What haven't we been told?",
 "Blink, one of you. It'd reassure me.",
-"Which of you writes reports on the others?"
+"Which of you writes reports on the others?",
+"Perfect drill. I'd love to see it in mud.",
+"Don't try to rattle them. Better liars than us have tried.",
+"Is that loyalty, guards, or a good view of the gallows?",
+"I stood that still once. I was terrified.",
+"They've a plan for us. I don't like being planned for.",
+"You're allowed to doubt, you know. Not out loud, perhaps.",
+"I believed in discipline. It believed in someone richer."
 ],
 "woman": [
 "Nobody's that loyal. Something's being held over them.",
 "I was drilled to keep my face still too.",
-"That calm has to crack somewhere. Keep looking."
+"That calm has to crack somewhere. Keep looking.",
+"Who's punished if you lose, guards? Your families?",
+"Don't match their pace. That's what they're trained for.",
+"I've seen calm like that before a massacre.",
+"Has your emperor ever been wrong? Careful how you answer.",
+"No shouting, no threats. I'd prefer some threats.",
+"I don't think they hate us. I don't think it matters.",
+"An empire never just visits. What does it want here?"
 ]
 },
 "foes/Southern Isles": {
 "man": [
 "An islander called me brother. Then came the bill.",
 "I half like them. That worries me.",
-"Go on, sing. I'm not joining any crew."
+"Go on, sing. I'm not joining any crew.",
+"They smile and mean it. They'll still gut you.",
+"Watch the wrist with those curved swords. It lies.",
+"I nearly stayed in the Isles. Something talked me out of it.",
+"So it's raiding when you do it. What's it called at court?",
+"Don't get drawn into chatting. They're good at it.",
+"If a harpoon sticks in your shield, drop the shield.",
+"That's a friendly lot. I'm waiting for the other half."
 ],
 "woman": [
 "Don't call me darling and then raise a harpoon.",
 "Equal shares for the whole crew? Does anyone check?",
-"I sailed with islanders. Never saw my share."
+"I sailed with islanders. Never saw my share.",
+"I've heard the songs. They leave out the widows.",
+"Mind the harpoon's rope. It comes back with you on it.",
+"You seem happy, islanders. What's wrong with you?",
+"Whatever you heard we're carrying, we aren't.",
+"An islander swore I'd see paradise. It rained.",
+"Don't drink with them afterwards, if there's an afterwards.",
+"Free as the wind, are you? Who owns the ship?"
 ]
 },
 "foes/Wolfkin Tribes": {
 "man": [
 "Who eats first in your pack? I can guess.",
 "If the wolfkin go quiet, look behind you.",
-"Loyal to the last, wolfkin? So was I."
+"Loyal to the last, wolfkin? So was I.",
+"They're herding us. Don't go where it's easy.",
+"I don't hunt, wolfkin. I've been on the other end.",
+"Who sold your hunting grounds? It wasn't you, I bet.",
+"Don't bother hiding. They had our scent an hour ago.",
+"One for all, is it? I've been the one.",
+"Pick off the edges. The middle's what they want us to hit.",
+"I envy them the pack. I don't envy the price."
 ],
 "woman": [
 "I had a pack. It didn't last.",
 "If one limps off, don't follow. The pack's waiting.",
-"Would you really come back for each other?"
+"Would you really come back for each other?",
+"Which of you would leave, wolfkin, if you dared?",
+"They hear everything. Mind what you say about the plan.",
+"What did some shepherd accuse you of, wolfkin?",
+"I slept easier in a pack. I'll admit that much.",
+"If one howls, more are coming. I'd count on it.",
+"Your leader's going grey, wolfkin. Or will. What happens then?",
+"Stand close to me. I won't run. Probably."
 ]
 },
 "foes/Catfolk Bazaar": {
 "man": [
 "Somebody's already sold you our names, I suppose.",
 "I paid a cat for the truth. Got half.",
-"Whoever hired you, cats, get the money first."
+"Whoever hired you, cats, get the money first.",
+"What's it worth to you to lose, cats?",
+"I like a cat who cheats openly. Saves time.",
+"If one limps towards you crying, step back.",
+"Who set the price on us? I want to see if I'm insulted.",
+"No haggling, cats. I always come out worse.",
+"There's one we can't see. With catfolk there's always one.",
+"At least we know what you believe in, cats."
 ],
 "woman": [
 "How much did the cats offer you for us?",
 "Name your price, cats. Then the real one.",
-"If they drop a coin, don't bend down."
+"If they drop a coin, don't bend down.",
+"Guard your back. That's where the Bazaar does business.",
+"I sold my ring to a cat. Fair price, sadly.",
+"Did you check who's paying, cats? I would.",
+"Don't shake on anything. Count your rings if you do.",
+"Would you switch sides for a better offer? Honestly?",
+"We're cheaper to leave alone, cats. Work it out.",
+"They're too relaxed. Something's already been arranged."
 ]
 },
 "foes/Elven Woods": {
 "man": [
 "You'll outlive this quarrel, elves. Why bother?",
 "Did you give a warning, elves? I heard nothing.",
-"If you can see one elf, worry about the others."
+"If you can see one elf, worry about the others.",
+"Who made these your woods, elves? You did, I suppose?",
+"An arrow's the first you'll hear of them. Shields up.",
+"All those centuries, and you still solve it with arrows.",
+"Did some lord want your timber? He usually does.",
+"Don't trust the path. I think they moved it.",
+"They won't argue. We're not worth the breath, apparently.",
+"Even the druids are angry. So much for peace and quiet."
 ],
 "woman": [
 "What happened to your last visitors, elves?",
 "You've watched others make this mistake, haven't you?",
-"Don't lean on the trees. They're with the elves."
+"Don't lean on the trees. They're with the elves.",
+"Move, don't stand there. They've already picked a target.",
+"I wish they'd shout. Silence makes me think.",
+"So lovely here. I knew we wouldn't be welcome.",
+"What did your grandmothers say about mine, elf?",
+"Stay under cover. Graceful arrows still hurt.",
+"I used to think elves were kind. It was the ears.",
+"A thousand years of pride. I can't talk them out of that."
 ]
 },
 "foes/Dragon Throne": {
 "man": [
 "Who did your lord take all that gold from?",
 "Don't wait to see fire. Assume it.",
-"I guarded a rich man's door. He never said goodnight."
+"I guarded a rich man's door. He never said goodnight.",
+"Big fellows, big oaths. I'd worry less if they were hired.",
+"What's he saving it for, that lord of yours?",
+"I've seen thrones. The cushions were the best part.",
+"Don't stand in a line. One breath, remember.",
+"Has anyone ever retired from your lord's guard, dragonkin?",
+"We could say we never found you. I'd lie for that.",
+"They've sworn on something. I can see it from here. Pity."
 ],
 "woman": [
 "We won't see any of that gold. Don't get hopeful.",
 "All that gold up there. Are your wages ever on time?",
-"They truly believe in that lord. That worries me."
+"They truly believe in that lord. That worries me.",
+"Who told your lord we're thieves? One of his thieves?",
+"Go for the knees. Scales don't bend well, I hope.",
+"What do you get for dying, dragonkin? A mention?",
+"I'd have guarded a throne gladly once. Any throne.",
+"Your lord could buy peace. Ask him why he hasn't.",
+"Don't try to outmuscle dragonkin. Let them overreach.",
+"So loyal. I want to shake them."
 ]
 },
 "foes/Orc Horde": {
 "man": [
 "At least you admit you're robbing us, orcs.",
 "The loud ones are a distraction. Check behind.",
-"Which of you gets the smallest share, orcs?"
+"Which of you gets the smallest share, orcs?",
+"What does your warlord do with it all, orcs?",
+"Someone armed this horde. Those things cost money.",
+"I was told the Horde was finished. By a minister.",
+"Did you leave anything standing behind you, orcs?",
+"I can't talk sense into that. I've stopped trying.",
+"We've nothing worth taking, orcs. Look at us.",
+"If we give ground, they'll take the rest. Hold."
 ],
 "woman": [
 "I've had worse shouted at me by gentlemen.",
 "Take what you want, orcs. Start with my debts.",
-"Somebody paid the orcs to come this way."
+"Somebody paid the orcs to come this way.",
+"How did your warlord get the job? I can guess.",
+"Don't let one grab you. You won't get loose.",
+"Is it land you want, orcs, or just ours?",
+"I've paid taxes to gentler hordes. Slightly.",
+"They respect strength. I'd hoped they'd respect a good excuse.",
+"Where's the king's army? Busy, I expect.",
+"Let them swing. Big arms get heavy, or so I've heard."
 ]
 },
 "boss/Bandits": {

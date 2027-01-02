@@ -851,432 +851,936 @@
 "man": [
 "I sweated for every coin I've got! Every coin!",
 "People ought to get home safe! It makes my blood boil!",
-"Get a job! I had to!"
+"Get a job! I had to!",
+"What did you call us?! Say it again, robber!",
+"Money?! You want my money?! Ask me again!",
+"You rob old people too, don't you?! I knew it!",
+"A bandit took my brother's boots once! His only boots!",
+"Oh, hand it over, is it?! Come here and say that!",
+"This road's free! FREE! I'm not paying you to walk on it!",
+"You jump out at tired travellers?! That makes me boil!"
 ],
 "woman": [
 "You picked this road?! With me on it?!",
 "Call me sweetheart and I'll break your nose, bandit!",
-"I walked all these miles to get robbed?! No!"
+"I walked all these miles to get robbed?! No!",
+"Say please when you rob somebody! No, don't! Get lost!",
+"I've got plans for my wages, you thieves!",
+"Thieves! I can't stand thieves! I go hot all over!",
+"Somebody stole my first pay! I still shout about it!",
+"Don't you laugh! I'll have you all in irons!",
+"Give back whatever you took today! All of it!",
+"Are you hiding out here because you're scared of work?!"
 ]
 },
 "foes/Beasts": {
 "man": [
 "Easy, easy! This is my gentle voice!",
 "I like animals! They're making it very hard!",
-"Go home! Shoo! I don't want to hurt you!"
+"Go home! Shoo! I don't want to hurt you!",
+"What?! What did I do to you, you hairy menace?!",
+"Everybody get behind me! I said behind me!",
+"I'm not food! Do you hear me?! Not food!",
+"Shouting works on geese! Why won't it work on these?!",
+"Mind your legs! They go for the legs first!",
+"I hate this! It's not even their fault!",
+"Back to your woods! Go on! Move!"
 ],
 "woman": [
 "Go and chase a rabbit! I'm in no mood!",
 "Bite me and I'll bite you back! I've done it!",
-"I'm not upsetting them! They were angry before I came!"
+"I'm not upsetting them! They were angry before I came!",
+"Bad! Bad animals! Do you hear me?! Bad!",
+"Who's got food on them?! They can smell it!",
+"Oh, you want to stare?! I can stare all day!",
+"One bite on any of us and I'll go mad!",
+"I wanted a quiet walk! One quiet walk, you beasts!",
+"Watch behind us! They go round! They always go round!",
+"I used to shout wolves off our sheep! Get away!"
 ]
 },
 "foes/Celestials": {
 "man": [
 "Turn that light down! I'm trying to glare at you!",
 "So I swear a bit! Is that what this is about?!",
-"My temper's no business of heaven's!"
+"My temper's no business of heaven's!",
+"Don't look down on me! Get down here and look!",
+"Who asked heaven?! I didn't! Did anybody here ask?!",
+"You don't even know us! These are good people!",
+"Say my name like that again, angel! Go on!",
+"I shouted in a temple once! Once! Let it go!",
+"Flap off home!",
+"My poor mother prayed to you! And this is what we get?!"
 ],
 "woman": [
 "What have I done?! Go on, tell me! One thing!",
 "You came all the way from heaven to scold me?!",
-"I'm being perfectly respectful! Now get down here!"
+"I'm being perfectly respectful! Now get down here!",
+"Perfect, are you?! Never slammed a door in your life?!",
+"Wings don't scare me! Nobody say I'm scared!",
+"Talk to me like a person! Not like a sermon!",
+"Ooh, I hate being told off! Even by heaven!",
+"Can't they just ask us nicely?! We'd listen! I'd listen!",
+"I was nearly good all week! Did heaven see that?! No!",
+"Fold those wings up when I'm yelling at you!"
 ]
 },
 "foes/Constructs": {
 "man": [
 "It won't even flinch! Look at it! Flinch!",
 "Who built these?! Had they nothing better to do?!",
-"I'll kick it till it rattles! I don't care if it hurts!"
+"I'll kick it till it rattles! I don't care if it hurts!",
+"Oi! Tin head! I'm talking to you!",
+"Answer me! Why don't they ever answer?!",
+"It's ignoring me! That heap of metal is ignoring me!",
+"Don't get your fingers near those wheels! I mean it!",
+"I can't win a shouting match with a machine! I've tried!",
+"You great clanking lump! Come here!",
+"How do I know when it's had enough?! It won't say!"
 ],
 "woman": [
 "That ticking is driving me mad! Smash them!",
 "I can't even insult them! They've got no feelings!",
-"How do you pick a fight with a clock?! Fine! Watch me!"
+"How do you pick a fight with a clock?! Fine! Watch me!",
+"Say something! Beep! Creak! Anything!",
+"I hate machines! They jam, and everybody blames me!",
+"Don't you march at me, you walking kettle!",
+"Is anyone in there?! No?! Good! I'm hitting it!",
+"Whoever wound you up is getting a piece of my mind!",
+"It doesn't even get tired! That's cheating!",
+"Mend things, I was told! Well, I'm breaking these!"
 ]
 },
 "foes/Cultists": {
 "man": [
 "Speak up! I can't stand mumbling!",
 "Go home! Somebody's worried sick about you, you idiots!",
-"Keep your dark god away from my friends!"
+"Keep your dark god away from my friends!",
+"What did you just chant about me?! Louder!",
+"Is this what you do all day?! Mumble and hurt people?!",
+"Don't point at me and hum! I hate that!",
+"Anybody feel cursed?! Tell me! I'll go and thump them!",
+"You nearly had my brother once, you creeps!",
+"We're nobody's sacrifice! Have you got that?!",
+"One calm word with them! That's all! OI! CULTISTS!"
 ],
 "woman": [
 "Don't you dare curse me! I've had a rotten week!",
 "All this creeping about in robes! Just fight me!",
-"You lot gave up your families for this?! For robes?!"
+"You lot gave up your families for this?! For robes?!",
+"Did they just put a hex on me?! Did they?!",
+"Don't you call me sister! I'm not your sister!",
+"I got thrown out of prayers for shouting! I'd do it again!",
+"Who told you this was holy?! Who?! I want a word!",
+"Think for yourselves! Just once! Is it so hard?!",
+"Oh, I'm doomed, am I?! Say that to my face!",
+"Ugh, that droning! It goes straight up my spine!"
 ]
 },
 "foes/Demons": {
 "man": [
 "What are you snarling at?! I only just got here!",
 "Nobody hold me back! They're demons! It's allowed!",
-"People say I've got a demon in me! Rubbish! Look at those!"
+"People say I've got a demon in me! Rubbish! Look at those!",
+"Come on, then! I've been polite all week!",
+"Did that demon just laugh?! At me?!",
+"You want shouting?! I'll give you shouting!",
+"Push me! Go on, you horned lump! Push me!",
+"I'm shaking! It's temper! It's mostly temper!",
+"They're bigger than us! So what?! Who said that matters?!",
+"Hurt my squad and I'll drag you home by the horns!"
 ],
 "woman": [
 "You think you're angry?! I was angry before breakfast!",
 "Get those horns out of my face!",
-"Snort at me again, you overgrown goat!"
+"Snort at me again, you overgrown goat!",
+"Don't you roar over me! I was talking!",
+"Pick on me, demon! Me! Leave the others!",
+"Out! Back below! Out!",
+"Everyone said I'd meet my match! Is it you, horns?!",
+"Ready?! I can't stand here much longer! Look at them!",
+"I don't care how strong you are! You're rude!",
+"That smell! Is that you, demon?! That's disgusting!"
 ]
 },
 "foes/Devils": {
 "man": [
 "No deals! I said no! That was a no!",
 "Swear at me properly, devil! I can't bear polite!",
-"Be reasonable?! I am being reasonable, you oily devil!"
+"Be reasonable?! I am being reasonable, you oily devil!",
+"What's so funny?! Wipe that smile off, devil!",
+"I signed something in a temper once! Never again!",
+"My soul's not for sale! Ask again and I'll scream!",
+"Say what you mean! Just once, you slippery thing!",
+"Cover my ears, somebody! They're getting to me!",
+"I lose every argument with clever people! So I'm charging!",
+"Poor folk sign your papers because they're desperate! You disgust me!"
 ],
 "woman": [
 "Don't you dear lady me, you smirking liar!",
 "I'm not reading any contract! Too many words! Fight me!",
-"If they offer me patience, I'm hitting them first!"
+"If they offer me patience, I'm hitting them first!",
+"Flatter me again, devil! I dare you!",
+"I don't want a favour! I want you gone!",
+"Did you hear that tone?! So smooth! I could spit!",
+"Talk to me, not behind my back, devil!",
+"No, you can't have a moment of my time!",
+"Take your quill and snap it, devil! Or I will!",
+"I said no politely! Now you're getting it LOUD!"
 ]
 },
 "foes/Dragons": {
 "man": [
 "Roar at me, would you?! Raaah! There!",
 "Fine, I'm scared of dragons! Anybody got a problem with that?!",
-"Singe one hair on me, dragon! Just one!"
+"Singe one hair on me, dragon! Just one!",
+"You think that's hot?! You haven't seen me, dragon!",
+"Spread out! Don't all stand where it can breathe on us!",
+"Don't you puff smoke at me!",
+"How do I shout at something with ears that far up?!",
+"Did it just yawn?! Am I boring you, dragon?!",
+"Burn a village, would you?! People live there!",
+"Nobody gets eaten! That's an order! I'm giving orders now!"
 ],
 "woman": [
 "My hands are shaking because I'm furious! Not because it's a dragon!",
 "Burn one of my friends and you're dead, lizard!",
-"Get behind something! I'll yell at the dragon till you're ready!"
+"Get behind something! I'll yell at the dragon till you're ready!",
+"Who's got water?! Somebody must have water!",
+"Get your claws off our road, you greedy newt!",
+"They said I'd never last! I'm facing dragons! Hear that?!",
+"If it breathes in, drop! Don't argue with me! Drop!",
+"I'm going to be so hoarse after this dragon!",
+"You sit on all that gold and still want more?!",
+"Those farmers worked all year, dragon! You burnt their barns!"
 ]
 },
 "foes/Eldritch": {
 "man": [
 "Every one of those eyes is staring at me! Every one!",
 "Which eye do I glare at?! Somebody pick one!",
-"You're hurting my friends' heads! Go home!"
+"You're hurting my friends' heads! Go home!",
+"Get out of my head! It's busy in there!",
+"That's not a face! Where's its face?!",
+"I feel sick! I'm going to hit it anyway!",
+"Talk to me, squad! Shout something! I need to hear you!",
+"It knows what makes me lose my temper! How?!",
+"How many arms does anything need?! Put some away!",
+"I don't understand it, and that makes me furious!"
 ],
 "woman": [
 "Blink, will you?! All of you! Blink!",
 "Keep your slimy feelers to yourself!",
-"My head's splitting, and I wasn't even angry yet!"
+"My head's splitting, and I wasn't even angry yet!",
+"No! No, no, no! What IS that?!",
+"Wriggle somewhere else, you horrible thing!",
+"I'll have nightmares, and I'll blame you, you slimy horror!",
+"It's making me forget what I was shouting about!",
+"I want to cry and I want to hit it!",
+"Ow, my eyes! How dare you hurt to look at!",
+"Is that a mouth?! Another one?! Close them! Close them all!"
 ]
 },
 "foes/Ensorcelled thralls": {
 "man": [
 "I know what it's like, not being yourself! Hang on!",
 "Nobody hurts them badly! Nobody! Am I clear?!",
-"Look at their eyes! It makes me want to break something!"
+"Look at their eyes! It makes me want to break something!",
+"This isn't you! I know it isn't! Wake up!",
+"Gently! I said GENTLY! I can do gently!",
+"Where's that enchanter?! Come out here, coward!",
+"What if it was one of us?! Think of that!",
+"I'll apologise to every one of them after! I will!",
+"Pull your punches, squad! They never asked for this!",
+"It's their hands, but it's not them! I hate this!"
 ],
 "woman": [
 "Which coward did this to you?! I'll wring their neck!",
 "I'm not angry with you lot! Just stay down!",
-"Nobody tells me what to think! Nobody should tell them, either!"
+"Nobody tells me what to think! Nobody should tell them, either!",
+"Wake up! Come on! I'm loud enough, aren't I?!",
+"Shout back at it! Inside! Shout at that voice!",
+"Nobody call them enemies! They didn't choose this!",
+"I was bossed about for years! Never like that! Never!",
+"You'll be free tonight! I promise! I'm promising loudly!",
+"Blink if you're still in there! Please! Just blink!",
+"Whoever cast this can come and try it on ME!"
 ]
 },
 "foes/Fae": {
 "man": [
 "Was that a trick?! Did they just do a trick?!",
 "Everybody winds me up for fun! You're not starting, fairies!",
-"I don't care how pretty you are! Get lost!"
+"I don't care how pretty you are! Get lost!",
+"Who giggled?! Which one of you giggled?!",
+"Don't you sing at me! I won't like it!",
+"Say it in plain words! I hate hints!",
+"Somebody swapped my boots around once! Was that you lot?!",
+"People cry over your jokes! Did you know that?!",
+"If I start dancing, squad, drag me out of it!",
+"You want to see me blow up, don't you?! Fine!"
 ],
 "woman": [
 "If that's a riddle, I swear I'll scream!",
 "Pretty girls laughed at me plenty! I'm not standing for it again!",
-"Turn me into a frog and I'll be a furious frog!"
+"Turn me into a frog and I'll be a furious frog!",
+"I'm nobody's toy! Get that in your pretty heads!",
+"They're whispering about me! I can tell! What is it?!",
+"I waited up for fairies as a girl! For this?!",
+"Give me one straight answer! One, you glittering pest!",
+"Nobody take anything from them! Not even a flower!",
+"You lead people into bogs and laugh! I'm not laughing!",
+"Is my temper funny to you?! Come closer and laugh!"
 ]
 },
 "foes/Gargoyles": {
 "man": [
 "I've walked past hundreds of you! Were you all listening?!",
 "Somebody carved that on purpose?! Look at the state of it!",
-"My knuckles are going to hate me for this! Come on, stone!"
+"My knuckles are going to hate me for this! Come on, stone!",
+"It moved! I told you! Nobody ever believes me!",
+"Nobody stand under anything! They drop on people!",
+"I leaned on one of you last week! I'm mortified!",
+"Hard head, have you?! So have I! Ask anyone!",
+"I used to pull faces at statues! Do they remember?!",
+"Don't you stand there like you never moved! I saw!",
+"I'll make gravel out of you! Gravel!"
 ],
 "woman": [
 "You were a statue! Go back to being a statue!",
 "I've kicked walls harder than you! I limped, but I won!",
-"Pull that face at me again, you ugly lump of rock!"
+"Pull that face at me again, you ugly lump of rock!",
+"You don't scare me! I jumped because I was surprised!",
+"Stone's supposed to sit there! Sit! There!",
+"I hauled stone for a living! I know how you break!",
+"Move your feet, everyone! They're heavy! They can't turn fast!",
+"Crumble, will you?! Just crumble!",
+"Is every statue going to do this now?! Every one?!",
+"That stony look! My old boss had that! I hate it!"
 ]
 },
 "foes/Ghosts": {
 "man": [
 "Is it somebody I yelled at?! I said I was sorry!",
 "I'm not frightened of ghosts! Stay close, that's all!",
-"Somebody should have buried you properly! It makes me sick!"
+"Somebody should have buried you properly! It makes me sick!",
+"What do you want?! Tell me and I'll sort it!",
+"Who walked through me?! Who was that?!",
+"You're dead! I'm sorry! Now lie down!",
+"I hate that noise! It makes my eyes sting!",
+"Did somebody wrong you, ghosts?! Give me a name!",
+"I'm never dying in a temper! Look what happens!",
+"Brr! Who let all this cold in?! Was it you, ghosts?!"
 ],
 "woman": [
 "Go and moan at somebody else! I've got my own troubles!",
 "How do I slap something I can see through?!",
-"You're still angry after all this time?! I'd be exhausted!"
+"You're still angry after all this time?! I'd be exhausted!",
+"Say it in words! I can't understand wailing!",
+"Nobody's taking any of my friends with you! Nobody!",
+"That went up my back! Don't you ever do that again!",
+"Were you pushed?! Were you poisoned?! Just say!",
+"I slammed a door on a ghost! I think! Is it you?!",
+"Haven't you got anybody waiting for you over there?!",
+"Don't you float off while I'm shouting at you!"
 ]
 },
 "foes/Golems": {
 "man": [
 "I've pushed carts heavier than you out of the mud!",
 "Never gets tired?! Well, neither do I! Come on, golem!",
-"Call those runes?! I'll scratch them off you!"
+"Call those runes?! I'll scratch them off you!",
+"Who are you calling small, you great lump?!",
+"Oi! Mud face! Down here!",
+"Somebody made you to hurt us?! I want their address!",
+"Don't bunch up! One swing and it'll have us all!",
+"I can't stare it down! It doesn't know I'm staring!",
+"Put one dent in my friends and you're rubble!",
+"Fall over! Go on! Fall over!"
 ],
 "woman": [
 "Say something! I can't argue with a wall!",
 "Get angry, will you?! I feel silly doing it alone!",
-"Tread on my foot and I'll have you in bits!"
+"Tread on my foot and I'll have you in bits!",
+"Tell your master to come and do their own dirty work!",
+"I had a boss like that! No face, just orders!",
+"Does shouting do anything to them?! HEY! No?! Nothing?!",
+"Somebody hit the writing! The writing, on the golem!",
+"It's big! I can see it's big! Nobody tell me!",
+"Disobey, will you?! Just try it! It feels wonderful!",
+"I'm not moving for it! It can go round!"
 ]
 },
 "foes/Greenskins": {
 "man": [
 "Which of you goblins said that?! Hands up!",
 "They'd like me! That's what gets me! They'd really like me!",
-"Quiet, orcs! I can't hear myself yell!"
+"Quiet, orcs! I can't hear myself yell!",
+"You spat! I saw that, orc! You spat!",
+"What does that word mean, goblin?! Was it about me?!",
+"Shove me, would you?! I'll shove you back to your camp!",
+"Is this a party to you?! My friends could get hurt!",
+"One at a time! I can't yell at all of you!",
+"That goblin pulled a face! That one's mine!",
+"I was told orcs are loud! I was NOT told this!"
 ],
 "woman": [
 "Louder than me?! We'll see about that!",
 "What's so funny, goblin?! Tell me! I like jokes!",
-"I'm not enjoying this! You are! I'm furious!"
+"I'm not enjoying this! You are! I'm furious!",
+"Insult me properly, goblin! That was feeble!",
+"Who threw that?! Who threw it?!",
+"I grew up at a noisy table! You don't scare me!",
+"Nobody bet on me! Do you hear, goblins?! No bets!",
+"Biggest orc, over here! I've had a horrid morning!",
+"They started it! Everybody saw! The orcs started it!",
+"Goblin! Get your sticky fingers away from my pockets!"
 ]
 },
 "foes/Inquisitors": {
 "man": [
 "Yes, I'm sweating! I always sweat when I'm accused!",
 "Point that finger at my friends and I'll bite it!",
-"Everybody's guilty except you?! Is that it?!"
+"Everybody's guilty except you?! Is that it?!",
+"Who told on me?! Who was it?!",
+"Witches?! Where?! There's only us, you fools!",
+"Don't you write that down! I didn't mean it!",
+"You frighten old women out of their beds! I've seen it!",
+"Ask me nicely and I might answer! MIGHT!",
+"I look guilty when I'm cross! It's just my face!",
+"You won't lock up a single one of us!"
 ],
 "woman": [
 "One loud woman and you lot fetch the firewood?!",
 "Fine, I confess! I broke a plate! Now get lost!",
-"Guilty?! Guilty of what?!"
+"Guilty?! Guilty of what?!",
+"My neighbour got dragged off by your sort! For herbs!",
+"Nobody say a word to them! They twist it!",
+"So I've got a mouth on me! That's not a sin!",
+"You've made up your minds already! That's what I can't bear!",
+"Take your holy nose out of my business!",
+"You burn first and ask after! That's what makes me scream!",
+"I'm loud, not wicked! Learn the difference, witch hunter!"
 ]
 },
 "foes/Insects": {
 "man": [
 "I usually put them out of the window! Look at these!",
 "Click at me one more time! Just one more!",
-"I'm itching all over! That's your fault, you horrible bugs!"
+"I'm itching all over! That's your fault, you horrible bugs!",
+"Get it off! Get it off! Is it on me?!",
+"Is there one behind me?! Somebody look! Quickly!",
+"Nobody gets dragged into a nest! Not on my watch!",
+"Spit at me and I'll stamp on you, bug!",
+"If that's a stinger, point it somewhere else!",
+"Anybody gets bitten, you yell for me! Understand?! Yell!",
+"Which end bites?! Somebody answer me! Which end?!"
 ],
 "woman": [
 "Buzz in my ear and I'll flatten you!",
 "One wasp ruins my whole day, and now this?!",
-"Too many legs! Keep them away from me!"
+"Too many legs! Keep them away from me!",
+"Shoo! Oh, I hate them! I hate them!",
+"I want it dead before it jumps! Do they jump?!",
+"Whose idea was it to come near a nest?!",
+"Pinch me with those and I'll snap them off!",
+"I can hear their legs! Can you hear their legs?!",
+"Tuck your collars in! I'm not joking! Tuck them in!",
+"Is that web in my mouth?! Ptoo! I'll murder that spider!"
 ]
 },
 "foes/Mermen": {
 "man": [
 "I gutted fish all one winter! I'm not scared of you!",
 "If I go home with wet feet, somebody's paying for it!",
-"Flap those fins at me, would you?! Come here!"
+"Flap those fins at me, would you?! Come here!",
+"What are you gaping at, fish face?!",
+"Nobody drags my friends under! Nobody!",
+"I can swim! Who said I can't swim?!",
+"You sink good boats, you scaly pirates! Sailors have families!",
+"Ugh, slippery! How do I grab hold of one?!",
+"Get back in the water before I throw you in!",
+"I hate the sea! It never listens either!"
 ],
 "woman": [
 "I got dunked in a pond for yelling! Never again!",
 "Splash me once and you'll regret it!",
-"I've shouted down a gale! Fins don't scare me!"
+"I've shouted down a gale! Fins don't scare me!",
+"Was that an insult?! It sounded like bubbles!",
+"I paid for a boat trip and got sick! I blame you!",
+"Pull me in and I'll pull you out, fish!",
+"Are they singing?! Cover your ears! Cover them!",
+"We didn't touch your sea! Not a drop!",
+"Mind the wet! I'll scream if anybody slips!",
+"Give back every sailor you've drowned, you cold fish!"
 ]
 },
 "foes/Plants": {
 "man": [
 "You're a flower! What do you need teeth for?!",
 "I lost my temper with a bramble once! I won!",
-"Grab my ankle and I'll bite you back!"
+"Grab my ankle and I'll bite you back!",
+"Did that bush just growl at me?!",
+"Let go! Whatever's got my sleeve, let GO!",
+"I watered my neighbour's garden all summer! This is my thanks?!",
+"Who planted these?! Who looked at that and watered it?!",
+"Don't sniff anything! I mean it! Not one flower!",
+"I can't tell which ones are just plants! It's maddening!",
+"I'm going to sneeze, and then I'll be furious!"
 ],
 "woman": [
 "Somebody gave me flowers to calm me down! It didn't work!",
 "My beans died, and you lot get legs?! How's that fair?!",
-"Nobody say they're pretty! They bite!"
+"Nobody say they're pretty! They bite!",
+"It moved! Don't tell me it was the wind!",
+"I like gardens! You're ruining gardens for me!",
+"I'll chop you up for the compost, you leafy brute!",
+"Thorns! Why is it always thorns?! Ow, already!",
+"Nobody sit down! Nobody lean on anything green!",
+"Snap at me again, petal! I dare you!",
+"If it's swallowed anybody, I'm cutting them out! Now!"
 ]
 },
 "foes/Skeletons": {
 "man": [
 "Stop that rattling! I can't hear myself shout!",
 "You're dead! Why do I have to tell you?!",
-"Did your sergeant yell at you too?! Mine never stopped!"
+"Did your sergeant yell at you too?! Mine never stopped!",
+"Who dug you up?! Who does that to a soldier?!",
+"My grandad was a soldier! Let them rest, you ghouls!",
+"Lie down! That's an order! Does that work?!",
+"Is that one pointing at me?! With that bony finger?!",
+"They don't bleed! They don't even say ow! It's infuriating!",
+"Knock the heads off! Then kick them well away!",
+"I'm not joining you! Not today, bones!"
 ],
 "woman": [
 "You've been dead for years! What's left to fight about?!",
 "Somebody promised you lot a rest! I'm furious for you!",
-"If a rib lands on me, I'm throwing it back!"
+"If a rib lands on me, I'm throwing it back!",
+"Where's your captain?! I want to shout at your captain!",
+"You've got no tongue! Don't you chatter at me!",
+"Back in your graves! Every last bone of you!",
+"Did they ever pay you?! I bet they never paid you!",
+"How dare anybody wake them! How dare they!",
+"Give that poor soldier their arm back! Who's in charge here?!",
+"Nobody kicks the skulls about! They were somebody! I mean it!"
 ]
 },
 "foes/Slavers": {
 "man": [
 "You sell them?! Like turnips?! Say that to my face!",
 "Which one of you has the keys?! Hand them over!",
-"I'll still be furious about this lot tomorrow!"
+"I'll still be furious about this lot tomorrow!",
+"Chains?! For us?! Come and try it, you filth!",
+"Don't talk to me about prices! Don't you dare!",
+"I can't see straight! Somebody point me at a slaver!",
+"Where are they?! Where are you holding them?!",
+"Nobody lets a slaver run! Not one!",
+"Whose children did you take?! Answer me!",
+"I've got a temper, slavers! You've earned all of it!"
 ],
 "woman": [
 "Did you just look me over?! Like a cow?!",
 "You're going to let every one of them go! Today!",
-"Somebody grabbed me by the arm once! Once! Try it!"
+"Somebody grabbed me by the arm once! Once! Try it!",
+"They've got names! Do you even ask their names?!",
+"I'm not shouting yet! Wait till I find your cages!",
+"If they take one of us, I'll tear the road up!",
+"Merchandise?! Say merchandise again!",
+"My friend never came home because of your sort!",
+"Look at me, slaver! Look me in the eye!",
+"I want to cry, I'm that furious! Let me at them!"
 ]
 },
 "foes/Slimes": {
 "man": [
 "Don't you wobble at me!",
 "If one swallows me, I'll yell till it spits me out!",
-"Is that bubbling or laughing?! It had better be bubbling!"
+"Is that bubbling or laughing?! It had better be bubbling!",
+"What IS it?! Is it alive?! Is it looking at me?!",
+"Get off my boots!",
+"Don't touch it! Don't! I know you want to!",
+"Nothing's swallowing my friends! Do you hear me, jelly?!",
+"Hold still, you dribbling heap!",
+"Smells like my old landlord's soup! I hated that soup!",
+"I want something solid to hit! Is that too much?!"
 ],
 "woman": [
 "You haven't even got ears! How do I argue with you?!",
 "Burn me and you're a puddle!",
-"Ugh! It's looking at me! Where are its eyes?!"
+"Ugh! It's looking at me! Where are its eyes?!",
+"Eurgh! No! Not today!",
+"Who do I shout at?! Which bit's the front?!",
+"It's eaten a hole in the ground! Look at that! Rude!",
+"If anybody gets stuck in it, I'm pulling! Hard!",
+"I'd feel better if it shouted back! Gurgle, at least!",
+"I can't even slap it! My hand would sink in! Ugh!",
+"You dissolve one friend of mine and I'll boil you dry!"
 ]
 },
 "foes/Soldiers": {
 "man": [
 "They threw me out of a line like that! For shouting!",
 "March round me! I was standing here first!",
-"Left, right, left! It drives me mad!"
+"Left, right, left! It drives me mad!",
+"Who are you staring at, tin soldier?!",
+"Who sent you?! Who do I complain to?!",
+"Don't you beat a drum at me!",
+"You don't even know why you're here, do you?! Ask somebody!",
+"My brother marched off with a lot like you! Never wrote!",
+"I don't salute! Don't wait for it!",
+"Forget their lines! Just stick by me and yell!"
 ],
 "woman": [
 "A sergeant called me sweetheart! He only did it the one time!",
 "Rabble?! Did they say rabble?!",
-"Somebody step out of line! One of you! Please!"
+"Somebody step out of line! One of you! Please!",
+"Halt?! Did you just tell me to HALT?!",
+"I'm not in your army! Don't bark at me!",
+"Do you all blink together as well?!",
+"You ate our village bare, soldiers! Your sort did!",
+"They look so calm! I can't bear how calm they look!",
+"Go home! Your officers won't even learn your names!",
+"One of them smirked! Third from the end! I saw!"
 ]
 },
 "foes/Spirits": {
 "man": [
 "I kicked one tree! One! Is this about that?!",
 "Don't look through me! I'm talking to you!",
-"I'm trying to whisper! This is me whispering!"
+"I'm trying to whisper! This is me whispering!",
+"I'm being respectful! THIS IS RESPECTFUL!",
+"Grandad?! Is that you?! Don't look at me like that!",
+"I left you bread, spirits! Good bread! Did nobody tell you?!",
+"We're only passing through! Why won't you believe me?!",
+"Blame me for the noise! Not my friends!",
+"You're making the hair on my neck stand up! Quit it!",
+"Is it my shouting?! Did I wake you?!"
 ],
 "woman": [
 "Whatever I trod on, I didn't see it! All right?!",
 "I say good morning to rivers! What more do you want?!",
-"If you're cross with me, say so! I would!"
+"If you're cross with me, say so! I would!",
+"Don't you tut at me, ancestors! I felt that!",
+"I've got my great aunt's temper! Take it up with her!",
+"This is your wood?! Then put up a sign!",
+"I'll say sorry if you say sorry! You first, spirits!",
+"It looked so sad! Now I feel awful! Don't look at me!",
+"You're meant to watch over us! US! Remember?!",
+"Let my friends pass, old ones! Please! I'm asking nicely!"
 ]
 },
 "foes/Tribesmen": {
 "man": [
 "I haven't even sat down on your land!",
 "Call that a yell?! Listen to this!",
-"I'm the same when somebody takes my chair! I understand you!"
+"I'm the same when somebody takes my chair! I understand you!",
+"We're leaving! Give us a minute and we're leaving!",
+"I only asked the way! Why's everybody so touchy here?!",
+"Who broke your fence?! It wasn't us!",
+"Nobody laugh at how they live! I'll thump you myself!",
+"I got moved off a field as a boy! I hated it!",
+"Can't one of you come and talk?! Just one?!",
+"Back off! My friends are walking home today!"
 ],
 "woman": [
 "Savages?! Who said savages?! You take that back!",
 "Glare all you want! I glare better!",
-"You'd fight the lot of us over this?! I like you!"
+"You'd fight the lot of us over this?! I like you!",
+"It's a path! I'm on a path! Paths are for walking!",
+"Ooh, you're stubborn! You're as stubborn as me!",
+"Don't you shake that at my friends!",
+"We didn't come to take anything! Look at me! Nothing!",
+"Who speaks for you lot?! I'll speak for us!",
+"No, I won't lower my voice on your hunting grounds!",
+"Hands off their shrines, squad! I'll be livid if you don't!"
 ]
 },
 "foes/Vampires": {
 "man": [
 "My blood's boiling! Go on, burn your tongue!",
 "How can you be so calm?! Shout at me!",
-"Get your own blood! I need mine!"
+"Get your own blood! I need mine!",
+"Wipe your mouth, you posh leech!",
+"Who have you been drinking from?! Who was it?!",
+"You bite one of us and I'll pull those teeth!",
+"Don't bow! Don't smile! Just come here, bloodsucker!",
+"Back to back, everyone! They're fast! I hate fast!",
+"Peasant blood, is it?! Well, you're not having any!",
+"I'm not elegant! So what?! At least I eat bread, vampire!"
 ],
 "woman": [
 "My dear?! Did one of them call me my dear?!",
 "Bored after all those years?! Take up knitting! Leave us be!",
-"Don't look at my neck! Look at my fist!"
+"Don't look at my neck! Look at my fist!",
+"You smell of old cupboards! There! I said it!",
+"Look at them, all smug! They think we're supper!",
+"No, you may not! Whatever it is, you may not!",
+"I cut my finger this morning! Can they smell that?!",
+"Come out in the daylight and say that, leech!",
+"You drank some poor soul dry, and you're smiling?!",
+"I faint when I see blood! Nobody mention it! Charge!"
 ]
 },
 "foes/Zombies": {
 "man": [
 "Hurry up! I'll have calmed down before you get here!",
 "Don't you groan at me! I'm tired too!",
-"That smell isn't me! Stop looking at me!"
+"That smell isn't me! Stop looking at me!",
+"Ugh! Breathe the other way!",
+"Is that somebody's baker?! Somebody's neighbour?! This is horrible!",
+"Down! Lie down! How many times?!",
+"Whoever raised them, I'm going to wring your neck!",
+"Don't let them bite! Does anyone listen to me?! Don't!",
+"I'm not scared! I'm holding my breath!",
+"Nobody I know had better be in there!"
 ],
 "woman": [
 "Has nobody buried you properly?! That's a disgrace!",
 "Don't you dare drop bits on me!",
-"You finally get some peace, and you come here?!"
+"You finally get some peace, and you come here?!",
+"Oh, that's foul! That is FOUL!",
+"Walk properly! Pick your feet up!",
+"Don't you reach for me with that hand!",
+"Dead is dead! Why won't anybody stick to it?!",
+"They don't even know they're hurting anybody! It's cruel!",
+"I'm burning these boots tonight! Every bit of them!",
+"Go for the knees! They can't chase us without knees!"
 ]
 },
 "foes/Northern Jarldom": {
 "man": [
 "Does the cold help with a temper?! I'm only asking!",
 "I threw my oar at somebody once! Never let me row!",
-"Bang one shield at me, northerner! Just one!"
+"Bang one shield at me, northerner! Just one!",
+"You rowed all this way to bother ME?!",
+"Don't you sing a war song at me!",
+"Coward?! Who did that jarl's lot just call a coward?!",
+"I can't feel my toes just looking at you!",
+"You burned a fishing village! I knew folk there!",
+"I'm proud too! You northerners didn't invent it!",
+"Get back on your longship before I sink it!"
 ],
 "woman": [
 "What's northern for shut up?! I need it now!",
 "I'd make a good jarl! What's so funny about that?!",
-"Axes down, and I'll think about forgiving you!"
+"Axes down, and I'll think about forgiving you!",
+"You think we're soft?! Did they say soft?!",
+"My fingers went blue up north! I've never forgiven the place!",
+"Your jarl wants land?! Your jarl can ask!",
+"Over here, big beard! Whichever of you has one!",
+"You'd sing about this, wouldn't you?! Spell my name properly!",
+"Duck when they throw those axes! DUCK! Like that!",
+"I've had a cold all week, and now northerners!"
 ]
 },
 "foes/Western Kingdom": {
 "man": [
 "Peasant?! Which knight said peasant?!",
 "Duels at dawn, knights?! I've forgotten why by dawn! Now!",
-"Hiding at the back, archers?! Come and face me!"
+"Hiding at the back, archers?! Come and face me!",
+"Kneel?! Me?! To you?! Ha!",
+"Is there any honour in robbing us of our road?! Well?!",
+"Who's your lord?! I've got a complaint for your lord!",
+"Foot soldiers! They don't even thank you, do they?!",
+"No, I won't wait for your trumpet!",
+"If an arrow hits my friends, I'm climbing your castle!",
+"I stepped off the road for a knight! Into a ditch! Never again!"
 ],
 "woman": [
 "Don't you my lady me, sir knight!",
 "You've got castles, and you're out here bothering us?!",
-"Say pardon, and we'll forget it!"
+"Say pardon, and we'll forget it!",
+"Bow?! I'll give you a bow, knight!",
+"You call this chivalry?! I call it bullying!",
+"Don't you read me a list of titles!",
+"Born in a big bed, were you?! Good for you!",
+"I curtsied to a duke and he yawned! I'm still raging!",
+"Which of you nobles ever carried your own bag?!",
+"Get off that high horse! If you've got one!"
 ]
 },
 "foes/Eastern Empire": {
 "man": [
 "My teacher said count to ten! I got to three!",
 "They wanted me quiet like you, as a boy! Ha!",
-"Does nothing bother you lot?! Nothing at all?!"
+"Does nothing bother you lot?! Nothing at all?!",
+"Blink! Scratch your nose! Do something!",
+"I'm sweating, and they're not even breathing hard!",
+"Don't you nod at me like a schoolmaster!",
+"I bet you fold your socks! I bet you do!",
+"Fine, I'm a mess! I'm a mess who's coming for you!",
+"Your Empire fined me for noise! NOISE!",
+"How long do we just stand here?! I can't stand it!"
 ],
 "woman": [
 "I practised being calm all morning! Now look!",
 "Did that guard just tut at me?! I heard a tut!",
-"Go on, lose your temper! It'll do you good!"
+"Go on, lose your temper! It'll do you good!",
+"Say something rude! Anything! I need something to go on!",
+"You think I've got no discipline?! I got up early!",
+"I got sent out of an Empire teahouse! For laughing!",
+"I'll be the one thing you didn't practise for!",
+"One of you yell back! Please! I feel ridiculous!",
+"Your Empire made me queue four hours for a stamp! FOUR!",
+"So neat! So tidy! I want to mess up that whole row!"
 ]
 },
 "foes/Southern Isles": {
 "man": [
 "Was that joke about me, islanders?! Tell it again! Slowly!",
 "Point that harpoon somewhere else! I'm not a tuna!",
-"Where do you stamp off to on a boat?!"
+"Where do you stamp off to on a boat?!",
+"Put that curved thing away before I bend it straight!",
+"You robbed a ferry I was on! I want my hat!",
+"Don't you slap your knee at me, sailor!",
+"All that lovely sun, and you come here to rob us?!",
+"Who's your captain?! Is it you?! Is it YOU?!",
+"You're not hauling my friends off to any ship!",
+"Stand still! This isn't a deck! Why are you swaying?!"
 ],
 "woman": [
 "Was that a wink, sailor?! Do it again! I dare you!",
 "I like you lot! Why are you making me do this?!",
-"You call that loud, islanders?! I'll show you loud!"
+"You call that loud, islanders?! I'll show you loud!",
+"Landlubber?! Who are you calling landlubber?!",
+"I'm not your darling, sailor! I'm not anybody's darling!",
+"Get your raiding hands off our things!",
+"I loved an Isles song! You've spoiled it for me!",
+"Somebody owes me for a bad crab! Was it you, islanders?!",
+"Your islands are warm! Why would you ever leave?!",
+"You smile while you rob folk! It makes me wild!"
 ]
 },
 "foes/Wolfkin Tribes": {
 "man": [
 "Cover your ears, wolves! I'm about to shout!",
 "Don't you lot howl at me! I've had no sleep!",
-"Who are you sniffing at?! I washed!"
+"Who are you sniffing at?! I washed!",
+"I'm not prey! Look at me! Is this prey?!",
+"You've been following us! How long?! HOW LONG?!",
+"Fetch?! Nobody said fetch! I never said fetch!",
+"Yes, my heart's going fast! Quit listening to it!",
+"Who's the head wolf?! I want the head wolf!",
+"They're circling! I can't bear being circled!",
+"I eat alone when I'm in a mood! You lot never do?!"
 ],
 "woman": [
 "Where's my pack?! Get over here, you lot!",
 "All of you at me together?! Fine! Good!",
-"Nobody pull their tails! That's just rude! Hit them properly!"
+"Nobody pull their tails! That's just rude! Hit them properly!",
+"Can you smell how cross I am, wolfkin?! Good!",
+"Sheepdogs run from me! You'd better think about that, wolves!",
+"You hurt one of mine, I hurt all of yours!",
+"Get your noses out of our camp!",
+"A wolfkin beat me in a race! I want another go!",
+"Was that a growl or a word?! Say it properly!",
+"Somebody watch my back! They'll come from behind, wolves do!"
 ]
 },
 "foes/Catfolk Bazaar": {
 "man": [
 "Your bazaar sold me a lame mule! I want my money!",
 "Everything has a price?! How much for an apology?!",
-"Touch my purse, cat! I dare you!"
+"Touch my purse, cat! I dare you!",
+"I can't see where they're all looking! Cats! Ugh!",
+"Don't you stretch and yawn at me!",
+"What do you mean, what am I worth?! Plenty!",
+"Get down from wherever you are, you sneaky cats!",
+"My ring's gone! No, it's here! DON'T LAUGH!",
+"Somebody hired you to knife us?! I want to know who!",
+"Nobody sells my friends out! Not for any price!"
 ],
 "woman": [
 "I haggled two hours with a cat! I paid more!",
 "Purr at me and you're finished!",
-"No creeping! Walk up to me like normal people!"
+"No creeping! Walk up to me like normal people!",
+"You cheated me on a rug, cat! It fell apart!",
+"Is that smile for sale too?! I don't want it!",
+"I said no thank you at your stall! Three times!",
+"Slow down and face me, you slippery cat!",
+"Knives behind your backs! I know it! Hands out, cats!",
+"Take that price off my head! Who put a price on me?!",
+"Say what you want, cat! No hints! I can't bear hints!"
 ]
 },
 "foes/Elven Woods": {
 "man": [
 "Raise one eyebrow at me, elf! Just one!",
 "I'm not too loud! You're too quiet!",
-"Did I wake your trees?! Good! Morning, trees!"
+"Did I wake your trees?! Good! Morning, trees!",
+"I sat on a log! A LOG! Is that a crime here?!",
+"Don't sigh like that! I'm not a muddy boot!",
+"Was that a warning arrow?! Warn me with words!",
+"I'm young! So what?! I've still got a point, elf!",
+"Your woods scratched my face! Who do I see about that?!",
+"Say it in our language! I know it was rude!",
+"Hit my friends and I'll learn to climb trees!"
 ],
 "woman": [
 "Very graceful! I fell over my own feet this morning! Happy?!",
 "You've had centuries to learn to say hello!",
-"One arrow near my ear and I'm coming over there!"
+"One arrow near my ear and I'm coming over there!",
+"Did you just look at my boots?! Elf, did you?!",
+"Get off your branch and say it down here!",
+"I picked one mushroom! You can have it back!",
+"How can anybody that pretty be that rude?!",
+"An elf corrected my grammar! In front of everyone!",
+"You don't own the shade, elves! I was hot!",
+"Heads in! Arrows! I'll be raging if you get hit!"
 ]
 },
 "foes/Dragon Throne": {
 "man": [
 "I'm not shouting because you've got horns! I shout at everyone!",
 "Does your lord yell at you?! Tell them I said stop!",
-"Nobody breathe on me! I'm hot enough already!"
+"Nobody breathe on me! I'm hot enough already!",
+"Who are you snorting at, scale face?!",
+"Don't you rattle your scales at me!",
+"Your lord's got a hoard, and my roof leaked! How's that fair?!",
+"Move over, dragonkin! You're blocking the whole world!",
+"Does your lord even say thank you?! They should!",
+"I called a dragonkin a lizard! I meant it, too!",
+"They're huge! Good! I can't miss!"
 ],
 "woman": [
 "Get your lord out here! I want a word!",
 "Big, are you?! Well, I'm in a mood!",
-"If my eyes water, it's smoke! Nobody comfort me!"
+"If my eyes water, it's smoke! Nobody comfort me!",
+"Thief?! Did that dragonkin call me a thief?!",
+"You'd die for somebody's pile of coins?! That makes me furious!",
+"Steam all you like! I've been steaming since breakfast!",
+"Your lord can sit on a pin!",
+"Stand aside! I've asked nicely! That was nicely, dragonkin!",
+"I served a rich man too! He counted the spoons!",
+"Get under their arms, squad! And mind the tails!"
 ]
 },
 "foes/Orc Horde": {
 "man": [
 "Little man?! Which orc said little man?!",
 "I was shouting first! Wait your turn, orc!",
-"Take my supper and see what happens! Go on!"
+"Take my supper and see what happens! Go on!",
+"You take and take! Did nobody ever smack your hand, orc?!",
+"That's ours! Whatever you're after, it's OURS!",
+"Yes, you're strong! Do you want a medal?!",
+"An orc sat on my lute! I'd only just tuned it!",
+"Laugh at my friends and I'll knock your tusks out!",
+"Get your great feet off our road!",
+"I'm coming for the biggest! Nobody talk me out of it!"
 ],
 "woman": [
 "Pick me up and I'll never forgive you!",
 "Don't go easy on me, orcs! I'd hate that!",
-"Nobody pushes in front of me! Nobody!"
+"Nobody pushes in front of me! Nobody!",
+"Did that orc just pat the ground?! I'm not a dog!",
+"You ate a whole farm's winter, orcs! They cried!",
+"Weak?! Who said weak?! Was it you, tusks?!",
+"I carried sacks with an orc! I carried MORE!",
+"Trample my friends and I'll haunt your whole Horde!",
+"Ask! Is it so hard to ask, you great thieving brutes?!",
+"Bigger doesn't mean you go first, orc! Who taught you that?!"
 ]
 },
 "boss/Bandits": {

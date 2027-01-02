@@ -6,7 +6,8 @@ namespace Misfits.Game.Kit.Pieces;
 /// <summary>What a press on a button means. A deed is what the box or page is for; a loss can't be taken back.</summary>
 public enum Deed { Plain, Main, Loss }
 
-public enum ButtonSize { Small = 46, Usual = 58, Large = 68 }
+/// <summary>How high it is. Onward: only by <see cref="Pieces.Onward"/>.</summary>
+public enum ButtonSize { Small = 46, Usual = 58, Large = 68, Onward = 96 }
 
 /// <summary>The one button of the game (points 3713, 4247): words that name the deed, on a drawn frame; with an icon before them and a price behind them if it has any.</summary>
 public sealed partial class WordButton : Pressable
@@ -26,10 +27,13 @@ public sealed partial class WordButton : Pressable
     public WordButton(KitTools kit, Line words, Action does, Deed deed = Deed.Plain, ButtonSize size = ButtonSize.Usual, string? icon = null, (string Icon, Amount HowMuch)? price = null) : base(kit, does)
     {
         (_deed, _high) = (deed, (float)size);
-        TextSize letters = size == ButtonSize.Small ? TextSize.Plain : TextSize.Strong;
+        TextSize letters = size switch { ButtonSize.Small => TextSize.Plain, ButtonSize.Usual => TextSize.Strong, ButtonSize.Large => TextSize.Heading, _ => TextSize.Title };
+        // The big ones are signs (point 4465).
+        bool isSign = size >= ButtonSize.Large;
+        Weight weight = isSign ? Weight.Heavy : Weight.Bold;
         string says = kit.Book.Say(words);
-        float high = (float)size, wide = Words.WidthOf(says, letters, Weight.Bold);
-        _words = new(says, letters, Weight.Bold) { Align = HorizontalAlignment.Center, GivesWay = true, Least = LeastLetters, SizeFlagsHorizontal = SizeFlags.ExpandFill, SizeFlagsStretchRatio = 1 };
+        float high = (float)size, wide = Words.WidthOf(says, letters, weight, isSign);
+        _words = new(says, letters, weight) { IsSign = isSign, Align = HorizontalAlignment.Center, GivesWay = true, Least = LeastLetters, SizeFlagsHorizontal = SizeFlags.ExpandFill, SizeFlagsStretchRatio = 1 };
         _inside.AddThemeConstantOverride("separation", 10);
         if (icon is not null)
         {

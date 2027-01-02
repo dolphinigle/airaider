@@ -67,7 +67,7 @@ internal sealed partial class SideDrawer(KitTools kit, Playing playing, Func<Key
         AddChild(new SignButton(kit, "cross", Line.Of("kit/close"), closes) { Position = new(Size.X - Edge - CloseSide, 9), Size = new(CloseSide, CloseSide) });
     }
 
-    private void Title(Line says, Rect2 where) => AddChild(new Words(kit, says, TextSize.Heading, Weight.Heavy) { GivesWay = true, Position = where.Position + new Vector2(6, 0), Size = where.Size });
+    private void Title(Line says, Rect2 where) => AddChild(new Words(kit, says, TextSize.Heading, Weight.Heavy) { IsSign = true, GivesWay = true, Position = where.Position + new Vector2(6, 0), Size = where.Size });
 
     private void People(Rect2 head)
     {

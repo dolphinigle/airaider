@@ -851,432 +851,936 @@
 "man": [
 "Rob me after! I'll be buying the drinks!",
 "Don't you dare run off! We've only just met!",
-"Come on, knock my teeth loose!"
+"Come on, knock my teeth loose!",
+"If you're hungry, say so! We'll eat after!",
+"No sneaking up behind me! Fronts only!",
+"Who taught you to fight? Come and show me!",
+"Want my purse? Win it off me fairly!",
+"Ha! You picked the wrong road! Or the best one!",
+"Robbers, I'll trade you my purse for one good wallop!",
+"Will you show me your best ambush? I love surprises!"
 ],
 "woman": [
 "Ha! What a fine rough bunch! I'd drink with them!",
 "You at the back! Come up here with me!",
-"I'd make a terrible bandit. Far too loud!"
+"I'd make a terrible bandit. Far too loud!",
+"Ha! Robbing me? You'll have to hold me down!",
+"Anybody fancy wrestling me for the road?",
+"I fought some bandits once. Ten! No, twenty!",
+"You must get bored, waiting about in ditches!",
+"Don't go easy, or I'll be insulted!",
+"Squad, leave them fit to laugh about it after!",
+"Don't send me your weakest! I want your best!"
 ]
 },
 "foes/Beasts": {
 "man": [
 "Ha! Biting's cheating, but I'll allow it!",
 "Such a pity I can't buy them a beer.",
-"Come on, you beauties! Knock me flat!"
+"Come on, you beauties! Knock me flat!",
+"I wrestled a bear once. Big as a barn!",
+"Would they like a scratch behind the ears, after?",
+"Mind my fingers! I need those for punching!",
+"Come and wrestle, you wild rascals!",
+"No hard feelings, whichever of you bites me!",
+"I'll praise them anyway, even if they can't understand!",
+"I want to hug one. Just one!"
 ],
 "woman": [
 "Easy now... no, don't be easy! Charge me!",
 "Ha! Nobody's warned them to be gentle with me!",
-"I'll have a bite to show off tonight!"
+"I'll have a bite to show off tonight!",
+"Ha! Teeth against fists! I like that!",
+"They'll fight for each other. Good beasts!",
+"I feel bad, hitting something I can't make up with.",
+"Somebody pull me out if they pile on!",
+"I'll grab one round the neck and hang on!",
+"A goat flattened me once. Best day of that summer!",
+"Do they ever scrap just for fun, I wonder?"
 ]
 },
 "foes/Celestials": {
 "man": [
 "Ha! Come down here and thump me properly!",
 "I've never been punched by heaven before!",
-"Cheer up, you shiny lot! It's a brawl!"
+"Cheer up, you shiny lot! It's a brawl!",
+"Come on, angels! Get your hands dirty!",
+"Ha! I'll be telling this one until I'm ninety!",
+"You're the guests! You take the first swing!",
+"I prayed for a good fight only last night!",
+"They need a hug, those angels. A hard one!",
+"No flapping off halfway through, you hear?",
+"If they fly up, somebody throw me!"
 ],
 "woman": [
 "Are you allowed to enjoy this? I hope so!",
 "Ha! Heaven sent a whole gang for me!",
-"Watch the wings. I bet they wallop!"
+"Watch the wings. I bet they wallop!",
+"Judge me after the fight, not before!",
+"Was it my singing? Is that why you came down?",
+"I do hope heaven's got room for brawlers.",
+"There'll be feathers everywhere! Mouths shut, squad!",
+"Ha! Mind your manners, squad! Then clobber them!",
+"I'm nervous. Me! Quick, somebody thump my arm!",
+"You're in the right? Fine! Fight me anyway!"
 ]
 },
 "foes/Constructs": {
 "man": [
 "Punching metal! Oh, my poor knuckles! Ha!",
 "Give me a good clang, you tin beauties!",
-"I'll miss the swearing. Machines never swear at you."
+"I'll miss the swearing. Machines never swear at you.",
+"Ha! I fought an anvil once! I lost!",
+"They won't remember me tomorrow. That's a bit sad.",
+"Who do I congratulate when one lands a good punch?",
+"I hope it doesn't hurt them. Does it?",
+"Go for the elbows and knees, same as anybody!",
+"I'll wrestle one! Watch your toes when it drops!",
+"Go on, tin fists! Surprise me!"
 ],
 "woman": [
 "Ha! They won't say sorry for hitting me! Wonderful!",
 "What do they drink, oil? I'll find them some!",
-"Big swings, you lot! Make them rattle!"
+"Big swings, you lot! Make them rattle!",
+"Ha! At last, something I can't bruise!",
+"How do I tell if they're enjoying it?",
+"No headbutts today. Oh, I'll probably do one!",
+"Could somebody build me one for practice?",
+"Wake up in there! Oh. Nobody's in there.",
+"Come on, clockwork! I'll wear you out!",
+"Shout at me, squad! Those things won't!"
 ]
 },
 "foes/Cultists": {
 "man": [
 "Ha! Roll those sleeves up, you gloomy lot!",
 "Less praying, more punching!",
-"I bet there's a cracking right hook under those robes."
+"I bet there's a cracking right hook under those robes.",
+"Does your god like a good scrap? Mine would!",
+"Who scared you into all this? I'll hit them too!",
+"Look me in the eye when you hit me!",
+"Come brawling with me instead! You'd sleep better!",
+"No curses! Fists only!",
+"I bet nobody's hugged them in years.",
+"Get in there, squad, before they start preaching!"
 ],
 "woman": [
 "Don't mumble at me! Roar!",
 "I'd last one day in a cult. All that whispering!",
-"Ha! I'll knock some cheer into you, you poor souls!"
+"Ha! I'll knock some cheer into you, you poor souls!",
+"Ha! Pray for hard heads! You'll need them!",
+"Which of you does the sacrificing? Come and try me!",
+"Try tying me to an altar! I kick!",
+"Pick on folk who hit back! Pick on me!",
+"Make a racket, squad! They'll hate that!",
+"Show me what your dark god taught you!",
+"I'll shake their hands after, curses or not!"
 ]
 },
 "foes/Demons": {
 "man": [
 "Ha! What shoulders! Put me in the middle!",
 "Save me the one with the biggest horns!",
-"Hit me like you mean it, you lovely brutes!"
+"Hit me like you mean it, you lovely brutes!",
+"Is it true you brawl all day down there?",
+"I'd visit down below, just for the fights!",
+"Nobody steal my demon! Get your own!",
+"I'll be black and blue tomorrow. I can't wait!",
+"Arm wrestle first? No? Straight to it, then!",
+"Get in close, squad! Hug them round the middle!",
+"Come on, demons! Both fists!"
 ],
 "woman": [
 "Demons! Oh, I can't keep my feet still!",
 "Finally, someone who isn't worried about breaking me!",
-"Horns down! I'll headbutt you right back!"
+"Horns down! I'll headbutt you right back!",
+"Ha! People say I fight like one of you!",
+"Those are proper arms! Swing them at me!",
+"Who's the strongest down below? Did they come?",
+"If I go flying past, just throw me back!",
+"They said I'd meet my match. I hope so!",
+"Let's see which of us tires first, demons!",
+"We should do this every week, demons!"
 ]
 },
 "foes/Devils": {
 "man": [
 "Ha! No contracts! Just punch me on the nose!",
 "Stop bowing and put your fists up!",
-"I'll shake on it after I've flattened you!"
+"I'll shake on it after I've flattened you!",
+"Whatever they promise you, squad, I'm better company!",
+"No tricks! Hit me where I can see it!",
+"Too late, devils! I lost my soul at cards!",
+"You can't bribe me. I'd do this for nothing!",
+"Make them cross, squad! Then they'll fight honestly!",
+"Too many long words! Where's the first punch?",
+"I'll hit whichever devil talks the most!"
 ],
 "woman": [
 "Ha! Here's my bargain. You swing, then I swing!",
 "All this politeness makes me itch. Can we start?",
-"If one of them calls me madam, I'll burst!"
+"If one of them calls me madam, I'll burst!",
+"What'll you take for one free punch?",
+"Offer me a rematch! That's all I ever want!",
+"Ha! You can't trick me! I'm not listening!",
+"Don't flatter me, devils! Well... praise my right hook!",
+"If I agree to anything, somebody tread on my foot!",
+"Will you fight fair? Promise? No, don't promise!",
+"They've never had an honest thumping. Poor things!"
 ]
 },
 "foes/Dragons": {
 "man": [
 "Ha! I'm going to punch a dragon!",
 "Right on the snout, that's where I'm aiming!",
-"Is that your breath? I've smelled worse in taverns!"
+"Is that your breath? I've smelled worse in taverns!",
+"By tomorrow it'll be forty dragons! Back me up!",
+"Can you wrestle a dragon? I'm going to try!",
+"Goodbye, eyebrows! It's been grand!",
+"No fire until I've had one good swing!",
+"Form a line, scaly ones! Everybody gets a turn!",
+"I'll grab a tail! Somebody grab me!",
+"Good thick scales! I'll have to hit harder!"
 ],
 "woman": [
 "Roar at me, dragon! I'll roar back!",
 "I want a dragon bite. Just a small one!",
-"Ha! Do dragons like having their backs slapped?"
+"Ha! Do dragons like having their backs slapped?",
+"Spread out, squad! I'll be the loud one!",
+"Give me a scar I can brag about, dragon!",
+"Bit of fire? Good! It'll warm my sore shoulder!",
+"Somebody remember this properly! I'll only exaggerate!",
+"Do you dragons ever brawl among yourselves?",
+"Fire's not fair! Claws, though, claws are fine!",
+"Oh, you gorgeous lizards! Come and get me!"
 ]
 },
 "foes/Eldritch": {
 "man": [
 "Ha! So many arms! Hit me with all of them!",
 "Where's your chin? I can't find a chin!",
-"Ugh, my head! And I haven't even been drinking!"
+"Ugh, my head! And I haven't even been drinking!",
+"Ha! I'll hug one and hope it's got ribs!",
+"I don't like this. Somebody slap my back!",
+"Which eye do I blacken first?",
+"However will I tell this one at the tavern?",
+"Sing something, squad! Loud! It'll clear our heads!",
+"Do they know what a fight is? I'll show them!",
+"Squeeze me, would you? I squeeze back!"
 ],
 "woman": [
 "Which bit do I slap when it fights well?",
 "I'll watch my boots and swing. Stand clear!",
-"Come such a long way? Let's make it worth it!"
+"Come such a long way? Let's make it worth it!",
+"Ha! I won't even have to stretch this story!",
+"My ears are ringing, and nobody's hit me yet!",
+"Something's wrong. I don't feel like laughing.",
+"Are you angry? I honestly can't tell!",
+"I've had worse headaches from headbutts! In we go!",
+"Grab my leg and I'll bite you!",
+"I wrestled an eel once. The eel won!"
 ]
 },
 "foes/Ensorcelled thralls": {
 "man": [
 "Sorry about this! Drinks are on me when you wake!",
 "Small punches, everyone! They never asked for this!",
-"I haven't hit that enchanter yet, so I don't like them!"
+"I haven't hit that enchanter yet, so I don't like them!",
+"Can you hear me in there? I'm shouting loud enough!",
+"I'll hold one down. Gently. I can do gently!",
+"If they can't walk after, I'll carry them.",
+"Wake up! You're missing your own fight!",
+"It's only me, poor souls! I'll be as soft as I can!",
+"My hands feel too big for this job.",
+"I want to hear you laugh with your own voices!"
 ],
 "woman": [
 "No cheering for this one, you lot.",
 "Fighting's meant to be fun. Who'd force them into it?",
-"Come and fight me properly when you're yourselves again!"
+"Come and fight me properly when you're yourselves again!",
+"Swing at me, you poor loves! I can take it!",
+"A good knock woke me up once. Let's try!",
+"I bet they're good fun on a normal day.",
+"I hate this. Me, hating a fight!",
+"You're still in there! Kick and scream, my loves!",
+"I've never pulled a swing before. I'm learning today!",
+"Whoever did this to them had better hide from me!"
 ]
 },
 "foes/Fae": {
 "man": [
 "Ha! I know a game! It's called thumping!",
 "No riddles, please! Just punch me!",
-"You like dancing? Come and dance with me!"
+"You like dancing? Come and dance with me!",
+"Ha! Trick me all you like! I fall for everything!",
+"If I vanish, I'm at their party. Come and fetch me!",
+"Turn me into something with big fists!",
+"Stand still so I can hit you! Please!",
+"Has nobody ever knocked you over? It'd do you good!",
+"I'm scared of squashing the little ones!",
+"Let's play who falls over first!"
 ],
 "woman": [
 "If I start skipping, somebody slap me.",
 "Fairy games? I always get sent off for roughness!",
-"They look delicate. So do I, asleep! Watch them!"
+"They look delicate. So do I, asleep! Watch them!",
+"Ha! I cheat too, fairies! I kick!",
+"Is that one real? I'll hit it and see!",
+"Don't you magic me dainty! Anything but that!",
+"Steal me away? I'd break all your furniture!",
+"You want fun? I'm the best fun there is!",
+"Don't tell them your names, squad! Give them mine!",
+"Tease me, then! But you take a punch after!"
 ]
 },
 "foes/Gargoyles": {
 "man": [
 "Ha! Stone chins! This is going to sting!",
 "Stood still for years? Come on, have a stretch!",
-"What a grand ugly mug! Give us a grin!"
+"What a grand ugly mug! Give us a grin!",
+"Ha! I punched a church wall once. Nearly had it!",
+"Somebody's going to want those back on their roof.",
+"Who's got a hammer? My knuckles are begging!",
+"Do statues bruise? Let's have a look!",
+"I'll hug one till it crumbles!",
+"All those years standing about without a brawl! Poor things!",
+"Hit me, stone fists! Hard as you can!"
 ],
 "woman": [
 "Ha! Stone head against mine! Let's find out!",
 "You came alive for a fight? I would too!",
-"I'll be spitting gravel all night. Come on!"
+"I'll be spitting gravel all night. Come on!",
+"Ha! Somebody's finally carved me a good opponent!",
+"They say I'm thick as a wall. Let's compare!",
+"I'll feel this in my elbows for weeks!",
+"Don't you turn back to stone halfway through!",
+"No more pigeons for you! You've got me now!",
+"Oh, they'll hit heavy! I love heavy!",
+"You're stiff! Swing from the hips, like me!"
 ]
 },
 "foes/Ghosts": {
 "man": [
 "How do I slap a back I can see through?",
 "Ha! Did you die brawling? Good for you!",
-"My fist had better not go straight through."
+"My fist had better not go straight through.",
+"Ha! Boo yourself! Come closer and say it!",
+"Who left you so restless? I'll go and thump them!",
+"Wail from the belly, ghosts! Let it out!",
+"If one goes right through me, will it tickle?",
+"I owe a dead man a rematch. Is he here?",
+"Leave my squad be, ghosts! Haunt me instead!",
+"One last brawl, then off to your rest, ghosts!"
 ],
 "woman": [
 "How do I know if I've hurt a ghost?",
 "Ha! They wail nearly as loud as I sing!",
-"Dead, and still up for a scrap? Good!"
+"Dead, and still up for a scrap? Good!",
+"Ha! I'm haunting every tavern when I go!",
+"Don't you go vanishing when it's my turn!",
+"Did nobody give you a proper send-off? We will!",
+"I tackled a ghost once. It was the miller!",
+"Ha! My teeth are chattering, and I'm grinning anyway!",
+"Which of you ghosts throws the furniture? I want you!",
+"Is it dull, being dead? Come and have a tussle!"
 ]
 },
 "foes/Golems": {
 "man": [
 "I always lifted the biggest stone at the fair. Watch!",
 "Somebody built those fists beautifully! I must try one!",
-"Swing away, you great lump!"
+"Swing away, you great lump!",
+"Ha! I get to be the little one today!",
+"You lot take the arms! I'll tackle the legs!",
+"Does your maker let you out to play, golem?",
+"I wrestled a millstone once. We rolled for miles!",
+"Which rune makes you hit harder? Leave that one on!",
+"You can't boast, golem, so I'll boast for you!",
+"What a size! Oh, I'm giddy!"
 ],
 "woman": [
 "Pick me up and throw me, golem! Go on!",
 "Ha! Finally, somebody I can't knock over by accident!",
-"They never tire? We'll be here till supper! Wonderful!"
+"They never tire? We'll be here till supper! Wonderful!",
+"Ha! Look at the size of my dance partners!",
+"I'll climb one and box its ears!",
+"Did they order you to flatten me? Well, try!",
+"I'd love to arm wrestle whoever made you!",
+"People always say be careful. Golems never do!",
+"When one topples, I'm shouting timber! Nobody else!",
+"Do you like your work, golem? I love mine!"
 ]
 },
 "foes/Greenskins": {
 "man": [
 "Ha! My favourites! Did you bring the beer?",
 "Oh, what a din! I feel right at home!",
-"You lot! Losers pay for the barrel!"
+"You lot! Losers pay for the barrel!",
+"Ha! Biting, kicking, anything goes, greenskins!",
+"Louder, orcs! They can't hear you back home!",
+"No hiding behind the orcs, goblins! I want you too!",
+"I'd have made a good orc! Everybody says so!",
+"Headbutts first, orcs! It's only manners!",
+"Any orc who drops me gets a kiss!",
+"Oh, I've missed you lot!"
 ],
 "woman": [
 "Orcs never fuss over my bruises. I like that!",
 "Pile on, goblins! I can take ten!",
-"Will somebody teach me an orc song later?"
+"Will somebody teach me an orc song later?",
+"Ha! It's just like a wedding back home!",
+"A goblin under each arm! That's my plan!",
+"Orcs don't hold grudges. Nor do I!",
+"Leave some orcs for me, squad! Don't be greedy!",
+"Ha! I've been saving this headbutt for an orc!",
+"Goblins, climb on! I'll give you a ride you'll remember!",
+"I hope there's an orc here who can lift me!"
 ]
 },
 "foes/Inquisitors": {
 "man": [
 "Guilty! I started that brawl, and the other one!",
 "Ha! Loosen up, you lot, and take a swing!",
-"Have a drink with me, then judge me!"
+"Have a drink with me, then judge me!",
+"Ha! I'm loud, I'm rude, and I'm not sorry!",
+"Light your bonfire, hunters! I'll bring the sausages!",
+"Who told you everybody's wicked? I like everybody!",
+"I'd confess to anything for a good supper!",
+"You've got us wrong, but swing hard anyway!",
+"I knew a witch once. Terrific left hook!",
+"Stop hunting witches and wrestle me!"
 ],
 "woman": [
 "Ha! Me, a witch? I can't sit still for spells!",
 "When did you last have any fun, hunter?",
-"You'd be good company without all that judging!"
+"You'd be good company without all that judging!",
+"Ha! I was guilty before breakfast!",
+"Never mind your witch tests! Test my grip!",
+"I got blamed for every broken window. Quite right, too!",
+"Anybody you've locked up, I'm letting out!",
+"They burn people. I'm hitting harder today.",
+"Poor witch hunters. I bet nobody invites you anywhere!",
+"Dunk me in a pond and I'll pull you in!"
 ]
 },
 "foes/Insects": {
 "man": [
 "Ha! Which leg do you punch with?",
 "I've swatted your little cousins! Come and get me back!",
-"They don't even grunt when you thump them. Shame!"
+"They don't even grunt when you thump them. Shame!",
+"Ha! Nip me, you whopping great bugs!",
+"Flip one over and it's mine!",
+"Something small bit me last week. Was that yours?",
+"Do they crunch? I do hope they crunch!",
+"If they web me up, roll me at them!",
+"Bugs this big! What do they eat? Us?",
+"Buzz, hiss, do something! I like a noisy opponent!"
 ],
 "woman": [
 "Me, scared of spiders? I'm excited!",
 "If one gets on my back, pick it off!",
-"Ha! Legs everywhere! Go on, trip me up!"
+"Ha! Legs everywhere! Go on, trip me up!",
+"Ha! I don't even have to stoop to swat these!",
+"Scream if it helps, squad! I'm going to!",
+"I'm riding one! Nobody talk me out of it!",
+"Come on, creepers, bowl me over!",
+"A wasp once chased me into a river. Your turn!",
+"Ha! How many boots would it take to kick me back?",
+"Oh, I've got shivers! Big bugs give me lovely shivers!"
 ]
 },
 "foes/Mermen": {
 "man": [
 "Ha! Sailors punch well. Show me you're better!",
 "Come on, slap me with a fin!",
-"Do you have taverns down there? Take me after!"
+"Do you have taverns down there? Take me after!",
+"No dragging me under until I've landed one!",
+"I arm wrestled a fisherman once. It took two days!",
+"Can you get a good swing underwater? I've always wondered!",
+"Teach me to shout underwater, would you?",
+"Catch me in a net and I'll thrash!",
+"I'll smell of fish for weeks! Worth it!",
+"Bring the whole tide, you lot!"
 ],
 "woman": [
 "Ha! I flattened a ship's crew! Your turn, fishes!",
 "All that swimming! They must be strong as oxen!",
-"How do I spot a bruise under scales?"
+"How do I spot a bruise under scales?",
+"Ha! I've wrestled wet pigs! I'm ready for you!",
+"Are you cross about the fishing? Say so!",
+"I'll throw you back in, don't worry!",
+"How do you say well done in fish?",
+"I love the sea! It knocks me flat every time!",
+"Can you breathe all right up here? Good! No excuses!",
+"Come at me like a storm, sea folk!"
 ]
 },
 "foes/Plants": {
 "man": [
 "Go on, grab me! Best grip wins!",
 "Which side's your back, bush? I owe it a slap!",
-"I've been thrown into hedges. Never by one!"
+"I've been thrown into hedges. Never by one!",
+"Ha! I'm getting roughed up by a garden!",
+"Who watered you lot? Well done them!",
+"Bite me, go on! I taste of onions!",
+"Somebody'll be picking thorns out of me all night!",
+"No roots to hold you back? Then come here!",
+"Can you hear me, leaves? I said come on!",
+"Grab any vine you see, squad, and heave!"
 ],
 "woman": [
 "Ha! A flower that bites! Now I like flowers!",
 "Who do I toast with when I've beaten a bush?",
-"Come on, thorns, hug me properly!"
+"Come on, thorns, hug me properly!",
+"Ha! I kill every plant I touch! Usually by accident!",
+"You're prickly! So was my first captain!",
+"Smack me with a branch! Put your trunk into it!",
+"Shake their leaves off!",
+"Will you grow back? I hope so! I'd come again!",
+"If it swallows my arm, pull the rest of me!",
+"Nobody praises weeds. Well, I think you're strong!"
 ]
 },
 "foes/Skeletons": {
 "man": [
 "No bellies to thump! Where do I start?",
 "Stubborn old bones! I like that in a fighter!",
-"I wish I'd met you lot alive."
+"I wish I'd met you lot alive.",
+"Ha! You'll rattle when I hug you!",
+"Did you win your last battle, old soldiers?",
+"I'll try not to lose any of your bits!",
+"No eyes to blacken! What am I meant to do?",
+"Who beat you, soldiers? I'd love to meet them!",
+"I've broken most of mine too, bony ones!",
+"Keep your heads on, you lot! I mean it!"
 ],
 "woman": [
 "I hope I'm still swinging when I'm all bones.",
 "Mind your knuckles, they're all elbows!",
-"Which of you bony lot was the loud one?"
+"Which of you bony lot was the loud one?",
+"Ha! Dead, and you still turned up! Good soldiers!",
+"No middle to squeeze! How do I hug that?",
+"You go for the shins! I'll take the skulls!",
+"Does it hurt, with no skin on?",
+"A skeleton broke my arm once. Good clean break!",
+"Oh, what a clatter this'll make!",
+"I hope somebody drank to you, old soldiers."
 ]
 },
 "foes/Slavers": {
 "man": [
 "Ha! No chain's holding me, you rotten lot!",
 "I'm not enjoying this one. Let's be quick.",
-"Let go whoever you've caught, then come at me!"
+"Let go whoever you've caught, then come at me!",
+"Pick on me, you cowards! I'm worth ten!",
+"I shake everybody's hand. I won't shake yours.",
+"I never hated anybody's trade until yours.",
+"Keys! Who's got the keys? Hand them over!",
+"You'll get no slap on the back from me.",
+"I shared supper with a runaway once. This is for them!",
+"Ha! Grab me! Please! Just get close enough!"
 ],
 "woman": [
 "I've liked everyone I ever hit. You're making it hard.",
 "Ha! Try and sell me! I'd wreck your whole market!",
-"No ale with this lot later. Not one cup."
+"No ale with this lot later. Not one cup.",
+"Nobody from this squad gets sold! Nobody!",
+"I'm in a temper! I'm never in a temper!",
+"Who taught you that folk were for selling?",
+"Give it up! I'll help you find honest work!",
+"Somebody stop me if I go too far today.",
+"Ha! I'd sooner lose to a rat than to you!",
+"My hands are shaking, slavers. That's not excitement."
 ]
 },
 "foes/Slimes": {
 "man": [
 "I'm headbutting one. Nobody try and stop me!",
 "Ha! My fist's going in and not coming out!",
-"Burnt knuckles tonight! Save me a cold bucket!"
+"Burnt knuckles tonight! Save me a cold bucket!",
+"Have you got any bones in there? One, even?",
+"Swallow things, do you? Swallow this! Both fists!",
+"How do I flatten something that's got no legs?",
+"Shove me back, jelly! Put some weight in it!",
+"A bit of a sting? Good! I like a sting!",
+"Do I slap it or stir it?",
+"Ha! Come here, slime, and give me a squelchy cuddle!"
 ],
 "woman": [
 "I've never thumped a jelly before. I'm so excited!",
 "Ha! Look at it wobble!",
-"Where do I pat it when we're done?"
+"Where do I pat it when we're done?",
+"Ha! I'm going to splash everybody! Sorry now!",
+"Do they bounce? Somebody throw me at one!",
+"I can't get a slime in a headlock! It's maddening!",
+"Burn me a bit, then! I've had hotter soup!",
+"Come on, blobs! Stand up for yourselves!",
+"Do you like being slapped, slime? Jiggle for yes!",
+"My best right hook, wasted on a jelly!"
 ]
 },
 "foes/Soldiers": {
 "man": [
 "You at the back! Don't be shy, come forward!",
 "Good straight backs! I'll slap every one of them later!",
-"Ha! Is there room in that row for me?"
+"Ha! Is there room in that row for me?",
+"Ha! Break ranks! It's much more fun!",
+"Who's your sergeant? I want to be shouted at!",
+"The army wouldn't have me. I hugged the captain!",
+"Forget your drill and swing like you're at home!",
+"Do they let you sing on the march, soldiers?",
+"No hard feelings, soldiers! Orders are orders!",
+"Poor things, I bet they get you up before dawn."
 ],
 "woman": [
 "Don't go easy on me, soldiers. I'd be hurt.",
 "Who's the best brawler in your company? Send them over!",
-"I'd get thrown out of drill for laughing."
+"I'd get thrown out of drill for laughing.",
+"Ha! I'll knock that nice neat line crooked!",
+"Laugh if you want, soldiers! I won't tell your sergeant!",
+"I shared a cell with a soldier once. Lovely singer!",
+"Shields or no shields, I'm coming through!",
+"Which of you joined up for the brawling? Be honest!",
+"One, two, one, two! Now hit me on three!",
+"If you flatten me, soldiers, I want a salute!"
 ]
 },
 "foes/Spirits": {
 "man": [
 "If you're family, spirits, hit me like family!",
 "Shake on it after, old ones?",
-"I've never brawled with a spirit. I'm honoured!"
+"I've never brawled with a spirit. I'm honoured!",
+"Ha! Don't spare me, old ones!",
+"Did I wake you, spirits? I'm always too loud!",
+"Bless my fists first, would you? Then hit me!",
+"Are you the wind that blew me off that roof?",
+"Tell all the ancestors I said hello! Loudly!",
+"Hit me like thunder, old ones!",
+"Will the harvest fail if I win? I'd hate that."
 ],
 "woman": [
 "Can you hit a spirit? Oh, I hope so!",
 "I'll pour some ale on the ground for you, spirits!",
-"Old ones, did you brawl in your day?"
+"Old ones, did you brawl in your day?",
+"Ha! Nature's been trying to flatten me for years!",
+"I don't know the proper prayers. Will a roar do?",
+"Did somebody tread on something sacred? It was probably me.",
+"I was taught to whisper to spirits. I never managed!",
+"Test me, spirits! I want to know I'm strong enough!",
+"Knock me down, old ones, and I'll thank you!",
+"Ha! Pick any shape you like, spirits! I'll wrestle it!"
 ]
 },
 "foes/Tribesmen": {
 "man": [
 "Ha! That's how you shout! Right from the belly!",
 "Is there room at your fire for me after, tribe?",
-"Be nice about them! They've come out to fight us!"
+"Be nice about them! They've come out to fight us!",
+"Did we trample something of yours? Show me with your fists!",
+"Pick your champion, tribe! I'll be ours!",
+"We settled this sort of thing with mud wrestling back home!",
+"I'd guard my supper just as hard, tribe!",
+"Which of you wrestles the bulls? Come here!",
+"A hill tribe adopted me for a week! Best week going!",
+"Throw me out, then! Throw me properly!"
 ],
 "woman": [
 "They called me a wild girl too. Hello, cousins!",
 "Do you dance before a battle, tribe? Teach me!",
-"Ha! No drills, no manners! My sort of crowd!"
+"Ha! No drills, no manners! My sort of crowd!",
+"Ha! I hope you've got a big drum for this!",
+"What would your tribe name somebody who hits like me?",
+"I love people who guard their own!",
+"No creeping through bushes, tribe! Run at me!",
+"I want a scar your tribe would respect!",
+"If I win, I'm staying for the singing!",
+"Your elders would like me! Old people do!"
 ]
 },
 "foes/Vampires": {
 "man": [
 "Knock me down and you can have a sip!",
 "Loosen up, you fancy lot! It's only a scrap!",
-"Ha! Quick, are you? I only need to land one!"
+"Ha! Quick, are you? I only need to land one!",
+"Ha! My blood's half gravy! Help yourselves!",
+"When did you last get a black eye? Which century?",
+"No nibbling from behind! Bite me from the front!",
+"How do I hit somebody that quick? Oh, I'm excited!",
+"Centuries of practice! You must be good!",
+"My blood's pumping already! Sorry, is that rude?",
+"Do you get lonely, living so long? Come and scuffle!"
 ],
 "woman": [
 "So pale! Come here, I'll put some colour in you!",
 "Stand still, you quick beauties!",
-"Ha! Bite me, and I'm biting back!"
+"Ha! Bite me, and I'm biting back!",
+"Ha! I'm going to rumple you, you elegant lot!",
+"I'll be all bruises tonight! Don't waste the blood!",
+"You've had hundreds of years to learn this! Impress me!",
+"No use sneaking up on them. My heart's too loud!",
+"I couldn't live forever if I had to be elegant!",
+"Who's the best brawler you met, in all those years?",
+"Ha! Mind your fangs on me, I'm all gristle!"
 ]
 },
 "foes/Zombies": {
 "man": [
 "That stink hits harder than I do!",
 "Ha! Slow ones! I can say hello to each!",
-"I hope you had good scraps when you were alive."
+"I hope you had good scraps when you were alive.",
+"Ha! I could have a nap between swings!",
+"I hug everybody. I'm not hugging those!",
+"Take your time, rotters! I'll be here!",
+"Let's get them back in the ground, squad. Kindly.",
+"Nothing makes them flinch! I'd love to be like that!",
+"Ha! Lean on me, rotter, and we'll both go over!",
+"Does a good slap wake the dead? I'm trying it!"
 ],
 "woman": [
 "It's no fun when they can't laugh about it later.",
 "Phew! I've shared a bench with worse!",
-"Wake up, you rotters! Put your backs into it!"
+"Wake up, you rotters! Put your backs into it!",
+"Ha! Shamble faster! I'm itching to start!",
+"I walk like that before breakfast!",
+"They were somebody's drinking mates. Mind their faces.",
+"Who dug you up? I'm cross with them!",
+"I don't want bits of anybody in my ears!",
+"Dead, and they just keep coming! I do admire that!",
+"Do they feel it? I hope they don't."
 ]
 },
 "foes/Northern Jarldom": {
 "man": [
 "Ha! Round shields! It's like knocking on a door!",
 "Does your jarl brawl too? Bring them along!",
-"Axes down, sleeves up! Who's first, Northerners?"
+"Axes down, sleeves up! Who's first, Northerners?",
+"Ha! Is brawling how you keep warm up there?",
+"Put a dent in me, Northerners! I'll show it off!",
+"I rowed on a longship! I broke two oars!",
+"Make a shield wall! I love running at those!",
+"Is it the herring that makes you so strong?",
+"I wrestled a jarl in the snow! We both caught colds!",
+"Proud, are you? So am I! Come on!"
 ],
 "woman": [
 "Bang your shields for me! Go on, louder!",
 "I'd do well up north. Nobody says hush there.",
-"Whoever loses carries the barrel, Northerners! Agreed?"
+"Whoever loses carries the barrel, Northerners! Agreed?",
+"Ha! I'd crack your ice just by laughing!",
+"Shoulder to shield, Northerners! Let's see who slides!",
+"I'd sink your longship, dancing on it!",
+"Do you brawl barefoot in the snow? I would!",
+"Northerners hit like a barn door in a gale!",
+"Who's your best rower? I want to feel that grip!",
+"I hope your gods are watching! I'm at my best!"
 ]
 },
 "foes/Western Kingdom": {
 "man": [
 "A knight once said sorry for flooring me. What a gent!",
 "Foot soldiers first! The knights can wait their turn!",
-"Do you get to brawl indoors, in a castle?"
+"Do you get to brawl indoors, in a castle?",
+"Ha! Honour's very nice! How are your elbows, knights?",
+"No trumpets, no speeches! Just come here!",
+"Do I call you sir before I hit you?",
+"I got thrown out of a tournament! I'd headbutted a horse!",
+"Archers! Aim for me! I'm the noisy one!",
+"Bow, then bash! Is that how it goes, knights?",
+"I'll help any knight back up! I promise!"
 ],
 "woman": [
 "Knights always ask if I'm sure. I'm sure!",
 "Archers, put the bows down and come closer!",
-"Which rank do I start with? The top one?"
+"Which rank do I start with? The top one?",
+"Ha! I challenge the lot of you! Who's got a glove?",
+"Archers first, squad! Then we can wrestle in peace!",
+"I'd be hopeless at court. I slap everybody's back!",
+"You've got nice soft castle beds waiting! Hit hard!",
+"You bring the good manners, knights! I'll bring mine!",
+"I want a knight to lose their temper with me!",
+"Ha! Go and fetch your king! I'll arm wrestle them too!"
 ]
 },
 "foes/Eastern Empire": {
 "man": [
 "What do you shout when you stub your toe, Empire?",
 "Whoever trained this guard, I want to shake their hand!",
-"Ha! Even their feet match! Good for them!"
+"Ha! Even their feet match! Good for them!",
+"Ha! I'm going to make such a mess of that drill!",
+"I trained for a whole hour! My teacher cried!",
+"Do you practise falling over, guards? I do!",
+"Which of you wants to be first out of step?",
+"I can't stand all that calm! Somebody swear at me!",
+"Show me that perfect strike! On my jaw, please!",
+"Do they give you a supper break, guards? I worry!"
 ],
 "woman": [
 "I'll get a grin out of that guard. Watch me!",
 "So calm! Doesn't anybody's heart go boom over there?",
-"Ha! Beautiful drill! Now come and be messy with me!"
+"Ha! Beautiful drill! Now come and be messy with me!",
+"Ha! I'll be the pebble in your boot, Empire!",
+"All that practice, and nobody to brawl with! Try me!",
+"I couldn't stay that calm if you paid me!",
+"Who's the clumsy one, Empire? I'm ours!",
+"I'd love to be that good! Then I'd get bored!",
+"Bow to me, then clout me! Fair?",
+"I never know what I'll do next! Nor will you!"
 ]
 },
 "foes/Southern Isles": {
 "man": [
 "I brawled on a ship once. Everybody fell over.",
 "What do islanders eat after a good scrap?",
-"Put the harpoon down, islander, and come and wrestle!"
+"Put the harpoon down, islander, and come and wrestle!",
+"Ha! Warm folk hit warm! I can't wait!",
+"I bet my supper I can out-shout a sailor!",
+"You raid, we brawl! We're nearly in the same trade!",
+"How do islanders say hello? With a headbutt, I hope!",
+"Find your sea legs, squad! Sailors shove hard!",
+"Curved swords! Can you swing those round corners?",
+"Somebody swear at me in sailor!"
 ],
 "woman": [
 "Watch the harpoons, they've got a lovely long reach!",
 "Losers teach us a sea song! Agreed?",
-"I've got a soft spot for sailors. Bring them here!"
+"I've got a soft spot for sailors. Bring them here!",
+"Ha! Louder, islanders! Shout like there's a gale on!",
+"I'd swap ten polite knights for one islander!",
+"Do you wrestle on the beach? In the surf? Heaven!",
+"I got chucked off a ferry! For dancing!",
+"Don't hook me like a tuna, islanders! Grab me!",
+"I bet sailors have grips like wet rope!",
+"Raid somebody else later, islanders! Play with me first!"
 ]
 },
 "foes/Wolfkin Tribes": {
 "man": [
 "Ha! The pack's all coming at once! That's the spirit!",
 "Can I howl too, or is that rude?",
-"Bite this arm, wolfkin! I've got another!"
+"Bite this arm, wolfkin! I've got another!",
+"Ha! Sniff me out, wolfkin! I'm the happy one!",
+"I won't pull any tails. You have my word!",
+"Ears back and come at me, wolfkin!",
+"Do your cubs wrestle all day? I'd have loved that!",
+"I grew up on rough and tumble too, wolfkin!",
+"Who taught you to pounce? Pounce on me!",
+"Ha! I want the wolfkin with the loudest growl!"
 ],
 "woman": [
 "I bet their tails wag in a good scrap.",
 "Backs together, my lovelies! Wolves come from all sides!",
-"Who leads this pack? I want that one!"
+"Who leads this pack? I want that one!",
+"Ha! I'm nobody's rabbit! Come and see!",
+"I'll roll in the dirt with any of you!",
+"When you hunt, who gets the first bite?",
+"I want to be bowled over by a whole pack!",
+"Snap at me, wolfkin! I won't flinch!",
+"Ha! You can chase me round the hills tomorrow, too!",
+"Do wolfkin lick their wounds? I just slap mine!"
 ]
 },
 "foes/Catfolk Bazaar": {
 "man": [
 "No charge for this one, cats! It's on me!",
 "I always get cheated at the Bazaar. Nice people, though!",
-"Ha! Quick paws! Come and scratch me, then!"
+"Ha! Quick paws! Come and scratch me, then!",
+"Ha! My purse is empty, cats! Take a swing instead!",
+"Somebody check my pockets when this is over!",
+"Purr if you enjoy it, cats!",
+"I'd sooner be hit than haggled with!",
+"Creep up on me, cats, and I'll sit on you!",
+"Any knife you stick in me, I'm keeping!",
+"Do cats like being picked up? I'm about to learn!"
 ],
 "woman": [
 "Stop dodging, cats! I want to meet you properly!",
 "Cats always run when I laugh. Please stay!",
-"Ha! They've never haggled with my elbow!"
+"Ha! They've never haggled with my elbow!",
+"Clap your hands, squad! Make them jump!",
+"I'd never make a trader, cats. I'd hug the customers!",
+"Claws out, cats! I'm not made of silk!",
+"I bet cats dance nicely! I only know stomping!",
+"What's a black eye worth? I'm giving them away!",
+"I'll mind your tails, cats! You mind my toes!",
+"Stop being sly and just thump me!"
 ]
 },
 "foes/Elven Woods": {
 "man": [
 "Say ow if it hurts, elves. Nobody'll mind!",
 "Ha! Druids! Do I get to fight a tree?",
-"Come closer, elves! My arms only go so far!"
+"Come closer, elves! My arms only go so far!",
+"Ha! Somebody say something, elves! I can't bear quiet!",
+"All those years, and no broken nose? Poor elves!",
+"Stick an arrow in me, then come and say hello!",
+"I tried tiptoeing past some elves! They heard me for miles!",
+"Get a leaf out of place, elves! Enjoy yourselves!",
+"Who's the roughest elf you've got? I want them!",
+"Too noisy for you, am I? Come and hush me!"
 ],
 "woman": [
 "So that's graceful! I was always told to try it.",
 "Too proud to brawl, elves? Try it, it's lovely!",
-"This lot need a good hug. Or a good thump."
+"This lot need a good hug. Or a good thump.",
+"Ha! Stick your nose in the air, elf! I'll bop it!",
+"Grow me something to swing from, druids!",
+"I bet there's a huge belly laugh in every elf!",
+"If they climb a tree, I'll shake it!",
+"Silent, are you? Then I'll cheer for both sides!",
+"Ha! I'll have leaves in my ears and a grin, elves!",
+"Would an elf shove me, if I asked nicely?"
 ]
 },
 "foes/Dragon Throne": {
 "man": [
 "Ha! Grab them by the horns, everybody! They're handles!",
 "I've never hugged anything with scales! Come here, you!",
-"All that gold! Does your lord throw you good feasts?"
+"All that gold! Does your lord throw you good feasts?",
+"Ha! Nobody can say I'm too rough for dragonkin!",
+"Does your lord only sit? Send them out to play!",
+"I'd guard a beer barrel. Never gold!",
+"Do you shed those scales? I'd like one to keep!",
+"I bounced off a dragonkin at a fair! Wonderful day!",
+"Two of us to each one, squad! They're sturdy!",
+"Guard duty must be dull! Stretch your legs on me!"
 ],
 "woman": [
 "Ha! Scales! Oh, my poor lucky knuckles!",
 "Do those horns help when you headbutt, dragonkin? Show me!",
-"Leave the gold, dragonkin! Come and have some fun!"
+"Leave the gold, dragonkin! Come and have some fun!",
+"Ha! I finally get to use both shoulders!",
+"Is your lord strict? You can be silly with me!",
+"I want to be picked up by somebody with horns!",
+"Stamp on my foot, dragonkin, and I'll stamp on yours!",
+"Ha! I'd hug your lord too, hoard and all!",
+"Lean your whole weight on me, dragonkin! I want to feel it!",
+"I hope I leave a dent in one of you!"
 ]
 },
 "foes/Orc Horde": {
 "man": [
 "Take my best, orcs, then give me yours!",
 "Which of you orcs will teach me to roar?",
-"Ha! Nobody hold back! Orcs hate that!"
+"Ha! Nobody hold back! Orcs hate that!",
+"Ha! My ribs are aching already! Lovely orcs!",
+"You want my purse, orcs? Wrestle me for it!",
+"Which orc's got the thickest neck? Come here!",
+"My arms won't go round an orc! I'll try!",
+"You orcs make me feel dainty!",
+"Sing your marching song, orcs! I'll stamp along!",
+"Forget the weapons, orcs! Shoulders only!"
 ],
 "woman": [
 "Ha! Orcs! Somebody pinch me, I'm so happy!",
 "Butt heads with me, orc! Come on!",
-"I learnt my headlock from an orc woman. Lovely grip!"
+"I learnt my headlock from an orc woman. Lovely grip!",
+"Ha! A whole Horde! And I only brought two fists!",
+"They want our things? They'll have to lift me off them!",
+"Who's your chief? I want to be thrown by the best!",
+"Last one standing gets to crow about it, orcs!",
+"Give me an orc over a gentleman any day!",
+"I've still got a bruise from another Horde! Match it!",
+"Clout me so hard they hear it in the hills!"
 ]
 },
 "boss/Bandits": {

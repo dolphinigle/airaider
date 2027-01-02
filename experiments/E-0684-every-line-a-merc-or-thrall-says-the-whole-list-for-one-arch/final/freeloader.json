@@ -851,432 +851,936 @@
 "man": [
 "I say please first. You should try it.",
 "Only crumbs in my pockets, friends. Sorry.",
-"Got a stew going at your camp?"
+"Got a stew going at your camp?",
+"I left my purse somewhere. Sorry, it's a wasted trip.",
+"Could you rob us sitting down?",
+"I've slept in barns with nicer people than you.",
+"Wait, do bandits get fed every day?",
+"If they want a hostage, I eat a lot.",
+"Nothing I've got is mine. You'd be robbing strangers.",
+"They'll have beds somewhere. Let's win those."
 ],
 "woman": [
 "You'd get more by staying to chat, you know.",
 "They call me shameless. What are you, then?",
-"Whatever you stole, I'll help you finish it."
+"Whatever you stole, I'll help you finish it.",
+"Don't look at me. I'm the poorest one here!",
+"I've never had to frighten anyone for a meal.",
+"Do me a favour, bandits. Go home.",
+"People stop sharing because of you lot!",
+"Oh, let them off if they run. I'd run.",
+"I'd be a hopeless bandit. All that getting up early.",
+"Can somebody shout at them? I'm no good at cross."
 ]
 },
 "foes/Beasts": {
 "man": [
 "I'm only a guest here! Don't eat the guest.",
 "You go in front, would you? I'll owe you.",
-"No scraps left, sorry. I ate them."
+"No scraps left, sorry. I ate them.",
+"Has anybody got a bit of meat to throw?",
+"Can I climb on your shoulders? Only for now.",
+"Whoa, whoa. Nice beasties.",
+"I shared a barn with a cow once. Lovely winter.",
+"Do they always bring the whole family to dinner?",
+"I'm all soft living. Please don't let them find out.",
+"Are we eating them after? I'm only asking."
 ],
 "woman": [
 "Can I stand in the middle? It's warmer.",
 "Easy now. I scrounge for my meals too.",
-"Shall we let them have this spot?"
+"Shall we let them have this spot?",
+"Somebody lend me something longer!",
+"Don't run. I'm always the one left behind.",
+"Shoo! Go and beg somewhere else!",
+"If I get bitten, I want carrying. All the way.",
+"Save me a warm fur, would you?",
+"Hunting your own dinner every day? I'd starve.",
+"Could you growl back for me? I've a sore throat."
 ]
 },
 "foes/Celestials": {
 "man": [
 "Is supper free in heaven? I've always wondered.",
 "I was going to pay it all back. Honestly!",
-"Any room up there for a polite guest?"
+"Any room up there for a polite guest?",
+"I thought you lot forgave people.",
+"Can I be sorry later? I'm busy being scared.",
+"I slept in a temple all one winter. Thank you!",
+"You needn't glare at me. I was asked along.",
+"Turn the light down, would you? I was up late.",
+"Sharing's holy, isn't it? I help people share.",
+"Who's been telling on me?"
 ],
 "woman": [
 "You've never had to ask for anything, have you?",
 "It all evens out, angels. Honestly it does!",
-"Could you put in a good word for me up there?"
+"Could you put in a good word for me up there?",
+"Those wings must be lovely to sleep under.",
+"Don't you get lonely, being right all the time?",
+"Somebody holier stand next to me, would you?",
+"You'd send me away hungry? You're angels!",
+"I never took the last piece. Well, hardly ever.",
+"Even heaven wants me gone. That stings a bit.",
+"Spare us a blessing before you start?"
 ]
 },
 "foes/Constructs": {
 "man": [
 "Smiling isn't working. Someone else have a go.",
 "They don't eat? Then who gets their dinner?",
-"Oil's all you get? I'd have walked out."
+"Oil's all you get? I'd have walked out.",
+"Does anybody know where you turn them off?",
+"Oh, this looks like work.",
+"Lend me something heavy, somebody. I'll give it back.",
+"They'll never get tired, and I'm tired already.",
+"Don't you go getting one. I'd be out of a bed.",
+"That clanking would get you thrown out of any inn.",
+"Whoever paid for these could've fed me for years."
 ],
 "woman": [
 "Do the clanking one for me, would you?",
 "Can I have a cog after? Just a little one.",
-"Who winds you up? I'd like a word."
+"Who winds you up? I'd like a word.",
+"I've got a headache. Could you all tick quieter?",
+"Nobody home in there? I always knock first.",
+"Hard edges everywhere. You'd never get a cuddle.",
+"Somebody made these instead of having friends round.",
+"Push it over and I'll sit on it.",
+"Stay near me. I don't like cold metal hands.",
+"They make me look ever so lazy."
 ]
 },
 "foes/Cultists": {
 "man": [
 "I came to one of your suppers once. Dreadful soup.",
 "Those robes look warm. Got a spare?",
-"No, I won't be your offering. I'm just visiting."
+"No, I won't be your offering. I'm just visiting.",
+"Do you pay to join, or does it pay you?",
+"I let one of you preach at me for a bed.",
+"You share everything, don't you? So why so miserable?",
+"Keep me away from any altar, would you?",
+"Your god never fed you, did it?",
+"I'll nod along to anybody. Not this time.",
+"Smile, somebody! It's only us."
 ],
 "woman": [
 "Couldn't I just come along for the holidays?",
 "Stand by me? Chanting gives me the shivers.",
-"I've outstayed better welcomes than yours."
+"I've outstayed better welcomes than yours.",
+"One of you promised me cake once. I waited.",
+"You want my blood? I don't lend that.",
+"I've got friends already, thanks. They've got blankets.",
+"Don't let me say yes to them. I always do.",
+"You gave that god everything? And got what back?",
+"I can't kneel. It's my knees.",
+"Somebody distract them. I'll do the worrying."
 ]
 },
 "foes/Demons": {
 "man": [
 "Big fellows usually buy me a drink!",
 "Couldn't we sit down first? I'm good company sitting down.",
-"Go easy, I bruise. Ask anyone who's nursed me."
+"Go easy, I bruise. Ask anyone who's nursed me.",
+"You look like my last landlord.",
+"Is everyone from below this angry? It must be cramped.",
+"Can I fight the smallest one? You don't mind?",
+"I don't owe anybody down there. Do I?",
+"If I fall over, leave me. I'll be resting.",
+"Warm down there, is it? Shame about the company.",
+"Nobody's ever stayed angry with me. Please don't start."
 ],
 "woman": [
 "Could one of you strong ones take mine?",
 "I've talked my way past bigger doormen.",
-"Are you always this cross with visitors?"
+"Are you always this cross with visitors?",
+"I feel faint. Who's catching me?",
+"I'd ask one to move my bed.",
+"You could hang a week's blankets on those horns.",
+"Make friends with one? Even I can't see how.",
+"Has anyone ever given you a hug? Don't answer.",
+"You hold it, I'll poke it. Fair?",
+"Go home, demons! I'll tell everyone you won."
 ]
 },
 "foes/Devils": {
 "man": [
 "I never sign for anything. Ask any innkeeper.",
 "No bargains, thanks. I owe enough already.",
-"Any free samples before we fight?"
+"Any free samples before we fight?",
+"I talk like that when I want a bed.",
+"You'd want paying back? By when?",
+"Stop smiling at me. I'm the one who smiles.",
+"I've promised my soul to two people already, I think.",
+"Put me down for nothing. Nothing at all!",
+"Keep talking, devil. I'm in no hurry to fight.",
+"They want something from me? That's never happened before."
 ],
 "woman": [
 "You keep count? Oh, I don't like that.",
 "Nobody pay for me this time, please!",
-"You're being nice to me. I know that trick."
+"You're being nice to me. I know that trick.",
+"I'd promise you anything. I never remember, though.",
+"Can it go on somebody else's bill?",
+"Forever's a long time. I've never stayed past spring.",
+"My friends give me things for nothing. Beat that.",
+"Somebody clever do the talking, would you?",
+"I left my purse somewhere. My soul's in it.",
+"Whatever they're offering, ask for two."
 ]
 },
 "foes/Dragons": {
 "man": [
 "Please don't cook me. I've hardly had breakfast.",
 "Got a hoard? I'd only need a handful.",
-"Room behind your shield for one more?"
+"Room behind your shield for one more?",
+"Has anybody got some water I could stand in?",
+"I've got somebody's blanket in my pack. Mind the fire!",
+"A whole cave to yourself? And no lodgers?",
+"I'm telling everyone I stood at the front.",
+"Save me a scale. I'll swap it for beer.",
+"I said I'd come along. Nobody said dragons.",
+"I've told people I knew a dragon. Oh dear."
 ],
 "woman": [
 "I only like a fire I can sit by.",
 "Everyone said find somebody with money. Not you, dragon!",
-"You do the dragon. I'll help carry the gold."
+"You do the dragon. I'll help carry the gold.",
+"Could you warm my bed and then leave?",
+"Dragons never share. You can see it in them.",
+"Who's got the burn ointment? I'll need a lend.",
+"Distract the dragon, and I'll owe you a dance.",
+"People bring you cows? Nobody ever brings me cows.",
+"Nobody breathe fire till I've found a friend!",
+"I had such a nice sleep planned. Now dragons."
 ]
 },
 "foes/Eldritch": {
 "man": [
 "I'd sit down to supper with anybody. Not that.",
 "Which eye do I smile at?",
-"Oh no. I think it's inviting me in."
+"Oh no. I think it's inviting me in.",
+"Did it just ask me for something?",
+"My head hurts. Can I go and lie down?",
+"So many arms, and not one's friendly.",
+"I've woken up in odd places. Never near that.",
+"Describe it to me after. I'm shutting my eyes.",
+"Take me home, would you? I'll be no trouble.",
+"Let me look at you instead. You don't mind?"
 ],
 "woman": [
 "I can't look. Can I hide behind you?",
 "No, you can't come and stay with us!",
-"Ow, my eyes! Somebody hold my hand, quick."
+"Ow, my eyes! Somebody hold my hand, quick.",
+"All those eyes, and it still can't see I'm nice.",
+"Could somebody sing? I can hear it thinking.",
+"I'm borrowing the floor by your bed tonight.",
+"It's got nobody to talk to, has it? No wonder.",
+"Don't let it borrow my head.",
+"I've forgotten what I was going to ask for.",
+"I've gone all wobbly. Lend me an arm?"
 ]
 },
 "foes/Ensorcelled thralls": {
 "man": [
 "Careful, one of them could have fed me once.",
 "Whoever's holding you is a rotten host.",
-"They're working for nothing, and they can't even leave!"
+"They're working for nothing, and they can't even leave!",
+"Wake up, friends! Dinner's on me. Well, on somebody.",
+"I bet you'd all rather be napping.",
+"Hit them softly. I might need a bed there someday.",
+"I've followed a good meal anywhere. Never like this.",
+"Look at their faces. Nobody's home.",
+"Try tickling them! I'm serious.",
+"It's not your fault, friends. You don't mind if I duck?"
 ],
 "woman": [
 "Nobody asked them first? You've got to ask!",
 "You don't owe that enchanter anything, loves!",
-"I'll sit with them after. I'm good at sitting."
+"I'll sit with them after. I'm good at sitting.",
+"I couldn't bear it, never changing my mind.",
+"We'll have more friends by tonight. You'll see.",
+"They'd have let me in, any other day.",
+"If that happens to me, come and fetch me.",
+"Can they come back for supper with us, after?",
+"I get people to do things. Never like this!",
+"Give them back, enchanter! They're not yours."
 ]
 },
 "foes/Fae": {
 "man": [
 "A free feast from them? Even I'd say no.",
 "Hold my sleeve if they offer me supper.",
-"I owe everybody. I won't owe you lot."
+"I owe everybody. I won't owe you lot.",
+"You've charmed more suppers than me, I'll bet.",
+"Is there a catch? There's a catch, isn't there?",
+"No, you can't borrow my name. I'd miss it.",
+"I slept in one of your mushroom rings. Sorry.",
+"No dancing, please. My back won't take it.",
+"Swap me for anything and I'll be hurt.",
+"If they give me a present, take it off me."
 ],
 "woman": [
 "Don't thank them! They'll hold you to it.",
 "If I wander off, fetch me back, would you?",
-"I'd never leave your court. That's what scares me."
+"I'd never leave your court. That's what scares me.",
+"Look at them. I'd lend them anything.",
+"My tricks only ever get me pudding.",
+"Not my years! I wasn't finished with them.",
+"One wish? No. No, I'm being good.",
+"You laugh, but who'd take you in?",
+"Don't let them play cards with me.",
+"I asked a fairy for a favour once. Never again."
 ]
 },
 "foes/Gargoyles": {
 "man": [
 "Has anyone got a hammer going spare?",
 "Oh, I nearly leaned on that one!",
-"Couldn't you go back to being a good seat?"
+"Couldn't you go back to being a good seat?",
+"A free spot on a roof, and you left it?",
+"My poor knuckles. Who'll swap with me?",
+"Sit still all day! It's a lovely life.",
+"Can I have first go at running away?",
+"They've got hearts of stone. I'm no use here.",
+"Somebody drop one on another. Saves us the bother.",
+"There'll be enough stone for my own little house."
 ],
 "woman": [
 "Which of you dripped on my bed all winter?",
 "You hit it. I've got delicate wrists.",
-"They never have to eat? Poor things."
+"They never have to eat? Poor things.",
+"Cold, hard and no pockets. What do I do?",
+"I hid from a landlord behind one of you!",
+"Did I wake you? I do talk a lot.",
+"You're heavy. Please don't sit on me.",
+"You do the smashing. I'll say well done.",
+"Nobody ever invites you in, do they? Always outside.",
+"Which one's soft? There's always a soft one."
 ]
 },
 "foes/Ghosts": {
 "man": [
 "If I owed you money, I'm terribly sorry.",
 "I've eaten at so many funerals. Was one yours?",
-"Chilly, aren't they? Got a spare scarf, anyone?"
+"Chilly, aren't they? Got a spare scarf, anyone?",
+"You don't pay for a room any more, do you?",
+"I might've slept in your bed. It was empty!",
+"I can't lean on a ghost. What use is that?",
+"Can't you wail after breakfast?",
+"Is this about your coat? You weren't using it.",
+"You can't eat any more? Oh, that's terrible.",
+"Somebody talk to me. Loudly. I hate that wailing."
 ],
 "woman": [
 "Nobody could get you to leave either?",
 "Don't go through me! Ask first!",
-"I'm not sleeping alone after this. Budge up, somebody."
+"I'm not sleeping alone after this. Budge up, somebody.",
+"Is it lonely, being dead? I'd visit. In daylight.",
+"There, there. Who forgot to say goodbye to you?",
+"When I go, I'm haunting a bakery.",
+"I used to tell ghost stories for my supper.",
+"Hush, would you? I'm a light sleeper.",
+"Do you mind awfully if I scream?",
+"You can have my turn by the fire, ghosts."
 ]
 },
 "foes/Golems": {
 "man": [
 "Do they feed you, at least?",
 "Sit down, friend. You're making me tired.",
-"Couldn't you carry me instead of hitting me?"
+"Couldn't you carry me instead of hitting me?",
+"Hold on, did you ever ask for wages?",
+"Who made you? I'd like them to make me breakfast.",
+"Somebody rub its runes off. I'll point.",
+"Don't step on me. I'm usually lying down.",
+"I'd give you every morning off, big one.",
+"Somebody made all that? I'm worn out thinking about it.",
+"You take this one. I'll take the next fight."
 ],
 "woman": [
 "Tell them your back hurts. It works for me!",
 "Could we keep one? It can do my chores.",
-"Somebody tall, take that one for me?"
+"Somebody tall, take that one for me?",
+"You'd say yes to anybody, wouldn't you? I love that.",
+"Your maker sounds ever so bossy.",
+"Go on, disobey. It's lovely once you start.",
+"Please mind my toes, big one.",
+"It could hold a door all day. Such a waste.",
+"I asked for somebody strong and dependable. Not this!",
+"I'll shout when it's behind you. That's my bit."
 ]
 },
 "foes/Greenskins": {
 "man": [
 "Room for one more at your fire, after?",
 "What a crowd! Who does your cooking?",
-"Can I do the cheering? I'm good at cheering."
+"Can I do the cheering? I'm good at cheering.",
+"You'd love me at a party. Think about it!",
+"Whose birthday is it, orcs?",
+"I can't shout that loud before lunch.",
+"Which one of you buys the drinks?",
+"Don't cheer when you hit me, please. It's hurtful.",
+"Watch the goblins. They borrow things like I do.",
+"Let me lose quickly, then we'll all have a drink."
 ],
 "woman": [
 "Oh, they're fun! Must we?",
 "Save me a small goblin, would you?",
-"Any other day, I'd be singing along with you."
+"Any other day, I'd be singing along with you.",
+"Fighting for fun? Have you never tried a nap?",
+"Is it a private do, or can anyone come?",
+"Goblins, stay out of my pockets. They're empty anyway.",
+"I like them. Hit them gently for me?",
+"You lot never wait to be asked either!",
+"I'd teach you a card game instead, orcs.",
+"If they win, I'm saying I was with them."
 ]
 },
 "foes/Inquisitors": {
 "man": [
 "All right, I confess! I ate the pie.",
 "Do your prisoners get breakfast? Just wondering.",
-"I've dined with witches. They always gave me seconds."
+"I've dined with witches. They always gave me seconds.",
+"Guilty of what? Give me a hint.",
+"I can't curse anyone. I can't even whistle.",
+"Honestly, I was asleep. I'm always asleep.",
+"Would you take a sorry instead? I've got plenty.",
+"A cauldron? I don't even own a spoon.",
+"Not ropes, please. I like to stretch out.",
+"You lot must never get invited anywhere."
 ],
 "woman": [
 "Somebody vouch for me, quick!",
 "Witchcraft? That sounds like a lot of work.",
-"Burn my tab instead, would you?"
+"Burn my tab instead, would you?",
+"No cat's mine. They just sleep on me.",
+"I have borrowed a broom. Only to sweep!",
+"Can I be innocent? Just this once?",
+"You frighten everyone, and they still have to feed you?",
+"I'm sweet, I'm harmless, and I'd like to go.",
+"Nobody tell them about the chickens.",
+"You've judged me already? Most hosts give me a week."
 ]
 },
 "foes/Insects": {
 "man": [
 "Shoo! I was at those crumbs first.",
 "Check my back, would you? I felt legs.",
-"Swat the big one for me? I'll do supper. Eating it."
+"Swat the big one for me? I'll do supper. Eating it.",
+"I've shared beds with small ones. Never this size.",
+"Don't let it wrap me up. Well, not tightly.",
+"Lend me a boot. A really big one.",
+"They don't bother anyone who's lying down, do they?",
+"I won't itch. I won't itch. Somebody scratch me!",
+"Do they make honey? I'd forgive a lot for honey.",
+"That's why I never sleep in the same cellar twice."
 ],
 "woman": [
 "You get that one, I'll get the next.",
 "Ugh! Can I climb up on your shoulders?",
-"Barging in without a hello? Cheeky things!"
+"Barging in without a hello? Cheeky things!",
+"All those legs, and they still never pay their way.",
+"I let one live in my shoe. A little one!",
+"Do they come with silk? I'd love a silk pillow.",
+"Tip it on its back. I never get up either.",
+"Somebody brave, do this for me? I'll be so grateful.",
+"Buzz off! This squad's looking after me.",
+"Who let them get so big? What were they eating?"
 ]
 },
 "foes/Mermen": {
 "man": [
 "I never paid the ferryman. Is this about that?",
 "Any oysters going spare, sea folk?",
-"Save me a dry blanket for after, would you?"
+"Save me a dry blanket for after, would you?",
+"Could you lend us a boat instead?",
+"I float very well. I don't do much else.",
+"Do they get pudding under the sea?",
+"I did pinch a crab from a pot. Yours?",
+"Ooh, don't splash me. I catch colds so easily.",
+"Any sunk ships down there with beds in?",
+"Somebody chat to them while I find a towel."
 ],
 "woman": [
 "Is the sea charging now? I only paddled!",
 "What's the rent like, under the sea?",
-"Somebody fish me out if they grab me?"
+"Somebody fish me out if they grab me?",
+"I won't come in, thanks. I feel the cold.",
+"If they sing, sit on me. I follow music.",
+"Could we borrow a beach? Only a small one.",
+"Would you bring me up a pearl? You're nearest.",
+"You'd have me gutting fish by morning. No thanks.",
+"I hid on a ship once. Your waves were horrid.",
+"How do you sleep without floating off?"
 ]
 },
 "foes/Plants": {
 "man": [
 "Get off, vine! I'm the one who clings.",
 "Has anybody got gloves I could borrow? Those thorns!",
-"They asked me to do the weeding. I should've listened."
+"They asked me to do the weeding. I should've listened.",
+"Salad's never been cross with me before.",
+"They only need sun and rain? Lucky things.",
+"I fell asleep in a flowerbed once. Never again.",
+"Has anyone got a goat we could borrow?",
+"Somebody go in front with something sharp, please.",
+"If one swallows me, tug my feet, would you?",
+"Don't water them! That's how they get attached."
 ],
 "woman": [
 "Are any of you the sort with berries?",
 "No grabbing, vines. I'm only visiting.",
-"I've eaten out of hedges. They never objected before."
+"I've eaten out of hedges. They never objected before.",
+"They might smell nice. Don't let me sniff.",
+"No, flower. You can't nibble me.",
+"I'll have the petals for my pillow, after.",
+"Careful, thorns. I scratch easily and I moan for days.",
+"You pull, I'll say which one.",
+"I never grew a thing. Now I'm glad.",
+"I sat on a thistle at a picnic. This is worse."
 ]
 },
 "foes/Skeletons": {
 "man": [
 "Did they ever get their pay, do you think?",
 "Sit down, soldiers. You've done your bit.",
-"Lend me something heavy, would you? For the bones."
+"Lend me something heavy, would you? For the bones.",
+"Even dead, they won't let you lie in?",
+"Bones all over? I'd be no good without my belly.",
+"All that rattling. I need quiet before a fight.",
+"Whoever called you up again, tell them you're busy.",
+"Promise nobody wakes me after I'm dead.",
+"I always dodged the army. Now I see why.",
+"You don't mind if we put you back, do you?"
 ],
 "woman": [
 "Not a crust between them, poor loves.",
 "I wintered with an army. Lovely people, always shared.",
-"You take the bony ones. Oh. All of them, then."
+"You take the bony ones. Oh. All of them, then.",
+"You must be cold. Nobody lent you a blanket?",
+"I'd have come and sat by your bed, soldier.",
+"They can't even have a cup of tea. Awful.",
+"Don't let them hug me. All those elbows.",
+"I napped in a graveyard once. Nobody complained then!",
+"Smash them small, would you? I'm frightened of the hands.",
+"Soldiers, you're excused. I get excused all the time."
 ]
 },
 "foes/Slavers": {
 "man": [
 "For once, I'll go first. I can't stand slavers.",
 "I've owed half the world. Nobody ever sold me!",
-"I borrow blankets. You take somebody's whole life!"
+"I borrow blankets. You take somebody's whole life!",
+"Nobody here's for sale. Go and ask somewhere else. Don't!",
+"Who fed them while you counted your money?",
+"Take my bed, take my supper. Not them.",
+"I'd share with anyone. You get nothing.",
+"Let me hit one. I mean it.",
+"They trusted you for a meal, didn't they? I would've.",
+"I'm not being nice to slavers."
 ],
 "woman": [
 "I owe these people dinners. You're not taking them!",
 "I'd sit at anyone's table. Not yours.",
-"A kind stranger with a cart? I've turned you down before."
+"A kind stranger with a cart? I've turned you down before.",
+"I hate this. I'm actually cross. Look at me!",
+"I can always walk out of anywhere. Everyone should.",
+"You'd chain me up? I'd cry till you unlocked me.",
+"Anybody they've caught can have my bed.",
+"Did you smile at them first? I bet you did.",
+"Don't let any slavers slip off, would you?",
+"I've slept on floors. I was never locked in."
 ]
 },
 "foes/Slimes": {
 "man": [
 "Everything I've got on is borrowed. Don't burn it!",
 "It looks so comfy. Shame about the burning.",
-"Maybe a slime's got my purse. Look inside, would you?"
+"Maybe a slime's got my purse. Look inside, would you?",
+"It takes everything and never says thank you!",
+"I wobble like that after a feast.",
+"Not near my bedding, you horrible puddle!",
+"Can I borrow a bucket? Somebody else can scoop.",
+"I've eaten worse looking jelly. I was a guest.",
+"It just lies about all day? And we fight it?",
+"If I get stuck in one, don't pull hard."
 ],
 "woman": [
 "It swallows anything? And nobody sends it a bill?",
 "Don't feed it, it'll never leave!",
-"Stand between me and the burny one, would you?"
+"Stand between me and the burny one, would you?",
+"Yuck. I'll owe whoever goes first.",
+"No bones, no job, no worries. Look at it.",
+"It can't hug anybody, can it? What a shame.",
+"Give back whatever you swallowed. We could use it.",
+"I sat in something like that at an inn.",
+"It wasn't me who spilled it!",
+"Do we have to get so close? I burn easily."
 ]
 },
 "foes/Soldiers": {
 "man": [
 "So tidy! Could one of you do my room?",
 "I don't owe your captain anything, do I?",
-"Anybody in the back row fancy a sit down?"
+"Anybody in the back row fancy a sit down?",
+"Do you get a bed each, or share?",
+"I tried being a soldier. They asked me to stop.",
+"Which of you does the snoring? There's always one.",
+"I wouldn't last a morning with that lot.",
+"Could you do this without the shouting?",
+"If we surrender, is there a tent? Just asking.",
+"Halt! Dismissed! Oh, I thought I'd try."
 ],
 "woman": [
 "I joined a line like that for the stew.",
 "Do they count you at mealtimes?",
-"All that marching, just to get fed? Poor things."
+"All that marching, just to get fed? Poor things.",
+"Nobody's smiling. Not one of them. I'll try waving.",
+"I danced with a soldier for his rations. Sweet man.",
+"Don't you want to know what we're like first?",
+"They all do as they're told? Even before breakfast?",
+"I'd ruin that line in a minute.",
+"Who carries your tents? I'd like to meet them.",
+"Let the keen ones go first. I'm not keen."
 ]
 },
 "foes/Spirits": {
 "man": [
 "Lend us some luck, old ones. You don't mind, do you?",
 "You've stayed on for ages, spirits. Who lets you?",
-"I always thank the tree I've slept under, spirits."
+"I always thank the tree I've slept under, spirits.",
+"If any of you are mine, I'm eating well.",
+"I've drunk from your streams. Delicious. Thank you.",
+"You've seen everything, spirits. Where did I put my purse?",
+"Animal or grandfather? I don't know who to greet.",
+"Somebody who's good at bowing, go first.",
+"May I stroke a spirit? After?",
+"Old ones, I'd bring gifts. I'd need a loan first."
 ],
 "woman": [
 "I ate an offering years ago. Was it yours?",
 "Old ones, I've always been a lovely guest.",
-"Whose ancestors are you? I may owe them lunch."
+"Whose ancestors are you? I may owe them lunch.",
+"I picked your apples, spirits. Only the low ones.",
+"Old spirits make me want to sit up straight.",
+"Could you send some sunshine while you're here?",
+"Whose side are you on, old ones? Could it be ours?",
+"I hate it when somebody wise is cross with me.",
+"Is there a spirit for lazy girls? I'd pray to it.",
+"I've asked you for so many favours, spirits. Ever hear me?"
 ]
 },
 "foes/Tribesmen": {
 "man": [
 "We're not stopping, tribe. One night at most.",
 "Your chief and I would get on, I think.",
-"I've been chased off land before. Never by this many."
+"I've been chased off land before. Never by this many.",
+"Could you lend us this bit till morning?",
+"I never know where the edges are. Sorry, tribe.",
+"Did I nap on something holy? Tell me gently.",
+"I'd like to learn your songs. You don't mind?",
+"You've got a home worth shouting about. Lucky you.",
+"Who do I ask for permission? I never have before.",
+"Let's not chase them out. It's miserable, being moved on."
 ],
 "woman": [
 "We're guests! Doesn't that count here?",
 "What do visitors usually bring you? I've come without.",
-"Oh, it's yours? Nobody ever tells me these things."
+"Oh, it's yours? Nobody ever tells me these things.",
+"Tell your elders I've got lovely manners.",
+"I'd fight for my spot by the hearth too.",
+"You can have it back in a minute, loves.",
+"They know every bush here. I know none. Stay close.",
+"Do I need to be born here to sit down?",
+"Adopt me, tribe! I'm no trouble.",
+"I've never had land worth guarding. What's it like?"
 ]
 },
 "foes/Vampires": {
 "man": [
 "You can't ever pay that back, you know. Blood.",
 "I had a host once who never ate. Oh dear.",
-"I need my blood, vampire. It's all I own."
+"I need my blood, vampire. It's all I own.",
+"They sleep all day? How do I join? No, don't.",
+"I'm mostly gravy. You wouldn't like it.",
+"Not the neck. I sleep on that side.",
+"Somebody lend me some garlic. I'll return most of it.",
+"I feel faint if I miss a meal. Don't bite!",
+"A coffin of your own? I've slept in worse.",
+"Take a sip and I'm in bed all week."
 ],
 "woman": [
 "Living off other people for centuries? How do they manage it?",
 "At least I ask before I help myself!",
-"What do you say, to get invited in?"
+"What do you say, to get invited in?",
+"I've fallen for good manners before. Not today, vampires.",
+"No, you can't have just a drop. I know that one.",
+"Does it hurt them, going without? I couldn't do it.",
+"Don't let a vampire walk me home.",
+"I bruise, I cry, and I taste of onions.",
+"Do you remember every host you've had? I try to.",
+"Keep me out of the dark, would you?"
 ]
 },
 "foes/Zombies": {
 "man": [
 "Go back to bed! I would.",
 "I hope I never owed any of them.",
-"Could you do the touching? They're coming to bits."
+"Could you do the touching? They're coming to bits.",
+"They're slow. Could we stroll away?",
+"Oh, don't bring them home. I sleep near the door.",
+"Has somebody got a peg for my nose?",
+"I'd share my pillow with most. Not with that.",
+"It's nothing personal, is it? They'd eat whoever.",
+"They never stop for a rest. It's not natural.",
+"Somebody must've cooked for you, dead one. I'm sorry."
 ],
 "woman": [
 "That smell! And I had such an appetite.",
 "Don't let the dead bite me, will you? Please?",
-"How do I charm a dead one? They don't even blink."
+"How do I charm a dead one? They don't even blink.",
+"Can I stand upwind? I'll be very supportive.",
+"I bet somebody still keeps your chair for you.",
+"I'm frightened I knew one. Don't tell me.",
+"They can't remember a single kindness, can they?",
+"I'd rather be chased for money. At least that's chatty.",
+"Is it catching? Because I share everybody's cups.",
+"Wash first, then we'll talk, you dead lot."
 ]
 },
 "foes/Northern Jarldom": {
 "man": [
 "I left my purse up north, I think. Seen it?",
 "You carry those shields yourselves? All that way?",
-"Your jarl called me useless. Kindly, I thought."
+"Your jarl called me useless. Kindly, I thought.",
+"It's too cold up north to be shut outside.",
+"I can't sing your sagas, but I hum along.",
+"Mead! You're the ones with the mead!",
+"Put me in a saga, would you? Near the fire.",
+"I toasted your jarl's health nine times in one night.",
+"Axes make me want to be elsewhere. In bed, say.",
+"Do you northerners ever lose on purpose? As a favour?"
 ],
 "woman": [
 "I've heard your halls never turn a guest away.",
 "Who's sharing their shield with me? They've got axes!",
-"Got a seat on that longship? Not a rowing one."
+"Got a seat on that longship? Not a rowing one.",
+"A northerner lent me mittens. I've still got them. Sorry.",
+"I tried the steam bath up north. I stayed four days.",
+"You're proud, aren't you? I never could afford it.",
+"Don't frown at me, northerner. I laughed at your jokes.",
+"I fell asleep in the middle of your sagas.",
+"Those axes are for firewood, loves. Go and light one.",
+"Somebody block the axes. I'll keep you company."
 ]
 },
 "foes/Western Kingdom": {
 "man": [
 "A knight paid my bill once. Was it you?",
 "I'm no lord, knights. Nobody'd pay my ransom.",
-"They wanted me for a squire. So much polishing!"
+"They wanted me for a squire. So much polishing!",
+"Is there a rank below peasant? I'd like that.",
+"Kneeling's fine, knights. I can nap kneeling.",
+"Challenge somebody else, knight. I'm resting.",
+"I'd swear loyalty to whoever's got the warmest hall.",
+"All those titles, and who makes the beds?",
+"I sat at the high table by mistake. Nobody minded.",
+"Lend me some honour, knights. Mine's at the pawnshop."
 ],
 "woman": [
 "Sir knight, a lady's left her money at home!",
 "I was a countess's cousin for one whole banquet.",
-"Isn't it honourable to feed a guest?"
+"Isn't it honourable to feed a guest?",
+"Isn't a knight meant to rescue me? I'm right here.",
+"Tell them I'm nobility. Say it with a straight face.",
+"I gave a knight my ribbon and got a week's lodging.",
+"Do the foot soldiers eat with the knights? They should.",
+"Nobody knows my rank. It changes by the house.",
+"I curtsied my way through six of your castles.",
+"Archers, I wave at everybody. It's not a signal!"
 ]
 },
 "foes/Eastern Empire": {
 "man": [
 "I tried standing guard. I needed a chair.",
 "They make me want to tidy my bed.",
-"One of you must want a day off. Go on."
+"One of you must want a day off. Go on.",
+"Do they all wake up on the same side?",
+"Who told them no chatting? That's cruel.",
+"Somebody make them laugh. Then I'll feel safe.",
+"I'd drill with you, Empire, if there was a cushion.",
+"I asked one of your guards for directions. Still waiting.",
+"Could you start without me? I'm not ready.",
+"So calm. They must have such regular meals."
 ],
 "woman": [
 "Not one smile. How does anybody get lunch there?",
 "I chatted my way past guards like that. Took all day.",
-"Stand easy, loves. It's only me."
+"Stand easy, loves. It's only me.",
+"I'll wink at one. Watch, somebody'll crack.",
+"Your Empire let me in with somebody else's papers.",
+"Do you guards ever get homesick? You can tell me.",
+"I couldn't keep that up. I'd want a biscuit.",
+"It's like begging from a wall.",
+"Your last inspection missed me. I was in the hayloft.",
+"Can we borrow one to teach us how?"
 ]
 },
 "foes/Southern Isles": {
 "man": [
 "An island captain let me steer once. Only once.",
 "I said I'd pay next time, islanders. Is this it?",
-"An island grandmother fed me all winter. Is she well?"
+"An island grandmother fed me all winter. Is she well?",
+"It's always warm there? You could sleep anywhere!",
+"Islanders, I still know the chorus. Doesn't that help?",
+"I get seasick, so I'd be no use as plunder.",
+"Raid somebody rich! I can give you names.",
+"I ate your mangoes straight off the tree. No regrets.",
+"Need a passenger? I don't row, but I'm cheerful.",
+"Not the harpoon, please. I'd never get comfy again."
 ],
 "woman": [
 "I crossed your sea as somebody's cousin. Lovely trip.",
 "Is there a hammock going on your ship?",
-"Harpoon us a fish instead! I'll bring the appetite."
+"Harpoon us a fish instead! I'll bring the appetite.",
+"I cried when I sailed home from your islands.",
+"Which island's got the softest sand? I might need it.",
+"You share your rum with strangers. Why stop now?",
+"Don't take me aboard unless there's a cabin.",
+"I told an islander I could cook. It ended badly.",
+"Would you islanders drop me somewhere warm, on your way?",
+"They're my favourite sort, and they want to stab me."
 ]
 },
 "foes/Wolfkin Tribes": {
 "man": [
 "Every pack's got one like me, hasn't it?",
 "You can smell whose bed I've slept in, can't you?",
-"Howl for your friends, then. I've got mine here."
+"Howl for your friends, then. I've got mine here.",
+"Ears down, please. I come in peace and quite hungry.",
+"They can smell the cheese in my pack, can't they?",
+"I never hunt. I turn up when it's cooked.",
+"Does your pack wait for the lazy ones? Ours does.",
+"You'd track me for one missing ham?",
+"Somebody distract their noses. Who's got old socks?",
+"Who gets the warm spot in a wolfkin den?"
 ],
 "woman": [
 "Would your pack take one more? I'm good company.",
 "Do you all share the catch, or go by rank?",
-"I'm not a stray! I've got a fort."
+"I'm not a stray! I've got a fort.",
+"You'd hear me sneaking into the larder, wouldn't you?",
+"A wolfkin family let me stay till the cubs grew up.",
+"Don't let them circle me. I'm easy pickings.",
+"They never let one go hungry, do they? I'd cry.",
+"Everybody brings something home to the pack. I bring news.",
+"Which wolfkin's in charge? I'll be sweet to them.",
+"Tails must be so handy for cold noses."
 ]
 },
 "foes/Catfolk Bazaar": {
 "man": [
 "Does the Bazaar still want paying for that rug?",
 "I left my purse somewhere, cats. You've wasted a trip.",
-"You'd charge me for looking, wouldn't you?"
+"You'd charge me for looking, wouldn't you?",
+"I spent a whole week in your Bazaar, buying nothing.",
+"You nap in the sun, cats. We're practically cousins.",
+"How much to not fight? Somebody lend me that.",
+"Cats always pick my lap. Why are you lot different?",
+"Don't bet with the catfolk. I lost somebody's horse.",
+"Nobody ever gives you a thing, cats? That's so sad.",
+"Bill me later, cats. Much later."
 ],
 "woman": [
 "A price on everything? What a horrible way to live.",
 "Don't haggle with them. Let me try smiling.",
-"Don't let the Bazaar put a price on me, please."
+"Don't let the Bazaar put a price on me, please.",
+"I cried at a Bazaar stall and got a discount.",
+"They're so quick. I haven't even said hello yet.",
+"Would one of you take a kiss on the cheek instead?",
+"You always know who's got money. Tell me who!",
+"Even cats get fed for nothing. Try it!",
+"They purr, then they scratch. I've lodged with that sort.",
+"No, I won't owe a cat. You'd never forget."
 ]
 },
 "foes/Elven Woods": {
 "man": [
 "I leaned on one of your trees. Is that it?",
 "Somebody with good ears stand by me, please.",
-"I'll return that cloak, elves. What's a year to you?"
+"I'll return that cloak, elves. What's a year to you?",
+"Was I snoring? Elves can't bear it, I'm told.",
+"I only took firewood that had already given up.",
+"Say something, elves. I can't get round silence.",
+"An elf gave me one tiny biscuit. It lasted two days.",
+"An elf said I could stay a moment. I misheard.",
+"Look down on me, elves. Just don't aim at me.",
+"Somebody graceful go first. I trip on roots."
 ],
 "woman": [
 "I slept in your woods all summer. Lovely moss, thanks.",
 "Don't glare. I only ate the mushrooms.",
-"What do elves have for breakfast? I've never been asked to stay."
+"What do elves have for breakfast? I've never been asked to stay.",
+"Do elves ever say come in?",
+"Your deer ate out of my hand. Then my bag.",
+"Which tree are they in? I'll talk to that one.",
+"I'd get so bored, living that long without visitors.",
+"Your druids cured my cough, elves. I never did pay.",
+"I sang in your woods for coppers. Not one elf clapped.",
+"Proud ones always soften, elves. I've got all day."
 ]
 },
 "foes/Dragon Throne": {
 "man": [
 "I'd only nap on the hoard. I wouldn't take any.",
 "Those horns! Somebody else go first, would you?",
-"Is your lord sitting comfortably while you do this?"
+"Is your lord sitting comfortably while you do this?",
+"You guard all that, and still buy your own supper?",
+"I could help your lord spend it. I'm experienced.",
+"Don't breathe on my bread. Well, just lightly.",
+"Whoever gets scorched, I'll fan you.",
+"Does the Dragon Throne have cushions?",
+"I wrote to your lord about a loan. No answer.",
+"I'd sooner serve somebody who hands it round."
 ],
 "woman": [
 "Your lord wouldn't miss one coin. I'd pay it back.",
 "Who does your lord have round for dinner?",
-"A whole hoard, and never bought anyone a drink? Shame!"
+"A whole hoard, and never bought anyone a drink? Shame!",
+"It'd break my heart, guarding money I couldn't touch.",
+"Would your lord like a lodger who sings?",
+"Dragonkin run warm, don't they? I'd love that in winter.",
+"I bowed to a throne like that. I got soup.",
+"Keep the hot breath for your tea, guards.",
+"Does a gold plate make dinner taste better?",
+"You're so loyal. Nobody's ever fed me enough for that."
 ]
 },
 "foes/Orc Horde": {
 "man": [
 "Take it, orcs! It's not mine anyway.",
 "You'd make me carry something, wouldn't you, orcs?",
-"Somebody strong take the loud one. You don't mind, do you?"
+"Somebody strong take the loud one. You don't mind, do you?",
+"You just take it? I have to be charming for hours!",
+"Don't sit on my bed when you raid us.",
+"I'd make a rotten prisoner. I ask for things.",
+"Can I join the winning side at the end?",
+"Somebody shout back. I'll mouth the words.",
+"I ate in a Horde camp. The trick's eating fast.",
+"Let me keep my pillow, Horde. That's all I ask."
 ],
 "woman": [
 "You only had to ask nicely! It works, you know.",
 "No need to shout, loves. Have you eaten?",
-"They're huge! Who's standing in front of me?"
+"They're huge! Who's standing in front of me?",
+"You take the lot. I always leave the host some.",
+"My ears! Does the Horde ever whisper?",
+"I hid my pudding from the Horde. Nobody tell.",
+"Flex for me, orcs. Take your time.",
+"Somebody big and angry, come and be on my side.",
+"It must be tiring, grabbing things all day.",
+"I cry easily, orcs. It's very embarrassing for everybody."
 ]
 },
 "boss/Bandits": {

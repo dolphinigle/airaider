@@ -27,6 +27,7 @@ internal sealed partial class WhoStaysPage : Control, IOpenPage
     private readonly Playing _playing;
     private readonly PeopleWords _words;
     private readonly Action<string, string>? _speaks;
+    private readonly Action _closes;
     private readonly TopBar _bar;
     private readonly OwnPaper _paper;
     private readonly NewcomerList _list;
@@ -42,7 +43,7 @@ internal sealed partial class WhoStaysPage : Control, IOpenPage
     /// <param name="speaks">A voice and how it sounds. None: nobody is heard.</param>
     public WhoStaysPage(KitTools kit, Playing playing, PeopleWords words, Action<string, string>? speaks, Action<Goes> goes, Action closes)
     {
-        (_kit, _playing, _words, _speaks) = (kit, playing, words, speaks);
+        (_kit, _playing, _words, _speaks, _closes) = (kit, playing, words, speaks, closes);
         _bar = new(kit, goes);
         _paper = new(kit, kit.Asks) { IsNewcomer = true };
         _list = new(kit, _ => ShowPicked(isPressed: true), does => playing.Does(does));
@@ -77,8 +78,11 @@ internal sealed partial class WhoStaysPage : Control, IOpenPage
     {
         _bar.Show(fort.Bar);
         if (_playing.Game()?.WhoStaysView() is not { } view || view == _shown) return;
+        bool isDone = view.All.Count == 0 && _shown is { All.Count: > 0 };
         _shown = view;
         _list.Show(view.All);
+        // The last one is hired: there is nobody left to decide about.
+        if (isDone) Callable.From(_closes).CallDeferred();
         ShowPicked(isPressed: false);
     }
 

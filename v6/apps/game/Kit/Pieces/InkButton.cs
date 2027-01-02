@@ -12,7 +12,7 @@ public sealed partial class InkButton : Pressable
 
     public InkButton(KitTools kit, Line words, Action does, TextSize letters = TextSize.Heading, bool hasHand = true) : base(kit, does)
     {
-        AddChild(_words = new(kit, words, letters, Weight.Heavy) { Ink = Colours.OnDark, Align = HorizontalAlignment.Center, GivesWay = true });
+        AddChild(_words = new(kit, words, letters, Weight.Heavy) { IsSign = true, Ink = Colours.OnDark, Align = HorizontalAlignment.Center, GivesWay = true });
         if (hasHand) AddChild(_hand = new("hand", 10));
         Resized += Place;
         TextureFilter = TextureFilterEnum.LinearWithMipmaps;

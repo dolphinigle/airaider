@@ -1,9 +1,17 @@
 using Godot;
+using Misfits.Core;
+using Misfits.Fort;
+using Misfits.Game.Board;
+using Misfits.Game.Fort.Page;
 using Misfits.Game.Fortune;
+using Misfits.Game.Fortune.Stays;
 using Misfits.Game.Kit.Pieces;
+using Misfits.Game.Playback;
 using Misfits.Game.Screens;
 using Misfits.Game.Screens.Start;
 using Misfits.NewGame;
+using Misfits.Quests;
+using Misfits.Records;
 using Misfits.Units;
 using Misfits.Views;
 
@@ -81,6 +89,77 @@ internal sealed partial class KitTrial
         for (int page = 0; page < pages; page++) await Onwards();
         await Click(Middle(Deeds()[^1]));
         await Settle();
+    }
+
+    /// <summary>With the War Room there is one thing more to do in the first week: the quest, alone (D-1103 point 4403).</summary>
+    private async Task TheFirstQuest(Control ground, OpenGame game)
+    {
+        game.Go(Goes.Quests);
+        await Settle(20);
+        await Look("the-board");
+        QuestsPage page = All<QuestsPage>().Single();
+        NoticeCard notice = In<QuestsPage, NoticeCard>().First(card => card.Id is not null);
+        Id<Quest>? quest = notice.Id;
+        await Click(Middle(notice));
+        await Until(() => !In<QuestsPage, WordButton>()[0].IsWorking);
+        await Click(Middle(In<QuestsPage, WordButton>()[0]));
+        await Look("the-squad");
+        Must(game.Reading!.IsSquadReady(), "one person is a squad for the first quest", game.Reading!.PlanNow().Squad.Count);
+        await Sends(page, quest);
+        await ToTheFort();
+        await Look("the-fort-ready");
+        QuestPlayer player = await Leaves(ground);
+        await Look("the-quest-begins");
+        await SkipAll(player);
+        await Until(() => game.Week == 2);
+        await ToTheFort();
+        await Look("the-second-week");
+        Must(game.Week == 2 && game.Reading!.LastReport() is not null, "home from the first quest it is the second week", game.Week);
+    }
+
+    /// <summary>The second week brings the first tier, two recruits and the Work Yard (D-1103 points 4403, 4410).</summary>
+    private async Task TheSecondWeek(Control ground, OpenGame game)
+    {
+        game.Go(Goes.Fortune);
+        await Settle(20);
+        await Look("fortune");
+        Must(game.Reading!.FortuneView().Finds.Count > 0, "the second week brings recruits");
+        while (game.Reading!.FortuneView().Finds.Count > 0) await Uncovers(game);
+        await Click(Middle(In<FortunePage, WordButton>()[0]));
+        await Settle(20);
+        await Look("who-stays");
+        WhoStaysPage door = Top<WhoStaysPage>()!;
+        foreach (NewcomerView recruit in game.Reading!.WhoStaysView().All.Where(one => one.IsRecruit).ToArray())
+        {
+            door.List.Pick(recruit.Who.Unit);
+            await Settle();
+            await Click(Middle(In<WhoStaysPage, WordButton>()[0]));
+            await Settle();
+        }
+        Must(game.Reading!.Mercs().Count == 3, "with the two recruits the company is three", game.Reading!.Mercs().Count);
+        await Until(() => Top<WhoStaysPage>() is null);
+        Must(Top<WhoStaysPage>() is null && Top<FortunePage>() is not null, "once everybody has an answer the page closes itself");
+        await Look("fortune-empty");
+        await ToTheFort();
+
+        Key<BuildingKind> yard = new("work-yard");
+        FortPage fort = PageOn(ground);
+        fort.Switch(Goes.Build);
+        await Settle(60);
+        await Build(fort, game, yard);
+        await Key(Godot.Key.Escape);
+        await Settle(20);
+        Id<Unit> worker = game.Reading!.Mercs().AsEnumerable().First(unit => game.Reading!.PlaceFor(unit, yard).Does is not null);
+        await Until(() => fort.Stage.PlaceOf(worker) is { } stands && fort.Stage.PersonAt(Chest(stands)) is not null);
+        await Drag(Chest(fort.Stage.PlaceOf(worker)!.Value), RoomOf(yard));
+        await Until(() => fort.Hand!.HasFollowed);
+        await Hold(RoomOf(yard), false);
+        await Until(() => fort.Hand!.IsEmpty);
+        await Look("somebody-works");
+        Must(game.Reading!.PersonView(worker).Place == yard, "somebody works in the yard", game.Reading!.PersonView(worker).Place);
+
+        static Vector2 Chest((Vector2 Feet, float Centimetre) stands) => stands.Feet - new Vector2(0, 80 * stands.Centimetre);
+        Vector2 RoomOf(Key<BuildingKind> building) => fort.Stage.OnPage(fort.Stage.Layout!.Rooms.First(one => one.Room.Building == building).Frame).GetCenter();
     }
 
     private async Task<Founder> NewCompany()

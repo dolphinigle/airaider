@@ -29,7 +29,7 @@ internal sealed partial class HomePage : StartPage
     {
         _map = map;
         _window = Put(new LandWindow(Kit), new(Left, 232, Wide, Wide * 9 / 16));
-        _land = Put(new Words("", TextSize.Heading, Weight.Heavy) { Align = HorizontalAlignment.Center, GivesWay = true }, new(Left, 466, Wide, 48));
+        _land = Put(new Words("", TextSize.Heading, Weight.Heavy) { IsSign = true, Align = HorizontalAlignment.Center, GivesWay = true }, new(Left, 466, Wide, 48));
         _kind = Put(new Words("", TextSize.Plain) { Align = HorizontalAlignment.Center, GivesWay = true, Ink = Colours.Faint }, new(Left, 512, Wide, 32));
         _gives = Put(new Control { MouseFilter = MouseFilterEnum.Ignore }, new(Left, 560, Wide, 2 * RowHigh + 8));
         _seal = Put(new Icon(Kit, FactionArt.Seal(tools.Founder.Reading.NewCompanyView().Home.Faction), null), new(Left + 10, 716, 84, 84));
