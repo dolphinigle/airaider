@@ -114,7 +114,7 @@ internal sealed partial class PaperSheet : Control
     private float Tell(OnFront story, StorySize as_, Rect2 at, float least)
     {
         StoryView view = new(_kit, story.As(as_), as_) { Position = at.Position };
-        view.Size = new(view.WidestAt(at.Size.Y, least, at.Size.X), at.Size.Y);
+        view.Size = new(view.BestWidth(at.Size.Y, least, at.Size.X), at.Size.Y);
         AddChild(view);
         return view.Size.X;
     }

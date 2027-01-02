@@ -191,9 +191,9 @@ internal static class FortTrial
 
         GoodView Looks(GoodView good) => (next++ % 4) switch
         {
-            0 => good with { Stock = Amount.Zero, Needed = Amount.Of(12), Change = Amount.Zero },
-            1 => good with { Stock = Amount.Of(3), Needed = Amount.Of(20), Change = Amount.Of(-3) },
-            2 => good with { Stock = Amount.Of(25), Needed = Amount.Of(12), Change = Amount.Of(-12) },
+            0 => good with { Stock = Amount.Zero, Needed = Amount.Of(12), Made = Amount.Zero, Missing = Amount.Of(12), Change = Amount.Zero },
+            1 => good with { Stock = Amount.Of(3), Needed = Amount.Of(20), Made = Amount.Zero, Missing = Amount.Of(17), Change = Amount.Of(-3) },
+            2 => good with { Stock = Amount.Of(25), Needed = Amount.Of(12), Made = Amount.Zero, Missing = Amount.Zero, Change = Amount.Of(-12) },
             _ => good,
         };
     }

@@ -22,7 +22,7 @@ internal sealed partial class PrestigeMenu : Control, IOpenPage
 {
     private const float Wide = 1920, High = 1080, WallLeft = 530, WallTop = 150, WallRight = 1866, RowGap = 4;
     // The carved panel is part of the painted wall.
-    private static readonly Rect2 Panel = new(62, 118, 348, 808);
+    private static readonly Rect2 Panel = new(66, 116, 334, 900);
 
     private readonly KitTools _kit;
     private readonly Playing _playing;
@@ -46,8 +46,7 @@ internal sealed partial class PrestigeMenu : Control, IOpenPage
         _bar = new(kit, goes);
         _back = WayBack.Of(kit, closes);
         _around = new(kit, "prestige/menu-gallery", fills: true) { Modulate = new(.3f, .27f, .27f) };
-        // The top bar lies over the topmost of the painted beam.
-        Lie(new PictureBox(kit, "prestige/menu-gallery"), new(0, TopBar.High / 2, Wide, High));
+        Lie(new PictureBox(kit, "prestige/menu-gallery"), new(0, 0, Wide, High));
         Lie(_side = new(kit, inside), Panel);
         Lie(_wall = new(kit, TierRow.High, () => new TierRow(kit, paintings, LookAt), (row, at) => ((TierRow)row).Show(_shown!, at), Line.Of("prestige/nobody-knows-us")) { Gap = RowGap }, new(WallLeft, WallTop, WallRight - WallLeft, High - WallTop));
         Lie(_earlier = new(kit, Line.Of("prestige/earlier"), () => _wall.ScrollTo(_wall.Place - 2 * (TierRow.High + RowGap)), size: ButtonSize.Small), new((WallLeft + WallRight) / 2 - 90, 62, 180, 46));

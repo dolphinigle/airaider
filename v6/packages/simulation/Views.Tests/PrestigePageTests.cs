@@ -92,6 +92,7 @@ public sealed class PrestigePageTests
         Assert.Equal(told.OfType<TierReached>().Select(one => one.Tier), tier.Begun);
         Assert.Equal(tier.Begun[^1], tier.Key);
         Assert.Equal(game.Now.PrestigePage().Tiers[game.Now.PrestigePage().Now!.Value].Key, tier.Key);
+        Assert.Equal(game.Now.PrestigePage().Tiers.Where(one => tier.Begun.Contains(one.Key)).SelectMany(one => one.Rungs[0].Opens), tier.Opens);
         Assert.Contains(tier.Who, one => one.Unit == librarian);
         Assert.All(tier.Begun, key => Assert.True(game.Now.PrestigePage().Tiers.First(one => one.Key == key) is { Week: not null }));
         // The two sheets go on from each other, from what there was to what there is.

@@ -204,7 +204,12 @@ internal sealed partial class GoodsRow : Pressable
     }
 
     /// <summary>Its name, how much there is and what a week needs, and how long it lasts.</summary>
-    internal static Tip TipOf(GoodView good) => new(good.Name, good.IsOut ? Line.Of("fort-page/goods/out", ("needed", good.Needed)) : Line.Of("fort-page/goods/stock", ("stock", good.Stock), ("needed", good.Needed)))
+    internal static Tip TipOf(GoodView good) => new(good.Name, good switch
+    {
+        { IsOut: true } => Line.Of("fort-page/goods/out", ("needed", good.Needed)),
+        { Made: var made } when made > Amount.Zero => Line.Of("fort-page/goods/stock-and-made", ("stock", good.Stock), ("made", made), ("needed", good.Needed)),
+        _ => Line.Of("fort-page/goods/stock", ("stock", good.Stock), ("needed", good.Needed)),
+    })
     {
         Rows = good.Weeks is { } weeks ? [new(Line.Of("fort-page/goods/lasts"), Amount.Of(weeks))] : [],
     };

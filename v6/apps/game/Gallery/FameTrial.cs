@@ -15,7 +15,7 @@ namespace Misfits.Game.Gallery;
 /// </summary>
 internal static class FameTrial
 {
-    private const int StepsShown = 2;
+    private const int StepsShown = 2, MostOpened = 3;
 
     /// <returns>Whether the painting hangs.</returns>
     public static Func<bool> Open(Node on, KitTools kit, OpenThings open, string view)
@@ -38,7 +38,7 @@ internal static class FameTrial
             Seq<FaceView> who = company.Game.Roster().Select(one => new FaceView(one.Unit, one.Name, one.Look, one.Star)).ToSeq();
             IReadOnlyList<(Id<Unit>, Greeting)> says = [.. who.Take(3).Select(one => (one.Unit, new Greeting(kit.Book.Say(Line.Of("gallery/ask/title")), null, null)))];
             Paint();
-            NewTierPage hall = new(kit, new(held.Key, held.Name, held.Week ?? 1, held.Order - 1, held.Order, (Amount.Of(8), Amount.Of(9)), [held.Key], who), () => paintings.Of(held.Key), Task.FromResult(says), _ => { }, open.CloseTop);
+            NewTierPage hall = new(kit, new(held.Key, held.Name, held.Week ?? 1, held.Order - 1, held.Order, (Amount.Of(8), Amount.Of(9)), [held.Key], who) { Opens = held.Rungs.SelectMany(rung => rung.Opens).Take(MostOpened).ToSeq() }, () => paintings.Of(held.Key), Task.FromResult(says), _ => { }, open.CloseTop);
             open.Open(hall, Layer.Page);
             return () => hall.IsUncovered;
         }

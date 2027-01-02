@@ -73,8 +73,14 @@ public sealed record MakerView(Key<BuildingKind> Building, Line Name, Seq<GoodVi
 /// <param name="Needed">What this week needs of it.</param>
 public sealed record GoodView(Key<Good> Good, Line Name, Amount Stock, Amount Change, Amount Needed)
 {
-    public bool IsOut => Stock <= Amount.Zero && Needed > Amount.Zero;
-    public bool IsShort => !IsOut && Stock < Needed;
+    /// <summary>What the fort makes of it this week: that is in the stores at once, and the week uses it.</summary>
+    public Amount Made { get; init; }
+    /// <summary>What will really be missing when the week is carried out, as the forecast finds it (D-1103 point 4823).</summary>
+    public Amount Missing { get; init; }
+    /// <summary>What the week needs beyond what it makes: that must lie in the stores.</summary>
+    public Amount FromStock => Needed - Made is var rest && rest > Missing ? rest : Missing;
+    public bool IsOut => Missing > Amount.Zero && Stock <= Amount.Zero && Made <= Amount.Zero;
+    public bool IsShort => Missing > Amount.Zero && !IsOut;
     /// <summary>Until there is none left, if every week were like this one. None: it doesn't get less.</summary>
     public int? Weeks => Change < Amount.Zero && Stock > Amount.Zero ? (int)(Stock.Hundredths / -Change.Hundredths) : null;
     /// <summary>There is enough for this week, and soon there won't be any.</summary>
@@ -191,7 +197,11 @@ public static class FortPageShown
     {
         Holding what = Holdings.Of(good);
         Outlook? coming = after.GetValueOrDefault(what);
-        GoodView view = new(good, reading.NameOf(good), reading.Held(what), coming is null ? Amount.Zero : coming.After - reading.Held(what), coming?.Page.Wanted ?? Amount.Zero);
+        GoodView view = new(good, reading.NameOf(good), reading.Held(what), coming is null ? Amount.Zero : coming.After - reading.Held(what), coming?.Page.Wanted ?? Amount.Zero)
+        {
+            Made = coming?.Page.Made ?? Amount.Zero,
+            Missing = coming is null ? Amount.Zero : coming.Page.Wanted - coming.Page.Used,
+        };
         return view with { RunsLow = !view.IsOut && !view.IsShort && view.Weeks <= reading.The<StockNumbers>().LowWeeks };
     }
 

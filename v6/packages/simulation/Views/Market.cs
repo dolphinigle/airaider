@@ -25,8 +25,8 @@ public sealed record MarketView(int Tier, int? ShutsIn, int? OpensIn, int TimesP
 /// <param name="Short">Those that are out, short or run low, in this order.</param>
 public sealed record ShelfView(int Tier, Share Times, Amount PriceOfOne, Seq<WareView> Wares, Seq<WareView> Short);
 
-/// <param name="Lacks">Whole ones that this week lacks.</param>
-/// <param name="AWeek">Whole ones for one week more. 0: nothing uses it.</param>
+/// <param name="Lacks">Whole ones that this week lacks, with all that the fort makes of it.</param>
+/// <param name="AWeek">Whole ones for one week more. 0: nothing uses it, or the fort makes enough.</param>
 /// <param name="Gold">What <paramref name="Lacks"/> cost or, where nothing is lacking, one week's.</param>
 public sealed record WareView(GoodView Good, int Tier, int Lacks, int AWeek, Amount Gold)
 {
@@ -85,7 +85,7 @@ public static class MarketShown
 
     private static WareView Ware(Reading reading, GoodView good, int tier)
     {
-        WareView ware = new(good, tier, Rounding.Wholes(good.Needed - good.Stock), Rounding.Wholes(good.Needed), Amount.Zero);
+        WareView ware = new(good, tier, Rounding.Wholes(good.Missing), Rounding.Wholes(good.FromStock), Amount.Zero);
         return ware with { Gold = reading.StallPrice(good.Good, Amount.Of(ware.Adds)) };
     }
 

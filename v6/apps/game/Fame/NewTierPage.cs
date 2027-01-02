@@ -18,7 +18,7 @@ namespace Misfits.Game.Fame;
 /// </summary>
 internal sealed partial class NewTierPage : Control, IOpenPage
 {
-    private const float Wide = 1920, High = 1080, PaintingWide = 830, NameTop = 392, FactsTop = 236, FactsWide = 420;
+    private const float Wide = 1920, High = 1080, PaintingWide = 830, NameTop = 392, FactsTop = 236, FactsHigher = 74, OpenedTop = 214, FactsWide = 420;
     private const double ClothFalls = 1.1, Waits = .7, LongestWait = 2.5, NameComes = .35, FirstSpeaks = .8, Between = .25;
     private readonly KitTools _kit;
     private readonly Action _goesOn;
@@ -147,16 +147,38 @@ internal sealed partial class NewTierPage : Control, IOpenPage
 
     private void LayFacts()
     {
-        LayFact(256, "menus-and-layers/quests", Line.Of("prestige/level-of-world"), _tier.Was is { } was ? Level(was) : null, Level(_tier.Level));
-        if (_tier.Manpower is var (from, to)) LayFact(1664, Signs.Numbers + "manpower", Line.Of("prestige/manpower"), Numbers.Rounded(from), Numbers.Rounded(to));
+        const float Left = 256, Right = 1664;
+        LayFact(new(Left, FactsTop), "menus-and-layers/quests", Line.Of("prestige/level-of-world"), _tier.Was is { } was ? Level(was) : null, Level(_tier.Level));
+        bool opens = _tier.Opens.Count > 0;
+        if (_tier.Manpower is var (from, to)) LayFact(new(Right, opens ? FactsHigher : FactsTop), Signs.Numbers + "manpower", Line.Of("prestige/manpower"), Numbers.Rounded(from), Numbers.Rounded(to));
+        if (opens) LayOpened(Right, _tier.Manpower is null ? FactsHigher : OpenedTop);
 
         string Level(int level) => _kit.Book.Say(Line.Of("prestige/level", ("level", Amount.Of(level))));
     }
 
-    private void LayFact(float middle, string icon, Line name, string? before, string after)
+    /// <summary>What can be built now, each with its name under it (D-1103 point 4825).</summary>
+    private void LayOpened(float middle, float top)
     {
-        Icon sign = new(_kit, icon, name) { CustomMinimumSize = Vector2.Zero, Position = new(middle - 50, FactsTop - 50), Size = new(100, 100), Material = Colours.Edged };
-        HBoxContainer row = new() { Alignment = BoxContainer.AlignmentMode.Center, MouseFilter = MouseFilterEnum.Ignore, Position = new(middle - FactsWide / 2, FactsTop + 56), Size = new(FactsWide, 70) };
+        const float Card = 84, Column = 122, HeadHigh = 34, NameHigh = 50;
+        Add(new Words(_kit, Line.Of("prestige/new-buildings"), TextSize.Strong, Weight.Heavy) { Ink = Colours.Lit, Align = HorizontalAlignment.Center }, new(middle - FactsWide / 2, top, FactsWide, HeadHigh));
+        foreach ((int at, OpenedView one) in _tier.Opens.Index())
+        {
+            float left = middle + (at - _tier.Opens.Count / 2f) * Column;
+            Add(Prize.Opens(_kit, one, new(Card, Card)), new(left + (Column - Card) / 2, top + HeadHigh + 4, Card, Card));
+            Add(new Words(_kit, one.Name, TextSize.Small, Weight.Bold) { Ink = Colours.OnDark, Align = HorizontalAlignment.Center, Wraps = true }, new(left + 3, top + HeadHigh + Card + 8, Column - 6, NameHigh));
+        }
+
+        void Add(Control part, Rect2 where)
+        {
+            (part.CustomMinimumSize, part.Position, part.Size) = (Vector2.Zero, where.Position, where.Size);
+            _facts.AddChild(part);
+        }
+    }
+
+    private void LayFact(Vector2 middle, string icon, Line name, string? before, string after)
+    {
+        Icon sign = new(_kit, icon, name) { CustomMinimumSize = Vector2.Zero, Position = middle - new Vector2(50, 50), Size = new(100, 100), Material = Colours.Edged };
+        HBoxContainer row = new() { Alignment = BoxContainer.AlignmentMode.Center, MouseFilter = MouseFilterEnum.Ignore, Position = middle + new Vector2(-FactsWide / 2, 56), Size = new(FactsWide, 70) };
         row.AddThemeConstantOverride("separation", 18);
         if (before is not null)
         {

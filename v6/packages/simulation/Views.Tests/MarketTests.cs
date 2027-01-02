@@ -46,6 +46,20 @@ public sealed class MarketTests
         Assert.Equal(1, Ware(view, new("vegetables")).Adds);
     }
 
+    /// <summary>What the week makes, it uses as well (D-1103 point 4823).</summary>
+    [Theory]
+    [InlineData(0, 12, 12, 0, 0, false)]
+    [InlineData(3, 20, 17, 0, 3, false)]
+    [InlineData(0, 20, 15, 5, 5, true)]
+    [InlineData(0, 20, 0, 20, 20, true)]
+    public void OnlyWhatTheWeekDoesntMakeIsShort(double stock, double wants, double makes, int lacks, int fromStock, bool isMissing)
+    {
+        _game.Hold(("wood", stock));
+        WareView wood = Ware(View(Week(Wood, wants, makes)), Wood);
+        Assert.Equal((lacks, fromStock, isMissing), (wood.Lacks, wood.AWeek, wood.Good.IsOut || wood.Good.IsShort));
+        Assert.Equal(isMissing && makes == 0, wood.Good.IsOut);
+    }
+
     [Fact]
     public void BeforeWinterItOffersStoresForIt()
     {
@@ -119,11 +133,11 @@ public sealed class MarketTests
 
     private MarketView View(params Outlook[] stock) => _game.Now.MarketView(new Forecast([], stock.ToSeq()))!;
 
-    private Outlook Week(Key<Good> good, double wants)
+    private Outlook Week(Key<Good> good, double wants, double makes = 0)
     {
-        (Amount held, Amount wanted) = (_game.Held(good.Name), Company.Much(wants));
-        Amount used = held < wanted ? held : wanted;
-        return new(Holdings.Of(good), held - used, new(Amount.Zero, used, wanted, []));
+        (Amount made, Amount wanted) = (Company.Much(makes), Company.Much(wants));
+        Amount held = _game.Held(good.Name) + made, used = held < wanted ? held : wanted;
+        return new(Holdings.Of(good), held - used, new(made, used, wanted, []));
     }
 
     private static WareView Ware(MarketView view, Key<Good> good) => view.Shelves.SelectMany(shelf => shelf.Wares).Single(ware => ware.Good.Good == good);

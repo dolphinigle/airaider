@@ -57,7 +57,7 @@ internal static class MarketTrial
 
         WareView Ware(WareView ware, int stock, int needed, int lacks) => ware with
         {
-            Good = ware.Good with { Stock = Amount.Of(stock), Needed = Amount.Of(needed), Change = Amount.Of(-Math.Min(stock, needed)), RunsLow = lacks == 0 },
+            Good = ware.Good with { Stock = Amount.Of(stock), Needed = Amount.Of(needed), Made = Amount.Zero, Missing = Amount.Of(lacks), Change = Amount.Of(-Math.Min(stock, needed)), RunsLow = lacks == 0 },
             Lacks = lacks,
             AWeek = needed,
             Gold = game.StallPrice(ware.Good.Good, Amount.Of(lacks > 0 ? lacks : needed)),

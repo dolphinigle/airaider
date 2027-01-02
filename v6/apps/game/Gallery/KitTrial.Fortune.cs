@@ -20,7 +20,7 @@ internal sealed partial class KitTrial
         EveryCover(game.Reading!);
         game.Go(Goes.Fortune);
         await Settle(20);
-        await Uncovers(game);
+        Must(await Uncovers(game) > 0, "Something rare comes alone");
 
         int waiting = game.Reading!.WhoStaysView().All.Count;
         WordButton? stays = In<FortunePage, WordButton>().FirstOrDefault();
@@ -66,7 +66,8 @@ internal sealed partial class KitTrial
     }
 
     /// <summary>From Fortune into the hall with what lies on top, and back.</summary>
-    private async Task Uncovers(OpenGame game)
+    /// <returns>How many came alone, large.</returns>
+    private async Task<int> Uncovers(OpenGame game)
     {
         int lie = game.Reading!.FortuneView().Finds.Count, atOnce = game.Reading!.FortuneView().AtOnce;
         await Click(Middle(In<FortunePage, OpenButton>()[0]));
@@ -86,11 +87,11 @@ internal sealed partial class KitTrial
             await Settle(2);
             Must(!hall.WaitsForAPress, "and a press ends it");
         }
-        Must(large > 0, "Something rare came alone");
         await Settle();
         Must(hall.IsAtRest && hall.FindChildren("*", owned: false).OfType<EndCard>().Any(), "Open all ends with a card for each");
         await Click(Middle(In<RevealPage, SignButton>()[0]));
         await Settle(20);
         Must(Top<RevealPage>() is null, "Back leads to Fortune again");
+        return large;
     }
 }

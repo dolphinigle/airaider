@@ -14,7 +14,7 @@ namespace Misfits.Game.Fame;
 /// <summary>The carved panel of the gallery: how much Prestige there is, which buildings give it, which use it, and how much is free. A building leads inside it.</summary>
 internal sealed partial class PrestigeSide : Control
 {
-    private const float HeadHigh = 88, EarnHigh = 56, UseHigh = 68, Gap = 8, LineHigh = 46, FreeHigh = 66;
+    private const float HeadHigh = 88, EarnHigh = 68, UseHigh = 82, Gap = 10, LineHigh = 46, FreeHigh = 66;
     private const int InARow = 3;
     private readonly KitTools _kit;
     private readonly RoomPictures _rooms;

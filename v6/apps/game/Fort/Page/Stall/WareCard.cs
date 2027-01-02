@@ -93,10 +93,10 @@ internal sealed partial class WareCard : Pressable
         if (needs.Length > 0) DrawString(font, new(x + font.GetStringSize(has, fontSize: _letters).X, y), needs, fontSize: _letters, modulate: Colours.Ink);
     }
 
-    /// <summary>"2/12"; the bare number when nothing uses it.</summary>
+    /// <summary>"2/12": in the stores, and what the week takes from there beside what it makes itself. The bare number when it takes nothing.</summary>
     private string Stock() => Numbers.Rounded(_ware.Good.Stock) + Needs();
 
-    private string Needs() => _ware.Good.Needed > Amount.Zero ? "/" + Numbers.Rounded(_ware.Good.Needed) : "";
+    private string Needs() => _ware.Good.FromStock > Amount.Zero ? "/" + Numbers.Rounded(_ware.Good.FromStock) : "";
 
     private static float WidthOf(string words, int letters) => Type.Of(Weight.Heavy).GetStringSize(words, fontSize: letters).X;
 

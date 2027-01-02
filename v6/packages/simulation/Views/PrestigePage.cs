@@ -48,7 +48,11 @@ public sealed record SmallSteps(Key<Tier> Of, Amount At, Seq<LootView> Gives, Se
 /// <param name="Was">The level of the world until now. None: nobody had heard of the company.</param>
 /// <param name="Begun">All that were reached, the lowest first; this one is the last of them.</param>
 /// <param name="Who">Everybody who is at home, the mercs first.</param>
-public sealed record NewTier(Key<Tier> Key, Line Name, int Week, int? Was, int Level, (Amount From, Amount To)? Manpower, Seq<Key<Tier>> Begun, Seq<FaceView> Who);
+public sealed record NewTier(Key<Tier> Key, Line Name, int Week, int? Was, int Level, (Amount From, Amount To)? Manpower, Seq<Key<Tier>> Begun, Seq<FaceView> Who)
+{
+    /// <summary>What its first step lets the company build, and those of the tiers that came with it.</summary>
+    public Seq<OpenedView> Opens { get; init; } = [];
+}
 
 public static class PrestigeShown
 {
@@ -83,7 +87,10 @@ public static class PrestigeShown
 
     private static NewTier New(Reading reading, Seq<Tier> begun, (Amount, Amount)? manpower) =>
         new(begun[^1].Key, reading.NameOf(begun[^1].Key), reading.Paid(begun[^1].From!.Value)?.Week ?? reading.Week(), begun[0].Order > 1 ? begun[0].Order - 1 : null, begun[^1].Order, manpower, begun.Select(tier => tier.Key).ToSeq(),
-            reading.Mercs().Concat(reading.Thralls()).Select(reading.Face).ToSeq());
+            reading.Mercs().Concat(reading.Thralls()).Select(reading.Face).ToSeq())
+        {
+            Opens = begun.SelectMany(tier => Opens(reading, reading.Def(tier.From!.Value))).ToSeq(),
+        };
 
     private static (Amount, Amount)? Moved(Amount from, Amount to) => to > from ? (from, to) : null;
 

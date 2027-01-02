@@ -45,6 +45,7 @@ internal sealed record StoryParts(Star Star, string Title, string Text, Control 
             Did = story.Did.Select(deed => PaperLine.Of(kit, deed)),
             Opens = () => does.OpensStory(story),
             Foot = foot,
+            IsFootSideBySide = size is StorySize.Whole or StorySize.Black,
         };
     }
 }
@@ -70,7 +71,7 @@ internal sealed record StoryFoot(Control Part, Func<float, float> HighAt)
 /// <summary>A story on the front: headline, stars, picture, text, what it brought, and what is under it. The picture is seen whole; how wide that lets the story be, it says itself.</summary>
 internal sealed partial class StoryView : Control
 {
-    private const float StarSize = 28, BesideTitle = .7f, Rule = 7, Gap = 12, BandEdge = 14, Between = 30, Frame = 3, Narrower = 12;
+    private const float StarSize = 28, BesideTitle = .7f, Rule = 7, Gap = 12, BandEdge = 14, Between = 30, Frame = 3, Wider = 12, AsGoodAs = .97f;
     private readonly StoryParts _story;
     private readonly StorySize _size;
     private readonly TextSize _letters;
@@ -94,12 +95,16 @@ internal sealed partial class StoryView : Control
         Resized += Place;
     }
 
-    /// <summary>As wide as it can be while its picture, seen whole, still fills that width.</summary>
-    public float WidestAt(float high, float least, float most)
+    /// <summary>So wide that its picture, seen whole, is about as large as it can be there, and no wider: narrow, its words take the height, and wide, nothing fills the sides.</summary>
+    public float BestWidth(float high, float least, float most)
     {
-        float wide = most;
-        while (wide > least && Lay(new(wide, high), moves: false) < PictureHigh(wide)) wide -= Narrower;
-        return Math.Max(least, wide);
+        List<(float Wide, float Picture)> ways = [];
+        for (float wide = least; wide < most; wide += Wider) ways.Add((wide, PictureIn(wide)));
+        ways.Add((most, PictureIn(most)));
+        float largest = ways.Max(way => way.Picture) * AsGoodAs;
+        return ways.First(way => way.Picture >= largest).Wide;
+
+        float PictureIn(float wide) => Math.Min(wide, Lay(new(wide, high), moves: false) * _story.Shape);
     }
 
     /// <summary>Whoever is given a size before they are on the screen isn't told of it.</summary>

@@ -15,7 +15,7 @@ internal sealed partial class Director
     // Seconds. The blow's own are those of the accepted live page (D-1103 points 3352, 3398).
     private const float WindUp = .2f, Strikes = .07f, Back = .18f, HeldGreat = .42f, HeldMedium = .16f, HeldSmall = .09f, AfterEach = .07f, First = .1f, SlowWhileHeld = .3f, BombFlies = .42f, Helps = .32f, Rises = .45f, OneAfterTheOther = .05f;
     /// <summary>A fight's time goes so much slower than all else at 1x (D-1103 point 4597): the one number for how fast blow follows blow. What is held for the eye keeps its length.</summary>
-    public const float Goes = .55f;
+    public const float Goes = .9f;
     /// <summary>The next one winds up while the last one still goes back (D-1103 point 4350).</summary>
     private const float GoesOn = .4f;
     // Centimetres.
