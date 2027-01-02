@@ -50,11 +50,6 @@ One moment of the game said in a few words, large, over the running scene, for a
 
 Records: [E-0791](../../experiments/E-0791-the-quest-s-big-banners-as-one-set-combat-start-the-boss-que/README.md) (figures, movement), [E-0793](../../experiments/E-0793-the-place-s-name-opens-a-quest-one-woodcut-banner-a-kind-of-/README.md) (places, sounds), [E-0800](../../experiments/E-0800-a-plate-of-its-own-for-each-quest-title-in-place-of-the-one-/README.md) (plates). All plates on one page: https://claude.ai/artifact/FzQT3r3JfzDc6iMEkmnA4d
 
-## Other uses (ideas, nothing decided)
+## Other uses
 
-The designer named "building built notification etc" (4473). *Claude's advice:*
-
-- **A banner is for a moment worth stopping for.** A building finished, a new tier, a great goal, a wedding. What comes several times a week gets a small version or a plain note, or the banners lose their weight.
-- **The plate follows the thing:** for a building, its own material and tools (the smithy: an iron plate with hammer and tongs); builders as the figures, hammering the last nail.
-- **Several at once** become one banner with a list, never a row of banners to wait for.
-- **Outside quests** the titles' player lives in `Playback/Titles`: folder 1 decides where it moves when a second screen needs it.
+**Which moment gets a banner, an animated popup or a small toast: [moments.md](moments.md)** (4489). Outside quests only a new Prestige tier gets a large banner so far. Several at once become one banner with a list, never a row of banners to wait for. The titles' player lives in `Playback/Titles`: folder 1 decides where it moves when a second screen needs it.

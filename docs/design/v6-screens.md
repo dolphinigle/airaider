@@ -174,7 +174,7 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 - **Reads:** the title, one line of what follows, a picture, the deed's words; the loss comes from the command itself.
 - **Sends:** the command it asks about. **What asks:** selling an item or relic, `Dismiss`, `CutContact`, `Demolish`, `TurnDown`, `LowerDifficulty`, `SellRelic`, deleting or writing over a save, loading in a game.
 
-**Toasts** · step 3 · no picture, none wanted (3284)
+**Toasts** · step 3 · no picture, none wanted (3284). **These are the plain notes.** The small banners for an achievement, a recruit or a captive, and the moving popups: [moments.md](moments.md) (4489)
 - **Reads:** facts of the last command that have no place on the open screen ("A thrall has no bed"). *(Claude's)* Never for something the player just did and sees.
 
 ### Before the game
