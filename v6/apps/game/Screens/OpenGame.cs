@@ -139,6 +139,7 @@ internal sealed partial class OpenGame : Node
             return;
         }
         _seen = game.Moment;
+        _kit.Book.Game = game.Reading;
         if (game.SaveFault is { } fault && fault != _fault) _toasts.Say(_kit, new("session/save-failed", [new Slot("why", fault)]), Tone.Bad);
         _fault = game.SaveFault;
         _coming = game.Ask(Foreseeing.ThisWeek, default).Last;
@@ -165,7 +166,7 @@ internal sealed partial class OpenGame : Node
     private void Close()
     {
         _game?.Dispose();
-        (_game, _view, _hasCome) = (null, null, false);
+        (_game, _view, _hasCome, _kit.Book.Game) = (null, null, false, null);
         _ofGoals.Clear();
     }
 
@@ -200,7 +201,8 @@ internal sealed partial class OpenGame : Node
 
     private bool Do(Command command)
     {
-        if (_game?.Do(command) is not { } done) return true;
+        if (_game is not { } game || game.Do(command) is not { } done) return true;
+        _kit.Book.Game = game.Reading;
         Note(done.Facts);
         if (done.Refused is not { } no) return true;
         _toasts.Say(_kit, no.Why, Tone.Bad);
@@ -257,7 +259,7 @@ internal sealed partial class OpenGame : Node
 
     private void Take(GameSession game)
     {
-        (_game, _seen) = (game, -1);
+        (_game, _seen, _kit.Book.Game) = (game, -1, game.Reading);
         (_page.Visible, _title.Visible) = (true, false);
         _fortSounds?.IsQuiet = false;
         // What a place says takes longest the first time; so it is asked once before anybody is lifted.
