@@ -105,7 +105,7 @@ internal sealed partial class WhoStaysPage : Control, IOpenPage
         _page = page;
         _paper.Lit = picked.WorksFrom.Attribute;
         _paper.Show(page, null, page.Attack is null ? null : _words.AttackNameOf(game, page.Who.Unit));
-        LayFacts(picked, page, _words.StoryOf(game, page.Who.Unit)?.Says ?? "");
+        LayFacts(picked, page, _words.LifeOf(game, page.Who.Unit));
         if (isOther) Greets(game, page.Who, isPressed);
     }
 

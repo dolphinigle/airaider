@@ -14,6 +14,8 @@ public sealed record Flavor
     public Key<Trait>? Orientation { get; init; }
     public Key<Look>? Look { get; init; }
     public Key<Body>? Body { get; init; }
+    /// <summary>Which of the lives of people like them is theirs.</summary>
+    public int? Story { get; init; }
     public ImmutableSortedDictionary<Key<OwnText>, string> Texts { get; init; } = ImmutableSortedDictionary<Key<OwnText>, string>.Empty;
 }
 
@@ -153,6 +155,7 @@ public static class Yourself
         // Another look never brings its height, which would count.
         if (says.Look is { } look) who = who with { Look = look, Body = now.Def(look).Body };
         if (says.Body is { } body) who = who with { Body = body };
+        if (says.Story is { } story) who = who with { Story = story };
         if (says.Name is { } name) who = who with { Name = name.Trimmed() };
         change.Put(UnitState.Units, id, who);
         change.Set(UnitState.Names, new([], []));

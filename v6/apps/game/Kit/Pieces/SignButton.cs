@@ -27,6 +27,8 @@ public sealed partial class SignButton : Pressable
         return button;
     }
 
+    internal string Sign => _sign;
+
     /// <summary>The arrow is drawn pointing to the left.</summary>
     public bool IsMirrored { get; init; }
 

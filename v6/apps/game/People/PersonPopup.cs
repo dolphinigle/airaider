@@ -63,7 +63,7 @@ internal sealed partial class PersonPopup : Control
         if (page == _page) return;
         _page = page;
         _paper.Show(page, page.Epithet is { } epithet ? _kit.Book.Say(Line.Of("kit/name", ("name", epithet))) : null, page.Attack is null ? null : _words.AttackNameOf(game, _who));
-        _life.Text = _words.StoryOf(game, _who)?.Says ?? "";
+        _life.Text = _words.LifeOf(game, _who);
         _character.Text = _kit.Book.Say(page.Character);
         foreach (Node old in _deeds.GetChildren()) old.QueueFree();
         foreach (PersonDeed deed in page.Deeds) _deeds.AddChild(DeedButtons.Of(_kit, deed, page.Who, () => Do(deed.Does), ButtonSize.Small));

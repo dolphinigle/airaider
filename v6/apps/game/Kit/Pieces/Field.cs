@@ -14,12 +14,7 @@ public sealed partial class Field : MarginContainer
         SizeFlagsHorizontal = SizeFlags.ExpandFill;
         foreach (string side in new[] { "margin_left", "margin_right" }) AddThemeConstantOverride(side, 20);
         Line = new() { Text = text, MaxLength = longest, Flat = true, CaretBlink = true, SelectAllOnFocus = true, ContextMenuEnabled = false };
-        Line.AddThemeFontOverride("font", Type.Of(Weight.Bold));
-        Line.AddThemeFontSizeOverride("font_size", (int)TextSize.Strong);
-        foreach (string colour in new[] { "font_color", "caret_color", "font_selected_color" }) Line.AddThemeColorOverride(colour, Colours.Ink);
-        Line.AddThemeColorOverride("font_placeholder_color", Colours.Faint);
-        Line.AddThemeColorOverride("selection_color", Colours.Sunk);
-        foreach (string look in new[] { "normal", "focus", "read_only" }) Line.AddThemeStyleboxOverride(look, new StyleBoxEmpty());
+        Dress(Line, TextSize.Strong);
         Line.TextChanged += now => changed?.Invoke(now);
         Line.TextSubmitted += _ => entered?.Invoke();
         Line.FocusEntered += QueueRedraw;
@@ -31,8 +26,24 @@ public sealed partial class Field : MarginContainer
 
     public override void _Draw()
     {
-        Rect2 box = new(Vector2.Zero, Size);
-        Drawn.Of("field").Print(this, box, Line.HasFocus() ? Colours.Under with { Line = Colours.Ink } : Colours.Rest);
-        if (Line.HasFocus()) DrawRect(box.Grow(4), Colours.Focus, false, 3, true);
+        Frame(this, Line.HasFocus());
+    }
+
+    /// <summary>Letters as on paper, and no frame of Godot's.</summary>
+    internal static void Dress(Control writes, TextSize letters)
+    {
+        writes.AddThemeFontOverride("font", Type.Of(Weight.Bold));
+        writes.AddThemeFontSizeOverride("font_size", (int)letters);
+        foreach (string colour in new[] { "font_color", "caret_color", "font_selected_color" }) writes.AddThemeColorOverride(colour, Colours.Ink);
+        writes.AddThemeColorOverride("font_placeholder_color", Colours.Faint);
+        writes.AddThemeColorOverride("selection_color", Colours.Sunk);
+        foreach (string look in new[] { "normal", "focus", "read_only" }) writes.AddThemeStyleboxOverride(look, new StyleBoxEmpty());
+    }
+
+    internal static void Frame(Control field, bool hasFocus)
+    {
+        Rect2 box = new(Vector2.Zero, field.Size);
+        Drawn.Of("field").Print(field, box, hasFocus ? Colours.Under with { Line = Colours.Ink } : Colours.Rest);
+        if (hasFocus) field.DrawRect(box.Grow(4), Colours.Focus, false, 3, true);
     }
 }

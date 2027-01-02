@@ -13,8 +13,7 @@ namespace Misfits.Game.Screens.Start;
 /// <summary>Everything about the player's person that is only told and changes no number (D-1103 point 3996): free, for whoever was rolled or made.</summary>
 internal sealed class DescribeBox
 {
-    private const float Sign = 52, NamesWide = 170, TextHigh = 62;
-    private static readonly Key<OwnText> AboutYou = new("about");
+    private const float Sign = 52, NamesWide = 170, TextHigh = 62, LifeHigh = 104;
 
     /// <summary>A row of choices, of which one is picked.</summary>
     private sealed record Choices(Func<FlavorView, Seq<FreeChoice>> Of, IReadOnlyList<Toggle> Signs);
@@ -24,6 +23,7 @@ internal sealed class DescribeBox
     private readonly CalledRow _called;
     private readonly VoiceRow _voice;
     private readonly List<Choices> _choices = [];
+    private readonly LongField _life;
 
     private DescribeBox(StartTools tools)
     {
@@ -37,7 +37,7 @@ internal sealed class DescribeBox
         AddChoices(Line.Of("start/body"), view => view.Bodies);
         Reading reading = tools.Founder.Reading;
         if (!reading.AttackOf(reading.You()).IsImprovised) AddText(Line.Of("start/attack"), OwnText.Attack);
-        AddText(Line.Of("start/about"), AboutYou);
+        Add(Line.Of("start/about"), _life = new(reading.Def(OwnText.About).Longest, LifeHigh, Lived));
         _box.Inside.AddChild(new WordButton(tools.Kit, Line.Of("start/done"), tools.Open.CloseTop, Deed.Main) { SizeFlagsHorizontal = Control.SizeFlags.ShrinkCenter });
         Fill();
     }
@@ -54,6 +54,8 @@ internal sealed class DescribeBox
     {
         _called.Fill();
         _voice.Fill();
+        // Another background has another life, unless they wrote their own or are about to.
+        if (!_life.IsBeingWritten) _life.Text = _tools.Words.LifeOf(_tools.Founder.Reading, _tools.Founder.Reading.You());
         FlavorView view = _tools.Founder.Reading.FlavorView();
         foreach ((Func<FlavorView, Seq<FreeChoice>> of, IReadOnlyList<Toggle> signs) in _choices)
             foreach ((FreeChoice choice, Toggle sign) in of(view).Zip(signs)) sign.IsOn = choice.IsPicked;
@@ -81,6 +83,9 @@ internal sealed class DescribeBox
         _choices.Add(new(of, signs));
         Add(name, all);
     }
+
+    /// <summary>What they write is theirs, whoever is rolled next; all taken away, the dealt life is there again.</summary>
+    private void Lived(string says) => _tools.Says(was => was with { Texts = says.Trim().Length > 0 ? was.Texts.SetItem(OwnText.About, says) : was.Texts.Remove(OwnText.About) });
 
     private void AddText(Line name, Key<OwnText> text)
     {

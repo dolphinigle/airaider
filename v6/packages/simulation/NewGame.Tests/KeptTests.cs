@@ -2,6 +2,7 @@ using Misfits.Core;
 using Misfits.Fort;
 using Misfits.Modules;
 using Misfits.Records;
+using Misfits.TestCompany;
 using Misfits.Testing;
 using Misfits.Units;
 using Xunit;
@@ -39,7 +40,7 @@ public sealed class KeptTests
     [Fact]
     public void WhoThePlayerMadeIsOfferedAgain()
     {
-        _game.Must(new NewCompany(PlayedBefore.Nothing));
+        _game.Must(new NewCompany(YoungCompany.OneGoal));
         _game.Must(new TakeYourself(IsMade: true));
         _game.Must(new DescribeYourself(_game.Now.SaidOfYou() with { Name = new("Ada", "Ferrow"), Texts = _game.Now.SaidOfYou().Texts.Add(Title, "Marshal") }));
         Key<Archetype> spoke = _game.Now.Unit(_game.Now.You()).Archetypes[0];
@@ -47,7 +48,7 @@ public sealed class KeptTests
         Assert.Equal(("Ada", "Ferrow", spoke.Name, "Marshal"), (last.Given, last.Family, last.Archetype, last.Texts["title"]));
 
         TestGame next = new(GameModules.All());
-        next.Must(new NewCompany(Kept.Of(next.Now, [], last)));
+        next.Must(new NewCompany(Kept.Of(next.Now, [], last) with { HasDoneAGoal = true }));
         next.Must(new TakeYourself(IsMade: true));
         Assert.Equal("Ada", next.Now.Unit(next.Now.You()).Name.Given);
         Assert.Equal("Marshal", next.Now.SaidOfYou().Texts[Title]);
@@ -56,7 +57,7 @@ public sealed class KeptTests
     [Fact]
     public void OfSomebodyTheDiceBroughtOnlyWhatWasSaidIsKept()
     {
-        _game.Must(new NewCompany(PlayedBefore.Nothing));
+        _game.Must(new NewCompany(YoungCompany.OneGoal));
         _game.Must(new DealYourName());
         LastSelf last = LastSelf.Of(_game.Now);
         Assert.Equal(("", null), (last.Given, last.Archetype));

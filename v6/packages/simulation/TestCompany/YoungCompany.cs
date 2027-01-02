@@ -26,6 +26,9 @@ public static class YoungCompany
         return game;
     }
 
+    /// <summary>What is known of a player who may make a person of their own, and nothing else.</summary>
+    public static readonly PlayedBefore OneGoal = PlayedBefore.Nothing with { HasDoneAGoal = true };
+
     /// <summary>In its first week, with the War Room, and led by somebody who fights well.</summary>
     public static void Begins(this TestGame game)
     {
@@ -36,7 +39,7 @@ public static class YoungCompany
     /// <summary>On its first day: what happened as it began.</summary>
     public static Seq<Fact> Founds(this TestGame game)
     {
-        game.Must(new NewCompany(PlayedBefore.Nothing));
+        game.Must(new NewCompany(OneGoal));
         game.Must(new TakeYourself(IsMade: true));
         SelfMade nobody = game.Now.ChoicesOf();
         game.Must(new MakeYourself(nobody with { Skills = nobody.Skills.SetItem(Melee, Star.Of(4)).SetItem(Crafting, Star.Of(3)) }));

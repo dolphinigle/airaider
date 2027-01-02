@@ -16,6 +16,9 @@ public sealed record OwnText(Key<OwnText> Key, int Order, TextPart Part, int Lon
     /// <summary>What they call their attack. The game has a name for it too, so it has to know which text this is.</summary>
     public static readonly Key<OwnText> Attack = new("attack");
 
+    /// <summary>A few words of their life, in place of the story that was dealt to them.</summary>
+    public static readonly Key<OwnText> About = new("about");
+
     /// <summary>So many letters the AI may write. None: it is the player's alone.</summary>
     public int? FromAi { get; init; }
     /// <summary>Whoever is drawn can be without it: not everybody has a tail.</summary>
