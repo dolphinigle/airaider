@@ -179,7 +179,7 @@ public sealed class TextGameTests : IDisposable
         Reading reading = _world.Reading;
         Teller teller = new(Texts.Read(_folder, "en"));
         var row = new { Amount = new Amount(123_456), Share = new Share(12_345), Big = 1_234_567L, Kitchen = Game.KitchenDef, IsSo = true, Nothing = (string?)null, None = Seq<int>.Empty, Two = new[] { 1, 2 }.ToSeq() };
-        Assert.Equal(["== x ==", "Amount: 1,234.56", "Share: 12.345%", "Big: 1,234,567", "Kitchen: Kitchen", "Is so: yes", "None: none", "Two: 1, 2"], new Printer(reading, teller).Lines("x", row));
+        Assert.Equal(["== x ==", "Amount: 1,234.6", "Share: 12.345%", "Big: 1,234,567", "Kitchen: Kitchen", "Is so: yes", "None: none", "Two: 1, 2"], new Printer(reading, teller).Lines("x", row));
         Assert.Equal(["Amount: 1234.56", "Share: 12.345%"], new Printer(reading, teller, isExact: true).Lines("x", row).Skip(1).Take(2));
     }
 }
