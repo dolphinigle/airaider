@@ -9001,3 +9001,7 @@ Next: the remaining concept art (concept-art.md section 7).
 4516. **The characters are drawn together with the logo, in one drawing; the icon is the man with the sword, filling the whole square** (2 January 2027, the designer, to folder 4, on round 4 of E-0804). Verbatim: "for the logo with characters, you should NOT draw the characters then attach. just ask codex to draw them above the logo or something. icon: (1) is best but the rounded thing is not it. just make him cover the entire square without the cutoff at the bottom/right."
 
 4517. **The wolfkin on the logo looks like a mercenary: straps, a beer mug** (2 January 2027, the designer, to folder 4, on round 5 of E-0804; the rest of the picture is nearly right). Verbatim: "almost. redraw the wolf guy so hes like a mercenary, e.g., git him shoulder straps, beer mug, etc." Then: "the wolf one can be mid drinking beer" / "ale*".
+
+4518. **The wolfkin on the logo celebrates with the ale in his hand, he does not drink** (2 January 2027, the designer, to folder 4, on round 6 of E-0804; takes back the drinking of 4517). Verbatim: "yes almost. ok the wolf shouldnt be mid drinking, bad, just celebrating with ale in hand."
+
+4519. **No earrings** (2 January 2027, the designer, to folder 4, on the logo). Verbatim: "also the wolf ears etc shoundt wear earrings" / "too many wear them" / "just dont". *Claude's:* nobody on the logo wears one, and the sheets of party people (E-0802) not drawn yet say so too.

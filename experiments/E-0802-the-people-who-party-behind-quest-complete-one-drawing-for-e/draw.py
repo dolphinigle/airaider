@@ -15,7 +15,7 @@ HEAD = '''A sheet of {n} separate paper cut-outs for a finished medieval fantasy
 
 {who}
 
-Two rows of three, in that order, evenly spaced, all the same scale, with wide empty space between them, also between the upper row and the heads of the lower row: no piece touches another or the edge. Each piece is cut out of paper closely along its outline with a thin cream paper border, each person with two arms and everything held whole; only elves and orcs have pointed ears, human people have small round human ears; the bottom of each is one straight cut across the thighs; only someone who stands on their hands or shows a foot is drawn whole, smaller. Everything outside the borders is one flat, even, pure magenta, #FF00FF, edge to edge, also in every gap that shows through a piece: no glow, no shadow, no loose paper on it. Nothing in the pieces is pink or purple; lightning is yellow. No words.
+Two rows of three, in that order, evenly spaced, all the same scale, with wide empty space between them, also between the upper row and the heads of the lower row: no piece touches another or the edge. Each piece is cut out of paper closely along its outline with a thin cream paper border, each person with two arms and everything held whole; only elves and orcs have pointed ears, human people have small round human ears; nobody wears earrings, every ear is bare; the bottom of each is one straight cut across the thighs; only someone who stands on their hands or shows a foot is drawn whole, smaller. Everything outside the borders is one flat, even, pure magenta, #FF00FF, edge to edge, also in every gap that shows through a piece: no glow, no shadow, no loose paper on it. Nothing in the pieces is pink or purple; lightning is yellow. No words.
 '''
 def draw(s):
     if stop.is_set() or (here / f'raw/pics/{s}.png').exists(): return
@@ -27,5 +27,6 @@ if __name__ == '__main__':
     (here / 'prompts').mkdir(exist_ok=True); todo = sys.argv[2].split(',') if '--sheets' in sys.argv else list(SHEETS)
     human = {'northerner', 'westerner', 'easterner', 'southerner'}
     for s, ids in SHEETS.items(): (here / f'prompts/{s}.txt').write_text(HEAD.format(n='six', who='\n'.join(f"{n}. {ROW[i]['artConcept']}{' A human with round ears.' if ROW[i]['people'] in human else ''}" for n, i in enumerate(ids, 1))))
+    if '--prompts' in sys.argv: sys.exit()
     with ThreadPoolExecutor(4) as pool: list(pool.map(draw, todo))
     left = [s for s in todo if not (here / f'raw/pics/{s}.png').exists()]; print('END left', len(left), left[:20], flush=True); sys.exit(3 if stop.is_set() else 1 if left else 0)
