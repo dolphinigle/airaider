@@ -12,7 +12,7 @@ commit:                   # the commit or tag of the code it ran on, if any
 
 ## RESUME: all comments of point 4339 (running since 1 January 2027, folder 4)
 
-The designer's settled counts, about 607,000 lines for 377 voices and genders, and after them, **off since 2 January (4423)**, one line for each of the 1,152 single bosses. `talk.py` writes and reads them: one voice = one conversation with its whole entry from archetypes.md in the cached part, Opus medium; Opus low reads every line once; what is refused is written again in the same conversation. It resumes, stops by itself at 85% of the week or over $0.0035 a line, and `touch raw/TAG/STOP` stops it.
+The designer's settled counts, about 607,000 lines for 377 voices and genders, and after them, **off since 2 January (4423)**, one line for each of the 1,152 single bosses. `talk.py` writes and reads them: one voice = one conversation with its whole entry from archetypes.md in the cached part, Opus medium; Opus low reads every line once; what is refused is written again in the same conversation. It resumes, stops by itself at 90% of the week (the designer, 2 January) or over $0.0035 a line, and `touch raw/TAG/STOP` stops it.
 
 | Group | What | Packs (`lines.py` PACK) | Run | Where it stands |
 |---|---|---|---|---|

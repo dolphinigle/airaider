@@ -1,7 +1,7 @@
 """One writer = one voice, in ONE conversation (big-write): its fixed part, with the whole entry of docs/design/archetypes.md, is the system prompt and comes from the cache; each turn writes one pack of moments (lines.py PACK), his and hers.
 nice -n 19 python3 -u talk.py TAG PACK,PACK [--voices "a;b"] [--lanes 7] [--dollars 500]   -> raw/TAG; resumes
 A voice: its packs, a turn each; a turn for what code refused; then Opus (low) reads every line cold once, and what it fails is written again in the same conversation, three rounds at most.
-Stops by itself (no new call) at 85% of the week, at more than $0.0035 a line kept, or at --dollars; touch raw/TAG/STOP stops it too. Then: left.py TAG PACK,PACK --packs PACK,PACK; final.py more TAG PACK,PACK"""
+Stops by itself (no new call) at 90% of the week, at more than $0.0035 a line kept, or at --dollars (raw/TAG/dollars, if it is there, counts instead and may be changed while it runs); touch raw/TAG/STOP stops it too. Then: left.py TAG PACK,PACK --packs PACK,PACK; final.py more TAG PACK,PACK"""
 import sys
 T, P = sys.argv[1], sys.argv[2]; sys.argv += ['--packs', P, '--base', 'final'] + [x for o, d in (('--effort', 'medium'), ('--cap', '14')) if o not in sys.argv for x in (o, d)]
 import json, os, pathlib, re, time, uuid, subprocess, tempfile, collections, random
@@ -14,7 +14,7 @@ done = {v: {(x['k'], x['t']) for x in log(d / 'read' / f'{W.slug(v)}.jsonl')} fo
 def over():
     if not why:
         u = spent(); n = sum(len(log(d / f'{W.slug(v)}.jsonl')) for v in V) if u > 15 else 0
-        for bad, t in ((week[0] >= .85, f'the week is at {week[0]:.0%}'), (n and u / n > .0035, f'${u / max(1, n):.4f} a line'), (u > DOLLARS, f'${u:.0f} spent'), ((d / 'STOP').exists(), 'STOP')):
+        for bad, t in ((week[0] >= .90, f'the week is at {week[0]:.0%}'), (n and u / n > .0035, f'${u / max(1, n):.4f} a line'), (u > (float((d / 'dollars').read_text()) if (d / 'dollars').exists() else DOLLARS), f'${u:.0f} spent'), ((d / 'STOP').exists(), 'STOP')):
             if bad and not why: why.append(t); print('== STOPPED:', t, flush=True)
     return bool(why)
 def fixed(v):
@@ -86,7 +86,7 @@ def one(v):
         if K and len(ks) > len(K) / 2 and not over(): write(t, ks)
     for n in range(4):
         ks = short(v, keys)
-        if ks and n: r.back({v: ks}, 24); ks = short(v, keys)
+        if ks: r.back({v: ks}, 24 if n else 14); ks = short(v, keys)  # refused lines come back before new ones are written
         if ks and not over(): mend(t, ks)
         if over(): return
         if not read(v, set(keys), n) and not short(v, keys): break
