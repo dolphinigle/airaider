@@ -31,3 +31,5 @@ Lesson: a model copies what the reference picture wears, whatever the words say;
 ## Next
 
 Folder 1 puts them in after the large build. Who the designer names is drawn again: add the place to `fix.json` as a new sheet, `draw.py --sheets`, `cut.py`, `rings.py`, `final.py`.
+
+One person drawn alone: `bash draw.sh <id> raw/ref.png` with a prompt like `prompts/gallant-heavy.txt`, `one.py`, scaled to 520 high, a line in `final.py`. Done so: the wolfkin woman with the bow (points 4739, 4749), the big brown wolfkin man with the greatsword (4771).

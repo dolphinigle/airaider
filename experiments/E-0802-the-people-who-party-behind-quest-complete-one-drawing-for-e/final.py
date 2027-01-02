@@ -4,6 +4,7 @@ H = pathlib.Path(__file__).resolve().parent; OUT = pathlib.Path('/mnt/work/airai
 for s, v in D.FIX.items():
     for n, p in enumerate(v, 1): best[D.PLACE[p]] = f'{s}-{n}'
 best['wolfkin-woman/ranged/bow'] = 'bow-final'  # point 4739: drawn again alone (prompts/arm-bow.txt)
+best['wolfkin-man/melee/two-handed-heavy'] = 'gallant-heavy-final'  # point 4771: gallant, drawn again alone (prompts/gallant-heavy.txt, one.py)
 rows = []; gone = []
 for k in sorted(best):
     who, style = k.split('/', 1); f = OUT / who / (style.replace('/', '-') + '.webp'); src = H / f'raw/cut/{best[k]}.webp'
