@@ -122,5 +122,7 @@ def wood(f):   # the two side pictures in place of the old tall trees, on the sa
         if k=='Rs': q=q[:,::-1]
         t=o[:1330,x0:x0+1254]; i=np.arange(1254); v=np.clip((1244-i)/90,0,1) if k=='Ls' else np.clip((i-10)/90,0,1); m=(v*v*(3-2*v))[None,:,None]
         y0=60+line-round(line*SMALL); z=np.zeros_like(t); e=min(1330,y0+n); z[y0:e]=q[:e-y0]; y=np.clip((e-4-np.arange(1330))/24,0,1)[:,None,None]; z=z*y+t*(1-y); o[:1330,x0:x0+1254]=t*(1-m)+z*m
+    if LAND!='forest':   # what was left of an old tall tree beyond the seam, a crown without a foot (the designer: "a ghost palm tree on the left")
+        for x0,x1 in((1144,1420),(w-1420,w-1144)): o[:1120,x0:x1]=0
     o[...,:3]/=np.maximum(o[...,3:]/255,1/255); return Image.fromarray(o.clip(0,255).round().astype('uint8'),'RGBA')
 if __name__=='__main__': use(sys.argv[1]); cut() if sys.argv[2:]==['cut'] else print(go())
