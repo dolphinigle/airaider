@@ -21,6 +21,7 @@
 | **A new Prestige tier** ("Respected") | banner, over the gallery scene that is there | the designer: yes (4489) |
 | **A building is finished** ("Smithy built!") | animated popup | 4489: "popup is fine, i changed my mind, but make the popup thing animatd for polish" |
 | **A goal is done** | animated popup | the same words |
+| **A step of a goal is done** | toast | 4734: "when you complete a step in a Goal, it should do a Toast". Not for the last step: "Goal complete" comes instead |
 | **An achievement is earned** | toast | 4489: "just a small banner popup i think", "toast for achivement" |
 | **A recruit is hired, a captive is taken in** | toast | 4489: "recruitin a merc / captive should become a banner too. like "popup" banner" |
 | A captive changes sides, a faction's new name, a new year | **nothing** | 4489: "captive become thrall, faction new name, new year doesnt need". *Claude's reading:* a captive who becomes a merc and a new season neither, they stood in the same rows of the page |
@@ -42,6 +43,7 @@
 - **Every toast has a sound, clearly heard** (4631: "definitely need sound effect"). An achievement: a bell as the plate opens, a short horn, a cheering crowd, fireworks with each burst.
 - **It never stops anybody:** no darkening, no click needed, the mouse goes through it. Nothing is said only here: the achievement stands in its list, the person in the Roster.
 - **Several at once** become one: five hired are "5 new mercs" with their faces in a row. Two kinds come one after the other, at most three; the rest only stands in its list.
+- **One queue for all toasts** (4734: "in general toasts should have a toast queue"): one at a time, in the order things happened.
 - **When it waits:** never over a banner, a popup, the report or a quest; it comes when the player is back on a page.
 - **Achievements:** only the first time in all the player's games, as the list counts them.
 
