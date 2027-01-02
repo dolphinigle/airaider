@@ -26,9 +26,19 @@ return args[0] switch
 
 int PackAll(string folder)
 {
-    var only = Option("--only") is { } list ? File.ReadAllLines(list).Where(line => line.Length > 0 && line[0] != '#').ToList() : null;
-    var wanted = table.Sets.SelectMany(set => table.List(set).Select(file => new Wanted(file, set.Group)))
-        .Where(w => only is null || only.Exists(start => w.File.Key.StartsWith(start, StringComparison.Ordinal))).ToList();
+    const string LeftOut = "- ";
+    List<string>? lines = Option("--only") is { } list ? [.. File.ReadAllLines(list).Where(line => line.Length > 0 && line[0] != '#')] : null;
+    var all = table.Sets.SelectMany(set => table.List(set).Select(file => new Wanted(file, set.Group))).ToList();
+    // Whoever adds a set says whether a build has it; otherwise its pictures are missing at the designer's and nobody notices.
+    string[] unsaid = lines is null ? [] : [.. all.Select(w => w.File.Key)
+        .Where(key => !lines.Exists(line => key.StartsWith(line.StartsWith(LeftOut, StringComparison.Ordinal) ? line[LeftOut.Length..] : line, StringComparison.Ordinal)))
+        .Select(key => key[..(key.LastIndexOf('/') + 1)]).Distinct().Order(StringComparer.Ordinal)];
+    if (unsaid.Length > 0)
+    {
+        Console.Error.WriteLine($"Nothing says whether these go into a build; add a line for each, with \"{LeftOut}\" before what stays out: {string.Join(", ", unsaid.Take(10))}");
+        return 1;
+    }
+    var wanted = all.Where(w => lines is null || lines.Exists(start => w.File.Key.StartsWith(start, StringComparison.Ordinal))).ToList();
     var packer = new Packer(folder, Quarter.Of);
     var before = packer.Sizes();
     if (Grown(wanted, before) is { Count: > 0 } grown)

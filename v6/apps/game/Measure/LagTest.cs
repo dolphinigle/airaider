@@ -28,7 +28,7 @@ internal sealed partial class LagTest(Node on, KitTools kit, OpenThings open)
     private static readonly string[] Heaviest = ["land/volcanic/winter-front", "land/volcanic/winter-ground", "land/volcanic/deep"];
 
     /// <summary>One thing the player does. What it needs is made ready before, off the clock.</summary>
-    private sealed record Step(string Name, Func<Task> Ready, Func<Task> Play);
+    private sealed record Step(string Name, Func<Task> Ready, Func<Task> Play, bool IsPlanted = false);
 
     private enum Verdict { Holds, Lags, NotMeasured }
 
@@ -101,7 +101,7 @@ internal sealed partial class LagTest(Node on, KitTools kit, OpenThings open)
         await Wait(20);
         Thread.Sleep(Planted);
         await Wait(20);
-    });
+    }, IsPlanted: true);
 
     private Step Menu()
     {
@@ -232,6 +232,8 @@ internal sealed partial class LagTest(Node on, KitTools kit, OpenThings open)
             OtherPrograms others = new();
             (bool isFast, double slowness) = await HoldsOnce(step, others);
             if (isFast) return Verdict.Holds;
+            // A pause put in on purpose only has to be seen; it is just as long on a busy PC.
+            if (step.IsPlanted) return Verdict.Lags;
             if (others.Cores <= OtherPrograms.Bearable && slowness <= Yardstick.Bearable) slow++;
             else if (!await GetsQuiet()) return Verdict.NotMeasured;
             await Wait(Pictures);
@@ -273,7 +275,7 @@ internal sealed partial class LagTest(Node on, KitTools kit, OpenThings open)
         }
         bool isFast = worst.Count(frame => frame > Longest) < Faults;
         double busy = others.Cores, usual = slowness.Order().ElementAt(Times / 2);
-        string says = isFast ? "ok   " : busy <= OtherPrograms.Bearable && usual <= Yardstick.Bearable ? "LAGS " : "busy ";
+        string says = isFast ? "ok   " : step.IsPlanted || busy <= OtherPrograms.Bearable && usual <= Yardstick.Bearable ? "LAGS " : "busy ";
         GD.Print(string.Create(CultureInfo.InvariantCulture, $"{says} {step.Name}: longest frame {string.Join(", ", worst.Select(frame => frame.ToString("0.0", CultureInfo.InvariantCulture)))} ms; {Work.Usual}; others used {busy:0.0} cores, the PC took {usual:0.00} times its best"));
         if (!isFast) foreach (string frame in slow) GD.Print("      " + frame);
         return (isFast, usual);

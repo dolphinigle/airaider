@@ -12,14 +12,14 @@
 - **From 0.6.3 on the game is 22.5 GB,** fetched once; later builds bring only what changed. Until then it had the pictures of about 60 people, but a new company can have any of 6,222, and then no fort was shown. Now all people are in it, the music, the voices, the papers, the lands, the relics, and all that a quest needs: its places, what stands in them, the enemies. The pictures of events are still missing.
 - **Too little room on the disk:** the starter says how much is missing and starts the build that is there. A fetch can be broken off at any time; the next start goes on from there.
 - **0.6.4:** saves of 0.6.3 don't open in it; begin a new game. **The newspaper has no painted pictures yet,** only the people before plain paper: all 34,700 are 20 GB, more than this PC's disk has room for now.
-- **Not measured for lag in 0.6.4:** the report, the newspaper and the old papers, the calendar, memories, a person's page, Inventory, Relics, Morale and Terror, "End the week?", Fortune, the quest board, the side quests, the popups. A jerk there is worth a word, with the page's name.
+- **Not measured for lag in 0.6.4:** the report, the newspaper and the old papers, the calendar, memories, a person's page, Inventory, Relics, Morale and Terror, "End the week?", Fortune, the quest board, the side quests, the Market, the Embassy, the Recruit building, the popups. A jerk there is worth a word, with the page's name.
 - **Something is broken for good:** delete the folder `%LOCALAPPDATA%\FortMisfits` and start again; it fetches everything anew. Saves lie elsewhere (`%APPDATA%\FortMisfits`) and stay.
 
 ---
 
 ## For the builders
 
-**`v6/tools/release/release.sh` makes a build and puts it up:** the checks, Windows and Linux, a start of the Linux one, up, then the number is raised by one for the next. It wants everything in `v6/` committed, and stops at the first fault, with nothing put up. `--ready` makes and tries a build without putting it up, and `--up` puts that one up later; `--starter` puts up the starter alone. Five new companies are founded from the packs each time, and a missing picture or sound stops it; so does a disk that would have less than 20 GB free. A build that has a fault after all: delete its folder in `airaider-data/releases/builds`, and the one before is the newest again.
+**`v6/tools/release/release.sh` makes a build and puts it up:** the checks, Windows and Linux, a start of the Linux one, up, then the number is raised by one for the next. It wants everything in `v6/` committed, and stops at the first fault, with nothing put up. `--ready` makes and tries a build without putting it up, and `--up` puts that one up later; `--starter` puts up the starter alone. **What goes into a build is in `tools/release/packs.txt`; a set nobody says anything about stops it** (a line with `- ` before it stays out on purpose). Five new companies are founded from the packs each time, and a missing picture or sound stops it; so does a disk that would have less than 20 GB free. A build that has a fault after all: delete its folder in `airaider-data/releases/builds`, and the one before is the newest again.
 
 | What | Where |
 |---|---|
