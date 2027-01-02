@@ -46,6 +46,7 @@ internal static class KitGallery
             else if (view.StartsWith("fortune", StringComparison.Ordinal)) FortuneTrial.Open(kit, open, view);
             else if (view.StartsWith("reveal", StringComparison.Ordinal)) RevealTrial.Open(kit, open, view);
             else if (view.Split(':')[0] is "prestige" or "step" or "tier") isKnown = FameTrial.Open(on, kit, open, view);
+            else if (view.StartsWith("start", StringComparison.Ordinal)) StartTrial.Open(kit, open, toasts, view);
             else if (view.StartsWith("stays", StringComparison.Ordinal)) StaysTrial.Open(kit, open, view);
             else if (view.Split('@') is ["battle", .. var room]) open.Open(BattleTrial.Of(kit, room.FirstOrDefault(), room.ElementAtOrDefault(1) ?? "quest", room.ElementAtOrDefault(2)), Layer.Page);
             else if (view.Split('@') is ["stages", var shown]) open.Open(new StageTrial(kit, shown), Layer.Page);
@@ -63,7 +64,7 @@ internal static class KitGallery
     private static void Show(KitTools kit, OpenThings open, Toasts toasts, string what)
     {
         SaveBoxes saves = new(kit, open, SomeSaves.Written(), _ => { }, TimeProvider.System);
-        MenuOf game = new("The Iron Larks", CanSave: what != "menu-page", _ => { }, () => { });
+        MenuOf game = new("The Iron Larks", "The Iron Larks", CanSave: what != "menu-page", _ => { }, () => { });
         switch (what)
         {
             case "buttons" or "pieces": open.Open(new AllPieces(kit, isButtons: what == "buttons"), Layer.Page); break;
@@ -75,7 +76,7 @@ internal static class KitGallery
                 BuiltBox.Open(kit, open, full.Built(new("smithy")), () => { });
                 break;
             case "menu" or "menu-page": MenuBox.Open(kit, open, saves, game); break;
-            case "save": saves.OpenSave(game.Company, _ => { }); break;
+            case "save": saves.OpenSave(game); break;
             case "load": saves.OpenLoad(isInGame: true); break;
             case "options": OptionsBox.Open(kit, open); break;
             case "popup": ThingPopup.Open(kit, open, Trait(kit, Line.Of("gallery/popup/other"))).Show(Trait(kit, Line.Of("gallery/popup/name"))); break;

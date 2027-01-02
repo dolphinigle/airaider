@@ -52,7 +52,7 @@ internal sealed class TextGame(TextGameParts parts, GameSession session) : IDisp
                 return Show(waits: true);
             case "if": return WhatIf(Command(rest));
             case "save": return [_session.Save(string.Join(' ', rest)) is { } no ? Say(no) : "Saved."];
-            case "saves": return Saves().Select((save, at) => $"{at + 1}  {(save.About is { } about ? $"{about.Company}, week {about.Week}, {about.Title} ({Printer.Plain(about.Kind.ToString())})" : $"{save.Path}: {save.Fault}")}");
+            case "saves": return Saves().Select((save, at) => $"{at + 1}  {(save.About is { } about ? $"{about.Game.Company}, week {about.Game.Week}, {about.Title} ({Printer.Plain(about.Kind.ToString())})" : $"{save.Path}: {save.Fault}")}");
             case "load": return Load(rest);
         }
         if (parts.Pages.FirstOrDefault(page => page.Name == word) is not { } found) return Send(Command([word, .. rest]));

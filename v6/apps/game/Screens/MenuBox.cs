@@ -6,8 +6,9 @@ using Misfits.Game.Kit.Pieces;
 namespace Misfits.Game.Screens;
 
 /// <summary>What the menu needs of the open game.</summary>
+/// <param name="Number">It stays when the company gets another name.</param>
 /// <param name="CanSave">Only when the fort's own screen is what stands behind the menu (point 4074).</param>
-public sealed record MenuOf(string Company, bool CanSave, Action<string> Save, Action ToTitle);
+public sealed record MenuOf(string Company, string Number, bool CanSave, Action<string> Save, Action ToTitle);
 
 /// <summary>The menu that Escape opens in a game.</summary>
 public static class MenuBox
@@ -24,7 +25,7 @@ public static class MenuBox
         }
         WordButton goOn = Add(Line.Of("menu/continue"), open.CloseTop, Deed.Main);
         Seq<Line> whyNot = of.CanSave ? [] : [Line.Of("menu/only-from-the-fort")];
-        Add(Line.Of("menu/save"), () => saves.OpenSave(of.Company, of.Save)).WhyNot = whyNot;
+        Add(Line.Of("menu/save"), () => saves.OpenSave(of)).WhyNot = whyNot;
         if (!of.CanSave) box.Inside.AddChild(new WhyList(kit, whyNot));
         Add(Line.Of("menu/load"), () => saves.OpenLoad(isInGame: true));
         Add(Line.Of("menu/options"), () => OptionsBox.Open(kit, open));

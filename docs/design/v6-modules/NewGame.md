@@ -12,30 +12,31 @@ The player makes one person, their own, picks a spot and a name on a few pages, 
 
 ## 2. Owns
 
-**Part `Company`,** for the whole game.
+**Part `the-company`,** for the whole game, and there as soon as the player begins to choose.
 
 | Field | What |
 |---|---|
-| `Scenario` | key |
-| `Difficulty` | Hard, Normal, Easy |
-| `Number` | the company's own number, 128 random bits, given in by the session with `Begin`; with it the AI server knows a request sent twice ([v6-ai.md](../v6-ai.md) part 2). No dice are made from it |
+| `Scenario`, `Difficulty` | keys |
 | `Name` | up to 28 characters |
-| `Flag` | motif, two cloth colours, emblem, emblem's colour, its size |
+| `Flag` | pattern, emblem, two cloth colours, emblem's colour, its size |
+| `Dealt` | how often an idea for a name or a flag was dealt, so that the next is another |
 
-**Part `Draft`,** only from "New company" to Begin. *(Claude's)* It is a part of the state like any other, so rolling is a command, can be played again from the seed, and the text game can do it too.
+The company's own number (with it the AI server knows a request sent twice) is no rule: the session gives it and keeps it in the save's note (`AboutSave`).
+
+**Part `new-company`,** only from "New company" to Begin. *(Claude's)* It is a part of the state like any other, so rolling is a command, can be played again from the seed, and the text game can do it too.
 
 | Field | What |
 |---|---|
-| `Way` | rolled or created |
-| `Rolled` | you, and a companion for each the scenario gives (the mercenary company: none, D-1103 point 4403): each a person not yet met |
-| `Rolls` | for each of them, how often rolled: the count of the dice |
-| `Wishes` | for each: gender and race, or any |
-| `Creation` | the choices of the created self that count: gender, race, fighting style, move, skills with stars, attributes, traits |
-| `Flavor` | what the player wrote or picked of their own self, rolled or created: name, title, background and what it is shown as, orientation, body type, look, voice, life story, who they are in a few words, way of speaking (3996). Empty: what the game dealt |
-| `Budget` | the points this player has (from the Profile, below) |
+| `FromDice`, `FromChoices`, `IsMade` | your own person by the dice and the one you make: both are there until Begin, `IsMade` says which it will be |
+| `Wish`, `Rolled` | gender and people of the next roll, or any; how often rolled, and what was wished then |
+| `Choices` | what counts of the made one: gender, people, skills with stars, attributes, traits, fighting style, move |
+| `Says` | what the player wrote or picked of either (`Flavor`, 3996): look, archetype, name, background, orientation, body, and their own texts (title, "about", the attack's name). Empty: what the game dealt |
+| `Before` | what the Profile brings |
 | `Home` | the place picked |
 
-**What the Profile brings,** put into the state by the first command: points, steps of goals done, epithets ever earned, decorations won, the last created self, the settings that change rules.
+No companions: the one scenario gives none (4403). They come with a scenario that does.
+
+**What the Profile brings,** put into the state by the first command (`PlayedBefore`, read by `Kept`): steps of goals done, how many epithets were ever earned, decorations won. The last self (`LastSelf`: all that was said but the look; of a rolled person only what the player said) is a small file beside the profile, `last-self.json`: it is no achievement.
 
 ## 3. Commands
 
@@ -43,30 +44,32 @@ The player makes one person, their own, picks a spot and a name on a few pages, 
 
 | Command | Refused when | Taken back |
 |---|---|---|
-| `NewCompany(seed, from the Profile)` | | leave the pages |
-| `PickScenario`, `PickDifficulty` | | pick again |
-| `Wish(person, gender, race)` | | again |
-| `Roll(person)` | you are being created | no: who is rolled away is gone |
-| `WriteSelf(field, value)`, one field of `Flavor` | empty name; over its length (Units part 3); an orientation, background, body type or voice that isn't on its list; a voice of the other gender; a look that isn't of their group | again; clear gives the dealt one back |
-| `ChooseWay(rolled or created)` | | the other way; what was made there stays until Begin |
-| `Choose(one thing of the creation)` | under the skill's lowest star; a fourth trait of character or of body; a second mood; two opposite traits | choose again |
+| `NewCompany(Before)` | there is a company | leave the pages |
+| `PickDifficulty` | | pick again |
+| `WishFor(Wish)` | | again; it holds from the next roll |
+| `RollYourself` | | no: who is rolled away is gone. What was picked for them is forgotten, what was written stays |
+| `TakeYourself(IsMade)` | | the other way; what was made there stays until Begin |
+| `MakeYourself(SelfMade)`, all choices at once | under the skill's lowest star; a fourth trait of character or of body; a second mood; two opposite traits; a style or move that doesn't fit | choose again |
+| `DescribeYourself(Flavor)`, all of it at once | empty name; over its length (Units part 3); what isn't on its list, or doesn't fit this gender or people | again; an empty field gives the dealt one back |
+| `DealYourName`, `DealCompanyName`, `DealFlag` | | again |
 | `PickHome(place)` | in a city, at sea | pick again |
-| `NameCompany`, `SetFlag` | empty name | again |
-| `Begin` | created and points below 0. Nothing else can be missing: everything is filled in when the pages open (2925) | no |
+| `Begin` | the one you made and points below 0. Nothing else can be missing: everything is filled in when the pages open (2925) | no |
+
+`PickScenario` comes with the second scenario.
 
 **In the company, any time, free**
 
 | Command | Refused when |
 |---|---|
-| `NameCompany(name)` | nothing left after cleaning |
-| `SetFlag(…)` | size under 50% or over 125% |
+| `NameCompany(name)`, `DealCompanyName` | nothing left after cleaning |
+| `SetFlag(flag)`, `DealFlag` | |
 | `LowerDifficulty(to)` | it isn't lower than now. Never up again (906) |
 
 ## 4. Calls
 
 | Call | Gives | Asked by |
 |---|---|---|
-| `CompanyName`, `Flag`, `Difficulty`, `Scenario` | the values | Views, the AI's letters |
+| `CompanyName`, `CompanyFlag`, `GameDifficulty`, `Scenario` | the values | Views, the AI's letters |
 
 *(Claude's)* Records and Events stand below and can't ask for the company's name; a text that needs it has a place for it, which the view fills.
 
@@ -118,7 +121,7 @@ No step. Difficulty and flag may change between two weeks only.
 
 Then the fort opens with the opening story over it.
 
-*(Claude's)* **The first week has a paper** with a filler as its front: old papers have a slot for it (only week 1 of the first year is empty). It is not opened by itself; the story is.
+*(Claude's; not built yet: the first paper is printed with week 2)* **The first week has a paper** with a filler as its front: old papers have a slot for it (only week 1 of the first year is empty). It is not opened by itself; the story is.
 
 ## 9. Content
 
@@ -163,13 +166,13 @@ Then the fort opens with the opening story over it.
 > *Test:* wish "woman, elf", roll 200 times: 200 elf women, each with a 4★ skill or better.
 > *Test:* the same seed and the same presses: the same people.
 
-**Your own flavor is free, rolled or created** (3996, 2902): `WriteSelf` sends each field to Units' `Rewrite`; what each changes and what not stands there, "The avatar's flavor". No field has a price, and "you cannot roll then edit" holds for the numbers only.
+**Your own flavor is free, rolled or created** (3996, 2902): `DescribeYourself` sends each field to Units' makers; what each changes and what not stands there, "The avatar's flavor". No field has a price, and "you cannot roll then edit" holds for the numbers only.
 
 - **The voice is one of the 165 archetypes** (2925): it brings their manner, their lines and the recorded voice.
 - **A new background or voice deals another written life story,** until the player writes their own.
 - **A new roll** deals all of it anew, but what the player wrote or picked stays, except the look, which belongs to the rolled people, gender and skill, and a voice the new gender can't have *(Claude's)*.
 - Gender, race and all that counts are not among them: after a roll they change only by another roll.
-- The accepted pages don't show it yet (v6-todo C53).
+- The app has it in the box "Who you are", from both pages.
 
 > *Test:* create a self, 0 points left. Another background, orientation, body type, title and life story: still 0, every attribute and skill the same, Begin works.
 > *Test:* rolled as a Baker with Cooking 4★. Background Soldier: Cooking stays 4★; the story is a soldier's.
@@ -237,6 +240,9 @@ Nothing.
 
 - **Three settings change what the dice do** and so stand in the state: whether couples get children (Relations' `SetChildren`, on at the start; 4272), how common each orientation is (Units' `SetOrientations`) and men or women switched off in the game's pictures (Units' `SetShownPeople`; 273, 3845). The last also settles a child's gender (Units, "A child of two mercs"); your own person is of the gender you wish, whatever it says. The Profile remembers the last choice for the next company. All other settings (sound, language, the switches of the AI) are only the Profile's.
 - **"Before Begin" is a state without a company.** Every view must bear a state with no units and no rooms; `Draft` present means: only the pages of the start can be shown.
+
+- **Names are taken only at Begin** (`UseName`): whoever was rolled away leaves their name free.
+- **A person who is made is neither tall nor short,** for a height has no price.
 
 ## 13. Questions for the designer
 

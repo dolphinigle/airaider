@@ -6,8 +6,8 @@ using Misfits.Core;
 namespace Misfits.Session;
 
 /// <summary>Where a session keeps its files, and what it is called in them.</summary>
-/// <param name="WeekOf">The number of the week in a state: only the modules know it.</param>
-public sealed record SessionPlace(string SaveFolder, string ReportFolder, string Build, string Content, Func<Reading, int> WeekOf)
+/// <param name="AboutOf">What a list of saves tells of a game: only the modules know it.</param>
+public sealed record SessionPlace(string SaveFolder, string ReportFolder, string Build, string Content, Func<Reading, AboutGame> AboutOf)
 {
     public Seq<ProfileRule> ProfileRules { get; init; } = [];
     public string? Scenario { get; init; }
@@ -28,7 +28,6 @@ public sealed class GameSession : IDisposable
     private const int LettersOfNumber = 32;
 
     private readonly Rules _rules;
-    private readonly string _number;
     private readonly SessionPlace _place;
     private readonly Profile _profile;
     private readonly Saves _saves;
@@ -45,12 +44,12 @@ public sealed class GameSession : IDisposable
     private long _moment;
 
     /// <summary>A new game.</summary>
-    public GameSession(Rules rules, GameState start, string company, Desk desk, Profile profile, SessionPlace place)
-        : this(rules, start, company, RandomNumberGenerator.GetHexString(LettersOfNumber, lowercase: true), desk, profile, place) { }
+    public GameSession(Rules rules, GameState start, Desk desk, Profile profile, SessionPlace place)
+        : this(rules, start, RandomNumberGenerator.GetHexString(LettersOfNumber, lowercase: true), desk, profile, place) { }
 
-    private GameSession(Rules rules, GameState start, string company, string number, Desk desk, Profile profile, SessionPlace place)
+    private GameSession(Rules rules, GameState start, string number, Desk desk, Profile profile, SessionPlace place)
     {
-        (_rules, _place, _profile, Company, _number, Desk) = (rules, place, profile, company, number, desk);
+        (_rules, _place, _profile, Number, Desk) = (rules, place, profile, number, desk);
         _saves = new(place.SaveFolder);
         _weekStart = start;
         _weekReading = rules.Read(start);
@@ -61,7 +60,9 @@ public sealed class GameSession : IDisposable
             _post = new(ai, number, place.Clock, _saves.OldestOf(number), rules.Form, OnDisk, () => Interlocked.Increment(ref _moment));
     }
 
-    public string Company { get; }
+    /// <summary>It stays when the company gets another name.</summary>
+    public string Number { get; }
+    public string Company => _place.AboutOf(Reading).Company;
     /// <summary>For the screens, on the caller's thread. What is quick is read here.</summary>
     public Reading Reading { get; }
     public Desk Desk { get; }
@@ -80,7 +81,7 @@ public sealed class GameSession : IDisposable
         GameState state = rules.Load(written);
         // Other content than it was played with: then every key in it must still lead somewhere, or the game would break in the middle.
         if (about.Content != place.Content && ContentCheck.DeadKeysIn(rules, state).FirstOrDefault() is { } dead) throw new SaveOfAnotherBuild($"The save needs something that is gone: {dead}");
-        return new GameSession(rules, state, about.Company, about.Number, desk, profile, place);
+        return new GameSession(rules, state, about.Number, desk, profile, place);
     });
 
     public Result Do(Command command)
@@ -205,7 +206,7 @@ public sealed class GameSession : IDisposable
 
     /// <summary>Puts down all it takes to play this error again, and says where.</summary>
     public string Report(Exception error) => new ErrorReport(
-        About(SaveKind.Now, Company, _weekStart), error.ToString(), _rules.Save(_weekStart), JsonSerializer.Serialize(CommandsToReport(), _rules.Form)).Write(_place.ReportFolder);
+        About(SaveKind.Now, Company, _rules.Read(_weekStart)), error.ToString(), _rules.Save(_weekStart), JsonSerializer.Serialize(CommandsToReport(), _rules.Form)).Write(_place.ReportFolder);
 
     /// <summary>Leaves the game, which is saved. In the middle of a week the save from before it stands: that week ends the same way again.</summary>
     public void Dispose()
@@ -221,12 +222,17 @@ public sealed class GameSession : IDisposable
         _sinceWeekStart.Add(command);
         _answers.MoveTo(result.State);
         Interlocked.Increment(ref _moment);
-        int week = _place.WeekOf(Reading);
+        // Asked only when a fact enters something: most don't.
+        AboutGame? now = null;
         bool isNew = false;
         foreach (Fact fact in result.Facts)
             foreach (ProfileRule rule in _place.ProfileRules)
                 if (rule.Fact == fact.GetType())
-                    foreach (string what in rule.Enters(Reading, fact)) isNew |= _profile.Enter(new(what, Company, week, _place.Clock.GetUtcNow()));
+                    foreach (string what in rule.Enters(Reading, fact))
+                    {
+                        now ??= _place.AboutOf(Reading);
+                        isNew |= _profile.Enter(new(what, now.Company, now.Week, _place.Clock.GetUtcNow()));
+                    }
         if (!isNew) return;
         byte[] written = _profile.Written();
         OnDisk(() => _profile.Write(written));
@@ -245,7 +251,7 @@ public sealed class GameSession : IDisposable
     {
         if (kind == SaveKind.Now) _savedAt = _place.Clock.GetUtcNow();
         GameState state = Reading.State;
-        AboutSave about = About(kind, title, state);
+        AboutSave about = About(kind, title, Reading);
         byte[] desk = SaveFile.Of(Desk);
         OnDisk(() =>
         {
@@ -268,8 +274,8 @@ public sealed class GameSession : IDisposable
         }
     });
 
-    private AboutSave About(SaveKind kind, string title, GameState state) =>
-        new(_place.Build, _place.Content, Company, _number, title, _place.WeekOf(_rules.Read(state)), kind, _place.Clock.GetUtcNow(), _place.Scenario);
+    private AboutSave About(SaveKind kind, string title, Reading game) =>
+        new(_place.Build, _place.Content, _place.AboutOf(game), Number, title, kind, _place.Clock.GetUtcNow(), _place.Scenario);
 
     private sealed class WeekUnderWay(Command command)
     {

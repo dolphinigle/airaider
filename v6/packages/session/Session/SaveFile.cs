@@ -6,10 +6,19 @@ namespace Misfits.Session;
 
 public enum SaveKind { Own, Now, WeekStart }
 
+/// <summary>What is told of a game wherever it can be opened.</summary>
+public sealed record AboutGame(string Company, int Week)
+{
+    /// <summary>The pictures of a few who are in it, by their names.</summary>
+    public IReadOnlyList<string> Faces { get; init; } = [];
+    /// <summary>The company's flag, as whoever shows it writes it.</summary>
+    public string? Flag { get; init; }
+}
+
 /// <summary>What the list of saves shows without opening the game in it.</summary>
 /// <param name="Content">The fingerprint of the content it was played with.</param>
 /// <param name="Number">128 random bits: two companies of one name are still two.</param>
-public sealed record AboutSave(string Build, string Content, string Company, string Number, string Title, int Week, SaveKind Kind, DateTimeOffset SavedAt, string? Scenario = null);
+public sealed record AboutSave(string Build, string Content, AboutGame Game, string Number, string Title, SaveKind Kind, DateTimeOffset SavedAt, string? Scenario = null);
 
 /// <summary>A save on the disk: a line about it, a line for the desk, then the state. So a list of saves reads only their first lines.</summary>
 internal static class SaveFile
@@ -55,7 +64,7 @@ internal static class SaveFile
 
     private static AboutSave About(string line)
     {
-        try { return JsonSerializer.Deserialize<AboutSave>(line) ?? throw new UnreadableSave("The save is empty."); }
+        try { return JsonSerializer.Deserialize<AboutSave>(line) is { Game: not null } about ? about : throw new UnreadableSave("The save tells nothing of its game."); }
         catch (JsonException fault) { throw new UnreadableSave("The save is damaged.", fault); }
     }
 

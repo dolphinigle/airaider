@@ -36,7 +36,7 @@ internal sealed partial class KitTrial(Node on, KitTools kit, OpenThings open)
     private async Task All()
     {
         string[] only = OS.GetCmdlineUserArgs();
-        Func<Task>[] parts = [Buttons, Lists, Tooltips, SavingAndLoading, PopupGoesBack, AGame, AYoungFort, Fortune, Market, Embassy, ANewTier, Fame, Vacation, AQuest, AChosenQuest];
+        Func<Task>[] parts = [Buttons, Lists, Tooltips, SavingAndLoading, PopupGoesBack, Start, AGame, AYoungFort, Fortune, Market, Embassy, ANewTier, Fame, Vacation, AQuest, AChosenQuest];
         // Behind --try the parts that are wanted, or all of them.
         foreach (Func<Task> part in parts.Where(part => !parts.Any(one => only.Contains(one.Method.Name)) || only.Contains(part.Method.Name)))
         {
@@ -55,9 +55,9 @@ internal sealed partial class KitTrial(Node on, KitTools kit, OpenThings open)
     private async Task AGame()
     {
         const int Weeks = 3;
-        string folder = Path.Combine(Path.GetTempPath(), "misfits-kit-game");
-        if (Directory.Exists(folder)) Directory.Delete(folder, recursive: true);
+        string folder = EmptyFolder("misfits-kit-game");
         (Control ground, OpenGame game) = await Opened(folder);
+        await BeginsACompany();
         await TheFirstRoom(PageOn(ground), game);
         WoodenBoard board = (WoodenBoard)ground.FindChildren("*", owned: false).First(node => node is WoodenBoard);
         for (int week = 1; week <= Weeks; week++)
@@ -250,14 +250,15 @@ internal sealed partial class KitTrial(Node on, KitTools kit, OpenThings open)
         FoundSave? loaded = null;
         Saves folder = SomeSaves.Written();
         SaveBoxes boxes = new(kit, open, folder, save => loaded = save, TimeProvider.System);
-        boxes.OpenSave("The Iron Larks", name => written = name);
+        MenuOf larks = new("The Iron Larks", "The Iron Larks", CanSave: true, name => written = name, () => { });
+        boxes.OpenSave(larks);
         await Until(() => Deeds().Count > 0);
         await Type("Snow");
         await Key(Godot.Key.Enter);
         await Until(() => written == "Snow" && open.IsGroundOnTop);
         Must(written == "Snow" && open.IsGroundOnTop, "a new name is written at once", written);
 
-        boxes.OpenSave("The Iron Larks", name => written = name);
+        boxes.OpenSave(larks);
         await Until(() => Deeds().Count > 0);
         await Settle();
         await Type("Before the dragon");
@@ -280,7 +281,7 @@ internal sealed partial class KitTrial(Node on, KitTools kit, OpenThings open)
         await Settle();
         await Click(Middle(Deeds()[^1]));
         await Until(() => loaded is not null);
-        Must(loaded?.About?.Week == 14, "then it loads the newest", loaded);
+        Must(loaded?.About?.Game.Week == 14, "then it loads the newest", loaded);
         open.CloseAll();
 
         int before = folder.All().Count;

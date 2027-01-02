@@ -25,5 +25,6 @@
     <ProjectReference Include="../Prestige/Prestige.csproj" />
     <ProjectReference Include="../Retirement/Retirement.csproj" />
     <ProjectReference Include="../Week/Week.csproj" />
+    <ProjectReference Include="../NewGame/NewGame.csproj" />
   </ItemGroup>
 </Project>

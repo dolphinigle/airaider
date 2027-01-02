@@ -10,6 +10,7 @@ using Misfits.Finds;
 using Misfits.Fort;
 using Misfits.Items;
 using Misfits.Needs;
+using Misfits.NewGame;
 using Misfits.Prestige;
 using Misfits.Quests;
 using Misfits.Records;
@@ -32,6 +33,6 @@ public static class GameModules
     public static IEnumerable<Module> All() =>
     [
         new AsksModule(), new CalendarModule(), new StockModule(), new UnitsModule(), new FortModule(), new WorkModule(), new VacationModule(), new TrainingModule(), new ItemsModule(), new RelicsModule(), new FightModule(), new NeedsModule(),
-        new CaptivesModule(), new FindsModule(), new RelationsModule(), new QuestsModule(), new FactionsModule(), new TradeModule(), new EpithetsModule(), new PrestigeModule(), new RetirementModule(), new EventsModule(), new RecordsModule(), new WeekModule(), new FirstCompany(),
+        new CaptivesModule(), new FindsModule(), new RelationsModule(), new QuestsModule(), new FactionsModule(), new TradeModule(), new EpithetsModule(), new PrestigeModule(), new RetirementModule(), new EventsModule(), new RecordsModule(), new WeekModule(), new NewGameModule(),
     ];
 }

@@ -761,7 +761,7 @@ Each goes where Views has it. "No picture needed": it is made of Kit pieces and 
 | E3 | "End Week always works" ([concept-art.md](concept-art.md)) but over the manpower limit it waits (1121, 1763) | it waits |
 | E4 | 122 goods on the full goods list's notes; the data have 121 | 121 |
 | E5 | The lootbox notes open chests from a list in the Warehouse; they wait and open on Fortune (2956), without a Warehouse (3845) | Fortune |
-| E7 | The pictures of `screens/start-2-roll` and `screens/start-3-create` offer less than 3996 allows (v6-todo C53) | both have "Change", which opens the page Story of Character for the avatar, with the fields of `WriteSelf` |
+| E7 | *(Built.)* The pictures of `screens/start-2-roll` and `screens/start-3-create` offer less than 3996 allows | both have "Describe", which opens the box "Who you are": title, name, voice, background, orientation, body, the attack's name, about you |
 | E8 | The pictures of the old papers have twelve weeks, the Roster's strips are the pale ones, some buttons are black, building signs are made up | the notes win over the pictures |
 
 ### F. Checked and whole

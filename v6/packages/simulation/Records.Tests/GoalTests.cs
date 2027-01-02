@@ -27,7 +27,7 @@ public sealed class GoalTests
     public void NoStepIsDoneByItselfAsACompanyBegins()
     {
         TestGame game = Model.Value.Again();
-        game.Must(new BeginCompany());
+        game.Founds();
         Assert.Empty(game.Now.Defs<Goal>().SelectMany(goal => goal.Steps.Where(step => IsDone(game.Now, step, told: null)).Select(step => $"{goal.Key}: {step.Name}")));
     }
 

@@ -3,6 +3,7 @@ using Misfits.Content;
 using Misfits.Core;
 using Misfits.Events;
 using Misfits.Modules;
+using Misfits.NewGame;
 using Misfits.Session;
 using Misfits.TestCompany;
 using Misfits.Testing;
@@ -25,8 +26,8 @@ foreach ((string name, Func<TestGame> make) in new (string, Func<TestGame>)[] { 
     // Only what an earlier run of this wrote.
     string before = Path.Combine(folder, name);
     if (Directory.Exists(before)) Directory.Delete(before, recursive: true);
-    SessionPlace place = new(before, Path.Combine(folder, "reports"), "test", ContentFolder.Fingerprint(TestGame.Content), WeekOf: reading => reading.Week());
-    using GameSession game = new(rules, rules.Load(make().Saved()), name, new(), Profile.Open(Path.Combine(folder, "profile.json")), place);
+    SessionPlace place = new(before, Path.Combine(folder, "reports"), "test", ContentFolder.Fingerprint(TestGame.Content), reading => new(reading.CompanyName(), reading.Week()));
+    using GameSession game = new(rules, rules.Load(make().Saved()), new(), Profile.Open(Path.Combine(folder, "profile.json")), place);
 }
 foreach (string save in Directory.GetFiles(folder, "*.save", SearchOption.AllDirectories)) Console.WriteLine(save);
 return 0;

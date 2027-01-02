@@ -27,7 +27,7 @@ public static class Making
         return (id, change.Dice("somebody new", id.Number));
     }
 
-    private static Id<Unit> Finish(Change change, Dice dice, Id<Unit> id, Order order, Inborn inborn, Key<Background>? background, Ticket? ticket)
+    internal static Id<Unit> Finish(Change change, Dice dice, Id<Unit> id, Order order, Inborn inborn, Key<Background>? background, Ticket? ticket)
     {
         Reading now = change.Now;
         Key<Skill> main = MainSkills.Of(now, dice, inborn);
@@ -38,37 +38,54 @@ public static class Making
         Look look = ticket is null ? Casting.LookFor(now, wanted, background) : Casting.LookOfItsOwn(now, wanted, ticket.NameList);
         (FullName name, Key<NameList> list) = ticket is null ? change.DealName(dice, inborn.People, inborn.Gender, look.Heritage is { } heritage ? now.Def(heritage).Lists : []) : (ticket.Name, ticket.NameList);
 
-        change.Put(UnitState.Skills, id, inborn.Skills.ToImmutableSortedDictionary(skill => skill.Key, skill => OwnSkill.New(skill.Value)));
-        change.Put(UnitState.Attacks, id, attack);
-        change.Put(UnitState.Units, id, Wearing(now, new()
+        Put(change, id, order, inborn, new()
         {
-            Id = id,
-            Standing = Standing.Unmet,
-            MadeAs = order.As,
+            Main = main,
+            Background = was,
+            Attack = attack,
+            OtherStyle = attack.Style is null ? null : Attacks.OtherStyle(now, dice, inborn, main, was),
+            Archetype = archetype,
+            Look = look,
             Name = name,
             NameList = list,
-            From = order.From,
-            People = inborn.People,
-            Gender = inborn.Gender,
-            Attributes = inborn.Attributes,
-            Traits = inborn.Traits,
-            MainSkill = main,
-            OtherStyle = attack.Style is null ? null : Attacks.OtherStyle(now, dice, inborn, main, was),
-            Background = was,
             Story = dice.Below(now.The<UnitNumbers>().Stories),
-            HasStoryEnd = !order.WeKnowTheRest,
-            FirstArchetype = archetype,
-            Archetypes = [archetype],
-            Look = look.Key,
-            Body = look.Body,
-            Height = look.Height,
-        }, look));
+        });
         if (!order.AsksNothing)
         {
             change.AskCard(id, inborn, wasPromised: background is not null, isOurChild: ticket is not null);
             change.OfferAttacks(id);
         }
         return id;
+    }
+
+    internal static void Put(Change change, Id<Unit> id, Order order, Inborn inborn, Grown grown)
+    {
+        change.Put(UnitState.Skills, id, inborn.Skills.ToImmutableSortedDictionary(skill => skill.Key, skill => OwnSkill.New(skill.Value)));
+        change.Put(UnitState.Attacks, id, grown.Attack);
+        change.Put(UnitState.Units, id, Wearing(change.Now, new()
+        {
+            Id = id,
+            Standing = Standing.Unmet,
+            MadeAs = order.As,
+            IsAvatar = order.IsYou,
+            Name = grown.Name,
+            NameList = grown.NameList,
+            From = order.From,
+            People = inborn.People,
+            Gender = inborn.Gender,
+            Attributes = inborn.Attributes,
+            Traits = inborn.Traits,
+            MainSkill = grown.Main,
+            OtherStyle = grown.OtherStyle,
+            Background = grown.Background,
+            Story = grown.Story,
+            HasStoryEnd = !order.WeKnowTheRest,
+            FirstArchetype = grown.Archetype,
+            Archetypes = [grown.Archetype],
+            Look = grown.Look.Key,
+            Body = grown.Look.Body,
+            Height = grown.Look.Height,
+        }, grown.Look));
     }
 
     /// <summary>Body and height come with the look, since it shows them.</summary>
