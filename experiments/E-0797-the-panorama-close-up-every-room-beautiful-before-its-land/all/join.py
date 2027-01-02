@@ -162,7 +162,7 @@ class Job:
                 if l['name']=='standing': l['glow']=[{'f':'land/'+g['cutouts'],'s':[q*k for q in c[:4]],'at':[-325+c[4],-47+c[5]],'size':[c[2]*u,c[3]*u],**({'share':.5} if c[7] else {}),'row':c[6]} for c in c0 if np.asarray(im.crop([round(q*k) for q in(c[0],c[1],c[0]+c[2],c[1]+c[3])]))[...,:].max()>20]
         rnd=lambda o:round(o,3) if isinstance(o,float) else [rnd(i) for i in o] if isinstance(o,list) else {k:rnd(i) for k,i in o.items()} if isinstance(o,dict) else o
         R['tone']=s.back; json.dump(rnd(R),open(s.D+'out/near.json','w')); import patch; s.notes+=filter(None,[patch.go(s.l+'-'+s.s)]);
-        if (s.l,s.s)==('forest','summer'): import bowl; s.notes.append(bowl.go(True))   # its far layers are the wooded bowl
+        if s.s=='summer' and s.l in('forest','jungle'): import bowl; bowl.use(s.l); s.notes.append(bowl.go(True))   # its far layers are the wooded bowl
         mb=sum(os.path.getsize(f) for f in glob.glob(s.D+'out/*'))/1e6
         t=[q for q in open(s.D+'todo.txt').read().split() if not s.has(q)]; print(f'{s.l} {s.s}: {len(glob.glob(s.D+"out/*.webp"))} files, {mb:.0f} MB, tone {[round(b,2) for b in s.back]}, not drawn {t or 0}; '+'; '.join(s.notes),flush=True)
     def meet(s):   # the near ground's upper edge against what lies behind it, at the middle of the fort

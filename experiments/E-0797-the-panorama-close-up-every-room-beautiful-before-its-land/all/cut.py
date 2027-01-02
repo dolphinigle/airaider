@@ -11,7 +11,7 @@ def front(l,s,v):   # the old front, mended
     if l=='desert' and s!='summer': f=clear(f,Image.open(A+v['seasons']['summer']['front']).convert('RGBA'))
     if s in LOW.get(l,{}): f=lower(f,LOW[l][s])
     if (l,s)==('hills','summer'): f=sides(f)
-    if (l,s)==('forest','summer'): import bowl; f=bowl.wood(f)   # small woods beside the fort, after the chosen concept
+    if s=='summer' and l in('forest','jungle') and os.path.exists(DATA+l+'-bowl/raw/pics/Rs.png'): import bowl; bowl.use(l); f=bowl.wood(f)   # small woods beside the fort, after the chosen concept
     if (l,s) in rim.LANDS: f=rim.clean(f,py)
     return f
 # the near ground behind the Gate: how high it stands there, in storeys; it is laid down to .42 (the designer: a fifth to a half of the opening, point 4443)

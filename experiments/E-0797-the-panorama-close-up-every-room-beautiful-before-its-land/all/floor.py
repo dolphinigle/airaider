@@ -3,7 +3,7 @@ Works on a joined land, and again on the same one: the joined middle-*.webp stay
 import sys,os,json,glob,numpy as np; from PIL import Image
 DATA='/mnt/work/airaider/airaider-data/panorama-all/'; FRONT=690
 # (the row of the middle picture where its floor meets the horizon, the row it goes to, how much lower the backdrop stands)
-FLOOR={('jungle','summer'):(270,345,50)}
+FLOOR={}
 def warp(q,k,top,a,b,c=FRONT):   # rows a..c of a picture (k points a row, first row top) pressed or drawn into b..c, what lies above a moves along
     back=lambda y:np.where(y<b,y-b+a,np.where(y<c,a+(y-b)*(c-a)/(c-b),y)); r=(back((np.arange(len(q))+.5)/k+top)-top)*k-.5; q=q.astype(np.float32); q[...,:3]*=q[...,3:]/255; i=np.clip(np.floor(r).astype(int),0,len(q)-1); t=(r-i)[:,None,None].clip(0,1); n=q[i]*(1-t)+q[np.minimum(i+1,len(q)-1)]*t; n[r<0]=0; n[...,:3]/=np.maximum(n[...,3:]/255,1/255); return n.clip(0,255).round().astype('uint8')
 def lay(R,O):
