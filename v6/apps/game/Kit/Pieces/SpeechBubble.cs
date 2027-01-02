@@ -7,6 +7,8 @@ public enum BubbleSize
 {
     /// <summary>Beside other things: in the fort, among the prizes at home.</summary>
     Small,
+    /// <summary>In a room, by somebody who stands before us.</summary>
+    Middle,
     /// <summary>Over the stage of a quest (picture screens/midquest-7).</summary>
     Large,
 }
@@ -23,7 +25,7 @@ public sealed partial class SpeechBubble : Control
     private const float TooFar = 1.9f;
 
     private sealed record Looks(TextSize Letters, float Widest, Vector2 Edge, float Line, float TailHigh, float TailWide, float Round);
-    private static readonly Looks Small = new(TextSize.Strong, 400, new(24, 13), 3, 26, 28, 30), Large = new(TextSize.Title, 820, new(46, 22), 4, 62, 44, 52);
+    private static readonly Looks Small = new(TextSize.Strong, 400, new(24, 13), 3, 26, 28, 30), Middle = new(TextSize.Heading, 480, new(34, 18), 4, 44, 36, 42), Large = new(TextSize.Title, 820, new(46, 22), 4, 62, 44, 52);
 
     private readonly string _says;
     private readonly Looks _looks;
@@ -35,7 +37,7 @@ public sealed partial class SpeechBubble : Control
     /// <param name="widest">How wide its words may be. None: as its size says.</param>
     public SpeechBubble(string says, BubbleSize size = BubbleSize.Small, float? widest = null)
     {
-        Looks looks = size == BubbleSize.Large ? Large : Small;
+        Looks looks = Of(size);
         (_says, _looks, MouseFilter) = (says, looks with { Widest = widest ?? looks.Widest }, MouseFilterEnum.Ignore);
         float natural = Words.WidthOf(says, _looks.Letters, Weight.Bold), wide = Math.Min(natural, _looks.Widest);
         _words = new(says, _looks.Letters, Weight.Bold) { Wraps = natural > _looks.Widest, Align = HorizontalAlignment.Center, Position = _looks.Edge, CustomMinimumSize = new(wide, 0), Size = new(wide, 0) };
@@ -48,6 +50,11 @@ public sealed partial class SpeechBubble : Control
     }
 
     public string Says => _says;
+
+    /// <summary>So much it takes beside its words, with a tail at its side.</summary>
+    public static float Around(BubbleSize size) => 2 * Of(size).Edge.X + Of(size).TailHigh;
+
+    private static Looks Of(BubbleSize size) => size switch { BubbleSize.Large => Large, BubbleSize.Middle => Middle, _ => Small };
 
     /// <summary>How long it is there, from its first moment to its last.</summary>
     public static double Stays(string says) => Grows + ShortestStay + says.Length * EachLetter + Goes;

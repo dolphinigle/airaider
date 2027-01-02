@@ -30,6 +30,7 @@ internal sealed partial class BuildPanel : SidePanel
         foreach (TierGoods tier in view.Goods) Rows.AddChild(Row(new TierBanner(tier.Tier, 30), GoodsOf(kit, tier)));
         Rows.AddChild(Room());
         if (view.Sign.Price.Count > 0) Rows.AddChild(Prices.Large(kit, view.Sign.Price));
+        if (view.Buys is { } gold) Rows.AddChild(BuysToo(kit, gold, ink));
         Rows.AddChild(Next(kit, view, first, onPressedPlace, does));
     }
 
@@ -38,10 +39,14 @@ internal sealed partial class BuildPanel : SidePanel
         SignState.Locked when view.Sign.Opens is { } opens => new WordButton(kit, opens, does, icon: "states-of-things-and-buildings/locked") { WhyNot = [opens] },
         SignState.Locked => new WordButton(kit, Line.Of("fort-page/build/first", ("building", first!)), does, icon: "states-of-things-and-buildings/locked"),
         SignState.Built => new WordButton(kit, Line.Of("fort-page/build/inside"), does),
-        SignState.Short => new WordButton(kit, Line.Of("fort-page/build/not-yet"), does, Deed.Main, icon: "buttons/build-here") { WhyNot = [ShortOf(view.Sign)] },
+        SignState.Short when view.Buys is null => new WordButton(kit, Line.Of("fort-page/build/not-yet"), does, Deed.Main, icon: "buttons/build-here") { WhyNot = [ShortOf(view.Sign)] },
         _ when onPressedPlace => new WordButton(kit, Line.Of(view.Sign.Tier is null ? "fort-page/build/build" : "fort-page/build/another"), does, Deed.Main, icon: "buttons/build-here"),
         _ => new PressGreen(kit),
     };
+
+    /// <summary>What is missing is bought with it, and for how much.</summary>
+    internal static Control BuysToo(KitTools kit, Amount gold, Color ink) =>
+        Row(new Icon(kit, "menus-and-layers/market-menu", null), new Words(kit, Line.Of("fort-page/build/buys-too", ("gold", gold)), TextSize.Small, Weight.Bold) { Ink = ink, Wraps = true, SizeFlagsHorizontal = SizeFlags.ExpandFill });
 
     /// <summary>What there isn't enough of.</summary>
     internal static Line ShortOf(SignView sign) => Line.Of("stock/short-of", ("what", sign.Price.Where(price => price.IsShort).Select(price => price.Name).Aggregate((one, next) => Line.Of("stock/and-also", ("first", one), ("next", next)))));

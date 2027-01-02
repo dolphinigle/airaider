@@ -57,6 +57,20 @@ public sealed class BuildTests
     }
 
     [Fact]
+    public void WhatIsMissingIsBoughtWithIt()
+    {
+        TestGame game = With(new("market"), 1);
+        game.Hold(("gold", 1_000), ("wood", 0));
+        SignView sign = game.Now.BuildView().Sign(Farm);
+        BuildingToBuildView farm = game.Now.ToBuild(Farm);
+        Assert.Equal(SignState.Short, sign.State);
+        Amount costs = sign.Price.First(price => price.What == Holdings.Gold).HowMuch + farm.Buys!.Value;
+        game.Must(farm.Places.First(place => place.Does is not null).Does!);
+        Assert.NotNull(game.Now.Standing(Farm));
+        Assert.Equal(Amount.Of(1_000) - costs, game.Now.Held(Holdings.Gold));
+    }
+
+    [Fact]
     public void ASkillNobodyHasIsNamedBeforeItIsBuilt()
     {
         TestGame game = Rich();

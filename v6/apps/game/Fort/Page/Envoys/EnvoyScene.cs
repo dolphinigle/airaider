@@ -14,7 +14,7 @@ namespace Misfits.Game.Fort.Page.Envoys;
 internal sealed partial class EnvoyScene : Control
 {
     private const double HomeComes = .45, EnvoyComes = .6;
-    private const float PictureWide = 2f / 3, Steps = .3f, WidestBubble = 400, Edge = 14, OfTheWay = 30;
+    private const float PictureWide = 2f / 3, Steps = .3f, WidestBubble = 440, LeastBubble = 200, Edge = 14, OfTheWay = 30;
     private readonly KitTools _kit;
     private readonly Action<string, string> _speaks;
     private Control? _stands;
@@ -71,7 +71,7 @@ internal sealed partial class EnvoyScene : Control
         if (host.Says is not { } says) return;
         float[] mouth = _kit.Tables.Read<Dictionary<string, float[]>>(FactionArt.Mouths)[host.Who.Drawn];
         Vector2 speaks = envoy.Position + envoy.Size * new Vector2(mouth[0], mouth[1]) - new Vector2(OfTheWay, 0);
-        _stands.AddChild(Bubble = new(says, BubbleSize.Large, Math.Min(WidestBubble, speaks.X - Pennants.Wide - 180)));
+        _stands.AddChild(Bubble = new(says, BubbleSize.Middle, Math.Clamp(speaks.X - Pennants.Wide - SpeechBubble.Around(BubbleSize.Middle), LeastBubble, WidestBubble)));
         Bubble.StandBeside(speaks, FreeTop(Bubble.Size.Y, speaks.Y, taken));
 
         static float Part(Share share) => (float)share.Parts / Share.Whole;
@@ -80,7 +80,7 @@ internal sealed partial class EnvoyScene : Control
     /// <summary>Beside the mouth, or as near to it as the open pennant lets it.</summary>
     private float FreeTop(float high, float mouth, Rect2 taken)
     {
-        float top = Math.Clamp(mouth - high / 2, Edge, Size.Y - high - Edge);
+        float top = Math.Clamp(mouth - high / 2, Edge, Math.Max(Edge, Size.Y - high - Edge));
         if (taken.Size.Y <= 0 || top + high < taken.Position.Y || top > taken.End.Y) return top;
         float above = taken.Position.Y - Edge - high, below = taken.End.Y + Edge;
         return above >= Edge && mouth - above < below - mouth + high ? above : below;

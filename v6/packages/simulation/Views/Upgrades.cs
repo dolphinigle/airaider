@@ -1,7 +1,6 @@
 using Misfits.Core;
 using Misfits.Fort;
 using Misfits.Stock;
-using Misfits.Trade;
 using Misfits.Work;
 
 namespace Misfits.Views;
@@ -133,8 +132,7 @@ public static class UpgradesShown
         Seq<PriceView> price = BuildShown.Price(reading, reading.CostOf(buy));
         bool isShort = price.Any(one => one.IsShort);
         UpgradeState state = isLater ? UpgradeState.Later : whyNot is null ? UpgradeState.CanBuy : isShort ? UpgradeState.Short : UpgradeState.Waits;
-        BuyMissing missing = new(buy);
-        BuysMissingView? buys = state == UpgradeState.Short && reading.Refuse(missing) is null ? new(missing, reading.StallPrice(reading.MissingFor(buy))) : null;
+        BuysMissingView? buys = state == UpgradeState.Short ? reading.BuysMissing(buy) : null;
         return new(sort, kind, name, good, has, of, state, price, whyNot, whyNot is null ? buy : null, buys, undo);
     }
 }
