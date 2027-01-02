@@ -34,11 +34,11 @@ public sealed record Playing(Func<Reading?> Game, Func<Command, bool> Does, Acti
 /// </summary>
 internal sealed class FortMoves(KitTools kit, FortPage page, FortStage stage, UnitTray tray, JobsLayer layer, Playing moving) : IGround
 {
-    private const float Edge = 70, Drifts = 640, Ghostly = .35f, BeforeItDrifts = .4f;
+    private const float Ghostly = .35f;
 
     private readonly Offers _offers = new(kit, page, moving.Game);
     private bool _isFromCard;
-    private float _atTheEdge;
+    private readonly EdgeDrift _drift = new(stage);
     private Key<BuildingKind>? _goesTo;
     private bool _goesToRow;
 
@@ -76,12 +76,7 @@ internal sealed class FortMoves(KitTools kit, FortPage page, FortStage stage, Un
     public void Holds(Vector2 at, float seconds)
     {
         Tell();
-        Rect2 free = page.FreeForFort;
-        // The fort goes on beyond the upper and lower edge: it may be twenty storeys high. Whoever only passes there doesn't move it.
-        Rect2 all = stage.Layout is { } fort ? stage.OnPage(fort.Bounds) : free;
-        bool isUp = at.Y < free.Position.Y + Edge && all.Position.Y < free.Position.Y, isDown = at.Y > free.End.Y - Edge && at.Y < free.End.Y && all.End.Y > free.End.Y;
-        _atTheEdge = at.X > free.Position.X && at.X < free.End.X && (isUp || isDown) ? _atTheEdge + seconds : 0;
-        if (_atTheEdge > BeforeItDrifts) stage.Drift(new(0, (isUp ? -Drifts : Drifts) * seconds));
+        _drift.Holds(at, seconds);
     }
 
     public PlaceSays Over(Vector2 at, bool mustKnow = false)

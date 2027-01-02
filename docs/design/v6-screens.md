@@ -698,7 +698,8 @@ Each goes where Views has it. "No picture needed": it is made of Kit pieces and 
 | `RaiseGoldLevel` | Upgrades, a row under the tiers | an upgrade tile with its number and next price |
 | `BuyAuto`, `SetAuto`, `AutoMay`, `MakeUntil`, `LowerLimit`, `Priority` | the Tiles sheet's button Auto | the goods' row grows a check, then number, limit, one to three; no art needed (2872) |
 | `Paint`, `BuyTiles` | the Tiles sheet | goods as brushes; a tile with its price; no art needed (2872) |
-| `Demolish`, `ClosePlace` | Build layer, with a room or an empty place picked | a small button beside the question, asked in red (3737) |
+| `Demolish` | Build layer, a room is dragged | the bin at the top right; let go over it, asked in red (3737, 4385) |
+| `ClosePlace` | Build layer, with an empty place picked | a small button beside the question, asked in red (3737) |
 | `AddRoom` | Build layer: the Dormitory and the Prison stay on the shelf, with "another room" | the same sign with a number |
 | `WriteSelf`: orientation, body type, life story, way of speaking (3996) | New company, the pages You and the last one | a button "Change" under the avatar's card opens Character's Story and Voice, all free |
 | `Flip` | Decorate | a small button beside the name of the piece in hand (3794) |

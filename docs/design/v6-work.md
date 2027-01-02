@@ -177,9 +177,9 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 4358 | whoever is held shows their card | done |
 | 4359, 4375 | the "ting tung" at the fort goes (find out first which sound it is); every ambience brought to one loudness, all of it about 10 LU under the music, measured with a fort and a land playing | |
 | 4360, 4364, 4365, 4387 | the land as in the mock; its redesign is row 7.5b | done as far as it goes |
-| 4361 | a dark see-through ground under the row of cards, the goods bar's lighter: one shade for both, as in `screens/fort-1-busy` | |
-| 4362 | every skill and attribute in the sort menu, always, in every list and the row at the fort | |
-| 4363 | the splash on a sheet whole, 3:4, smaller where there is less height; captives and teaching too | |
+| 4361 | a dark see-through ground under the row of cards, the goods bar's lighter: one shade for both (`Colours.Veil`) | done |
+| 4362 | every skill and attribute in the sort menu, always, in every list and the row at the fort | done; the four kinds of combat come first, then the others by name |
+| 4363 | the splash on a sheet whole, 3:4, smaller where there is less height (`LargePaper.Head`, so captives too) | done |
 | 4366, 4370 | the new building's animation, then its popup with the tier picture | built, folder 3 |
 | 4368 | the order in which a room's places fill | folder 4 (`rooms.json`) |
 | 4369 | a right-click on anybody, everywhere, opens their page over what one was doing | done: `FaceBox`, `.Meets(kit, unit)`; left: our squad in a watched quest (folder 3) |
@@ -189,8 +189,8 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 4378 | the tabs flat, as E-0675 mock/play/farm.html | *Done* (2 January) |
 | 4444 | "Stop at" only once Auto II is bought, beside "Always keep"; refused before (Work.md) | *Done* (2 January) |
 | 4384, 4389 | an empty place has a picture by the Gate's tier, above and below | the pictures from folder 4 (`fort/rooms/site-t1..6[-below]`) |
-| 4385 | in Build a room held down is dragged, a double click opens the building (4441; in place of 4374) | |
-| 4441 | a room on the fort opens its building's page by a double click, in Build too; a single click opens nothing | |
+| 4385 | in Build a room held down is dragged; let go over a green place it moves or swaps, over the bin at the top right it is demolished after one more question, anywhere else it goes back (*Claude's:* the bin) | done |
+| 4441 | a room on the fort opens its building's page by a double click, in every layer over it; a single click opens nothing | done |
 | 4386 | the cut-off rope on the second floor's corridor | |
 | 4465 | Grenze on titles, headings, signs, seals and big buttons (`Words { IsSign = true }`, `Type.Sign()`; what stays Merriweather: ui-language.md "v6's second font") | done; folder 3 takes it for the quest's titles, bands and plates. *Claude's:* the newspaper keeps Merriweather throughout |
 | 4479 | one Continue button, the same everywhere at the bottom right (`Kit/Pieces/Onward`, 320 x 96) | in the Kit and on a new tier; folder 3 takes it in the quest. *Claude's:* in the Inventory it stays where Use was, since the same button is pressed twice |
@@ -207,6 +207,7 @@ Found while building; each goes when its task is done.
 - **Comments (4333), with folder 4's new lines:** a random one of the squad shouts as they leave, not `squad[0]` (`Leaving.cs`, and `LeavingScene.cs`: the laughs and the near look follow whoever shouts); the shout goes by the kind of land (`out/shout/<land kind>`, without lines or land `out/shout` as now); clicks also take general lines without a skill, and the AI's two lines are mixed in with the written ones, while lines the player typed stay the only ones said. **Lines for each of the 360 locations (4338):** one file a location, `content/big/en/quests/shouts/<place>.json`, read as the squad leaves (keys `out/shout-at/<place>`, `out/answer-at/<place>`, one line each a voice; my converter makes them from folder 4's files). By dice the location's line or one of the five of its land; an answer: the location's or one of the ten general ones; without a line for the location as above. **Changed by 4339:** as they leave, one of the squad by dice says one line and nobody answers (no `out/answer-at`; the second remark and its answer go from the leaving scene; an envoy is still answered). The line is drawn from all that fit: the location's, one of the land's five, one of twenty general ones, or one of what is special about the quest. Coming from folder 4 with their keys: three lines for each of 54 quest mods, two for each of the 40 buildings with jobs (mixed with the skill's three when somebody is put to work), at a curio by skill five each before, worked and went wrong, and 3 to 10 for fights and bosses.
 - 2.9 is still to be measured on the designer's Windows PC (`-- --measure`); 2.13, the made-up module.
 - For the balance pass (6.13): HardensQuest's size; relics at Uncommon 91.1% by the paper, 81.0% in v5's playing copy; the balancer's paper counts debt at 18 weeks, v6 at 24. Needs' step costs four times as much when goods run short (21 to 24 MB).
+- Without a screen (`--headless`) putting a picture away in `Opener.Work` can meet the engine still reading it: "Handle is not initialized", once in some hundred runs, without effect. With a graphics card the picture is handed over at once, so it can't happen there.
 - Small: outdated `about` words of some buildings; plurals and number format by language; loading the content at the start (1 to 5 s); no story for a lost fight against collectors.
 
 ## 8. Who works at the same time

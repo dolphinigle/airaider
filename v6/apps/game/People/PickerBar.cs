@@ -93,7 +93,7 @@ internal sealed partial class PickerBar : HBoxContainer
         if (!wasOpen) _menu = Choices.Open(over, choices, CloseMenu);
     }
 
-    private IEnumerable<Control> Orders() => (HasGain ? Choices.Orders(_all()).Prepend(new(SortKind.Gain)) : Choices.Orders(_all())).Select(order => Choice(Choices.SignOf(order), Choices.NameOf(order), order == _by.Sort, () => _pick(_by with { Sort = order })));
+    private IEnumerable<Control> Orders() => (HasGain ? Choices.Orders(_kit, _all()).Prepend(new(SortKind.Gain)) : Choices.Orders(_kit, _all())).Select(order => Choice(Choices.SignOf(order), Choices.NameOf(order), order == _by.Sort, () => _pick(_by with { Sort = order })));
 
     private IEnumerable<Control> Only()
     {

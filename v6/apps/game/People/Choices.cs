@@ -1,6 +1,8 @@
 using Godot;
 using Misfits.Core;
+using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
+using Misfits.Units;
 using Misfits.Views;
 
 namespace Misfits.Game.People;
@@ -10,14 +12,15 @@ internal static class Choices
 {
     private const int InALine = 5;
 
-    /// <summary>Every order that says something about these people.</summary>
-    public static IEnumerable<SortBy> Orders(Seq<PersonView> people)
+    /// <summary>Every order that says something about such people. All attributes and all skills are among them, even those nobody here has (D-1103 point 4362).</summary>
+    public static IEnumerable<SortBy> Orders(KitTools kit, Seq<PersonView> people)
     {
         List<SortBy> orders = people.Any(person => person.Learns is not null) ? [new(SortKind.Gain), SortBy.Level, new(SortKind.Place), new(SortKind.Spirits)]
             : people.Any(person => person.Captive is not null) ? [new(SortKind.Newest), SortBy.Level, new(SortKind.Price), new(SortKind.Obedience)]
             : [SortBy.Level, new(SortKind.Place), new(SortKind.Spirits)];
-        if (people.Count > 0) orders.AddRange(people[0].Attributes.Select(attribute => new SortBy(SortKind.Attribute, attribute.Attribute.Name)));
-        orders.AddRange(people.SelectMany(person => person.Skills).Select(skill => skill.Skill.Name).Distinct().Order(StringComparer.Ordinal).Select(skill => new SortBy(SortKind.Skill, skill)));
+        if (kit.Book.Game is not { } game) return orders;
+        orders.AddRange(game.Defs<AttributeKind>().OrderBy(attribute => attribute.Order).Select(attribute => new SortBy(SortKind.Attribute, attribute.Key.Name)));
+        orders.AddRange(game.Defs<Skill>().OrderBy(skill => skill.Group).ThenBy(skill => skill.Key).Select(skill => new SortBy(SortKind.Skill, skill.Key.Name)));
         return orders;
     }
 

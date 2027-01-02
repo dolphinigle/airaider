@@ -3,6 +3,7 @@ using Misfits.Core;
 using Misfits.Fort;
 using Misfits.Game.Fort.Page.Held;
 using Misfits.Game.Kit;
+using Misfits.Game.Kit.Pieces;
 using Misfits.Game.People;
 using Misfits.Trade;
 using Misfits.Views;
@@ -11,11 +12,11 @@ namespace Misfits.Game.Fort.Page.Build;
 
 /// <summary>
 /// The Build layer over the bare fort (concept-art.md): a sign is picked from the shelf and a green place pressed, or an empty place first and then the sign;
-/// a room is pressed and then the place it goes to. What can be done and what it costs, the view says.
+/// a room is dragged to the place it goes to (D-1103 point 4385). What can be done and what it costs, the view says.
 /// </summary>
 internal sealed partial class BuildLayer : Control
 {
-    private const float PanelWide = 456, QuestionHigh = 56, Edge = 12;
+    private const float PanelWide = 456, QuestionHigh = 56, DemolishHigh = 76, Edge = 12, Dragged = 84;
 
     private readonly KitTools _kit;
     private readonly FortStage _stage;
@@ -27,6 +28,9 @@ internal sealed partial class BuildLayer : Control
     private Playing? _playing;
     private BuildView? _view;
     private Control? _side;
+    // The sign of the room that is dragged, at the pointer.
+    private readonly EdgeDrift _drift;
+    private Icon? _inHand;
     // What the player holds: a sign of the shelf, an empty place, or a room that was lifted.
     private Key<BuildingKind>? _sign;
     private Spot? _place, _lifted;
@@ -34,13 +38,15 @@ internal sealed partial class BuildLayer : Control
 
     public BuildLayer(KitTools kit, FortStage stage, Action<Goes> goes)
     {
-        (_kit, _stage, _rooms, MouseFilter, Visible) = (kit, stage, new(kit.Tables), MouseFilterEnum.Ignore, false);
+        (_kit, _stage, _rooms, _drift, MouseFilter, Visible) = (kit, stage, new(kit.Tables), new(stage), MouseFilterEnum.Ignore, false);
         AddChild(_marks);
         AddChild(_coming = new(kit, stage));
         AddChild(_shelf = new(kit, Pick, () => goes(Goes.BuildingTree)));
         stage.Moved += Follow;
         stage.Pressed += Press;
         stage.Pointed += at => Under(at);
+        stage.Drags = Lift;
+        stage.Dropped += LetGo;
         Resized += Place;
     }
 
@@ -84,6 +90,7 @@ internal sealed partial class BuildLayer : Control
     public void End()
     {
         (Visible, CoversRight) = (false, 0);
+        HandIsEmpty();
         _coming.Clear();
         (_sign, _place, _lifted, _asksAgain) = (null, null, null, false);
     }
@@ -132,7 +139,59 @@ internal sealed partial class BuildLayer : Control
     private void Drop()
     {
         (_sign, _place, _lifted, _asksAgain) = (null, null, null, false);
+        HandIsEmpty();
         Lay();
+    }
+
+    /// <summary>For pictures and tests: the room is dragged by its middle.</summary>
+    internal void Lift(Spot where)
+    {
+        _kit.Turns.Finish(_marks);
+        Lift(_stage.OnPage(FortLayout.FrameOf(where)).GetCenter());
+    }
+
+    /// <summary>A room that is held down comes along with the pointer, and the places it can go to are seen.</summary>
+    /// <returns>Whether there is one.</returns>
+    private bool Lift(Vector2 at)
+    {
+        if (!IsRoom(at) || _playing?.Game() is not { } game) return false;
+        Spot from = MarkAt(at)!.Mark.Where;
+        if (game.Lifted(from) is not { } lifted) return false;
+        _kit.Sound("click");
+        (_lifted, _place, _sign, _asksAgain) = (from, null, null, false);
+        AddChild(_inHand = new(_kit, Signs.Of(lifted.Building), null) { Size = new(Dragged, Dragged), CustomMinimumSize = Vector2.Zero, MouseFilter = MouseFilterEnum.Ignore });
+        Lay();
+        Under(at);
+        return true;
+    }
+
+    /// <summary>Over a green place it goes there, over the bin it asks once more, anywhere else it stays where it was.</summary>
+    private void LetGo(Vector2 at)
+    {
+        // Escape put it back while the button was still down.
+        if (_inHand is null || _lifted is not { } from || _playing?.Game() is not { } game) return;
+        bool demolishes = IsOverTheBin(at);
+        HandIsEmpty();
+        if (demolishes) Ask(true);
+        else if (MarkAt(at) is { Mark: { Kind: PlaceKind.Free, Where: var where } }) Do(game.Lifted(from).Places.First(place => place.Where == where).Does!);
+        else
+        {
+            _kit.Sound("close");
+            Drop();
+        }
+    }
+
+    private void HandIsEmpty()
+    {
+        _inHand?.QueueFree();
+        _inHand = null;
+    }
+
+    private bool IsOverTheBin(Vector2 at) => _side is DemolishHere bin && new Rect2(bin.Position, bin.Size).HasPoint(at);
+
+    public override void _Process(double delta)
+    {
+        if (_inHand is not null) _drift.Holds(_inHand.Position + _inHand.Size / 2, (float)delta);
     }
 
     private void Press(Vector2 at)
@@ -147,14 +206,8 @@ internal sealed partial class BuildLayer : Control
                 (_place, _sign, _asksAgain) = (_place == where ? null : where, null, false);
                 Lay();
                 break;
-            case PlaceKind.Room:
-                _kit.Sound("click");
-                (_lifted, _place, _sign, _asksAgain) = (_lifted == where ? null : where, null, null, false);
-                Lay();
-                break;
-            case PlaceKind.Free when _lifted is { } from:
-                Do(game.Lifted(from).Places.First(place => place.Where == where).Does!);
-                break;
+            // It is dragged, or opened by a double click.
+            case PlaceKind.Room: break;
             case PlaceKind.Free when _sign is { } building:
                 Do(game.ToBuild(building).Places.First(place => place.Where == where).Does!);
                 break;
@@ -262,11 +315,10 @@ internal sealed partial class BuildLayer : Control
             }, () => PutBack());
         }
         else if (lifted is not null)
-            _side = _asksAgain ? Again(Line.Of("fort-page/build/demolish-which", ("building", lifted.Name)), lifted.Demolish!)
-                : new BuildQuestion(_kit, Signs.Of(lifted.Building), Line.Of("fort-page/build/where-to"), Line.Of("fort-page/build/put-back"), Drop, lifted.Demolish is null ? null : AskAgain);
+            _side = _asksAgain ? Again(Line.Of("fort-page/build/demolish-which", ("building", lifted.Name)), Drop, lifted.Demolish!) : lifted.Demolish is null ? null : new DemolishHere(_kit);
         else if (place is not null)
-            _side = _asksAgain ? Again(Line.Of("fort-page/build/demolish-place"), place.Close!)
-                : new BuildQuestion(_kit, "buttons/build-here", Line.Of("fort-page/build/what-here"), Line.Of("fort-page/build/not-now"), Drop, place.Close is null ? null : AskAgain);
+            _side = _asksAgain ? Again(Line.Of("fort-page/build/demolish-place"), () => Ask(false), place.Close!)
+                : new BuildQuestion(_kit, "buttons/build-here", Line.Of("fort-page/build/what-here"), Line.Of("fort-page/build/not-now"), Drop, place.Close is null ? null : () => Ask(true));
         if (_side is null) return;
         AddChild(_side);
         if (_side is not BuildPanel) return;
@@ -278,9 +330,7 @@ internal sealed partial class BuildLayer : Control
         _stage.BringIntoView(Marks.Where(mark => mark.Kind == PlaceKind.Free).Select(mark => FortLayout.FrameOf(mark.Where)));
     }
 
-    private BuildQuestion Again(Line asks, Command does) => new(_kit, asks, () => Ask(false), () => Do(does));
-
-    private void AskAgain() => Ask(true);
+    private BuildQuestion Again(Line asks, Action no, Command does) => new(_kit, asks, no, () => Do(does));
 
     private void Ask(bool again)
     {
@@ -295,7 +345,7 @@ internal sealed partial class BuildLayer : Control
         // What is said over a place doesn't shine through the shelf.
         _marks.Size = new(Size.X, _shelf.Position.Y);
         if (_side is null) return;
-        float high = _side is BuildPanel ? _shelf.Position.Y - 14 - PanelTop : QuestionHigh, wide = _side is BuildPanel ? PanelWide : Math.Max(PanelWide, _side.GetCombinedMinimumSize().X);
+        float high = _side is BuildPanel ? _shelf.Position.Y - 14 - PanelTop : _side is DemolishHere ? DemolishHigh : QuestionHigh, wide = _side is BuildPanel ? PanelWide : Math.Max(PanelWide, _side.GetCombinedMinimumSize().X);
         (_side.Position, _side.Size) = (new(Size.X - Edge - wide, PanelTop), new(wide, high));
     }
 
@@ -317,7 +367,13 @@ internal sealed partial class BuildLayer : Control
         if (!Visible) return;
         PlaceMark? under = MarkAt(at);
         foreach (PlaceMark mark in _laid.Values) mark.IsUnder = mark == under && mark.CanBePressed;
+        if (_inHand is null) return;
+        _inHand.Position = at - _inHand.Size / 2;
+        if (_side is DemolishHere bin) bin.IsUnder = IsOverTheBin(at);
     }
+
+    /// <summary>A room stands there, and nothing is in hand that could go to its place.</summary>
+    internal bool IsRoom(Vector2 at) => Visible && MarkAt(at) is { Mark.Kind: PlaceKind.Room };
 
     internal bool CanPress(Vector2 at) => Visible && MarkAt(at) is { CanBePressed: true };
 
