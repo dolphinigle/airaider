@@ -221,7 +221,7 @@ TOP={'q1':'The big weekly adventure.',
 'f4':'',
 'f5':'',
 'e7':'Manpower is how many units can work at once.',
-'i3':'Workshops turn goods into better ones.'}
+'i3':'Workshops turn goods into other goods.'}
 
 # OPENS (D-1103 point 4435): the Prestige at which a goal stands in the menu, where its building opens; with a goal before it, both are needed. Its card comes at its APPEAR, which may be later.
 OPENS={'q1': 0, 'e1': 10, 'b1': 15, 'e7': 22, 'i3': 22, 'm1': 25, 'x1': 28, 'o1': 28, 'r1': 34, 'q7': 38, 'q9': 51, 'c1': 77, 'e6': 77, 'n5': 77, 's1': 102, 'f1': 102, 'e4': 271, 'p5': 77, 'e5': 143}

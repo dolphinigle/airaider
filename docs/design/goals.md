@@ -151,7 +151,7 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 - Buy more tiles for a building
 
 **More production**: from 22 Prestige, after Introduction to Production; any order. Appears: when you reach 22 Prestige.
-"Workshops turn goods into better ones."
+"Workshops turn goods into other goods."
 - Build another production building
 - Make a good out of another good
 
