@@ -46,7 +46,12 @@ public static class YoungCompany
         return game.Must(new Begin());
     }
 
-    public static void Builds(this TestGame game, Key<BuildingKind> building) => game.Must(new Build(building, game.Now.PlacesFor(building)[0]));
+    /// <summary>Where there is no free place, one on the ground is opened for it.</summary>
+    public static void Builds(this TestGame game, Key<BuildingKind> building)
+    {
+        if (game.Now.PlacesFor(building).Count == 0) game.Must(new OpenPlace(game.Now.Openable().First(place => place.Floor == Spot.Ground)));
+        game.Must(new Build(building, game.Now.PlacesFor(building)[0]));
+    }
 
     /// <summary>Everything in Fortune is opened, and whoever there is a bed for stays.</summary>
     public static void EverybodyJoins(this TestGame game)

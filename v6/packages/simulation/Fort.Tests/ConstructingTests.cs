@@ -170,7 +170,7 @@ public sealed class ConstructingTests
     [Fact]
     public void MovingCostsNothingAndChangesNothingElse()
     {
-        TestGame game = Started();
+        TestGame game = Rich();
         Assert.Equal([new BuildingMoved(WarRoom, At(1, 1), At(4, 0))], game.Must(new MoveBuilding(At(1, 1), At(4, 0))));
         Assert.Equal((null, WarRoom), (game.Now.BuildingAt(At(1, 1)), game.Now.BuildingAt(At(4, 0))));
         game.Must(new MoveBuilding(At(4, 0), At(0, 0)));

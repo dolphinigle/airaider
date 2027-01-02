@@ -3,7 +3,7 @@ using Misfits.Stock;
 
 namespace Misfits.Fort;
 
-/// <summary>Which places are open. Above the ground each stands on the one below; under it each hangs on the way down.</summary>
+/// <summary>Which places are open. On the ground each is beside another, above it each stands on the one below, and under it each is dug from the one over it.</summary>
 public static class Ground
 {
     private static readonly Derived<TheGame, Seq<Spot>> Next = new("places that can be opened", (reading, _) => All(reading.The<FortNumbers>()).Where(where => WhyNotOpen(reading, where) is null).ToSeq());
@@ -82,8 +82,12 @@ public static class Ground
     {
         if (!IsInside(reading.The<FortNumbers>(), where)) return Refusal.Because("fort/outside");
         if (reading.IsOpen(where)) return Refusal.Because("fort/open-already");
-        if (where.Floor == Spot.Ground || (where.Floor > Spot.Ground ? reading.IsOpen(Below(where)) : HoldingUp(where).Any(reading.IsOpen) || where.Floor == Spot.Ground - 1)) return null;
-        return Refusal.Because(where.Floor > Spot.Ground ? "fort/nothing-below" : "fort/no-way-down");
+        return where.Floor switch
+        {
+            > Spot.Ground => reading.IsOpen(Below(where)) ? null : Refusal.Because("fort/nothing-below"),
+            < Spot.Ground => reading.IsOpen(Above(where)) ? null : Refusal.Because("fort/no-way-down"),
+            _ => reading.IsOpen(where with { Column = where.Column - 1 }) || reading.IsOpen(where with { Column = where.Column + 1 }) ? null : Refusal.Because("fort/nothing-beside"),
+        };
     }
 
     private static Refusal? WhyNotClose(Reading reading, Spot where)
@@ -91,20 +95,12 @@ public static class Ground
         if (reading.Row(FortState.Places.Table, where) is not { } place) return Refusal.Because("fort/not-open");
         if (place.Building is { } building) return Refusal.Because("fort/something-stands-there", ("building", reading.BuildingName(building)));
         if (where.Floor == Spot.Ground) return Refusal.Because("fort/ground-stays");
-        return where.Floor > Spot.Ground ? reading.IsOpen(Above(where)) ? Refusal.Because("fort/holds-one-above") : null : IsOnlyWayDown(reading, where) ? Refusal.Because("fort/only-way-down") : null;
+        if (where.Floor > Spot.Ground) return reading.IsOpen(Above(where)) ? Refusal.Because("fort/holds-one-above") : null;
+        return reading.IsOpen(Below(where)) ? Refusal.Because("fort/only-way-down") : null;
     }
 
-    /// <summary>Without it some dug place could no longer be reached: down from the first floor under the ground, then on to the sides.</summary>
-    private static bool IsOnlyWayDown(Reading reading, Spot without)
-    {
-        Spot[] dug = [.. reading.OpenPlaces().Where(where => where.Floor < Spot.Ground && where != without)];
-        HashSet<Spot> reached = [.. dug.Where(where => where.Floor == Spot.Ground - 1)];
-        while (dug.Where(where => !reached.Contains(where) && HoldingUp(where).Any(reached.Contains)).ToList() is { Count: > 0 } next) reached.UnionWith(next);
-        return reached.Count < dug.Length;
-    }
-
-    private static Cost PriceOf(Reading reading, Spot where) =>
-        where.Floor == Spot.Ground ? Cost.Nothing : new() { Pays = [new(Holdings.Gold, reading.The<FortNumbers>().GoldPerFloor * Math.Abs(where.Floor))] };
+    /// <summary>On the ground it is as much as on the floors next to it.</summary>
+    private static Cost PriceOf(Reading reading, Spot where) => new() { Pays = [new(Holdings.Gold, reading.The<FortNumbers>().GoldPerFloor * Math.Max(1, Math.Abs(where.Floor)))] };
 
     /// <summary>It needs floor below and above, as far as it reaches.</summary>
     private static bool HasRoomForStair(Reading reading, int floor, Amount along)
@@ -119,8 +115,6 @@ public static class Ground
     private static bool IsInside(FortNumbers fort, Spot where) => where.Column >= 0 && where.Column < fort.Columns && where.Floor >= fort.Lowest && where.Floor <= fort.Highest;
     private static Spot Above(Spot where) => where with { Floor = where.Floor + 1 };
     private static Spot Below(Spot where) => where with { Floor = where.Floor - 1 };
-    /// <summary>A dug place can be dug from any of these.</summary>
-    private static Spot[] HoldingUp(Spot where) => [Above(where), where with { Column = where.Column - 1 }, where with { Column = where.Column + 1 }];
 
     private static IEnumerable<Spot> All(FortNumbers fort) =>
         from floor in Enumerable.Range(0, fort.Highest - fort.Lowest + 1)

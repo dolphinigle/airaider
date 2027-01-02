@@ -110,7 +110,7 @@ internal sealed partial class GoalCorner : Control
         else if (_chosen is { } chosen && _goals.FirstOrDefault(goal => goal.Key == chosen) is { } one)
         {
             if (_justDone is { } just && just.Goal == chosen && one.Steps.FirstOrDefault(step => step.Name == just.Step) is { } done) Put(one, done.Says, Colours.GoodOnDark, isTicked: true);
-            if (one.Now is { } now) Put(one, now.Says, Colours.OnDark, isTicked: false);
+            if (one.Now is { } now) Put(one, now.Hint?.Says ?? now.Says, Colours.OnDark, isTicked: false);
         }
 
         void Put(GoalView goal, Line says, Color ink, bool isTicked)

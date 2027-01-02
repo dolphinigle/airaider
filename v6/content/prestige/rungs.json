@@ -3,7 +3,7 @@
   {"key": "chest-3"},
   {"key": "chest-4"},
   {"key": "chest-5"},
-  {"key": "rung-0", "opens": ["farm", "work-yard", "armory", "colosseum", "garden", "guild-hall", "library", "museum", "port", "salon", "tournament-grounds", "zoo"], "isOfOurCountry": true},
+  {"key": "rung-0", "opens": ["farm", "work-yard", "armory", "colosseum", "garden", "guild-hall", "library", "museum", "port", "salon", "tournament-grounds", "zoo"], "letsTheFortGrow": true, "isOfOurCountry": true},
   {"key": "rung-1", "opens": ["inn", "alchemy-lab", "apothecary", "atelier", "brewery", "kitchen", "mage-tower", "scriptorium", "shrine", "smithy", "tailor", "workshop", "mine", "pasture", "hunter-s-lodge"]},
   {"key": "rung-10"},
   {"key": "rung-100"},

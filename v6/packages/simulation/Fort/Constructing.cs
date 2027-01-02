@@ -6,17 +6,15 @@ namespace Misfits.Fort;
 /// <summary>What stands where, and how it gets there.</summary>
 public static class Constructing
 {
-    /// <summary>The start of a fort: the ground is open and one place upstairs beside the gate; the gate is in the middle, the others at its left, and whoever finds no room there is upstairs.</summary>
+    /// <summary>The start of a fort: the three places in the middle of the ground are open (D-1103 point 4676), the gate between the others. What stands from the first day is at its left, and whoever finds no room there is upstairs.</summary>
     public static void Found(this Change change, Seq<Key<BuildingKind>> buildings)
     {
         FortNumbers fort = change.Now.The<FortNumbers>();
-        foreach (int column in Enumerable.Range(0, fort.Columns)) change.OpenUp(new(column, Spot.Ground));
-        Spot upstairs = new(fort.Middle - 1, Spot.Ground + 1);
-        change.OpenUp(upstairs);
+        for (int column = fort.Middle - 1; column <= fort.Middle + 1; column++) change.OpenUp(new(column, Spot.Ground));
         Key<BuildingKind>[] others = [.. buildings.Where(kind => change.Now.Def(kind).Stands != Stands.InTheMiddle)];
         foreach (Key<BuildingKind> gate in buildings.Except(others)) change.Place(gate, tier: 1, new(fort.Middle, Spot.Ground));
         int first = Math.Max(0, fort.Middle - others.Length);
-        for (int number = 0; number < others.Length; number++) change.Place(others[number], tier: 1, number < fort.Middle ? new(first + number, Spot.Ground) : upstairs);
+        for (int number = 0; number < others.Length; number++) change.Place(others[number], tier: 1, number < fort.Middle ? new(first + number, Spot.Ground) : new(fort.Middle - 1, Spot.Ground + 1));
     }
 
     /// <summary>It can't be built until somebody opens it.</summary>
@@ -47,6 +45,9 @@ public static class Constructing
         .Where(where => WhyNotThere(reading, building, where) is null)
         .OrderBy(where => Math.Abs(where.Floor)).ThenByDescending(where => where.Floor).ThenBy(where => where.Column)
         .ToSeq();
+
+    /// <summary>It belongs on such a place, whether that is open and free or not.</summary>
+    public static bool Suits(this Reading reading, Key<BuildingKind> building, Spot where) => WhyNotAllowed(reading, building, where) is null;
 
     /// <summary>It stands, and its tier allows one more room of it, whatever that costs.</summary>
     public static bool MayGetRoom(this Reading reading, Key<BuildingKind> building) => NextRoomOf(reading, building) is { } room && reading.Standing(building)!.Tier >= room.Tier;

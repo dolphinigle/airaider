@@ -20,11 +20,13 @@ internal sealed partial class GoalSteps : Control
         float y = 0, left = Mark + (isLarge ? 16 : 10), button = isLarge ? 54 : 42, least = isLarge ? 58 : 48, right = wide - button - 12;
         foreach (GoalStepView step in goal.Steps)
         {
+            BuildHint? hint = step.Hint is { } best ? new(kit, best, right - left, isLarge) : null;
             Words says = new(kit, step.Says, isLarge ? TextSize.Strong : TextSize.Small, Weight.Bold) { Wraps = true };
-            Words? how = step.How is { } line && !step.IsDone ? new(kit, line, isLarge ? TextSize.Plain : TextSize.Small) { Wraps = true, Ink = Colours.Faint } : null;
-            float own = says.HighAt(right - left), under = how?.HighAt(right - left) ?? 0, high = Math.Max(least, own + under + 14), top = y + (high - own - under) / 2;
+            Words? how = step.How is { } line && !step.IsDone && hint is null ? new(kit, line, isLarge ? TextSize.Plain : TextSize.Small) { Wraps = true, Ink = Colours.Faint } : null;
+            float own = says.HighAt(right - left), under = how?.HighAt(right - left) ?? hint?.Size.Y ?? 0, high = Math.Max(least, own + under + 14), top = y + (high - own - under) / 2;
             Lie(says, new(left, top, right - left, own));
             if (how is not null) Lie(how, new(left, top + own, right - left, under));
+            if (hint is not null) Lie(hint, new(new(left, top + own), hint.Size));
             if (!step.IsDone) Lie(new SmallButton(kit, "then", Line.Of("goals/go"), Deed.Main, () => acts.Leads(step.Leads)), new(wide - button, y + (high - button * .86f) / 2, button, button * .86f));
             _rows.Add((y, high));
             y += high;

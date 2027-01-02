@@ -31,7 +31,11 @@ public sealed record GoalView(Key<Goal> Key, Line Name, Line? About, Named<GoalF
 }
 
 /// <param name="How">None: what to do is clear.</param>
-public sealed record GoalStepView(string Name, Line Says, Line? How, bool IsDone, GoalWay Leads);
+public sealed record GoalStepView(string Name, Line Says, Line? How, bool IsDone, GoalWay Leads)
+{
+    /// <summary>In place of <see cref="How"/>: this one, for somebody is good at it. None: it asks for no building, or nobody is.</summary>
+    public BuildHintView? Hint { get; init; }
+}
 
 /// <summary>A goal that has just been done.</summary>
 /// <param name="Opens">What can be done now because of it.</param>
@@ -74,7 +78,7 @@ public static class GoalsShown
         bool isFollowed = reading.FollowedGoals().Contains(key);
         Command turns = isFollowed ? new DropGoal(key) : new FollowGoal(key);
         GoalView view = new(key, reading.NameOf(key), goal.HasAbout ? reading.WordOf(key, "about") : null, new(goal.Family, reading.NameOf(goal.Family)), goal.IsHard, goal.InOrder, isFollowed, reading.The<SelfPrices>().ForAGoal, reading.Refuse(turns) is null ? turns : null,
-            goal.Steps.Select(step => new GoalStepView(step.Name, reading.WordOf(key, $"step/{step.Name}"), step.IsExplained ? reading.WordOf(key, $"how/{step.Name}") : null, done.Contains(step.Name), WayOf(reading, step))).ToSeq())
+            goal.Steps.Select(step => new GoalStepView(step.Name, reading.WordOf(key, $"step/{step.Name}"), step.IsExplained ? reading.WordOf(key, $"how/{step.Name}") : null, done.Contains(step.Name), WayOf(reading, step)) { Hint = reading.HintFor(goal, step) }).ToSeq())
         {
             Wins = goal.Wins is { } wins ? new(wins, reading.NameOf(wins)) : null,
         };

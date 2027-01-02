@@ -14,7 +14,7 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 - **Unlocked is not appearing** (3017). Unlocked: it stands in the menu. A path is unlocked once its building can be built (`OPENS`, by Prestige) and the path before it is done (4435). Appears: the game opens the card by itself, once, unless the path is completed.
 - **"The first quest" is active when a game starts; up to five goals are active** at the top right with their steps (3014). A card that appears becomes active if there is room; the player can put any goal there or take it away. **A card comes at its moment** (4435, 4437); where two are due at the same moment, the second comes the next week.
 - **Every step counts at any time, also before its path opens, and stays done in every later company** (2987). The deeds are tallied from week 1 and kept outside the saves.
-- **Every path pays the same** (2998): 3 points for making your own character, once. A company starts with 40, so any 20 paths reach the target of 100, and all 65 reach 235.
+- **Every path pays the same** (2998): 3 points for making your own character, once. A company starts with 40, so any 20 paths reach the target of 100, and all 64 reach 232.
 - **Hard** is only a mark. Some paths are done in any order, others in the order written (3001).
 - **The paths never lock the game:** everything can be built and done without them.
 - **A menu of its own, "Goals"** (3077): the open goals as cards, scrolling, and the player's list of up to five at the side; a finished goal is gone from it (3074).
@@ -105,8 +105,9 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 
 *How famous your company is. You need it for upgrades. As it grows it brings prizes, room for more people, and harder quests with better rewards.* **Unlocked:** when “The first recruit” is done.
 
-**Introduction to Fame**: after The first recruit; in order. Appears: when “The first recruit” is done.
-"Prestige is used on upgrades, and makes quests harder and more rewarding."
+**Introduction to Fame**: from 10 Prestige; in order. Appears: when you reach 10 Prestige.
+"Prestige unlocks new buildings and upgrades, and makes quests harder and more rewarding."
+1. Open a new building spot in the fort. *Beside the fort, on top of it or below it.*
 1. Build any Prestige building. *Build the Reading Room, Garden, Exhibit Room or another.*
 1. Assign a worker to a Prestige building
 
@@ -165,12 +166,7 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 
 *How to build, and what upgrades and higher tiers give you.* **Unlocked:** when you reach 15 Prestige.
 
-**Introduction to Building**: from 15 Prestige; in order. Appears: when you reach 15 Prestige.
-"You can dig below the fort or build on top of it."
-1. Open a new building spot in the fort
-1. Build something in a new spot
-
-**The first upgrades**: after Introduction to Building and Introduction to Production; any order.
+**The first upgrades**: from 15 Prestige, after Introduction to Production; any order.
 - Buy an upgrade that unlocks a new good
 - Give a building room for a second worker
 - Move a building to another place
@@ -203,9 +199,9 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 
 ## Morale
 
-*Morale decides how far your people can level up. It comes from their needs: the better you serve them, the higher it gets.* **Unlocked:** when “Introduction to Building” is done.
+*Morale decides how far your people can level up. It comes from their needs: the better you serve them, the higher it gets.* **Unlocked:** when you reach 15 Prestige.
 
-**Introduction to Morale**: after Introduction to Building; any order. Appears: when “Introduction to Building” is done.
+**Introduction to Morale**: from 15 Prestige, after Introduction to Fame; any order. Appears: when you reach 15 Prestige.
 "Morale is needed to level up. Serving needs increases it. People who go three weeks without food or drink leave."
 - Serve any need of your mercs. *Build the Mess Hall, Taproom or Wash House.*
 - Serve three needs of your mercs

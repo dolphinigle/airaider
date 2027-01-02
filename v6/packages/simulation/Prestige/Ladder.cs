@@ -53,6 +53,10 @@ public static class Ladder
             foreach (Key<BuildingKind> building in rung.Opens) change.Close(building, Line.Of("prestige/opens-at", ("at", rung.At)));
     }
 
+    /// <summary>Why no place can be opened and no room added yet (D-1103 points 4676, 4677). None: they can.</summary>
+    public static Refusal? WhyNotGrow(this Reading reading) =>
+        reading.Rungs().FirstOrDefault(rung => rung.LetsTheFortGrow && reading.Paid(rung.Key) is null) is { } rung ? Refusal.Because("prestige/opens-at", ("at", rung.At)) : null;
+
     /// <summary>With its event.</summary>
     public static void GiveTierReward(this Change change, Key<Tier> tier)
     {

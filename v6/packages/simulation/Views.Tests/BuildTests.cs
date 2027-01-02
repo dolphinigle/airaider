@@ -45,6 +45,21 @@ public sealed class BuildTests
         Assert.Equal((SignState.Built, 1), (game.Now.BuildView().Sign(Kitchen).State, game.Now.BuildView().Sign(Kitchen).Tier));
     }
 
+    /// <summary>What belongs on the ground doesn't ask for a place under it.</summary>
+    [Fact]
+    public void WhereNoPlaceIsFreeItSaysWhichToOpen()
+    {
+        TestGame game = Rich();
+        Assert.Empty(game.Now.ToBuild(Kitchen).NewPlaces);
+        foreach (Spot free in game.Now.PlacesFor(Kitchen)) game.Do(change => change.Place(Dormitory, game.Now.Standing(Dormitory)!.Tier, free));
+        Seq<Spot> opens = game.Now.ToBuild(Kitchen).NewPlaces;
+        Assert.NotEmpty(opens);
+        game.Must(new OpenPlace(opens[0]));
+        Assert.Contains(game.Now.ToBuild(Kitchen).Places, place => place.Does is not null && place.Where == opens[0]);
+        Assert.Empty(game.Now.ToBuild(Kitchen).NewPlaces);
+        Assert.All(game.Now.ToBuild(new("mine")).NewPlaces, where => Assert.True(where.Floor < Spot.Ground));
+    }
+
     [Fact]
     public void WhoIsPoorSeesWhatIsMissing()
     {

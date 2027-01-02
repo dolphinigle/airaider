@@ -46,7 +46,11 @@ public static class FullFort
     private static TestGame Fill(TestGame game)
     {
         game.Do(change => change.Christen());
-        game.Do(change => change.Found([Company.Dormitory, Company.WorkYard, new("gate"), new("war-room")]));
+        game.Do(change =>
+        {
+            change.Found([Company.Dormitory, Company.WorkYard, new("gate"), new("war-room")]);
+            change.OpenAllOfTheGround();
+        });
         game.Do(change => change.HasHadItsFirstWeek());
         Stock(game, EnoughForAll);
         TheFactionsTeachUs(game);

@@ -38,10 +38,11 @@ internal sealed partial class KitTrial
         await Key(Godot.Key.Escape);
         Must(open.IsGroundOnTop && !page.Build.Visible, "and then the layer");
 
+        page.Stage.ShowHome();
         page.Switch(Goes.JobsLayer);
-        await Settle(20);
+        await Settle(60);
         FortRoom yard = page.Stage.Layout!.Rooms.First(one => one.Room.Building == new Key<BuildingKind>("work-yard"));
-        await Click(page.Stage.OnPage(yard.Frame).Position + new Vector2(20, 60));
+        await Click(page.Stage.OnPage(yard.Frame) is var lies ? new Vector2(lies.End.X - 20, lies.Position.Y + 60) : default);
         Must(page.Jobs.Picked == yard.Room.Building, "a room that is pressed is told about", page.Jobs.Picked);
         await Key(Godot.Key.Escape);
         Must(page.Jobs is { Picked: null, Visible: true }, "Escape lets go of the room");
@@ -78,6 +79,13 @@ internal sealed partial class KitTrial
         await Settle();
         await Click(Middle((WordButton)page.Tree.FindChildren("*", owned: false).Last(node => node is WordButton)));
         await Settle(20);
+        if (page.Build.Marks.All(mark => mark.Kind != PlaceKind.Free))
+        {
+            Must(page.Build.SaysNow == "It needs a new place: add one", "where no place is free it says so", page.Build.SaysNow);
+            await Look("it-needs-a-place");
+            await Click(PlaceOn(page, page.Build.Marks.First(mark => mark.Kind == PlaceKind.Opening && IsClear(page, mark.Where)).Where));
+            await Settle(20);
+        }
         Must(!page.Tree.Visible && page.Build.Marks.Any(mark => mark.Kind == PlaceKind.Free), "the tree puts the sign in hand, and places turn green");
         await Click(PlaceOn(page, page.Build.Marks.First(mark => mark.Kind == PlaceKind.Free && IsClear(page, mark.Where)).Where));
         await Until(() => game.Reading!.Standing(wanted) is not null);

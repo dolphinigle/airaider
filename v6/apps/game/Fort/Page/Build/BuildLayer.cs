@@ -214,7 +214,8 @@ internal sealed partial class BuildLayer : Control
         Spot where = mark.Mark.Where;
         switch (mark.Mark.Kind)
         {
-            case PlaceKind.Opening: Do(new OpenPlace(where)); break;
+            // What was picked waits for its place, and goes there with the next press.
+            case PlaceKind.Opening: Do(new OpenPlace(where), keeps: _sign); break;
             case PlaceKind.Empty or PlaceKind.Picked:
                 _kit.Sound("click");
                 (_place, _sign, _asksAgain) = (_place == where ? null : where, null, false);
@@ -230,10 +231,15 @@ internal sealed partial class BuildLayer : Control
     }
 
     // Once it is done the hand is empty; the page brings the new fort.
-    private void Do(Command does)
+    private void Do(Command does, Key<BuildingKind>? keeps = null)
     {
         if (_playing?.Does(does) != true) return;
         Drop();
+        if (keeps is not null)
+        {
+            _sign = keeps;
+            Lay();
+        }
         // What was missing came with it.
         if (((does as BuyMissing)?.For ?? does) is Misfits.Fort.Build build) _coming.Begin(Coming.Building, build.Where, PictureOf?.Invoke(build.Building) ?? "", () => Built?.Invoke(build.Building));
         else _kit.Sound(SoundOf(does));
@@ -304,9 +310,9 @@ internal sealed partial class BuildLayer : Control
             else if (where == _place || where == _lifted) marks.Add(new(where, PlaceKind.Picked, Sign: where == _lifted ? hangs : null));
             else marks.Add(new(where, isEmpty ? PlaceKind.Empty : PlaceKind.Room));
         }
-        // Where the fort can grow is hidden while something is in hand.
-        if (hangs is not null || _place is not null) return marks;
-        foreach (OpeningView opening in view.Openings)
+        // Where the fort can grow is hidden while something is in hand, unless that needs a new place.
+        if (_place is not null || lifted is not null || sign is { NewPlaces.Count: 0 }) return marks;
+        foreach (OpeningView opening in view.Openings.Where(opening => sign is null || sign.NewPlaces.Contains(opening.Where)))
             marks.Add(new(opening.Where, PlaceKind.Opening, opening.IsDug ? Line.Of("fort-page/build/dig") : Line.Of("fort-page/build/add"), Icon: opening.IsDug ? "buttons/dig" : "buttons/build-here",
                 Price: opening.Price.Select(price => (price.HowMuch, price.IsShort)).FirstOrDefault((Amount.Zero, false))));
         return marks;

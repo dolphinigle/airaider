@@ -37,10 +37,16 @@ public static class Company
         game.Do(change =>
         {
             change.Found([Dormitory, WorkYard, new("gate"), new("war-room")]);
+            change.OpenAllOfTheGround();
             foreach (Key<BuildingKind> building in more.Prepend(Prison)) change.Build(building);
             change.HasHadItsFirstWeek();
         });
         return game;
+    }
+
+    public static void OpenAllOfTheGround(this Change change)
+    {
+        for (int column = 0; column < change.Now.The<FortNumbers>().Columns; column++) change.OpenUp(new(column, Spot.Ground));
     }
 
     /// <summary>What the gate brings is paid, and nobody waits for it.</summary>

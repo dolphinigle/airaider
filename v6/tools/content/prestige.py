@@ -83,7 +83,7 @@ if free := [row['key'] for row in BUILDINGS if row['key'] not in OPEN and not ro
 if len({row['at'] for row in ladder.values()}) != len(ladder):
     stop('two rungs ask for the same')
 
-write_rows('prestige/rungs.json', [{'key': one, 'opens': OPENS.get(one, []), 'isOfOurCountry': one in FIRST} for one in ladder], 111)
+write_rows('prestige/rungs.json', [{'key': one, 'opens': OPENS.get(one, []), 'letsTheFortGrow': one in FIRST, 'isOfOurCountry': one in FIRST} for one in ladder], 111)
 write_balance('prestige/rungs', ladder)
 write_rows('prestige/tiers.json', [{'key': key(name), 'order': order, 'from': None if first is None else rung_key(first)} for order, (first, name) in enumerate(TIERS)], 22)
 write_words('prestige/tiers.json', {key(name): {'name': name} for _, name in TIERS})

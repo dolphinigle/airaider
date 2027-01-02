@@ -61,7 +61,7 @@ public sealed class FollowingTests
         Begin();
         Assert.Equal("records/goal-not-open", _game.Refused(new FollowGoal(Prepared)));
         foreach (string step in StepsOf(Quest)) _game.Do(change => change.Finish(Quest, step));
-        Assert.Empty(_game.Now.FollowedGoals());
+        Assert.DoesNotContain(Quest, _game.Now.FollowedGoals());
         _game.Must(new FollowGoal(Prepared));
         Assert.Equal("records/goal-done", _game.Refused(new FollowGoal(Quest)));
     }
@@ -94,7 +94,7 @@ public sealed class FollowingTests
         Assert.Equal([Market], CardsOf(change => change.HasReached(25)));
         Assert.Equal([Relic], CardsOf(change => change.HasReached(34)));
         Assert.Empty(CardsOf(change => change.HasReached(34)));
-        Assert.Equal([Quest, Market, Relic], _game.Now.FollowedGoals());
+        Assert.Equal([Quest, Fame, Market, Relic], _game.Now.FollowedGoals());
     }
 
     [Fact]
@@ -115,7 +115,6 @@ public sealed class FollowingTests
     public void OneIsDoneAndTheNextComesUp()
     {
         Begin();
-        Assert.Equal([Fame], CardsOf(change => FinishAll(change, Recruit)));
         Assert.Equal([Production], CardsOf(change => FinishAll(change, Fame)));
     }
 

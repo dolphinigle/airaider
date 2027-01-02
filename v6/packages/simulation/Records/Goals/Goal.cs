@@ -44,6 +44,8 @@ public sealed record GoalStep(string Name, Seq<Condition> When, string LeadsTo)
 {
     /// <summary>A second line says how.</summary>
     public bool IsExplained { get; init; }
+    /// <summary>Of the buildings that will do it names the one somebody of the company is best for (D-1103 point 4697).</summary>
+    public bool NamesTheBest { get; init; }
 }
 
 /// <summary>In this company or in an earlier one.</summary>

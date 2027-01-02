@@ -1,4 +1,5 @@
 using Misfits.Core;
+using Misfits.TestCompany;
 using Misfits.Testing;
 using Xunit;
 using static Misfits.Fort.Tests.FortGame;
@@ -8,26 +9,44 @@ namespace Misfits.Fort.Tests;
 public sealed class GroundTests
 {
     [Fact]
-    public void AFortBeginsWithSixPlaces()
+    public void WhoFindsNoRoomBesideTheGateIsUpstairs()
     {
         TestGame game = Started();
-        Assert.Equal([At(1, 1), At(0, 0), At(1, 0), At(2, 0), At(3, 0), At(4, 0)], game.Now.OpenPlaces());
-        Assert.Equal([WarRoom, Dormitory, WorkYard, Gate, null, null], game.Now.OpenPlaces().Select(where => game.Now.BuildingAt(where)));
+        Assert.Equal([At(1, 1), At(0, 0), At(1, 0), At(2, 0), At(3, 0)], game.Now.OpenPlaces());
+        Assert.Equal([WarRoom, Dormitory, WorkYard, Gate, null], game.Now.OpenPlaces().Select(where => game.Now.BuildingAt(where)));
         Assert.All(game.Now.Buildings(), building => Assert.Equal(1, building.Tier));
     }
 
     [Fact]
-    public void WithTheDormitoryAloneItStandsBesideTheGateAndTheSamePlacesAreOpen()
+    public void AFortBeginsWithThreePlaces()
     {
         TestGame game = Bare();
         game.Do(change => change.Found([.. change.Now.Defs<BuildingKind>().Where(kind => kind.FromStart).Select(kind => kind.Key)]));
-        Assert.Equal([At(1, 1), At(0, 0), At(1, 0), At(2, 0), At(3, 0), At(4, 0)], game.Now.OpenPlaces());
-        Assert.Equal([null, null, Dormitory, Gate, null, null], game.Now.OpenPlaces().Select(where => game.Now.BuildingAt(where)));
+        Assert.Equal([At(1, 0), At(2, 0), At(3, 0)], game.Now.OpenPlaces());
+        Assert.Equal([Dormitory, Gate, null], game.Now.OpenPlaces().Select(where => game.Now.BuildingAt(where)));
     }
 
     [Fact]
     public void WhatIsOnTheEdgeCanBeOpened() => Assert.Equal(
-        [At(1, 2), At(0, 1), At(2, 1), At(3, 1), At(4, 1), At(0, -1), At(1, -1), At(2, -1), At(3, -1), At(4, -1)], Started().Now.Openable());
+        [At(1, 2), At(0, 1), At(2, 1), At(3, 1), At(4, 0), At(0, -1), At(1, -1), At(2, -1), At(3, -1)], Started().Now.Openable());
+
+    [Fact]
+    public void OnTheGroundOnlyWhatIsBesideAnOpenPlaceIsOpenedAndItCostsTenGold()
+    {
+        TestGame game = Bare();
+        game.Do(change =>
+        {
+            change.Found([Dormitory, Gate]);
+            change.HasHadItsFirstWeek();
+        });
+        game.PaysExactly(new OpenPlace(At(4, 0)), ("gold", 10));
+        game.Must(new MoveBuilding(At(1, 0), At(4, 0)));
+        Assert.Equal("fort/ground-stays", game.Refused(new ClosePlace(At(1, 0))));
+
+        TestGame bare = Bare();
+        bare.Do(change => change.HasHadItsFirstWeek());
+        Assert.Equal("fort/nothing-beside", bare.Refused(new OpenPlace(At(0, 0))));
+    }
 
     [Theory]
     [InlineData(1, 1)]
@@ -55,14 +74,11 @@ public sealed class GroundTests
     public void NoPlaceHangsInTheAir(int column, int floor, string why) => Assert.Equal(why, Rich().Refused(new OpenPlace(At(column, floor))));
 
     [Fact]
-    public void UnderTheGroundOneDigsToTheSidesAsWell()
+    public void NobodyBuildsOrDigsOutToTheSide()
     {
         TestGame game = Rich();
-        foreach (Spot where in new[] { At(3, -1), At(3, -2), At(2, -2), At(1, -2) }) game.Must(new OpenPlace(where));
-        Assert.False(game.Now.IsOpen(At(1, -1)));
-        // The other way round it doesn't go: nobody digs upwards, and upstairs nobody builds out to the side.
-        game.Must(new OpenPlace(At(1, -3)));
-        game.Must(new OpenPlace(At(1, 2)));
+        foreach (Spot where in new[] { At(3, -1), At(3, -2), At(1, 2) }) game.Must(new OpenPlace(where));
+        Assert.Equal("fort/no-way-down", game.Refused(new OpenPlace(At(2, -2))));
         Assert.Equal("fort/nothing-below", game.Refused(new OpenPlace(At(2, 2))));
     }
 
@@ -80,18 +96,12 @@ public sealed class GroundTests
     }
 
     [Fact]
-    public void ADugPlaceGoesWhenAllOthersCanStillBeReached()
+    public void ADugPlaceGoesWhenNothingIsDugBelowIt()
     {
         TestGame game = Rich();
-        foreach (Spot where in new[] { At(3, -1), At(3, -2), At(2, -2) }) game.Must(new OpenPlace(where));
+        foreach (Spot where in new[] { At(3, -1), At(3, -2), At(2, -1) }) game.Must(new OpenPlace(where));
         Assert.Equal("fort/only-way-down", game.Refused(new ClosePlace(At(3, -1))));
-        Assert.Equal("fort/only-way-down", game.Refused(new ClosePlace(At(3, -2))));
-        game.Must(new OpenPlace(At(2, -1))); // a second way
-        game.Must(new ClosePlace(At(3, -1)));
-        game.Must(new ClosePlace(At(3, -2)));
-        Assert.Equal("fort/only-way-down", game.Refused(new ClosePlace(At(2, -1))));
-        game.Must(new ClosePlace(At(2, -2)));
-        game.Must(new ClosePlace(At(2, -1)));
+        foreach (Spot where in new[] { At(3, -2), At(3, -1), At(2, -1) }) game.Must(new ClosePlace(where));
         Assert.Equal(6, game.Now.OpenPlaces().Count);
     }
 

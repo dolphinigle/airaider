@@ -61,8 +61,7 @@ public sealed class GoalTests
         Assert.True(IsDone(game, "thrall-recovery", "have-a-thrall-who-has-fully-recovered", new Recovered(thrall)));
         Assert.True(IsDone(game, "thrall-recovery", "convert-a-captive-to-a-thrall-who-needs-4-weeks-or-less-to-recover", new Converted(thrall, Standing.Thrall, ann, 4)));
         Assert.False(IsDone(game, "thrall-recovery", "convert-a-captive-to-a-thrall-who-needs-4-weeks-or-less-to-recover", new Converted(thrall, Standing.Thrall, ann, 5)));
-        Assert.True(IsDone(game, "introduction-to-building", "build-something-in-a-new-spot", new BuildingBuilt(Farm, new(0, -1))));
-        Assert.False(IsDone(game, "introduction-to-building", "build-something-in-a-new-spot", new BuildingBuilt(Farm, new(0, 0))));
+        Assert.True(IsDone(game, "introduction-to-fame", "open-a-new-building-spot-in-the-fort", new PlaceOpened(new(0, 0))));
         Assert.True(IsDone(game, "the-first-gift", "choose-a-faction-to-send-gifts-to", new TilePainted(new("embassy"), 0, game.Now.Defs<Recipe>().First(recipe => recipe.Building == new Key<BuildingKind>("embassy")).Key)));
         Assert.False(IsDone(game, "production-tiles", "swap-a-production-tile-with-another", new TilePainted(new("embassy"), 0, game.Now.Defs<Recipe>()[0].Key)));
     }

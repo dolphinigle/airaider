@@ -163,7 +163,7 @@ Written by E-0740 `doctable.py` from `decorations.json`; change it there. The na
 | A great name | Stained-Glass Arch | A stained-glass window in its own stone arch, sunlight falling through it. | one | room |
 | Introduction to Production | Orange Tree | A small orange tree full of fruit, in a wooden tub. | unlimited | room, wall |
 | Better goods | Golden Tapestry | A rich red and gold tapestry on a standing frame. | unlimited | room |
-| Introduction to Building | Iron Lantern | A standing iron lantern with a warm candle in it. | unlimited | room, wall |
+| A better Gate | Iron Lantern | A standing iron lantern with a warm candle in it. | unlimited | room, wall |
 | The first upgrades | Green Tiled Stove | A big stove of glazed green tiles, a fire behind its little door. | unlimited | room |
 | Higher tiers | Crystal Candelabra | A tall golden candelabra hung with crystal drops. | unlimited | room, wall |
 | Introduction to Efficiency | Little Water Wheel | A little wooden water wheel turning over a stone basin. | one | room |

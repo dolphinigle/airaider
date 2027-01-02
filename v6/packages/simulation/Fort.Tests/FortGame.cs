@@ -1,6 +1,7 @@
 using Misfits.Core;
 using Misfits.Modules;
 using Misfits.Stock;
+using Misfits.TestCompany;
 using Misfits.Testing;
 
 namespace Misfits.Fort.Tests;
@@ -27,10 +28,15 @@ internal static class FortGame
         return game;
     }
 
-    /// <summary>The same, and there is enough of everything.</summary>
+    /// <summary>Its first week is over, so it may grow; all of the ground is open, and there is enough of everything.</summary>
     public static TestGame Rich()
     {
         TestGame game = Started();
+        game.Do(change =>
+        {
+            change.OpenAllOfTheGround();
+            change.HasHadItsFirstWeek();
+        });
         game.Hold([("gold", 1_000_000), ("prestige", 1_000_000), .. game.Now.Defs<Good>().Select(good => (good.Key.Name, 1_000_000.0))]);
         return game;
     }

@@ -1,6 +1,7 @@
 using Misfits.Core;
 using Misfits.Fort;
 using Misfits.NewGame;
+using Misfits.Prestige;
 using Misfits.Quests;
 using Misfits.Stock;
 using Misfits.Trade;
@@ -34,10 +35,12 @@ public sealed record SignView(Key<BuildingKind> Building, Line Name, int? Tier, 
 {
     /// <summary>When it can be built at all. None: it can.</summary>
     public Line? Opens { get; init; }
+    /// <summary>A goal asks for one like it, and of all that would do this is the one: for this person is so good at it. None: no goal means it.</summary>
+    public PersonView? GoodFor { get; init; }
 }
 
 /// <param name="Signs">All of its buildings: the building tree shows them whatever they need.</param>
-/// <param name="IsOnShelf">Something in it could ever be built here. What stood there from the first day doesn't count (D-1103 points 4676, 4678).</param>
+/// <param name="IsOnShelf">Something in it can be built now, or the player has built it. What stood there from the first day doesn't count (D-1103 points 4676, 4678).</param>
 public sealed record FamilyView(BuildFamily Family, Line Name, Seq<SignView> Signs, bool IsOnShelf)
 {
     /// <summary>What can't be built yet isn't spoken of on the shelf (point 4668).</summary>
@@ -80,7 +83,8 @@ public sealed record BestWithView(Named<Skill> Skill, WorkerThere? Highest, Work
 /// <param name="Missing">Nobody of the company has this skill, so nobody could work there (point 2963).</param>
 /// <param name="Places">Every empty place. None: it can't be built now.</param>
 /// <param name="Buys">In gold: what it lacks is bought on the Market with it, wherever it is put. None: it lacks nothing, or that can't be bought.</param>
-public sealed record BuildingToBuildView(SignView Sign, Line About, Seq<BestWithView> Best, Seq<TierGoods> Goods, Named<Skill>? Missing, Seq<ChoiceOfPlace> Places, Amount? Buys);
+/// <param name="NewPlaces">It could be built, but on none of the open places: one of these has to be opened first. Empty: there is a place, or it can't be built now.</param>
+public sealed record BuildingToBuildView(SignView Sign, Line About, Seq<BestWithView> Best, Seq<TierGoods> Goods, Named<Skill>? Missing, Seq<ChoiceOfPlace> Places, Amount? Buys, Seq<Spot> NewPlaces);
 
 /// <summary>A room that was lifted to stand elsewhere.</summary>
 /// <param name="Places">All other places. Onto another building, the two change places.</param>
@@ -108,7 +112,7 @@ public static class BuildShown
 
     private static readonly Derived<TheGame, BuildView> All = new("what can be built", (reading, _) => new(
         Shelf.Select(family => FamilyOf(reading, family.Family, family.Buildings.Select(building => SignOf(reading, building)).ToSeq())).ToSeq(),
-        reading.Openable().Select(where => new OpeningView(where, Price(reading, reading.CostOf(new OpenPlace(where))), reading.Refuse(new OpenPlace(where))?.Why)).ToSeq(),
+        (reading.WhyNotGrow() is null ? reading.Openable() : []).Select(where => new OpeningView(where, Price(reading, reading.CostOf(new OpenPlace(where))), reading.Refuse(new OpenPlace(where))?.Why)).ToSeq(),
         reading.Able<OpensBoard>().Count == 0 ? BuildFamily.Quests : null));
 
     /// <summary>What can't change as the game goes on.</summary>
@@ -131,18 +135,21 @@ public static class BuildShown
         BuildingKind kind = reading.Def(building);
         SignView sign = reading.BuildView().Sign(building);
         (Seq<ChoiceOfPlace> places, Amount? buys) = PlacesToBuild(reading, building, sign.State);
-        return new(sign, reading.WordOf(building, "about"), kind.Jobs.Select(job => job.Skill).OfType<Key<Skill>>().Distinct().Select(skill => BestWith(reading, skill)).ToSeq(), reading.Get(GoodsByTier, building),
+        return new(sign, reading.WordOf(building, "about"), kind.Jobs.Select(job => job.Skill).OfType<Key<Skill>>().Distinct().Select(skill => reading.BestWith(skill)).ToSeq(), reading.Get(GoodsByTier, building),
             reading.Standing(building) is null && reading.MissingSkill(building) is { } nobodys ? new(nobodys, reading.NameOf(nobodys)) : null,
-            places, buys);
+            places, buys, sign.State == SignState.CanBuild ? NewPlacesFor(reading, building, places) : []);
     }
 
-    private static BestWithView BestWith(Reading reading, Key<Skill> skill)
+    internal static BestWithView BestWith(this Reading reading, Key<Skill> skill)
     {
         WorkerThere[] all = [.. from person in reading.Roster() from own in person.Skills where own.Skill == skill orderby person.Unit select new WorkerThere(person, own)];
         WorkerThere? highest = all.OrderByDescending(one => one.Skill!.Own).ThenByDescending(one => one.Skill!.Star.Halves).FirstOrDefault();
         WorkerThere? stars = all.OrderByDescending(one => one.Skill!.Star.Halves).ThenByDescending(one => one.Skill!.Own).FirstOrDefault();
         return new(new(skill, reading.NameOf(skill)), highest, stars?.Skill!.Star.Halves > highest?.Skill!.Star.Halves ? stars : null);
     }
+
+    private static Seq<Spot> NewPlacesFor(Reading reading, Key<BuildingKind> building, Seq<ChoiceOfPlace> places) =>
+        places.All(place => place.Does is null) ? reading.BuildView().Openings.Select(opening => opening.Where).Where(where => reading.Suits(building, where)).ToSeq() : [];
 
     private static (Seq<ChoiceOfPlace>, Amount? Buys) PlacesToBuild(Reading reading, Key<BuildingKind> building, SignState state)
     {
@@ -173,7 +180,7 @@ public static class BuildShown
     private static FamilyView FamilyOf(Reading reading, BuildFamily family, Seq<SignView> signs)
     {
         Seq<Key<BuildingKind>> stoodThere = reading.Scenario().Buildings;
-        return new(family, NameOf(family), signs, signs.Any(sign => sign.State != SignState.Locked && !stoodThere.Contains(sign.Building)));
+        return new(family, NameOf(family), signs, signs.Any(sign => sign.State is SignState.CanBuild or SignState.Short || sign.State == SignState.Built && !stoodThere.Contains(sign.Building)));
     }
 
     private static SignView SignOf(Reading reading, Key<BuildingKind> building)
@@ -183,10 +190,14 @@ public static class BuildShown
         Seq<Key<BuildingKind>> first = tier is null && reading.Def(building).Needs.FirstOrDefault(anyOf => !anyOf.Any(one => reading.Standing(one) is not null)) is { Count: > 0 } missing ? missing : [];
         if (tier is null && reading.ClosedUntil(building) is { } until) return new(building, name, tier, SignState.Locked, [], []) { Opens = until };
         if (first.Count > 0) return new(building, name, tier, SignState.Locked, [], first);
-        if (tier is not null && !reading.MayGetRoom(building)) return new(building, name, tier, SignState.Built, [], []);
+        if (tier is not null && (!reading.MayGetRoom(building) || reading.WhyNotGrow() is not null)) return new(building, name, tier, SignState.Built, [], []);
         Seq<PriceView> price = Price(reading, reading.CostOf(Putting(reading, building, default)));
-        return new(building, name, tier, price.Any(one => one.IsShort) ? SignState.Short : SignState.CanBuild, price, []);
+        return new(building, name, tier, price.Any(one => one.IsShort) ? SignState.Short : SignState.CanBuild, price, []) { GoodFor = reading.HintOfTheGoals() is { } hint && hint.Building == building ? hint.Who : null };
     }
+
+    /// <summary>It doesn't stand, and neither another building nor the Prestige is missing for it.</summary>
+    internal static bool CanComeNext(this Reading reading, Key<BuildingKind> building) =>
+        reading.Standing(building) is null && reading.ClosedUntil(building) is null && reading.Def(building).Needs.All(anyOf => anyOf.Any(one => reading.Standing(one) is not null));
 
     private static Command Putting(Reading reading, Key<BuildingKind> building, Spot where) => reading.Standing(building) is null ? new Build(building, where) : new AddRoom(building, where);
 

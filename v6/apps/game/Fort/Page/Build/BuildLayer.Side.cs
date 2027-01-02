@@ -33,7 +33,7 @@ internal sealed partial class BuildLayer
             CoversRight = PanelWide + Edge;
             NeedsRoom?.Invoke();
         }
-        _stage.BringIntoView(Marks.Where(mark => mark.Kind == PlaceKind.Free).Select(mark => FortLayout.FrameOf(mark.Where)));
+        _stage.BringIntoView(Marks.Where(mark => mark.Kind is PlaceKind.Free || sign?.NewPlaces.Contains(mark.Where) == true).Select(mark => FortLayout.FrameOf(mark.Where)));
     }
 
     /// <summary>What the next press is for, and the way back. The rare demolishing asks once more in red (points 2721, 2855).</summary>
@@ -48,6 +48,7 @@ internal sealed partial class BuildLayer
             if (place.Close is null) _now.Show(Line.Of("fort-page/build/what-here"), back);
             else _now.Show(Line.Of("fort-page/build/what-here"), back, new DarkButton(_kit, Line.Of("fort-page/build/demolish"), () => Ask(true), icon: "buttons/demolish"));
         }
+        else if (sign is { NewPlaces.Count: > 0 }) _now.Show(Line.Of("fort-page/build/open-first"), NotNow());
         else if (sign is { Places.Count: > 0 }) _now.Show(Line.Of("fort-page/build/press-green"), NotNow());
         else _now.End();
 

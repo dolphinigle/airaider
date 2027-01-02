@@ -140,12 +140,13 @@ internal sealed partial class FamilyTab : Pressable
 /// <summary>A building's sign with its name and its price. What stands, and of which no more can be built, has a stamp across it (D-1103 point 4669).</summary>
 internal sealed partial class ShelfSign : Pressable
 {
-    private const float Sign = 116, NameHigh = 38, LastHigh = 28, Stamp = 98;
+    private const float Sign = 116, NameHigh = 38, LastHigh = 28, Stamp = 98, Face = 56;
     private readonly SignView _view;
     private readonly Icon _sign;
     private readonly Words _name;
     private readonly Control? _tier;
     private readonly RedStamp? _built;
+    private readonly FaceBox? _for;
     private Control? _last;
 
     public ShelfSign(KitTools kit, SignView view, Action picks) : base(kit, picks)
@@ -155,6 +156,7 @@ internal sealed partial class ShelfSign : Pressable
         AddChild(_name = new(kit, view.Name, TextSize.Small, Weight.Bold) { Ink = Colours.OnDark, GivesWay = true, Align = HorizontalAlignment.Center });
         if (view.Tier is { } tier) AddChild(_tier = new TierSeal(tier, 36));
         if (view.State == SignState.Built) AddChild(_built = new(kit, Line.Of("fort-page/build/built"), Stamp, TextSize.Plain));
+        if (view.GoodFor is { } who) AddChild(_for = new(kit, who.Unit, who.Look));
         Resized += Place;
     }
 
@@ -175,10 +177,10 @@ internal sealed partial class ShelfSign : Pressable
     public override void _Draw()
     {
         Rect2 box = new(Vector2.Zero, Size);
-        if (IsPicked || Fits || State is PressState.Under or PressState.Pressed)
+        if (IsPicked || Fits || _for is not null || State is PressState.Under or PressState.Pressed)
         {
             Color ground = IsPicked ? Colours.Lit : Colours.OnDark with { A = State is PressState.Under or PressState.Pressed ? .14f : 0 };
-            Framed.Card(this, box, ground, Fits ? Colours.GoodOnDark : IsPicked ? Colours.Ink : Colors.Transparent);
+            Framed.Card(this, box, ground, Fits ? Colours.GoodOnDark : IsPicked ? Colours.Ink : _for is not null ? Colours.Lit : Colors.Transparent);
         }
         DrawFocus(box.Grow(-4));
     }
@@ -195,6 +197,7 @@ internal sealed partial class ShelfSign : Pressable
         if (Size.X <= 0) return;
         float side = Math.Min(Sign, Size.X - 8);
         (_sign.Size, _sign.Position) = (new(side, side), new((Size.X - side) / 2, 3));
+        if (_for is not null) (_for.Position, _for.Size) = (new(Size.X / 2 + side / 2 - Face + 10, 3), new(Face, Face));
         _tier?.Position = new(Size.X / 2 - side / 2 - 4, 3);
         _built?.Position = new Vector2((Size.X - _built.Size.X) / 2, side - _built.Size.Y * .9f).Round();
         (_name.Size, _name.Position) = (new(Size.X - 8, NameHigh), new(4, Sign + 4));

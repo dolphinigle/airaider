@@ -18,6 +18,8 @@ public sealed record Rung(Key<Rung> Key, [property: FromBalance] Amount At, [pro
 {
     /// <summary>Until then a new company can't build these. It stays so when Prestige falls again.</summary>
     public Seq<Key<BuildingKind>> Opens { get; init; } = [];
+    /// <summary>Until then the fort stays as large as it was founded: no new place, and no further room of a building.</summary>
+    public bool LetsTheFortGrow { get; init; }
     /// <summary>Whoever it brings is of the people of the country our fort stands in.</summary>
     public bool IsOfOurCountry { get; init; }
 }
