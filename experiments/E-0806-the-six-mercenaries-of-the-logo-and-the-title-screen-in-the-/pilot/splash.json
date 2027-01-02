@@ -1,23 +1,4 @@
 {
- "orc-man/two-handed-heavy-7": {
-  "id": "two-handed-heavy-7",
-  "plan": "Laughing axeman bursts shoulder-first through the alehouse door",
-  "kind": "movement",
-  "shape": "thrust",
-  "low": false,
-  "eyes": "viewer",
-  "pose": "He smashes shoulder-first through a thick oak door, battle axe in hand, splinters flying, laughing wide, his face turned to the viewer, eyes on the viewer",
-  "place": "On a frosty, moonlit night, outside a stone alehouse at a lonely crossroads, warm firelight behind him.",
-  "out": "a short-sleeved silver-grey chainmail shirt shut over chest and belly, riveted grey steel shoulder plates, one brown hide chest strap and broad brown hide belt with square brass buckles, brown hide bracers, fitted dark brown trousers, heavy brown boots",
-  "kit": "a great battle axe, one scratched crescent blade, hide-wrapped haft",
-  "look": "olive-green skin, black-brown hair in a shaggy topknot, short dark jaw beard, thick brows, warm brown eyes, strong upward tusks, laugh lines",
-  "faces": [
-   "an easy, tusky half-grin",
-   "roaring laugh, eyes squeezed narrow",
-   "bared tusks, still half grinning",
-   "brows up, delighted open-mouthed gape"
-  ]
- },
  "westerner-man/single-weapon-7": {
   "id": "single-weapon-7",
   "plan": "First over the barricade, sword high, grinning at you",
@@ -39,16 +20,16 @@
  },
  "wolfkin-man/two-handed-heavy-9": {
   "id": "two-handed-heavy-9",
-  "plan": "Sweeping greatsword one-handed, saving his brimming ale",
-  "kind": "movement",
-  "shape": "side swing",
+  "plan": "Greatsword planted in the barley, raising his tankard",
+  "kind": "attitude",
+  "shape": "power stance",
   "low": false,
   "eyes": "viewer",
-  "pose": "He swings his greatsword in a huge wide sweep while holding his foaming tankard safe, laughing, his face turned to the viewer, eyes on the viewer.",
+  "pose": "He stands at ease, one hand resting on the pommel of his planted greatsword, the other raising a foaming tankard, laughing, his face turned to the viewer, eyes on the viewer. Both strong arms are seen whole, alike in length.",
   "place": "At golden sunset, under clear skies, in a trampled barley field beside a timber alehouse.",
   "out": "two brown leather straps crossed over his bare furry chest at a large iron ring, one polished steel shoulder plate, brown leather bracers, broad brown belt with pouches, fitted dark grey trousers, brown boots",
   "kit": "a broad plain greatsword, an empty back scabbard and an iron-banded wooden ale tankard",
-  "look": "thick grey fur, lighter cream muzzle, throat, chest and belly, shaggy grey neck fur, dark grey brows, warm amber eyes, black nose, bushy grey tail",
+  "look": "thick grey fur, darker grey brow and ears, cream-white cheeks, a blunt, straight cream-white muzzle, cream throat, chest and belly, shaggy grey neck fur, warm amber eyes, black nose, bushy grey tail",
   "faces": [
    "an easy, thirsty half-smile",
    "a fanged laugh, eyes creased",
@@ -58,22 +39,22 @@
  },
  "elf-woman/bow-7": {
   "id": "bow-7",
-  "plan": "swinging one-handed off a weathercock, roaring with laughter",
-  "kind": "movement",
-  "shape": "lean",
+  "plan": "Standing still beside the weathercock, cloak in the wind, looking down coolly",
+  "kind": "attitude",
+  "shape": "power stance",
   "low": false,
   "eyes": "viewer",
-  "pose": "She swings far out from a tall iron weathercock by one hand, longbow flung wide, laughing loudly, face and eyes on the viewer",
-  "place": "On a bright, gusty morning, atop a steep slate rooftop above a walled town.",
-  "out": "a sleeveless moss-green leather jerkin with yellow neckline trim, closed over bust and belly, gold-buckled brown belt, brown leather bracers, a long moss-green cloak patterned in yellow, fitted dark brown trousers, tall brown buckled boots",
+  "pose": "She stands calm and straight beside a tall iron weathercock, her longbow at rest in one hand, looking coolly down at the viewer through half-lowered eyes, unsmiling, her lips closed.",
+  "place": "On a clear, windy evening, on a steep slate rooftop high above a walled town.",
+  "out": "a sleeveless, close-fitting moss-green leather jerkin with yellow neckline trim, closed over bust and belly, a brown leather belt with a gold buckle at a narrow waist, a long moss-green cloak with a yellow pattern along its edge, slim brown leather bracers, fitted dark brown trousers, tall brown buckled boots",
   "kit": "a tall orange-brown longbow, a hip quiver of yellow-fletched arrows",
-  "look": "fair peach skin, rounded cheeks, a wide, generous mouth, long, loose, wavy golden-blonde hair past the shoulders, lively green eyes, soft golden brows",
+  "look": "fair, smooth skin, a slender oval face with a narrow chin, large half-lowered green eyes with long lashes, thin brows, a fine nose, closed full rose lips, a long slim neck, very long, silky pale golden hair",
   "ears": "pointed ear tips peeking out of the hair",
   "faces": [
-   "an easy, open half-grin",
-   "head-back laugh, eyes squeezed merry",
-   "puffed cheeks, blunt green glare",
-   "whooping open mouth, sparkling eyes"
+   "a cool, half-lowered gaze",
+   "the smallest closed-lipped smile",
+   "an icy, narrowed stare, lips pressed",
+   "eyes widened, lips just parted"
   ]
  },
  "southerner-woman/artistry-7": {
@@ -102,16 +83,35 @@
   "shape": "walk or stride",
   "low": false,
   "eyes": "viewer",
-  "pose": "He charges low up a snowy slope of rubble, his sword swept back behind him, with a wild open-mouthed battle grin, his face turned to the viewer, eyes on the viewer.",
+  "pose": "He strides up a snowy slope with his sword held out to his side, baring his fangs in a bold battle grin, his face turned to the viewer, eyes on the viewer.",
   "place": "At sunrise, in blowing snow, at the broken stone wall of a hill fort.",
-  "out": "a fitted sleeveless brown leather jerkin shut over chest and belly, a short grey-white linen tunic beneath, a gold-edged blue cloth band round one bare upper arm, gold-trimmed brown leather bracers, a gold-buckled brown belt, fitted grey trousers, strapped dark brown fur-topped boots",
+  "out": "a fitted sleeveless brown leather jerkin shut over chest and belly, a short sleeveless grey-white linen tunic beneath, one rounded blue steel shoulder guard with a gold edge on his sword-arm shoulder, brown leather gloves on both hands, gold-trimmed brown leather bracers, a gold-buckled brown belt, fitted grey trousers, strapped dark brown fur-topped boots",
   "kit": "a long, straight silver sword with a gold crossguard",
-  "look": "shaggy silver-white fur, snow-white muzzle and chest, darker grey forearms, a big swept-back silver-white mane, bushy white tail, pale ice-blue eyes, bold silver brows",
+  "look": "shaggy silver-white fur, a handsome, straight snow-white wolf muzzle of middle length, a neat black nose, snow-white chest, darker grey forearms, a big swept-back silver-white mane, upright ears, bushy white tail, pale ice-blue eyes",
   "faces": [
    "an impatient, fang-tipped half-grin",
    "head back, howling for joy",
    "blazing eyes, full-fanged snarl",
    "ears shot up, jaw dropped"
+  ]
+ },
+ "orc-man/athletics-6": {
+  "id": "athletics-6",
+  "plan": "Felling a great pine, chips flying, laughing",
+  "kind": "movement",
+  "shape": "side swing",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He swings his big felling axe with both hands into a thick pine trunk, chips flying, laughing wide, his face turned to the viewer, eyes on the viewer.",
+  "place": "On a clear autumn morning, in a forest clearing with felled trunks and stumps.",
+  "out": "an old short-sleeved silver-grey chainmail shirt shut over chest and belly, rolled cream linen sleeves, one brown leather chest strap with a square brass buckle, a broad brown belt, leather work bracers, sturdy dark brown canvas work trousers with patched knees, heavy brown boots",
+  "kit": "a big long-handled felling axe with one broad, scratched blade",
+  "look": "olive-green skin, a small dark brown-black topknot high on the crown, short scruffy dark beard, heavy slanted brows, a broad flat nose, wide square jaw, two short upward white tusks, warm brown eyes, laugh lines",
+  "faces": [
+   "an easy, tusky half-grin",
+   "a roaring laugh, eyes squeezed shut",
+   "a booming, bared-tusk bellow",
+   "brows up, jaw dropped, delighted"
   ]
  }
 }
