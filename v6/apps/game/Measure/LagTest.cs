@@ -264,6 +264,8 @@ internal sealed partial class LagTest(Node on, KitTools kit, OpenThings open)
         for (int time = 0; time < Times; time++)
         {
             await step.Ready();
+            // What the preparing left lying about isn't the step's to clear. Only once: a player meets the leftovers of what they did before, and --leftovers leaves even these.
+            if (time == 0 && !OS.GetCmdlineUserArgs().Contains("--leftovers")) GC.Collect();
             slowness.Add(_yardstick.Now());
             await Wait(5);
             Work.Begin();

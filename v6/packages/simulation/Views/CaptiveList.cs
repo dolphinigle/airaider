@@ -23,6 +23,9 @@ public static class CaptivesShown
 
     public static CaptivesView CaptivesView(this Reading reading) => reading.Get(List);
 
+    /// <summary>All that is slow about it, somebody at a time. Whoever has done them all gets it at once.</summary>
+    public static IEnumerable<Action> CaptivesAhead(this Reading reading) => reading.NewestCaptives().Select(unit => (Action)(() => reading.PersonView(unit)));
+
     public static CaptiveDeedsView CaptiveDeeds(this Reading reading, ObeyingView captive)
     {
         Id<Unit> unit = captive.Who.Unit;

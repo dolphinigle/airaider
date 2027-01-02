@@ -41,6 +41,15 @@ public static class Prospects
 
     private static readonly Derived<(Id<Unit> Teacher, Key<BuildingKind> Building, Key<Skill> Skill), Amount> Works = new("what a teacher puts out", (reading, asked) => WorkedOut(reading, asked.Teacher, asked.Building, asked.Skill));
 
+    private sealed record AsTeacher(Id<Unit> Unit, int Level, Amount Work, bool HasJob);
+
+    /// <summary>Everybody asks about the same teachers.</summary>
+    private static readonly Derived<(Key<BuildingKind> Building, Key<Skill> Skill), Seq<AsTeacher>> AtWork = new("free teachers with what they put out", (reading, asked) =>
+        reading.Get(Free, asked.Skill).Select(one => TeacherIn(reading, one.Unit, asked.Building, asked.Skill)).ToSeq());
+
+    private static AsTeacher TeacherIn(Reading reading, Id<Unit> unit, Key<BuildingKind> building, Key<Skill> skill) =>
+        new(unit, reading.OwnLevel(unit, skill), reading.TeacherWork(unit, building, skill), reading.SeatOf(unit) is not null);
+
     /// <summary>What a teacher puts out in a week, with the building's toggles as they could run now for all who teach there.</summary>
     public static Amount TeacherWork(this Reading reading, Id<Unit> teacher, Key<BuildingKind> building, Key<Skill> skill) => reading.Get(Works, (teacher, building, skill));
 
@@ -63,10 +72,32 @@ public static class Prospects
 
     private static PossibleTeacher? BestOf(Reading reading, Id<Unit> pupil, Key<Skill> skill, Seq<(Id<Unit> Unit, int Level)> better, int? goal)
     {
-        if (better.Count == 0) return null;
-        // Weeks are counted only for those who bring them furthest: with many people that is most of the work.
+        LearnSkill any = new(skill, 0, reading.OwnLevel(pupil, skill));
+        if (better.Count == 0 || reading.PlaceOf(pupil, any) is not { } place) return null;
+        // Whoever brings them furthest brings them equally far; of those the quickest count. More work never takes longer, so few have to be reckoned.
         int furthest = Math.Min(Math.Min(better.Max(one => one.Level), goal ?? int.MaxValue), reading.CarriedInLessons(pupil));
-        return InOrder(reading, pupil, skill, better.Where(one => one.Level >= furthest), goal) is [var best, ..] ? best : null;
+        HashSet<Id<Unit>> could = [.. better.Where(one => one.Level >= furthest).Select(one => one.Unit)];
+        Key<BuildingKind> building = place.Building.Kind;
+        IEnumerable<AsTeacher> all = reading.Get(AtWork, (building, skill));
+        // Their own teacher isn't free for anybody else.
+        if (reading.LessonOf(pupil) is { } lesson && could.Contains(lesson.Teacher)) all = all.Append(TeacherIn(reading, lesson.Teacher, building, skill));
+        var byWork = all.Where(one => could.Contains(one.Unit)).GroupBy(one => one.Work).OrderByDescending(same => same.Key).ToArray();
+        int best = WeeksWith(0), quick = 1, slow = byWork.Length;
+        while (quick < slow)
+        {
+            int middle = (quick + slow) / 2;
+            (quick, slow) = WeeksWith(middle) == best ? (middle + 1, slow) : (quick, middle);
+        }
+        AsTeacher teacher = byWork.Take(quick).SelectMany(same => same).OrderBy(one => one.HasJob).ThenBy(one => one.Level).ThenBy(one => one.Unit).First();
+        return Possible(reading, pupil, teacher.Unit, teacher.Level, building, any, goal);
+
+        int WeeksWith(int number) => Pace(reading, pupil, skill, furthest, byWork[number].Key).Weeks ?? int.MaxValue;
+    }
+
+    private static PossibleTeacher Possible(Reading reading, Id<Unit> pupil, Id<Unit> teacher, int level, Key<BuildingKind> building, LearnSkill any, int? goal)
+    {
+        LearnSkill aim = any with { Target = Math.Min(goal ?? level, level) };
+        return new(teacher, level, Of(reading, new Lesson(default, building, pupil, teacher, aim, Begun: 0), aim), reading.SeatOf(teacher));
     }
 
     /// <summary>One for each skill they have. A captive has none.</summary>
@@ -116,19 +147,24 @@ public static class Prospects
         LearnSkill any = new(skill, 0, reading.OwnLevel(pupil, skill));
         return reading.PlaceOf(pupil, any) is not { } place ? [] : (
             from teacher in teachers
-            let aim = any with { Target = Math.Min(goal ?? teacher.Level, teacher.Level) }
-            let lesson = new Lesson(default, place.Building.Kind, pupil, teacher.Unit, aim, Begun: 0)
-            let choice = new PossibleTeacher(teacher.Unit, teacher.Level, Of(reading, lesson, aim), reading.SeatOf(teacher.Unit))
+            let choice = Possible(reading, pupil, teacher.Unit, teacher.Level, place.Building.Kind, any, goal)
             orderby choice.Prospect.UpTo descending, choice.Prospect.Weeks ?? int.MaxValue, choice.LeavesJob is not null, choice.Level, choice.Teacher
             select choice).ToSeq();
     }
 
     private static Prospect Of(Reading reading, Lesson lesson, LearnSkill aim)
     {
-        OwnSkill skill = reading.SkillsOf(lesson.Pupil)[aim.Skill];
-        int carried = reading.CarriedInLessons(lesson.Pupil), upTo = Math.Max(skill.Level, Math.Min(aim.Goal(reading, lesson.Teacher), carried));
-        Amount xp = reading.XpFor(lesson.Pupil, reading.TeacherWork(lesson.Teacher, lesson.Building, aim.Skill));
-        return new(reading.WhyWaits(lesson), upTo, xp, upTo > skill.Level ? reading.WeeksUntil(skill, upTo, xp, carried, reading.The<TrainingNumbers>().WeeksAhead) : null);
+        (int upTo, Amount xp, int? weeks) = Pace(reading, lesson.Pupil, aim.Skill, aim.Goal(reading, lesson.Teacher), reading.TeacherWork(lesson.Teacher, lesson.Building, aim.Skill));
+        return new(reading.WhyWaits(lesson), upTo, xp, weeks);
+    }
+
+    /// <summary>How far and how fast so much work of a teacher brings them.</summary>
+    private static (int UpTo, Amount XpAWeek, int? Weeks) Pace(Reading reading, Id<Unit> pupil, Key<Skill> skill, int goal, Amount work)
+    {
+        OwnSkill own = reading.SkillsOf(pupil)[skill];
+        int carried = reading.CarriedInLessons(pupil), upTo = Math.Max(own.Level, Math.Min(goal, carried));
+        Amount xp = reading.XpFor(pupil, work);
+        return (upTo, xp, upTo > own.Level ? reading.WeeksUntil(own, upTo, xp, carried, reading.The<TrainingNumbers>().WeeksAhead) : null);
     }
 
     private static Chance ChanceIn(Reading reading, Id<Unit> unit, Key<Skill> skill, OwnSkill own)

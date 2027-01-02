@@ -97,6 +97,9 @@ public static class TeachingShown
 
     public static TeachingView TeachingView(this Reading reading) => reading.Get(Page);
 
+    /// <summary>All that is slow about it, somebody at a time. Whoever has done them all gets it at once.</summary>
+    public static IEnumerable<Action> TeachingAhead(this Reading reading) => Pupils(reading, Taught(Schools(reading))).Select(unit => (Action)(() => reading.Get(Pupil, unit)));
+
     /// <summary>What they want at first: their best lesson; else their main skill. A captive would rather be won over, where that can be.</summary>
     public static LessonWish FirstWish(this Reading reading, Id<Unit> pupil) => reading.Unit(pupil) switch
     {
@@ -114,16 +117,21 @@ public static class TeachingShown
 
     private static TeachingView View(Reading reading)
     {
-        Seq<SchoolView> schools = (
-            from kind in reading.Defs<BuildingKind>()
-            from teaches in kind.Can.OfType<Teaches>()
-            orderby kind.Order
-            select School(reading, kind.Key, teaches)).ToSeq();
-        HashSet<Standing> taught = [.. schools.Where(school => school.IsBuilt).Select(school => school.Whom)];
-        // A captive becomes what the building is for, so either will do.
-        IEnumerable<Id<Unit>> people = reading.Company().Where(unit => taught.Contains(reading.Unit(unit).Standing)).Concat(taught.Count > 0 ? reading.NewestCaptives() : []);
-        return new(people.Select(unit => reading.Get(Pupil, unit)).ToSeq(), schools);
+        Seq<SchoolView> schools = Schools(reading);
+        return new(Pupils(reading, Taught(schools)).Select(unit => reading.Get(Pupil, unit)).ToSeq(), schools);
     }
+
+    private static Seq<SchoolView> Schools(Reading reading) => (
+        from kind in reading.Defs<BuildingKind>()
+        from teaches in kind.Can.OfType<Teaches>()
+        orderby kind.Order
+        select School(reading, kind.Key, teaches)).ToSeq();
+
+    private static HashSet<Standing> Taught(Seq<SchoolView> schools) => [.. schools.Where(school => school.IsBuilt).Select(school => school.Whom)];
+
+    /// <summary>A captive becomes what the building is for, so either will do.</summary>
+    private static IEnumerable<Id<Unit>> Pupils(Reading reading, HashSet<Standing> taught) =>
+        reading.Company().Where(unit => taught.Contains(reading.Unit(unit).Standing)).Concat(taught.Count > 0 ? reading.NewestCaptives() : []);
 
     private static SchoolView School(Reading reading, Key<BuildingKind> building, Teaches teaches)
     {

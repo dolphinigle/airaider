@@ -2,6 +2,7 @@ using Godot;
 using Misfits.Core;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
+using Misfits.Game.Screens;
 using Misfits.Units;
 using Misfits.Views;
 
@@ -55,12 +56,31 @@ internal sealed partial class PeopleList : VBoxContainer
         Fill();
     }
 
+    /// <summary>Its rows wait for <see cref="RowByRow"/>.</summary>
+    internal bool ComesRowByRow { get; set; }
+
     internal PickerBar Bar => _bar;
 
-    /// <summary>What the rows show beside the people is another now.</summary>
-    internal void Again()
+    /// <summary>The rows come a few in a frame, while its page is being made.</summary>
+    internal IEnumerable<Action> RowByRow()
     {
-        foreach (PersonPaper paper in _papers) paper.Again();
+        const int InAFrame = 3;
+        bool isMissing = true;
+        ComesRowByRow = false;
+        yield return PageInParts.Draws;
+        while (isMissing)
+        {
+            yield return () => isMissing = _list is { } list && list.MakeMore(InAFrame);
+            yield return PageInParts.Draws;
+        }
+    }
+
+    /// <summary>What the rows show beside the people is another now.</summary>
+    /// <param name="only">Only beside this one.</param>
+    internal void Again(Id<Unit>? only = null)
+    {
+        foreach (PersonPaper paper in _papers)
+            if (only is null || paper.Person?.Unit == only) paper.Again();
     }
 
     internal void Pick(PersonView person)
@@ -101,6 +121,7 @@ internal sealed partial class PeopleList : VBoxContainer
             _list = State.IsCards
                 ? new(_kit, PersonCard.High, () => Made(new PersonCard(_kit, Pick)), (card, at) => Put((PersonCard)card, at), Line.Of("people/nobody")) { Columns = 2 }
                 : new(_kit, ListRow.High, () => Made(_row()), (row, at) => Put((ListRow)row, at), Line.Of("people/nobody")) { Gap = RowGap };
+            if (ComesRowByRow) _list.MakeMore(0);
             _list.SetAnchorsPreset(LayoutPreset.FullRect);
             _below.AddChild(_list);
             _below.MoveChild(_list, 0);

@@ -23,5 +23,6 @@ internal static class CaptivesTrial
         page.SetAnchorsPreset(Godot.Control.LayoutPreset.FullRect);
         open.Open(page, Layer.Page);
         company.Shows(page);
+        page.MakeNow();
     }
 }

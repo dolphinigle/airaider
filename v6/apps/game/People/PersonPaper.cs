@@ -49,9 +49,10 @@ internal abstract partial class PersonPaper : Pressable
 
     protected Rect2 StripPlace { set => (_strip.Position, _strip.Size) = (value.Position, value.Size); }
 
-    public void Show(PersonView person, SortBy sort, bool isPicked)
+    /// <param name="isOther">What it shows beside the person is another now.</param>
+    public void Show(PersonView person, SortBy sort, bool isPicked, bool isOther = false)
     {
-        if (person == Person && sort == Sort && isPicked == IsPicked) return;
+        if (!isOther && person == Person && sort == Sort && isPicked == IsPicked) return;
         (Person, Sort, IsPicked) = (person, sort, isPicked);
         _strip.Of = StripOf(person.Standing, person.Star);
         Tip = person.Stamp is { } stamp ? new(stamp.Why) : null;

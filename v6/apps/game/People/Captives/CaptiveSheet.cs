@@ -30,8 +30,7 @@ internal sealed partial class CaptiveSheet : LargePaper
     {
         if (of == _of) return;
         _of = of;
-        Show(of.Of.Who, SortBy.Level, isPicked: false);
-        Again();
+        Show(of.Of.Who, SortBy.Level, isPicked: false, isOther: true);
     }
 
     protected override void Lay(PersonView person)

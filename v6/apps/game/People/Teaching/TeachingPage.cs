@@ -15,18 +15,21 @@ namespace Misfits.Game.People.Teaching;
 /// The one screen for lessons in both buildings (concept-art.md, "The teaching screen"): everybody with what a lesson could bring them, the places along the
 /// foot, and at the right the lesson itself. On opening the best one is there already, so that one press begins it.
 /// </summary>
-internal sealed partial class TeachingPage : Control, IOpenPage
+internal sealed partial class TeachingPage : PageInParts
 {
     private const float Edge = 24, Above = 6;
     /// <summary>The opening order: whom a lesson brings most.</summary>
     public static readonly PeopleListState AtFirst = new(new([], new(SortKind.Gain)), IsCards: false);
 
+    private readonly KitTools _kit;
     private readonly Playing _playing;
-    private readonly TopBar _bar;
-    private readonly PeopleList _list;
+    private readonly Action<Goes> _goes;
+    private readonly Func<PeopleList> _makesList;
     private readonly Schools _schools;
-    private readonly LessonSheet _sheet;
     private readonly SignButton _close;
+    private PeopleList _list = null!;
+    private TopBar _bar = null!;
+    private LessonSheet _sheet = null!;
     private TeachingView? _shown;
     private LessonAsked? _asked;
 
@@ -35,37 +38,62 @@ internal sealed partial class TeachingPage : Control, IOpenPage
     /// <param name="asked">The lesson it opens with. None: the best.</param>
     public TeachingPage(KitTools kit, Playing playing, PeopleListState left, Action<PeopleListState> leaves, LessonAsked? asked, Action<Goes> goes, Action closes)
     {
-        (_playing, _asked) = (playing, asked);
-        _bar = new(kit, goes);
+        (_kit, _playing, _goes, _asked) = (kit, playing, goes, asked);
         _close = new(kit, "cross", Line.Of("kit/close"), closes);
-        _sheet = new(kit, Ask, command => _playing.Does(command));
         _schools = new(kit, lesson => Ask(new(lesson.Pupil.Unit, null)), Fill);
-        _list = new(kit, Picking.OfPupils, left, state =>
+        _makesList = () => new(kit, Picking.OfPupils, left, state =>
         {
             leaves(state);
             if (_list!.Picked is { } picked && picked.Unit != _asked?.Pupil) Ask(new(picked.Unit, null));
         }, () => new TeachingRow(kit, (person, wish) => Ask(new(person.Unit, wish)), () => _asked?.For))
         {
             KeepsPicked = true,
+            ComesRowByRow = true,
         };
     }
 
     internal PeopleList List => _list;
 
-    public override void _Ready()
+    protected override IEnumerable<Action> Parts(Func<FortPageView> fort)
     {
-        foreach (Control part in new Control[] { _list, _schools, _sheet, _close, _bar }) AddChild(part);
+        if (_playing.Game() is { } game)
+            foreach (Action ahead in game.TeachingAhead()) yield return ahead;
+        yield return () => _bar = new(_kit, _goes);
+        yield return () => _bar.Show(fort().Bar);
+        yield return () => _sheet = new(_kit, Ask, command => _playing.Does(command));
         Resized += Lay;
-        Lay();
+        yield return () => _list = _makesList();
+        yield return () => Put(_list);
+        yield return ShowPeople;
+        foreach (Action row in _list.RowByRow()) yield return row;
+        yield return () => Put(_schools);
+        yield return () => Put(_sheet);
+        yield return ShowLesson;
+        yield return Draws;
+        yield return () => Put(_close);
+        yield return () => Put(_bar);
+        yield return Draws;
         // Whoever it was opened for may stand far down.
-        Callable.From(_list.Reveal).CallDeferred();
+        yield return () => Callable.From(_list.Reveal).CallDeferred();
     }
 
     public override void _Draw() => DrawRect(new(Vector2.Zero, Size), Colours.Paper);
 
-    public void Show(FortPageView fort, Forecast? coming)
+    protected override void Fill(FortPageView fort, Forecast? coming)
     {
         _bar.Show(fort.Bar);
+        ShowPeople();
+        ShowLesson();
+    }
+
+    private void Put(Control part)
+    {
+        AddChild(part);
+        Lay();
+    }
+
+    private void ShowPeople()
+    {
         if (_playing.Game() is not { } game) return;
         TeachingView view = game.TeachingView();
         if (view != _shown) _list.Show(view.People);
@@ -74,21 +102,18 @@ internal sealed partial class TeachingPage : Control, IOpenPage
         if (_asked is not null && view.People.All(person => person.Unit != _asked.Pupil)) _asked = null;
         else if (_asked is not null && game.LessonOf(_asked.Pupil)?.Pupil == _asked.Pupil) _asked = new(_asked.Pupil, null);
         if (_asked is null && _list.Picked is { } first) _asked = new(first.Unit, null);
-        ShowLesson(game);
     }
-
-    public bool StepBack() => false;
 
     internal void Ask(LessonAsked asked)
     {
         _asked = asked;
-        if (_playing.Game() is { } game) ShowLesson(game);
+        ShowLesson();
         Callable.From(_list.Reveal).CallDeferred();
     }
 
-    private void ShowLesson(Reading game)
+    private void ShowLesson()
     {
-        if (_shown is null) return;
+        if (_shown is null || _playing.Game() is not { } game) return;
         if (_asked is { For: null }) _asked = _asked with { For = game.FirstWish(_asked.Pupil) };
         LessonCardView? card = _asked is null ? null : game.LessonCard(_asked);
         _sheet.Visible = card is not null;
@@ -96,7 +121,8 @@ internal sealed partial class TeachingPage : Control, IOpenPage
         if (card is null) return;
         _sheet.Show(card, _asked!);
         if (_shown.People.FirstOrDefault(person => person.Unit == _asked!.Pupil) is { } pupil) _list.Pick(pupil);
-        _list.Again();
+        // Only there it stands which lesson is asked for.
+        _list.Again(_asked!.Pupil);
     }
 
     /// <summary>The best lesson that could be given there.</summary>

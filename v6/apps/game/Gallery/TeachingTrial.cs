@@ -25,6 +25,7 @@ internal static class TeachingTrial
         page.SetAnchorsPreset(Godot.Control.LayoutPreset.FullRect);
         open.Open(page, Layer.Page);
         company.Shows(page);
+        page.MakeNow();
         if (asked is not null) page.Ask(asked);
 
         LessonAsked? Prepare(string how)

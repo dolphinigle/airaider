@@ -45,9 +45,8 @@ internal sealed partial class LessonSheet : LargePaper
         _card = card;
         MakeWays();
         MakeButtons();
-        Show(card.Pupil, SortBy.Level, isPicked: false);
         // The same pupil may have another lesson.
-        Again();
+        Show(card.Pupil, SortBy.Level, isPicked: false, isOther: true);
         _teachers.Show(card.Teachers.Count);
     }
 

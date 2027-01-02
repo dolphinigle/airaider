@@ -15,6 +15,7 @@ public sealed partial class ScrollList : Control
     private readonly Control _sight = new() { ClipContents = true, MouseFilter = MouseFilterEnum.Pass };
     private readonly Words _empty;
     private readonly Rail _rail;
+    private int _wanted, _most = int.MaxValue;
 
     /// <param name="make">One empty row.</param>
     /// <param name="fill">Puts what stands at a place into a row that may have held another.</param>
@@ -66,6 +67,16 @@ public sealed partial class ScrollList : Control
         ScrollTo(Math.Clamp(Place, top + _rowHigh - Size.Y, top));
     }
 
+    /// <summary>Only so many rows more, until all in sight are there.</summary>
+    /// <returns>Whether some are still missing.</returns>
+    public bool MakeMore(int most)
+    {
+        _most = _rows.Count + most;
+        LayOut();
+        if (most > 0 && _rows.Count == _wanted) _most = int.MaxValue;
+        return _rows.Count < _wanted;
+    }
+
     public override void _GuiInput(InputEvent happened)
     {
         if (happened is not InputEventMouseButton { Pressed: true, ButtonIndex: MouseButton.WheelUp or MouseButton.WheelDown } wheel || Farthest <= 0) return;
@@ -84,14 +95,15 @@ public sealed partial class ScrollList : Control
         (_rail.Position, _rail.Size) = (new(Size.X - Rail.Wide, 0), new(Rail.Wide, Size.Y));
         _empty.Size = Size;
         // One line more than fits, for the two that are half in sight.
-        int wanted = Math.Min(Count, ((int)(Size.Y / Each) + 2) * Columns);
-        while (_rows.Count < wanted)
+        _wanted = Math.Min(Count, ((int)(Size.Y / Each) + 2) * Columns);
+        int now = Math.Min(_wanted, _most);
+        while (_rows.Count < now)
         {
             Control row = _make();
             _sight.AddChild(row);
             _rows.Add((row, -1));
         }
-        while (_rows.Count > wanted)
+        while (_rows.Count > _wanted)
         {
             _rows[^1].Row.QueueFree();
             _rows.RemoveAt(_rows.Count - 1);
@@ -102,12 +114,13 @@ public sealed partial class ScrollList : Control
     private void PlaceRows()
     {
         if (_rows.Count == 0) return;
-        int first = Math.Clamp((int)(Place / Each) * Columns, 0, Math.Max(0, (Lines - (_rows.Count + Columns - 1) / Columns) * Columns));
+        int first = Math.Clamp((int)(Place / Each) * Columns, 0, Math.Max(0, (Lines - (_wanted + Columns - 1) / Columns) * Columns));
         float wide = (_sight.Size.X - (Columns - 1) * Gap) / Columns;
-        for (int at = first; at < first + _rows.Count; at++)
+        for (int at = first; at < first + _wanted; at++)
         {
             // Each place always comes to the same row, so while scrolling only the new ones are filled.
-            int own = at % _rows.Count;
+            int own = at % _wanted;
+            if (own >= _rows.Count) continue;
             (Control row, int holds) = _rows[own];
             row.Visible = at < Count;
             if (at >= Count) continue;

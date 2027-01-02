@@ -10,7 +10,8 @@ namespace Misfits.Game.Measure;
 internal sealed partial class FrameWork
 {
     /// <summary>In milliseconds: what the test's step asked for; what every piece does in every frame; laying out and drawing what changed; handing it to the graphics card.</summary>
-    internal readonly record struct Parts(double Asked, double Processed, double LaidOut, double Handed)
+    /// <param name="Cleaned">Of all that, how long everything stood still while .NET cleared its memory.</param>
+    internal readonly record struct Parts(double Asked, double Processed, double LaidOut, double Handed, double Cleaned)
     {
         public double All => Asked + Processed + LaidOut + Handed;
     }
@@ -18,17 +19,18 @@ internal sealed partial class FrameWork
     private readonly List<Parts> _frames = [];
     private readonly List<(double Own, double Card)> _drawn = [];
     private readonly double[] _at = new double[4];
+    private double _cleaned;
 
     public FrameWork(Node on)
     {
-        on.GetTree().ProcessFrame += () => _at[0] = Now();
+        on.GetTree().ProcessFrame += () => (_at[0], _cleaned) = (Now(), Cleaned());
         on.AddChild(new Mark(() => _at[1] = Now()) { ProcessPriority = int.MinValue });
         on.AddChild(new Mark(() => _at[2] = Now()) { ProcessPriority = int.MaxValue });
         RenderingServer.FramePreDraw += () => _at[3] = Now();
         Rid seen = on.GetViewport().GetViewportRid();
         RenderingServer.ViewportSetMeasureRenderTime(seen, true);
         RenderingServer.FramePostDraw += () => _drawn.Add((RenderingServer.ViewportGetMeasuredRenderTimeCpu(seen) + RenderingServer.GetFrameSetupTimeCpu(), RenderingServer.ViewportGetMeasuredRenderTimeGpu(seen)));
-        RenderingServer.FramePostDraw += () => _frames.Add(new(_at[1] - _at[0], _at[2] - _at[1], _at[3] - _at[2], Now() - _at[3]));
+        RenderingServer.FramePostDraw += () => _frames.Add(new(_at[1] - _at[0], _at[2] - _at[1], _at[3] - _at[2], Now() - _at[3], Cleaned() - _cleaned));
     }
 
     public void Begin()
@@ -53,7 +55,9 @@ internal sealed partial class FrameWork
 
     /// <summary>The frames that took too long, for whoever looks for the reason.</summary>
     public IEnumerable<string> Over(double most) => _frames.Index().Where(frame => frame.Item.All > most).Select(frame => string.Create(CultureInfo.InvariantCulture,
-        $"frame {frame.Index}: {frame.Item.All:0} ms (asked for {frame.Item.Asked:0}, every frame's {frame.Item.Processed:0}, laid out and drawn {frame.Item.LaidOut:0}, to the card {frame.Item.Handed:0})"));
+        $"frame {frame.Index}: {frame.Item.All:0} ms (asked for {frame.Item.Asked:0}, every frame's {frame.Item.Processed:0}, laid out and drawn {frame.Item.LaidOut:0}, to the card {frame.Item.Handed:0}; {frame.Item.Cleaned:0} of it clearing memory)"));
+
+    private static double Cleaned() => GC.GetTotalPauseDuration().TotalMilliseconds;
 
     private static double Now() => Stopwatch.GetTimestamp() * 1000.0 / Stopwatch.Frequency - Stood();
 

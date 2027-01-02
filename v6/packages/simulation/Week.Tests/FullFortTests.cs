@@ -5,6 +5,7 @@ using Misfits.Items;
 using Misfits.Quests;
 using Misfits.TestCompany;
 using Misfits.Testing;
+using Misfits.Training;
 using Misfits.Units;
 using Misfits.Vacation;
 using Misfits.Work;
@@ -31,6 +32,23 @@ public sealed class FullFortTests
             Assert.Equal(!upgrade.NeedsBlueprint || game.Now.Defs<Faction>().Any(faction => faction.Crown == upgrade.Building), game.Now.HasUpgrade(upgrade.Key)));
         Assert.All(game.Now.Defs<Faction>(), faction => Assert.True(game.Now.FavourOf(faction.Key) >= Amount.Of(1_000)));
         Assert.Empty(game.Now.WithoutBed(Standing.Merc).Concat(game.Now.WithoutBed(Standing.Thrall)));
+    }
+
+    /// <summary>It is found without counting everybody's weeks.</summary>
+    [Fact]
+    public void TheBestTeacherIsTheFirstOfAllWhoCouldTeach()
+    {
+        Reading now = FullFort.New().Now;
+        int found = 0;
+        foreach (Id<Unit> pupil in now.Company())
+            foreach ((Key<Skill> skill, OwnSkill own) in now.SkillsOf(pupil))
+                foreach (int? goal in new int?[] { null, own.Level + 1, own.Level + 4 })
+                {
+                    PossibleTeacher? best = now.BestTeacher(pupil, skill, goal);
+                    Assert.Equal(now.CouldTeach(pupil, skill, goal).FirstOrDefault(), best);
+                    if (best is not null) found++;
+                }
+        Assert.True(found > 100, $"{found} found");
     }
 
     [Fact]

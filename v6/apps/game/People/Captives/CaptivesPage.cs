@@ -15,17 +15,20 @@ namespace Misfits.Game.People.Captives;
 /// The captive list (concept-art.md): every captive in cards or rows, the newest first; at the right whoever is picked with all that can become of them; along the foot who
 /// leaves when the week ends. What people ask for stands there too, once there are requests (6.9).
 /// </summary>
-internal sealed partial class CaptivesPage : Control, IOpenPage
+internal sealed partial class CaptivesPage : PageInParts
 {
     private const float Edge = 24, FootHigh = 118;
     public static readonly PeopleListState AtFirst = new(new([], new(SortKind.Newest)));
 
+    private readonly KitTools _kit;
     private readonly Playing _playing;
-    private readonly TopBar _bar;
-    private readonly PeopleList _list;
-    private readonly CaptiveSheet _sheet;
+    private readonly Action<Goes> _goes;
+    private readonly Func<PeopleList> _makesList;
     private readonly LeavingRow _leaving;
     private readonly SignButton _close;
+    private PeopleList _list = null!;
+    private TopBar _bar = null!;
+    private CaptiveSheet _sheet = null!;
     private CaptivesView? _shown;
     private Dictionary<Id<Unit>, ObeyingView> _captives = [];
 
@@ -33,43 +36,68 @@ internal sealed partial class CaptivesPage : Control, IOpenPage
     /// <param name="leaves">Keeps how it is now.</param>
     public CaptivesPage(KitTools kit, Playing playing, PeopleListState left, Action<PeopleListState> leaves, Action<Goes> goes, Action closes)
     {
-        _playing = playing;
-        _bar = new(kit, goes);
+        (_kit, _playing, _goes) = (kit, playing, goes);
         _close = new(kit, "cross", Line.Of("kit/close"), closes);
-        _sheet = new(kit, Do, playing.Teaches);
         _leaving = new(kit);
-        _list = new(kit, Picking.OfCaptives, left, state =>
+        _makesList = () => new(kit, Picking.OfCaptives, left, state =>
         {
             leaves(state);
             ShowPicked();
-        }, () => new CaptiveRow(kit, person => _list!.Pick(person), unit => _captives.GetValueOrDefault(unit), Do, () => goes(Goes.Quests)), hasCards: true);
+        }, () => new CaptiveRow(kit, person => _list!.Pick(person), unit => _captives.GetValueOrDefault(unit), Do, () => goes(Goes.Quests)), hasCards: true)
+        {
+            ComesRowByRow = true,
+        };
     }
 
     internal PeopleList List => _list;
 
-    public override void _Ready()
+    protected override IEnumerable<Action> Parts(Func<FortPageView> fort)
     {
-        foreach (Control part in new Control[] { _list, _leaving, _sheet, _close, _bar }) AddChild(part);
+        if (_playing.Game() is { } game)
+            foreach (Action ahead in game.CaptivesAhead()) yield return ahead;
+        yield return () => _bar = new(_kit, _goes);
+        yield return () => _bar.Show(fort().Bar);
+        yield return () => _sheet = new(_kit, Do, _playing.Teaches);
         Resized += Lay;
-        Lay();
+        yield return () => _list = _makesList();
+        yield return () => Put(_list);
+        yield return () => ShowList();
+        foreach (Action row in _list.RowByRow()) yield return row;
+        yield return () => Put(_leaving);
+        yield return () => Put(_sheet);
+        yield return ShowPicked;
+        yield return Draws;
+        yield return () => Put(_close);
+        yield return () => Put(_bar);
+        yield return Draws;
     }
 
     public override void _Draw() => DrawRect(new(Vector2.Zero, Size), Colours.Paper);
 
-    public void Show(FortPageView fort, Forecast? coming)
+    protected override void Fill(FortPageView fort, Forecast? coming)
     {
         _bar.Show(fort.Bar);
-        if (_playing.Game()?.CaptivesView() is not { } view || view == _shown) return;
+        if (ShowList()) ShowPicked();
+    }
+
+    private void Put(Control part)
+    {
+        AddChild(part);
+        Lay();
+    }
+
+    /// <returns>Whether anything has changed.</returns>
+    private bool ShowList()
+    {
+        if (_playing.Game()?.CaptivesView() is not { } view || view == _shown) return false;
         _shown = view;
         _captives = view.Captives.ToDictionary(one => one.Who.Unit);
         _list.Show(view.Captives.Select(one => one.Who).ToSeq());
         // A mark changes nothing about the person, only the button beside them.
         _list.Again();
         _leaving.Show(view);
-        ShowPicked();
+        return true;
     }
-
-    public bool StepBack() => false;
 
     private void Do(Command does) => _playing.Does(does);
 
