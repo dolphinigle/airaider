@@ -674,6 +674,7 @@ Of 1920 x 1080:
 
 Playable: [The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7), tabs "Building tree" and "Built" (E-0685 `mock/play/`: places, lines and labels in `game.js` `TREE`, `LINES`, `LABEL`; what opens what in `data.js`, corrected from v5 by points 2798 and 2802).
 
+- **A building added, taken away or moved on the tree: the woodcut ground is drawn anew by Codex round the new layout** (pt 4620), never cut or patched: E-0807 `tree_mock.py e --plain` (the layout from the game's `TreePlan.cs`), `draw.sh tree-whole-<n>`, `tree_take.py <n>`.
 - **The sign's colour is its state** (pts 2818, 4438): built = full colour with its tier in a round seal (big Roman numeral, the tier's colour); can be built = full colour, no seal, also while something for it is still lacking; closed = clearly pale, like an old washed-out photograph, its name still crisp. No number, banner or padlock on a sign, no legend (pt 2813). The game tints one picture. **What a closed building needs stands in the panel at the right,** where the Build button would be: "Opens at 25 Prestige", or which building comes first.
 - **The first day:** `screens/build-2-building-tree-day-one.jpg` (pt 4438) has the newest look of signs, woodcuts and panel; the places, lines and names stay those of the layout mock (the painting misspells Training Hall).
 - **The picked sign** lies on a small raised paper card and its panel is open at the right; it is no fourth state.

@@ -2,7 +2,8 @@
 import sys,json,re; from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageChops; import numpy as np; from scipy import ndimage as nd
 import tree_ground as T; k=sys.argv[1]; K=2; W,H=1458*K,1034*K; G='/mnt/work/airaider/1/v6/'; S='/tmp/claude-1000/s/747436405137/scratchpad/'; PAPER=(244,234,212)
 import os; os.makedirs('raw/final',exist_ok=True)
-g=Image.open(f'raw/pics/tree-ground-{k}.png').convert('RGB').resize((W,H),Image.LANCZOS); m=Image.open('raw/tree-mask.png')
+PLAIN='--plain' in sys.argv; WHOLE='--whole' in sys.argv or PLAIN
+g=Image.new('RGB',(W,H),PAPER) if PLAIN else Image.open(f'raw/pics/tree-ground-{k}.png').convert('RGB').resize((W,H),Image.LANCZOS); m=Image.open('raw/tree-mask.png')
 a=np.asarray(g).astype(float); M=np.asarray(m)>128; pap=np.median(a[M],axis=0); print('its paper',pap,'clean share of the clearings',round(float((np.abs(a[M]-pap).max(1)<22).mean()),3)); a=(a*(np.array(PAPER)/pap)).clip(0,255)
 # only what really touches a sign, a name or a line goes; whole painted leaves beside them stay. Where something must be cut, its new edge gets the woodcut's own dark line
 st=Image.new('L',(W,H),0); ds=ImageDraw.Draw(st); N0=json.load(open(G+'content/text/en/fort/buildings.json'))
@@ -14,7 +15,7 @@ sm=np.asarray(st)>128; dist=nd.distance_transform_edt(~sm)-nd.distance_transform
 ink=np.abs(a-np.array(PAPER)).max(2)>34; l,c_=nd.label(ink&~cut); sz=np.bincount(l.ravel()); small=sz<260*K; small[0]=False; crumbs=small[l]
 gone=cut|crumbs; print('cut away of the ink',round(float((ink&cut).sum()/ink.sum()),3)); fill=nd.binary_opening(ink,iterations=3)
 edge=nd.binary_dilation(cut,iterations=round(1.6*K))&~cut&nd.binary_closing(fill,iterations=3)&~crumbs
-al=nd.gaussian_filter(gone.astype(float),.7)[...,None]; a=a*(1-al)+np.array(PAPER)*al; e=nd.gaussian_filter(edge.astype(float),.6)[...,None]; a=a*(1-e)+np.array([43,23,18])*e; g=Image.fromarray(a.clip(0,255).astype('u1')); g.save(f'raw/final/tree-ground-{k}.webp',quality=92)
+al=nd.gaussian_filter(gone.astype(float),.7)[...,None]; a=a*(1-al)+np.array(PAPER)*al; e=nd.gaussian_filter(edge.astype(float),.6)[...,None]; a=a*(1-e)+np.array([43,23,18])*e; g=g if WHOLE else Image.fromarray(a.clip(0,255).astype('u1')); PLAIN or g.save(f'raw/final/tree-ground-{k}.webp',quality=92)
 if '--ground' in sys.argv: sys.exit()
 src=open(G+'apps/game/Fort/Page/Tree/TreePlan.cs').read(); FAM=dict(Morale='8a5a00',Farmland='3f6b26',Industry='8a4320',Prestige='6d3c86',Quests='2c568a',Thralls='7a2620',Others='3f3d42')
 of={}; 
@@ -42,7 +43,6 @@ def dash(a,b,w,f):
         if s<1: d.line([(a[0]+(b[0]-a[0])*s,a[1]+(b[1]-a[1])*s),(a[0]+(b[0]-a[0])*e,a[1]+(b[1]-a[1])*e)],fill=f,width=w)
 # plain lines (point 4587): the family's colour; still shut: dashes
 order=sorted(segs,key=lambda s:s[3]); w=5*K
-for a_,b_,col,op in order: d.line([z(a_),z(b_)],fill=PAPER,width=w+6*K)  # a cream edge, so that no line gets lost in the woodcut
 for a_,b_,col,op in order:
     a1,b1=z(a_),z(b_); f=rgb(col)
     if op: d.line([a1,b1],fill=f,width=w); [d.ellipse((p[0]-w/2,p[1]-w/2,p[0]+w/2,p[1]+w/2),fill=f) for p in (a1,b1)]
@@ -59,11 +59,13 @@ for n,(x,y) in T.P.items():
     im=Image.open(CUT+I['buildings/'+n]+'.webp').convert('RGBA'); im.thumbnail((92*K,92*K),Image.LANCZOS)
     if n in SHUT: q=np.asarray(im).astype(float).copy(); gr=(q[...,:3]@[.3,.59,.11])/255; t=np.clip((gr-.04)/.76,0,1); t=(t*t*(3-2*t))[...,None]; q[...,:3]=(np.array([.71,.6,.46])*(1-t)+np.array([.96,.91,.81])*t)*255; im=Image.fromarray(q.astype('u1'))
     c.alpha_composite(im,(int(x*K-im.width/2),int((y-48+2)*K)))
-    txt=N[n]['tier-%d'%BUILT.get(n,1)]; s=18; fo=font(s,800 if n in BUILT else 700)
-    while d.textlength(txt,font=fo)>120*K and s>12: s-=1; fo=font(s,800 if n in BUILT else 700)
-    wd=d.textlength(txt,font=fo); d.rectangle((x*K-wd/2-4*K,(y+46)*K,x*K+wd/2+4*K,(y+72)*K),fill=PAPER); d.text((x*K,(y+59)*K),txt,font=fo,fill=(47,29,19),anchor='mm')
+    txt=N[n]['tier-%d'%BUILT.get(n,1)]; s=18; fo=font(s,900)
+    while d.textlength(txt,font=fo)>120*K and s>12: s-=1; fo=font(s,900)
+    d.text((x*K,(y+59)*K),txt,font=fo,fill=(47,29,19),anchor='mm')
     if n in BUILT:
         t=BUILT[n]; cx,cy=(x+61-25)*K,(y-48-4+23)*K; r=20*K; d.ellipse((cx-r,cy-r,cx+r,cy+r),fill=(43,23,18)); d.ellipse((cx-r+2*K,cy-r+2*K,cx+r-2*K,cy+r-2*K),fill=rgb(TIER[t-1])); d.ellipse((cx-r+5*K,cy-r+5*K,cx+r-5*K,cy+r-5*K),outline=(245,225,170),width=K); d.text((cx,cy),['I','II','III','IV'][t-1],font=font(18,800),fill=(253,240,210),anchor='mm')
-for f,x,y,w,h in re.findall(r'BuildFamily\.(\w+)\] = new\((\d+), (\d+), (\d+), (\d+)\)',src): d.text(((int(x)+6)*K,(int(y)+28)*K),f,font=font(38,900),fill=rgb(FAM[f]),anchor='lm',stroke_width=5*K,stroke_fill=(255,255,255))
+for f,x,y,w,h in re.findall(r'BuildFamily\.(\w+)\] = new\((\d+), (\d+), (\d+), (\d+)\)',src): d.text(((int(x)+6)*K,(int(y)+28)*K),f,font=font(38,900),fill=rgb(FAM[f]),anchor='lm',stroke_width=round(.6*K),stroke_fill=rgb(FAM[f]))
 shot=Image.open(S+'tree/fort-build-tree.png').convert('RGB'); fl=shot.crop((726-106,46+500-78,726+106,46+500+78)).resize((212*K,156*K),Image.LANCZOS); q=np.asarray(fl).astype(float); mk=nd.binary_fill_holes(nd.binary_opening(np.abs(q-q[2,2]).max(2)>46,iterations=2)); l,_=nd.label(mk); mk=l==np.bincount(l[l>0]).argmax(); fl.putalpha(Image.fromarray((mk*255).astype('u1')).filter(ImageFilter.GaussianBlur(1))); c.alpha_composite(fl,((726-106)*K,(500-78)*K))
-page=c.convert('RGB').resize((1458,1034),Image.LANCZOS); shot.paste(page,(0,46)); shot.save(f'raw/final/tree-mock-{k}.png'); print('ok')
+page=c.convert('RGB').resize((1458,1034),Image.LANCZOS)
+if PLAIN: page.resize((1536,1089),Image.LANCZOS).save('raw/ref/tree-layout.png'); print('layout'); sys.exit()
+shot.paste(page,(0,46)); shot.save(f'raw/final/tree-mock-{k}.png'); print('ok')
