@@ -33,8 +33,9 @@ internal static partial class TopicPopups
         private PopupOf Of(Topic one)
         {
             TopicView view = ways.Asks(one);
-            Key<BuildingKind>? building = one switch { Topic.OfBuilding of => of.Building, Topic.OfNeed of => ways.ServedBy(of.Need).Building, Topic.OfUpgrade of => ways.Upgrade(of.Upgrade).Building, _ => null };
-            return new(TopicSigns.CarvingOf(one, building), view.Name, view.Kind)
+            Key<BuildingKind>? building = one switch { Topic.OfBuilding of => of.Building, Topic.OfNeed of => ways.ServedBy(of.Need).Building, Topic.OfUpgrade of => ways.Upgrade(of.Upgrade).Building, Topic.OfBattleItem => new("arsenal"), _ => null };
+            int? tier = building is { } whose ? ways.Asks(new Topic.OfBuilding(whose)).Tier : null;
+            return new(TopicSigns.Carved(one, building, tier), view.Name, view.Kind)
             {
                 Wide = one is Topic.OfBuilding ? WideBuilding : Wide,
                 Tier = view.Tier,
@@ -50,10 +51,10 @@ internal static partial class TopicPopups
                 ToPage = one switch
                 {
                     Topic.OfBuilding of when view.Tier is not null => (Line.Of("things/open-building", ("building", view.Name)), () => ways.Inside(of.Building)),
-                    Topic.OfUpgrade when building is { } at && ways.Asks(new Topic.OfBuilding(at)).Tier is not null => (Line.Of("things/to-the-building"), () => ways.Inside(at)),
+                    Topic.OfUpgrade when building is { } at && tier is not null => (Line.Of("things/to-the-building"), () => ways.Inside(at)),
                     Topic.OfRelic => (Line.Of("things/to-relics"), () => ways.Go(Goes.Relics)),
                     Topic.OfItem => (Line.Of("things/to-inventory"), () => ways.Go(Goes.Inventory)),
-                    Topic.OfNeed of => ways.ServedBy(of.Need).Whose is var whose && whose == Units.Standing.Merc ? (Line.Of("things/to-morale"), () => ways.Spirits(whose)) : (Line.Of("things/to-terror"), () => ways.Spirits(whose)),
+                    Topic.OfNeed of => ways.ServedBy(of.Need).Whose is var served && served == Units.Standing.Merc ? (Line.Of("things/to-morale"), () => ways.Spirits(served)) : (Line.Of("things/to-terror"), () => ways.Spirits(served)),
                     _ => null,
                 },
             };

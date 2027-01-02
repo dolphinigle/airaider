@@ -66,4 +66,13 @@ public sealed partial class Carving : Control
 }
 
 /// <summary>Which carving: a file may hold several strips side by side, one for each colour.</summary>
-public readonly record struct CarvingOf(string Key, int Column = 0, int Columns = 1);
+public readonly record struct CarvingOf(string Key, int Column = 0, int Columns = 1)
+{
+    private const int Tiers = 6;
+
+    /// <param name="tier">None: it doesn't stand yet, so it has the look of its first.</param>
+    public static CarvingOf Building(string building, int? tier) => new($"carvings/buildings/{building}", (tier ?? 1) - 1, Tiers);
+
+    /// <summary>That of a kind of thing in its popup: "trait".</summary>
+    public static CarvingOf Popup(string kind) => new($"carvings/popups/{kind}");
+}

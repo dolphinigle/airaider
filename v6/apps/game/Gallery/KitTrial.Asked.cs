@@ -34,8 +34,16 @@ internal sealed partial class KitTrial
         Must(All<ThingPopup>().Count() == 1 && All<FactRow>().All(fact => !facts.Contains(fact)), "what is pressed inside it opens in its place");
         await Key(Godot.Key.Escape);
         Must(!All<ThingPopup>().Any() && All<PersonPopup>().Any(), "Escape closes all of it, and the person is still there");
+        Seq<PersonView> people = game.Reading!.Roster();
+        await Click(Middle(All<PersonPopup>().Single().GetChildren().OfType<WordButton>().Single()));
+        await Settle(40);
+        PersonPage page = All<PersonPage>().Single();
+        Must(!All<PersonPopup>().Any() && page.Page?.Who.Unit == people[0].Unit, "its button leads to their own page");
+        await Key(Godot.Key.Right);
+        await Settle(20);
+        Must(page.Page?.Who.Unit == people[1].Unit, "an arrow key turns to the next", page.Page?.Who.Name);
         await Key(Godot.Key.Escape);
-        Must(open.IsGroundOnTop, "and then the person");
+        Must(open.IsGroundOnTop, "and Escape leads back");
 
         IEnumerable<T> All<T>() where T : Node => open.FindChildren("*", owned: false).OfType<T>();
     }

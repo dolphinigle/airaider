@@ -23,6 +23,7 @@
   "recovering": "{weeks} wk to recover, work {lost}",
   "recovers": "Weeks to recover: {weeks}",
   "relic": "Relic",
+  "no-relic": "No relic",
   "price": "Price on the Captive Market",
   "obeys": "Obeys",
   "waits": "Waits for training",
@@ -39,6 +40,15 @@
   "only": "Show only one trait or people",
   "everybody": "Everybody",
   "open": "Open",
+  "open-page": "Open page",
+  "teach": "Teach",
+  "asks": {
+    "dismiss": "Dismiss {name}?",
+    "retire": "Let {name} retire?",
+    "let-go": "Let {name} go?",
+    "leaves-for-good": "They leave the company for good.",
+    "keep": "Keep them"
+  },
   "gold": "{gold}",
   "sell": "Sell",
   "sell-when-trained": "Sell when trained",

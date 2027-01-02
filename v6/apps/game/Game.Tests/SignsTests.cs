@@ -47,6 +47,19 @@ public sealed class SignsTests
         Assert.Equal([], used.Except(drawn));
     }
 
+    /// <summary>The woodcut behind somebody's own page (D-1103 point 4241).</summary>
+    [Fact]
+    public void EverybodyHasADrawingOnTheirPaper()
+    {
+        string folder = Path.Combine(TestGame.Folder, "..", "..", "..", "assets", "v6", "paper-drawings");
+        if (!Directory.Exists(folder)) return; // The pictures have a repo of their own, which a builder may not have.
+        HashSet<string> drawn = [.. Directory.EnumerateFiles(folder, "*.webp", SearchOption.AllDirectories).Select(file => Path.GetRelativePath(folder, file)[..^5].Replace('\\', '/'))];
+        Reading reading = new TestGame(GameModules.All()).Now;
+        string[] does = [.. reading.Defs<Style>().Select(style => Signs.DrawingOf(style.Key, default)), .. reading.Defs<Skill>().Where(skill => skill.Group != SkillGroup.Combat).Select(skill => Signs.DrawingOf(null, skill.Key))];
+        string[] who = [.. from people in reading.Defs<Units.People>() from gender in Enum.GetValues<Gender>() select Signs.DrawingOf(people.Key, gender)];
+        Assert.Equal([], (from one in who from doing in does select $"{one}/{doing}").Except(drawn));
+    }
+
     [Fact]
     public void EveryKindOfEnemyHasItsPicture()
     {

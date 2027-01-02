@@ -342,7 +342,7 @@ internal sealed partial class KitTrial(Node on, KitTools kit, OpenThings open, s
 
     private async Task PopupGoesBack()
     {
-        PopupOf One(Line name) => new("popups/trait", name, Line.Of("menu/title"));
+        PopupOf One(Line name) => new(CarvingOf.Popup("trait"), name, Line.Of("menu/title"));
         ThingPopup popup = ThingPopup.Open(kit, open, One(Line.Of("menu/save")));
         popup.Show(One(Line.Of("menu/load")));
         await Settle();

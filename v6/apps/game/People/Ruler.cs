@@ -44,5 +44,21 @@ public sealed partial class Ruler : Control
         on.DrawRect(where, Colours.Ink, false, 2);
     }
 
+    /// <summary>The same as a carved ruler with ornamented ends, for a page that has the room (ui-language.md, "v6: every progress bar is a woodcut").</summary>
+    /// <param name="where">The ruler itself; its ends stand out a little above and below.</param>
+    internal static void Carve(CanvasItem on, Rect2 where, Share full, Color ink)
+    {
+        // Measured on the drawing: the ruler between its two ends, and its empty field.
+        const float End = 190, Top = 31, Foot = 138, FieldLeft = 124, FieldTop = 58, FieldFoot = 110;
+        Texture2D ruler = Printed.Of("ruler");
+        float scale = where.Size.Y / (Foot - Top), end = End * scale, above = where.Position.Y - Top * scale, high = ruler.GetHeight() * scale;
+        foreach ((float from, float wide, float left, float cut) in new[] { (0, end, 0, End), (end, where.Size.X - 2 * end, End, ruler.GetWidth() - 2 * End), (where.Size.X - end, end, ruler.GetWidth() - End, End) })
+            on.DrawTextureRectRegion(ruler, new(where.Position.X + from, above, wide, high), new(left, 0, cut, ruler.GetHeight()));
+        Rect2 field = new(where.Position.X + FieldLeft * scale, above + FieldTop * scale, where.Size.X - 2 * FieldLeft * scale, (FieldFoot - FieldTop) * scale);
+        Rect2 inked = new(field.Position, field.Size.X * PartOf(full), field.Size.Y);
+        on.DrawRect(inked, ink);
+        on.DrawRect(new(inked.Position, inked.Size.X, inked.Size.Y * .3f), Colours.Card with { A = .22f });
+    }
+
     private static float PartOf(Share share) => Math.Clamp((float)share.Parts / Share.Whole, 0, 1);
 }

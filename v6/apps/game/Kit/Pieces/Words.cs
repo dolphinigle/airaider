@@ -28,6 +28,8 @@ public sealed partial class Words : Control
     public Words(KitTools kit, Line line, TextSize size = TextSize.Plain, Weight weight = Weight.Plain) : this(kit.Book.Say(line), size, weight) { }
 
     public Color Ink { get; set { field = value; QueueRedraw(); } } = Colours.Ink;
+    /// <summary>Soft light behind the letters, in the colour of the paper, where they lie over a woodcut (D-1103 point 2683).</summary>
+    public Color? Glow { get; init; }
     public HorizontalAlignment Align { get; init; } = HorizontalAlignment.Left;
     /// <summary>Takes as many lines as it needs. Otherwise it wants one line and as much room as that needs.</summary>
     public bool Wraps { get; init; }
@@ -98,6 +100,12 @@ public sealed partial class Words : Control
     public override void _Draw()
     {
         float down = Wraps ? 0 : (Size.Y - _set.GetSize().Y) / 2;
+        if (Glow is { } glow)
+        {
+            // Two, one over the other: the edge is soft.
+            _set.DrawOutline(GetCanvasItem(), new(0, MathF.Max(0, down)), 16, glow with { A = .45f });
+            _set.DrawOutline(GetCanvasItem(), new(0, MathF.Max(0, down)), 8, glow with { A = .9f });
+        }
         if (Written >= 1) _set.Draw(GetCanvasItem(), new(0, MathF.Max(0, down)), Ink);
         else Write(MathF.Max(0, down));
     }
