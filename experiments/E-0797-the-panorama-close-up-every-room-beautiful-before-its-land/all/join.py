@@ -37,8 +37,10 @@ class Job:
         if (getattr(s,'l',''),n[0]) in(('riverlands','f'),('riverlands','m'),('jungle','f'),('jungle','m')): import bowl; c=bowl.unpink(c,al,90 if s.l=='jungle' else 16)   # the background's pink that hung in the leaves
         d=.12
         if n[0] in OWN.get((s.l,s.s),''): return c,al
-        if n[0] in 'mf' and s.s!='summer' and s.l in('savanna','waterside'):   # the background's purple in the thin grass along the edge: no purple there (the designer on the Savanna)
-            m=np.clip((c[...,2]-c[...,1]*1.02)/.08,0,1)*np.clip((c[...,0]-c[...,1]*.98)/.06,0,1)*(maximum_filter1d(maximum_filter1d((al<.5).astype('uint8'),91,0),91,1)>0); l_=c@np.array([.3,.59,.11],np.float32); w_=np.array([1.06,1.,.9],np.float32) if s.s!='winter' else np.array([1.0,1.,1.02],np.float32); c=c*(1-m[...,None])+(l_[...,None]*w_).clip(0,1)*m[...,None]
+        if n[0] in 'mf' and s.s!='summer' and s.l in('savanna','waterside','wasteland'):   # the background's purple in the thin grass along the edge: no purple there (the designer on the Savanna)
+            m=np.clip((c[...,2]-c[...,1]*1.02)/.08,0,1)*np.clip((c[...,0]-c[...,1]*.98)/.06,0,1)*(maximum_filter1d(maximum_filter1d((al<.5).astype('uint8'),91,0),91,1)>0); l_=c@np.array([.3,.59,.11],np.float32); w_=np.array([1.06,1.,.9],np.float32) if s.s!='winter' else np.array([1.0,1.,1.02],np.float32);
+            if s.l=='wasteland': q_=(al>.97)&(maximum_filter1d((al<.5).astype('uint8'),401,0)==0); w_=np.median(c[q_][::97],0) if q_.sum()>9999 else np.array([.5,.5,.52]); w_=(w_/max(float(w_@np.array([.3,.59,.11])),.05)).astype('float32')   # the grey of the stone further down
+            c=c*(1-m[...,None])+(l_[...,None]*w_).clip(0,1)*m[...,None]
         if n[0]=='f' and s.s=='winter':   # bare trees: no loose flakes in the air, and no darker than they were drawn (the old ones were black)
             R,k=label(al>.25); z=np.bincount(R.ravel()); edge=set(np.concatenate([R[0],R[-1],R[:,0],R[:,-1]])); al=al*~np.isin(R,[g for g in range(1,k+1) if z[g]<2500 and g not in edge]); al=np.where((al<=.25)&(G((R>0).astype(np.float32),2)<.05),0,al).astype(np.float32); d=.03 if s.l=='marsh' else d
         return np.clip(c+np.clip(low(q,qa)-low(c,al),-d,.12),0,1),al
