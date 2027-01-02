@@ -20,7 +20,7 @@ def drawn(m):
 def pieces(r): return [r['pieces'][k] for k in ('big', 'tall', 'mid', 'low')] + drawn(r['movement'])
 def text(r):
     P = pieces(r); a, b = P[:3], P[3:]; L = [f'{i}. {row}, {i - off} of {n} from the left{", the largest piece" if i == 1 else ""}: {p}.' for row, ps, off in (('upper row', a, 0), ('lower row', b, 3)) for n in [len(ps)] for i, p in enumerate(ps, off + 1)]
-    plain = 'Every roof, spire and gravestone ends in a plain round knob or a plain round top; there is no cross anywhere.\n\n' if re.search(r'church|chapel|cathedral|abbey|monastery|grave|coffin|tomb|spire|nun|bell tower', r['concept'] + ' '.join(P)) else ''
+    plain = 'Every roof, spire, shrine and gravestone ends in a plain round knob or a plain round top, and shields and banners bear plain stripes or halves; there is no cross anywhere.\n\n' if re.search(r'church|chapel|cathedral|abbey|monastery|grave|coffin|tomb|spire|nun|bell tower|shrine|temple|altar|shield|pillar|priest|monk|saint|crusade|knight|tower|pagoda|gold|crown|throne|castle|palace|manor|grand house|plague', r['concept'] + ' '.join(P)) else ''
     style = STYLE; more = [w for w in ('plum', 'pink') if re.search(rf'\b{w}\b', ' '.join(P))]
     if more: style = style.replace('cream, dark brown.', f"cream, dark brown, {' and '.join(more)}.")
     c = r['concept'].rstrip('.'); c = c if re.match(r"(Rich|Old|Dark) ", c) is None else c; c = c[0].lower() + c[1:]

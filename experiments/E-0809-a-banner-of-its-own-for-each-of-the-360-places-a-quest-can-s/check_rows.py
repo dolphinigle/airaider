@@ -18,16 +18,18 @@ def place(p, now, sizes):
     hi = val(p, 'high', 1, now, st); px, py = p.get('pivot', [.5, .5]); t = val(p, 'turn', 0, now, st); x = p['x'] + val(p, 'x', 0, now, st); y = p['y'] + val(p, 'y', 0, now, st) - (H * z / 2 if p.get('isOnFoot') else 0); qx, qy = x + (px - .5) * W * z, y + (py - .5) * H * z
     dx, dy = (.5 - px) * W * z * (-1 if p.get('isTurnedRound') else 1), (.5 - py) * H * z * hi; c, s = math.cos(t), math.sin(t); return n, qx + dx * c - dy * s, qy + dx * s + dy * c, W * z, H * z * hi, t, al
 def box(q): _, x, y, w, h, t, _ = q; c, s = abs(math.cos(t)), abs(math.sin(t)); a, b = (w * c + h * s) / 2, (w * s + h * c) / 2; return x - a, y - b, x + a, y + b
-def bounds(row, sizes, kind):
+def bounds(row, sizes, kind, reach=None):
     """The worst place where something goes over an end, into the interface or shows its foot (pieces that stand)."""
     bad = {}; T = V.tops(kind)
     for i, p in enumerate(row['pieces']):
         for now in np.arange(p.get('from', 0) + .36, min(3.3, p.get('until', 9)), 1 / 12):
             q = place(p, now, sizes)
             if not q or q[6] < .3: continue
-            x0, y0, x1, y1 = box(q); k = .88  # the corners of a turned box are empty
+            x0, y0, x1, y1 = box(q)
+            if reach and any(m['what'] == 'turn' and abs(m['by']) > 1 for m in p.get('moves', [])) and p.get('pivot', [.5, .5]) == [.5, .5]: r = reach(q[0]) * q[4] / 2; x0, y0, x1, y1 = max(x0, q[1] - r), max(y0, q[2] - r), min(x1, q[1] + r), min(y1, q[2] + r)
+            k = .88  # the corners of a turned box are empty
             for what, by in (('left', V.LEFT - x0), ('right', x1 - V.RIGHT), ('interface', V.HIGH - 1 - y0)):
-                if abs(q[5]) > .25: by -= (1 - k) * max(q[3], q[4]) / 2
+                if abs(q[5]) > .25 and not (reach and q[3] < 1.35 * q[4] < 1.9 * q[3]): by -= (1 - k) * max(q[3], q[4]) / 2
                 if by > 9 and by > bad.get((what, q[0]), (0,))[0]: bad[what, q[0]] = (round(by), round(float(now), 2))
     return bad
 def picture(n, path):

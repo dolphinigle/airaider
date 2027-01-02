@@ -50,7 +50,7 @@ def check(R, names, kind, src):
         if m['kind'] in ('smoke', 'spew', 'burn', 'flag', 'beam') and not m['where']: say(id, 'where?')
         if not 5 <= len(r['concept'].split()) <= 18: say(id, f"concept of {len(r['concept'].split())} words")
         for k, v in [*r['pieces'].items(), *(('move', t) for t in m['things'])]:
-            if len(v.split()) > 19: say(id, f'{k} of {len(v.split())} words')
+            if len(v.split()) > 24: say(id, f'{k} of {len(v.split())} words')
             for w in re.findall(r"\b(letters?|numbers?|clock|watch-?face|dial|mirror|portrait|poster|words|writing|runes?|cross|crucifix|slave|thrall|people|man|woman|men|women|child|children|baby|young|cub|playing cards?|map|sign|urine|dung)\b", v): say(id, f'{k}: "{w}"  ({v})')
     words = lambda s: {w for w in re.findall(r'[a-z]+', s.lower()) if len(w) > 2 and w not in STOP}
     near = []

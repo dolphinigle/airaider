@@ -684,5 +684,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0806](E-0806-the-six-mercenaries-of-the-logo-and-the-title-screen-in-the-/) | the six mercenaries of the logo and the title screen, in the cast | lab | done | "yes: all six accepted (points 4583, 4617), finished and on folder 1's pack list" | 2027-01-02 |
 | [E-0807](E-0807-painted-blank-pieces-for-the-real-screens-name-field-buttons/) | Painted blank pieces for the real screens: name field, buttons, picked card, frames, dye pot, arrow, slider, pennants | lab | running |  | 2027-01-02 |
 | [E-0808](E-0808-the-ai-server-s-texts-twenty-samples-of-v6-s-recipes-on-luna/) | The AI server's texts: twenty samples of v6's recipes on Luna for the designer | lab | done | yes, after mends; recipes card 5, thrall-words 3, nickname 2, quest-talk 3 | 2027-01-02 |
-| [E-0809](E-0809-a-banner-of-its-own-for-each-of-the-360-places-a-quest-can-s/) | A banner of its own for each of the 360 places a quest can start at | lab | running |  | 2027-01-02 |
+| [E-0809](E-0809-a-banner-of-its-own-for-each-of-the-360-places-a-quest-can-s/) | A banner of its own for each of the 360 places a quest can start at | lab | done | Yes. All 360 are drawn, moving and packed for the game; not yet built in. | 2027-01-02 |
 <!-- index:end -->

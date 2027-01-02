@@ -708,7 +708,7 @@
   "about": "A bleak rock in a stormy sea, with grey cell blocks, a landing stage and a watchtower.",
   "kind": "castle",
   "concept": "Grey cell blocks on a bleak rock in a stormy sea.",
-  "artConcept": "Grey cell blocks with small barred windows on a bleak rock; a round stone watchtower; a jagged black sea rock; a long dark blue wave. What moves: a jagged pale yellow bolt of lightning flashes twice.",
+  "artConcept": "A long plain grey stone house with a flat roof and three rows of small barred windows, on a bare rock; a round stone watchtower; a jagged black sea rock; a long dark blue wave. What moves: a jagged pale yellow bolt of lightning flashes twice.",
   "moves": "A jagged pale yellow bolt of lightning flashes twice",
   "movement": {
    "kind": "flash",
@@ -720,7 +720,7 @@
    ]
   },
   "pieces": {
-   "big": "grey cell blocks with small barred windows on a bleak rock",
+   "big": "a long plain grey stone house with a flat roof and three rows of small barred windows, on a bare rock",
    "tall": "a round stone watchtower",
    "mid": "a jagged black sea rock",
    "low": "a long dark blue wave"
@@ -2304,7 +2304,7 @@
   "about": "A dark sea inside an endless cave, with black beaches, tall stone pillars and glowing fish.",
   "kind": "coast",
   "concept": "A dark sea inside an endless cave.",
-  "artConcept": "A mighty stone pillar, wide at its top and foot, wet and grey; two slim stone pillars; a black beach rock with pale shells; a long band of black water with cream crests. What moves: a pale yellow glowing fish leaps out and falls back.",
+  "artConcept": "A mighty stone pillar, wide at its top and foot, wet and grey; a slim stone pillar, thin in its middle; a black beach rock with pale shells; a long band of black water with cream crests. What moves: a pale yellow glowing fish leaps out and falls back.",
   "moves": "A pale yellow glowing fish leaps out and falls back",
   "movement": {
    "kind": "leap",
@@ -2318,7 +2318,7 @@
   },
   "pieces": {
    "big": "a mighty stone pillar, wide at its top and foot, wet and grey",
-   "tall": "two slim stone pillars",
+   "tall": "a slim stone pillar, thin in its middle",
    "mid": "a black beach rock with pale shells",
    "low": "a long band of black water with cream crests"
   },
@@ -2460,7 +2460,7 @@
   "about": "A grassy hill of half-buried longships, their dragon heads still looking out of the ground.",
   "kind": "crypt",
   "concept": "A grassy hill of half-buried longships.",
-  "artConcept": "An old longship half buried in a green mound, its dragon head looking out; a carved dragon-head bow standing alone in the grass; a round shield and a spear standing in a small mound; a low green mound with a ring of stones. What moves: a stand of tall pale grass bends in the wind (3 of them).",
+  "artConcept": "An old longship half buried in a green mound, its dragon head looking out; a carved dragon-head bow standing alone in the grass; a round wooden shield with one big iron boss, and a spear, standing in a small mound; a low green mound with a ring of stones. What moves: a stand of tall pale grass bends in the wind (3 of them).",
   "moves": "A stand of tall pale grass bends in the wind (3 of them)",
   "movement": {
    "kind": "bend",
@@ -2474,7 +2474,7 @@
   "pieces": {
    "big": "an old longship half buried in a green mound, its dragon head looking out",
    "tall": "a carved dragon-head bow standing alone in the grass",
-   "mid": "a round shield and a spear standing in a small mound",
+   "mid": "a round wooden shield with one big iron boss, and a spear, standing in a small mound",
    "low": "a low green mound with a ring of stones"
   },
   "sound": "reeds-and-grass"
@@ -2485,7 +2485,7 @@
   "about": "A crowded village graveyard with crooked stones, an old church and every grave dug open.",
   "kind": "crypt",
   "concept": "A crowded village graveyard with every grave dug open.",
-  "artConcept": "An old village church with a pointed tower; a dark old yew tree; three crooked gravestones; an open grave with a heap of earth. What moves: a skeleton's hand and forearm, fingers spread, comes up from below and sinks back (3 of them).",
+  "artConcept": "A broad old village church with a steep roof and a short square tower; a dark old yew tree; three crooked gravestones; an open grave with a heap of earth. What moves: a skeleton's hand and forearm, fingers spread, comes up from below and sinks back (3 of them).",
   "moves": "A skeleton's hand and forearm, fingers spread, comes up from below and sinks back (3 of them)",
   "movement": {
    "kind": "reach",
@@ -2497,7 +2497,7 @@
    ]
   },
   "pieces": {
-   "big": "an old village church with a pointed tower",
+   "big": "a broad old village church with a steep roof and a short square tower",
    "tall": "a dark old yew tree",
    "mid": "three crooked gravestones",
    "low": "an open grave with a heap of earth"
@@ -4808,7 +4808,7 @@
    "rate": null,
    "many": 1,
    "things": [
-    "a small floating broken arch, burned black"
+    "a small broken arch of black burned stone floating in the air, bare and sooty"
    ]
   },
   "pieces": {
@@ -8038,7 +8038,7 @@
   "about": "A grand house full of red carpets, dice tables and crystal lamps.",
   "kind": "town",
   "concept": "A grand house of red carpets and dice tables.",
-  "artConcept": "A grand house with red curtains in lit windows; a tall stand with a crystal lamp; a round dice table with red cloth; a heap of gold coins and cups. What moves: a big cream die with dark dots rolls past (2 of them).",
+  "artConcept": "A grand house with red curtains in lit windows, round golden balls on its roof; a tall stand with a crystal lamp; a round dice table with red cloth; a heap of gold coins and cups. What moves: a big cream die with dark dots rolls past (2 of them).",
   "moves": "A big cream die with dark dots rolls past (2 of them)",
   "movement": {
    "kind": "roll",
@@ -8050,7 +8050,7 @@
    ]
   },
   "pieces": {
-   "big": "a grand house with red curtains in lit windows",
+   "big": "a grand house with red curtains in lit windows, round golden balls on its roof",
    "tall": "a tall stand with a crystal lamp",
    "mid": "a round dice table with red cloth",
    "low": "a heap of gold coins and cups"
@@ -9024,7 +9024,7 @@
   "about": "A bare grey plain of long open burial pits, with broken carts and heaps of white lime.",
   "kind": "wastes",
   "concept": "A bare grey plain of long open pits.",
-  "artConcept": "A broken cart with a grey cloth over its load; a high post with a black rag; a heap of white lime with a spade; a long open pit edge. What moves: a flat curl of white dust blows past.",
+  "artConcept": "A broken cart with a grey cloth over its load; a single high leaning pole, one straight stick, a black rag tied round its top; a heap of white lime with a spade; a long open pit edge. What moves: a flat curl of white dust blows past.",
   "moves": "A flat curl of white dust blows past",
   "movement": {
    "kind": "blow",
@@ -9037,7 +9037,7 @@
   },
   "pieces": {
    "big": "a broken cart with a grey cloth over its load",
-   "tall": "a high post with a black rag",
+   "tall": "a single high leaning pole, one straight stick, a black rag tied round its top",
    "mid": "a heap of white lime with a spade",
    "low": "a long open pit edge"
   },

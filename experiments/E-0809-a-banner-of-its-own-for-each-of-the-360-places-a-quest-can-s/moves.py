@@ -1,6 +1,6 @@
 """E-0809: a place's row in titles.json, built from its line in places.json and its cut pieces (pictures <id>-1 landmark, -2 tall, -3 middle, -4 low, -5.. what moves).
 Nothing is placed by hand: the plate's upper edge is measured, every piece stands so far behind it that no foot shows and its telling part does; ends (x 388 and 1212) and the
-interface (y 103) hold as in E-0793 place_rows.py. fixes.json corrects single places: {id: {"big": .36 (where the landmark stands, 0 to 1), "turn": ["mid"], "scale": {"tall": .9}, "mover": 1.2, "hub": [.4, .2] (where the sails are fixed, as shares of the landmark's picture)}}."""
+interface (y 103) hold as in E-0793 place_rows.py. fixes.json corrects single places: {id: {"big": .36 (where the landmark stands, 0 to 1), "turn": ["mid"], "scale": {"tall": .9}, "mover": 1.2, "mirror": [5] (cut.py turns that picture round: it faced left), "hub": [.4, .2] (where the sails are fixed, as shares of the landmark's picture)}}."""
 import functools, glob, json, math, os, re, sys
 import numpy as np
 from PIL import Image
@@ -42,14 +42,14 @@ class Scene:
     def top(s, x0, x1): return s.T[int(max(x0, LEFT)):int(min(x1, RIGHT)) + 1]
     def room(s, x, w=120): return float(s.top(x - w / 2, x + w / 2).mean()) - HIGH
     def gap(s, role):  # room kept free above a piece for what burns, smokes or streams on it
-        return {'flag': 46, 'burn': 44, 'smoke': 34, 'spew': 30, 'mill': 42, 'beam': 20, 'shine': 30, 'breathe': 20}.get(s.k, 0) if s.m['where'] == role or (role == 'big' and s.k in ('mill', 'shine', 'breathe')) else 0
-    def fit(s, pic, x, part, show, most, gap=0, grow=0):
+        return {'flag': 46, 'burn': 38, 'tramp': 10, 'ride': 5, 'smoke': 34, 'spew': 30, 'mill': 42, 'beam': 20, 'shine': 30, 'breathe': 46}.get(s.k, 0) if s.m['where'] == role or (role == 'big' and s.k in ('mill', 'shine', 'breathe')) else 0
+    def fit(s, pic, x, part, show, most, gap=0, grow=0, full=False):
         """How high, and where its foot is: `part` of the room above the plate, `show` of itself above the plate; no foot above the plate's edge."""
         V = s.room(x, 160); h = min(part * (V - gap) / show, 178 + grow)
         for _ in range(40):
             w = h * pic.W / pic.H
             if w > most: h = most * pic.H / pic.W; w = most
-            X = clampx(x, w); t = s.top(X - w / 2, X + w / 2).mean(); b = s.top(X + (pic.base[0] - .5) * w, X + (pic.base[1] - .5) * w); foot = min(max(t + (1 - show) * h, (b.max() if len(b) else t) + 7), 300)
+            X = clampx(x, w); t = s.top(X - w / 2, X + w / 2).mean(); b = s.top(X + (pic.base[0] - .5) * w, X + (pic.base[1] - .5) * w); foot = max(HIGH + gap + h, (b.max() if len(b) else t) + 7) if full else min(max(t + (1 - show) * h, (b.max() if len(b) else t) + 7), 300)
             if foot - h >= HIGH + gap - .5 or h < 30: break
             h -= 3
         return X, foot, h, w
@@ -62,9 +62,9 @@ class Scene:
         if s.k == 'bob': W = [wv('y', 4, 2.3, x * .01), wv('turn', .03, 2.3, x * .01 + 1)]
         return W
     def stand(s, role, x, at, turned=False, part=None, to=None, **k):
-        pic = s.P[role]; part0, show, most = {'big': (1, .62, 400), 'tall': (.92, .58, 260), 'mid': (.7, .62, 250), 'low': (.5, .66, 288)}[role]; z = s.fix.get('scale', {}).get(role, 1)
+        pic = s.P[role]; part0, show, most = {'big': (1, .62, 400), 'tall': (.92, .58, 260), 'mid': (.7, .62, 250), 'low': (.5, .66, 288)}[role]; part0 = part = 1 if s.m['where'] == role and role in ('tall', 'mid') and s.k == 'burn' else part0 if part is None else part; z = s.fix.get('scale', {}).get(role, 1)
         if s.k in ('float', 'bob'): show -= .05
-        show = s.plan.get('show', show) if role == 'big' else show; X, foot, h, w = s.fit(pic, x, (part or part0) * z, show, most * z, s.gap(role), 34 if role == 'big' else 0); turned = turned != (role in s.fix.get('turn', []))
+        show = s.plan.get('show', show) if role == 'big' else show; deep = role == 'big' and s.plan.get('deep'); X, foot, h, w = s.fit(pic, x, (part or part0) * z, show, (460 if deep else most) * z, s.gap(role), 100 if deep else 34 if role == 'big' else 0, full=bool(deep)); turned = turned != (role in s.fix.get('turn', [])) != bool(deep and s.plan.get('turned'))
         p = s.up(pic, round(X), round(foot, 1), h, at, turned, s.sway(role, x) + k.pop('waves', []), **k); q = dict(role=role, x=X, foot=foot, h=h, w=w, at=at, pic=pic, turned=turned, piece=p); s.stood.append(q); (s.front if to is None else to).append(p); return q
     def at(s, q, sx, sy):  # a point of a standing piece, given as shares of its picture, on the page
         sx = 1 - sx if q['turned'] else sx; return q['x'] + (sx - .5) * q['w'], q['foot'] - q['h'] * (1 - sy)
@@ -79,7 +79,7 @@ class Scene:
         if k == 'blast': return [('gun', M[0], .78, .7, 190)]
         return []
     def build(s):
-        big = s.P['big']; asp = big.W / big.H; w0 = min(400, 170 * asp); goes = s.m['where'] == 'big' and s.k in ('ride', 'tramp'); G = s.guests()
+        big = s.P['big']; asp = big.W / big.H; w0 = min(400, 170 * asp); goes = s.m['where'] == 'big' and s.k in ('ride', 'tramp'); G = s.guests()[:s.plan.get('guests', 9)]
         # Where the landmark stands: middle, left or right in turn, where the plate leaves it room enough.
         want = [.5, .33, .67]; want = want[s.n % 3:] + want[:s.n % 3]; X = [LEFT + f * (RIGHT - LEFT) for f in want]; best = max(s.room(x, w0 * .8) for x in X + [LEFT + w0 / 2, RIGHT - w0 / 2])
         if s.k in ('swing', 'blast', 'open') or len(G) == 1: X = X[::-1] if s.k != 'blast' else [LEFT + .66 * (RIGHT - LEFT), *X]
@@ -151,11 +151,11 @@ class Scene:
     def do_drop(s):
         A, puff = s.M; still = re.search(r'icicle|drop of|drop$|point down|clump', s.m['things'][0]); src = [s.B, *[q for q in s.stood if q['role'] == 'tall']][:2]; w, h = s.size(A, 70, 84); pw, ph = s.size(puff, 76, 130)
         for i, q in enumerate(src):
-            tx, ty = s.tip(q); x = clampx(tx + (.3 if i == 0 else 0) * q['w'] * .6, pw); lv = s.level(x, 50); y0 = HIGH + h / 2 + 2; d = max(36, lv - 6 - h * .3 - y0); a = (.95, 1.75)[i]
-            s.add(piece(A.name, x, y0, w, a - .18, [mv('size', 1, a - .18, .16), mv('y', d, a, .42, 'gallop', True), *([] if still else [mv('turn', 1.3, a, .42, 'even', True)]), mv('x', 10, a, .42, 'even', True)], (), {'size': 0}, until=a + .45),
-                  piece(puff.name, x + 10, max(lv - ph * .28, HIGH + ph * .55 + 8), pw, a + .38, [mv('size', .65, a + .38, .5), mv('y', -10, a + .38, .5), mv('clear', -1, a + .68, .32, 'even')], (), {'size': .4}, until=a + 1.02))
+            tx, ty = s.tip(q); x = clampx(tx + (.3 if i == 0 else 0) * q['w'] * .6, pw); lv = s.level(x, 50); w, h = s.size(A, min(84, max(44, .62 * (lv - HIGH))), 100); y0 = HIGH + h / 2 + 2; d = max(36, lv - 6 - h * .3 - y0); a = (.95, 1.75)[i]
+            s.add(piece(A.name, x, y0, w, a - .4, [mv('size', 1, a - .4, .2), mv('y', d, a, .42, 'gallop', True), *([] if still else [mv('turn', 1.3, a, .42, 'even', True)]), mv('x', 10, a, .42, 'even', True)], (), {'size': 0}, until=a + .45),
+                  piece(puff.name, clampx(x + 10, pw * 1.1), max(lv - ph * .28, HIGH + ph * .55 + 8), pw, a + .38, [mv('size', .65, a + .38, .5), mv('y', -10, a + .38, .5), mv('clear', -1, a + .68, .32, 'even')], (), {'size': .4}, until=a + 1.02))
     def falling(s, n, size, up):
-        A = s.M[0]; w, h = s.size(A, size, size * 1.25)
+        A = s.M[0]; w, h = s.size(A, size, size * 1.9)
         for i in range(n):
             a = .62 + .3 * i; x = clampx(LEFT + 60 + (RIGHT - LEFT - 120) * ((i * .618 + .13) % 1), w + 50); lv = s.level(x, 60); lo, hi = HIGH + h / 2 + 2, lv + h * .45; last = 1.75; d = hi - lo
             s.add(piece(A.name, x, hi if up else lo, w, a, [mv('size', .8, a, .25), mv('y', -d if up else d, a, last, 'even', True), *([mv('clear', -1, a + last - .3, .3, 'even')] if up else [])], [wv('x', 20, 3.1, i * 1.7), wv('turn', .1 if up else .5, 2.6, i * 2.1)], {'size': .2}, until=min(END, a + last)))
@@ -175,7 +175,7 @@ class Scene:
     def do_spew(s):
         A = s.M[0]; Q = s.source(); n = 10
         for i in range(n):
-            q = Q[i % len(Q)]; tx, ty = s.tip(q); w, h = s.size(A, 46, 54); a = .7 + .24 * i; way = (-1, 1)[(i // len(Q)) % 2]; d = way * (50 + 24 * (i % 4)); d = min(max(d, LEFT + w - tx), RIGHT - w - tx); hi = max(10, min(46, ty - HIGH - h * .5)); fall = s.level(tx + d) + h * .4 - ty
+            q = Q[i % len(Q)]; tx, ty = s.tip(q); w, h = s.size(A, 46, 54); a = .7 + .24 * i; way = (-1, 1)[(i // len(Q)) % 2]; d = way * (50 + 24 * (i % 4)); d = min(max(d, LEFT + w - tx), RIGHT - w - tx); hi = max(6, min(46, ty - HIGH - h * .5 - 10)); fall = s.level(tx + d) + h * .4 - ty
             s.add(piece(A.name, tx, ty, w, a, [mv('x', d, a, .85, 'even', True), mv('y', fall, a, .85, 'gallop', True), mv('y', -hi - fall * .32, a, .85, 'pulse', True), mv('turn', way * 3, a, .85, 'even', True)], (), {'turn': -.4 * way}, until=min(END, a + .85)))
     def do_leap(s):
         A, spl = s.M; w, h = s.size(A, 92, 128); pw, ph = s.size(spl, 62, 96); far = 170
@@ -199,7 +199,7 @@ class Scene:
         A = s.M[0]; w, h = s.size(A, high * s.room(800, 600), 150); return A, w, h
     def do_ride(s):
         A = s.M[0]; n = s.m['many']; t = s.m['things'][0]
-        if s.m['where'] == 'big': A, w, h = s.small(high=.6); x = RIGHT - w / 2 - 20; f = float(s.top(x - w / 2, x + w / 2).max()) + 9; s.add(s.up(A, x, f, h, .5, waves=[wv('y', 4, 2.6, 2), wv('turn', .05, 2.6, 1)])); return
+        if s.m['where'] == 'big': A, w, h = s.small(high=.6); x = min(range(940, int(RIGHT - w / 2) - 10, 10), key=lambda x: float(s.top(x - w * .4, x + w * .4).max())); f = float(s.top(x - w * .4, x + w * .4).max()) + 9; s.add(s.up(A, x, f, h, .5, waves=[wv('y', 4, 2.6, 2), wv('turn', .05, 2.6, 1)])); return
         low = re.search('mist|fog|cloud', t); V = s.room(800, 700)
         if low:
             w, h = s.size(A, .5 * V, 330)
@@ -212,20 +212,20 @@ class Scene:
             far = x1 - x0; s.add(s.cross(A, x0 + (0 if n == 1 else far * .09 * (n - 1 - i)), x0 + far * (1 if n == 1 else .95 - .2 * i), a, w, y, (), [wv('y', 5, 8, i, 'hops'), wv('turn', .025, 8, i)] if walks else [wv('y', 4, 2.8, i * 2), wv('turn', .05 if swim else .035, 2.8, i * 2 + 1)]))
     def do_run(s):
         A = s.M[0]; n = s.m['many']; slow = 'walking' in s.m['things'][0]; V = s.room(800, 700); w, h = s.size(A, {1: .95, 2: .86, 3: .74, 4: .62}[n] * V + 8, {1: 200, 2: 170, 3: 138, 4: 116}[n]); x0, x1 = LEFT + w / 2 + 6, RIGHT - w / 2 - 6; f = float(s.top(x0, x1).mean()) + 9; last = 2.7 if slow else 1.9
-        for i in range(n): a = .75 + (.34 if n > 2 else .5) * i; e = min(END, a + last); far = (x1 - x0) * (e - a) / last; s.add(s.cross(A, x0, x0 + far, a, w, f - h / 2, (), [wv('y', 3, 13, i, 'hops'), wv('turn', .03, 13, i)] if slow else [wv('y', 15, 8.5, i * .9, 'hops'), wv('turn', .09, 8.5, i * .9 + 1)], ends=e, **({} if e == END else {'until': e})))
+        for i in range(n): a = .75 + (.34 if n > 2 else .5) * i; e = min(END, a + last); far = (x1 - x0) * (e - a) / last; s.add(s.cross(A, x0, x0 + far, a, w, max(f - h / 2, HIGH + h / 2 + (4 if slow else 12)), (), [wv('y', 3, 13, i, 'hops'), wv('turn', .03, 13, i)] if slow else [wv('y', 15, 8.5, i * .9, 'hops'), wv('turn', .09, 8.5, i * .9 + 1)], ends=e, **({} if e == END else {'until': e})))
     def do_tramp(s):
         A = s.M[0]
         if s.m['where'] == 'big': return s.do_ride()
-        V = s.room(800, 700); w, h = s.size(A, V + 24, 210); x0, x1 = LEFT + w / 2 + 6, RIGHT - w / 2 - 6; f = float(s.top(x0, x1).mean()) + 18; s.add(s.cross(A, x0, x1, .65, w, max(f - h / 2, HIGH + h / 2), (), [wv('y', 9, 4.4, 0, 'hops'), wv('turn', .035, 4.4, 1)]))
+        V = s.room(800, 700); w, h = s.size(A, V + 24, 210); x0, x1 = LEFT + w / 2 + 6, RIGHT - w / 2 - 6; f = float(s.top(x0, x1).mean()) + 18; s.add(s.cross(A, x0, x1, .65, w, max(f - h / 2, HIGH + h / 2 + 10), (), [wv('y', 9, 4.4, 0, 'hops'), wv('turn', .035, 4.4, 1)]))
     def do_burn(s):
         A, B = s.M; Q = s.source()[:4]; on = s.m['where']
         if on == 'low': Q = s.low_burn()
         for j, q in enumerate(Q):
-            tx, ty = s.tip(q) if on in ('big', 'tall') else (q['x'], q['foot'] - q['h'] * .84); hi = min(ty + 12 - HIGH - 2, 92); w, h = s.size(A, hi, q['w'] * (.95 if on == 'big' else 1.2 if on == 'tall' else .8)); h = max(h, 30); z = h / A.H; p = s.up(A, tx, ty + 10, h, .5 + .08 * j, waves=[wv('high', .1, 17, tx), wv('turn', .05, 7, tx)], grow=.25, starts={'high': .9}, **s.both(A, B, w, flaps=8, flap=j % 2)); p.pop('wide'); p['scale'] = round(z, 4); s.add(p)
+            tx, ty = s.tip(q) if on in ('big', 'tall') else (q['x'], q['foot'] - q['h'] * .84); hi = min(ty + 12 - HIGH - 2, 92); w, h = s.size(A, hi, max(92 if A.W > 1.5 * A.H else 58, q['w'] * (.95 if on == 'big' else 1.2 if on == 'tall' else .8))); h = max(h, 30); z = h / A.H; p = s.up(A, clampx(tx, h * max(A.W / A.H, B.W / B.H) * 1.12), ty + 10, h, .5 + .08 * j, waves=[wv('high', .1, 17, tx), wv('turn', .05, 7, tx)], grow=.25, starts={'high': .9}, **s.both(A, B, w, flaps=8, flap=j % 2)); p.pop('wide'); p['scale'] = round(z, 4); s.add(p)
     def low_burn(s):  # a campfire: its logs are the low piece, made larger and put in front of all
         for p in s.low: pass
         s.low = []; keep = [q for q in s.stood if q['role'] != 'low']; s.stood = keep; out = []
-        for i, x in enumerate(s.places(2, 120)): out.append(s.stand('low', x, .42 + .05 * i, turned=i % 2 == 1, to=s.low, part=.5))
+        for i, x in enumerate(s.places(2, 120)): out.append(s.stand('low', x, .42 + .05 * i, turned=i % 2 == 1, to=s.low, part=.72))
         return out
     def do_flag(s):
         A, B = s.M
@@ -235,10 +235,10 @@ class Scene:
         k = s.k
         if what == 'arm':
             turned = (d < 0) != (not pic.post) if i % 2 == 0 or True else False; q = dict(x=x, foot=foot, h=h, w=w, turned=turned, pic=pic); s.fill.append(s.up(pic, x, foot, h, at, turned)); hx, hy = s.at(q, *pic.hook); T = s.M[1]; lv = s.level(hx, 50); tw, th = s.size(T, (lv - hy) * 1.25, min(w * .9, 140)); hy -= 3; z = th / T.H
-            hx = min(max(hx, LEFT + tw * .62), RIGHT - tw * .62)
+            hx = min(max(hx, LEFT + tw * .5 + th * .2), RIGHT - tw * .5 - th * .2)
             s.add(piece(T.name, hx, hy + th / 2, tw, at + .2, [mv('size', 1, at + .2, .2, 'back')], [wv('turn', .2, 3.4, i * 1.4)], {'size': 0}, pivot=[.5, 0]))
         elif what == 'pair':
-            B = s.M[1]; rate = {'fast': 7, 'med': 2.6, 'slow': 1.25}[s.m['rate'] or 'med']; p = s.up(pic, x, foot, h, at, **{'or': B.name, 'flaps': rate, 'flap': round(1 - at * rate + .5 * i, 2), 'scale': round(h / pic.H, 4)}); p.pop('wide'); s.add(p)
+            B = s.M[1]; h *= min(1, (foot - HIGH) / (h * B.H / pic.H), 2 * min(x - LEFT, RIGHT - x) / (h * B.W / pic.H) if h * B.W / pic.H > w else 1); rate = {'fast': 7, 'med': 2.6, 'slow': 1.25}[s.m['rate'] or 'med']; p = s.up(pic, x, foot, h, at, **{'or': B.name, 'flaps': rate, 'flap': round(1 - at * rate + .5 * i, 2), 'scale': round(h / pic.H, 4)}); p.pop('wide'); s.add(p)
         elif what == 'open':
             B = s.M[1]; z = h / pic.H; go = 1.25; h2 = min(B.H * z, foot - HIGH); s.add(s.up(pic, x, foot, h, at, moves=[mv('turn', .025, go - .3, .14, 'pulse'), mv('turn', -.025, go - .16, .14, 'pulse')], until=go), s.up(B, clampx(x, h2 * B.W / B.H), foot, h2, go, grow=.22, starts={'size': .88}) | {}); q = s.movers[-1]; q['moves'][0]['by'] = .12
         elif what == 'wheel':
@@ -250,7 +250,7 @@ class Scene:
         A = s.M[0]; hub = s.fix.get('hub') if q['role'] == 'big' else None; cx, hy = s.at(q, *hub) if hub else (s.tip(q)[0], q['foot'] - q['h'] * .84); d = min(2 * (hy - HIGH - 1), q['w'] * 2.1, 168) / max(1, A.reach) * A.W / A.H; a = q['at'] + .25; (s.movers if q is s.B else s.fill).insert(0 if q is not s.B else len(s.movers), piece(A.name, cx, hy, d, a, [mv('size', 1, a, .25, 'back'), mv('turn', 1.7 * (END - a), a, END - a, 'even', True)], (), {'size': 0}))
     def do_bend(s):
         A, B = s.M; w, h = s.size(A, .62 * s.room(800, 700) / .68, 240)
-        for i, x in enumerate(s.places(s.m['many'], w, 60)): f = max(s.room(x, w) + HIGH + .32 * h, float(s.top(x - w * .45, x + w * .45).max()) + 6); p = s.up(A, x, f, h, .42 + .06 * i, waves=[wv('turn', .02, 2.4, x * .011)], **s.both(A, B, w, flaps=2.4, flap=round(1.7 - i * .33, 2))); p.pop('wide'); s.add(p)
+        for i, x in enumerate(s.places(s.m['many'], w, 60)): x = clampx(x, max(w, w * B.W / A.W) + 8); f = max(s.room(x, w) + HIGH + .32 * h, float(s.top(x - w * .45, x + w * .45).max()) + 6); p = s.up(A, x, f, h, .42 + .06 * i, waves=[wv('turn', .02, 2.4, x * .011)], **s.both(A, B, w, flaps=2.4, flap=round(1.7 - i * .33, 2))); p.pop('wide'); s.add(p)
     def do_reach(s):
         A = s.M[0]; n = s.m['many']
         for i, x in enumerate(s.places(n, 90, 100)):
@@ -273,11 +273,11 @@ class Scene:
         for i, x in enumerate(s.places(2, w, 130)): y = HIGH + h / 2 + 10; s.add(piece(A.name, x, y, w * (1, .8)[i], .5 + .1 * i, [mv('size', 1, .5 + .1 * i, .25, 'back')], [wv('y', 9, 2.4, i * 2 + 1), wv('turn', .07, 1.9, i)], {'size': 0}, **({'isTurnedRound': True} if i else {})))
     def do_bob(s): A, w, h = s.small(high=.66); x = s.places(1, w, 150)[0]; x = min(x, RIGHT - w / 2 - 110); f = float(s.top(x - w / 2, x + w / 2 + 110).max()) + 8; s.add(s.up(A, x, f, h, .5, waves=[wv('y', 5, 3, 1), wv('turn', .07, 3, 2)], moves=[mv('x', 110, .6, 2.8, 'even', True)]))
     def do_breathe(s):
-        q = s.B; q['piece'].setdefault('waves', []).append(wv('high', .06, 2.6, -1.5)); A = s.M[0]; w, h = s.size(A, 44, 60); tx, ty = s.tip(q)
+        q = s.B; q['piece'].setdefault('waves', []).append(wv('high', .06, 2.6, -1.5)); A = s.M[0]; w, h = s.size(A, 54, 70); tx, ty = s.tip(q)
         for i, d in enumerate((-.12, .1)): s.add(s.up(A, tx + d * q['w'], ty + 12 + 6 * i, h * (1, .8)[i], .45 + .1 * i, waves=[wv('y', -.06 * q['h'] * .9, 2.6, -1.5), wv('turn', .06, 2.6, i)]))
     def do_beam(s):
         A = s.M[0]; q = s.B; cx, _ = s.tip(q); y = q['foot'] - q['h'] * .88; P = []
-        for side in (1, -1): far = (RIGHT - cx if side > 0 else cx - LEFT) - 8; w, h = s.size(A, 86, min(far, 420)); P.append(piece(A.name, cx + w / 2, y, w, .55, [mv('clear', .5, .55, .2, 'even')], [wv('turn', .09, 2.6, 0 if side > 0 else 2), wv('clear', .5, 2.6, 0 if side > 0 else 3.14)], {'clear': 0}, pivot=[0, .5], **({'isTurnedRound': True} if side < 0 else {})))
+        for side in (1, -1): far = (RIGHT - cx if side > 0 else cx - LEFT) - 8; w, h = s.size(A, 86, min(far, 420)); P.append(piece(A.name, cx + w / 2, y, w, .55, [mv('clear', .5, .55, .2, 'even')], [wv('turn', min(.09, max(.02, (y - HIGH - h / 2 + 4) / w)), 2.6, 0 if side > 0 else 2), wv('clear', .5, 2.6, 0 if side > 0 else 3.14)], {'clear': 0}, pivot=[0, .5], **({'isTurnedRound': True} if side < 0 else {})))
         s.movers = []; s.fill += P
     def do_shine(s): A = s.M[0]; q = s.B; cx, ty = s.tip(q); lv = s.level(cx, 100); w, h = s.size(A, 2 * (lv - HIGH), 420); y = lv - 4 if A.W < 1.5 * A.H else HIGH + h / 2; s.back.insert(0, piece(A.name, clampx(cx, w), y, w, .35, [mv('size', .92, .35, .35)], [wv('size', .07, 3.4), wv('turn', .05, 1.9)], {'size': 0}))
     def do_blow(s):
@@ -308,16 +308,24 @@ NEED = {'big': (.5, 84, 9000), 'tall': (.42, 74, 3600), 'mid': (.4, 56, 3600), '
 def score(row, kind, pics, turn, plan, hangs):
     roles, cover, lean = seen(row, kind, pics, hangs=hangs); s = 0
     for r, (a, b, c) in NEED.items(): g = roles[r]; w = 2 if r == 'big' else 1; s += w * (min(1.1, g[0] / a) + min(1.15, g[1] / b) + min(1.15, g[2] / c))
-    return s + 1.2 * min(cover, .62) - .8 * lean + (.35 if [(.5,), (.24, .33), (.67, .76)][turn % 3].count(plan['big']) else 0)
+    return s + 1.2 * min(cover, .62) - .8 * lean + (.35 if [(.5,), (.24, .33), (.67, .76)][turn % 3].count(plan['big']) else 0) + (.4 if plan.get('guests', 1) > 1 else 0)
 def build(row, get=None, fix=None, turn=0, search=True):
     """Tries the layouts (where the landmark stands, which neighbour comes first, where the low piece lies, how deep the landmark stands) and takes the one in which each piece is seen best."""
     store = {}; get0 = get or real(row['id']); get = lambda n: store[n] if n in store else store.setdefault(n, get0(n))
     if not search: return Scene(row, get, fix, turn).build()
     pics = {}; [pics.setdefault(get(n).name, get(n)) for n in range(1, 5 + count(row))]; best = None; goes = row['movement']['where'] == 'big' and row['movement']['kind'] in ('ride', 'tramp'); _mask.clear()
+    if row['kind'] == 'crypt' and not goes:
+        # Its plate is the tallest: the landmark may stand deeper behind it and reach right up to the limit, where the plate's edge lets the most of it be seen, turned or not.
+        for big in (0, .08, .14, .2, .26, .32, .68, .74, .8, .86, .92, 1):
+            for turned in (0, 1):
+                for show in (.62, .52, .44, .38):
+                    plan = dict(big=big, turned=turned, show=show, deep=1); r = Scene(row, get, fix, turn, plan).build(); got, _, _ = seen(r, row['kind'], pics); g = got['big']; v = score(r, row['kind'], pics, turn, plan, row['movement']['kind'] == 'swing') + 2.2 * min(1.6, g[2] / 9000) + (-3 if g[0] < .4 else 0)
+                    if best is None or v > best[0] + 1e-9: best = v, r, plan
+        row['plan'] = best[2]; return best[1]
     for big in ([.5] if goes else [.5, .24, .33, .67, .76]):
         for swap in (0, 1):
-            for low in (0, 1):
+            for low, guests in [(a, b) for a in (0, 1) for b in ((9, 1) if row['movement']['kind'] in ('swing', 'flap') and row['movement']['many'] != 1 or row['movement']['kind'] == 'swing' else (9,))]:
                 for show in (.62, .54):
-                    plan = dict(big=big, swap=swap, low=low, show=show); r = Scene(row, get, fix, turn, plan).build(); v = score(r, row['kind'], pics, turn, plan, row['movement']['kind'] == 'swing')
+                    plan = dict(big=big, swap=swap, low=low, show=show, guests=guests); r = Scene(row, get, fix, turn, plan).build(); v = score(r, row['kind'], pics, turn, plan, row['movement']['kind'] == 'swing')
                     if best is None or v > best[0] + 1e-9: best = v, r, plan
     return best[1]
