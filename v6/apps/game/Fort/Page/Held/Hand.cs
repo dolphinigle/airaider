@@ -119,6 +119,7 @@ internal sealed partial class Hand : Control
 
     internal void Point(Vector2 at) => _pointer = at;
     internal void PutBack() => Home();
+    internal void LetFall() => PutDown();
 
     private bool Down()
     {
