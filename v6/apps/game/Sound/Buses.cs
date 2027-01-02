@@ -1,4 +1,5 @@
 using Godot;
+using Misfits.Game.Screens.Options;
 
 namespace Misfits.Game.Sound;
 
@@ -19,13 +20,14 @@ internal sealed class Buses
     private const float OpenAir = 20_000, UnderARoof = 1_400, QuieterUnderARoof = 0.65f, MusicUnderATune = 0.3f;
 
     /// <summary>
-    /// All ambience together lies about 10 LU under the music (D-1103 point 4375). Each comes at -23 LUFS, a land and a near room are about five at once (+7), the music
-    /// comes at -19; with the sliders as they stand at first that leaves 14 to take away.
+    /// How loud each is with its slider at the end, against the music, whose files all lie at -19 LUFS. With every slider as it stands at first the music comes at
+    /// -27 LUFS, clearly heard (D-1103 points 4375, 4535), and each slider has 8 dB above that; the limiter catches what comes together there. All ambience lies
+    /// well over 10 LU under the music: each comes at -23, and a land and a near room are about five at once (+7).
     /// </summary>
-    private const float AmbienceUnderMusic = 0.2f;
+    private static readonly Dictionary<Volume, float> Full = new() { [Volume.Main] = 1, [Volume.Music] = 1, [Volume.Effects] = .61f, [Volume.Voices] = .52f, [Volume.Ambience] = .15f };
 
     private readonly AudioEffectLowPassFilter _roof = new() { CutoffHz = OpenAir };
-    private readonly Dictionary<Volume, float> _sliders = new() { [Volume.Main] = 0.5f, [Volume.Effects] = 1, [Volume.Voices] = 0.92f, [Volume.Ambience] = 0.8f, [Volume.Music] = 0.7f };
+    private readonly Dictionary<Volume, float> _sliders = Full.Keys.ToDictionary(of => of, _ => AppOptions.UsualVolume / 100f);
     private float _music = 1;
 
     public Buses()
@@ -75,7 +77,7 @@ internal sealed class Buses
 
     private void Apply(Volume of)
     {
-        var gain = _sliders[of] * _sliders[of] * (of switch { Volume.Music => _music, Volume.Ambience => AmbienceUnderMusic, _ => 1 });
+        var gain = _sliders[of] * _sliders[of] * Full[of] * (of == Volume.Music ? _music : 1);
         SetVolume(of == Volume.Main ? "Master" : of.ToString(), gain);
     }
 

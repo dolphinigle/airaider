@@ -52,8 +52,10 @@ public static class Naming
         }, (change, set) => Call(change, Clean(set.Name)));
         OfCompany<DealCompanyName>(to, (_, _) => null, (change, _) =>
         {
-            string was = change.Now.CompanyName();
-            Call(change, change.NextDice("another name").Pick([.. change.Now.Scenario().Names.Where(name => name != was)]));
+            Dice dice = change.NextDice("another name");
+            string was = change.Now.CompanyName(), name = was;
+            while (name == was) name = change.Now.Scenario().Names.Deal(dice);
+            Call(change, name);
         }, throwsDice: true);
         OfCompany<SetFlag>(to, (reading, set) => reading.The<FlagNumbers>() is var flags && (set.Flag.Size < flags.Smallest || set.Flag.Size > flags.Largest) ? throw new ArgumentException("No emblem has this size.") : null,
             (change, set) => Fly(change, set.Flag));

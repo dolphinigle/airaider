@@ -8,48 +8,36 @@ using Misfits.Views;
 namespace Misfits.Game.Screens.Start;
 
 /// <summary>
-/// The world through the painted window of the Home page. It is as high as the window and wider than what the card leaves free, so it can be dragged aside. Every place where a fort can stand
-/// has a point; a press takes the nearest. The arrow keys go to the next one that way.
+/// The world on the Home page, whole: a sheet at the top left of the painted window, small enough that neither the card nor the painted people lie on any land (D-1103 point 4559).
+/// Every place where a fort can stand has a point; a press takes the nearest. The arrow keys go to the next one that way.
 /// </summary>
 internal sealed partial class HomeMap : Control
 {
-    /// <summary>The window, and how much of it the card leaves free.</summary>
-    private const float Left = 44, Top = 12, High = 1056, Clear = 1366;
-    private const float Reaches = 70, IsDrag = 7;
-    private const double Slides = .3;
+    /// <summary>On the page.</summary>
+    internal static readonly Rect2 Sheet = new(74, 26, 1308, 1308 * MapPaths.GridHigh / MapPaths.GridWide);
+    private const float Reaches = 50;
     private readonly Seq<HomeSpot> _spots;
     private readonly Action<Key<Place>> _picks;
-    private readonly CountryMap _map;
     private readonly Marks _marks;
     private SettlingView? _home;
-    private Vector2? _pressedAt;
-    private bool _isDragged;
 
     public HomeMap(KitTools kit, Seq<CountryOnMap> countries, Seq<HomeSpot> spots, Action<Key<Place>> picks)
     {
         (_spots, _picks) = (spots, picks);
-        float wide = High * MapPaths.GridWide / MapPaths.GridHigh;
-        (Position, Size, ClipContents, FocusMode, MouseDefaultCursorShape) = (new(Left, Top), new(wide, High), true, FocusModeEnum.All, CursorShape.PointingHand);
-        AddChild(_map = new(kit, countries, wide));
-        _map.AddChild(_marks = new([.. spots.Select(At)]));
+        (Position, Size, ClipContents, FocusMode, MouseDefaultCursorShape) = (Sheet.Position, Sheet.Size, true, FocusModeEnum.All, CursorShape.PointingHand);
+        AddChild(new CountryMap(kit, countries, Sheet.Size.X));
+        AddChild(_marks = new([.. spots.Select(At)]));
         MouseExited += () => _marks.Under = null;
     }
 
-    private static float Scaling => High / MapPaths.GridHigh;
+    private static float Scaling => Sheet.Size.X / MapPaths.GridWide;
 
     public void Show(SettlingView home)
     {
-        bool isFirst = _home is null;
         if (_home?.Place == home.Place) return;
         _home = home;
         Vector2 at = new Vector2(home.Point.X, home.Point.Y) * Scaling;
         _marks.Show(at, [.. MapPaths.Of(home.Outline).Select(piece => piece.Select(point => point * Scaling).ToArray())]);
-        // Seen whole with something round it: what was pressed near the edge is moved in.
-        float inside = at.X + _map.Position.X;
-        if (inside is > 160 and < Clear - 160) return;
-        float to = Within(Clear / 2 - at.X);
-        if (isFirst) _map.Position = new(to, 0);
-        else CreateTween().TweenProperty(_map, "position:x", to, Slides).SetTrans(Tween.TransitionType.Sine);
     }
 
     public override void _GuiInput(InputEvent happened)
@@ -57,15 +45,7 @@ internal sealed partial class HomeMap : Control
         switch (happened)
         {
             case InputEventMouseButton { ButtonIndex: MouseButton.Left, Pressed: true } press:
-                (_pressedAt, _isDragged) = (press.Position, false);
-                break;
-            case InputEventMouseButton { ButtonIndex: MouseButton.Left } release:
-                if (!_isDragged && Near(release.Position) is { } near) _picks(_spots[near].Place);
-                _pressedAt = null;
-                break;
-            case InputEventMouseMotion motion when _pressedAt is { } from:
-                _isDragged |= motion.Position.DistanceTo(from) > IsDrag;
-                if (_isDragged) _map.Position = new(Within(_map.Position.X + motion.Relative.X), 0);
+                if (Near(press.Position) is { } near) _picks(_spots[near].Place);
                 break;
             case InputEventMouseMotion motion:
                 _marks.Under = Near(motion.Position);
@@ -79,13 +59,11 @@ internal sealed partial class HomeMap : Control
     }
 
     private static Vector2 At(HomeSpot spot) => new Vector2(spot.Point.X, spot.Point.Y) * Scaling;
-    private float Within(float x) => Math.Clamp(x, Clear - Size.X, 0);
 
     private int? Near(Vector2 pointer)
     {
-        Vector2 on = pointer - _map.Position;
-        int nearest = Enumerable.Range(0, _spots.Count).MinBy(spot => At(_spots[spot]).DistanceSquaredTo(on));
-        return At(_spots[nearest]).DistanceTo(on) <= Reaches ? nearest : null;
+        int nearest = Enumerable.Range(0, _spots.Count).MinBy(spot => At(_spots[spot]).DistanceSquaredTo(pointer));
+        return At(_spots[nearest]).DistanceTo(pointer) <= Reaches ? nearest : null;
     }
 
     private static Vector2? Way(InputEvent key) => key.IsActionPressed("ui_left", true) ? Vector2.Left : key.IsActionPressed("ui_right", true) ? Vector2.Right

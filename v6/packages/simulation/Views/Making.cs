@@ -24,7 +24,9 @@ public sealed record StepForSale(Amount? Points, Star? Star, int Price, int Take
 
 /// <param name="Takes">What a press costs now, with what goes for it.</param>
 /// <param name="WhyNot">Why it can't be had besides.</param>
-public sealed record TraitForSale(MarkView Mark, int Price, int Takes, Seq<FactView> Does, bool IsPicked, Line? WhyNot, Command Press);
+/// <param name="Does">What it changes of theirs: short enough for its tile.</param>
+/// <param name="Besides">Everything else it does.</param>
+public sealed record TraitForSale(MarkView Mark, Line? Flavor, int Price, int Takes, Seq<FactView> Does, Seq<FactView> Besides, bool IsPicked, Line? WhyNot, Command Press);
 
 /// <summary>What can be said of somebody and changes no number. One of each is picked.</summary>
 /// <param name="Archetypes">Who they are, and so how they speak.</param>
@@ -84,14 +86,16 @@ public static class MakingShown
     {
         MarkView mark = reading.TraitMark(trait) with { Name = reading.NameFor(trait, choices.Gender) };
         Seq<FactView> does = reading.Def(trait).Bonuses.Select(row => TopicsShown.Bonus(reading, row, null)).ToSeq();
+        Seq<FactView> besides = TopicsShown.BesidesBonuses(reading, reading.Def(trait), choices.Gender).ToSeq();
+        Line? flavor = reading.WordOf(trait, "flavor");
         int price = prices.Traits[trait];
-        if (choices.Traits.Contains(trait)) return new(mark, price, -price, does, IsPicked: true, null, new MakeYourself(choices with { Traits = choices.Traits.Where(one => one != trait).ToSeq() }));
+        if (choices.Traits.Contains(trait)) return new(mark, flavor, price, -price, does, besides, IsPicked: true, null, new MakeYourself(choices with { Traits = choices.Traits.Where(one => one != trait).ToSeq() }));
         // Whoever becomes brave isn't craven any more.
         Key<Trait>[] rivals = [.. reading.RivalsOf(trait)];
         SelfMade then = choices with { Traits = [.. choices.Traits.Where(one => !rivals.Contains(one)), trait] };
         int takes = price - choices.Traits.Where(rivals.Contains).Sum(one => prices.Traits[one]);
         MakeYourself press = new(then);
-        return new(mark, price, takes, does, IsPicked: false, reading.Refuse(press)?.Why ?? (IsTooDear(takes, left) ? Line.Of("new-game/not-enough", ("points", Amount.Of(Math.Max(0, left)))) : null), press);
+        return new(mark, flavor, price, takes, does, besides, IsPicked: false, reading.Refuse(press)?.Why ?? (IsTooDear(takes, left) ? Line.Of("new-game/not-enough", ("points", Amount.Of(Math.Max(0, left)))) : null), press);
     }
 
     private static FlavorView Flavors(Reading reading, TheGame _)

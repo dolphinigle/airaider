@@ -29,7 +29,7 @@ internal static class StartTrial
                 break;
             default:
                 // start-page:1:made shows the page of the person one makes; with a word after it that tab of the shop.
-                Founder founder = new(new(ContentFolder.Read(ContentHere.Folder), GameModules.All()), _ => PlayedBefore.Nothing);
+                Founder founder = new(new(ContentFolder.Read(ContentHere.Folder), GameModules.All()), _ => PlayedBefore.Nothing with { HasDoneAGoal = true });
                 StartPages pages = new(kit, open, toasts, founder, new(ContentHere.Folder, "en"), (_, _) => { }, () => { }, () => { });
                 if (parts.ElementAtOrDefault(2) == "made") founder.Do(new TakeYourself(IsMade: true));
                 open.Open(pages, Layer.Page, onEscape: pages.Back);

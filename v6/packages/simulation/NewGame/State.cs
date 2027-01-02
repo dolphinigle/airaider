@@ -30,6 +30,9 @@ public sealed record PlayedBefore(Seq<GoalSteps> Goals, int Epithets, Seq<Key<De
 {
     public static readonly PlayedBefore Nothing = new([], 0, []);
 
+    /// <summary>All of one goal, in any company: from then on they may make a person of their own.</summary>
+    public bool HasDoneAGoal { get; init; }
+
     /// <summary>What they said of the last person they made their own.</summary>
     public Flavor LastSelf { get; init; } = Flavor.None;
 }
@@ -40,6 +43,8 @@ public sealed record PlayedBefore(Seq<GoalSteps> Goals, int Epithets, Seq<Key<De
 /// <param name="IsMade">It will be the one the player makes.</param>
 internal sealed record Draft(Id<Unit> FromDice, Id<Unit> FromChoices, bool IsMade, Wish Wish, Rolled Rolled, SelfMade Choices, Flavor Says, PlayedBefore Before, Key<Place> Home)
 {
+    /// <summary>The player has changed something that counts of the one they make.</summary>
+    public bool IsTheirOwn { get; init; }
     /// <summary>The last one that was dealt as an idea.</summary>
     public FullName? DealtName { get; init; }
     /// <summary>None: nobody wrote one.</summary>

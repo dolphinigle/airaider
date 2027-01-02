@@ -84,6 +84,9 @@ public sealed class PeopleWords(string contentFolder, string language)
         return stories.Count == 0 ? null : who.HasStoryEnd ? stories[who.Story] : stories[who.Story] with { End = "" };
     }
 
+    /// <summary>Their life as it is told of them: as it was written for them alone, or the one that was dealt.</summary>
+    public string LifeOf(Reading reading, Id<Unit> unit) => reading.OwnWordsOf(unit).Texts.GetValueOrDefault(OwnText.About)?.Says ?? StoryOf(reading, unit)?.Says ?? "";
+
     /// <summary>"Fearless Rank Breaker": a word for who does it or for one of its mods, and one for the move in this style. Whoever is no fighter has no name for it.</summary>
     public string? AttackNameOf(Reading reading, Id<Unit> unit)
     {

@@ -108,7 +108,7 @@ public abstract partial class Pressable : Control
     {
         if (WhyNot.Count == 0) return Tip;
         Seq<TipRow> reasons = WhyNot.Select(why => new TipRow(why)).ToSeq();
-        // Its name first if it has one, so that an icon still says what it is.
-        return Tip is { } tip ? tip with { Rows = reasons } : new(WhyNot[0]) { Rows = reasons.Skip(1).ToSeq() };
+        // What it is and does first, if it says so: that is what they ask, also of what they can't have.
+        return Tip is { } tip ? tip with { Rows = [.. tip.Rows, .. reasons] } : new(WhyNot[0]) { Rows = reasons.Skip(1).ToSeq() };
     }
 }

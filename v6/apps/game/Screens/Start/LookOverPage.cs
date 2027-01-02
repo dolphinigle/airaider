@@ -48,7 +48,7 @@ internal sealed partial class LookOverPage : StartPage
         OnParchment(Kit.Book.Say(view.Home.Land), new(1208, 718, 420, 84));
 
         foreach ((int at, DifficultyCard card) in view.Difficulties.Index())
-            _difficulties[card.Key] = Put(new DifficultyPlate(Kit, card.Name, () => tools.Does(new PickDifficulty(card.Key))), new(590 + at * 226, 850, 214, 84));
+            _difficulties[card.Key] = Put(new DifficultyPlate(Kit, card, () => tools.Does(new PickDifficulty(card.Key))), new(590 + at * 240, 832, 232, 134));
         const float Button = 480;
         _begin = Put(new OpenButton(Kit, Line.Of("start/begin"), tools.Next), new(1330, 850, Button, OpenButton.HighAt(Button)));
     }
@@ -86,15 +86,24 @@ internal sealed partial class LookOverPage : StartPage
 
     private sealed partial class DifficultyPlate : Pressable
     {
-        private readonly Words _name;
+        private readonly Words _name, _does;
 
-        public DifficultyPlate(KitTools kit, Line name, Action does) : base(kit, does) => AddChild(_name = new(kit, name, TextSize.Strong, Weight.Heavy) { Align = HorizontalAlignment.Center, GivesWay = true });
+        public DifficultyPlate(KitTools kit, DifficultyCard card, Action does) : base(kit, does)
+        {
+            AddChild(_name = new(kit, card.Name, TextSize.Strong, Weight.Heavy) { Align = HorizontalAlignment.Center, GivesWay = true });
+            AddChild(_does = DifficultyWords.Of(kit, card, TextSize.Small));
+        }
 
         public bool IsOn { get; set { field = value; QueueRedraw(); } }
 
         protected override string PressSound => "toggle";
 
-        public override void _Ready() => (_name.Position, _name.Size) = (new(14, 0), new(Size.X - 28, Size.Y));
+        public override void _Ready()
+        {
+            const float Edge = 12, NameHigh = 38;
+            (_name.Position, _name.Size) = (new(Edge, 6), new(Size.X - 2 * Edge, NameHigh));
+            (_does.Position, _does.Size) = (new(Edge, 6 + NameHigh), new(Size.X - 2 * Edge, Size.Y - NameHigh - 14));
+        }
 
         public override void _Draw()
         {

@@ -82,6 +82,8 @@ internal sealed partial class StartPages : Control
     /// <summary>The person they make, or the one the dice brought: the other waits.</summary>
     private void Take(bool isMade)
     {
+        // Nobody begins with an empty page: it is the person the dice brought, until something of theirs is changed.
+        if (isMade && !_founder.Reading.HasOwnChoices()) _founder.Do(new BeginFromTheDice());
         _founder.Do(new TakeYourself(isMade));
         Go(_at);
     }

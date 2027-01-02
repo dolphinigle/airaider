@@ -39,7 +39,7 @@ def render(path,x,y,s,W=1920,H=1080):
             for p in l['pieces']:
                 i=pic(p['f']); (ax,ay),(w,h)=p['at'],p['size']; n=max(1,round(h/12))
                 for r in range(n):
-                    a,b=h*r/n,h*(r+1)/n; f,g=share(rows,ay+47+a),share(rows,ay+47+b); X,Y=P(ax,ay+a,f); _,Y2=P(ax,ay+b,g); q=p.get('s') or [0,0,i.width,i.height]; put(S,i,(q[0],q[1]+q[3]*r/n,q[0]+q[2],q[1]+q[3]*(r+1)/n),X,Y,w*sc((f+g)/2)+.6,max(Y2-Y,.5)+.6,tint(f),haze(f))
+                    a,b=h*r/n,h*(r+1)/n; f,g=share(rows,ay+47+a),share(rows,ay+47+b); X=P(ax,ay+a,(f+g)/2)[0]; Y=P(ax,ay+a,f)[1]; _,Y2=P(ax,ay+b,g); q=p.get('s') or [0,0,i.width,i.height]; put(S,i,(q[0],q[1]+q[3]*r/n,q[0]+q[2],q[1]+q[3]*(r+1)/n),X,Y,w*sc((f+g)/2)+.6,max(Y2-Y,.5)+.6,tint(f),haze(f))
         elif l['name']=='standing': [lay(p,p.get('share',share(rows,p['row']))) for p in l['pieces']]
         else: under(l,l['share']); [lay(p,l['share']) for p in l['pieces']]
     g=S.mean(2,keepdims=True); return g+(S-g)*L['sat']

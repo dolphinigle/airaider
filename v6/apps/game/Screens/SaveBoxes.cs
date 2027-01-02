@@ -23,7 +23,7 @@ public sealed class SaveBoxes(KitTools kit, OpenThings open, Saves saves, Action
         CarvedBox box = Dialog.Box(_kit, Line.Of("menu/load"), DialogSize.List, About.Saves, Mood.Everyday, open.CloseTop);
         Rows list = new(this, Line.Of("menu/load"), _ => true, save => Load(save, isInGame));
         box.Inside.AddChild(list.List);
-        open.Open(box, Layer.Dialog);
+        open.Open(box, Layer.Popup);
     }
 
     public void OpenSave(MenuOf game)

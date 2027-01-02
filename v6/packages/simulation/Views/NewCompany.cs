@@ -18,7 +18,8 @@ public sealed record DifficultyCard(Key<GameDifficulty> Key, Line Name, Share Us
 
 /// <param name="Title">What they are called before their name: "Captain".</param>
 /// <param name="IsMade">And not rolled.</param>
-public sealed record YourselfView(PersonPageView Page, Said Title, bool IsMade);
+/// <param name="WhyNotMade">Why they can't make one yet.</param>
+public sealed record YourselfView(PersonPageView Page, Said Title, bool IsMade, Line? WhyNotMade);
 
 /// <param name="Does">What everybody of these people has more or less of.</param>
 public sealed record PeopleToBe(Key<People> Key, Line Name, Seq<FactView> Does);
@@ -84,7 +85,7 @@ public static class NewCompanyShown
     {
         Id<Unit> you = reading.You();
         return new(reading.NameOf(reading.Scenario().Key), reading.Defs<GameDifficulty>().OrderByDescending(one => one.Order).Select(one => Card(reading, one)).ToSeq(),
-            new(reading.PersonPage(you), reading.TitleOfYou(you), reading.IsSelfMade()), reading.WishOf(), Home(reading), reading.CompanyName(), reading.FlagView(reading.CompanyFlag()), reading.Refuse(new Begin())?.Why);
+            new(reading.PersonPage(you), reading.TitleOfYou(you), reading.IsSelfMade(), reading.Refuse(new TakeYourself(IsMade: true))?.Why), reading.WishOf(), Home(reading), reading.CompanyName(), reading.FlagView(reading.CompanyFlag()), reading.Refuse(new Begin())?.Why);
     }
 
     private static DifficultyCard Card(Reading reading, GameDifficulty difficulty) => new(difficulty.Key, reading.NameOf(difficulty.Key),

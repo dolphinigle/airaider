@@ -1,6 +1,7 @@
 using Godot;
 using Misfits.Core;
 using Misfits.Game.Kit;
+using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.People;
 using Misfits.Units;
@@ -68,8 +69,11 @@ internal sealed partial class Shop : Control
                 break;
         }
 
-        (TileSays, Action) Trait(TraitForSale trait) => (new(Signs.Of(trait.Mark, gender), trait.Mark.Name, null, trait.Does, trait.Price, trait.IsPicked, IsOpen: false, trait.WhyNot), () => _tools.Does(trait.Press));
+        (TileSays, Action) Trait(TraitForSale trait) => (new(Signs.Of(trait.Mark, gender), trait.Mark.Name, null, trait.Does, trait.Price, trait.IsPicked, IsOpen: false, trait.WhyNot) { Tip = TipOf(trait) }, () => _tools.Does(trait.Press));
     }
+
+    /// <summary>Everything a trait does.</summary>
+    internal static Tip TipOf(TraitForSale trait) => new(trait.Mark.Name, trait.Flavor) { Rows = trait.Does.Concat(trait.Besides).Select(Asked.FactRow.TipOf).ToSeq() };
 
     public override void _Draw()
     {

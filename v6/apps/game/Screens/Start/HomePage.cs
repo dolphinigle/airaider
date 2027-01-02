@@ -25,7 +25,7 @@ internal sealed partial class HomePage : StartPage
 
     public HomePage(StartTools tools) : this(tools, new HomeMap(tools.Kit, tools.Founder.Reading.CountriesOnMap(), tools.Founder.Reading.HomeSpots(), place => tools.Does(new PickHome(place)))) { }
 
-    private HomePage(StartTools tools, HomeMap map) : base(tools.Kit, "home", map)
+    private HomePage(StartTools tools, HomeMap map) : base(tools.Kit, "home", Under(tools.Kit, map))
     {
         _map = map;
         _window = Put(new LandWindow(Kit), new(Left, 232, Wide, Wide * 9 / 16));
@@ -38,12 +38,23 @@ internal sealed partial class HomePage : StartPage
         Put(new OpenButton(Kit, Line.Of("start/build-here"), tools.Next), new(Left + (Wide - Button) / 2, 836, Button, OpenButton.HighAt(Button)));
     }
 
+    /// <summary>The map in its frame, on something dark.</summary>
+    private static Control Under(KitTools kit, HomeMap map)
+    {
+        Control all = new() { Size = Whole, MouseFilter = MouseFilterEnum.Pass };
+        all.AddChild(new ColorRect { Color = Colours.Shade with { A = 1 }, Size = Whole, MouseFilter = MouseFilterEnum.Ignore });
+        all.AddChild(map);
+        Rect2 frame = HomeMap.Sheet.Grow(14);
+        all.AddChild(new Ornament(kit, "map-frame") { Position = frame.Position, Size = frame.Size, MouseFilter = MouseFilterEnum.Ignore });
+        return all;
+    }
+
     protected override void Lay(NewCompanyView view)
     {
         SettlingView home = view.Home;
         _map.Show(home);
         _window.Show(home.Kind.Name, FirstSeason);
-        (_land.Text, _kind.Text, _country.Text) = (Kit.Book.Say(home.Land), Kit.Book.Say(home.KindName), Kit.Book.Say(home.Country));
+        (_land.Text, _kind.Text, _country.Text) = (Kit.Book.Say(home.Land), Kit.Book.Say(home.KindName), Kit.Book.Say(Line.Of("start/part-of", ("country", new Phrase(home.Country)))));
         _seal.Key = "icons/" + FactionArt.Seal(home.Faction);
         foreach (Node old in _gives.GetChildren()) old.QueueFree();
         foreach ((int at, FactView fact) in home.Gives.Index()) _gives.AddChild(new FactRow(Kit, fact, new(Wide, RowHigh), opens: null) { Position = new(0, at * (RowHigh + 8)) });

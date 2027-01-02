@@ -37,6 +37,9 @@ public static class Choosing
 
     public static Wish WishOf(this Reading reading) => reading.MustDraft().Wish;
 
+    /// <summary>They have changed something that counts of the person they make: it is no longer as it began.</summary>
+    public static bool HasOwnChoices(this Reading reading) => reading.MustDraft().IsTheirOwn;
+
     public static SelfMade ChoicesOf(this Reading reading) => reading.MustDraft().Choices;
 
     /// <summary>As far as it suits whoever they take.</summary>
@@ -52,12 +55,10 @@ public static class Choosing
     }
 
     /// <summary>Below nothing the company can't begin.</summary>
-    public static int PointsLeft(this Reading reading)
-    {
-        SelfPrices prices = reading.The<SelfPrices>();
-        SelfMade choices = reading.ChoicesOf();
-        return reading.Budget() - choices.Skills.Sum(skill => prices.PriceOf(skill.Value)) - choices.Attributes.Sum(attribute => prices.Attributes[attribute.Value]) - choices.Traits.Sum(trait => prices.Traits[trait]);
-    }
+    public static int PointsLeft(this Reading reading) => reading.Budget() - reading.The<SelfPrices>().Of(reading.ChoicesOf());
+
+    internal static int Of(this SelfPrices prices, SelfMade choices) =>
+        choices.Skills.Sum(skill => prices.PriceOf(skill.Value)) + choices.Attributes.Sum(attribute => prices.Attributes[attribute.Value]) + choices.Traits.Sum(trait => prices.Traits[trait]);
 
     /// <summary>The fewest stars anybody has in it cost nothing.</summary>
     public static int PriceOf(this SelfPrices prices, Star star) => prices.Skills.GetValueOrDefault(star);
@@ -74,12 +75,14 @@ public static class Choosing
             change.Draw(draft => draft with { Rolled = new(draft.Rolled.Number + 1, draft.Wish), Says = Flavor.None with { Name = draft.WrittenName, Texts = draft.Says.Texts } });
             change.PutYourself(isMade: false);
         });
-        Founding.WhileChoosing<TakeYourself>(to, (_, _) => null, (change, take) => change.Draw(draft => draft with { IsMade = take.IsMade }));
+        Founding.WhileChoosing<TakeYourself>(to, WhyNotTaken, (change, take) => change.Draw(draft => draft with { IsMade = take.IsMade }));
+        LikeTheRolledOne.Add(to);
         Founding.WhileChoosing<MakeYourself>(to, (reading, make) => WhyNotMade(reading, make.Choices), (change, make) =>
         {
             change.Draw(draft => draft with
             {
                 Choices = make.Choices,
+                IsTheirOwn = true,
                 // A name that was dealt was one for a woman, or for an elf.
                 Says = (draft.Choices.Gender, draft.Choices.People) == (make.Choices.Gender, make.Choices.People) ? draft.Says : draft.Says with { Name = draft.WrittenName },
             });
@@ -93,6 +96,10 @@ public static class Choosing
             Describe(change, change.Now.SaidOfYou() with { Name = name });
         }, throwsDice: true);
     }
+
+    /// <summary>A person of one's own is for whoever has done a goal in any company (D-1103 point 4542): the first one is rolled.</summary>
+    private static Refusal? WhyNotTaken(Reading reading, TakeYourself take) =>
+        !take.IsMade || reading.MustDraft().Before.HasDoneAGoal ? null : Refusal.Because("new-game/needs-a-goal");
 
     private static void Describe(Change change, Flavor says)
     {

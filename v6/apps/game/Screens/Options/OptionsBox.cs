@@ -24,8 +24,9 @@ internal sealed class OptionsBox(KitTools kit, OpenThings open, KeptOptions kept
     public void Open()
     {
         CarvedBox box = Dialog.Box(kit, Line.Of("menu/options"), DialogSize.List, About.Options, Mood.Everyday, open.CloseTop);
-        LevelSlider music = Level(kept.Now.Music, level => kept.Now with { Music = level });
-        Add(box, Line.Of("options/music"), music);
+        LevelSlider everything = Level(kept.Now.Everything, level => kept.Now with { Everything = level });
+        Add(box, Line.Of("options/everything"), everything);
+        Add(box, Line.Of("options/music"), Level(kept.Now.Music, level => kept.Now with { Music = level }));
         Add(box, Line.Of("options/effects"), Level(kept.Now.Effects, level => kept.Now with { Effects = level }));
         Add(box, Line.Of("options/voices"), Level(kept.Now.Voices, level => kept.Now with { Voices = level }));
         Add(box, Line.Of("options/surroundings"), Level(kept.Now.Surroundings, level => kept.Now with { Surroundings = level }));
@@ -38,7 +39,7 @@ internal sealed class OptionsBox(KitTools kit, OpenThings open, KeptOptions kept
             Add(box, Line.Of("options/company"), Says(now.Company), Button(Line.Of("options/change"), game.Company));
         }
         Add(box, Line.Of("options/credits"), Says(BuildNumber.Short), Button(Line.Of("options/show"), credits.Open));
-        open.Open(box, Layer.Dialog, music);
+        open.Open(box, Layer.Popup, everything);
     }
 
     /// <summary>Who comes from now on, and who is seen in the pictures.</summary>
@@ -51,7 +52,7 @@ internal sealed class OptionsBox(KitTools kit, OpenThings open, KeptOptions kept
             Add(box, row.Name, new Stepper(kit, now.Steps, row.Step, step => { if (game.Reading() is { } reading) game.Does(reading.Turned(row.Trait, step)); }));
         Add(box, Line.Of("options/pictures"), new Stepper(kit, now.Shown, now.ShownNow, choice => game.Does(GameOptionsShown.ShowsOnly(choice))));
         Add(box, Line.Of("options/children"), new Switch(kit, now.HasChildren, isOn => game.Does(new Relations.SetChildren(isOn))));
-        open.Open(box, Layer.Dialog);
+        open.Open(box, Layer.Popup);
     }
 
     private void Lower(GameOptionsView now, Lowered easier) => Dialog.Ask(kit, open,
