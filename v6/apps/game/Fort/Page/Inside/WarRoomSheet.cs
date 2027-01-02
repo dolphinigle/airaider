@@ -9,17 +9,20 @@ using Misfits.Views;
 
 namespace Misfits.Game.Fort.Page.Inside;
 
-/// <summary>The sheet of the War Room (D-1103 point 2207): how hard the next quests are, which rewards to hunt for, and which one not to drop.</summary>
+/// <summary>
+/// The sheet of the War Room (D-1103 points 2207, 4576): the way to the quests, and what its upgrades open: how hard the next quests are, which rewards to hunt for, and which one not to drop.
+/// </summary>
 internal sealed partial class WarRoomSheet : InsideSheet
 {
-    private const float Gap = 8, MixHigh = 62, HeadHigh = 46, WishHigh = 116;
+    private const float Gap = 8, MixHigh = 62, LeastMixHigh = 40, HeadHigh = 46, HeadGap = 6, WishHigh = 116, WorthHigh = 34, QuestsWide = 420;
     private readonly KitTools _kit;
     private readonly Playing _playing;
+    private readonly Action<Goes> _goes;
     private InsideView? _view;
 
-    public WarRoomSheet(KitTools kit, Playing playing)
+    public WarRoomSheet(KitTools kit, Playing playing, Action<Goes> goes)
     {
-        (_kit, _playing, MouseFilter) = (kit, playing, MouseFilterEnum.Ignore);
+        (_kit, _playing, _goes, MouseFilter) = (kit, playing, goes, MouseFilterEnum.Ignore);
         Resized += () => { if (_view is { } view) Lay(view); };
     }
 
@@ -34,29 +37,30 @@ internal sealed partial class WarRoomSheet : InsideSheet
     {
         if (Size.X <= 0 || view.WarRoom is not { } room) return;
         foreach (Node old in GetChildren()) old.QueueFree();
-        float y = 4;
-        Head("quest-and-route/difficulty", Line.Of("fort-page/inside/next-quests"));
-        if (room.Effectiveness != Share.None)
-        {
-            Words worth = new(_kit, Line.Of("fort-page/inside/quests-worth", ("more", Numbers.Percent(room.Effectiveness))), TextSize.Plain, Weight.Bold) { Ink = room.Effectiveness > Share.None ? Colours.Good : Colours.Bad, Align = HorizontalAlignment.Right, GivesWay = true };
-            AddChild(worth);
-            Lie(worth, new(Size.X / 2, y - HeadHigh, Size.X / 2, HeadHigh - 4));
-        }
+        float y = Quests(room);
+        float high = MixHighOf(room, Size.Y - y);
+        if (room.Mixes.Count > 0) Head("quest-and-route/difficulty", Line.Of("fort-page/inside/next-quests"));
         foreach (MixView mix in room.Mixes.AsEnumerable())
         {
             MixRow row = new(_kit, mix, () => _playing.Does(new SetMix(mix.Mix)));
             AddChild(row);
-            Lie(row, new(0, y, Size.X, MixHigh));
-            y += MixHigh + Gap;
+            Lie(row, new(0, y, Size.X, high));
+            y += high + Gap;
         }
-        Head("quest-and-route/target", Line.Of("fort-page/inside/hunt-for"));
-        Wishes(room, room.Wanted is { } times ? $"×{times}" : null, Colours.Good, wish => wish.IsWanted, wish => new LookFor(wish.Kind, !wish.IsWanted), new LookFor(room.Wishes[0].Kind, true));
-        Head("upgrades-of-their-own/do-not-drop", Line.Of("fort-page/inside/do-not-drop"));
-        Wishes(room, room.Unwanted is { } less ? Numbers.Percent(-less) : null, Colours.Bad, wish => wish.IsUnwanted, wish => new DoNotLookFor(wish.IsUnwanted ? null : wish.Kind), new DoNotLookFor(room.Wishes[0].Kind));
+        if (room.Wanted is { } times)
+        {
+            Head("quest-and-route/target", Line.Of("fort-page/inside/hunt-for"));
+            Wishes($"×{times}", Colours.Good, wish => wish.IsWanted, wish => new LookFor(wish.Kind, !wish.IsWanted));
+        }
+        if (room.Unwanted is { } less)
+        {
+            Head("upgrades-of-their-own/do-not-drop", Line.Of("fort-page/inside/do-not-drop"));
+            Wishes(Numbers.Percent(-less), Colours.Bad, wish => wish.IsUnwanted, wish => new DoNotLookFor(wish.IsUnwanted ? null : wish.Kind));
+        }
 
         void Head(string sign, Line says)
         {
-            y += 6;
+            y += HeadGap;
             Icon icon = new(_kit, sign, null) { CustomMinimumSize = Vector2.Zero };
             AddChild(icon);
             Lie(icon, new(0, y, HeadHigh - 4, HeadHigh - 4));
@@ -66,19 +70,48 @@ internal sealed partial class WarRoomSheet : InsideSheet
             y += HeadHigh;
         }
 
-        void Wishes(WarRoomView all, string? strong, Color ink, Func<WishView, bool> isSo, Func<WishView, Command> does, Command any)
+        void Wishes(string strong, Color ink, Func<WishView, bool> isSo, Func<WishView, Command> does)
         {
-            float wide = (Size.X - (all.Wishes.Count - 1) * Gap) / all.Wishes.Count, x = 0;
-            Line? whyNot = strong is null && _playing.Game() is { } game ? game.Refuse(any)?.Why : null;
-            foreach (WishView wish in all.Wishes.AsEnumerable())
+            float wide = (Size.X - (room.Wishes.Count - 1) * Gap) / room.Wishes.Count, x = 0;
+            foreach (WishView wish in room.Wishes.AsEnumerable())
             {
-                WishTile tile = new(_kit, wish.Kind, isSo(wish) ? strong : null, ink, strong is null, () => _playing.Does(does(wish))) { WhyNot = whyNot is { } why ? [why] : [] };
+                WishTile tile = new(_kit, wish.Kind, isSo(wish) ? strong : null, ink, () => _playing.Does(does(wish)));
                 AddChild(tile);
                 Lie(tile, new(x, y, wide, WishHigh));
                 x += wide + Gap;
             }
             y += WishHigh + Gap;
         }
+    }
+
+    // So high that what is left below them has its place too.
+    private static float MixHighOf(WarRoomView room, float free)
+    {
+        const float Head = HeadGap + HeadHigh;
+        int wishes = (room.Wanted is null ? 0 : 1) + (room.Unwanted is null ? 0 : 1);
+        return Math.Clamp((free - Head - wishes * (Head + WishHigh + Gap)) / Math.Max(1, room.Mixes.Count) - Gap, LeastMixHigh, MixHigh);
+    }
+
+    /// <summary>The way to the board, and what this room adds to every quest.</summary>
+    /// <returns>How far down the rest begins.</returns>
+    private float Quests(WarRoomView room)
+    {
+        bool isAlone = room.Mixes.Count == 0 && room.Wanted is null && room.Unwanted is null;
+        WordButton quests = new(_kit, Line.Of("fort-page/menu/quests"), () => _goes(Goes.Quests), Deed.Main, isAlone ? ButtonSize.Onward : ButtonSize.Large, icon: "menus-and-layers/quests");
+        Vector2 size = quests.CustomMinimumSize with { X = Math.Max(quests.CustomMinimumSize.X, QuestsWide) };
+        // With nothing else on the sheet it stands in the middle.
+        float y = isAlone ? (Size.Y - size.Y - WorthHigh) * .4f : 4;
+        AddChild(quests);
+        Lie(quests, new(new((Size.X - size.X) / 2, y), size));
+        y += size.Y + Gap;
+        if (room.Effectiveness != Share.None)
+        {
+            Words worth = new(_kit, Line.Of("fort-page/inside/quests-worth", ("more", Numbers.Percent(room.Effectiveness))), TextSize.Plain, Weight.Bold) { Ink = room.Effectiveness > Share.None ? Colours.Good : Colours.Bad, Align = HorizontalAlignment.Center, GivesWay = true };
+            AddChild(worth);
+            Lie(worth, new(0, y, Size.X, WorthHigh));
+            y += WorthHigh + Gap;
+        }
+        return y;
     }
 
     /// <summary>A plate a quest, in the colour of how hard it is, with its skulls.</summary>
@@ -91,21 +124,16 @@ internal sealed partial class WarRoomSheet : InsideSheet
         public MixRow(KitTools kit, MixView mix, Action does) : base(kit, does)
         {
             _mix = mix;
-            if (mix.WhyNot is { } why) WhyNot = [why];
             Resized += Lay;
         }
 
         public override void _Draw()
         {
             Rect2 all = new(Vector2.Zero, Size);
-            if (_mix.WhyNot is not null) Dashed.Draw(this, all.Grow(-2), Colours.Low);
-            else
-            {
-                StyleBoxFlat look = Sheet.LookOf(SheetKind.Card, _mix.IsChosen ? Colours.Good : null);
-                if (State is PressState.Under or PressState.Pressed) look.BgColor = Colours.Under.Ground;
-                if (_mix.IsChosen) look.SetBorderWidthAll(4);
-                DrawStyleBox(look, all);
-            }
+            StyleBoxFlat look = Sheet.LookOf(SheetKind.Card, _mix.IsChosen ? Colours.Good : null);
+            if (State is PressState.Under or PressState.Pressed) look.BgColor = Colours.Under.Ground;
+            if (_mix.IsChosen) look.SetBorderWidthAll(4);
+            DrawStyleBox(look, all);
             if (_mix.IsChosen) Drawn.Of("done").Stamp(this, new(Size.X - Edge - Sign, (Size.Y - Sign) / 2, Sign, Sign), Colours.Good);
             DrawFocus(all.Grow(-5));
         }
@@ -114,15 +142,14 @@ internal sealed partial class WarRoomSheet : InsideSheet
         {
             const int MostCards = 5;
             foreach (Node old in GetChildren()) old.QueueFree();
-            float wide = (Size.X - 2 * Edge - Sign - MostCards * Between) / MostCards, high = Size.Y - 2 * Edge + 4;
+            float wide = (Size.X - 2 * Edge - Sign - MostCards * Between) / MostCards, high = Math.Min(MixHigh - 2 * Edge + 4, Size.Y - 8);
             foreach ((int at, int skulls) in _mix.Skulls.Index())
             {
-                Board.Plate plate = new(Hard[skulls - 1]) { Position = new(Edge + at * (wide + Between), Edge - 2), Size = new(wide, high), Modulate = Colors.White with { A = _mix.WhyNot is null ? 1 : .7f } };
+                Board.Plate plate = new(Hard[skulls - 1]) { Position = new(Edge + at * (wide + Between), (Size.Y - high) / 2), Size = new(wide, high) };
                 float left = (wide - skulls * Skull) / 2;
                 for (int skull = 0; skull < skulls; skull++) plate.AddChild(new Icon(Kit, "quest-and-route/difficulty", null) { CustomMinimumSize = Vector2.Zero, Position = new(left + skull * Skull, (high - Skull) / 2), Size = new(Skull, Skull) });
                 AddChild(plate);
             }
-            if (_mix.WhyNot is not null) AddChild(new Icon(Kit, "states-of-things-and-buildings/locked", null) { CustomMinimumSize = Vector2.Zero, Position = new(Size.X - Edge - Sign, (Size.Y - Sign) / 2), Size = new(Sign, Sign) });
         }
     }
 
@@ -130,18 +157,15 @@ internal sealed partial class WarRoomSheet : InsideSheet
     private sealed partial class WishTile : Pressable
     {
         private readonly string? _strong;
-        private readonly bool _isLocked;
         private readonly Color _ink;
         private readonly Icon _sign;
         private readonly Words _name;
 
-        public WishTile(KitTools kit, Key<LootRow> kind, string? strong, Color ink, bool isLocked, Action does) : base(kit, does)
+        public WishTile(KitTools kit, Key<LootRow> kind, string? strong, Color ink, Action does) : base(kit, does)
         {
             (_strong, _ink) = (strong, ink);
-            _isLocked = isLocked;
-            AddChild(_sign = new(kit, SignOf(kind), null) { CustomMinimumSize = Vector2.Zero, IsGrey = isLocked });
-            AddChild(_name = new(kit, NameOf(kind), TextSize.Plain, Weight.Heavy) { Align = HorizontalAlignment.Center, GivesWay = true, Ink = isLocked ? Colours.Faint : Colours.Ink });
-            if (isLocked) AddChild(new Icon(kit, "states-of-things-and-buildings/locked", null) { CustomMinimumSize = Vector2.Zero, Position = new(8, 8), Size = new(32, 32) });
+            AddChild(_sign = new(kit, SignOf(kind), null) { CustomMinimumSize = Vector2.Zero });
+            AddChild(_name = new(kit, NameOf(kind), TextSize.Plain, Weight.Heavy) { Align = HorizontalAlignment.Center, GivesWay = true });
             if (strong is not null) AddChild(new Words(strong, TextSize.Plain, Weight.Heavy) { Ink = ink, Position = new(10, 4), Size = new(80, 30) });
             Resized += () =>
             {
@@ -153,12 +177,6 @@ internal sealed partial class WarRoomSheet : InsideSheet
 
         public override void _Draw()
         {
-            if (_isLocked)
-            {
-                Dashed.Draw(this, new Rect2(Vector2.Zero, Size).Grow(-2), Colours.Low);
-                DrawFocus(new(Vector2.Zero, Size));
-                return;
-            }
             StyleBoxFlat look = Sheet.LookOf(SheetKind.Card, _strong is null ? null : _ink);
             if (_strong is not null)
             {

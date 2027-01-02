@@ -6,7 +6,7 @@ using Misfits.Work;
 
 namespace Misfits.Views;
 
-/// <summary>The six looks of a toggle (points 2869, 2870).</summary>
+/// <summary>The looks of a toggle (points 2869, 2870).</summary>
 public enum ToggleState
 {
     On,
@@ -15,10 +15,8 @@ public enum ToggleState
     Out,
     /// <summary>It is on, but nobody works there, so it takes nothing.</summary>
     Resting,
-    /// <summary>Not bought, or undone.</summary>
+    /// <summary>Not bought, or undone. What its building's tier is too low for isn't shown at all (D-1103 point 4577).</summary>
     ForSale,
-    /// <summary>The building's tier is too low for it.</summary>
-    Locked,
 }
 
 /// <summary>A strength a toggle can run at.</summary>
@@ -26,11 +24,10 @@ public enum ToggleState
 /// <param name="Does">None: it runs at it, or can't.</param>
 public sealed record StepView(int Step, Share Gives, Amount Takes, bool IsChosen, Command? Does);
 
-/// <param name="Tier">Of the building, from which on it can be bought.</param>
 /// <param name="Steps">The first is the least it can run at.</param>
 /// <param name="Price">As long as it isn't bought.</param>
 /// <param name="Does">Switches it on or off, or buys it. None: that can't be done now.</param>
-public sealed record ToggleView(Key<UpgradeKind> Toggle, Named<Good> Good, ToggleState State, int Tier, Seq<StepView> Steps, Seq<PriceView> Price, Command? Does)
+public sealed record ToggleView(Key<UpgradeKind> Toggle, Named<Good> Good, ToggleState State, Seq<StepView> Steps, Seq<PriceView> Price, Command? Does)
 {
     /// <summary>The strength it runs at, or would.</summary>
     public StepView Now => Steps.First(step => step.IsChosen);
@@ -69,9 +66,9 @@ public static class TogglesShown
         HashSet<Key<UpgradeKind>>? starved = coming is null ? null : [.. coming.Told.OfType<ToggleStarved>().Select(one => one.Toggle)];
         Seq<TogglesOfView> buildings = reading.Buildings().Where(building => reading.Get(OfWork, building.Kind).Count > 0).Select(building => new TogglesOfView(
             building.Kind, reading.RoomsOf(building.Kind)[0], reading.BuildingName(building.Kind), building.Tier, reading.EffectivenessOf(building.Kind).Total,
-            reading.Get(OfWork, building.Kind).Select(kind => ToggleOf(reading, building, kind, starved)).ToSeq())).ToSeq();
+            reading.Get(OfWork, building.Kind).Where(kind => kind.Tier <= building.Tier || reading.HasUpgrade(kind.Key)).Select(kind => ToggleOf(reading, building, kind, starved)).ToSeq())).Where(building => building.Toggles.Count > 0).ToSeq();
         Dictionary<Holding, Outlook> after = FortPageShown.After(coming);
-        return new(buildings, buildings.SelectMany(building => building.Toggles).Where(toggle => toggle.State is not (ToggleState.ForSale or ToggleState.Locked)).Select(toggle => toggle.Good.Key).Distinct()
+        return new(buildings, buildings.SelectMany(building => building.Toggles).Where(toggle => toggle.State != ToggleState.ForSale).Select(toggle => toggle.Good.Key).Distinct()
             .Select(good => FortPageShown.Good(reading, good, after)).OrderBy(good => good.IsOut ? -1 : good.Weeks ?? int.MaxValue).ThenBy(good => good.Good).ToSeq());
     }
 
@@ -79,7 +76,7 @@ public static class TogglesShown
     {
         Toggle? bought = reading.HasUpgrade(kind.Key) ? reading.Upgrade(kind.Key)!.Toggle : null;
         ToggleTurn? turn = reading.TurnOf(building.Kind)?.Toggles.FirstOrDefault(one => one.Toggle == kind.Key);
-        ToggleState state = bought is null ? building.Tier < kind.Tier ? ToggleState.Locked : ToggleState.ForSale
+        ToggleState state = bought is null ? ToggleState.ForSale
             : !bought.IsOn ? ToggleState.Off
             : turn is null ? ToggleState.Resting
             : (starved?.Contains(kind.Key) ?? !turn.Runs) ? ToggleState.Out : ToggleState.On;
@@ -87,8 +84,8 @@ public static class TogglesShown
         Seq<StepView> steps = reading.StepsOf(kind).Select(one => new StepView(one.Step.Step, one.Step.Gives, one.Takes, one.Step.Step == chosen,
             bought is not null && one.Step.Step != chosen && one.Step.Step <= highest ? new SetStep(kind.Key, one.Step.Step) : null)).ToSeq();
         Named<Good> good = new(kind.Good!.Value, reading.NameOf(kind.Good!.Value));
-        if (bought is not null) return new(kind.Key, good, state, kind.Tier, steps, [], new Switch(kind.Key, !bought.IsOn));
+        if (bought is not null) return new(kind.Key, good, state, steps, [], new Switch(kind.Key, !bought.IsOn));
         BuyUpgrade buy = new(kind.Key);
-        return new(kind.Key, good, state, kind.Tier, steps, BuildShown.Price(reading, reading.CostOf(buy)), reading.Refuse(buy) is null ? buy : null);
+        return new(kind.Key, good, state, steps, BuildShown.Price(reading, reading.CostOf(buy)), reading.Refuse(buy) is null ? buy : null);
     }
 }

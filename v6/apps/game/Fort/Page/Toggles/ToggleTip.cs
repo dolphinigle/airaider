@@ -13,7 +13,6 @@ internal static class ToggleTip
         ToggleState.Off => Line.Of("fort-page/inside/toggle-off"),
         ToggleState.Out => Line.Of("fort-page/inside/toggle-out"),
         ToggleState.Resting => Line.Of("fort-page/toggles/rests"),
-        ToggleState.Locked => Line.Of("fort/needs-tier", ("tier", Amount.Of(toggle.Tier))),
         _ => null,
     });
 }

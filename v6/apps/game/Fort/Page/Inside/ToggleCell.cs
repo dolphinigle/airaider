@@ -12,7 +12,7 @@ internal sealed partial class ToggleCell : Control
     public ToggleCell(KitTools kit, ToggleView toggle, GoodView? good, Vector2 size, Action<Command> does)
     {
         (Size, MouseFilter) = (size, MouseFilterEnum.Ignore);
-        bool isBought = toggle.State is not (ToggleState.ForSale or ToggleState.Locked);
+        bool isBought = toggle.State != ToggleState.ForSale;
         const float Steps = 78;
         bool hasSteps = isBought && toggle.State != ToggleState.Off;
         Main main = new(kit, toggle, good, new(size.X - (hasSteps ? Steps + 4 : 0), size.Y), () => { if (toggle.Does is { } turns) does(turns); });
@@ -37,13 +37,11 @@ internal sealed partial class ToggleCell : Control
             (_toggle, CustomMinimumSize, Size) = (toggle, Vector2.Zero, size);
             Tip = Toggles.ToggleTip.Of(toggle);
             if (toggle is { State: ToggleState.ForSale, Does: null }) WhyNot = [Lacks.Of(toggle.Price)];
-            if (toggle.State == ToggleState.Locked) (FocusMode, MouseDefaultCursorShape) = (FocusModeEnum.None, CursorShape.Arrow);
             float side = size.Y - 16;
-            Icon picture = new(kit, "goods/" + toggle.Good.Key, null) { CustomMinimumSize = Vector2.Zero, Position = new(7, 8), Size = new(side, side), IsGrey = toggle.State is ToggleState.Off or ToggleState.Locked };
+            Icon picture = new(kit, "goods/" + toggle.Good.Key, null) { CustomMinimumSize = Vector2.Zero, Position = new(7, 8), Size = new(side, side), IsGrey = toggle.State == ToggleState.Off };
             AddChild(picture);
             float left = side + 13, wide = size.X - left - 6;
-            if (toggle.State == ToggleState.Locked) AddChild(new TierBanner(toggle.Tier, 28) { Position = new(left + 4, 18) });
-            else if (toggle.State == ToggleState.ForSale)
+            if (toggle.State == ToggleState.ForSale)
             {
                 VBoxContainer price = Build.Prices.Column(kit, toggle.Price, 26, TextSize.Plain);
                 (price.Position, price.Size) = (new(left, 4), new(wide, size.Y - 8));
@@ -63,9 +61,8 @@ internal sealed partial class ToggleCell : Control
         {
             ToggleState.On => (Colours.Card, Colours.Good),
             ToggleState.Out => (Colours.Card, Colours.Bad),
-            ToggleState.Locked => (Colors.Transparent, Colours.Faint with { A = .5f }),
             _ => (Colours.Card with { A = .6f }, Colours.Faint),
-        }, State is PressState.Under or PressState.Pressed && _toggle.State != ToggleState.Locked, isDashed: _toggle.State is ToggleState.ForSale or ToggleState.Locked, () => DrawFocus(new Rect2(Vector2.Zero, Size).Grow(-5)));
+        }, State is PressState.Under or PressState.Pressed, isDashed: _toggle.State == ToggleState.ForSale, () => DrawFocus(new Rect2(Vector2.Zero, Size).Grow(-5)));
     }
 
     private sealed partial class WordLess : Pressable

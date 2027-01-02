@@ -1,5 +1,6 @@
 using Misfits.Core;
 using Misfits.Fort;
+using Misfits.Quests;
 using Misfits.Stock;
 using Misfits.Trade;
 using Misfits.Units;
@@ -34,7 +35,8 @@ public sealed record SignView(Key<BuildingKind> Building, Line Name, int? Tier, 
     public Line? Opens { get; init; }
 }
 
-public sealed record FamilyView(BuildFamily Family, Line Name, Seq<SignView> Signs)
+/// <param name="Opens">What its first building needs, as long as all of them are locked (D-1103 point 4573). None: something in it can be built or stands.</param>
+public sealed record FamilyView(BuildFamily Family, Line Name, Seq<SignView> Signs, Line? Opens)
 {
     public int CanBuild => Signs.Count(sign => sign.State == SignState.CanBuild);
 }
@@ -46,7 +48,8 @@ public sealed record OpeningView(Spot Where, Seq<PriceView> Price, Line? WhyNot)
 }
 
 /// <summary>What can be built and where the fort can grow.</summary>
-public sealed record BuildView(Seq<FamilyView> Families, Seq<OpeningView> Openings)
+/// <param name="First">Where the shelf opens until the way to the first quest is built. None: where it was left.</param>
+public sealed record BuildView(Seq<FamilyView> Families, Seq<OpeningView> Openings, BuildFamily? First)
 {
     public SignView Sign(Key<BuildingKind> building) => Families.SelectMany(family => family.Signs).First(sign => sign.Building == building);
 }
@@ -95,8 +98,9 @@ public static class BuildShown
     ];
 
     private static readonly Derived<TheGame, BuildView> All = new("what can be built", (reading, _) => new(
-        Shelf.Select(family => new FamilyView(family.Family, NameOf(family.Family), family.Buildings.Select(building => SignOf(reading, building)).ToSeq())).ToSeq(),
-        reading.Openable().Select(where => new OpeningView(where, Price(reading, reading.CostOf(new OpenPlace(where))), reading.Refuse(new OpenPlace(where))?.Why)).ToSeq()));
+        Shelf.Select(family => FamilyOf(reading, family.Family, family.Buildings.Select(building => SignOf(reading, building)).ToSeq())).ToSeq(),
+        reading.Openable().Select(where => new OpeningView(where, Price(reading, reading.CostOf(new OpenPlace(where))), reading.Refuse(new OpenPlace(where))?.Why)).ToSeq(),
+        reading.Able<OpensBoard>().Count == 0 ? BuildFamily.Quests : null));
 
     /// <summary>What can't change as the game goes on.</summary>
     private static readonly Derived<Key<BuildingKind>, Seq<TierGoods>> GoodsByTier = new("goods of a building by tier", (reading, building) =>
@@ -149,6 +153,12 @@ public static class BuildShown
             .Select(sign => (sign.Building, reading.Refuse(Putting(reading, sign.Building, where))!.Why)).ToSeq(),
         IfPossible(reading, new ClosePlace(where)));
 
+    private static FamilyView FamilyOf(Reading reading, BuildFamily family, Seq<SignView> signs)
+    {
+        SignView first = signs[0];
+        return new(family, NameOf(family), signs, signs.Any(sign => sign.State != SignState.Locked) ? null : first.Opens ?? Line.Of("fort-page/build/first", ("building", reading.BuildingName(first.First[0]))));
+    }
+
     private static SignView SignOf(Reading reading, Key<BuildingKind> building)
     {
         int? tier = reading.Standing(building)?.Tier;
@@ -160,6 +170,7 @@ public static class BuildShown
         Seq<PriceView> price = Price(reading, reading.CostOf(Putting(reading, building, default)));
         return new(building, name, tier, price.Any(one => one.IsShort) ? SignState.Short : SignState.CanBuild, price, []);
     }
+
     private static Command Putting(Reading reading, Key<BuildingKind> building, Spot where) => reading.Standing(building) is null ? new Build(building, where) : new AddRoom(building, where);
 
     private static IEnumerable<Spot> Empty(Reading reading) => reading.OpenPlaces().Where(where => reading.BuildingAt(where) is null);

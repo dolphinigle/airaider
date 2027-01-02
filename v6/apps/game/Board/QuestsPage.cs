@@ -29,12 +29,12 @@ internal sealed partial class QuestsPage : Control, IOpenPage
     private readonly Playing _playing;
     private GoodsBarView? _goods;
 
-    public QuestsPage(KitTools kit, Playing playing, QuestAnswers answers, Action<Goes> goes, Action closes)
+    public QuestsPage(KitTools kit, Playing playing, QuestAnswers answers, Action<Goes> goes, Action closes, Action toFort)
     {
         _playing = playing;
         _bar = new(kit, goes);
         _board = new(kit, playing, answers, GoodOf, OpenSquad, closes);
-        _squad = new(kit, playing, answers, Sent, () => ShowSquad(false)) { Visible = false };
+        _squad = new(kit, playing, answers, toFort, () => ShowSquad(false)) { Visible = false };
     }
 
     public override void _Ready()
@@ -89,12 +89,6 @@ internal sealed partial class QuestsPage : Control, IOpenPage
         // What is covered isn't drawn.
         (_squad.Visible, _board.Visible) = (isOpen, !isOpen);
         ShowNow();
-    }
-
-    private void Sent(SquadSheet sheet)
-    {
-        ShowSquad(false);
-        _board.March(sheet);
     }
 
     private void ShowNow()

@@ -12,10 +12,14 @@ internal static class Plates
     public static void DrawRound(CanvasItem on, Rect2 box, bool isLit) => Drawn.Of("round").Print(on, box, new(Colours.Plate, isLit ? Colours.Lit : Colours.Gilt, default));
 
     /// <summary>How many wait: a small red disc with its number.</summary>
-    public static void Count(CanvasItem on, Vector2 middle, int waiting)
+    public static void Count(CanvasItem on, Vector2 middle, int waiting) => Badge(on, middle, Numbers.Rounded(Core.Amount.Of(waiting)));
+
+    /// <summary>In the same place: something was forgotten there.</summary>
+    public static void Warning(CanvasItem on, Vector2 middle) => Badge(on, middle, "!");
+
+    private static void Badge(CanvasItem on, Vector2 middle, string text)
     {
         const int Size = 15;
-        string text = Numbers.Rounded(Core.Amount.Of(waiting));
         Font font = Type.Of(Weight.Heavy);
         Framed.Count(on, middle, 13.5f, Colours.Bad, Colours.Card);
         Vector2 size = font.GetStringSize(text, fontSize: Size);

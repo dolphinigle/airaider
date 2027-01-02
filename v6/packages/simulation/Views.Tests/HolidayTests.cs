@@ -24,16 +24,17 @@ public sealed class HolidayTests
     }
 
     [Fact]
-    public void TheOthersWaitTheLongestIdleFirstAndThrallsLast()
+    public void TheOthersWaitTheLongestIdleFirstAndNoThrallsUntilTheyMayCome()
     {
-        Id<Unit> dag = _game.Joins(Standing.Thrall), ann = _game.Joins(Standing.Merc), bob = _game.Joins(Standing.Merc);
+        _game.Joins(Standing.Thrall);
+        Id<Unit> ann = _game.Joins(Standing.Merc), bob = _game.Joins(Standing.Merc);
         _game.Must(new EndWeek());
         _game.Must(new EndWeek());
         Id<Unit> cid = _game.Joins(Standing.Merc);
         HolidayView room = _game.Now.HolidayView();
         GuestView guest = Assert.Single(room.Places[0].Guests);
         Assert.Equal((ann, 2, false), (guest.Who.Unit, guest.Weeks, guest.IsHalf));
-        Assert.Equal([(bob, 2, null), (cid, 0, null), (dag, 2, "vacation/no-thralls")], room.Idle.Select(one => (one.Who.Unit, one.Weeks, one.WhyNot?.Key)));
+        Assert.Equal([(bob, 2), (cid, 0)], room.Idle.Select(one => (one.Who.Unit, one.Weeks)));
     }
 
     [Fact]

@@ -84,6 +84,7 @@ internal sealed partial class BuildLayer : Control
     public void Begin()
     {
         Visible = true;
+        if (_view?.First is { } first) _shelf.GoTo(first);
         Drop();
     }
 

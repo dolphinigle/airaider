@@ -34,10 +34,10 @@ public sealed class TogglesTests
     }
 
     [Fact]
-    public void AHigherTierIsLockedAndMoraleHasNoToggles()
+    public void WhatAHigherTierOpensIsNotThereAndMoraleHasNoToggles()
     {
         TestGame game = Farmstead();
-        Assert.Equal([ToggleState.ForSale, ToggleState.Locked, ToggleState.Locked], game.Now.TogglesView(coming: null).Buildings.First(one => one.Building == Farm).Toggles.Select(toggle => toggle.State));
+        Assert.Equal([ToggleState.ForSale], game.Now.TogglesView(coming: null).Buildings.First(one => one.Building == Farm).Toggles.Select(toggle => toggle.State));
         Assert.DoesNotContain(game.Now.TogglesView(coming: null).Buildings, one => one.Building == Dormitory);
     }
 

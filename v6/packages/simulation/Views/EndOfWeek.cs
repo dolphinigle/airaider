@@ -61,7 +61,6 @@ public sealed record WastedThere(Key<BuildingKind> Building, Line Name, Amount W
 public abstract record SmallTrouble
 {
     /// <summary>A building that gives Morale or Terror by its workers, and has none.</summary>
-    public sealed record NobodyWorks(Key<BuildingKind> Building, Line Name) : SmallTrouble;
 
     public sealed record LessonWaits(PersonView Pupil, Line Why) : SmallTrouble;
 
@@ -165,8 +164,6 @@ public static class EndOfWeekShown
         if (reading.WhoComesBack() is { } back) yield return new SmallTrouble.IsOnTheWay(reading.PersonView(back));
         if (reading.Control() is var control && reading.Defiance() is var defiance && control < defiance) yield return new SmallTrouble.ThrallsSlip(control, defiance);
         if (reading.Captives().Count - reading.AllPens() is var without and > 0) yield return new SmallTrouble.WithoutACell(without);
-        foreach (BuildingKind kind in reading.Defs<BuildingKind>().Where(kind => kind.Can.OfType<Serves>().Any() && kind.Jobs.Any(job => job.IsWork)).OrderBy(kind => kind.Order))
-            if (reading.Standing(kind.Key) is not null && reading.WorkSum(kind.Key) is { } sum && sum.Work == Amount.Zero) yield return new SmallTrouble.NobodyWorks(kind.Key, reading.BuildingName(kind.Key));
         foreach (LessonWaited waited in coming?.Told.OfType<LessonWaited>() ?? [])
             yield return new SmallTrouble.LessonWaits(reading.PersonView(waited.Lesson.Pupil), TeachingShown.WhyWaits(waited.Lesson, waited.Why));
         foreach (SideQuest side in reading.SideQuests().Where(side => side.LastWeek == reading.Week() && !side.IsPromised)) yield return Ends(reading, side);

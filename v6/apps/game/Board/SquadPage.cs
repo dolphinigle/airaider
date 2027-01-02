@@ -22,7 +22,7 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
     private readonly KitTools _kit;
     private readonly Playing _playing;
     private readonly QuestAnswers _answers;
-    private readonly Action<SquadSheet> _sent;
+    private readonly Action _sent;
     private readonly PictureBox _wood;
     private readonly Ornament _bar, _frame;
     private readonly SignButton _back;
@@ -43,7 +43,7 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
     private SquadStage? _stage;
     private RouteRow? _route;
 
-    public SquadPage(KitTools kit, Playing playing, QuestAnswers answers, Action<SquadSheet> sent, Action back)
+    public SquadPage(KitTools kit, Playing playing, QuestAnswers answers, Action sent, Action back)
     {
         (_kit, _playing, _answers, _sent) = (kit, playing, answers, sent);
         _wood = new(kit, BoardPage.Wood, fills: true);
@@ -176,7 +176,7 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
         (_skip.Visible, _notice.IsSent) = (false, false);
         _stage?.QueueFree();
         _stage = null;
-        _sent(View);
+        _sent();
     }
 
     private void Fill()

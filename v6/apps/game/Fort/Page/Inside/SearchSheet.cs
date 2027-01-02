@@ -44,13 +44,15 @@ internal sealed partial class SearchSheet : InsideSheet
         Head(isRecruits ? "prizes-and-items/recruit" : "prizes-and-items/captive", isRecruits ? Line.Of("fort-page/search/next-recruit") : Line.Of("fort-page/search/next-captive"), null);
         Coming(search);
         NoticeView notice = search.Notice;
-        Head("prizes-and-items/skill-training", Line.Of("fort-page/search/skill"), notice.SkillNeeds is null ? notice.SkillSurely : null);
-        if (notice.SkillNeeds is { } sign) Needs(sign);
-        else Rows(notice.Skills.Select(skill => Tile(Signs.Of(skill.Key), skill.Name, notice.Now.Skill == skill.Key, notice.Turned(skill.Key), null)));
-        Head("menus-and-layers/roster", Line.Of("fort-page/search/people"), notice.Surely);
-        if (notice.PeopleNeeds is { } list) Needs(list);
-        else
+        // What it can't ask for yet isn't there at all (D-1103 point 4577).
+        if (notice.SkillSurely is not null)
         {
+            Head("prizes-and-items/skill-training", Line.Of("fort-page/search/skill"), notice.SkillSurely);
+            Rows(notice.Skills.Select(skill => Tile(Signs.Of(skill.Key), skill.Name, notice.Now.Skill == skill.Key, notice.Turned(skill.Key), null)));
+        }
+        if (notice.Surely is not null)
+        {
+            Head("menus-and-layers/roster", Line.Of("fort-page/search/people"), notice.Surely);
             Rows(notice.Peoples.Select(people => Tile(Signs.Of(people.People), people.Name, notice.Now.Peoples.Contains(people.People), notice.Turned(people.People), people.WhyNot))
                 .Concat(new[] { (Gender.Woman, Line.Of("people/woman")), (Gender.Man, Line.Of("people/man")) }.Select(gender => Tile(Signs.Of(gender.Item1), gender.Item2, notice.Now.Genders.Contains(gender.Item1), notice.Turned(gender.Item1), null))));
             Put(new Tick(_kit, isRecruits ? Line.Of("fort-page/search/all-recruits") : Line.Of("fort-page/search/all-captives"), notice.Now.ForAll, () => Asks(notice.TurnedForAll())), new(0, _y, Size.X, RowHigh));
@@ -88,14 +90,6 @@ internal sealed partial class SearchSheet : InsideSheet
             Put(card, new(at * (wide + Gap), _y, wide, ChanceHigh));
         }
         _y += ChanceHigh + Gap;
-    }
-
-    /// <summary>What it can't ask for yet, and which upgrade lets it.</summary>
-    private void Needs(Line upgrade)
-    {
-        Put(new Icon(_kit, "states-of-things-and-buildings/locked", null) { CustomMinimumSize = Vector2.Zero }, new(4, _y + 4, 36, 36));
-        Put(new Words(_kit, Line.Of("fort-page/search/needs", ("upgrade", upgrade)), TextSize.Plain, Weight.Bold) { Ink = Colours.Faint, GivesWay = true }, new(HeadHigh + 8, _y, Size.X - HeadHigh - 8, RowHigh));
-        _y += RowHigh + Gap;
     }
 
     private void Rows(IEnumerable<Toggle> tiles)

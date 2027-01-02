@@ -53,11 +53,6 @@ internal sealed partial class BoardPage(KitTools kit, Playing playing, QuestAnsw
     public void OpenSide(Id<SideQuest> quest) => _sides.Open(quest);
 
     /// <summary>The squad has just been sent: they walk to the quest on the map.</summary>
-    public void March(SquadSheet sheet)
-    {
-        if (sheet.Notice.Point is { } point) _map.March(sheet.Seats.Select(seat => seat.Who).OfType<SquadMember>().Select(who => who.Look), point, Sharpness);
-    }
-
     /// <summary>Escape: first the drawer.</summary>
     public bool StepBack() => _sides.Close();
 

@@ -194,11 +194,16 @@ public sealed partial class FortStage(KitTools kit) : Control
                 if (button.Pressed) Down(button);
                 else Up(button.Position);
                 return;
+            // The left button picks, the middle one takes hold of the fort (D-1103 point 4614).
+            case InputEventMouseButton { ButtonIndex: MouseButton.Middle } button:
+                AcceptEvent();
+                _holds = button.Pressed ? Holds.TheFort : Holds.Nothing;
+                return;
             case InputEventMouseButton { Pressed: true, ButtonIndex: MouseButton.WheelUp or MouseButton.WheelDown } wheel:
                 Move(_camera.Zoomed(wheel.ButtonIndex == MouseButton.WheelUp ? Step : 1 / Step, wheel.Position, Size, _farthest));
                 break;
             case InputEventMouseMotion motion when _holds is Holds.NotYetClear:
-                if (motion.Position.DistanceTo(_pressedAt) >= StillAPress) _holds = Drags?.Invoke(_pressedAt) == true ? Holds.ARoom : Holds.TheFort;
+                if (motion.Position.DistanceTo(_pressedAt) >= StillAPress) _holds = Drags?.Invoke(_pressedAt) == true ? Holds.ARoom : Holds.Nothing;
                 return;
             case InputEventMouseMotion motion when _holds is Holds.TheFort: Move(_camera with { Middle = _camera.Middle - motion.Relative / _camera.Scale }); break;
             case InputEventMouseMotion motion:

@@ -59,7 +59,11 @@ public enum Goes
 
 /// <param name="Waiting">How many wait there. 0: no number.</param>
 /// <param name="Opens">What opens it, as long as it is locked.</param>
-public sealed record MenuView(Goes To, int Waiting = 0, Line? Opens = null);
+public sealed record MenuView(Goes To, int Waiting = 0, Line? Opens = null)
+{
+    /// <summary>What the player may have forgotten there this week, and why it is so.</summary>
+    public (Line What, Line Why)? Warns { get; init; }
+}
 
 public sealed record GoodsBarView(Seq<MakerView> Makers);
 
@@ -87,7 +91,7 @@ public static class FortPageShown
 
     private static readonly Derived<TheGame, Seq<MenuView>> Menus = new("menus of the fort", (reading, _) =>
     [
-        new(Goes.Build), new(Goes.Goods), With(reading, Goes.Quests, WarRoom), new(Goes.People), new(Goes.Goals), new(Goes.Newspaper),
+        new(Goes.Build), new(Goes.Goods), Quests(reading), new(Goes.People), new(Goes.Goals), new(Goes.Newspaper),
         new(Goes.Captives, 0, reading.Captives().Count > 0 || reading.Standing(Prison) is not null ? null : Line.Of("fort-page/opens/captives")),
         new(Goes.Teaching, 0, reading.Able<Teaches>().Count > 0 ? null : Line.Of("fort-page/opens/teaching")),
         Fortune(reading),
@@ -117,6 +121,12 @@ public static class FortPageShown
     /// <summary>Locked until the building stands.</summary>
     private static MenuView With(Reading reading, Goes to, Key<BuildingKind> building) =>
         new(to, 0, reading.Standing(building) is not null ? null : Line.Of("fort-page/opens/building", ("building", reading.BuildingName(building))));
+
+    private static MenuView Quests(Reading reading)
+    {
+        MenuView menu = With(reading, Goes.Quests, WarRoom);
+        return menu.Opens is null && reading.WhyNobodyGoes() is { } why ? menu with { Warns = (Line.Of("fort-page/warns/nobody-goes"), why) } : menu;
+    }
 
     private static MenuView Fortune(Reading reading)
     {

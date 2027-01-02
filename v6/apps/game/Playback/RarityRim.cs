@@ -36,11 +36,12 @@ internal sealed partial class RarityFace : Control
     private readonly Star _star;
     private readonly Clipped _face;
 
-    public RarityFace(KitTools kit, string look, Star star, Vector2 size)
+    /// <param name="expression">How they look. None: as always.</param>
+    public RarityFace(KitTools kit, string look, Star star, Vector2 size, string? expression = null)
     {
         (_star, Size, CustomMinimumSize, MouseFilter, TextureFilter) = (star, size, size, MouseFilterEnum.Ignore, TextureFilterEnum.LinearWithMipmaps);
         float rim = MathF.Round(size.X * RarityRim.Frame);
-        AddChild(_face = new(kit, look, size - new Vector2(2 * rim, 2 * rim), 5, hasGround: false) { Position = new(rim, rim) });
+        AddChild(_face = new(kit, look, size - new Vector2(2 * rim, 2 * rim), 5, hasGround: false, expression) { Position = new(rim, rim) });
     }
 
     /// <summary>They came home with a new wound: the plain card, dyed red.</summary>

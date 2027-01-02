@@ -13,10 +13,11 @@ internal sealed partial class Clipped : Control
 
     /// <param name="round">Of its corners. Half its width: it is a circle.</param>
     /// <param name="hasGround">Paper behind it. Otherwise it is cut out, and what lies there is seen around it.</param>
-    public Clipped(KitTools kit, string look, Vector2 size, float round, bool hasGround = true)
+    /// <param name="expression">How they look (Faces.Painted). None: as always.</param>
+    public Clipped(KitTools kit, string look, Vector2 size, float round, bool hasGround = true, string? expression = null)
     {
         (_round, _hasGround, Size, CustomMinimumSize, MouseFilter, ClipChildren) = (round, hasGround, size, size, MouseFilterEnum.Ignore, hasGround ? ClipChildrenMode.AndDraw : ClipChildrenMode.Only);
-        AddChild(_face = new(kit, $"people/{look}/face-1", fills: true) { Size = size });
+        AddChild(_face = new(kit, Faces.Painted(look, expression), fills: true) { Size = size });
     }
 
     public bool IsGrey { set => _face.Material = value ? Colours.Locked : null; }

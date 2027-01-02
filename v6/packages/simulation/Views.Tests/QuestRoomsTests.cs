@@ -23,16 +23,22 @@ public sealed class QuestRoomsTests
         Assert.Equal(game.Now.CardsToDeal().Count, Chosen(game).Skulls.Count);
         game.Must(new SetMix(Room(game).Mixes[0].Mix));
         Assert.Equal([1, 1, 1, 1], Chosen(game).Skulls);
-        Assert.Equal([1, 2, 3], Room(game).Mixes.Index().Where(one => one.Item.WhyNot is null).Select(one => one.Index + 1));
-        Assert.Equal(4, Room(game).Mixes[^1].StaysFrom);
-        Assert.Equal([1, 2, 3, 3, 4], Room(game).Mixes[^1].Skulls);
+        Assert.Equal(3, Room(game).Mixes.Count);
+        WarRoomView all = Room(Company.With(WarRoom, 4, new("war-room/region-map"), new("war-room/danger-map"), new("war-room/nightmare-map")));
+        Assert.Equal(4, all.Mixes[^1].StaysFrom);
+        Assert.Equal([1, 2, 3, 3, 4], all.Mixes[^1].Skulls);
+    }
+
+    [Fact]
+    public void WhatNoUpgradeHasOpenedIsNotThere()
+    {
+        WarRoomView plain = Room(Company.With(WarRoom, 1));
+        Assert.Equal((0, null, null), (plain.Mixes.Count, plain.Wanted, plain.Unwanted));
     }
 
     [Fact]
     public void ARewardIsHuntedForOrLeftOutNeverBoth()
     {
-        TestGame plain = Company.With(WarRoom, 2);
-        Assert.Equal((null, null), (Room(plain).Wanted, Room(plain).Unwanted));
         TestGame game = Company.With(WarRoom, 3, new("war-room/scout-reports"), new("war-room/captain-s-orders"));
         Assert.Equal((4, Share.Percent(80)), (Room(game).Wanted, Room(game).Unwanted));
         game.Must(new LookFor(Relic, true));
