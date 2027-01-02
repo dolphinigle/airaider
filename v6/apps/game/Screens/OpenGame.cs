@@ -173,6 +173,8 @@ internal sealed partial class OpenGame : Node
     /// <summary>For tests: which week it is.</summary>
     internal int Week => _game?.Reading.Week() ?? 0;
     internal Reading? Reading => _game?.Reading;
+    /// <summary>Every page shows the game as it is, with its forecast.</summary>
+    internal bool IsUpToDate => _game is { } game && game.Moment == _seen && !game.Ask(Foreseeing.ThisWeek, default).IsBeingWorkedOut;
 
     private void ComeHome(GameSession game, double delta)
     {
@@ -199,7 +201,7 @@ internal sealed partial class OpenGame : Node
         _hasCome = true;
     }
 
-    private bool Do(Command command)
+    internal bool Do(Command command)
     {
         if (_game is not { } game || game.Do(command) is not { } done) return true;
         _kit.Book.Game = game.Reading;

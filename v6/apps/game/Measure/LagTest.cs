@@ -23,7 +23,7 @@ internal sealed partial class LagTest(Node on, KitTools kit, OpenThings open)
     private const int Pictures = 60, Times = 5, Faults = 3, Rounds = 3, Planted = 20, LongestWait = 180;
     /// <summary>For whoever looks for a reason: only the steps with this in their name, or this|or this, and one round of each.</summary>
     private const string Only = "--only=";
-    private const double Longest = 1000.0 / Pictures;
+    private const double Longest = 1000.0 / Pictures, Freeze = 50;
     // The largest the game shows. The old ground, fort/shared/ground3 (55 MB opened), is larger and took 20 ms; the finished lands replaced it.
     private static readonly string[] Heaviest = ["land/volcanic/winter-front", "land/volcanic/winter-ground", "land/volcanic/deep"];
 
@@ -93,6 +93,10 @@ internal sealed partial class LagTest(Node on, KitTools kit, OpenThings open)
             yield return Teaching();
             yield return Captives();
             foreach (string heavy in Heaviest) yield return ComesIn(heavy);
+            // Last: from the first of them on a whole game is open.
+            yield return PutToWork();
+            yield return WorkOnPages();
+            yield return SquadAndTiles();
         }
     }
 
@@ -259,7 +263,7 @@ internal sealed partial class LagTest(Node on, KitTools kit, OpenThings open)
     private async Task<(bool IsFast, double Slowness)> HoldsOnce(Step step, OtherPrograms others)
     {
         List<double> worst = [];
-        List<string> slow = [];
+        List<string> slow = [], first = [];
         List<double> slowness = [];
         for (int time = 0; time < Times; time++)
         {
@@ -271,6 +275,8 @@ internal sealed partial class LagTest(Node on, KitTools kit, OpenThings open)
             Work.Begin();
             await step.Play();
             worst.Add(Work.Longest);
+            // It isn't judged, but the player meets it too: what would be seen as a freeze is named.
+            if (time == 0) first = [.. Work.Over(Freeze)];
             // The first time is slower for everybody; the next slowest shows what is ours.
             if (time == 1 || time > 1 && worst[time] == worst.Skip(1).Max()) slow = [.. Work.Over(Longest)];
             open.CloseAll();
@@ -279,6 +285,7 @@ internal sealed partial class LagTest(Node on, KitTools kit, OpenThings open)
         double busy = others.Cores, usual = slowness.Order().ElementAt(Times / 2);
         string says = isFast ? "ok   " : step.IsPlanted || busy <= OtherPrograms.Bearable && usual <= Yardstick.Bearable ? "LAGS " : "busy ";
         GD.Print(string.Create(CultureInfo.InvariantCulture, $"{says} {step.Name}: longest frame {string.Join(", ", worst.Select(frame => frame.ToString("0.0", CultureInfo.InvariantCulture)))} ms; {Work.Usual}; others used {busy:0.0} cores, the PC took {usual:0.00} times its best"));
+        foreach (string frame in first) GD.Print("      the first time, " + frame);
         if (!isFast) foreach (string frame in slow) GD.Print("      " + frame);
         return (isFast, usual);
     }
