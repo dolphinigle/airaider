@@ -1,0 +1,25 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>What flies, and how it lands</title>
+<style>:root{color-scheme:dark}body{margin:0;background:#17130f;color:#efe3cb;font:17px/1.5 Georgia,serif}main{max-width:1100px;margin:auto;padding:20px 16px 48px}h1{font-size:28px;margin:0 0 4px}p{margin:0 0 14px;color:#cdbd9f}canvas{width:100%;display:block;border-radius:6px;background:#000}
+#b{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}button{font:inherit;color:inherit;background:#2c241b;border:1px solid #6b573b;border-radius:6px;padding:6px 14px;cursor:pointer}button[aria-pressed=true]{background:#a8321f;border-color:#d9a25a}button:focus-visible{outline:2px solid #f0c46a}
+#t{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}figure{margin:0;background:#8d9aa3;color:#1c1713;border-radius:6px;padding:10px}figure div{display:flex;align-items:center;justify-content:space-between;height:110px;gap:8px}figure img{max-width:48%;max-height:104px}figcaption{font-weight:bold}</style></head><body><main>
+<h1>What flies, and how it lands</h1><p>Each one has a picture in flight and one for the hit. They play one after another; press a name to repeat one.</p>
+<canvas id="c" width="1600" height="640"></canvas><div id="b"></div><div id="t"></div></main>
+<script>
+const PIC=/*PIC*/,ORC=/*ORC*/,NAMES=/*NAMES*/,WIDE=/*WIDE*/;
+// Lengths in centimetres as in Missiles.cs; pale things take the colour of their magic.
+const LONG={arrow:74,bolt:46,spear:168,knife:36,axe:62,star:22,disc:40,net:84,egg:16,hand:72,wolf:128,bird:78},TUMBLES=new Set(['knife','axe','star','disc','net','egg']),PALE={hand:'#9a63d8',wolf:'#5fb6e8',bird:'#e9c75a'},OVER=new Set(['net','egg']);
+const CM=2.4,g=c.getContext('2d'),I={},cl=x=>Math.max(0,Math.min(1,x));let only=null,k=0,start=0;
+const dyed=(im,col)=>{const o=document.createElement('canvas');o.width=im.width;o.height=im.height;const x=o.getContext('2d');x.drawImage(im,0,0);x.globalCompositeOperation='multiply';x.fillStyle=col;x.fillRect(0,0,o.width,o.height);x.globalCompositeOperation='destination-in';x.drawImage(im,0,0);return o};
+const orc=(p,x,y,white)=>{const im=I[p],o=ORC[p],s=1.15;g.save();g.translate(x,y);g.scale(-s,s);if(white)g.filter='brightness(1.9)';g.drawImage(im,-o.ground[0]*im.width,-o.low*im.height);g.restore();return[x-(o.chest[0]-o.ground[0])*im.width*s,y-(o.low-o.chest[1])*im.height*s]};
+function draw(now){const n=NAMES[k],fast=['arrow','spear','bolt'].includes(n)?.3:.5,t=(now-start)/1000-.35,hit=t-fast,ghost=!!PALE[n];
+ g.drawImage(I.stage,0,-200,1600,900);const back=hit>0?16*Math.exp(-hit*7):0,pose=hit>0&&hit<.55?'hurt':'idle',at=orc(pose,1180+back,590,hit>0&&hit<.07);
+ const to=[at[0]-26,at[1]-8],from=[250,370],s=LONG[n]*CM/WIDE[n];
+ if(t>=0&&hit<0){const q=t/fast,x=from[0]+(to[0]-from[0])*q,y=from[1]+(to[1]-from[1])*q;g.save();g.translate(x,y);g.globalAlpha=ghost?cl(q/.25):1;if(TUMBLES.has(n))g.rotate(q*14);const im=I[n];g.drawImage(im,-im.width*s/2,-im.height*s/2,im.width*s,im.height*s);g.restore()}
+ if(hit>=0&&hit<1){const im=I[n+'-hit'],over=OVER.has(n),grow=over?.7+.3*cl(hit/.08):1,quiver=over||ghost?0:Math.sin(hit*70)*.09*Math.exp(-hit*9),z=s*grow*({egg:2,net:1.7}[n]||1),snap=ghost?10*Math.exp(-hit*14):0;
+  g.save();g.translate(to[0]+(over?30:12)+snap,to[1]);g.rotate(quiver+Math.atan2(to[1]-from[1],to[0]-from[0])*(over?0:1));g.globalAlpha=1-cl((hit-(ghost?.3:.6))/.35);g.drawImage(im,over?-im.width*z/2:-im.width*z,-im.height*z/2,im.width*z,im.height*z);g.restore()}
+ if(hit>1.3){start=now;if(!only){k=(k+1)%NAMES.length;mark()}}}
+const mark=()=>[...b.children].forEach((e,i)=>e.setAttribute('aria-pressed',i==k));
+NAMES.forEach((n,i)=>{const e=document.createElement('button');e.textContent=n;e.onclick=()=>{only=n;k=i;start=performance.now();mark()};b.append(e);const f=document.createElement('figure');f.innerHTML=`<div><img alt="${n} in flight" src="${PIC[n]}"><img alt="${n} at the hit" src="${PIC[n+'-hit']}"></div><figcaption>${n}</figcaption>`;t.append(f)});
+const every=document.createElement('button');every.textContent='all in turn';every.onclick=()=>{only=null};b.append(every);
+Promise.all(Object.entries(PIC).map(([n,u])=>new Promise(r=>{const im=new Image();im.onload=()=>{const col=PALE[n.replace('-hit','')];I[n]=col?dyed(im,col):im;r()};im.src=u}))).then(()=>{mark();start=performance.now();window.ready=true;window.show=(i,at)=>{k=i;start=0;draw(at*1000)};const loop=w=>{if(!window.still)draw(w);requestAnimationFrame(loop)};requestAnimationFrame(loop)});
+</script></body></html>

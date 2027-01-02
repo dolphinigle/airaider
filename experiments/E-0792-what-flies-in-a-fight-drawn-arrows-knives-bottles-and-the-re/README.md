@@ -29,3 +29,7 @@ They take the place of the strokes in `Battle/Missiles.cs` and `Flyer.cs`. The l
 ## Next
 
 Folder 3 builds them in; the designer's look comes with its film.
+
+## The hit pictures (2 January 2027, D-1103 point 4455)
+
+"two variations: travel and on hit". `hits.py` writes the sheet of twelve (`prompts/c.txt`, both flying sheets attached), `name.py hit` cuts them to `raw/cut/<name>-hit.webp` (the axe is the flying one, turned until its edge faces right). In the assets: `v6/quest-ui/flying/<name>-hit.webp` for arrow, bolt, spear, knife, axe, star, disc, net, egg, hand, wolf, bird. Same scale as the flying picture (so the flying picture's width gives the scale). What sticks in: its right edge is where it goes into the body; the net (1.7 times as large, round the whole body) and the egg (2 times) lie over it. `page.py` + `page.html` show them on an orc: https://claude.ai/artifact/RXxxWSGiD8TARvZg7hMrAp. Without one: hammer, stone, card, bullet, pan, apple, boot, plate, lantern, coins (they bounce off); bottle and bomb burst by particles.
