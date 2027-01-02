@@ -65,8 +65,8 @@ internal sealed partial class InventoryPage : Control, IOpenPage
         _empty = new(kit, Line.Of("inventory/empty"), TextSize.Strong) { Wraps = true, Ink = Colours.Faint, Align = HorizontalAlignment.Center };
         (_head, _scene, _plate) = (new(kit), new(kit), new(kit, way => { _way = way; ShowWay(); }));
         _cover = new(GoOn) { Visible = false };
-        Lie(_sides, new Icon(kit, "menus-and-layers/items", null), new(WayBack.Ends, Top, 52, 52));
-        Lie(_sides, new Words(kit, Line.Of("inventory/title"), TextSize.Title, Weight.Heavy) { IsSign = true }, new(WayBack.Ends + 64, Top, 400, 52));
+        _sides.AddChild(WayBack.SignOf(kit, "menus-and-layers/items"));
+        Lie(_sides, new Words(kit, Line.Of("inventory/title"), TextSize.Title, Weight.Heavy) { IsSign = true }, new(WayBack.TitleFrom, Top, 400, 52));
         Lie(_sides, _shelves, new(Left - 4, Top + 66, Middle - Left - 12, 1080 - Top - 66));
         Lie(_sides, _heading, new(Right, Top, RightWide, 50));
         Lie(_sides, _picker, new(Right, Top + 58, RightWide, PickerBar.High));

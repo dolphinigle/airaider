@@ -1,6 +1,10 @@
 {
   "achievements": "Achievements",
+  "character-points": "Character Points",
+  "completed": "Completed ({many})",
+  "completed-when": "{company}, {date}",
   "continue": "Continue",
+  "decoration": "{decoration} Decoration",
   "deeds": {
     "quests": "Quests",
     "skills": "Skills",
@@ -8,6 +12,7 @@
     "backgrounds": "Backgrounds",
     "life-at-the-fort": "Life at the fort"
   },
+  "done": "Goal complete!",
   "earn-the-epithet": "Have a merc or a thrall earn the epithet.",
   "first-by-merc": "First earned by {who}, a merc of {company}. {date}.",
   "first-by-thrall": "First earned by {who}, a thrall of {company}. {date}.",
@@ -18,12 +23,15 @@
   "more": "More",
   "no-others": "Everything that can be done now is on your list",
   "nobody-yet": "Nobody has done it yet.",
+  "none-completed": "No goal is completed yet",
   "nothing-on-the-list": "Press a flag to put a goal on your list",
   "on-list": "On your list",
+  "opens": "New Goals Unlocked:",
   "points": "Points for making your own character when you start a new company",
   "put-on": "Put on list",
   "take-off": "Take off the list",
   "title": "Goals",
-  "wins": "You win the {decoration}",
+  "to-do": "To do",
+  "view": "View",
   "your-list": "Your list {have}/{most}"
 }

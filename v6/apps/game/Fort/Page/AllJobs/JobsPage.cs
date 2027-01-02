@@ -42,6 +42,7 @@ internal sealed partial class JobsPage : Screen<FortPageView>, IOpenPage
     private readonly Control _signs = new() { MouseFilter = MouseFilterEnum.Ignore }, _head = new() { MouseFilter = MouseFilterEnum.Ignore };
     private readonly SignButton _back;
     private readonly Words _title;
+    private readonly Icon _sign;
     private readonly List<WorkplaceRow> _narrowRows = [], _wideRows = [];
     private List<BuildingSign> _all = [];
     private (List<BuildingSign> Signs, Vector2 Size) _placed;
@@ -62,13 +63,14 @@ internal sealed partial class JobsPage : Screen<FortPageView>, IOpenPage
         _tray = new(kit, _ => goes(Goes.People), rows: 1);
         _hand = new(kit, new JobsMoves(kit, this, _tray, playing));
         _back = WayBack.Of(kit, closes);
+        _sign = WayBack.SignOf(kit, "menus-and-layers/jobs");
         _title = new(kit, Line.Of("fort-page/layer/jobs"), TextSize.Title, Weight.Heavy) { IsSign = true, GivesWay = true };
         (_narrow, _wide) = (MadeList(_narrowRows, columns: 1), MadeList(_wideRows, WideColumns));
     }
 
     public override void _Ready()
     {
-        foreach (Control part in new Control[] { _signs, _narrow, _wide, _head, _back, _title, _tray, _bar, _hand }) AddChild(part);
+        foreach (Control part in new Control[] { _signs, _narrow, _wide, _head, _back, _sign, _title, _tray, _bar, _hand }) AddChild(part);
         MakeWiden();
         _tray.HeightChanged += Place;
         Resized += Place;
@@ -282,8 +284,8 @@ internal sealed partial class JobsPage : Screen<FortPageView>, IOpenPage
         if (!_isWide) Lie(_signs, new(0, TopBar.High + HeadHigh, left, below - TopBar.High - HeadHigh));
         _signs.Visible = !_isWide;
         Lie(List, new(left + Edge, TopBar.High + HeadHigh, wide - 2 * Edge, below - TopBar.High - HeadHigh - 6));
-        Lie(_title, new(WayBack.Ends, TopBar.High + 2, left - WayBack.Ends, HeadHigh - 2));
-        _title.Visible = !_isWide;
+        Lie(_title, new(WayBack.TitleFrom, TopBar.High + 2, left - WayBack.TitleFrom, HeadHigh - 2));
+        _title.Visible = _sign.Visible = !_isWide;
         float head = _isWide ? WayBack.Ends : left + 2 * Edge;
         Lie(_head, new(head, TopBar.High + 4, Size.X - head, HeadHigh - 8));
         if (_widen is not null)

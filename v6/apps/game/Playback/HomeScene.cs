@@ -97,7 +97,7 @@ internal sealed partial class HomeScene : GateScene
         _prizes = HomeLayout.PrizeSize(all.Length);
         foreach ((int number, LootView loot) in all.Index())
         {
-            LootCard card = new(Tools.Kit, loot, _prizes) { Position = HomeLayout.Prize(number, all.Length, _prizes).Position, In = 0 };
+            LootCard card = new(Tools.Kit, LootSigns.GainOf(loot), _prizes) { Position = HomeLayout.Prize(number, all.Length, _prizes).Position, In = 0 };
             Front.AddChild(card);
             Time.Over(begins + number * EachCard, CardTakes, share => card.In = share);
         }

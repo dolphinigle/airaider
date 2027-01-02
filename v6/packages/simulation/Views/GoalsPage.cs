@@ -5,11 +5,12 @@ using Misfits.Records;
 
 namespace Misfits.Views;
 
-/// <summary>The goals that can be done now (goals.md). What is done is gone from here, and what isn't open yet is never spoken of.</summary>
+/// <summary>The goals that can be done now (goals.md). What isn't open yet is never spoken of.</summary>
 /// <param name="Followed">The player's own list, in the order in which they took them. It stands at the top right of the fort.</param>
 /// <param name="Others">All that are open besides.</param>
+/// <param name="Done">In any company of the player's (D-1103 point 4605).</param>
 /// <param name="Most">So many can be followed.</param>
-public sealed record GoalsView(Seq<GoalView> Followed, Seq<GoalView> Others, int Most)
+public sealed record GoalsView(Seq<GoalView> Followed, Seq<GoalView> Others, Seq<GoalView> Done, int Most)
 {
     public bool IsFull => Followed.Count >= Most;
 }
@@ -20,6 +21,8 @@ public sealed record GoalsView(Seq<GoalView> Followed, Seq<GoalView> Others, int
 /// <param name="Points">For a person the player makes themselves, in every company after this one.</param>
 public sealed record GoalView(Key<Goal> Key, Line Name, Line? About, Named<GoalFamily> Family, bool IsHard, bool InOrder, bool IsFollowed, int Points, Command? Turns, Seq<GoalStepView> Steps)
 {
+    /// <summary>The decoration it gives besides. None: nothing is drawn for it yet.</summary>
+    public Named<Decoration>? Wins { get; init; }
     /// <summary>What the player does next for it.</summary>
     public GoalStepView? Now => Steps.FirstOrDefault(step => !step.IsDone);
     public Share Done => Share.Percent(100 * Steps.Count(step => step.IsDone) / Steps.Count);
@@ -28,10 +31,9 @@ public sealed record GoalView(Key<Goal> Key, Line Name, Line? About, Named<GoalF
 /// <param name="How">None: what to do is clear.</param>
 public sealed record GoalStepView(string Name, Line Says, Line? How, bool IsDone, GoalWay Leads);
 
-/// <summary>What a goal that has just been done brought.</summary>
-/// <param name="Wins">None: nothing is drawn for it yet.</param>
+/// <summary>A goal that has just been done.</summary>
 /// <param name="Opens">What can be done now because of it.</param>
-public sealed record GoalDoneView(Key<Goal> Key, Line Name, int Points, Named<Decoration>? Wins, Seq<GoalView> Opens);
+public sealed record GoalDoneView(GoalView Goal, Seq<GoalView> Opens);
 
 /// <summary>Where the button of a step goes: there its player can do it.</summary>
 public abstract record GoalWay
@@ -57,6 +59,7 @@ public static class GoalsShown
         return new(
             followed.Select(goal => reading.GoalView(goal)).ToSeq(),
             reading.OpenGoals().Where(goal => !followed.Contains(goal.Key)).Select(goal => reading.GoalView(goal.Key)).ToSeq(),
+            reading.DoneGoals().Select(goal => reading.GoalView(goal.Key)).ToSeq(),
             reading.The<RecordNumbers>().MostFollowed);
     });
 
@@ -69,10 +72,13 @@ public static class GoalsShown
         bool isFollowed = reading.FollowedGoals().Contains(key);
         Command turns = isFollowed ? new DropGoal(key) : new FollowGoal(key);
         return new(key, reading.NameOf(key), goal.HasAbout ? reading.WordOf(key, "about") : null, new(goal.Family, reading.NameOf(goal.Family)), goal.IsHard, goal.InOrder, isFollowed, reading.The<SelfPrices>().ForAGoal, reading.Refuse(turns) is null ? turns : null,
-            goal.Steps.Select(step => new GoalStepView(step.Name, reading.WordOf(key, $"step/{step.Name}"), step.IsExplained ? reading.WordOf(key, $"how/{step.Name}") : null, done.Contains(step.Name), WayOf(reading, step))).ToSeq());
+            goal.Steps.Select(step => new GoalStepView(step.Name, reading.WordOf(key, $"step/{step.Name}"), step.IsExplained ? reading.WordOf(key, $"how/{step.Name}") : null, done.Contains(step.Name), WayOf(reading, step))).ToSeq())
+        {
+            Wins = goal.Wins is { } wins ? new(wins, reading.NameOf(wins)) : null,
+        };
     }
 
-    public static GoalDoneView GoalDoneView(this Reading reading, Key<Goal> key) => new(key, reading.NameOf(key), reading.The<SelfPrices>().ForAGoal, reading.Def(key).Wins is { } wins ? new(wins, reading.NameOf(wins)) : null,
+    public static GoalDoneView GoalDoneView(this Reading reading, Key<Goal> key) => new(reading.GoalView(key),
         reading.OpenGoals().Where(goal => goal.After.Contains(key)).Select(goal => reading.GoalView(goal.Key)).ToSeq());
 
     /// <summary>"build/inn", "building/gate", "jobs/prestige", or a page by its name.</summary>

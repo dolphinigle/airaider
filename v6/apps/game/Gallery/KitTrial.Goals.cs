@@ -1,7 +1,9 @@
 using Godot;
+using Misfits.Core;
 using Misfits.Game.Fort.Page;
 using Misfits.Game.Fort.Page.Build;
 using Misfits.Game.Goals;
+using Misfits.Game.Kit.Pieces;
 using Misfits.Game.Screens;
 using Misfits.Views;
 
@@ -40,15 +42,39 @@ internal sealed partial class KitTrial
         game.Go(Goes.Goals);
         await Settle(20);
         int onList = game.Reading!.GoalsView().Followed.Count;
-        await Click(Middle(In<GoalCard, SmallButton>()[^1]));
+        await Click(Middle(All<GoalCard>()[0].FindChildren("*", owned: false).OfType<SmallButton>().Last()));
         await Settle();
         Must(game.Reading!.GoalsView().Followed.Count == onList + 1, "a flag puts a goal on the list", game.Reading!.GoalsView().Followed.Count);
         await Click(Middle(In<GoalOnList, SmallButton>()[^1]));
         await Settle();
         Must(game.Reading!.GoalsView().Followed.Count == onList, "and takes it off", game.Reading!.GoalsView().Followed.Count);
+        await Click(Middle(In<GoalsPage, Tab>()[1]));
+        await Settle();
+        Must(All<WaxSeal>().Count == game.Reading!.GoalsView().Done.Count, "the second tab shows those that are completed, each with its seal", All<WaxSeal>().Count);
+        await Click(Middle(In<GoalsPage, Tab>()[0]));
+        await Settle();
         await ToTheFort();
+        await AGoalIsDone(game.Reading!);
         game.Leave();
         ground.QueueFree();
         await Settle();
+    }
+
+    /// <summary>What it opened can be looked at, and closing that leads back; Continue closes the whole.</summary>
+    private async Task AGoalIsDone(Reading game)
+    {
+        GoalView[] next = [.. game.GoalsView().Others.Take(2)];
+        GoalDoneBox.Open(kit, open, new(game.GoalsView().Followed[0], next.ToSeq()), goal => GoalBox.Open(kit, open, new(_ => { }, _ => { }), () => game.GoalView(goal)));
+        await Until(() => In<GoalDoneBox, WordButton>().Count == 3);
+        await Settle(200);
+        await Click(Middle(In<GoalDoneBox, WordButton>()[0]));
+        await Settle();
+        Must(Top<GoalBox>() is not null, "View opens the card of the goal that is new");
+        await Key(Godot.Key.Escape);
+        await Settle();
+        Must(Top<GoalBox>() is null && Top<GoalDoneBox>() is not null, "and closing it leads back");
+        await Click(Middle(In<GoalDoneBox, WordButton>()[^1]));
+        await Settle();
+        Must(open.IsGroundOnTop, "Continue leads to the fort");
     }
 }

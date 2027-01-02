@@ -15,9 +15,15 @@ internal static class WayBack
     /// <summary>What stands beside it in the page's head begins here.</summary>
     public const float Ends = Left + Side + Gap;
 
+    /// <summary>A page's title begins here, behind the sign of the page.</summary>
+    public const float TitleFrom = Ends + Side + 12;
+
     /// <summary>On the whole screen.</summary>
     public static readonly Rect2 Place = new(Left, Page.TopBar + Down, Side, Side);
 
     /// <param name="from">So far down begins what it is put on.</param>
     public static SignButton Of(KitTools kit, Action goes, float from = 0) => new(kit, "arrow", Line.Of("kit/back"), goes, Side) { Position = Place.Position - new Vector2(0, from), Size = Place.Size };
+
+    /// <summary>The sign of the button that opens the page, left of the page's title (D-1103 point 4607).</summary>
+    public static Icon SignOf(KitTools kit, string sign, float from = 0) => new(kit, sign, null) { CustomMinimumSize = Vector2.Zero, Position = new(Ends, Place.Position.Y - from), Size = Place.Size };
 }

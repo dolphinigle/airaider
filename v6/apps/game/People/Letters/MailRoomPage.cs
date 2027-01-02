@@ -75,7 +75,7 @@ internal sealed partial class MailRoomPage : PageInParts
         yield return () => Put(_letter);
         yield return ShowPicked;
         yield return Draws;
-        foreach (Control part in new Control[] { _title, _comes, _back, _bar }) yield return () => Put(part);
+        foreach (Control part in new Control[] { WayBack.SignOf(_kit, "paper-and-events/story"), _title, _comes, _back, _bar }) yield return () => Put(part);
         yield return Draws;
     }
 
@@ -140,7 +140,7 @@ internal sealed partial class MailRoomPage : PageInParts
     private void Lay()
     {
         if (Size.X <= 0 || _bar is null || _letter is null || _list is null) return;
-        float top = TopBar.High, list = Size.X - OpenedLetter.Wide, title = WayBack.Ends;
+        float top = TopBar.High, list = Size.X - OpenedLetter.Wide, title = WayBack.TitleFrom;
         Lie(_bar, new(0, 0, Size.X, top));
         Lie(_title, new(title, top, (list - title) * .62f, HeadHigh));
         Lie(_comes, new(title + (list - title) * .62f, top, (list - title) * .38f - Edge, HeadHigh));

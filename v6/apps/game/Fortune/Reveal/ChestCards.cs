@@ -1,6 +1,7 @@
 using Godot;
 using Misfits.Core;
 using Misfits.Game.Kit;
+using Misfits.Game.Kit.Pieces;
 using Misfits.Game.Playback;
 using Misfits.Views;
 
@@ -13,7 +14,7 @@ internal static partial class ChestCards
     private const int InARow = 2;
 
     public static Seq<Control> Of(KitTools kit, ChestRevealed chest) =>
-        chest.Ours.Select(loot => (Control)new LootCard(kit, loot, LootCard.Small)).Concat(chest.StillCovered.Select(find => (Control)new CoveredCard(kit, find, LootCard.Small))).ToSeq();
+        chest.Ours.Select(loot => (Control)new LootCard(kit, LootSigns.GainOf(loot), LootCard.Small)).Concat(chest.StillCovered.Select(find => (Control)new CoveredCard(kit, find, LootCard.Small))).ToSeq();
 
     /// <summary>Where each is over the open chest, by its corner: in rows of two, the last in the middle when it is alone.</summary>
     public static Vector2 OverIt(int number, int count)

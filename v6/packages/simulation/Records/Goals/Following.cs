@@ -44,6 +44,9 @@ public static class Following
     /// <summary>In the menu: what it comes after is done, and it isn't done itself.</summary>
     public static Seq<Goal> OpenGoals(this Reading reading) => reading.Defs<Goal>().Where(goal => reading.WhyNotOpen(goal) is null).OrderBy(goal => goal.Order).ToSeq();
 
+    /// <summary>In the order of the rules. An earlier company may have done them: when it was, the profile knows, not the save.</summary>
+    public static Seq<Goal> DoneGoals(this Reading reading) => reading.Defs<Goal>().Where(goal => reading.IsDone(goal.Key)).OrderBy(goal => goal.Order).ToSeq();
+
     /// <summary>A company begins. What it tells of itself as it does isn't counted.</summary>
     /// <param name="before">What the player has done in earlier companies.</param>
     public static void BeginGoals(this Change change, IEnumerable<(Key<Goal> Goal, Seq<string> Steps)> before)
