@@ -16,6 +16,14 @@ public sealed class KitTests
     [InlineData(-300, "−3")]
     public void ANumberIsRounded(long hundredths, string reads) => Assert.Equal(reads, Numbers.Rounded(new(hundredths)));
 
+    /// <summary>A fight writes 0 where the other screens write "&lt;1", but whoever still stands has at least 1 hit point (D-1103 point 4755).</summary>
+    [Theory]
+    [InlineData(0, "0", "0")]
+    [InlineData(40, "0", "1")]
+    [InlineData(60, "1", "1")]
+    [InlineData(124_000, "1,240", "1,240")]
+    public void AFightHasNoLessThanOne(long hundredths, string damage, string hp) => Assert.Equal((damage, hp), (Numbers.InFight(new(hundredths)), Numbers.HpInFight(new(hundredths))));
+
     [Theory]
     [InlineData(999_949, "9,999")]
     [InlineData(1_000_000, "10k")]

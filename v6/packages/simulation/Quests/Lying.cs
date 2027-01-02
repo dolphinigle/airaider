@@ -1,6 +1,7 @@
 using Misfits.Calendar;
 using Misfits.Core;
 using Misfits.Fight;
+using Misfits.Finds;
 
 namespace Misfits.Quests;
 
@@ -19,6 +20,14 @@ public static class Lying
 {
     /// <summary>Now, the oldest first. What ended with the last week is still written down until the board is dealt, and touches nobody who comes before.</summary>
     public static Seq<LyingOn> LyingOnQuests(this Reading reading) => reading.Of(QuestState.Lying.Table).Values.Where(one => one.LastWeek >= reading.Week()).ToSeq();
+
+    /// <summary>Whether quests lead to this enemy yet (D-1103 point 4780).</summary>
+    public static bool IsOpen(this Reading reading, Key<EnemyKind> enemy) => reading.OpenPlaces().Any(place => place.Enemy == enemy);
+
+    /// <summary>Whether quests lead to this land yet.</summary>
+    public static bool IsOpen(this Reading reading, Key<Land> land) => reading.OpenPlaces().Any(place => place.Land == land);
+
+    private static IEnumerable<Place> OpenPlaces(this Reading reading) => reading.WorldLevel() is var level ? reading.Defs<Place>().Where(place => place.From <= level) : [];
 
     public static void Lay(this Change change, LyingOn what)
     {

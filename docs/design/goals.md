@@ -30,8 +30,8 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 "The big weekly adventure."
 1. Build the Map Room
 1. Pick a quest on the quest board
-1. Choose a squad for the quest
-1. End the week to send the squad
+1. Choose a squad and send it
+1. End the week
 1. Win a quest
 
 **A real fighter**: after Introduction to Production; any order. Appears: when “Introduction to Production” is done.
@@ -73,7 +73,7 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 
 **Defend the fort**: unlocked when you first reach Prestige rung 6; in order. Appears: when you first reach Prestige rung 6.
 "From now on, raiders sometimes come for your gold. A raid waits on the quest board for four weeks: send a squad to fight it off. If you lose or do nothing, you lose gold and Morale."
-1. Choose a squad to fight the raiders
+1. Send a squad to fight the raiders
 1. Beat the raiders
 
 **Runaways**: unlocked the first time somebody runs away; any order. Appears: the first time somebody runs away.
@@ -183,13 +183,13 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 
 **Introduction to Efficiency**: after Introduction to Production; in order. Appears: when a building first reaches tier II.
 "Buildings have efficiency: the higher it is, the higher the production. Toggles increase efficiency at the cost of another good."
-1. Buy a toggle for any building
+1. Buy a toggle Upgrade for any building
 1. Reach +70% efficiency in a production building
 1. Reach +70% efficiency in a Prestige building
 
 **Full speed**: after Introduction to Efficiency; any order.
 "The toggles of a building add up. A stronger toggle costs more goods."
-- Buy a second toggle for the same building
+- Buy a second toggle Upgrade for the same building
 - Make a toggle stronger
 
 **Gold levels** (hard): after Full speed; any order.
@@ -400,7 +400,7 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 
 **More Control**: after Under control; any order.
 "More thralls mean more Defiance, so you need more Control."
-- Buy a toggle for a Control building
+- Buy a toggle Upgrade for a Control building
 - Build a second Control building
 - Assign a worker to the second Control building
 

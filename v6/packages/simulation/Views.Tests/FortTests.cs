@@ -56,7 +56,8 @@ public sealed class FortTests
     {
         TestGame game = New();
         Assert.NotNull(Lock(Goes.Market));
-        Assert.Null(Lock(Goes.WarRoom)); // every company begins with it
+        Assert.Null(Lock(Goes.Quests)); // every company begins with a War Room
+        Assert.DoesNotContain(game.Now.FortPageView(coming: null).Menus, menu => menu.To == Goes.WarRoom); // the Quests page leads there (D-1103 point 4752)
         Assert.Null(Lock(Goes.Build));
         game.Do(change => change.Build(new("market")));
         Assert.Null(Lock(Goes.Market));

@@ -33,7 +33,7 @@ Each week Quests lays out a few quests; the player sends one squad to one of the
 
 A **room** has its room of the place and one of: a **fight** (its foes, HP factor, leader or not, gold); a **check** (curio, skill, and a prize, or a hazard with its size); the **treasure** (gold, loot).
 
-**Part `Plan`:** quest id or none; the squad, up to three units in order; for each a battle item or none. With every pick Quests also writes the `Duty` *planned* in Work, marked when the squad is full; so Work and Trade know of it. `SquadLeaves` empties it: a full squad is copied into `Walk`, any other is let go.
+**Part `Picked`:** the quest whose squad is being chosen, and the one whose squad was **sent**; either or none. **Table `Chosen`**, by quest: up to three units in order, for each a battle item or none. Each quest keeps the squad the player left on its page, until the week ends. A chosen squad is a choice and nothing more; only as it is sent does Quests write the `Duty` *planned* in Work, so that Work and Trade know of it (D-1103 point 4789). `SquadLeaves` empties both.
 
 **Part `Walk`:** from the squad's leaving until the next board: the card as it was, the squad with HP, battle item and how many wounds each had, rooms behind them, the strength for the next fight, gold and loot found, who used which skill, how each check went, a summary of each fight, how it ended. *Why kept: each room is one step of the week, and the next room needs it; until the next board it answers what content asks about the last quest.*
 
@@ -54,8 +54,10 @@ A **room** has its room of the place and one of: a **fight** (its foes, HP facto
 | Command | Refused when | Costs | Back |
 |---|---|---|---|
 | `PickQuest(quest or none)` | not on the board | nothing | yes |
-| `PutInSquad(unit, place 1 to 3)`: into a free place, in somebody else's once all are full; two of the squad change places | captive; laid up by 3 injuries (1422); on a loan or otherwise away; no such place in this quest | nothing. They leave their job for the week, not for good | yes |
+| `PutInSquad(unit, place 1 to 3)`: into a free place, in somebody else's once all are full; two of the squad change places | captive; laid up by 3 injuries (1422); on a loan or otherwise away; no such place in this quest | nothing. Once they are sent they leave their job for the week, not for good | yes |
 | `TakeFromSquad(unit)`, `ClearSquad` | not in the squad | | yes |
+| `SendSquad(quest)` | the card is gone; already sent; not full; no Merc among them | nothing yet: they leave as the week ends, and until then do no work. In place of any other squad that was sent (4789) | `CallBackSquad` |
+| `CallBackSquad` | nobody is sent | they work again; the squad stays chosen | `SendSquad` |
 | `AutoSquad(squad)` | no quest picked; the squad is full or has changed since; nobody else can go; one of them can't go | nothing. Fills the empty places only (rules 39, 40); with too few people it takes those there are. **The squad comes with it,** as `Fitting.OfCard` found it beside the game: to look for it takes 50 ms with the largest company, too long for a click *(Claude's)* | yes |
 | `Pack(unit, item, from another of the squad, or none)`: with *from*, it is taken from them and they get what this one had, in one step (2969) | Arsenal's item not unlocked; not their class; a second Map or rope (one of each a quest); the goods for the whole pack aren't there | shown in goods, taken when the squad leaves | `Unpack(unit)` |
 | `SetMix(mix)` | not opened by the War Room yet | nothing; from next week | yes |
@@ -64,9 +66,9 @@ A **room** has its room of the place and one of: a **fight** (its foes, HP facto
 
 The names are those of the code: `Seat` is Work's. *(Claude's)*
 
-- **There is no "go".** The green button "Send" (3324) changes nothing in the rules: it is when the squad's one shout is heard, in the fort (4348; no scene at the gate). The app picks who shouts and the line, from what `ShoutsOf(unit)` says fits; the game keeps nothing of it *(Claude's)*. End Week sends the squad if it is full and has at least one Merc (2200); else the week passes without a quest. ([Week.md](Week.md))
+- **Only Send sends** (4789, replaces 2200). End Week lets the squad leave that was sent, and no other; a full squad that wasn't sent stays at home, and the End week page says so, with its own [Send]. **A change to a squad that was sent** (people, order, items, somebody who can no longer go) takes it back: it has to be sent again. With Send the squad's one shout is heard, in the fort (4348; no scene at the gate): the app picks who shouts and the line, from what `ShoutsOf(unit)` says fits; the game keeps nothing of it *(Claude's)*. ([Week.md](Week.md))
 - Thralls may go, with no penalty (1247, 1374).
-- Another quest picked: the squad stays, cut to the new size; items stay on their people.
+- Another quest looked at: each has its own squad, as the player left it, and whoever was sent stays sent *(Claude's, after 4789)*. The same person can be chosen for two quests; only one squad goes.
 - **The squad never turns back** and nobody decides anything on the way. (D-0730)
 - Skip battle and Skip quest (3507, 3740) belong to the playback; they change nothing here.
 
@@ -84,7 +86,7 @@ The names are those of the code: `Seat` is Work's. *(Claude's)*
 
 **Effects** for the shared language: `AddCard` (weeks, at home or not, against whom, at most how hard, a sure reward; the event's own words are its name), `BeginQuestCondition` (weeks, of what, extra favour). A wound is Units' `Wound`.
 
-**Conditions,** all about the last quest, whose `Walk` stands until the new board: `QuestWas` (somebody went; or besides, won or lost, how hard, at home), `QuestWasAt` (place), `QuestWasAgainst` (enemy), `QuestWeatherWas`; `WasInSquad`, `FellOnQuest` (a person). For goals: `NobodyWasHurt` (no wound the squad didn't leave with), `HadTheRightItem` (somebody had the item against what made the foes hard), `WeakSpotWasHit` (said of `FightEnded`), `QuestAsksForSkill` (one on the board has a check), and `SquadIsPlanned` (a quest is picked; the squad is full; at home).
+**Conditions,** all about the last quest, whose `Walk` stands until the new board: `QuestWas` (somebody went; or besides, won or lost, how hard, at home), `QuestWasAt` (place), `QuestWasAgainst` (enemy), `QuestWeatherWas`; `WasInSquad`, `FellOnQuest` (a person). For goals: `NobodyWasHurt` (no wound the squad didn't leave with), `HadTheRightItem` (somebody had the item against what made the foes hard), `WeakSpotWasHit` (said of `FightEnded`), `QuestAsksForSkill` (one on the board has a check), and `QuestIsPicked`, `SquadIsSent` (to any quest; at home).
 
 *(Claude's)* **A wish and an order are plain data.** Quests knows no faction, no raid and no event; it doesn't know who asked.
 
@@ -103,7 +105,7 @@ The names are those of the code: `Seat` is Work's. *(Claude's)*
 | `QuestWon` | quest, place, its conditions. After `QuestEnded` |
 | `QuestGone` | a card is off the board: won, lost, left to its last week, removed |
 
-**Hears:** Units `UnitLeft`, `LaidUp`, `StandingChanged` to captive, `DutyBegan` of anything but the quest: out of the plan. A thrall set free may be the Merc the squad lacked, so the plan is looked at again. Nothing else. Whether a mix or target is still open (`UpgradeIsBought`) is looked at when the board is dealt (rule 1).
+**Hears:** Units `UnitLeft`, `LaidUp`, `StandingChanged` to captive, `DutyBegan` of anything but the quest: out of the plan. Nothing else. Whether a mix or target is still open (`UpgradeIsBought`) is looked at when the board is dealt (rule 1).
 
 ## 6. Numbers others may raise
 
@@ -111,7 +113,7 @@ The names are those of the code: `Seat` is Work's. *(Claude's)*
 |---|---|---|---|
 | (`WorldLevel` stands in [Finds](Finds.md) part 6: finds need it too) | | | |
 | `BoardCards` | 3 | | War Room from tier 2: 4 |
-| `QuestGold` (whom: quest, or one of its squad) | 100% of the gold brought home | not under 0 | each Charisma point of the squad from 10: 1%; Greedy +5%, Temperate −5%; own conditions (rule 7); Events (this week's quest pays more or less, or is harder and pays more). Before they leave it is worked out for the squad that is planned |
+| `QuestGold` (whom: quest, or one of its squad) | 100% of the gold brought home | not under 0 | each Charisma point of the squad from 10: 1%; Greedy +5%, Temperate −5%; own conditions (rule 7); Events (this week's quest pays more or less, or is harder and pays more). Before they leave it is worked out for the squad that is chosen |
 | `FoeHp` (whom: quest) | 100% | | own conditions (rule 7); Events (this week's quest is harder) |
 | `LeadsSquad` (whom: unit) | 100%: what **the others** in the squad do because this one is there | | a relic's Squad leader |
 
@@ -125,7 +127,7 @@ The names are those of the code: `Seat` is Work's. *(Claude's)*
 | `CheckChance(unit, skill, level, pack)` | rule 24 |
 | `Chances.OfCard` (quest), `Chances.OfSquad` (quest, squad) | won, hurt and for whom, rules 38 to 45. Slow: an `Ask` of the session, never waited for; until it is there the last one stands, marked. **A screen asks for the card,** by its quest alone, so its last number stands while the player changes the squad. They alone are given Core's test dice, by quest and number of the run: every squad has the same luck, so a better one never looks worse |
 | `ChecksAhead(quest, squad)` | quick: for each check who of the squad would try, and how likely they pass |
-| `Fitting.OfCard` (quest) | rule 39: the squad planned for it, its free places filled; the card's number and Auto use this one. No dice, but slow: a screen asks for it as for the chance |
+| `Fitting.OfCard` (quest) | rule 39: the squad chosen for it, its free places filled; the card's number and Auto use this one. No dice, but slow: a screen asks for it as for the chance |
 | `GoesFor(check, squad)` | rule 23 |
 | `ItemCost(quest, unit, item)` | rule 21 |
 | `MayGo(unit)` | with the reason |
@@ -136,7 +138,7 @@ The names are those of the code: `Seat` is Work's. *(Claude's)*
 
 | Step | What | After | Dice | Home |
 |---|---|---|---|---|
-| `SquadLeaves` | a full squad: its `Duty` rows in Work turn from *planned* to *on a quest*, the items' goods are taken (`Take`), `Walk` begins. An item whose goods are gone stays at home, and the report says so. A squad that isn't full: its rows go, everybody works | `ForeseeSpirits` | no | yes |
+| `SquadLeaves` | the squad that was sent: its `Duty` rows in Work turn from *planned* to *on a quest*, the items' goods are taken (`Take`), `Walk` begins. An item whose goods are gone stays at home, and the report says so. Any other squad is forgotten | `ForeseeSpirits` | no | yes |
 | `RoomPlayed`, once a room | rules 22 to 33, until the end or a loss | `SquadLeaves` | yes | no |
 | `SquadHome` | gold and loot handed over, wounds stand, the card goes, `QuestEnded`; the talk (rule 34a) | the walk | yes, for the talk alone | no |
 | `QuestLearned` | XP, rule 35 | Morale | no | no |
@@ -183,7 +185,7 @@ The names are those of the code: `Seat` is Work's. *(Claude's)*
 | Light nightmare; Nightmare | two medium, hard; medium, two hard; and one nightmare beside the others | Nightmare Quests |
 
 *Test:* Light medium, War Room tier 2 (it comes with Medium Quests, a tier 2 upgrade, 1839): three easy, one medium.
-2. **Level = Prestige tier held.** (1603) **Nightmare never under 20.** (3339) *Test:* tier 9, a nightmare: Lv 20.
+2. **Level = Prestige tier held.** (1603) **Nightmare never under 20.** (3339) *Test:* tier 9, a nightmare: Lv 20. **Places open with that level** (4776, 4780; not with a nightmare's 20): each of the 360 has the level it opens at (`from`; source [quest-levels.json](../quest-levels.json)), and an enemy turns up once one of its ten is open. So do a bounty on an enemy, "on the rise" and what lies on a land: their event comes only when quests lead there, and no card is dealt there for them before. Whoever is wished for (a nation's collectors, the enemy in a war) comes at any level, and then to the place that opens soonest. Cards that hang stay. *Test:* level 1, 150 boards: no place above level 1.
 3. **A nightmare stands four weeks** and has one try; a new one comes when it is gone, never a second beside it. It stays even if the War Room stops. (`nightmareWeeks`)
 4. **Size:** easy 1, and 2 for good once 5 manpower are in use; all others 3. (`squadManpower`)
 5. **Place:** first the enemy: every general kind weighs 1, a faction's own people 0.1; a wish may name or forbid one. Then one of its ten places by chance. **No place twice on a board.** (338, 2703) *Test:* the same enemy may come twice, at two places.
@@ -296,7 +298,7 @@ Checks lie between fights, spread out, never after the boss. The treasure is las
 **The success chance** (3125, 3740, 3749; v6-build section 5)
 
 38. **Won means: every fight won and no Gate failed.** A lost prize doesn't count against it.
-39. **The squad it is worked out for** *(Claude's, after v6-build)*: whoever is planned for this quest stays; the free places are filled. Each who could go gets a quick score: HP × damage a second against this enemy (weak × 2, resist × ½, half through Ethereal for Melee and Ranged, a third less with no fighting skill, the odd rule). The best six, the best at each check, and the best merc if there is none among them. Whoever lies in the Infirmary comes only when there are too few others. Every squad of these with a Merc in it walks the quest once *on average* (Fight, "Average"). First those who win; of them, whoever keeps the most of their HP × the chance at the gates (a gate they hardly pass is as bad as a fight they hardly win); of those who lose, whoever comes furthest, then does the most damage in the lost fight. Then fewest old wounds, then the lowest ids. **Card and Auto use this one.** *The dealing of a quest never asks for it* (4074).
+39. **The squad it is worked out for** *(Claude's, after v6-build)*: whoever is chosen for this quest stays; the free places are filled. Each who could go gets a quick score: HP × damage a second against this enemy (weak × 2, resist × ½, half through Ethereal for Melee and Ranged, a third less with no fighting skill, the odd rule). The best six, the best at each check, and the best merc if there is none among them. Whoever lies in the Infirmary comes only when there are too few others. Every squad of these with a Merc in it walks the quest once *on average* (Fight, "Average"). First those who win; of them, whoever keeps the most of their HP × the chance at the gates (a gate they hardly pass is as bad as a fight they hardly win); of those who lose, whoever comes furthest, then does the most damage in the lost fight. Then fewest old wounds, then the lowest ids. **Card and Auto use this one.** *The dealing of a quest never asks for it* (4074).
 40. **Order in the squad:** whoever is at their best in front stands in front (Melee), whoever is at their best at the back at the back (Ranged), by the places' own numbers; of the same, most HP first. Those the player put in keep their order among themselves.
 41. **Is it clear?** The average quest once more with foes who **hit** 1.5 times as hard: still won: **safe**. Two thirds as hard: still lost: **hopeless**. Else **close**. *(E-0750: at 1.5 times, squads win 2% on average, 25% at most; at two thirds 95%; 80 of 90 quests lie outside. It made only the hits harder, so we do.)*
 42. **Only close ones get test walks,** the whole quest with test dice: 24, and if they neither all won nor all lost, up to 64 (`oddsFirstRuns`, `oddsRuns`; off by 4 points on average). They go by the rules of the real walk, the same code (`OnTheWay`). One thing is left out: a wound taken on the way doesn't weaken anybody in the next fight.

@@ -50,6 +50,12 @@ NEW2 = {
 NEW3 = { # point 4435, a sheet each: goals-11, goals-12
 'e7': 'More recruits | A smiling woman in an apron and a white headscarf holds open the door of a small timber inn with a hanging lantern; two travellers with packs and walking sticks step up to the door.',
 'i3': 'More production | A bearded man in an apron planes a board at a workbench; beside him a woman with a long braid sets a finished stool on a stack of stools, two rough logs in front of the bench.'}
+NEW4 = { # 3 January (the new goals of 2 January): goals-13 (n5, n6, p5), goals-14 (e8, e9)
+'n5': 'Goods for your needs | A bearded man sets down a basket full of cabbages and carrots beside a stack of firewood and a wooden bucket brimful of water.',
+'n6': 'Morale workers | A woman in a white headscarf and apron ladles soup from a big pot into the bowl of a laughing bearded man who sits at a table.',
+'p5': 'A better Gate | A tall stone gate with two round towers, a red flag on each; a bearded mason on a ladder sets the last stone on top.',
+'e8': 'Avatar Romance | A bearded man in a feathered hat kneels on one knee and holds up a ring to a smiling woman with a long braid, who lays a hand on her heart.',
+'e9': 'A Family of Your Own | A bearded man and a woman with a long braid stand arm in arm beside a wooden cradle; a folded blanket hangs over its side.'}
 if __name__ == '__main__':
     import os; os.chdir(os.path.dirname(os.path.abspath(__file__))); assert len(KEYS) == 36
     for n in range(3):

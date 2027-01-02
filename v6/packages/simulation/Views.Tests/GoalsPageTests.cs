@@ -26,7 +26,7 @@ public sealed class GoalsPageTests
     {
         TestGame game = New();
         Assert.Equal(new GoalWay.ToBuild(BuildFamily.Quests, new("war-room")), Step(game, Quest, "build-the-map-room"));
-        Assert.Equal(new GoalWay.ToSquad(), Step(game, Quest, "choose-a-squad-for-the-quest"));
+        Assert.Equal(new GoalWay.ToSquad(), Step(game, Quest, "choose-a-squad-and-send-it"));
         // Any of them will do, and the game doesn't say which.
         Assert.Equal(new GoalWay.ToBuild(BuildFamily.Prestige, null), Step(game, Fame, "build-any-prestige-building"));
         // Until the building stands, its upgrades are to be had by building it.

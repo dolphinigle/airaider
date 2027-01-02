@@ -12,7 +12,7 @@ public sealed record Seat(Key<BuildingKind> Building, string Job);
 
 public enum DutyKind
 {
-    /// <summary>Picked for the quest. They work on until the squad is full.</summary>
+    /// <summary>Sent on a quest: they leave as the week ends.</summary>
     Planned,
     OnQuest,
     OnLoan,
@@ -25,12 +25,8 @@ public enum DutyKind
 /// <param name="Until">The last week of it. None: until it is ended.</param>
 public sealed record Duty(DutyKind Kind, int? Until = null)
 {
-    /// <summary>Of somebody planned: the squad has all it takes, so it will leave.</summary>
-    public bool IsSquadFull { get; init; }
     /// <summary>Only of the teacher in a lesson, who works in the building meanwhile.</summary>
     public Teaching? Teaches { get; init; }
-
-    public bool IsAway => Kind != DutyKind.Planned || IsSquadFull;
 }
 
 public sealed record Teaching(Key<BuildingKind> Building, Key<Skill> Skill);

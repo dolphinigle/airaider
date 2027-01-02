@@ -27,7 +27,7 @@ internal sealed partial class Director
         Vector2 from = default, to = default;
         _time.At(leaves, () =>
         {
-            from = by.Pose == "attack" && by.Marks.Poses["attack"].Leaves is { Length: > 0 } hands ? by.OnStage(by.Marks.In("attack", hands[number % hands.Length].At)) : by.Marks.Weapon(by.Pose) is { } weapon ? by.OnStage(weapon.Held.Tip) : by.PointOf("handR");
+            from = Reach.LeavesFrom(by, number);
             to = Reach.Inside(_stage[who], by.PointOf("chest")) + new Vector2(0, number * 9 * by.Centimetre);
             _stage.Add(flyer = new(what, element, sheds, by.Centimetre, _missiles));
             if (element.Glows is { } glows) Scatter(glows == "flame" ? "embers" : glows, from, 20, by.Centimetre);

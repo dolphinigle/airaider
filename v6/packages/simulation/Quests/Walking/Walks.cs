@@ -35,23 +35,18 @@ public static class Walks
 
     internal static Share FoeHpOf(this Reading reading, Quest quest) => reading.Raise(QuestsModule.FoeHp, quest.Id, Share.All, Of(reading, quest, condition => condition.FoeHp)).Total;
 
-    /// <summary>A full squad leaves; any other is let go. What was packed is used up now, and what isn't there any more stays at home.</summary>
+    /// <summary>The squad that was sent leaves; nobody else does. What was packed is used up now, and what isn't there any more stays at home.</summary>
     internal static void Leave(Change change)
     {
         Talks.Clear(change);
-        Plan plan = change.Now.PlanNow();
-        bool isReady = change.Now.IsSquadReady();
-        if (!isReady)
-        {
-            change.SetPlan(Plan.None);
-            return;
-        }
-        Quest quest = change.Now.PlannedQuest()!;
+        Plan plan = change.Now.SentNow();
+        change.ForgetAll();
+        if (plan.Quest is not { } sent) return;
+        Quest quest = change.Now.Quest(sent)!;
         Seq<Goer> squad = change.Now.AsTheyLeave(quest, plan.Squad), without = plan.Squad.Where(goer => !squad.Contains(goer)).ToSeq();
         foreach (Key<BattleItem> item in squad.Select(goer => goer.Item).OfType<Key<BattleItem>>().ToSeq())
             change.Pay(new() { Pays = change.Now.ItemCost(quest, item) }, Line.Of("quests/packed", ("quest", change.Now.CalledOf(quest))));
         change.NoteReach();
-        change.Set(QuestState.Plan, Plan.None);
         foreach (Goer goer in squad) change.SetDuty(goer.Unit, new(DutyKind.OnQuest, change.Now.Week()));
         Walk walk = change.Now.SetOut(quest, squad);
         change.Set(QuestState.Walk, new(walk));

@@ -26,7 +26,7 @@ internal enum Loud
 /// <summary>A story of the year as a newspaper prints it: what happened as its headline, never on the picture (point 3458), then the picture and its words.</summary>
 internal sealed partial class Article : Pressable
 {
-    private const float Gap = 16, BandEdge = 34, Edge = 150, BetweenColumns = 69, PictureOfWide = .61f, FullPicture = 780, WidePicture = 620, HalfPicture = 450, CardPicture = 209, LongestLine = 1_300;
+    private const float Gap = 16, BandEdge = 34, Edge = 150, BetweenColumns = 69, PictureOfWide = .61f, FullPicture = 780, LongestLine = 1_300;
     private readonly Loud _loud;
     private readonly ArticleHead _head;
     private readonly Control _picture;
@@ -35,13 +35,15 @@ internal sealed partial class Article : Pressable
     private readonly Words? _text;
     private readonly LinesAcross? _pay;
     private readonly float _screen;
+    /// <summary>An event's picture is shown whole, never cut (D-1103 point 4815). What is put together for its place fills it.</summary>
+    private readonly bool _isWhole;
     private Rect2 _band;
 
     /// <param name="screen">How high what is in sight of the page is.</param>
     /// <param name="opens">It alone, large. The loud ones are large already.</param>
     public Article(KitTools kit, ToldStory told, ToldWords words, Key<Season> season, Loud loud, float screen, Action opens) : base(kit, opens)
     {
-        (_loud, _screen, TextureFilter) = (loud, screen, TextureFilterEnum.LinearWithMipmaps);
+        (_loud, _screen, _isWhole, TextureFilter) = (loud, screen, told is ToldStory.OfEvent or ToldStory.OfNews, TextureFilterEnum.LinearWithMipmaps);
         if (IsLoud) (MouseFilter, FocusMode, MouseDefaultCursorShape) = (MouseFilterEnum.Ignore, FocusModeEnum.None, CursorShape.Arrow);
         AddChild(_head = new(words, told.Star, loud));
         _picture = ToldPicture.Of(kit, told, season);
@@ -67,13 +69,13 @@ internal sealed partial class Article : Pressable
         {
             float picture = MathF.Round(wide * PictureOfWide), words = wide - picture - BetweenColumns, left = picture + BetweenColumns;
             float all = _head.HighAt(words) + Gap + (_text?.HighAt(words) ?? 0) + (_pay?.HighAt(words) ?? 0);
-            _picture.Size = new(picture - 6, WidePicture);
+            _picture.Size = new(picture - 6, MathF.Round((picture - 6) / StoryPicture.Shape));
             _picture.Position = new(3, 3);
-            top = Math.Max(0, (WidePicture - all) / 2);
+            top = Math.Max(0, (_picture.Size.Y - all) / 2);
             Put(_head, left, words, _head.HighAt(words));
             Put(_text, left, words, _text?.HighAt(words) ?? 0);
             Put(_pay, left, words, _pay?.HighAt(words) ?? 0);
-            Size = new(wide, Math.Max(top, WidePicture + StoryPicture.Feet * 2));
+            Size = new(wide, Math.Max(top, _picture.Size.Y + StoryPicture.Feet * 2));
         }
         else
         {
@@ -82,9 +84,9 @@ internal sealed partial class Article : Pressable
             Put(_head, edge, wide - 2 * edge, high);
             _band = new(0, 0, wide, high + 2 * band);
             top = IsLoud ? _band.Size.Y : top;
-            float side = _loud == Loud.Full ? Edge : 3;
-            _picture.Position = new(side, top);
-            _picture.Size = new(wide - 2 * side, _loud switch { Loud.Screen => _screen, Loud.Full => FullPicture, Loud.Half => HalfPicture, _ => CardPicture });
+            (_picture.Position, _picture.Size) = PictureUnder(top, wide);
+            // The ink of the headline goes on beside a picture that is as high as the screen.
+            if (_loud == Loud.Screen) _band.Size = new(wide, _picture.Position.Y + _picture.Size.Y);
             top += _picture.Size.Y + StoryPicture.Feet + Gap;
             float line = IsLoud ? Math.Min(LongestLine, wide - 2 * edge) : wide;
             Put(_text, (wide - line) / 2, line, _text?.HighAt(line) ?? 0);
@@ -99,6 +101,16 @@ internal sealed partial class Article : Pressable
             (part.Position, part.Size) = (new(left, top), new(partWide, high));
             top += high + Gap;
         }
+    }
+
+    /// <summary>A loud one as large as the screen shows at once: of five stars alone, of four with its headline.</summary>
+    private (Vector2 Position, Vector2 Size) PictureUnder(float top, float wide)
+    {
+        float side = _loud == Loud.Full ? Edge : 3, room = wide - 2 * side;
+        if (IsLoud && !_isWhole) return (new(side, top), new(room, _loud == Loud.Screen ? _screen : FullPicture));
+        float most = _loud switch { Loud.Screen => _screen, Loud.Full => _screen - top - StoryPicture.Feet, _ => float.MaxValue }, high = MathF.Round(Math.Min(most, room / StoryPicture.Shape));
+        Vector2 size = new(MathF.Min(room, MathF.Round(high * StoryPicture.Shape)), high);
+        return (new(MathF.Round((wide - size.X) / 2), top), size);
     }
 
     public override void _Draw()

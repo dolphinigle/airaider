@@ -30,11 +30,11 @@ internal sealed partial class QuestsPage : Control, IOpenPage
     private readonly Playing _playing;
     private GoodsBarView? _goods;
 
-    public QuestsPage(KitTools kit, Playing playing, QuestAnswers answers, Action<Goes> goes, Action helps, Action closes, Action toFort)
+    public QuestsPage(KitTools kit, Playing playing, QuestAnswers answers, Action<Goes> goes, Action helps, Action closes, Action toFort, bool isWarRoomNew = false)
     {
         _playing = playing;
         _bar = new(kit, goes);
-        _board = new(kit, playing, answers, GoodOf, OpenSquad, helps, closes);
+        _board = new(kit, playing, answers, GoodOf, OpenSquad, helps, () => ToWarRoom(goes), closes) { IsWarRoomNew = isWarRoomNew };
         _squad = new(kit, playing, answers, toFort, () => ShowSquad(false)) { Visible = false };
     }
 
@@ -84,6 +84,12 @@ internal sealed partial class QuestsPage : Control, IOpenPage
 
     /// <summary>What this one of the squad could carry.</summary>
     internal void OpenItems(int place) => _squad.OpenItems(place);
+
+    private void ToWarRoom(Action<Goes> goes)
+    {
+        _board.IsWarRoomNew = false;
+        goes(Goes.WarRoom);
+    }
 
     private void ShowSquad(bool isOpen)
     {

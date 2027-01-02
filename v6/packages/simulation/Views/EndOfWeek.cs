@@ -18,10 +18,11 @@ namespace Misfits.Views;
 
 /// <summary>"End the week?": what goes wrong in this week if it ends now, the quest that goes out, and what the next one brings. Nothing else (E-0690).</summary>
 /// <param name="Quest">None: nobody is sent out.</param>
+/// <param name="Waits">A squad could leave and was not sent: this sends it (D-1103 point 4789).</param>
 /// <param name="OnBoard">So many quests wait there.</param>
 /// <param name="Big">The worst first.</param>
 /// <param name="Ends">None: it waits until there are fewer at work than the manpower allows (1121).</param>
-public sealed record EndOfWeekView(int Week, QuestNotice? Quest, Seq<PersonView> Squad, int OnBoard, Seq<BigTrouble> Big, Seq<SmallTrouble> Small, SoonView? Next, EndWeek? Ends)
+public sealed record EndOfWeekView(int Week, QuestNotice? Quest, Seq<PersonView> Squad, SendSquad? Waits, int OnBoard, Seq<BigTrouble> Big, Seq<SmallTrouble> Small, SoonView? Next, EndWeek? Ends)
 {
     /// <summary>Whoever leaves as it was agreed. Their own pages can still take it back (D-1103 point 4787).</summary>
     public Seq<GoodbyeView> Goodbyes { get; init; } = [];
@@ -113,7 +114,7 @@ public static class EndOfWeekShown
     public static EndOfWeekView EndOfWeek(this Reading reading, Forecast? coming)
     {
         QuestBoardView board = reading.QuestBoardView();
-        QuestNotice? quest = board.Notices.FirstOrDefault(notice => notice.Id == board.Planned && notice.Squad.Count > 0);
+        QuestNotice? quest = board.Notices.FirstOrDefault(notice => notice.Id == board.Sent);
         List<BigTrouble> big = [];
         if (reading.OverManpower() is var over && over > Amount.Zero) big.Add(new BigTrouble.TooManyAtWork(over));
         Lacking[] lacking = [.. Lacks(reading, coming)];
@@ -124,7 +125,7 @@ public static class EndOfWeekShown
         big.AddRange(StoppedBySeason(reading));
         if (Wasted(reading) is { } wasted) big.Add(wasted);
         EndWeek ends = new();
-        return new(reading.Week(), quest, quest?.Squad.Select(unit => reading.PersonView(unit)).ToSeq() ?? [], board.Notices.Count, big.ToSeq(), Small(reading, coming).ToSeq(), Next(reading, board), reading.Refuse(ends) is null ? ends : null) { Goodbyes = Goodbyes(reading) };
+        return new(reading.Week(), quest, quest?.Squad.Select(unit => reading.PersonView(unit)).ToSeq() ?? [], reading.WaitsForSend() is { } waits ? new(waits) : null, board.Notices.Count, big.ToSeq(), Small(reading, coming).ToSeq(), Next(reading, board), reading.Refuse(ends) is null ? ends : null) { Goodbyes = Goodbyes(reading) };
     }
 
     private static Seq<GoodbyeView> Goodbyes(Reading reading) => (
@@ -222,7 +223,7 @@ public static class EndOfWeekShown
 
     private static SoonView? Next(Reading reading, QuestBoardView board)
     {
-        if (reading.Board().FirstOrDefault(card => card.LastWeek == reading.Week() && card.Id != board.Planned && reading.ThreatOf(card.Id) is Raiders or Collectors) is { } threat) return new SoonView.TheyStrike(reading.CalledOf(threat));
+        if (reading.Board().FirstOrDefault(card => card.LastWeek == reading.Week() && card.Id != board.Sent && reading.ThreatOf(card.Id) is Raiders or Collectors) is { } threat) return new SoonView.TheyStrike(reading.CalledOf(threat));
         Key<Season> next = reading.SeasonOf(reading.Week() + 1).Key;
         Key<Season> now = reading.SeasonOf(reading.Week()).Key;
         return next == now ? null : new SoonView.SeasonComes(next, reading.NameOf(next), Turn(reading, now, next));

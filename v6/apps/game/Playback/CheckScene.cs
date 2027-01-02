@@ -16,7 +16,7 @@ namespace Misfits.Game.Playback;
 /// </summary>
 internal sealed partial class CheckScene : StopScene
 {
-    private const float Beside = 130, ShowsDown = 520, Nearer = .05f;
+    private const float ShowsDown = 520, Nearer = .05f;
     private readonly CheckStop _stop;
     private readonly int _by;
     private readonly CurioPicture? _curio;
@@ -41,15 +41,17 @@ internal sealed partial class CheckScene : StopScene
         CheckPlace place = CheckPlace.Of(by, _curio, stop.How.Pose);
         (Vector2 At, string? Burst, Color? Colour)? hit = _curio?.HitOf(stop.Skill.Name);
         float to = place.X - by.Home.X;
-        // They go to it while it is talked about (D-1103 point 4350), but not past an envoy who stands there.
-        bool isFree = stop.Number > 0 || tools.Show.Envoy is null;
+        // They go to it while it is talked about (D-1103 point 4350). Where a quest starts all stand still until the last has said what they think of it (4596).
+        bool isFree = stop.Number > 0;
         ComeIn(isFree ? (_by, to) : null);
         if (!isFree) GoesTo(_by, to);
         double begins = At = Math.Max(At, StopsAt(by));
         // Where it is done, on the stage.
-        Vector2 stands = by.Home + new Vector2(to, 0), work = hit?.At ?? stands + (place.Touches is { } tip ? by.From(Vector2.Zero, place.Doing, tip) : new(Beside, -by.Tall * by.Centimetre * .55f));
+        Vector2 stands = by.Home + new Vector2(to, 0), work = hit?.At ?? place.Work;
+        CheckShots? shots = stop.How.Pose == CurioPose.Attack ? CheckShots.Of(tools, Stage, by, Element.Of(tools.Show.Squad[_by].Strikes.Key.Name)) : null;
         Time.At(begins, () => tools.Heard?.Say(tools.Show.Squad[_by].Voice?.Name, "leave-it-to-me"));
-        CheckActing.Lay(Time, begins, by, stop.How.Pose);
+        CheckActing.Lay(Time, begins, by, stop.How.Pose, shots?.Flight ?? 0);
+        shots?.Lay(Time, begins, work);
         _heard?.Lay(Time, begins);
         Shows(begins, band, bars, by, stands, work);
         foreach (double blow in CheckBeats.Hits) Time.At(begins + blow, () => Bites(work, hit?.Burst, hit?.Colour));

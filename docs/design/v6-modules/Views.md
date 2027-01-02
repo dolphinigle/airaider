@@ -97,10 +97,10 @@ All have the room with its crew, the workers' cards and the page Upgrades. **Upg
 
 | Screen | Reads | Sends |
 |---|---|---|
-| **Quest board:** quests with the badge of what lies on them and how many weeks it still lasts, side quests, the map | Quests (`ConditionsNow`), Trade, Factions, Events (threats), Finds (loot), Fort, NewGame (home) | `PickQuest`, `ClearSquad` (Call back); `LetGoRequest` (reroll, 10 gold); opens |
-| **Squad** with the battle items over it | Quests (chance, injury, checks), Fight (`Match`), Units, Items, Relics, Relations, Needs; `If` | `PutInSquad`, `TakeFromSquad`, `ClearSquad`, `AutoSquad`; `Pack`, `Unpack` |
+| **Quest board:** quests with the badge of what lies on them and how many weeks it still lasts, side quests, the map | Quests (`ConditionsNow`), Trade, Factions, Events (threats), Finds (loot), Fort, NewGame (home) | `PickQuest`, `CallBackSquad`; `LetGoRequest` (reroll, 10 gold); opens |
+| **Squad** with the battle items over it | Quests (chance, injury, checks), Fight (`Match`), Units, Items, Relics, Relations, Needs; `If` | `PutInSquad`, `TakeFromSquad`, `ClearSquad`, `AutoSquad`, `SendSquad`, `CallBackSquad`; `Pack`, `Unpack` |
 | A side quest's drawer | Trade, Units, Captives, Stock, Relics | `Lend`, `HandOver`, `HandOverRelic`, `Deliver`, `TakeBack`, `TurnDown` |
-| Leaving: the envoy and a merc's answer, shout, march, on the map | Quests (`SquadLeft`), Units, Factions (the flag), Asks (the line) | `ClearSquad` (Call back, until End Week) |
+| Leaving: the envoy and a merc's answer, shout, march, on the map | Quests (`SquadLeft`), Units, Factions (the flag), Asks (the line) | `CallBackSquad` (until End Week) |
 | **Mid-quest:** the banner of a condition, rooms, fight, an item breaks a mod, check, boss, somebody goes down, a check fails | the steps Week played: Quests, Fight's `Record` (with the force of each blow), Units (looks, voices), Asks | none: all is decided |
 | Quest complete, homecoming (a conversation, 3894) | the same, Finds, Epithets | |
 

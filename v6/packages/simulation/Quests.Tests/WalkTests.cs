@@ -22,7 +22,7 @@ public sealed class WalkTests : Going
         Picks(Of(Prize(Gold(100)), Treasure(50)), _ann, _bob, _cid);
         _game.Must(new Pack(_ann, Whetstone));
         Amount cost = Assert.Single(_game.Now.PackCost().Pays).HowMuch;
-        SquadLeft left = _game.Do(QuestsModule.SquadLeaves).OfType<SquadLeft>().Single();
+        SquadLeft left = _game.Leaves().OfType<SquadLeft>().Single();
         Assert.Equal([_ann, _bob, _cid], left.Squad.Select(walker => walker.Unit));
         Assert.Equal(Amount.Of(1000) - cost, _game.Held("stone"));
         Assert.All(new[] { _ann, _bob, _cid }, unit => Assert.Equal(new(DutyKind.OnQuest, _game.Now.Week()), _game.Now.DutyOf(unit)));
@@ -36,7 +36,7 @@ public sealed class WalkTests : Going
         _game.Must(new Pack(_ann, Whetstone));
         _game.Must(new Pack(_bob, Rope));
         _game.Hold(("stone", 0));
-        SquadLeft left = _game.Do(QuestsModule.SquadLeaves).OfType<SquadLeft>().Single();
+        SquadLeft left = _game.Leaves().OfType<SquadLeft>().Single();
         Assert.Equal([new Goer(_ann, Whetstone)], left.Without);
         Assert.Equal([null, Rope, null], left.Squad.Select(walker => walker.Item));
     }
@@ -45,7 +45,7 @@ public sealed class WalkTests : Going
     public void ASquadThatIsNotFullIsLetGo()
     {
         Picks(Of(Treasure(50)), _ann, _cid);
-        Assert.Empty(_game.Do(QuestsModule.SquadLeaves).OfType<SquadLeft>());
+        Assert.Empty(_game.Leaves().OfType<SquadLeft>());
         Assert.Equal((null, Plan.None, null), (_game.Now.DutyOf(_ann), _game.Now.PlanNow(), _game.Now.WalkNow()));
         Assert.Empty(QuestsModule.Rooms(_game.Now));
         Assert.Empty(_game.Do(QuestsModule.SquadHome));
@@ -254,7 +254,7 @@ public sealed class WalkTests : Going
         Quest hard = game.Comes(Hard);
         game.Must(new PickQuest(hard.Id));
         foreach (Id<Unit> unit in squad) game.Must(new PutInSquad(unit, 3));
-        game.Do(QuestsModule.SquadLeaves);
+        game.Leaves();
         game.Do(QuestsModule.Rooms(game.Now).First());
         TestGame other = game.Copy();
         other.SaveAndLoad();

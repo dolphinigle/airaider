@@ -20,6 +20,12 @@ internal static class Reach
         return limbs.Length == 0 ? stands : limbs.MaxBy(at => at.X * Forward(by));
     }
 
+    /// <summary>Where on them it leaves, as they stand now: what is shot, thrown or cast.</summary>
+    /// <param name="number">Which one, if there are several.</param>
+    public static Vector2 LeavesFrom(Actor by, int number) =>
+        by.Pose == "attack" && by.Marks.Poses["attack"].Leaves is { Length: > 0 } hands ? by.OnStage(by.Marks.In("attack", hands[number % hands.Length].At))
+        : by.Marks.Weapon(by.Pose) is { } weapon ? by.OnStage(weapon.Held.Tip) : by.PointOf("handR");
+
     /// <summary>The nearest point to it that surely lies on them: what strikes may reach beyond them, or end before their cloak (D-1103 point 4350).</summary>
     public static Vector2 Inside(Actor one, Vector2 at)
     {

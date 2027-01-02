@@ -76,7 +76,7 @@ public sealed class AutoTests : Going
         foreach (int _ in Enumerable.Range(0, 7)) Fighter("melee", 14, Standing.Thrall);
         Id<Unit>[] squad = Chosen(Of(Fight(20), Treasure(50)));
         Assert.Single(squad, unit => _game.Now.Unit(unit).Standing == Standing.Merc);
-        Assert.True(_game.Now.IsSquadReady());
+        Assert.True(_game.Now.IsSquadReady(_game.Now.PlanNow().Quest!.Value));
     }
 
     [Fact]
@@ -98,9 +98,10 @@ public sealed class AutoTests : Going
     {
         Id<Unit>[] many = [.. Enumerable.Range(0, 7).Select(_ => Fighter("melee", 12))];
         Id<Unit> wizard = Fighter("magic", 11);
-        Key<DamageKind> weakTo = _game.Now.Def(_game.Now.EnemyOf(_card)).WeakTo!.Value;
+        Place place = _game.Now.Defs<Place>().First(place => _game.Now.Def(place.Enemy).WeakTo is not null);
+        Key<DamageKind> weakTo = _game.Now.Def(place.Enemy).WeakTo!.Value;
         _game.FightsWith(wizard, _game.Now.AttackOf(wizard) with { Element = weakTo }, "magic");
-        Assert.Contains(wizard, Chosen(Of(Fight(80), Treasure(50))));
+        Assert.Contains(wizard, Chosen(Of(Fight(80), Treasure(50)) with { Place = place.Key }));
     }
 
     private Id<Unit>[] Squad => [.. _game.Now.PlanNow().Squad.Select(goer => goer.Unit)];

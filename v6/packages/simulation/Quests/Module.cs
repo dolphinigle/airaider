@@ -63,7 +63,8 @@ public sealed class QuestsModule : Module
         ContentRules.Add(to);
         to.Part(QuestState.Board.Table);
         to.Part(QuestState.Lying.Table);
-        to.Part(QuestState.Plan.Part);
+        to.Part(QuestState.Picked.Part);
+        to.Part(QuestState.Chosen.Table);
         to.Part(QuestState.Orders.Part);
         to.Part(QuestState.Wishes.Part);
         to.Part(QuestState.Reach.Part);

@@ -46,17 +46,23 @@ internal sealed partial class OpenGame
     /// <summary>From the newspaper to the quest it brought.</summary>
     private void ToBoard(Id<Quest> quest)
     {
-        _open.CloseTop();
-        Go(Goes.Quests);
-        if (_pages is [.., QuestsPage page]) page.Pick(quest);
+        ToQuests()?.Pick(quest);
     }
 
     /// <summary>From the Contracts Office to one of its side quests on the board.</summary>
     private void ToSide(Id<Trade.SideQuest> quest)
     {
+        ToQuests()?.OpenSide(quest);
+    }
+
+    /// <summary>The page on top closes, and the board is there: the one under it, or else a new one.</summary>
+    private QuestsPage? ToQuests()
+    {
+        QuestsPage? beneath = Beneath<QuestsPage>();
         _open.CloseTop();
+        if (beneath is not null) return beneath;
         Go(Goes.Quests);
-        if (_pages is [.., QuestsPage page]) page.OpenSide(quest);
+        return _pages is [.., QuestsPage page] ? page : null;
     }
 
     internal void Go(Goes to)
@@ -81,6 +87,7 @@ internal sealed partial class OpenGame
             case Goes.Terror: OpenSpirits(Units.Standing.Thrall); break;
             case Goes.Captives: OpenPage(() => new CaptivesPage(_kit, _playing, game.Desk.Get(Captives, KeptList.From(CaptivesPage.AtFirst)).State, left => game.Desk.Set(Captives, KeptList.From(left)), Go, _open.CloseTop)); break;
             case Goes.MailRoom: OpenPage(() => new MailRoomPage(_kit, _open, _playing, _paper, game.Desk.Get(Letters, KeptList.From(MailRoomPage.AtFirst)).State, left => game.Desk.Set(Letters, KeptList.From(left)), unit => OpenLetter(unit, isAtMemories: true), Go, _open.CloseTop)); break;
+            case Goes.Quests when Beneath<QuestsPage>() is not null: _open.CloseTop(); break;
             case Goes.Quests:
                 OpenBoard();
                 if (_profile.Find(BoardHelp.Shown) is null) ExplainBoard();
@@ -95,6 +102,10 @@ internal sealed partial class OpenGame
             case Goes.Market: OpenPage(() => new MarketPage(_kit, _playing, game.Desk.Get(MarketLeavesOut, Array.Empty<int>()).ToSeq(), tiers => game.Desk.Set(MarketLeavesOut, tiers.ToArray()), () => Inside(new("market")), Go, _open.CloseTop)); break;
             case Goes.Goals: OpenPage(() => new GoalsPage(_kit, _playing, PointsForYourself, Achieved, Acts, OpenGoal, one => AchievementBox.Open(_kit, _open, game.Reading, one, Achieved), Go, _open.CloseTop)); break;
             case Goes.Embassy: Inside(new("embassy")); break;
+            case Goes.WarRoom:
+                MeetMenu(Goes.WarRoom);
+                Inside(new("war-room"));
+                break;
             case Goes.Journal: OpenJournal(game); break;
             case Goes.Prestige: OpenPage(() => new PrestigeMenu(_kit, _playing, _paintings, Inside, Go, _open.CloseTop)); break;
             case Goes.Fortune: OpenPage(() => new FortunePage(_kit, _playing, Uncover, WhoStays, Go, _open.CloseTop)); break;
@@ -296,7 +307,7 @@ internal sealed partial class OpenGame
 
     /// <summary>A page over the fort. It is opened once: asked for again from itself, it stays.</summary>
     private void OpenBoard() => OpenPage(() => new QuestsPage(_kit, _playing,
-        new(quest => _game!.Ask(Chances.OfCard, quest), quest => _game!.Ask(Fitting.OfCard, quest), () => Shout.Of(_game!.Reading, _words), Hear, _playback.AskedFor), Go, ExplainBoard, _open.CloseTop, _open.CloseAll));
+        new(quest => _game!.Ask(Chances.OfCard, quest), quest => _game!.Ask(Fitting.OfCard, quest), () => Shout.Of(_game!.Reading, _words), Hear, _playback.AskedFor), Go, ExplainBoard, _open.CloseTop, _open.CloseAll, IsWarRoomNew));
 
     /// <summary>What the signs on a notice mean: by itself the first time in all the player's games, then when it is asked for.</summary>
     private void ExplainBoard()

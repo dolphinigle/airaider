@@ -44,6 +44,7 @@
 | A person's face in the paper, a report, a story or a popup | popup, with the button; the right mouse button opens the popup from anywhere (4369) |
 | A faction on the Embassy, a relic on Relics, an item in the Inventory | picked there, its facts beside it; no popup |
 | The same three named anywhere else | popup, with the button |
+| The pointer on a trait, mood, injury, background or epithet, wherever it stands | no popup: a tip with its name and its effects in short, "+1 CHA" (4812) |
 | What has no page of its own (a trait, skill, injury, ability, kind of damage, enemy, mod ...) | popup, always |
 
 **A new case** is settled by the test. In doubt on the fort or in a menu: the page. In doubt on top of something else: the popup.

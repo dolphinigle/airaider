@@ -11,7 +11,7 @@ public static class Packing
     /// <summary>What an item takes on this quest: the harder it is, the more.</summary>
     public static Seq<Price> ItemCost(this Reading reading, Quest quest, Key<BattleItem> item) => reading.UpkeepOf(item, quest.Work);
 
-    /// <summary>All that the planned squad takes along.</summary>
+    /// <summary>All that the squad takes along that is being chosen.</summary>
     public static Cost PackCost(this Reading reading) => CostOf(reading, reading.PlanNow());
 
     internal static Cost CostOf(Reading reading, Plan plan)
@@ -40,8 +40,8 @@ public static class Packing
 
     internal static void Add(Registry to)
     {
-        to.Command<Pack>(WhyNot, (change, pack) => change.SetPlan(With(change.Now, pack)));
-        to.Command<Unpack>((reading, unpack) => Squads.WhyNotInSquad(reading, unpack.Unit), (change, unpack) => change.SetPlan(change.Now.PlanNow() is var plan ? Giving(plan, unpack.Unit, null) : null!));
+        to.Command<Pack>(WhyNot, (change, pack) => change.Choose(With(change.Now, pack).Squad));
+        to.Command<Unpack>((reading, unpack) => Squads.WhyNotInSquad(reading, unpack.Unit), (change, unpack) => change.Choose(Giving(change.Now.PlanNow(), unpack.Unit, null).Squad));
     }
 
     private static Refusal? WhyNot(Reading reading, Pack pack)

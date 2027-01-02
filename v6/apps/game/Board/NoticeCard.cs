@@ -95,10 +95,10 @@ internal sealed partial class NoticeCard : Pressable
     }
 
     /// <param name="chance">None: it isn't known yet, or nobody could go.</param>
-    public void Show(QuestNotice notice, Key<Season> season, QuestChance? chance, bool isPlanned, Func<Key<Units.Skill>, Line> nameOf, float sharpness)
+    public void Show(QuestNotice notice, Key<Season> season, QuestChance? chance, Func<Key<Units.Skill>, Line> nameOf, float sharpness)
     {
         (_win.Text, _hurt.Text) = chance is null ? ("…", "…") : (Percent(chance.Won), Percent(chance.Hurt));
-        IsPicked = isPlanned;
+        IsPicked = HasChance && notice.IsSent;
         if (notice.Equals(_notice)) return;
         _notice = notice;
         foreach (Node old in _inside.GetChildren())
@@ -136,7 +136,7 @@ internal sealed partial class NoticeCard : Pressable
         {
             _inside.AddChild(new RouteRow(Kit, notice, nameOf, new(wide - 6, 46)) { Position = new(Edge + 3, down) });
             // Of the one that is ready "Call Back" stands at the foot, and the rewards make room.
-            Rewards(notice, MathF.Max(down + 48 + PrizeTile.High * LargestPrize, ends - (notice.IsReady && HasChance ? 22 : 0)));
+            Rewards(notice, MathF.Max(down + 48 + PrizeTile.High * LargestPrize, ends - (notice.IsSent && HasChance ? 22 : 0)));
         }
         QueueRedraw();
     }

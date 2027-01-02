@@ -19,7 +19,7 @@ internal sealed partial class NoticeSlot : Control
 
     private readonly WordButton _callsBack;
 
-    /// <param name="callsBack">At the foot of the one whose squad is ready to leave.</param>
+    /// <param name="callsBack">At the foot of the one whose squad is sent.</param>
     public NoticeSlot(NoticeCard card, WordButton callsBack)
     {
         (Card, _callsBack, MouseFilter) = (card, callsBack, MouseFilterEnum.Pass);
@@ -35,13 +35,13 @@ internal sealed partial class NoticeSlot : Control
 
     public NoticeCard Card { get; }
 
-    public void Show(QuestNotice notice, Key<Season> season, QuestChance? chance, bool isPlanned, Func<Key<Units.Skill>, Line> nameOf, float sharpness, bool isOneSent)
+    public void Show(QuestNotice notice, Key<Season> season, QuestChance? chance, Func<Key<Units.Skill>, Line> nameOf, float sharpness, bool isOneSent)
     {
         // Beside the one that is sent the others stand back.
-        Modulate = isOneSent && !notice.IsReady ? Aside : Colors.White;
-        Card.IsSent = notice.IsReady;
-        _callsBack.Visible = notice.IsReady;
-        Card.Show(notice, season, chance, isPlanned, nameOf, sharpness);
+        Modulate = isOneSent && !notice.IsSent ? Aside : Colors.White;
+        _callsBack.Visible = notice.IsSent;
+        Card.Show(notice, season, chance, nameOf, sharpness);
+        Card.IsSent = notice.IsSent;
     }
 }
 

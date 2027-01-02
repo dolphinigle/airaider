@@ -87,7 +87,7 @@ public static class FortPageShown
 
     /// <summary>The buildings whose menu comes with them.</summary>
     private static readonly Seq<(Goes To, Key<BuildingKind> Building)> ComesWith =
-        [(Goes.Market, new("market")), (Goes.Inventory, new("warehouse")), (Goes.Relics, new("reliquary")), (Goes.Embassy, new("embassy")), (Goes.WarRoom, WarRoom)];
+        [(Goes.Market, new("market")), (Goes.Inventory, new("warehouse")), (Goes.Relics, new("reliquary")), (Goes.Embassy, new("embassy"))];
 
     private static readonly Derived<TheGame, Seq<MenuView>> Menus = new("menus of the fort", (reading, _) =>
     [

@@ -13,7 +13,7 @@ Who works where, who is away and why, who sleeps where; and what the buildings m
 | Table | Fields | Why kept |
 |---|---|---|
 | **`Seat`**, by unit | building, the job's name there | the player's choice. One job each. It stays while somebody is away |
-| **`Duty`**, by unit | kind: *planned* (with a mark whether the squad is full), *on a quest*, *on a loan*, *in a lesson* (teacher or pupil), *escaped*; its last week, or none (until it is ended); of the teacher in a lesson the building and the skill taught | written by the modules above. While there is a row, the seat is empty; only *planned* leaves it filled until the squad is full |
+| **`Duty`**, by unit | kind: *planned* (sent on a quest, leaves as the week ends), *on a quest*, *on a loan*, *in a lesson* (teacher or pupil), *escaped*; its last week, or none (until it is ended); of the teacher in a lesson the building and the skill taught | written by the modules above. While there is a row, the seat is empty |
 | **`Bed`**, by unit | for a merc or for a thrall | which merc has a bed, which thrall a cell, and which captive or retired merc has one held. No room numbers *(Claude's: nothing hangs on them)*. Pens are Captives' |
 | **`Painting`**, by building with tiles *(Claude's: one row for all the player wants made there)* | the recipe on each tile, or none; by hand or Auto; recipes Auto must not paint; by good its `Limits`: make until (a number, or none), and for Auto II lower limit and priority 1 to 3 | the player's choice, or Auto's. **No row: as it was built,** the first two tiles painted with its starting goods in turn, each in its first way (v5 tiles.ts `startTiles`) |
 | **`Done`**, by building | last week's work, Effectiveness, output, each worker's part with the skill they used, goods made, toggles that ran or didn't | Needs, Prestige, Captives, Training and Finds live on it; it must not change when somebody is moved in planning |
@@ -44,14 +44,14 @@ All happen at once and cost nothing. All can be done again another way until End
 
 | Call | Who asks | What |
 |---|---|---|
-| `SetDuty(change, unit, duty)`, `EndDuty(change, unit)` | Training, Quests, Trade, Events | Quests writes *planned* with every pick and *on a quest* as the squad leaves; Trade *on a loan* when a merc is lent; Training *in a lesson*; Events *escaped* |
+| `SetDuty(change, unit, duty)`, `EndDuty(change, unit)` | Training, Quests, Trade, Events | Quests writes *planned* as the squad is sent (4789) and *on a quest* as the squad leaves; Trade *on a loan* when a merc is lent; Training *in a lesson*; Events *escaped* |
 | `FreeBeds(for mercs or thralls)` | Finds, Captives, Views | how many beds (cells) are free. The bed itself is given by hearing `UnitJoined` and `StandingChanged`. A held one is not free |
 | `HoldBed(change, unit, kind)`, `GiveUpBed(change, unit)` | Captives, Retirement | a bed or cell kept for a captive who is being converted (4099), or for a retired merc who was called back; it is theirs when `StandingChanged` or `UnitJoined` comes, and free again if they leave |
 | `Run()`: the steps of all buildings, in order; `WorkModule.Learn`, `WorkModule.EndDuties` | Week | part 8 |
 | `WorkOf(unit, building, skill)` | Training, Captives, Views | what this person would put out there, toggles not counted |
 | `LastWork(building)`, `Output(building)`, `PartOf(unit)` | Needs, Training, Captives, Finds, Prestige | from `Done`. A teacher's part is what they put out, with Effectiveness and toggles |
 | `EffectivenessOf(building)` | Quests, Trade, Views | as it stands now, with reasons and the toggles that could run now |
-| `IsAway(unit)`, `WhyAway(unit)`, `DutyOf(unit)` | everybody above | `WhyAway` says nothing while a squad isn't full; `DutyOf` has the *planned* |
+| `IsAway(unit)`, `WhyAway(unit)`, `DutyOf(unit)` | everybody above | `WhyAway` is its kind |
 | `EverMade(good)`, `FirstMadeIn(good)` | Trade | |
 
 Conditions it adds: `HasJob`, `IsPatient`, `IsWithoutJob` (could work and has nothing to do), `WorksIn` (a building), `IsAwayFor` (the kind of `Duty`), `CanBeMade` (a building that makes this good stands), `EffectivenessAtLeast` (of a building or a group), `ManpowerAtLeast` (the limit). For the goals: `SomebodyWorksIn` (so many of these buildings), `SkillIsMissing` (a building needs a skill nobody has), `ManpowerIsUsed` (the people who have work take so much), `MadeGoodOfTier`, `MadeGoodOutOfAnother`. Effect: none; events raise its numbers (part 6).
@@ -94,7 +94,7 @@ Conditions it adds: `HasJob`, `IsPatient`, `IsWithoutJob` (could work and has no
 - `WithoutBed(for)`: who has none (a child just home; part 3), the longest here first.
 - `WithoutJob`: mercs and thralls with no seat who are not laid up and not away (a line on "End the week?").
 - `MissingSkill(kind of building)`: the skill nobody has who may work there (part 10).
-- `Workers(building)`: the seats' people who are not away (a full planned squad counts as away), and teachers with a `Duty` there.
+- `Workers(building)`: the seats' people who are not away (a squad that was sent counts as away), and teachers with a `Duty` there.
 - **`TurnOf(building)`: its whole week worked out before it is done:** who works, which toggles run, Effectiveness, output, tiles. The week carries out this and nothing else, so a screen can't say something else than what happens *(Claude's)*. It sees the goods that are there now; what other buildings make before it in the same week, only the forecast knows.
 - `PlanOf(building)`: its tiles, one by one: recipe, filled how far, units, by whom, and what stopped it (winter, reached, input short, skill, nobody, no work left, not unlocked, empty). And the work it takes, the work it wastes.
 - `MissingTiles(building)`: how many more tiles would take work (the "End the week?" page); their gold is the price of the command `BuyTiles`.

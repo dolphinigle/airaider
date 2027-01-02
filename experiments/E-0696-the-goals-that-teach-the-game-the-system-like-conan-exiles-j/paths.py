@@ -19,7 +19,7 @@ FAM=[
 ('f','Factions','Nine factions live around you. The more one of them likes you, the more they give: quests, gifts, and people of their own.')]
 # id, name, opened by, hard, in order, steps (text, what its card explains)
 PATHS=[
-('q1', 'The first quest', '', 0, 1, [('Build the Map Room', ''), ('Pick a quest on the quest board', ''), ('Choose a squad for the quest', ''), ('End the week to send the squad', ''), ('Win a quest', '')]),
+('q1', 'The first quest', '', 0, 1, [('Build the Map Room', ''), ('Pick a quest on the quest board', ''), ('Choose a squad and send it', ''), ('End the week', ''), ('Win a quest', '')]),
 ('q10', 'A real fighter', 'i1', 0, 0, [('Bring a merc with a combat skill on a quest', 'Anyone can fight, but without Melee, Ranged, Magic or Spirit they deal a third less damage.')]),
 ('q2', 'Well prepared', 'q1', 0, 0, [('Pass a skill check on a quest', ''), ('Hit an enemy with its weak element', 'The quest’s card shows it.')]),
 ('q9', 'Battle items', '', 0, 0, [('Build the Supply Room', ''), ('Unlock a battle item in the Supply Room', ''), ('Win a quest with a battle item', '')]),
@@ -27,7 +27,7 @@ PATHS=[
 ('q4', 'Hard quests', 'q3 b3 q9', 0, 1, [('Buy the Danger Map in the Map Room', ''), ('Buy Bombs, Scrolls, Coatings or Blessings in the Supply Room', ''), ('Win a Hard quest', ''), ('Use the right item against an enemy’s complication', '')]),
 ('q5', 'The nightmare', 'q4', 1, 1, [('Buy the Nightmare Map in the Map Room', ''), ('Win a Nightmare quest', ''), ('Win a Nightmare quest with nobody injured', '')]),
 ('q6', 'Healing wounds', '', 0, 0, [('Build the Infirmary', 'Build the Mess Hall, Taproom and Wash House first.'), ('Heal an injury in the Infirmary', ''), ('Heal an injury with a healing potion', '')]),
-('q7', 'Defend the fort', 'p1', 0, 1, [('Choose a squad to fight the raiders', ''), ('Beat the raiders', '')]),
+('q7', 'Defend the fort', 'p1', 0, 1, [('Send a squad to fight the raiders', ''), ('Beat the raiders', '')]),
 ('q8', 'Runaways', 'c1', 0, 0, [('Catch a captive or thrall who ran away', ''), ('Buy an upgrade against escapes', 'The Torture Room, Whipping Yard and Guard Post have one each.')]),
 ('s1', 'The first contract', '', 0, 1, [('Build the Contracts Office', ''), ('Complete a contract for a client', '')]),
 ('s2', 'More contracts', 's1', 0, 0, [('Raise the Contracts Office to tier II', ''), ('Complete a contract for goods', ''), ('Lend a merc to a client for a week', ''), ('Buy the Second Notice Board in the Contracts Office', '')]),
@@ -45,8 +45,8 @@ PATHS=[
 ('i2', 'Better goods', 'i3 b2', 0, 1, [('Make a good of tier II', ''), ('Make a good of tier III', ''), ('Make a good of tier IV', '')]),
 ('b2', 'The first upgrades', 'i1', 0, 0, [('Buy an upgrade that unlocks a new good', ''), ('Give a building room for a second worker', ''), ('Move a building to another place', ''), ('Raise any building to tier II', '')]),
 ('b3', 'Higher tiers', 'b2', 0, 0, [('Raise any building to tier III', ''), ('Let a building choose by itself what to make', ''), ('Raise any building to tier IV', '')]),
-('w1', 'Introduction to Efficiency', 'i1', 0, 1, [('Buy a toggle for any building', ''), ('Reach +70% efficiency in a production building', ''), ('Reach +70% efficiency in a Prestige building', '')]),
-('w2', 'Full speed', 'w1', 0, 0, [('Buy a second toggle for the same building', ''), ('Make a toggle stronger', '')]),
+('w1', 'Introduction to Efficiency', 'i1', 0, 1, [('Buy a toggle Upgrade for any building', ''), ('Reach +70% efficiency in a production building', ''), ('Reach +70% efficiency in a Prestige building', '')]),
+('w2', 'Full speed', 'w1', 0, 0, [('Buy a second toggle Upgrade for the same building', ''), ('Make a toggle stronger', '')]),
 ('w3', 'Gold levels', 'w2', 1, 0, [('Buy a gold level for any building', ''), ('Reach +250% efficiency in any building', '')]),
 ('n1', 'Introduction to Morale', 'p1', 0, 0, [('Serve any need of your mercs', 'Build the Mess Hall, Taproom or Wash House.'), ('Serve three needs of your mercs', ''), ('Get a merc to level 2', '')]),
 ('n6', 'Goods for your needs', 'n1', 0, 0, [('Produce 10 wood', 'The Work Yard makes wood.'), ('Produce 10 vegetables', 'The Farm grows vegetables, but not in winter.'), ('Produce 10 water', 'Unlock water in the Work Yard, then paint a tile with it.')]),
@@ -79,7 +79,7 @@ PATHS=[
 ('t1', 'Introduction to thralls', 'c1', 0, 1, [('Build the Thrall Exercise Yard', ''), ('Assign a merc to convert a captive to a thrall', 'Choose a trainer with Intimidation in the Thrall Exercise Yard.'), ('Wait a week for the conversion to complete', '')]),
 ('t7', 'Thrall recovery', 't1', 1, 0, [('Have a thrall who has fully recovered', ''), ('Convert a captive to a thrall who needs 4 weeks or less to recover', 'You see the weeks before you start.'), ('Convert a thrall back into a captive', 'Use “Back to the pens” on the thrall’s page. It needs a free pen.')]),
 ('t3', 'Under control', 't1', 0, 1, [('Build any Control building', 'Build the Torture Room, Whipping Yard or Guard Post.'), ('Assign a worker to a Control building', '')]),
-('t6', 'More Control', 't3', 0, 0, [('Buy a toggle for a Control building', ''), ('Build a second Control building', ''), ('Assign a worker to the second Control building', '')]),
+('t6', 'More Control', 't3', 0, 0, [('Buy a toggle Upgrade for a Control building', ''), ('Build a second Control building', ''), ('Assign a worker to the second Control building', '')]),
 ('t2', 'Introduction to Terror', 't1', 0, 0, [('Serve any need of your thralls', 'Build the Thrall Mess, Discipline Yard or Captive Yard.'), ('Serve all three needs of your thralls', ''), ('Get a thrall to level 4', '')]),
 ('t4', 'More Terror', 't2', 0, 0, [('Unlock a new good for your thralls', ''), ('Stop serving one good to your thralls', ''), ('Get a thrall to level 7', '')]),
 ('t5', 'Stronger thralls', 't4', 1, 1, [('Get a thrall to level 10', ''), ('Get a thrall to level 15', ''), ('Get a thrall to level 20', '')]),

@@ -70,7 +70,7 @@ internal sealed partial class MercCard : Control
         if (_stands == stands) return;
         _stands = stands;
         _struck.Text = $"{stands.Struck}";
-        _dealt.Text = Kit.Numbers.Rounded(stands.Dealt);
+        _dealt.Text = Kit.Numbers.InFight(stands.Dealt);
         (_wounds.Text, _wounds.Visible, _hurt.Visible) = ($"{stands.Wounds}", stands.Wounds > 0, stands.Wounds > 0);
         (_face.IsGrey, _rim.IsDown, _tipped.Rotation) = (stands.IsDown, stands.IsDown, stands.IsDown ? -.09f : 0);
         QueueRedraw();
@@ -86,7 +86,7 @@ internal sealed partial class MercCard : Control
         float hp = stands.Share, blue = Math.Min(hp, 1 - stands.Shield);
         if (stands.Shield > 0) Part(bar, Math.Max(hp, blue + stands.Shield), Blocks);
         Part(bar, stands.Shield > 0 ? blue : hp, Full);
-        Write($"{Kit.Numbers.Rounded(stands.Hp)}/{Kit.Numbers.Rounded(stands.Most)}", new(bar.Position.X, bar.Position.Y + 25), BarWide, TextSize.Plain, stands.IsDown ? Dead : Colors.White);
+        Write($"{Kit.Numbers.HpInFight(stands.Hp)}/{Kit.Numbers.HpInFight(stands.Most)}", new(bar.Position.X, bar.Position.Y + 25), BarWide, TextSize.Plain, stands.IsDown ? Dead : Colors.White);
     }
 
     /// <summary>What stands on the tongue of cloth: an arrow and a word.</summary>
