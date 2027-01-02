@@ -65,7 +65,7 @@ for n,(x,y) in T.P.items():
     if n in BUILT:
         t=BUILT[n]; cx,cy=(x+61-25)*K,(y-48-4+23)*K; r=20*K; d.ellipse((cx-r,cy-r,cx+r,cy+r),fill=(43,23,18)); d.ellipse((cx-r+2*K,cy-r+2*K,cx+r-2*K,cy+r-2*K),fill=rgb(TIER[t-1])); d.ellipse((cx-r+5*K,cy-r+5*K,cx+r-5*K,cy+r-5*K),outline=(245,225,170),width=K); d.text((cx,cy),['I','II','III','IV'][t-1],font=font(18,800),fill=(253,240,210),anchor='mm')
 for f,x,y,w,h in re.findall(r'BuildFamily\.(\w+)\] = new\((\d+), (\d+), (\d+), (\d+)\)',src): d.text(((int(x)+6)*K,(int(y)+28)*K),f,font=font(38,900),fill=rgb(FAM[f]),anchor='lm',stroke_width=round(.6*K),stroke_fill=rgb(FAM[f]))
-shot=Image.open(S+'tree/fort-build-tree.png').convert('RGB'); fl=shot.crop((726-106,46+500-78,726+106,46+500+78)).resize((212*K,156*K),Image.LANCZOS); q=np.asarray(fl).astype(float); mk=nd.binary_fill_holes(nd.binary_opening(np.abs(q-q[2,2]).max(2)>46,iterations=2)); l,_=nd.label(mk); mk=l==np.bincount(l[l>0]).argmax(); fl.putalpha(Image.fromarray((mk*255).astype('u1')).filter(ImageFilter.GaussianBlur(1))); c.alpha_composite(fl,((726-106)*K,(500-78)*K))
+shot=Image.open(S+'tree/fort-build-tree.png').convert('RGB'); fl=Image.open('raw/final/tree-flag-shown.png'); z_=170*K/fl.height; fl=fl.resize((round(fl.width*z_),170*K),Image.LANCZOS); c.alpha_composite(fl,(int(726*K-fl.width*.5),(500-85)*K))
 page=c.convert('RGB').resize((1458,1034),Image.LANCZOS)
 if PLAIN: page.resize((1536,1089),Image.LANCZOS).save('raw/ref/tree-layout.png'); print('layout'); sys.exit()
 shot.paste(page,(0,46)); shot.save(f'raw/final/tree-mock-{k}.png'); print('ok')
