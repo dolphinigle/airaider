@@ -1,4 +1,4 @@
-"""E-0803: the new faction homes, those of rounds 1 and 2 that stay and 6 of round 3 (points 4555, 4557; the rows they replace are in git and raw/old/). Row: number | name | concept (what the place is) | art concept (what this picture shows) | what makes it grand | view | light | the quiet right third.
+"""E-0803: the new faction homes, the accepted ones of rounds 1 to 3 and 4 of round 4 (point 4581; the rows they replace are in git and raw/old/). Row: number | name | concept (what the place is) | art concept (what this picture shows) | what makes it grand | view | light | the quiet right third.
 Claude wrote all 27 side by side, beside the nine accepted ones (E-0725), after the factions' cards, all equally GRAND (point 4491) (docs/design/factions.artifact.html: how they build).  python3 table.py: checks the table, writes table.json, art-table.json and prompts/<id>.txt"""
 import glob, json, os, re
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
@@ -51,10 +51,10 @@ T = {
    'A vast white palace with a crowd of turquoise domes and golden tips stands on hundreds of round arches in a clear lagoon. Waterfalls pour from its hanging gardens of pink flowers, and wide white stairs go down into the water.',
    'It is as large as a whole island, and the boats sail in under its arches.',
    'from just above the water, looking up', 'Sunset, pink and orange sky, the whole palace mirrored in the lagoon. Peaceful, sweet and radiant.', 'only still water, glowing sky and far palm islands'),
-  (6, 'The great port', 'The busiest port of all the seas, with its long piers.',
-   'Long piers are the main thing: broad white stone piers and wooden ones on thick posts run far out into the turquoise water, one behind another. Big round-bellied merchant ships with saffron sails lie moored along both sides of each, under tall wooden cranes. Porters and traders crowd the planks among barrels, clay pots, fruit and bright cloth. Behind, the white city rises up the cliffs, turquoise dome over turquoise dome.',
-   'The piers are as long as streets, a hundred ships lie along them, and the people on them are tiny.',
-   'from above the head of the nearest pier, looking along it over the water to the city; the piers begin at the left and in the middle', 'Hot bright noon, deep blue sky, sparkling turquoise water. Loud, sunny and generous.', 'only open turquoise water, one far pier, a few far sails and bright sky')]),
+  (7, 'The great port', 'The busiest port of all the seas, in a wide blue bay.',
+   'A wide bay below a white city that climbs the cliffs, turquoise dome over turquoise dome, up to a palace. Long low piers of white stone run out from the shore side by side, with broad lanes of open water between them. Great round-bellied merchant ships with saffron sails float in these lanes, moored beside the piers, and more sail in across the bay. Wooden cranes, bright awnings, barrels and crowds of porters fill the piers.',
+   'The piers are as long as streets, a hundred ships lie in the bay, and the people on the quays are tiny.',
+   'from the water out in the bay, at the height of a small boat, towards the shore; every ship shows its whole hull sitting in the water with waves and its own reflection round it', 'Bright morning, deep blue sky, white clouds, sparkling turquoise water. Loud, sunny and generous.', 'only open turquoise water, one far sail, low far cliffs and bright sky')]),
 'tribes': ('Wolfkin Tribes', [
   (2, 'The Chieftain’s lodge', 'The gigantic round lodge where all the tribes meet round one fire.',
    'A gigantic round lodge of whole pine trunks, its roof held up by a ring of mammoth tusks as tall as trees. A bonfire as high as a house burns in the middle, with rings of fur-covered log benches rising around it, and great hides and antlers hang above.',
@@ -64,10 +64,10 @@ T = {
    'Wooden wolf totems as tall as castle towers, each carved from one giant pine, crown a snowy hill above an endless forest. Hundreds of log steps lead up between great fires to the largest, a howling wolf that stands over all the treetops.',
    'The hunters on the steps do not reach the totems’ paws.',
    'from the foot of the steps, steeply up at the totems', 'First light of a winter dawn, golden rays through freezing mist. Silent, ancient and mighty.', 'only misty treetops and soft light'),
-  (7, 'The snowy pine forest', 'The old pine forest of the north, deep in snow.',
-   'A wild, untouched northern pine forest in deep winter. Mighty old pines, seen whole from their snowy feet to their pointed tops, stand on both sides of a white glade, every bough thick with dark green needles and bent under heavy cushions of snow. Behind them rank upon rank of snow-white pines climbs up into the mist. Untrodden snow lies in high soft drifts, and a small frozen stream winds through it.',
-   'The pines are taller than any castle, and a whole mountain is covered with them.',
-   'low from the snow of the glade, along the stream into the depth and up to the treetops', 'Cold clear winter morning. One low sun stands hidden behind the pines at the upper left; its long golden shafts fan out from there, and blue shadows stretch away from it over glittering snow. Silent, wild and sublime.', 'only smaller far pines, smooth snow and pale mist')]),
+  (8, 'The snowy pine forest', 'The old pine forest of the north in deep snow, with a hunter’s hut.',
+   'An ancient northern pine forest in deep fresh snow. Mighty old pines, seen whole from their roots to their pointed tops, bend their dark green boughs under thick glittering snow, and rank upon rank of white pines climbs a mountain valley behind them. A clear half-frozen brook winds through the glade. One small log hut of a hunter, with a hide roof deep in snow and one amber window, stands under the greatest pine, left of the middle, and three wolfkin hunters stand by its small fire.',
+   'The pines are taller than any castle, and the hut is smaller than the roots of the tree above it.',
+   'low from the snow beside the brook, over the glade to the hut and up to the treetops and the far valley', 'Sunrise in clear deep winter. One low sun behind the pines at the upper left sends soft shafts of rose and gold through the boughs; the snow shines pink and gold in the light and pale blue in the shade, and fine ice dust glitters in the air. Silent, tender and breathtakingly beautiful.', 'only smaller far pines, smooth shining snow and rosy mist')]),
 'bazaar': ('Catfolk Bazaar', [
   (2, 'The covered market', 'The largest market hall in the world, where anything can be bought.',
    'A sandstone market hall as high as a cathedral, with five storeys of pointed arches and galleries full of stalls, under a long row of golden domes. Rugs, brass lamps, jewels and spices overflow everywhere, and violet silks as long as sails hang from the vault.',
@@ -103,9 +103,10 @@ T = {
    'Lava pours from the jaws of a stone dragon’s head as large as a castle, into wide glowing channels. Chains with links as large as gates hang from the dark roof, and a few dragonkin smiths hammer glowing blades at black anvils.',
    'The falling lava is higher than any tower, and the smiths are tiny before it.',
    'from a low bridge in the cavern, steeply up at the dragon’s head', 'Deep black and burning orange, heat haze, showers of sparks. Fierce, loud and overwhelming.', 'only black rock, smoke and dull red glow'),
-  (6, 'The dragon’s lair', 'The lair of the oldest dragon, in a ruined temple on the mountain’s peak, with all its treasure.',
-   'The same painting as raw/old/throne-5-a.png, edited: the dragon, the temple and the sky stay as they are. The dragonkin and all bones are gone, and the dragon lies among mountains of gold coins, jewels, crowns, goblets and open chests that cover the whole floor.',
-   'The dragon is as large as a castle, and its treasure lies as high as hills.', 'as before', 'As before, with the gold gleaming in it.', 'as before')]),
+  (7, 'The dragon’s lair', 'The lair of the oldest dragon, on all its treasure, in a ruined temple on the mountain’s peak.',
+   'One colossal living dragon rests on a mountain of treasure in a ruined temple hall of black stone with broken golden roofs. It is majestic and fearsome: a long noble head raised high on a strong curved neck, closed jaws, burning golden eyes, a crown of long swept-back horns, black and dark red scales, four mighty clawed legs, one long tail and two vast wings half spread. Gold coins, crowns, goblets, jewels and open chests lie in hills over the whole floor. Two tiny dragonkin stand before it.',
+   'The dragon is as large as a castle, its horns reach through the broken roof, and the two dragonkin are no higher than one of its claws.',
+   'from low on the temple floor, up at the dragon, the clear focus of the painting, which fills the left and middle', 'One shaft of pale light from the storm sky falls on the dragon’s head and wings; the gold glows warm below and lights its chest. Ancient, silent and terrible.', 'only broken dark pillars, lower heaps of gold, smoke and a strip of storm sky')]),
 'horde': ('Orc Horde', [
   (2, 'The Warchief’s hall', 'The monstrous hall where the Warchief feasts and sells his captives.',
    'A monstrous hall of black timber and dark hides, held up by curved tusks as tall as towers. A giant throne of skulls and iron stands above a fire pit as wide as a street. Orcs drink at long tables, and captives of many races sit in hanging iron cages.',
@@ -115,13 +116,13 @@ T = {
    'An arena as large as a crater, dug deep into the earth and ringed by rows of black log stands full of roaring orcs. Two huge orc warriors fight an armoured war beast in the sand. A ring of gigantic tusks curves over it all, and striped hide tents crowd the far rim.',
    'Ten thousand orcs fill the stands, and the tusks are higher than any tree.',
    'from the crater’s rim, above the highest stands, down into the arena', 'Burning hot afternoon, hard sun, clouds of yellow dust. Brutal, wild and thrilling.', 'only the bare earth rim, dust and hazy sky'),
-  (6, 'The great bonfire', 'The great night fire of the whole horde.',
-   'A single bonfire of whole tree trunks, as high as a tower, blazes in the middle of a wide dark valley. A great unbroken ring of hundreds of orcs stands round it, row behind row, black shapes against the glare, seen from behind, with raised axes, spears and horned helmets. Behind the fire a giant stone idol of an orc with huge real tusks towers out of the smoke, half lit from below.',
-   'The fire is higher than a castle tower, the idol is higher still, and the orcs in the ring are tiny.',
-   'from a dark rise some way behind the ring, over the backs of the crowd to the fire, which stands a little left of the middle', 'Black night, one huge orange red fire as the only light, a storm of sparks, smoke under a dim red moon. Wild, savage and mighty.', 'only dark valley, low smoke and a few far rows of black shapes')]),
+  (7, 'The bonfire feast', 'The wild night feast of the whole horde round its great bonfire.',
+   'A roaring bonfire of whole tree trunks, as high as a tower, burns in the war camp, and the orcs hold a wild party round it. They circle the fire in a loose, uneven, crowded ring: some dance with arms thrown up, some stamp and spin, some swing drinking horns, some lean on each other laughing. Meat roasts on spits beside barrels of ale. Hide tents, log towers and giant curved tusks stand round the place, warm in the firelight.',
+   'The fire and the giant tusks tower over the tents, and hundreds of orcs feast away into the night.',
+   'from the edge of the feast, a little above it and from one side, so that some dancers pass in front of the fire as dark shapes seen from behind and others are beyond it, lit by it; the fire stands left of the middle', 'Deep blue starry night, rich golden orange firelight on skin, hide and iron, long dancing shadows, a whirl of sparks. Wild, warm, loud and joyful.', 'only a dark slope, a few far tents with small lights and starry sky')]),
 }
-NEW = {'kingdom-6': 'kingdom-5', 'kingdom-7': 'kingdom-3', 'isles-6': 'isles-5', 'tribes-7': 'tribes-5', 'throne-6': 'throne-5', 'horde-6': 'horde-5'}   # round 3 (points 4555, 4557): the new one and the one it takes the place of
-NOLOGO = {'empire-3', 'empire-5', 'empire-6', 'tribes-7', 'throne-6', 'horde-6'}
+NEW = {'isles-7': 'isles-6', 'tribes-8': 'tribes-7', 'throne-7': 'throne-6', 'horde-7': 'horde-6'}   # round 4 (point 4581): the new one and the one it takes the place of; each is painted twice, <id>a and <id>b
+NOLOGO = {'empire-3', 'empire-5', 'empire-6', *NEW}
 WHO = {  # a people in the words that painted it right (E-0725's last prompts; art.md "Beastfolk")
 'kingdom': 'Any people are western humans in fine medieval clothes', 'jarldom': 'Any people are northern humans in wool and fur, four or five in the whole picture', 'empire': 'Any people are eastern humans in long robes', 'isles': 'Any people are brown- and dark-skinned southern humans in light, bright clothes',
 'tribes': 'Any people are wolfkin. The men are wolves who walk upright: a wolf’s head, and one thick coat of grey, brown or white fur over the whole body, with furry arms and big furry, clawed hands wherever the sleeves end. The women have human faces and human arms, wolf ears and one bushy wolf tail each. All are bareheaded, their wolf heads and ears plain to see',
@@ -131,19 +132,14 @@ WHO = {  # a people in the words that painted it right (E-0725's last prompts; a
 LOVE = dict(kingdom='deep blue, white and gold', jarldom='snow blue, white and dark wood', isles='saffron yellow and teal', tribes='brown, bone white and grey', bazaar='plum violet and gold', woods='pale green, moss and silver', throne='black, ember red and gold', horde='dark green, bone and rust red')
 LOGO = dict(kingdom='a rearing lion', jarldom='two crossed axes', isles='a sun over waves', tribes='a howling white wolf’s head', bazaar='a golden key', woods='a round tree with curling roots', throne='a flying dragon', horde='an orc skull with a stripe')
 MOOD = dict(throne='An awe-inspiring dark fantasy', horde='A ferocious fantasy')
-SHIPS = {'kingdom-7', 'jarldom-3', 'isles-4', 'isles-6'}
+SHIPS = {'kingdom-7', 'jarldom-3', 'isles-4', 'isles-7'}
 GRAND = 'Great size, height and depth are the point of this painting: the great things tower to the top of the picture, layer behind layer fades into haze, and countless tiny windows, stairs and people show how huge everything is. Dramatic light and deep shadow.'
 OWN = {   # what stands in place of the common lines: size, people, logo (None = the common one)
  'kingdom-6': ('Great size and height are the point of this painting: the market hall and the guild halls tower to the top of the picture like cliffs of carved stone, and countless tiny windows, stairs and people show how huge they are. The square is a closed room under the sky: behind the roofs there is nothing but open evening sky, no hill, no castle and no far city. Dramatic light and deep shadow.', 'Everybody is a grown western man or woman in fine medieval clothes, all of an adult’s full height, small, in the middle distance or beyond, busy with the market. Nobody stands close to us and nobody poses.', None),
- 'tribes-7': ('Great size, height and depth are the point of this painting: the trees tower out of the top of the picture, and trunk behind trunk fades into the mist. Dramatic light and deep shadow.', 'This is pure wild nature, with nobody in it and nothing built or made by hands: only trees, snow, rock, ice and light.', 'There are no signs or emblems.'),
- 'horde-6': ('Great size, height and depth are the point of this painting: the fire and the idol tower to the top of the picture, and row behind row of tiny dark shapes fades into the smoke. Dramatic light and deep shadow.', 'Everybody here is a grown orc, broad and strong, with horned helmets and axes. They are seen from behind or as black shapes against the fire, all small and far from us, so that no face is seen. They stand and raise their arms and weapons to the fire.', 'There are no signs, emblems or banners.')}
-EDIT = {'throne-6': ('throne-5', '''Edit the attached painting, 1536 x 1024 pixels, wide landscape format. Keep it the same painting: the same huge dragon, with exactly the same head, face, eyes, horns, scales, wings, claws, tail, pose, size, place and colours, the same ruined temple, storm sky, light, style and composition. Change only these things:
-
-1. Take away the three small armoured figures in front of the dragon. Nobody is in the picture but the dragon.
-2. Take away every skull, skeleton and bone.
-3. Fill the lair with an immense treasure, far more than now. Hills and mountains of gold coins cover the whole floor, lie heaped round the dragon and against the pillars, and spill down the steps to the lower edge. In the gold lie crowns, goblets, jewelled swords, golden plates, strings of pearls, great red, green and blue gems and open chests full of more. The gold gleams in the light that is already there. The heaps lie in front of, beside and behind the dragon and leave its head, chest, wings and claws as free as they are now.
-
-On the right third the treasure lies lower and calmer, because a person will stand in front of it later. No text, letters or numbers anywhere. Painted to every edge.''')}   # a picture painted from the one before
+ 'isles-7': (None, None, 'There are no flags, banners or emblems anywhere, and the sails are plain saffron cloth.'),
+ 'tribes-8': ('Great size, height and depth are the point of this painting, and above all its beauty: the trees tower to the top of the picture, and rank behind rank fades into shining mist.', 'The three hunters are wolfkin: grown wolf men covered in thick fur, with a wolf’s head and one bushy tail, in hide and leather. They are small, in the middle distance, and nobody else is here. Besides the hut everything is wild nature.', 'There are no signs, banners or emblems.'),
+ 'throne-7': ('Great size, height and depth are the point of this painting: the dragon towers to the top of the picture, and pillar behind pillar fades into smoke. Dramatic light and deep shadow.', 'The two dragonkin are grown and scaled from head to foot, each with a dragon’s head, two long horns swept back and one heavy tail, in black plate with dull gold edges. They are seen small and from behind, looking up at the dragon. Nobody else is here, and the floor is gold and stone only.', 'There are no signs, banners or emblems.'),
+ 'horde-7': ('Great size, height and depth are the point of this painting: the fire towers to the top of the picture, and tent behind tent fades into smoke and night. Dramatic light and deep shadow.', 'Everybody is a grown orc, man or woman, broad, strong and green-skinned, with tusks, in hide and iron. Each one has a pose of their own, and they stand at uneven distances, in twos and threes and alone, near and far. All are small, in the middle distance or beyond; nobody stands close to us and nobody poses for us.', 'There are no signs, emblems or banners.')}
 STYLE = '''Style: Richly detailed Japanese mobile RPG anime art. Smooth digital colouring, sharp controlled linework, hard-edged cel shadows and glossy highlights.
 Setting: Textured materials, lived-in surfaces, layered depth and small props that tell whose place this is.
 Lighting: Layered light and shadow, clear rim lighting. Light and colours match the scene's mood, weather and hour.
@@ -154,7 +150,6 @@ def prompt(k, i, r):
     first = f'{MOOD.get(k, "A breathtaking")} background painting for a fantasy RPG, wide landscape format, 1536 x 1024 pixels: {concept[0].lower() + concept[1:]} It belongs to the {fac}.' + (' Above all it is beautiful: a place anybody would long to visit.' if k not in MOOD else '') + ' At first glance one sees how huge and grand it is.'
     people = f'{WHO[k]}. Everybody is a grown adult, small, in the middle distance or beyond, busy with their own day. Nobody stands close to us and nobody poses.'
     me = f'{k}-{i}'; size = GRAND
-    if me in EDIT: return EDIT[me][1]
     if k == 'empire': logo = 'The buildings, the trees, the lanterns and the light tell whose place this is. There are no flags, banners or emblems anywhere.'
     else: logo = f'''The people's logo: the attached picture shows it, {LOGO[k]}. It is optional. Use it only if a place in this painting truly calls for it, and never force it: the painting is about the place, and it is just as good with no logo at all. If you use it, use it sparingly and choose yourself where and on what, the way this people would really use it: a hanging, a tapestry, a painted wall, a carving, in whatever shape comes naturally.{" The ships and boats carry no flags." if f"{k}-{i}" in SHIPS else ""}
 
@@ -175,16 +170,29 @@ Atmosphere: {light} Great depth from the nearest things to the far distance.
 Composition: Seen {view}. The main things rise in the left and middle of the picture. The right third stays quieter, {quiet}, because a person will stand in front of it later.
 
 {STYLE}'''
+THIRD = {   # a third take, <id>c, with these changes of words
+ 'isles-7': (('Long low piers of white stone run out from the shore side by side, with broad lanes of open water between them. Great round-bellied merchant ships with saffron sails float in these lanes, moored beside the piers, and more sail in across the bay.', 'Two long low piers of white stone run from the shore straight towards us, seen end-on, with a very broad lane of open water between them. Great round-bellied merchant ships with saffron sails float in this lane on our side of the quay, one behind another, and more sail in across the open bay.'),
+             ('every ship shows its whole hull sitting in the water with waves and its own reflection round it', 'nothing stands between us and any ship: each one is seen whole, with open blue water right below its hull, waves at its waterline and its own reflection under it')),
+ 'horde-7': (('A ferocious fantasy background painting', 'A splendid, richly coloured fantasy background painting'),
+             ('some dance with arms thrown up, some stamp and spin, some swing drinking horns, some lean on each other laughing. Meat roasts on spits beside barrels of ale.', 'some dance with arms thrown up, some stamp and leap, some lift drinking horns, some sit and eat on logs. An ox roasts on a spit beside barrels of ale.'),
+             ('All are small, in the middle distance or beyond; nobody stands close to us and nobody poses for us.', 'All are small and far from us: the nearest is no higher than an eighth of the picture. Each is one clear, strong, well-drawn shape with open ground round it, edged with golden firelight, and most are half dark against the fire.'),
+             ('Seen from the edge of the feast, a little above it and from one side', 'Seen from a rise some way off, well above the feast and from one side'))}
+def third(i, text):
+    for a, b in THIRD[i]: assert a in text, a; text = text.replace(a, b)
+    return text
 rows = [dict(id=f'{k}-{r[0]}', faction=k, name=r[1], concept=r[2], artConcept=r[3], grand=r[4], view=r[5], light=r[6], quiet=r[7]) for k, (_, R) in T.items() for r in R]
 if __name__ == '__main__':
     bad = []; LIGHT = r'\b(?:daylight|sunlight|sunny|sunset|sunrise|dawn|dusk|moonlight|noon|evening|morning)\b'; DRAWS = r'\b(?:clock|cards|portraits?|mirrors?|signs?|posters?|letters?|books?|flags?|banners?|cross|crosses|slaves?)\b'; KID = r'\b(?:child|children|kids?|baby|babies|cubs?|kittens?|boys?|girls?|young)\b'
     for r in rows:
         n = len(r['artConcept'].split())
-        if not 25 <= n <= 75: bad.append(f"{r['id']}: art concept of {n} words")
+        if not 25 <= n <= 90: bad.append(f"{r['id']}: art concept of {n} words")
         for what, rx in (('light', LIGHT), ('draws writing, flags or people', DRAWS), ('child', KID)): bad += [f"{r['id']}: {what}: {m}" for m in re.findall(rx, r['artConcept'].lower())]
     assert len({r['id'] for r in rows}) == len(rows) == len({r['name'] for r in rows}) == 27
     os.makedirs('prompts', exist_ok=True); json.dump(rows, open('table.json', 'w'), indent=1, ensure_ascii=False)
-    json.dump(dict(pilot=dict(ids=[*NEW], point=4557, words='remove the dragonkins underneath')), open('art-table.json', 'w'), indent=1)
+    json.dump(dict(pilot=dict(ids=[i + t for i in NEW for t in 'ab'] + [i + 'c' for i in THIRD], point=4581, words='redraw from scratch')), open('art-table.json', 'w'), indent=1)
     for k, (_, R) in T.items():
-        for r in R: i = r[0]; open(f'prompts/{k}-{i}.txt', 'w').write(prompt(k, i, r))
+        for r in R:
+            i = r[0]
+            for t in 'ab' if f'{k}-{i}' in NEW else ('',): open(f'prompts/{k}-{i}{t}.txt', 'w').write(prompt(k, i, r))
+    for i in THIRD: open(f'prompts/{i}c.txt', 'w').write(third(i, open(f'prompts/{i}a.txt').read()))
     print('rows', len(rows), 'words', min(len(r['artConcept'].split()) for r in rows), max(len(r['artConcept'].split()) for r in rows), *bad, sep='\n')

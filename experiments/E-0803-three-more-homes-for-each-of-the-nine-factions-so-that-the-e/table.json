@@ -121,15 +121,15 @@
   "quiet": "only still water, glowing sky and far palm islands"
  },
  {
-  "id": "isles-6",
+  "id": "isles-7",
   "faction": "isles",
   "name": "The great port",
-  "concept": "The busiest port of all the seas, with its long piers.",
-  "artConcept": "Long piers are the main thing: broad white stone piers and wooden ones on thick posts run far out into the turquoise water, one behind another. Big round-bellied merchant ships with saffron sails lie moored along both sides of each, under tall wooden cranes. Porters and traders crowd the planks among barrels, clay pots, fruit and bright cloth. Behind, the white city rises up the cliffs, turquoise dome over turquoise dome.",
-  "grand": "The piers are as long as streets, a hundred ships lie along them, and the people on them are tiny.",
-  "view": "from above the head of the nearest pier, looking along it over the water to the city; the piers begin at the left and in the middle",
-  "light": "Hot bright noon, deep blue sky, sparkling turquoise water. Loud, sunny and generous.",
-  "quiet": "only open turquoise water, one far pier, a few far sails and bright sky"
+  "concept": "The busiest port of all the seas, in a wide blue bay.",
+  "artConcept": "A wide bay below a white city that climbs the cliffs, turquoise dome over turquoise dome, up to a palace. Long low piers of white stone run out from the shore side by side, with broad lanes of open water between them. Great round-bellied merchant ships with saffron sails float in these lanes, moored beside the piers, and more sail in across the bay. Wooden cranes, bright awnings, barrels and crowds of porters fill the piers.",
+  "grand": "The piers are as long as streets, a hundred ships lie in the bay, and the people on the quays are tiny.",
+  "view": "from the water out in the bay, at the height of a small boat, towards the shore; every ship shows its whole hull sitting in the water with waves and its own reflection round it",
+  "light": "Bright morning, deep blue sky, white clouds, sparkling turquoise water. Loud, sunny and generous.",
+  "quiet": "only open turquoise water, one far sail, low far cliffs and bright sky"
  },
  {
   "id": "tribes-2",
@@ -154,15 +154,15 @@
   "quiet": "only misty treetops and soft light"
  },
  {
-  "id": "tribes-7",
+  "id": "tribes-8",
   "faction": "tribes",
   "name": "The snowy pine forest",
-  "concept": "The old pine forest of the north, deep in snow.",
-  "artConcept": "A wild, untouched northern pine forest in deep winter. Mighty old pines, seen whole from their snowy feet to their pointed tops, stand on both sides of a white glade, every bough thick with dark green needles and bent under heavy cushions of snow. Behind them rank upon rank of snow-white pines climbs up into the mist. Untrodden snow lies in high soft drifts, and a small frozen stream winds through it.",
-  "grand": "The pines are taller than any castle, and a whole mountain is covered with them.",
-  "view": "low from the snow of the glade, along the stream into the depth and up to the treetops",
-  "light": "Cold clear winter morning. One low sun stands hidden behind the pines at the upper left; its long golden shafts fan out from there, and blue shadows stretch away from it over glittering snow. Silent, wild and sublime.",
-  "quiet": "only smaller far pines, smooth snow and pale mist"
+  "concept": "The old pine forest of the north in deep snow, with a hunter’s hut.",
+  "artConcept": "An ancient northern pine forest in deep fresh snow. Mighty old pines, seen whole from their roots to their pointed tops, bend their dark green boughs under thick glittering snow, and rank upon rank of white pines climbs a mountain valley behind them. A clear half-frozen brook winds through the glade. One small log hut of a hunter, with a hide roof deep in snow and one amber window, stands under the greatest pine, left of the middle, and three wolfkin hunters stand by its small fire.",
+  "grand": "The pines are taller than any castle, and the hut is smaller than the roots of the tree above it.",
+  "view": "low from the snow beside the brook, over the glade to the hut and up to the treetops and the far valley",
+  "light": "Sunrise in clear deep winter. One low sun behind the pines at the upper left sends soft shafts of rose and gold through the boughs; the snow shines pink and gold in the light and pale blue in the shade, and fine ice dust glitters in the air. Silent, tender and breathtakingly beautiful.",
+  "quiet": "only smaller far pines, smooth shining snow and rosy mist"
  },
  {
   "id": "bazaar-2",
@@ -253,15 +253,15 @@
   "quiet": "only black rock, smoke and dull red glow"
  },
  {
-  "id": "throne-6",
+  "id": "throne-7",
   "faction": "throne",
   "name": "The dragon’s lair",
-  "concept": "The lair of the oldest dragon, in a ruined temple on the mountain’s peak, with all its treasure.",
-  "artConcept": "The same painting as raw/old/throne-5-a.png, edited: the dragon, the temple and the sky stay as they are. The dragonkin and all bones are gone, and the dragon lies among mountains of gold coins, jewels, crowns, goblets and open chests that cover the whole floor.",
-  "grand": "The dragon is as large as a castle, and its treasure lies as high as hills.",
-  "view": "as before",
-  "light": "As before, with the gold gleaming in it.",
-  "quiet": "as before"
+  "concept": "The lair of the oldest dragon, on all its treasure, in a ruined temple on the mountain’s peak.",
+  "artConcept": "One colossal living dragon rests on a mountain of treasure in a ruined temple hall of black stone with broken golden roofs. It is majestic and fearsome: a long noble head raised high on a strong curved neck, closed jaws, burning golden eyes, a crown of long swept-back horns, black and dark red scales, four mighty clawed legs, one long tail and two vast wings half spread. Gold coins, crowns, goblets, jewels and open chests lie in hills over the whole floor. Two tiny dragonkin stand before it.",
+  "grand": "The dragon is as large as a castle, its horns reach through the broken roof, and the two dragonkin are no higher than one of its claws.",
+  "view": "from low on the temple floor, up at the dragon, the clear focus of the painting, which fills the left and middle",
+  "light": "One shaft of pale light from the storm sky falls on the dragon’s head and wings; the gold glows warm below and lights its chest. Ancient, silent and terrible.",
+  "quiet": "only broken dark pillars, lower heaps of gold, smoke and a strip of storm sky"
  },
  {
   "id": "horde-2",
@@ -286,14 +286,14 @@
   "quiet": "only the bare earth rim, dust and hazy sky"
  },
  {
-  "id": "horde-6",
+  "id": "horde-7",
   "faction": "horde",
-  "name": "The great bonfire",
-  "concept": "The great night fire of the whole horde.",
-  "artConcept": "A single bonfire of whole tree trunks, as high as a tower, blazes in the middle of a wide dark valley. A great unbroken ring of hundreds of orcs stands round it, row behind row, black shapes against the glare, seen from behind, with raised axes, spears and horned helmets. Behind the fire a giant stone idol of an orc with huge real tusks towers out of the smoke, half lit from below.",
-  "grand": "The fire is higher than a castle tower, the idol is higher still, and the orcs in the ring are tiny.",
-  "view": "from a dark rise some way behind the ring, over the backs of the crowd to the fire, which stands a little left of the middle",
-  "light": "Black night, one huge orange red fire as the only light, a storm of sparks, smoke under a dim red moon. Wild, savage and mighty.",
-  "quiet": "only dark valley, low smoke and a few far rows of black shapes"
+  "name": "The bonfire feast",
+  "concept": "The wild night feast of the whole horde round its great bonfire.",
+  "artConcept": "A roaring bonfire of whole tree trunks, as high as a tower, burns in the war camp, and the orcs hold a wild party round it. They circle the fire in a loose, uneven, crowded ring: some dance with arms thrown up, some stamp and spin, some swing drinking horns, some lean on each other laughing. Meat roasts on spits beside barrels of ale. Hide tents, log towers and giant curved tusks stand round the place, warm in the firelight.",
+  "grand": "The fire and the giant tusks tower over the tents, and hundreds of orcs feast away into the night.",
+  "view": "from the edge of the feast, a little above it and from one side, so that some dancers pass in front of the fire as dark shapes seen from behind and others are beyond it, lit by it; the fire stands left of the middle",
+  "light": "Deep blue starry night, rich golden orange firelight on skin, hide and iron, long dancing shadows, a whirl of sparks. Wild, warm, loud and joyful.",
+  "quiet": "only a dark slope, a few far tents with small lights and starry sky"
  }
 ]
