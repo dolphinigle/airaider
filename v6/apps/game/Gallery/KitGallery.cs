@@ -32,7 +32,7 @@ internal static class KitGallery
             else if (view.StartsWith("effects", StringComparison.Ordinal)) open.Open(EffectTrial.Of(kit, view), Layer.Page);
             else if (view.StartsWith("quest", StringComparison.Ordinal)) open.Open(QuestTrial.Of(kit, view, open.CloseTop), Layer.Page);
             else if (view == "sides") open.Open(SidePapers.Of(kit), Layer.Page);
-            else if (view is "board" or "squad" or "items" or "send" or "send-soft" || view.StartsWith("side-", StringComparison.Ordinal)) isKnown = BoardTrial.Open(kit, open, view);
+            else if (view.Split('@')[0] is "board" or "squad" or "squad-client" or "items" or "send" or "send-soft" || view.StartsWith("side-", StringComparison.Ordinal)) isKnown = BoardTrial.Open(kit, open, view);
             else if (view.StartsWith("report", StringComparison.Ordinal)) PaperTrial.OpenReport(kit, open, view);
             else if (view.StartsWith("paper", StringComparison.Ordinal)) PaperTrial.Open(kit, open, view);
             else if (view.StartsWith("retired", StringComparison.Ordinal)) RetiredTrial.Open(kit, open, view);
@@ -69,7 +69,7 @@ internal static class KitGallery
 
     /// <summary>Of a whole fort. What is changed is written nowhere that anybody looks.</summary>
     private static OptionsBox SomeOptions(KitTools kit, OpenThings open) =>
-        new(kit, open, new(Path.Combine(Path.GetTempPath(), $"options-{System.Environment.ProcessId}.json")), new(() => SomeCompany.Of("full"), _ => true, () => { }), SomeCredits(kit, open));
+        new(kit, open, new(Path.Combine(Path.GetTempPath(), $"options-{System.Environment.ProcessId}.json")), new(() => SomeCompany.Of("full"), _ => true, () => { }, () => { }), SomeCredits(kit, open));
 
     private static CreditsBox SomeCredits(KitTools kit, OpenThings open) => new(kit, open, () => Sound.SoundTables.Recordings(MediaHere.Open(out _)));
 

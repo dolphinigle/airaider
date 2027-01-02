@@ -170,8 +170,8 @@ internal sealed partial class EndWeekPage : Control, IOpenPage
         Lie(_right, new Words(_kit, quest.Called, TextSize.Heading, Weight.Heavy) { IsSign = true, Ink = Colours.OnDark, GivesWay = true }, new(14, y + PictureHigh - 52, RightWide - Seal - 26, 52));
         if (quest.IsReady)
         {
-            Lie(_right, new Ornament(_kit, "win-seal"), new(RightWide - Seal + 8, y + PictureHigh - Seal * .72f, Seal, Seal));
-            Lie(_right, _win, new(RightWide - Seal + 12, y + PictureHigh - Seal * .72f + Seal / 2 - 26, Seal - 8, 52));
+            Lie(_right, new Ornament(_kit, "win-seal"), new(RightWide - Seal + 8, y + PictureHigh - Seal * .84f, Seal, Seal));
+            Lie(_right, _win, new(RightWide - Seal + 12, y + PictureHigh - Seal * .84f + Seal / 2 - 26, Seal - 8, 52));
         }
         y += PictureHigh + 18;
         Vector2 card = NamedCard.SizeFor(Card);

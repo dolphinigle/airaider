@@ -23,7 +23,7 @@ internal sealed partial class HomePage : StartPage
     private readonly Control _gives;
     private readonly Icon _seal;
 
-    public HomePage(StartTools tools) : this(tools, new HomeMap(tools.Kit, tools.Founder.Reading.CountriesOnMap(), tools.Founder.Reading.HomeSpots(), place => tools.Does(new PickHome(place)))) { }
+    public HomePage(StartTools tools) : this(tools, new HomeMap(tools.Kit, tools.Founder.Reading.HomeSpots(), place => tools.Does(new PickHome(place)))) { }
 
     private HomePage(StartTools tools, HomeMap map) : base(tools.Kit, "home", Under(tools.Kit, map))
     {

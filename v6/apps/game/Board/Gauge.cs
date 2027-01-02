@@ -10,9 +10,9 @@ namespace Misfits.Game.Board;
 /// <summary>A chance as a ring that fills from the top (picture quest-2-assignment), its number in the middle, and under it a word or a sign.</summary>
 internal sealed partial class Gauge : Control
 {
-    public const float Wide = 156;
+    public const float Wide = 162;
     // Its groove is what fills.
-    private const float Round = Wide * 142 / 360, Thick = 11, Swings = .6f;
+    private const float Round = Wide * 142 / 360, Thick = 12, Swings = .6f;
     private static readonly Color Green = new("#6fc22c"), Amber = new("#fb851c"), Red = new("#f54632");
     // As in v5: from which chance to win on each is said.
     private static readonly (float From, string Says, Color Colour)[] Odds = [(.9f, "board/odds/sure", Green), (.7f, "board/odds/good", Green), (.4f, "board/odds/risky", Amber), (0, "board/odds/deadly", Red)];
@@ -59,8 +59,8 @@ internal sealed partial class Gauge : Control
         (_, string says, Color colour) = Odds.First(one => goes >= one.From);
         if (!_isToWin) colour = Red;
         if (_stands > 0) DrawArc(Size / 2, Round, -MathF.PI / 2, -MathF.PI / 2 + MathF.Tau * _stands, 72, colour with { A = pale }, Thick, antialiased: true);
-        Write(NoticeCard.Percent(new((int)MathF.Round(Share.Whole * _stands))), TextSize.Heading, 6);
-        if (_isToWin) Write(_kit.Book.Say(Line.Of(says)), TextSize.Small, 30);
+        Write(NoticeCard.Percent(new((int)MathF.Round(Share.Whole * _stands))), TextSize.Title, 8);
+        if (_isToWin) Write(_kit.Book.Say(Line.Of(says)), TextSize.Small, 32);
 
         void Write(string text, TextSize size, float down) => DrawString(Type.Of(Weight.Heavy), new(0, Size.Y / 2 + down), text, HorizontalAlignment.Center, Size.X, (int)size, Colours.OnDark with { A = pale });
     }

@@ -104,7 +104,7 @@ internal sealed partial class OpenGame : Node
         _paintings = new(Path.Combine(folder, "paintings"), tier => _game?.Desk.Get(PaintingOf(tier), "") is { Length: > 0 } name ? name : null);
         _boxes = new(kit, open, saves, Load, TimeProvider.System);
         _kept = new(Path.Combine(folder, "options.json"));
-        _options = new(kit, open, _kept, new(() => _game is { IsWeekPlaying: false } game ? game.Reading : null, Do, OpenCompany), new(kit, open, () => _recordings));
+        _options = new(kit, open, _kept, new(() => _game is { IsWeekPlaying: false } game ? game.Reading : null, Do, OpenCompany, ForgetProgress), new(kit, open, () => _recordings));
         _kept.ApplyToWindow();
         _kept.Changed += _kept.ApplyToWindow;
         _stories = new(ContentHere.Folder, "en", Teller.Of(ContentHere.Folder, "en"));

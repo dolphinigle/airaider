@@ -214,7 +214,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 4610 | "Waiting List" instead of "Who stays", its icon; after opening, buttons to where the things went | **done, folder 1** |
 | 4612, 4615 | Build: who of the company is best at the building's skill; all but rooms and free places goes dark | **done, folder 1** |
 | 4613 | Introduction to Production in two goals | **done, folder 1** |
-| 4594, 4598, 4608 | the quest board and squad page, "End the week?" and the week's report closer to their pictures; the newspaper unfolds (below) | folder 3: 4594; folder 5: 4598, 4608 done |
+| 4594, 4598, 4608 | the quest board and squad page, "End the week?" and the week's report closer to their pictures; the newspaper unfolds (below) | 4594 done but for three small pieces (below); 4598, 4608 done |
 | 4603 to 4607, 4611, 4616 | "Goal complete!" as the accepted moving sample, the loot card in the Kit, the Goals page's tabs, View on a new goal, a page's icon beside its title (`WayBack.SignOf`) | done |
 | 4596, 4597 | mercs comment as the quest starts; fights slower at 1x | done |
 | 4587, 4620 | the building tree's ground: painted whole, the company's flag in its middle; names bold, lines plain | **done, folder 1** |
@@ -227,13 +227,16 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 7.4: S3, S4 | the game asks the server, and goes on with the written words when no answer comes | folder 1, after 7.5 |
 | 4490, 4586, 4634 | a faction's home: one of its four by chance for each company, kept; pictures in the assets, `faction-homes/<people>.webp`, `-2` to `-4` | folder 1 |
 | 4647 | from scratch: a tab "Fighting style" beside "Skills"; free, only styles that suit the skills | **done, folder 1** |
+| 4653 | Options: "Progress in all games", Reset: goals, achievements, the Journal, what they won and the help for new players begin anew; the companies and the options stay (`Profile.Forget`, `OpenGame.ForgetProgress`) | **done, folder 1** |
+| 4655, 4656 | the starting place's map without points, names, seals and borders; a press anywhere takes the nearest place | **done, folder 1**; the fort's moving mark and the tavern painting (4654) wait for folder 4 |
+| 4652 | the company's name stands out in every story and in the paper | folder 1 |
 | 4640 | the options in tabs: Sound, Video, Game, People, AI, Credits ([v6-screens.md](v6-screens.md), "Options") | folder 1, with 7.3's rest |
 | 4641, 4642 | the banner of a new Prestige tier, its rewards on loot cards (also "8 → 9"); the moving "Smithy built!" | waits: folder 4 writes when rows, pictures and sounds are in the assets |
 | 4636 | the fort's weather each week by lot, with the land's weights ([land-and-sky.md](land-and-sky.md)) | folder 1, in 7.5 |
 | 4584 | v5's small touches, 54 rows (`v5-small-touches.md`): a unit says its line when it is put into a squad, gets a relic, takes a seat | after the features; look first whether a ruling changed it on purpose |
 
 
-**4594, region by region** (folder 4 against quest-1-selection, -2-assignment, -3-early-board, -5-battle-items). *Board:* the notices' pictures, titles and text larger; the win seal a quarter of the notice's width, over the picture's upper right corner; rewards as larger cards with stars; the picked notice glows warm gold; "Quest Board" on its ribbon (`quest-ui/ribbon`), "Week N" larger on its plaque; the map about 45 % of the right column. *Squad page:* tabs as tall as the strip, the name large and never clipped, skulls on a coloured strip on top, seal at the lower edge, the picked one glowing; a wooden button "All Quests" instead of the round arrow; the notice fills the left column, on ropes from the rod; the three on the stage larger, each on a gold ring with the seat's number; the route as round medals on a line, each chance on a dark pill; seats with framed portrait, green health bar, item slot; thick gauge arcs with a large number and the word under it; Send large and gold, Clear and Auto-Pick dark wood; larger cards in the selector (about 3.5 rows), the face in the upper 60 %, name on a light plate, level on a dark disc; the band of soldiers along the foot larger.
+**4594, the rest.** The board and the squad page are laid out as in their pictures since 2 January (v6-screens.md, `BoardPage`, `SquadPage`). Still to be drawn or decided: a ring for the gauges with a wider groove; a rod and ropes over the notice in the column (now only the Wolfkin's paper has them); the tags on the board's map as small pictures of the places (now the enemy type's icon).
 
 **4598.** *"End the week?":* the frame blue and gold; the close button a dark disc with a gold ring; larger faces with names under them; a "Next week" block (season, what comes) under the quest. *The week's report in the first weeks:* the strip of buildings along the foot from week 1; the middle never one woodcut alone, who worked as cards with a comment; left the small graph under Prestige and Morale from the second week on and the drinkers' woodcut at its foot; right what was gained and made down to the button. **4608:** the paper lies folded, drops (0.17 s), lies (0.06 s), the lower half swings down (0.43 s, 5 degrees give) while it moves up; numbers in `airaider-data/newspaper-opening-page/index.html`, way "b".
 

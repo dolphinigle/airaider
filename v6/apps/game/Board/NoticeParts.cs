@@ -13,7 +13,7 @@ namespace Misfits.Game.Board;
 /// <summary>A notice's place on the board, with room for its pin and its glow.</summary>
 internal sealed partial class NoticeSlot : Control
 {
-    private const float Above = 12;
+    private const float Above = 10;
     private static readonly Color Aside = new(.74f, .72f, .7f);
     public static readonly float High = NoticeCard.Whole.Y + Above;
 
@@ -79,13 +79,15 @@ internal sealed partial class PrizeTile : Control
     public const float Wide = 74, High = 84;
     private readonly Star _star;
 
-    public PrizeTile(KitTools kit, LootView loot)
+    /// <param name="large">Of its usual size.</param>
+    public PrizeTile(KitTools kit, LootView loot, float large = 1)
     {
-        (Size, MouseFilter, TextureFilter) = (new(Wide, High), MouseFilterEnum.Ignore, TextureFilterEnum.LinearWithMipmaps);
+        TextSize letters = large switch { < 1.2f => TextSize.Small, < 1.5f => TextSize.Plain, _ => TextSize.Strong };
+        (Size, MouseFilter, TextureFilter) = (new Vector2(Wide, High) * large, MouseFilterEnum.Ignore, TextureFilterEnum.LinearWithMipmaps);
         _star = Star.Of(loot.Rarity is { } rarity ? LootSigns.StarsOf(rarity) : 1);
-        AddChild(new Icon(kit, LootSigns.Of(loot), loot.Name) { CustomMinimumSize = Vector2.Zero, Position = new(11, 5), Size = new(52, 52) });
-        if (loot.HowMuch is { } amount) AddChild(new Words(Numbers.Rounded(amount), TextSize.Small, Weight.Heavy) { Align = HorizontalAlignment.Center, GivesWay = true, Position = new(4, 57), Size = new(Wide - 8, 24) });
-        else if (loot.Star is { } star) AddChild(new StarRow(star) { IsCentred = true, Position = new(6, 58), Size = new(Wide - 12, 20) });
+        AddChild(new Icon(kit, LootSigns.Of(loot), loot.Name) { CustomMinimumSize = Vector2.Zero, Position = new Vector2(11, 5) * large, Size = new Vector2(52, 52) * large });
+        if (loot.HowMuch is { } amount) AddChild(new Words(Numbers.Rounded(amount), letters, Weight.Heavy) { Align = HorizontalAlignment.Center, GivesWay = true, Position = new Vector2(4, 57) * large, Size = new Vector2(Wide - 8, 24) * large });
+        else if (loot.Star is { } star) AddChild(new StarRow(star) { IsCentred = true, Position = new Vector2(6, 58) * large, Size = new Vector2(Wide - 12, 20) * large });
     }
 
     public override void _Draw() => RarityRim.Draw(this, new(Vector2.Zero, Size), _star);
