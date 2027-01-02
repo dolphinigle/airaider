@@ -8,73 +8,104 @@ using Misfits.Views;
 
 namespace Misfits.Game.Screens.Start;
 
-/// <summary>The player's own person by the dice (picture screens/start-2-roll): one at a time, everything at once, as often as they like.</summary>
+/// <summary>The player's own person by the dice (D-1103 points 4589, 4619): one at a time, everything at once, as often as they like.</summary>
 internal sealed partial class RollPage : StartPage
 {
-    private const float Sign = 92, Between = 12;
-    private readonly RolledPaper _person;
-    private readonly WhoSigns _wish;
-    private readonly CalledRow _called;
-    private readonly VoiceRow _voice;
-    private readonly Words _life;
-    private readonly WordButton _makes;
     private readonly StartTools _tools;
+    private readonly GiltPicture _splash;
+    private readonly Words _name;
+    private readonly ThrownDie _die;
+    private readonly WhoSigns _wish;
+    private readonly RolledSkills _skills;
+    private readonly RolledAttributes _attributes;
+    private readonly Control _traits;
+    private readonly PaintedSheet _life;
+    private readonly PaintedButton _makes;
+    private StarRow? _stars;
 
     /// <param name="makes">To the page where they make one.</param>
-    public RollPage(StartTools tools, Action makes) : base(tools.Kit, "roll")
+    public RollPage(StartTools tools, Action makes) : base(tools.Kit, "roll-scene")
     {
         _tools = tools;
-        _wish = new(tools, Sign,
+        Put(new YawningDog(Kit), At(55, 743, 380, 198));
+        _splash = Put(new GiltPicture(Kit, "start/roll-scene"), At(288, 24, 420, 548));
+        Put(new PaintedPiece("company/name-sheet"), At(736, 24, 560, 140));
+        _name = Put(new Words("", TextSize.Key, Weight.Heavy) { IsSign = true, Align = HorizontalAlignment.Center, GivesWay = true }, At(826, 38, 380, 64));
+        _skills = Put(PaintedSheet.Plain(), At(736, 176, 304, 276)).Put(new RolledSkills(Kit), At(0, 0, 252, 224));
+        _attributes = Put(new PaintedSheet(PaintedFrames.Vine, new(34, 34)), At(1052, 176, 244, 276)).Put(new RolledAttributes(Kit), At(0, 0, 176, 208));
+        _traits = Put(new Control { MouseFilter = MouseFilterEnum.Ignore }, At(736, 464, 854, 108));
+        _life = Put(PaintedSheet.Plain(), At(1308, 84, 282, 368));
+
+        _wish = new(tools,
             gender => Wish(was => was with { Gender = was.Gender == gender ? null : gender }),
             people => Wish(was => was with { People = was.People == people ? null : people }));
-        for (int i = 0; i < _wish.Genders.Count; i++) Put(_wish.Genders[i], new(232, 250 + i * (Sign + Between), Sign, Sign));
-        for (int i = 0; i < _wish.Peoples.Count; i++) Put(_wish.Peoples[i], new(1580 + i % 3 * (Sign + Between), 200 + i / 3 * (Sign + Between), Sign, Sign));
-        _person = Put(new RolledPaper(tools.Kit), new(344, 26, RolledPaper.Wide, RolledPaper.High));
-        _called = Put(new CalledRow(tools, 170), new(344 + RolledPaper.Left + 18, 26 + 22, RolledPaper.Wide - RolledPaper.Left - 36, 58));
-        _voice = Put(new VoiceRow(tools), RolledPaper.Inside(RolledPaper.Voice, 12));
-        Put(new WordButton(Kit, Line.Of("start/describe"), () => DescribeBox.Open(tools), Deed.Plain, ButtonSize.Small), new(344 + RolledPaper.Wide - 20 - 170, 26 + RolledPaper.High - 54, 170, 42));
-        _life = Put(new Words("", TextSize.Plain) { Wraps = true, CustomMinimumSize = Vector2.Zero }, RolledPaper.Inside(RolledPaper.Life, 16));
+        Put(new PaintedSheet(PaintedFrames.Board, default), At(150, 592, 378, 148));
+        for (int i = 0; i < _wish.Genders.Count; i++) Put(_wish.Genders[i], At(230 + i * 118, 610, 100, 112));
+        Put(new PaintedSheet(PaintedFrames.Board, default), At(862, 592, 728, 148));
+        for (int i = 0; i < _wish.Peoples.Count; i++) Put(_wish.Peoples[i], At(926 + i * 67, 625, 64, 82));
 
-        Put(new PaintedPlate(Kit, Line.Of("start/roll"), () => tools.Does(new RollYourself()), new(60, 124, 270, 72), Colours.Ink), new(590, 794, 400, 204));
-        Put(new WordButton(Kit, Line.Of("start/this-is-me"), tools.Next, Deed.Main, ButtonSize.Large), new(1150, 900, 330, 74));
-        _makes = Put(new WordButton(Kit, Line.Of("start/from-scratch"), makes, Deed.Plain, ButtonSize.Small), new(1180, 990, 270, 46));
+        _die = Put(new ThrownDie(Kit, Roll), ThrownDie.Place);
+        Put(new PaintedButton(Kit, Line.Of("start/roll"), "roll-plate", TextSize.Key, Colours.Ink, Roll), At(528, 806, 338, 112));
+        Put(new PaintedButton(Kit, Line.Of("start/this-is-me"), "green-button", TextSize.Title, Colours.OnDark, tools.Next), At(1031, 754, 390, 93));
+        _makes = Put(PaintedButton.Small(Kit, Line.Of("start/from-scratch"), makes, TextSize.Strong), At(1053, 858, 346, 56));
 
         void Wish(Func<Wish, Wish> set) => tools.Does(new WishFor(set(tools.Founder.Reading.WishOf())));
     }
 
+    private void Roll()
+    {
+        _die.Throw();
+        _tools.Does(new RollYourself());
+    }
+
     protected override void Lay(NewCompanyView view)
     {
+        Reading reading = _tools.Founder.Reading;
+        PersonView who = view.You.Page.Who;
         _wish.Show(view.Wish.Gender, view.Wish.People);
-        _person.Show(view.You.Page.Who, SortBy.Level, isPicked: false);
-        _called.Fill();
-        _voice.Fill();
-        _life.Text = _tools.Words.LifeOf(_tools.Founder.Reading, _tools.Founder.Reading.You());
+        (_splash.Key, _name.Text) = ($"people/{who.Look}/splash", who.Name);
+        _stars?.QueueFree();
+        _stars = Put(new StarRow(who.Star) { IsCentred = true }, At(826, 104, 380, 34));
+        _skills.Show(who);
+        _attributes.Show(who, reading.Def(who.Skills[0].Skill).Attribute);
+        Traits(who, reading.MakingView().Traits);
+        LifeSheet.Lay(_life, _tools, textHigh: 232);
         _makes.WhyNot = view.You.WhyNotMade is { } why ? [why] : [];
     }
 
-    /// <summary>Their splash on a card of its own, and beside it a paper each for name, skills, attributes, traits, voice and life.</summary>
-    private sealed partial class RolledPaper(KitTools kit) : LargePaper(kit)
+    /// <summary>A ribbon each, in the middle; more than four of them in two rows.</summary>
+    private void Traits(PersonView who, Seq<TraitForSale> all)
     {
-        public new const float Wide = 1200;
-        public const float High = 750, Left = 628;
-        public static readonly Rect2 Voice = new(Left, 498, Wide - Left, 92), Life = new(Left, 600, Wide - Left, High - 600);
-        private static readonly Rect2[] Papers = [new(0, 0, Left - 20, High), new(Left, 0, Wide - Left, 94), new(Left, 104, Wide - Left, 156), new(Left, 270, Wide - Left, 88), new(Left, 368, Wide - Left, 120), Voice, Life];
-
-        /// <summary>On the page.</summary>
-        public static Rect2 Inside(Rect2 paper, float edge) => new(new Vector2(344, 26) + paper.Position + new Vector2(edge, edge), paper.Size - 2 * new Vector2(edge, edge));
-
-        public override void _Draw()
+        const float Gap = 10, Whole = 854, High = 108;
+        foreach (Node old in _traits.GetChildren()) old.QueueFree();
+        MarkView[] marks = [.. who.Marks.Where(mark => mark.Kind is MarkKind.Character or MarkKind.Body)];
+        int columns = Math.Clamp(marks.Length, 3, 4), rows = (marks.Length + columns - 1) / columns;
+        float wide = Math.Min(Whole / columns - Gap, 272), high = rows > 1 ? 50 : 60;
+        foreach ((int at, MarkView mark) in marks.Index())
         {
-            foreach (Rect2 paper in Papers) DrawStyleBox(Sheet.LookOf(SheetKind.Sheet), paper);
+            int row = at / columns, inRow = Math.Min(columns, marks.Length - row * columns);
+            TraitRibbon ribbon = new(Kit, mark, who.Gender, all.FirstOrDefault(trait => trait.Mark.Key == mark.Key));
+            Rect2 place = At((Whole - inRow * (wide + Gap) + Gap) / 2 + at % columns * (wide + Gap), (High - rows * high - (rows - 1) * 6) / 2 + row * (high + 6), wide, high);
+            (ribbon.Position, ribbon.Size) = (place.Position, place.Size);
+            _traits.AddChild(ribbon);
         }
+    }
+}
 
-        protected override void Lay(PersonView person)
-        {
-            const float Edge = 16;
-            Head(person, new(Broad, 2, Left - 20 - Broad - 2, High - 4));
-            Skills(person, Papers[2].Grow(-Edge), 130, isExact: true);
-            Attributes(person, Papers[3].Grow(-Edge), isTall: false, isExact: true);
-            Named(person, Papers[4].Grow(-Edge), Under);
-        }
+/// <summary>What the player's person was and what has happened to them, and the way to everything that is only told of them.</summary>
+internal static class LifeSheet
+{
+    /// <param name="textHigh">As it is measured in the painting.</param>
+    public static void Lay(PaintedSheet sheet, StartTools tools, float textHigh)
+    {
+        const float HeadHigh = 34, ButtonWide = 208, ButtonHigh = 44;
+        sheet.Clear();
+        Reading reading = tools.Founder.Reading;
+        float wide = sheet.Room.X;
+        string background = tools.Kit.Book.Say(reading.FlavorView().Backgrounds.First(one => one.IsPicked).Name);
+        sheet.Put(new Words(background, TextSize.Strong, Weight.Heavy) { IsSign = true, GivesWay = true }, PaintedPage.At(0, 0, wide, HeadHigh - 4));
+        LongText text = sheet.Put(new LongText(tools.Words.LifeOf(reading, reading.You()), TextSize.Plain), PaintedPage.At(0, HeadHigh, wide, textHigh));
+        text.Fit();
+        sheet.Put(PaintedButton.Small(tools.Kit, Line.Of("start/describe"), () => DescribeBox.Open(tools)), PaintedPage.At((wide - ButtonWide) / 2, sheet.Room.Y - ButtonHigh, ButtonWide, ButtonHigh));
     }
 }

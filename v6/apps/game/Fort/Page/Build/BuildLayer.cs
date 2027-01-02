@@ -22,6 +22,7 @@ internal sealed partial class BuildLayer : Control
     private readonly FortStage _stage;
     private readonly RoomPictures _rooms;
     private readonly Control _marks = new() { MouseFilter = MouseFilterEnum.Ignore, ClipContents = true };
+    private readonly Shade _shade = new();
     private readonly Shelf _shelf;
     private readonly ComingLayer _coming;
     private readonly Dictionary<Spot, PlaceMark> _laid = [];
@@ -39,6 +40,7 @@ internal sealed partial class BuildLayer : Control
     public BuildLayer(KitTools kit, FortStage stage, Action<Goes> goes)
     {
         (_kit, _stage, _rooms, _drift, MouseFilter, Visible) = (kit, stage, new(kit.Tables), new(stage), MouseFilterEnum.Ignore, false);
+        AddChild(_shade);
         AddChild(_marks);
         AddChild(_coming = new(kit, stage));
         AddChild(_shelf = new(kit, Pick, () => goes(Goes.BuildingTree)));
@@ -344,7 +346,7 @@ internal sealed partial class BuildLayer : Control
         if (Size.X <= 0) return;
         (_shelf.Position, _shelf.Size) = (new(SideMenu.Wide + 6, Size.Y - Shelf.High - Edge), new(Size.X - SideMenu.Wide - 6 - Edge, Shelf.High));
         // What is said over a place doesn't shine through the shelf.
-        _marks.Size = new(Size.X, _shelf.Position.Y);
+        (_marks.Size, _shade.Size) = (new(Size.X, _shelf.Position.Y), Size);
         if (_side is null) return;
         float high = _side is BuildPanel ? _shelf.Position.Y - 14 - PanelTop : _side is DemolishHere ? DemolishHigh : QuestionHigh, wide = _side is BuildPanel ? PanelWide : Math.Max(PanelWide, _side.GetCombinedMinimumSize().X);
         (_side.Position, _side.Size) = (new(Size.X - Edge - wide, PanelTop), new(wide, high));
@@ -353,6 +355,7 @@ internal sealed partial class BuildLayer : Control
     private void Follow()
     {
         if (!Visible) return;
+        _shade.Leaves([.. Marks.Select(mark => _stage.OnPage(FortLayout.FrameOf(mark.Where)))]);
         foreach (PlaceMark mark in _laid.Values) Follow(mark);
     }
 

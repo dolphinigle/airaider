@@ -11,6 +11,8 @@ namespace Misfits.Game.Screens.Start;
 internal abstract partial class PaintedPage : Control
 {
     public static readonly Vector2 Whole = new(1920, 1080);
+    /// <summary>The pictures are painted 1672 wide, and the places on them are measured there.</summary>
+    internal const float Unit = 1920 / 1672f;
     private readonly Control _inside = new() { Size = Whole, MouseFilter = MouseFilterEnum.Pass };
 
     /// <param name="picture">Its name in the folder start/.</param>
@@ -33,6 +35,9 @@ internal abstract partial class PaintedPage : Control
     }
 
     protected KitTools Kit { get; }
+
+    /// <summary>A place as it is measured in the painting.</summary>
+    internal static Rect2 At(float x, float y, float wide, float high) => new((new Vector2(x, y) * Unit).Round(), (new Vector2(wide, high) * Unit).Round());
 
     /// <summary>Lays something at its place in the picture.</summary>
     protected T Put<T>(T what, Rect2 at) where T : Control

@@ -64,14 +64,19 @@ public sealed record TierGoods(int Tier, Seq<Named<Good>> Goods);
 /// <summary>A row of the content with its name.</summary>
 public sealed record Named<T>(Key<T> Key, Line Name);
 
+/// <summary>Who of the company is the best with a skill of a building (D-1103 point 4612).</summary>
+/// <param name="Highest">None: nobody has it.</param>
+/// <param name="MostStars">None: the same person.</param>
+public sealed record BestWithView(Named<Skill> Skill, WorkerThere? Highest, WorkerThere? MostStars);
+
 /// <summary>What the player reads before building it.</summary>
 /// <param name="About">What it does, in a sentence.</param>
-/// <param name="Skills">What is worked with there.</param>
+/// <param name="Best">What is worked with there, and who is the best at it.</param>
 /// <param name="Goods">What it makes; where nothing is made, what it uses up.</param>
 /// <param name="Missing">Nobody of the company has this skill, so nobody could work there (point 2963).</param>
 /// <param name="Places">Every empty place. None: it can't be built now.</param>
 /// <param name="Buys">In gold: what it lacks is bought on the Market with it, wherever it is put. None: it lacks nothing, or that can't be bought.</param>
-public sealed record BuildingToBuildView(SignView Sign, Line About, Seq<Named<Skill>> Skills, Seq<TierGoods> Goods, Named<Skill>? Missing, Seq<ChoiceOfPlace> Places, Amount? Buys);
+public sealed record BuildingToBuildView(SignView Sign, Line About, Seq<BestWithView> Best, Seq<TierGoods> Goods, Named<Skill>? Missing, Seq<ChoiceOfPlace> Places, Amount? Buys);
 
 /// <summary>A room that was lifted to stand elsewhere.</summary>
 /// <param name="Places">All other places. Onto another building, the two change places.</param>
@@ -122,9 +127,17 @@ public static class BuildShown
         BuildingKind kind = reading.Def(building);
         SignView sign = reading.BuildView().Sign(building);
         (Seq<ChoiceOfPlace> places, Amount? buys) = PlacesToBuild(reading, building, sign.State);
-        return new(sign, reading.WordOf(building, "about"), kind.Jobs.Select(job => job.Skill).OfType<Key<Skill>>().Distinct().Select(skill => new Named<Skill>(skill, reading.NameOf(skill))).ToSeq(), reading.Get(GoodsByTier, building),
+        return new(sign, reading.WordOf(building, "about"), kind.Jobs.Select(job => job.Skill).OfType<Key<Skill>>().Distinct().Select(skill => BestWith(reading, skill)).ToSeq(), reading.Get(GoodsByTier, building),
             reading.Standing(building) is null && reading.MissingSkill(building) is { } nobodys ? new(nobodys, reading.NameOf(nobodys)) : null,
             places, buys);
+    }
+
+    private static BestWithView BestWith(Reading reading, Key<Skill> skill)
+    {
+        WorkerThere[] all = [.. from person in reading.Roster() from own in person.Skills where own.Skill == skill orderby person.Unit select new WorkerThere(person, own)];
+        WorkerThere? highest = all.OrderByDescending(one => one.Skill!.Own).ThenByDescending(one => one.Skill!.Star.Halves).FirstOrDefault();
+        WorkerThere? stars = all.OrderByDescending(one => one.Skill!.Star.Halves).ThenByDescending(one => one.Skill!.Own).FirstOrDefault();
+        return new(new(skill, reading.NameOf(skill)), highest, stars?.Skill!.Star.Halves > highest?.Skill!.Star.Halves ? stars : null);
     }
 
     private static (Seq<ChoiceOfPlace>, Amount? Buys) PlacesToBuild(Reading reading, Key<BuildingKind> building, SignState state)

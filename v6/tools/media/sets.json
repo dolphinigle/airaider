@@ -85,7 +85,10 @@
       { "folder": "assets/decorations", "files": "(.+)\\.webp", "key": "decorations/$1" }
     ] },
     { "set": "flag", "group": "fort", "from": [
-      { "folder": "assets/flag", "files": "(pole|tree-banner|cloth-.+|(?:emblems|patterns)/.+)\\.webp", "key": "flag/$1" }
+      { "folder": "assets/flag", "files": "(pole|cloth-.+|(?:emblems|patterns)/.+)\\.webp", "key": "flag/$1" }
+    ] },
+    { "set": "tree", "group": "fort", "from": [
+      { "folder": "assets/building-tree", "files": "(.+)\\.(?:webp|json)", "key": "tree/$1" }
     ] },
     { "set": "events", "group": "events", "from": [
       { "folder": "work/airaider-events/pics", "files": "([enp]\\d+[tb\\d]*-\\d+)\\.webp", "key": "events/$1" }
@@ -139,7 +142,9 @@
       { "folder": "assets/journal", "files": "(.+)\\.webp", "key": "journal/$1" }
     ] },
     { "set": "start", "group": "paper", "from": [
-      { "folder": "assets/start", "files": "(.+)\\.webp", "key": "start/$1" }
+      { "folder": "assets/start", "files": "(home|note|opening)\\.webp", "key": "start/$1" },
+      { "folder": "assets/new-company", "files": "(.+)\\.webp", "key": "start/$1" },
+      { "folder": "assets/new-company", "files": "(pieces)\\.json", "key": "start/$1" }
     ] },
     { "set": "map", "group": "paper", "from": [
       { "folder": "repo/docs/img/concept-art/world", "files": "(world-map-full)\\.webp", "key": "map/world" }

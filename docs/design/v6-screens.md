@@ -100,7 +100,7 @@ Every screen of the game: how the player gets there, what it reads, what it send
 | Morale, Terror | page | Morale and Terror on the top bar; the need buildings |
 | **Fortune** | page | left menu |
 | Reveal, treasure chests too | scene | "Open 5" or one card; the back arrow returns to Fortune |
-| Who stays | page | the button on Fortune while somebody waits (3847) |
+| Waiting List ("Who stays" until 4610) | page | the button on Fortune while somebody waits (3847) |
 | Relics | page | left menu; the relic on a unit's page; the Reliquary |
 | Inventory, using an item | page | left menu; the Warehouse |
 | Any other prize | popup | wherever a thing is won outside a quest |
@@ -237,7 +237,7 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 
 **Building tree** · step 3 · `screens/build-2-building-tree`; the two new ones behind the Inn: `screens/build-2-building-tree-layout` · [The building tree and a building finished](concept-art.md#the-building-tree-and-a-building-finished-notes-for-the-v6-implementor)
 - **Reads:** every building: built with its tier, can be built, or locked by which; for the picked one what it does, makes, needs, costs. **Sends:** nothing; opens Build with it in hand. **Full:** 55 signs, one page.
-- **As built** (`Fort/Page/Tree`, its facts `Views/TreeDetails`): built = full colour with its seal; can be built = full colour; closed = pale, its name crisp (4438). In the middle the drawn banner, dyed by `tree-banner.gdshader` (4373). At the right, top to bottom: the room, the name, the sentence, "Who works here", "What it gives", then price and button, or what has to stand first (4446); goods, skills and faces open their own. A double click on a sign that stands, or "Look inside", opens its page, and Back leads to the tree again (4447). *Claude's:* the company's rooms of one kind share a tier, its people and one page, so the panel says "3 rooms" and has one "Look inside", not one for each; up to eight faces and free places; a building whose sentence says all it gives has no "What it gives".
+- **As built** (`Fort/Page/Tree`, its facts `Views/TreeDetails`): built = full colour with its seal; can be built = full colour; closed = pale, its name crisp (4438). Behind it all lies one painted ground (`tree/ground`), in its middle the company's flag as a woodcut (`TreeFlag`, a still `LargeFlag`; 4620, 4622); the names are in the darkest letters without a box, lines to what is closed are dashed. A building that moves, comes or goes needs the ground painted anew (folder 4, concept-art.md). At the right, top to bottom: the room, the name, the sentence, "Who works here", "What it gives", then price and button, or what has to stand first (4446); goods, skills and faces open their own. A double click on a sign that stands, or "Look inside", opens its page, and Back leads to the tree again (4447). *Claude's:* the company's rooms of one kind share a tier, its people and one page, so the panel says "3 rooms" and has one "Look inside", not one for each; up to eight faces and free places; a building whose sentence says all it gives has no "What it gives".
 
 **"Smithy built!"** · step 3 · `screens/build-1-it-stands` · [The building tree and a building finished](concept-art.md#the-building-tree-and-a-building-finished-notes-for-the-v6-implementor)
 - **Reads:** what it makes, who can work there. **Sends:** nothing; Look inside, Later.

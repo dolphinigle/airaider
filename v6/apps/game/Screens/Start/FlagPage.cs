@@ -1,7 +1,6 @@
 using Godot;
 using Misfits.Core;
 using Misfits.Game.Fort;
-using Misfits.Game.Fortune;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
 using Misfits.NewGame;
@@ -11,40 +10,59 @@ namespace Misfits.Game.Screens.Start;
 
 /// <summary>What choosing a name and a flag needs, for a company that is still to begin and for one that is played.</summary>
 /// <param name="Done">It flies so.</param>
-internal sealed record FlagTools(KitTools Kit, Func<Reading> Reading, Action<Command> Does, Action Done);
+internal sealed record FlagTools(KitTools Kit, Func<Reading> Reading, Action<Command> Does, Action Done)
+{
+    public LargeFlag Flag(float wide) => new(Kit, new("start/cloth", Kit.Tables.Read<PersonPieces>("start/pieces").Cloth, 730 / 1100f) { Flies = (-.1f, .055f, .022f) }, wide);
+}
 
-/// <summary>What the company is called, and the flag it flies (picture screens/start-6-flag): large on its pole, and beside it all it is put together from.</summary>
+/// <summary>What the company is called, and the flag it flies: large on its pole, and beside it all it is put together from.</summary>
 internal sealed partial class FlagPage : StartPage
 {
-    private static readonly FlagPlace Flies = new(new(166, 168), 720, IsHanging: false, Depth: 0);
     private readonly FlagTools _tools;
-    private readonly CompanyName _name;
+    private readonly WrittenName _name;
     private readonly FlagPicker _patterns, _emblems;
     private readonly FlagPots _pots;
-    private readonly LevelSlider _size;
-    private FlagCloth? _cloth;
+    private readonly StepSign _smaller, _larger;
+    private readonly Words _size;
+    private readonly LargeFlag _flag;
     private FlagView? _shown;
     private bool _isDealt;
 
-    public FlagPage(FlagTools tools) : base(tools.Kit, "flag")
+    public FlagPage(FlagTools tools) : base(tools.Kit, "flag-scene")
     {
         _tools = tools;
         Reading reading = tools.Reading();
-        FlagNumbers numbers = reading.The<FlagNumbers>();
-        _name = Put(new CompanyName(tools), new(540, 52, 440, 62));
-        _patterns = Put(new FlagPicker(Kit, reading.PatternSheets(), isOfEmblems: false, new(800, 256), headWide: 704, key => Set(flag => flag with { Pattern = new(key) })), new(1020, 206, 800, 256));
-        _emblems = Put(new FlagPicker(Kit, reading.EmblemSheets(), isOfEmblems: true, new(782, 246), headWide: 330, key => Set(flag => flag with { Emblem = new(key) })), new(1038, 498, 782, 246));
-        _size = Put(new LevelSlider(reading.CompanyFlag().Size, size => Set(flag => flag with { Size = size }), numbers.Smallest, numbers.Largest, numbers.SizeStep) { CustomMinimumSize = Vector2.Zero }, new(1496, 494, 276, 42));
-        Put(new Words(Kit, Line.Of("start/emblem-size"), TextSize.Plain, Weight.Bold) { GivesWay = true, Align = HorizontalAlignment.Right }, new(1420, 498, 66, 36));
-        _pots = Put(new FlagPots(Kit, reading.FlagDyes(), new(552, 124), (pot, colour) => Set(flag => pot switch
+        const float Flag = 600 * Unit;
+        _flag = Put(tools.Flag(Flag));
+        _flag.Position = At(146, 196, 0, 0).Position - _flag.Corner;
+        // Without a name it keeps the one it had.
+        _name = Put(new WrittenName(Naming.LongestName, TextSize.Key, says => { if (says.Trim().Length > 0) tools.Does(new NameCompany(says)); }), At(462, 48, 490, 66));
+        Put(new SmallDie(Kit, Line.Of("start/another-name"), () => tools.Does(new DealCompanyName())), At(956, 50, 58, 58));
+
+        _patterns = new(Kit, reading.PatternSheets(), isOfEmblems: false, key => Set(flag => flag with { Pattern = new(key) }));
+        _emblems = new(Kit, reading.EmblemSheets(), isOfEmblems: true, key => Set(flag => flag with { Emblem = new(key) }));
+        Lay(_patterns, At(902, 182, 634, 218), At(1544, 196, 44, 194));
+        Lay(_emblems, At(950, 430, 578, 218), At(1538, 452, 44, 180));
+
+        Put(new Words(Kit, Line.Of("start/emblem-size"), TextSize.Small, Weight.Bold) { IsSign = true, GivesWay = true, Align = HorizontalAlignment.Center }, At(1256, 682, 150, 28));
+        _smaller = Put(new StepSign(Kit, isMore: false, Line.Of("start/smaller"), () => Resize(-1)), At(1258, 724, 42, 42));
+        _size = Put(new Words("", TextSize.Strong, Weight.Heavy) { IsSign = true, Align = HorizontalAlignment.Center }, At(1296, 724, 70, 42));
+        _larger = Put(new StepSign(Kit, isMore: true, Line.Of("start/larger"), () => Resize(1)), At(1362, 724, 42, 42));
+        Put(new SmallDie(Kit, Line.Of("start/another-flag"), Deal), At(1444, 662, 136, 136));
+        Put(PaintedButton.Main(Kit, Line.Of("start/fly-it"), tools.Done, TextSize.Key), At(994, 806, 500, 118));
+        _pots = Put(new FlagPots(Kit, reading.FlagDyes(), (pot, colour) => Set(flag => pot switch
         {
             FlagPot.Cloth => flag with { Cloth = colour },
             FlagPot.Pattern => flag with { Second = colour },
             _ => flag with { EmblemColour = colour },
-        })), new(1042, 780, 552, 124));
-        Put(new PaintedDie(Kit, Line.Of("start/another-flag"), Deal), new(1640, 772, 190, 140));
-        const float Button = 330;
-        Put(new OpenButton(Kit, Line.Of("start/fly-it"), tools.Done), new(1420, 956, Button, OpenButton.HighAt(Button)));
+        })), At(906, 672, 360, 106));
+
+        void Lay(FlagPicker picker, Rect2 tiles, Rect2 turns)
+        {
+            picker.LayOut(tiles.Size, turns.Size);
+            Put(picker.Tiles, tiles);
+            Put(picker.Turns, turns);
+        }
     }
 
     protected override void Lay(NewCompanyView view) => Show(view.Company, view.Flag);
@@ -55,47 +73,28 @@ internal sealed partial class FlagPage : StartPage
         if (flies == _shown) return;
         _shown = flies;
         Flag flag = _tools.Reading().CompanyFlag();
+        FlagNumbers numbers = _tools.Reading().The<FlagNumbers>();
         _patterns.Show(flies, _isDealt);
         _emblems.Show(flies, _isDealt);
         _pots.Show(flag);
-        _size.Show(flag.Size);
-        _cloth?.QueueFree();
-        _cloth = Put(new FlagCloth(Kit.Pictures, flies, Flies));
+        _size.Text = $"{flag.Size}%";
+        _smaller.WhyNot = flag.Size <= numbers.Smallest ? [Line.Of("start/least")] : [];
+        _larger.WhyNot = flag.Size >= numbers.Largest ? [Line.Of("start/most")] : [];
+        _flag.Show(flies);
     }
 
     private void Set(Func<Flag, Flag> set) => _tools.Does(new SetFlag(set(_tools.Reading().CompanyFlag())));
+
+    private void Resize(int by)
+    {
+        FlagNumbers numbers = _tools.Reading().The<FlagNumbers>();
+        Set(flag => flag with { Size = Math.Clamp(flag.Size + by * numbers.SizeStep, numbers.Smallest, numbers.Largest) });
+    }
 
     private void Deal()
     {
         _isDealt = true;
         _tools.Does(new DealFlag());
         _isDealt = false;
-    }
-
-    /// <summary>The name on the painted ribbon, and a die for another.</summary>
-    private sealed partial class CompanyName : HBoxContainer
-    {
-        private readonly Field _field;
-        private bool _isWriting;
-
-        public CompanyName(FlagTools tools)
-        {
-            AddThemeConstantOverride("separation", 10);
-            _field = new("", Naming.LongestName, says =>
-            {
-                // Without a name it keeps the one it had.
-                if (says.Trim().Length == 0) return;
-                _isWriting = true;
-                tools.Does(new NameCompany(says));
-                _isWriting = false;
-            });
-            AddChild(_field);
-            AddChild(SignButton.WithIcon(tools.Kit, "buttons/random", Line.Of("start/another-name"), () => tools.Does(new DealCompanyName()), 62));
-        }
-
-        public void Show(string name)
-        {
-            if (!_isWriting && _field.Line.Text != name) _field.Line.Text = name;
-        }
     }
 }

@@ -14,7 +14,8 @@ namespace Misfits.Game.Screens.Start;
 /// <param name="Does">Chooses something; why it can't be is told to the player.</param>
 /// <param name="Next">The page after this one.</param>
 /// <param name="Hears">Plays a clip of a voice.</param>
-internal sealed record StartTools(KitTools Kit, OpenThings Open, Founder Founder, PeopleWords Words, Action<Command> Does, Action Next, Action<string, string> Hears)
+/// <param name="IsFirstTimeMaking">Whether this player makes a person for the first time. It is so only once.</param>
+internal sealed record StartTools(KitTools Kit, OpenThings Open, Founder Founder, PeopleWords Words, Action<Command> Does, Action Next, Action<string, string> Hears, Func<bool> IsFirstTimeMaking)
 {
     /// <summary>Something else is said of the player's person.</summary>
     public void Says(Func<Flavor, Flavor> says) => Does(new DescribeYourself(says(Founder.Reading.SaidOfYou())));
@@ -35,7 +36,7 @@ internal abstract partial class StartPage(KitTools kit, string picture, Control?
     protected abstract void Lay(NewCompanyView view);
 }
 
-/// <summary>The way from the story to "Begin" (docs/design/new-company.md, "The start, in order"). Back and Escape go one page back, from the first to the title.</summary>
+/// <summary>The way from the player's own person to the difficulty (docs/design/new-company.md, "The start, in order"). Back and Escape go one page back, from the first to the title.</summary>
 internal sealed partial class StartPages : Control
 {
     private readonly Founder _founder;
@@ -47,17 +48,16 @@ internal sealed partial class StartPages : Control
 
     /// <param name="leaves">To the title.</param>
     /// <param name="begins">The company begins.</param>
-    public StartPages(KitTools kit, OpenThings open, Toasts toasts, Founder founder, PeopleWords words, Action<string, string> hears, Action leaves, Action begins)
+    public StartPages(KitTools kit, OpenThings open, Toasts toasts, Founder founder, PeopleWords words, Action<string, string> hears, Func<bool> isFirstTimeMaking, Action leaves, Action begins)
     {
         (_founder, _leaves, _begins) = (founder, leaves, begins);
-        StartTools tools = Tools = new(kit, open, founder, words, command => { if (founder.Do(command) is { } no) toasts.Say(kit, no.Why, Tone.Bad); }, Next, hears);
+        StartTools tools = Tools = new(kit, open, founder, words, command => { if (founder.Do(command) is { } no) toasts.Say(kit, no.Why, Tone.Bad); }, Next, hears, isFirstTimeMaking);
         _all =
         [
-            () => new StoryPage(tools),
             () => founder.Reading.IsSelfMade() ? new MakePage(tools, () => Take(isMade: false)) : new RollPage(tools, () => Take(isMade: true)),
             () => new HomePage(tools),
             () => new FlagPage(new(kit, () => founder.Reading, tools.Does, Next)),
-            () => new LookOverPage(tools),
+            () => new ReadyPage(tools),
         ];
 
         SetAnchorsPreset(LayoutPreset.FullRect);

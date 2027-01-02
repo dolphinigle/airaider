@@ -264,9 +264,9 @@ public sealed class YourselfTests
         Assert.Contains(goals[0].Wins!.Value, game.Now.Chest());
     }
 
-    /// <summary>Of twenty they use 19, 15 or 10.</summary>
+    /// <summary>Of twenty they use 20, 15 or 10.</summary>
     [Theory]
-    [InlineData("hard", 95_000, 0)]
+    [InlineData("hard", 100_000, 0)]
     [InlineData("normal", 75_000, 1)]
     [InlineData("easy", 50_000, 2)]
     public void HowHardTheGameIsChangesWhatPeopleUseAndHowManyThereCanBe(string difficulty, int uses, int more)

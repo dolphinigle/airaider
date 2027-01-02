@@ -38,11 +38,12 @@ public sealed record CompanyNames(Seq<string> First, Seq<string> Second, Seq<Seq
 
 /// <summary>How hard the whole game is.</summary>
 /// <param name="Order">The hardest first.</param>
-/// <param name="Bonuses">What it gives the whole game.</param>
-[Words("name")]
-public sealed record GameDifficulty(Key<GameDifficulty> Key, int Order, Seq<BonusRow> Bonuses) : IRow<GameDifficulty>
+[Words("name", "for", "recommended")]
+public sealed record GameDifficulty(Key<GameDifficulty> Key, int Order) : IRow<GameDifficulty>
 {
     public bool IsDefault { get; init; }
+    /// <summary>What it gives the whole game. The hardest gives nothing.</summary>
+    public Seq<BonusRow> Bonuses { get; init; } = [];
 }
 
 /// <summary>What the player has for a person they make themselves, and what each thing costs. What is worse than usual gives points back.</summary>

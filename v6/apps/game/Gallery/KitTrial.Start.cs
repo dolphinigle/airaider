@@ -33,9 +33,8 @@ internal sealed partial class KitTrial
         Must(open.IsGroundOnTop && All<TitlePage>().Count == 1, "Escape on the first page leads back to the title");
 
         founder = await NewCompany();
-        await Onwards();
         FullName rolled = Name();
-        await Click(Middle(All<PaintedPlate>()[^1]));
+        await Click(Middle(All<ThrownDie>()[0]));
         await Settle();
         Must(Name() != rolled, "the die brings somebody else");
         await Look("roll");
@@ -49,14 +48,21 @@ internal sealed partial class KitTrial
         await Onwards();
 
         // By the keys the whole name is picked, so that one writes over it.
-        All<Field>()[0].Line.GrabFocus();
+        All<WrittenName>()[0].GrabFocus();
         await Settle();
         await Type("The Trial Run");
         FlagView flag = View().Flag;
-        await Click(Middle(All<PaintedDie>()[0]));
+        await Click(Middle(All<SmallDie>()[^1]));
         await Settle();
         Must(View().Company == "The Trial Run" && View().Flag != flag, "the company has the name that was written, and the die another flag", View().Company);
+        await Look("the-flag");
         await Onwards();
+        Must(All<PaintedButton>().Count == 0, "before a difficulty is picked there is no way on", All<PaintedButton>().Count);
+        await Click(Middle(All<DifficultyCloth>()[0]));
+        await Settle();
+        await Look("ready");
+        string easiest = View().Difficulties[0].Key.Name;
+        Must(View().Difficulties[0].IsPicked, "the banner that was pressed is the difficulty", easiest);
         await Onwards();
         Must(game.Reading is { } begun && begun.CompanyName() == "The Trial Run" && !open.IsGroundOnTop, "Begin opens the fort, and its story lies over it");
         await Click(Middle(Deeds()[^1]));
@@ -73,27 +79,31 @@ internal sealed partial class KitTrial
     private async Task Making(Founder founder)
     {
         FullName rolled = Name();
-        await Click(Middle(Deeds()[^1]));
+        await Click(Middle(All<PaintedButton>().Single(button => button.Piece == "company/cream-button" && button.Size.X > 380)));
+        await Settle();
+        await Look("make-for-the-first-time");
+        Must(!open.IsGroundOnTop && All<GiltBox>().Count == 1, "the first time it is told what the points are for");
+        await Click(Middle(In<GiltBox, PaintedButton>()[0]));
         await Settle();
         await Look("from-scratch");
         Must(founder.Reading.IsSelfMade() && Name() == rolled, "a person can be made from scratch, and begins as the one who was rolled", Name());
         int points = founder.Reading.PointsLeft();
-        int attribute = Array.FindIndex(Buttons("minus"), button => button.WhyNot.Count == 0);
-        await Click(Middle(Buttons("minus")[attribute]));
+        int attribute = Array.FindIndex(Buttons(isMore: false), button => button.WhyNot.Count == 0);
+        await Click(Middle(Buttons(isMore: false)[attribute]));
         await Settle();
         Must(founder.Reading.PointsLeft() > points, "one less of an attribute gives points back", founder.Reading.PointsLeft());
-        await Click(Middle(Buttons("plus")[attribute]));
+        await Click(Middle(Buttons(isMore: true)[attribute]));
         await Settle();
         Must(founder.Reading.PointsLeft() == points, "one more takes them again", founder.Reading.PointsLeft());
-        All<Shop>()[0].Open(Shop.Part.Character);
+        All<MakePage>()[0].Open(MakeBoard.Part.Traits);
         await Settle();
-        Control trait = All<ShopTile>()[0];
+        Control trait = All<ChoiceTile>()[0];
         await Point(Middle(trait));
         await Look("a-trait");
         await Onwards();
 
         FullName Name() => founder.Reading.Unit(founder.Reading.You()).Name;
-        SignButton[] Buttons(string sign) => [.. In<OwnSheet, SignButton>().Where(button => button.Sign == sign)];
+        StepSign[] Buttons(bool isMore) => [.. In<AttributeCard, StepSign>().Where(button => button.IsMore == isMore)];
     }
 
     /// <summary>Everything is filled in from the beginning, so a few presses are enough.</summary>
@@ -101,7 +111,10 @@ internal sealed partial class KitTrial
     {
         await NewCompany();
         int pages = All<StartPages>()[0].Count;
-        for (int page = 0; page < pages; page++) await Onwards();
+        for (int page = 1; page < pages; page++) await Onwards();
+        await Click(Middle(All<DifficultyCloth>()[^1]));
+        await Settle();
+        await Onwards();
         await Click(Middle(Deeds()[^1]));
         await Settle();
     }
@@ -180,6 +193,8 @@ internal sealed partial class KitTrial
     private async Task<Founder> NewCompany()
     {
         await Until(() => All<TitlePage>().Count == 1);
+        All<TitlePage>()[0].Finish();
+        await Settle();
         await Click(Middle(All<PaintedPlate>()[1]));
         await Settle();
         return All<StartPages>()[0].Tools.Founder;
@@ -188,7 +203,7 @@ internal sealed partial class KitTrial
     /// <summary>To the next page, by its largest button.</summary>
     private async Task Onwards()
     {
-        Pressable next = All<OpenButton>().Cast<Pressable>().Concat(Deeds().OrderByDescending(one => one.Size.Y)).First();
+        Pressable next = All<OpenButton>().Cast<Pressable>().Concat(All<PaintedButton>().Where(one => one.Piece is "company/button-main" or "company/green-button")).First();
         await Click(Middle(next));
         await Settle(10);
     }

@@ -6,97 +6,98 @@ using Misfits.Views;
 
 namespace Misfits.Game.Screens.Start;
 
-/// <summary>All patterns, or all emblems, one family at a time; each tile is dyed as the flag is now.</summary>
-internal sealed partial class FlagPicker : Control
+/// <summary>All patterns, or all emblems, a sheet of them at a time, with arrows up and down beside them. The patterns are dyed as the flag is now.</summary>
+internal sealed partial class FlagPicker
 {
-    private const int Columns = 7, Rows = 3;
-    private const float Arrow = 42, Head = 40, Gap = 6;
+    private const int Columns = 7, Rows = 3, OnASheet = Columns * Rows;
     private readonly KitTools _kit;
-    private readonly Seq<FlagSheet> _sheets;
+    private readonly FlagPart[] _all;
     private readonly bool _isOfEmblems;
-    private readonly Words _family = new("", TextSize.Plain, Weight.Bold) { GivesWay = true }, _which = new("", TextSize.Plain, Weight.Heavy) { Align = HorizontalAlignment.Right };
     private readonly List<FlagTile> _tiles = [];
+    private readonly Words _which = new("", TextSize.Plain, Weight.Heavy) { IsSign = true, Align = HorizontalAlignment.Center };
     private FlagView? _flag;
-    private int _open = -1;
+    private int _sheet = -1;
 
-    /// <param name="headWide">So much of the line above the tiles is its own.</param>
     /// <param name="picks">The name of a pattern's or an emblem's picture.</param>
-    public FlagPicker(KitTools kit, Seq<FlagSheet> sheets, bool isOfEmblems, Vector2 size, float headWide, Action<string> picks)
+    public FlagPicker(KitTools kit, Seq<FlagSheet> sheets, bool isOfEmblems, Action<string> picks)
     {
-        (_kit, _sheets, _isOfEmblems, Size, MouseFilter) = (kit, sheets, isOfEmblems, size, MouseFilterEnum.Ignore);
-        const float Number = 56;
-        (_family.Position, _family.Size) = (new(Arrow + Gap, 0), new(headWide - Number, Head - 4));
-        (_which.Position, _which.Size) = (new(Arrow + Gap + headWide - Number, 0), new(Number, Head - 4));
-        AddChild(_family);
-        AddChild(_which);
-        float across = size.X - 2 * (Arrow + Gap), down = size.Y - Head, middle = Head + (down - Arrow) / 2;
-        AddChild(new SignButton(kit, "arrow", Line.Of("start/family-before"), () => Turn(-1), Arrow) { Position = new(0, middle) });
-        AddChild(new SignButton(kit, "arrow", Line.Of("start/family-next"), () => Turn(1), Arrow) { IsMirrored = true, Position = new(size.X - Arrow, middle) });
-        Vector2 each = new((across - (Columns - 1) * Gap) / Columns, (down - (Rows - 1) * Gap) / Rows);
-        for (int i = 0; i < Columns * Rows; i++)
+        (_kit, _isOfEmblems, _all) = (kit, isOfEmblems, [.. sheets.SelectMany(sheet => sheet.Parts.AsEnumerable())]);
+        for (int i = 0; i < OnASheet; i++)
         {
             int at = i;
-            FlagTile tile = new(kit, isOfEmblems, () => picks(_sheets[_open].Parts[at].Key)) { Position = new(Arrow + Gap + i % Columns * (each.X + Gap), Head + i / Columns * (each.Y + Gap)), Size = each };
-            _tiles.Add(tile);
-            AddChild(tile);
+            _tiles.Add(new(kit, isOfEmblems, () => picks(_all[_sheet * OnASheet + at].Key)));
+            Tiles.AddChild(_tiles[^1]);
         }
     }
 
-    /// <param name="isOther">Dealt by the die: the family of what it dealt opens.</param>
+    public Control Tiles { get; } = new() { MouseFilter = Control.MouseFilterEnum.Ignore };
+    public Control Turns { get; } = new() { MouseFilter = Control.MouseFilterEnum.Ignore };
+
+    private int Sheets => (_all.Length + OnASheet - 1) / OnASheet;
+
+    public void LayOut(Vector2 tiles, Vector2 turns)
+    {
+        const float Gap = 7;
+        Vector2 each = (tiles - new Vector2(Columns - 1, Rows - 1) * Gap) / new Vector2(Columns, Rows);
+        foreach ((int at, FlagTile tile) in _tiles.Index()) (tile.Position, tile.Size) = (new Vector2(at % Columns, at / Columns) * (each + new Vector2(Gap, Gap)), each);
+        Vector2 arrow = new(turns.X, turns.X);
+        Turns.AddChild(new PaintedSign(_kit, "arrow", Line.Of("start/family-before"), () => Turn(-1)) { Turned = -Mathf.Pi / 2, Size = arrow });
+        Turns.AddChild(new PaintedSign(_kit, "arrow", Line.Of("start/family-next"), () => Turn(1)) { Turned = Mathf.Pi / 2, Size = arrow, Position = new(0, turns.Y - arrow.Y) });
+        (_which.Position, _which.Size) = (new(-10, turns.Y / 2 - 16), new(turns.X + 20, 32));
+        Turns.AddChild(_which);
+    }
+
+    /// <param name="isOther">Dealt by the die: the sheet with what it dealt opens.</param>
     public void Show(FlagView flag, bool isOther)
     {
         _flag = flag;
         string picked = _isOfEmblems ? flag.Emblem : flag.Pattern;
-        if (isOther || _open < 0) _open = _sheets.ToList().FindIndex(sheet => sheet.Parts.Any(part => part.Key == picked));
-        FlagSheet open = _sheets[_open];
-        (_family.Text, _which.Text) = (_kit.Book.Say(open.Family), $"{_open + 1}/{_sheets.Count}");
-        for (int i = 0; i < _tiles.Count; i++)
+        if (isOther || _sheet < 0) _sheet = Math.Max(0, Array.FindIndex(_all, part => part.Key == picked)) / OnASheet;
+        _which.Text = $"{_sheet + 1}/{Sheets}";
+        foreach ((int at, FlagTile tile) in _tiles.Index())
         {
-            _tiles[i].Visible = i < open.Parts.Count;
-            if (i < open.Parts.Count) _tiles[i].Show(open.Parts[i], flag, open.Parts[i].Key == picked);
+            FlagPart? part = _all.ElementAtOrDefault(_sheet * OnASheet + at);
+            tile.Visible = part is not null;
+            if (part is not null) tile.Show(part, flag, part.Key == picked);
         }
     }
 
     private void Turn(int by)
     {
-        _open = (_open + by + _sheets.Count) % _sheets.Count;
+        _sheet = (_sheet + by + Sheets) % Sheets;
         Show(_flag!, isOther: false);
     }
 
-    private sealed partial class FlagTile : Pressable
+    private sealed partial class FlagTile(KitTools kit, bool isOfEmblem, Action does) : Pressable(kit, does)
     {
-        private readonly bool _isOfEmblem;
         private PictureBox? _picture;
         private FlagView? _flag;
         private bool _isPicked;
-
-        public FlagTile(KitTools kit, bool isOfEmblem, Action does) : base(kit, does) => _isOfEmblem = isOfEmblem;
 
         protected override string PressSound => "toggle";
 
         public void Show(FlagPart part, FlagView flag, bool isPicked)
         {
             (_flag, _isPicked, Tip) = (flag, isPicked, new(part.Name));
+            string key = isOfEmblem ? $"flag/emblems/{part.Key}" : $"flag/patterns/{part.Key}-flying";
             if (_picture is null)
             {
-                float edge = _isOfEmblem ? 7 : 5;
-                AddChild(_picture = new(Kit, KeyOf(part), fills: !_isOfEmblem) { Position = new(edge, edge), Size = Size - 2 * new Vector2(edge, edge) });
+                float edge = isOfEmblem ? 6 : 3;
+                AddChild(_picture = new(Kit, key, fills: !isOfEmblem) { Position = new(edge, edge), Size = Size - 2 * new Vector2(edge, edge) });
             }
-            _picture.Key = KeyOf(part);
-            _picture.SelfModulate = new(_isOfEmblem ? flag.EmblemColour : flag.Second);
+            _picture.Key = key;
+            if (!isOfEmblem) _picture.SelfModulate = new(flag.Second);
             QueueRedraw();
         }
 
         public override void _Draw()
         {
             Rect2 box = new(Vector2.Zero, Size);
-            DrawRect(box.Grow(-4), new(_flag!.Cloth));
-            DrawRect(box.Grow(-4), Colours.Ink, false, 2);
-            if (_isPicked) DrawRect(box.Grow(-1), Colours.Picked, false, 5);
-            else if (State is PressState.Under or PressState.Pressed) DrawRect(box.Grow(-1), Colours.Card, false, 4);
+            bool isUnder = State is PressState.Under or PressState.Pressed;
+            if (_isPicked) DrawRect(box.Grow(4), Colours.Picked);
+            DrawRect(box, _isPicked ? Colours.Ink : isUnder ? Colours.Lit : isOfEmblem ? Colours.Low : Colours.Ink);
+            DrawRect(box.Grow(-3), isOfEmblem ? _isPicked ? Colours.PickedCard : Colours.Card : new(_flag!.Cloth));
             DrawFocus(box);
         }
-
-        private string KeyOf(FlagPart part) => _isOfEmblem ? $"flag/emblems/{part.Key}" : $"flag/patterns/{part.Key}-flying";
     }
 }

@@ -26,7 +26,7 @@ internal static class RevealTrial
         company.Does(new OpenFinds(fortune.Finds.Skip(from).Take(fortune.AtOnce).Select(find => find.Id).ToSeq()));
         RevealView reveal = company.Game.RevealView(company.Told)!;
         if (parts.ElementAtOrDefault(4) is { Length: > 0 } hall) reveal = reveal with { Hall = int.Parse(hall, System.Globalization.CultureInfo.InvariantCulture) };
-        RevealPage page = new(kit, reveal, Greeting.Of(company.Game, new PeopleWords(ContentHere.Folder, "en"), reveal)(), heard: null, () => { });
+        RevealPage page = new(kit, reveal, Greeting.Of(company.Game, new PeopleWords(ContentHere.Folder, "en"), reveal)(), after: [], heard: null, () => { });
         page.SetAnchorsPreset(Godot.Control.LayoutPreset.FullRect);
         open.Open(page, Layer.Page);
         if (parts.ElementAtOrDefault(1) is not { Length: > 0 } when) return;

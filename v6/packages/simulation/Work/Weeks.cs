@@ -9,6 +9,9 @@ namespace Misfits.Work;
 /// <summary>The fort has once made a good of this tier, or of a higher one.</summary>
 public sealed record MadeGoodOfTier(int Tier) : Condition;
 
+/// <summary>The fort has once made this good.</summary>
+public sealed record MadeGood(Key<Good> Good) : Condition;
+
 /// <summary>And one that other goods go into.</summary>
 public sealed record MadeGoodOutOfAnother : Condition;
 

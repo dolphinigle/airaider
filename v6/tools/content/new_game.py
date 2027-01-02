@@ -38,12 +38,13 @@ def scenarios():
 
 
 def difficulties():
-    rows = [('hard', 95, 0), ('normal', 75, 1), ('easy', 50, 2)]
+    rows = [('hard', 100, 0), ('normal', 75, 1), ('easy', 50, 2)]
     write_rows('new-game/difficulties.json', [{
         'key': name, 'order': order, 'isDefault': order == 1,
-        'bonuses': [{'stat': 'ByDifficulty', 'share': share(uses / 100 - 1)}, *([{'stat': 'Manpower', 'plus': hundredths(manpower)}] if manpower else [])],
+        'bonuses': [*([{'stat': 'ByDifficulty', 'share': share(uses / 100 - 1)}] if uses != 100 else []), *([{'stat': 'Manpower', 'plus': hundredths(manpower)}] if manpower else [])],
     } for order, (name, uses, manpower) in enumerate(rows, 1)], 3)
-    write_words('new-game/difficulties.json', {name: {'name': name.capitalize()} for name, _, _ in rows})
+    whom = {'easy': 'newcomers to management games', 'normal': 'most players', 'hard': 'veterans of management games'}
+    write_words('new-game/difficulties.json', {name: {'name': name.capitalize(), 'for': f'For {whom[name]}', 'recommended': f'Recommended for {whom[name]}.'} for name, _, _ in rows})
 
 
 def prices():

@@ -28,7 +28,7 @@ def attributes():
     write_rows('units/attributes.json', [
         {'key': ATTRIBUTES[one], 'order': order, 'fightsAs': fights_as[one], **each_point.get(one, {})}
         for order, one in enumerate(WORDS['ATTRS'], 1)], expect=5)
-    write_words('units/attributes.json', {ATTRIBUTES[one]: {'name': name} for one, name in WORDS['ATTR_NAME'].items()})
+    write_words('units/attributes.json', {ATTRIBUTES[one]: {'name': name, 'short': one} for one, name in WORDS['ATTR_NAME'].items()})
 
 
 def skills():

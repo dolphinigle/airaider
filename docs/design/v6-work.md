@@ -210,21 +210,26 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 4592, 4593, 4595, 4602 | Send leads back to the fort; a red ! on the Quests menu while nobody goes, with the reason; "nobody works there" is out of End week; faces beside comments on their rarity's card | done |
 | 4614 | the middle button pans the fort, the left one only picks | done |
 | 4601 | the newspaper always says what the fact behind an event brought | folder 1 |
-| 4588, 4523 | the title in layers and the program's icon (ORDER.md part 2) | folder 1, with the new-company screens |
-| 4610 | "Waiting List" instead of "Who stays", its icon; after opening, buttons to where the things went | folder 1 |
-| 4612, 4615 | Build: who of the company is best at the building's skill; all but rooms and free places goes dark | folder 1 |
-| 4613 | Introduction to Production in two goals | folder 1 |
+| 4588, 4523 | the title in layers and the program's icon (ORDER.md part 2) | **done, folder 1** |
+| 4610 | "Waiting List" instead of "Who stays", its icon; after opening, buttons to where the things went | **done, folder 1** |
+| 4612, 4615 | Build: who of the company is best at the building's skill; all but rooms and free places goes dark | **done, folder 1** |
+| 4613 | Introduction to Production in two goals | **done, folder 1** |
 | 4594, 4598, 4608 | the quest board and squad page, "End the week?" and the week's report closer to their pictures; the newspaper unfolds (below) | folder 3: 4594; folder 5: 4598, 4608, after the goals |
 | 4603 to 4607, 4611, 4616 | "Goal complete!" as the accepted moving sample, the loot card in the Kit, the Goals page's tabs, View on a new goal | folder 5 |
 | 4596, 4597 | mercs comment as the quest starts; fights slower at 1x | done |
-| 4587, 4620 | the building tree's ground: being painted anew; names bold, lines plain | waits for folder 4 |
+| 4587, 4620 | the building tree's ground: painted whole, the company's flag in its middle; names bold, lines plain | **done, folder 1** |
 | 4573 | until a War Room stands, Build opens on Quests; a tab whose buildings are all locked is grey under a lock and says what opens its first building (`FamilyView.Opens`, `BuildView.First`) | done |
 | 4576 | a large Quests button on the War Room's page, Back leads to the room | done |
 | 4570, 4569 | no newspaper in the menu in week 1; a click on a Goal at the top right opens its popup | done |
-| 4579, 4589 to 4591, 4619 | the new-company screens as accepted: `airaider-data/v6-new-company-pieces/ORDER.md` part 1; instant roll, difficulty only on "Ready to go", Hard 100 %, Normal 75 %, Easy 50 % | **in work, folder 1** |
-| 4575, 4582 | the building tree's woodcuts | waits for folder 4's ground and branches (the designer's yes); `TreePlan`'s places stay as they are |
+| 4579, 4589 to 4591, 4619 | the new-company screens as accepted: `airaider-data/v6-new-company-pieces/ORDER.md` part 1; instant roll, difficulty only on "Ready to go", Hard 100 %, Normal 75 %, Easy 50 % | **done, folder 1** |
+| 4630, 4631 | every toast as a small quest banner over any page ([moments.md](moments.md), "The toast"): the player of `Playback/Titles` moves to where any page can use it; an achievement stays 5.6 s, others 3.4 s, each with its sound; never over a banner, popup, report or quest. Rows and pictures come from folder 4 (new recruit and new captive too, 4638) | folder 3, after S2 |
+| 7.4: S1, S2 | the AI server, then all its texts ([v6-ai.md](v6-ai.md) part 7); a stand-in answers in tests; about 20 samples with real calls are allowed (4635), their price goes to folder 4 first | folder 3, after 4594 |
+| 7.4: S3, S4 | the game asks the server, and goes on with the written words when no answer comes | folder 1, after 7.5 |
+| 4490, 4586, 4634 | a faction's home: one of its four by chance for each company, kept; pictures in the assets, `faction-homes/<people>.webp`, `-2` to `-4` | folder 1 |
+| 4640 | the options in tabs: Sound, Video, Game, People, AI, Credits ([v6-screens.md](v6-screens.md), "Options") | folder 1, with 7.3's rest |
+| 4641, 4642 | the banner of a new Prestige tier, its rewards on loot cards (also "8 → 9"); the moving "Smithy built!" | waits: folder 4 writes when rows, pictures and sounds are in the assets |
+| 4636 | the fort's weather each week by lot, with the land's weights ([land-and-sky.md](land-and-sky.md)) | folder 1, in 7.5 |
 | 4584 | v5's small touches, 54 rows (`v5-small-touches.md`): a unit says its line when it is put into a squad, gets a relic, takes a seat | after the features; look first whether a ruling changed it on purpose |
-| 4490 | four homes a faction: pictures in the assets (`faction-homes/<people>-2.webp` to `-4.webp`) | waits: when which one shows, folder 4 asks the designer |
 
 
 **4594, region by region** (folder 4 against quest-1-selection, -2-assignment, -3-early-board, -5-battle-items). *Board:* the notices' pictures, titles and text larger; the win seal a quarter of the notice's width, over the picture's upper right corner; rewards as larger cards with stars; the picked notice glows warm gold; "Quest Board" on its ribbon (`quest-ui/ribbon`), "Week N" larger on its plaque; the map about 45 % of the right column. *Squad page:* tabs as tall as the strip, the name large and never clipped, skulls on a coloured strip on top, seal at the lower edge, the picked one glowing; a wooden button "All Quests" instead of the round arrow; the notice fills the left column, on ropes from the rod; the three on the stage larger, each on a gold ring with the seat's number; the route as round medals on a line, each chance on a dark pill; seats with framed portrait, green health bar, item slot; thick gauge arcs with a large number and the word under it; Send large and gold, Clear and Auto-Pick dark wood; larger cards in the selector (about 3.5 rows), the face in the upper 60 %, name on a light plate, level on a dark disc; the band of soldiers along the foot larger.

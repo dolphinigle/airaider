@@ -116,14 +116,37 @@ internal sealed partial class OpenGame
         Func<Dictionary<Id<Unit>, Greeting>> lines = Greeting.Of(game.Reading, _words, reveal);
         // They lie on the disk.
         Dictionary<Id<Unit>, Greeting> greetings = await Task.Run(lines);
-        if (IsInstanceValid(this) && _game == game) OpenPage(() => new RevealPage(_kit, reveal, greetings, _heard, _open.CloseTop));
+        if (IsInstanceValid(this) && _game == game) OpenPage(() => new RevealPage(_kit, reveal, greetings, AfterUncovering(reveal), _heard, _open.CloseTop));
+    }
+
+    /// <summary>To where what was uncovered lies now, as far as that is open yet.</summary>
+    private Seq<AfterReveal> AfterUncovering(RevealView reveal)
+    {
+        List<AfterReveal> after = [];
+        if (reveal.Finds.Any(find => find is PersonRevealed)) after.Add(new(Line.Of("fortune/to-waiting-list"), "menus-and-layers/waiting-list", InPlace(WhoStays)));
+        if (reveal.Finds.Any(find => find is RelicRevealed)) Leads(Goes.Relics, Line.Of("fortune/to-relics"), "menus-and-layers/relics");
+        if (reveal.Finds.OfType<ChestRevealed>().Any(chest => chest.Ours.Any(loot => loot.Kind == LootKind.Item))) Leads(Goes.Inventory, Line.Of("fortune/to-inventory"), "menus-and-layers/items");
+        return after.ToSeq();
+
+        void Leads(Goes to, Line says, string icon)
+        {
+            if (_view?.Menus.Any(menu => menu.To == to && menu.Opens is null) == true) after.Add(new(says, icon, InPlace(() => Go(to))));
+        }
+
+        // Back from there doesn't lead to the hall again.
+        Action InPlace(Action opens) => () =>
+        {
+            _open.CloseTop();
+            opens();
+        };
     }
 
     /// <summary>The name and the flag, from the options: these close, and the page lies over the fort.</summary>
-    private void OpenCompany()
+    private async void OpenCompany()
     {
         _open.CloseAll();
-        OpenPage(() => new CompanyPage(_kit, () => _game!.Reading, command => Do(command), _open.CloseTop));
+        await Kit.Printed.ReadNewCompany();
+        if (_game is not null) OpenPage(() => new CompanyPage(_kit, () => _game!.Reading, command => Do(command), _open.CloseTop));
     }
 
     /// <summary>From "End the week?", which closes as the week begins to end.</summary>
