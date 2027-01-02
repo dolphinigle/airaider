@@ -477,7 +477,7 @@ Six stand in a fight at most, plus blood, weather and the room. *(Claude's, to m
 | 11 | Sounds from memory | All 1,312 short ones open in 0.25 s, the longest takes 3 ms. 200 in two seconds: no frame lost, but 3 the very first time, probably while .NET makes its code ready. Music begins after 0.05 s | Ogg as it is. **Before release:** try `PublishReadyToRun`, against such first times |
 | 12 | The crowded fight | 12 bursts, 2,000 bits, 8 lights: no frame lost; nor with 24, 8,000 and 16. *With plain bits: the effects aren't built yet* | The numbers of part 6 stay; again with the real effects |
 
-**Packed so far:** only what these tests need, 1.8 GB in `airaider-data/v6-packs-proof`; every packed file was compared with its source, and packing again adds nothing. The whole game: [tools/media/README.md](../../v6/tools/media/README.md).
+**Packed for these tests:** only what they need (`tools/media/proof.txt`), 1.8 GB; every packed file was compared with its source, and packing again added nothing. Deleted on 2 January for its room; `tools/media/measure.sh` says how to pack it again. The whole game: [tools/media/README.md](../../v6/tools/media/README.md).
 
 ## 8. Holes
 

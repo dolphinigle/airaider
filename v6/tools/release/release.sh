@@ -71,7 +71,7 @@ else
   # They lie on this disk once, however many builds have them (cp -l): the packer gives a pack that changes a file of its own.
   dotnet build tools/media/Packer -c Release -v q -clp:NoSummary 9>&-
   packs=/mnt/work/airaider/airaider-data/v6-packs; mkdir -p "$packs"
-  dotnet .build/bin/Packer/release/Misfits.Packer.dll pack tools/media/sets.json "$packs" --only tools/release/packs.txt "$@" 9>&-
+  dotnet .build/bin/Packer/release/Misfits.Packer.dll pack tools/media/sets.json "$packs" --only tools/release/packs.txt --all-said "$@" 9>&-
   for system in windows linux; do cp -r content "$made/$system/content"; mkdir "$made/$system/packs"; cp -l "$packs"/* "$made/$system/packs"; done
   # Without a screen: Godot shows some faults in a window even when it runs headless.
   # A new company is different every time, so several are founded; each needs its pictures and its music from the packs.
