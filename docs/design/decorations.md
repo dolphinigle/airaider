@@ -1,6 +1,6 @@
 # Decorations: the core document (v6)
 
-**For the implementor, and for whoever thinks up a new one ([What makes sense](#what-makes-sense-choosing-one)).** The list, the pictures and the wall slot are accepted (2026-12-29, the designer, D-1103 points 3786, 3790, 3794). 161 decorations, one for every goal and every achievement. They are for looks only. See them move: [Fort decorations](https://claude.ai/artifact/WeaVgrgmcYryWr7Vz4wqBi). How they were made: [E-0740](../../experiments/E-0740-fort-decorations-for-v6-the-art-style-then-one-for-every-goa/README.md).
+**For the implementor, and for whoever thinks up a new one ([What makes sense](#what-makes-sense-choosing-one)).** The list, the pictures and the wall slot are accepted (2026-12-29, the designer, D-1103 points 3786, 3790, 3794). 169 decorations, one for every goal and every achievement. They are for looks only. See them move: [Fort decorations](https://claude.ai/artifact/WeaVgrgmcYryWr7Vz4wqBi). How they were made: [E-0740](../../experiments/E-0740-fort-decorations-for-v6-the-art-style-then-one-for-every-goa/README.md).
 
 **The files:** the assets repo's `v6/decorations/` (linked in every folder): `<id>.webp` and `decorations.json`, one line a decoration. Never typed in twice: names, texts, places and effects come from that file.
 
@@ -138,11 +138,11 @@ Read this before thinking up a decoration, then show the designer the concept, o
 4. `draw.sh`, then `finish.py cut`, `look`, `points`, for a wheel, a pendulum or the like `layers.py` (the part is drawn alone, seen exactly from the front), then `export.py`, which writes the game's files, and E-0744 `export.py deco` for `effects.json`. Never edit those by hand.
 5. What it should be: the part above.
 
-## All 161
+## All 169
 
 Written by E-0740 `doctable.py` from `decorations.json`; change it there. The names and the sentences are *Claude’s*, on the accepted list.
 
-### Goals: everyday things (56)
+### Goals: everyday things (62)
 
 | Won by | Decoration | What it is | Copies | Where |
 |---|---|---|---|---|
@@ -202,6 +202,12 @@ Written by E-0740 `doctable.py` from `decorations.json`; change it there. The na
 | Loved by all nine | Nine-Colored Flower | A great crystal flower with nine petals, each glowing in its own color. | one | room |
 | The first vacation | Potted Palm | A small palm tree with broad green leaves in a big pot painted blue and white. | unlimited | room, wall |
 | Old friends | Mailbox | A red wooden mailbox with a small round roof on a tall carved post, a brass flag at its side, letters sticking out of it. | unlimited | room, wall |
+| A real fighter | Lion Shield | A tall shield painted with a golden lion, on a wooden stand between two small torches. | unlimited | room, wall |
+| Battle items | Fire Arrows | A tall iron stand of long arrows, points up, small flames burning on their tips. | unlimited | room, wall |
+| More production | Spinning Wheel | A wooden spinning wheel with a basket of colored wool beside it. | one | room |
+| Production Tiles | Flower Ladder | A wooden ladder stand with a pot on every step, a different flower blooming in each. | unlimited | room, wall |
+| More recruits | Mug Tree | A tall wooden post with painted mugs hanging from its pegs, all different, a candle burning on top. | unlimited | room, wall |
+| Learning a skill | Old Book Stand | A big old book lying open on a tall carved stand, a candle burning on each side. | unlimited | room, wall |
 
 ### Enemies: a thing in that enemy’s own style (38)
 
