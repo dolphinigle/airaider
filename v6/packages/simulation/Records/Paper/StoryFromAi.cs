@@ -36,11 +36,13 @@ public sealed record StoryDealt(Key<Event> Event, int Number, Seq<PlayerTold> Pe
         RecordNumbers numbers = reading.The<RecordNumbers>();
         return new(
             story.Event, story.Story,
-            [.. from one in new[] { (Part: StoryPart.A, Who: story.A), (StoryPart.B, story.B) } where one.Who is not null select new PlayerTold(one.Part, reading.Describe(one.Who!.Value))],
+            [.. Told(StoryPart.A, story.A), .. Told(StoryPart.B, story.B)],
             story.C is { } child ? reading.GivenNameOf(child) : null,
             story.Did.Select(deed => deed.Says).ToSeq(), story.With,
             remark is null ? null : new(reading.Describe(remark.By), remark.Moment),
             SpokenWords.Ways(reading), numbers.LongestTitle, numbers.LongestStory, numbers.LongestComment);
+
+        IEnumerable<PlayerTold> Told(StoryPart part, Id<Unit>? who) => who is { } unit ? [new(part, reading.Describe(unit))] : [];
     }
 
     /// <summary>A title without its text, or the other way round, would be two stories in one: then the written one stays.</summary>

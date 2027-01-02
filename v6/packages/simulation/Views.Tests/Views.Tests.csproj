@@ -5,6 +5,7 @@
     <ProjectReference Include="../Calendar/Calendar.csproj" />
     <ProjectReference Include="../Captives/Captives.csproj" />
     <ProjectReference Include="../Core/Core.csproj" />
+    <ProjectReference Include="../Epithets/Epithets.csproj" />
     <ProjectReference Include="../Events/Events.csproj" />
     <ProjectReference Include="../Factions/Factions.csproj" />
     <ProjectReference Include="../Fight/Fight.csproj" />

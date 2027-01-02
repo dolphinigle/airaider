@@ -29,9 +29,15 @@ public static class Lives
         return game.IsInThePaper(told);
     }
 
-    /// <summary>They have this epithet and no other, and are called so.</summary>
+    /// <summary>They get this epithet too, and are called so.</summary>
     public static void IsCalled(this TestGame game, Id<Unit> unit, Key<Epithet> epithet, string nickname) =>
-        game.Do(change => change.Put(EpithetState.Earned, unit, new([new(epithet, change.Now.Week(), new NicknameFromAi(nickname))], Picked: null)));
+        game.Do(change => change.Put(EpithetState.Earned, unit, new([.. change.Now.OwnEpithetsOf(unit).All, new(epithet, change.Now.Week(), new NicknameFromAi(nickname))], Picked: null)));
+
+    /// <summary>The company has made them before.</summary>
+    public static void HasMade(this TestGame game, params string[] goods) => game.Do(change =>
+    {
+        foreach (string good in goods) change.Put(WorkState.Firsts, new(good), new(change.Now.Week()));
+    });
 
     /// <summary>They worked there this week, and one of this good was made.</summary>
     public static void Made(this TestGame game, Key<BuildingKind> at, Key<Good> good, params Id<Unit>[] hands) => game.Do(change => change.Put(WorkState.Done, at, new(

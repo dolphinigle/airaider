@@ -13,7 +13,8 @@ public sealed class EpithetsOfOneTests
     public void OneIsChosenAndTheNewestComesBack()
     {
         TestGame game = FullFort.New();
-        Id<Unit> who = game.Now.Mercs().First(merc => game.Now.EpithetsOf(merc).Count > 1);
+        Id<Unit> who = game.Now.Mercs()[0];
+        foreach (Epithet epithet in game.Now.Defs<Epithet>().Take(3)) game.IsCalled(who, epithet.Key, $"{epithet.Key}");
         EpithetsView before = game.Now.EpithetsView(who);
         Assert.Null(before.Newest);
         Assert.Equal([before.All[0]], before.All.Where(one => one.IsShown));

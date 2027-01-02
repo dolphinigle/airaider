@@ -95,12 +95,16 @@ public sealed class MarketTests
     }
 
     [Fact]
-    public void ItsNextTierSaysHowManyGoodsItBrings()
+    public void ItsNextTierSaysHowManyGoodsTheCompanyKnowsItBrings()
     {
+        Assert.All(_game.Now.UpgradesView(Market).Tiers, tier => Assert.Null(tier.Brings));
+        _game.HasMade("coal", "meal");
+        _game.NextWeek();
         Seq<TierView> tiers = _game.Now.UpgradesView(Market).Tiers;
         Assert.Equal([2], tiers.Where(tier => tier.Brings is not null).Select(tier => tier.Tier));
         int known = _game.Now.Defs<Good>().Count(good => _game.Now.IsStocked(good.Key));
-        _game.Must(tiers[1].Raise!.Does!);
+        _game.Hold([.. _game.Now.Defs<Good>().Select(good => (good.Key.Name, 1000.0))]);
+        _game.Must(new RaiseTier(Market));
         Assert.Equal(Line.Of("fort-page/inside/more-goods", ("goods", Amount.Of(_game.Now.Defs<Good>().Count(good => _game.Now.IsStocked(good.Key)) - known))), tiers[1].Brings);
     }
 

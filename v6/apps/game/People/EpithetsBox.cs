@@ -16,15 +16,20 @@ internal static partial class EpithetsBox
     public static void Open(KitTools kit, OpenThings open, EpithetsView view, Action<Command> does)
     {
         CarvedBox box = Dialog.Box(kit, Line.Of("people/epithets/title"), DialogSize.Question, About.PersonOrName, Mood.Everyday, open.CloseTop);
-        ScrollList list = new(kit, RowHigh, () => new Row(kit, command =>
-        {
-            open.CloseTop();
-            does(command);
-        }), (row, at) => ((Row)row).Show(at == 0 ? null : view.All[at - 1], at == 0 ? view.Newest : view.All[at - 1].Shows), Line.Of("people/epithets/title")) { Gap = Gap };
+        ScrollList list = new(kit, RowHigh, () => new Row(kit, Wear), Fill, Line.Of("people/epithets/title")) { Gap = Gap };
         list.CustomMinimumSize = new(0, Math.Min(view.All.Count + 1, MostAtOnce) * (RowHigh + Gap) - Gap);
         box.Inside.AddChild(list);
         open.Open(box, Layer.Popup);
         list.Show(view.All.Count + 1);
+
+        void Wear(Command command)
+        {
+            open.CloseTop();
+            does(command);
+        }
+
+        // The first is no epithet of its own: always the newest one.
+        void Fill(Control row, int at) => ((Row)row).Show(at == 0 ? null : view.All[at - 1], at == 0 ? view.Newest : view.All[at - 1].Shows);
     }
 
     /// <summary>What they would be called, what they did for it, and when.</summary>

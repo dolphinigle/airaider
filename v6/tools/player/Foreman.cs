@@ -37,7 +37,7 @@ internal sealed class Foreman(Hands hands, Purse purse)
             let missing = Amount.Zero - LeftAfterAWeek(what)
             where missing > Amount.Zero && Now.WhyNotSold(good.Key) is null
             orderby good.Tier
-            select new Price(what, missing.ToWhole() + Amount.Of(1))).ToSeq();
+            select new Price(what, Amount.Of(missing.Whole + 1))).ToSeq();
         if (short_.Count == 0) return;
         if (Now.StallShutsIn() is not null) hands.Do(new StockUp(short_));
         else foreach (Price one in short_) purse.Buy(new BuyGoods([one]));

@@ -8,7 +8,7 @@ using Misfits.Game.Sound;
 namespace Misfits.Game.Screens.Options;
 
 /// <summary>The credits: who made the music, the sounds, the fonts and the engine, each with its page on the web and, where the licence asks for it, its whole text.</summary>
-internal sealed class CreditsBox(KitTools kit, OpenThings open, Func<IReadOnlyList<Recording>> music)
+internal sealed partial class CreditsBox(KitTools kit, OpenThings open, Func<IReadOnlyList<Recording>> music)
 {
     private const float RowHigh = 62, ListHigh = 620;
 

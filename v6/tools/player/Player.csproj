@@ -11,6 +11,7 @@
     <ProjectReference Include="../../packages/simulation/Core/Core.csproj" />
     <ProjectReference Include="../../packages/simulation/Events/Events.csproj" />
     <ProjectReference Include="../../packages/simulation/Factions/Factions.csproj" />
+    <ProjectReference Include="../../packages/simulation/Fight/Fight.csproj" />
     <ProjectReference Include="../../packages/simulation/Finds/Finds.csproj" />
     <ProjectReference Include="../../packages/simulation/Fort/Fort.csproj" />
     <ProjectReference Include="../../packages/simulation/Items/Items.csproj" />

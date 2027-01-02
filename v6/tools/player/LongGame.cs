@@ -9,7 +9,6 @@ using Misfits.Session;
 using Misfits.Stock;
 using Misfits.Units;
 using Misfits.Week;
-using Misfits.Work;
 
 namespace Misfits.Player;
 
@@ -31,7 +30,7 @@ internal sealed class LongGame : IDisposable
         (_rules, _place, _profile, _reached, _random) = (rules, place, profile, reached, new(seed));
         GameState start = rules.Start((ulong)seed);
         // While it is chosen it lies on no disk, as in the app.
-        foreach (Command command in new Command[] { new NewCompany(new([], [], null)), new Begin() })
+        foreach (Command command in new Command[] { new NewCompany(PlayedBefore.Nothing), new Begin() })
         {
             Result done = rules.Apply(rules.Read(start), command);
             if (done.Refused is { } no) throw new InvalidOperationException($"No company can begin: {no.Why.Key}");
@@ -85,7 +84,7 @@ internal sealed class LongGame : IDisposable
     private void Say()
     {
         Reading now = _session.Reading;
-        Console.WriteLine($"{now.CompanyName()}, year {now.Year(now.Week() - 1)}: {now.Mercs().Count} mercs, {now.Thralls().Count} thralls, {now.Captives().Count} captives, {now.Held(Holdings.Gold).ToWhole()} gold, "
+        Console.WriteLine($"{now.CompanyName()}, year {now.Year(now.Week() - 1)}: {now.Mercs().Count} mercs, {now.Thralls().Count} thralls, {now.Captives().Count} captives, {now.Held(Holdings.Gold).Whole} gold, "
             + $"{now.TierNow().Key}, {now.Defs<Goal>().Count(goal => now.IsDone(goal.Key))} goals done; {_tally.Said()}");
         _tally.Clear();
     }

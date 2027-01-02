@@ -1,5 +1,6 @@
 using Misfits.Core;
 using Misfits.Events;
+using Misfits.Fight;
 using Misfits.Fort;
 using Misfits.Prestige;
 using Misfits.Quests;

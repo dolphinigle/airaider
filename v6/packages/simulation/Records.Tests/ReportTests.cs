@@ -156,13 +156,15 @@ public sealed class ReportTests
     [Fact]
     public void AFewSaySomethingOfANewTierButNotOfTheFirst()
     {
-        Key<Tier>[] tiers = [.. _game.Now.Defs<Tier>().OrderBy(tier => tier.Order).Select(tier => tier.Key)];
-        Tell(new TierReached(tiers[0]));
+        Key<Tier> first = TierOf(1), second = TierOf(2);
+        Tell(new TierReached(first));
         Assert.Empty(Close().AtNewTier);
-        Tell(new TierReached(tiers[1]));
+        Tell(new TierReached(second));
         Seq<Remark> said = Close().AtNewTier;
         Assert.Equal([_ann, _bob, _cid], said.Select(one => one.By).Order());
         Assert.All(said, one => Assert.Equal("prestige/tier-2", one.Moment.Name));
+
+        Key<Tier> TierOf(int order) => _game.Now.Defs<Tier>().Single(tier => tier.Order == order).Key;
     }
 
     private void Tell(params Fact[] facts) => _game.Do(change =>

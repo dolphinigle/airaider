@@ -44,7 +44,7 @@ internal sealed class Mason(Hands hands, Purse purse)
         from kind in Now.Defs<BuildingKind>()
         let stands = Now.Standing(kind.Key) is not null
         where !stands || Now.MayGetRoom(kind.Key)
-        let free = Now.PlacesFor(kind.Key).Where(where => Now.BuildingAt(where) is null).ToSeq()
+        let free = Now.PlacesFor(kind.Key).Where(at => Now.BuildingAt(at) is null).ToSeq()
         where free.Count > 0
         select (kind.Key, stands ? (Command)new AddRoom(kind.Key, free[0]) : new Build(kind.Key, free[0]));
 

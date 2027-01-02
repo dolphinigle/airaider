@@ -4,6 +4,7 @@ using Misfits.Game.Fort;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
+using Misfits.Game.Pictures;
 using Misfits.Game.Screens;
 using Misfits.Game.Screens.Options;
 using Misfits.Views;
