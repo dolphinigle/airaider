@@ -439,7 +439,7 @@ What surely follows from what the player did or the week brought: a building sta
 
 ### How events are made now (E-0553)
 
-**A dragon man's body has small scales, the chest too; never human skin, and never belly plates** (wide bands across the belly; D-1103 points 4625, 4626). The words in `art_lean.py` give small scales. No finished picture is drawn again for this without the designer's word.
+**A dragon man's body is scaled, the chest too; never human skin, and never belly plates** (D-1103 points 4625, 4626). No finished picture is drawn again for this without the designer's word.
 
 **One picture belongs to one event, never to two** (D-1103 point 2877; the designer: "we NEVER use one image for two events"). When an event is needed for the other kind of unit (a merc's for a thrall, or the other way), write a new event: other stories, its own picture.
 
