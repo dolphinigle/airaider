@@ -8,7 +8,7 @@
 |---|---|---|
 | **Banner** | Large, over the running scene: woodcut figures moving behind a plate of its own. Gone by itself after about three seconds | the big moments |
 | **Animated popup** | A popup with facts and a button, whose pictures move | a moment with something to read or choose |
-| **Toast** | A small banner that pops up, says one thing and goes by itself. Nothing to press | a small happy moment |
+| **Toast** | A small banner by the same system as the quest's banners: woodcut figures moving behind a plate of its own, two lines of words, a sound. Goes by itself. Nothing to press | a small happy moment |
 | **Plain note** | One short line of text on a paper card, as built (`Kit/Layers/Toasts.cs`) | a fact with no place on the open screen ("A thrall has no bed"), never a celebration |
 
 *Claude's test:* does the player have to read or choose something? **Popup.** If not: is it one of the rare great steps of the game? **Banner.** Otherwise a **toast.**
@@ -28,13 +28,15 @@
 
 ## The toast
 
+**This is the concept for EVERY toast in the game, accepted by the designer** (4631: "pls remember this as the concept for TOATS in the game"). The sample to copy: https://claude.ai/artifact/7sfK2mGwXrdPkurULoYCaj
+
 **The look: the quest's and combat's banner system, smaller** (4630: "pls use the same banner system like the quest /combat"). Everything in [banners.md](banners.md) holds: woodcut figures cut out of paper move behind a plate of its own, live words in Grenze, a row of data for the same player. A sign on chains with a face in a ring and a spinning medal was refused as "terrible". *The details below are Claude's.*
 
 - **Size and place:** about three quarters of a quest banner (plate 610 wide on a page 1600 wide), its middle about 255 from the top; the plain notes stay at the lower right.
 - **Two lines:** the name large, the deed small: "Once Upon a Time" over "Anna struck down the Dragon".
 - **One plate and one set of figures for each kind:** an achievement an oak board of honour with a bronze rim and medals, a golden cup lifted behind it by partying people (those of Quest Complete, by lot; who earned it stands beside the cup), fireworks, flying stars.
-- **Time:** as the quest's: 3.4 s, everything fades together from 2.85 s.
-- **Sound:** of the thing itself: cheering, a firework.
+- **Time:** an achievement stays 5.6 s, fading together from 5.05 s (4631: "should stay longer though for achievement"); something always moves while it stands. Other toasts 3.4 s, as the quest's.
+- **Every toast has a sound, clearly heard** (4631: "definitely need sound effect"). An achievement: a bell as the plate opens, a short horn, a cheering crowd, fireworks with each burst.
 - **It never stops anybody:** no darkening, no click needed, the mouse goes through it. Nothing is said only here: the achievement stands in its list, the person in the Roster.
 - **Several at once** become one: five hired are "5 new mercs" with their faces in a row. Two kinds come one after the other, at most three; the rest only stands in its list.
 - **When it waits:** never over a banner, a popup, the report or a quest; it comes when the player is back on a page.

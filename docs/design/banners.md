@@ -52,4 +52,6 @@ Records: [E-0791](../../experiments/E-0791-the-quest-s-big-banners-as-one-set-co
 
 ## Other uses
 
+**Every toast is a small banner of this system** (4630, 4631): [moments.md](moments.md), "The toast".
+
 **Which moment gets a banner, an animated popup or a small toast: [moments.md](moments.md)** (4489). Outside quests only a new Prestige tier gets a large banner so far. Several at once become one banner with a list, never a row of banners to wait for. The titles' player lives in `Playback/Titles`: folder 1 decides where it moves when a second screen needs it.
