@@ -18,9 +18,9 @@ The designer's settled counts, about 607,000 lines for 377 voices and genders, a
 |---|---|---|---|---|
 | 1 | clicks to 10, 22 quest moments to 10 | click, quest1, quest2 | `g1` | **in `final/` (1 January):** 68,991 lines, $165 |
 | 2 | at a curio by skill: likely, risky, worked, failed, five each | check1 to check4 | `g2` | **in `final/` (2 January):** 158,340 lines, $343 |
-| 3 | a fight starts, each of 36 enemies, to 10 | foes1 to foes3 | `g3`, unit airaider-lines-all (`groups.sh` runs 3 to 5 in a row; lanes in `raw/lanes`), log `raw/g3.log` | running |
-| 4 | quest mods 3, general shouts to 20, five a kind of land, buildings 2, 12 week moments to 10 | mods1, mods2, land, building, week10 | `g4` | pilot `p24` |
-| 5 | one shout for each of the 360 locations | at1 to at4 | `g5` | pilot `p5` |
+| 3 | a fight starts, each of 36 enemies, to 10 | foes1 to foes3 | `g3` | **in `final/` (2 January):** 95,004 lines, $156 |
+| 4 | quest mods 3, general shouts to 20, five a kind of land, buildings 2, 12 week moments to 10 | mods1, mods2, land, building, week10 | `g4` | written and read, $451; goes into `final/` after group 3 |
+| 5 | one shout for each of the 360 locations | at1 to at4 | `g5`, unit airaider-lines-all, log `raw/g5.log` | running; stops at the dollars in `raw/g5/dollars` ($1,550 for everything: the designer, 2 January) |
 | 6 | one line for each single boss | not made | | **no** (the designer, 2 January 2027, D-1103 point 4423) |
 
 - **To go on with a group:** `systemd-run --user --unit=airaider-lines-gN --nice=19 --working-directory=$PWD bash -c "python3 -u talk.py gN PACKS --lanes 14 >> raw/gN.log 2>&1"`. Lines of a pilot count: copy its `raw/pNN/*.jsonl`, `read/` and `talk/` into `raw/gN` first.
@@ -51,6 +51,14 @@ The designer's settled counts, about 607,000 lines for 377 voices and genders, a
 1. `lines.py`: a title that begins with `check/` is its own key (`check/cooking/likely`), so the 84 need no row by hand in `names/moments.json`. They have expressions (E-0754), no clip of their own. The same will hold for `leave/` and `building/` (groups 4 and 5).
 2. `OnTheRoad.cs` `Before`, `case CheckRoom`: with the walker's chance as the player saw it, `check/<skill>/likely` from 60% on, else `check/<skill>/risky`. Draw between this and the older `curio/thing` or `curio/person`, half and half *(Claude's)*.
 3. `OfCheck`: first what the one who tried says, `check/<skill>/worked` or `/failed`; the comment there that says no lines exist goes. A wound (`moments.Hurt`) before it.
+
+### Group 3, 2 January 2027: 95,004 lines as a fight starts, no older line changed
+
+- Seven more for each of the 36 enemies, so ten a set; the general boss lines stay three. Most are said to the enemy or about them, and none knows how the fight will go.
+- Opus low failed 2.7% of 109,466 (1.3% a thought the voice had already, 0.7% a stated fact, 0.1% the voice); all were written again. Planted nonsense seen: 789 of 791; another voice's line 444 of 711. Claude read 60 by chance and changed none. At most 17 of 196 voices begin with the same four words against one enemy.
+- $156 by the CLI's prices, $0.0015 a line, two and a half hours at 8 lanes.
+
+**What folder 1 does:** nothing but run the converter (`lines.py`) again: the 36 moments `foes/<enemy>` keep their keys and have ten lines, each with its expression.
 
 ## Question
 

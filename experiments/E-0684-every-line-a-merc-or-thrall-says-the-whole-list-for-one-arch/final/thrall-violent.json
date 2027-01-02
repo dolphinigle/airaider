@@ -731,432 +731,936 @@
 "man": [
 "Off the road! Or bleed on it.",
 "Outlaws. I grew up with worse.",
-"Where's your boss? I'll start there."
+"Where's your boss? I'll start there.",
+"Try robbing me. Go on.",
+"I'll chase the first one who runs.",
+"Thieves throw dirt. Shut your eyes, then swing.",
+"Say the word. I'll break their arms.",
+"You like scaring travellers? Scare me.",
+"I'll ram that stolen purse down your gullet.",
+"Robbers make me spit. Let's get at them."
 ],
 "woman": [
 "Rob me? I'll have your teeth.",
 "Come here, road scum.",
-"I've been grabbed on roads. They lost fingers."
+"I've been grabbed on roads. They lost fingers.",
+"I bit a thief once. Tasted foul.",
+"Hands where I can break them, thieves!",
+"They want our purses? They'll get my fist.",
+"Nobody talks to them. We just hit.",
+"Outlaws. I want this over fast.",
+"Count your fingers, robbers. Count them now.",
+"A robber pulled my hair. I pulled harder."
 ]
 },
 "foes/Beasts": {
 "man": [
 "Let them jump. I'll catch one.",
 "Fur in my mouth again. Fine.",
-"Don't run from them. Make them run."
+"Don't run from them. Make them run.",
+"Here, beast! Look at me!",
+"Stay close. They'll drag off whoever's alone.",
+"Down! Get down, you brutes!",
+"I like beasts. They don't talk first.",
+"Show me your teeth. I've got mine.",
+"Hit the nose. Hit it hard.",
+"Don't you dare circle me."
 ],
 "woman": [
 "Growl at me. Go on. I'll growl louder.",
 "Go for the throat. They will.",
-"Come on! I'm hungry too!"
+"Come on! I'm hungry too!",
+"Back! Back, or I'll bite!",
+"People called me an animal. Let's see, then.",
+"I'll hold its jaws. You stab.",
+"Wild things don't scare me. Cages do.",
+"Grrr. That's right. Look here.",
+"Stop staring at it. Hit it!",
+"It wants my leg? It'll lose its snout."
 ]
 },
 "foes/Celestials": {
 "man": [
 "Put that damned light out!",
 "Judge me and lose your teeth.",
-"Wings break. I'll show you."
+"Wings break. I'll show you.",
+"Heaven never fed me. Get out of it!",
+"I'm not kneeling. Come and make me.",
+"Do angels bleed? I'm finding out.",
+"Fly off. Last warning.",
+"I'll drag you through the mud, angel.",
+"All that shining. It makes me want to punch.",
+"You call me wicked? I'll show you wicked."
 ],
 "woman": [
 "I'll pull those feathers out. All of them.",
 "Get down here!",
-"Priests swore you'd come for me. Good."
+"Priests swore you'd come for me. Good.",
+"Don't preach. Fight.",
+"I'm not sorry. Not for any of it.",
+"You want me to repent? Make me.",
+"Holy or not, you've got a throat.",
+"Keep your mercy. I'd only spit on it.",
+"Get that glow off my face!",
+"Stay up there, then. Cowards!"
 ]
 },
 "foes/Constructs": {
 "man": [
 "Can't bite metal. I've tried.",
 "Kick its legs out. Then stamp.",
-"Shut that clanking up!"
+"Shut that clanking up!",
+"Does it get tired? I don't.",
+"It doesn't flinch. I want it to flinch.",
+"Hit the joints. Keep hitting.",
+"Snarling won't work on these. So I'll hit.",
+"Knock one over. I'll keep it down.",
+"I'll beat that tin flat.",
+"Steam, springs, whatever's in there. I'm ripping it out."
 ],
 "woman": [
 "It won't even scream. I hate that.",
 "Rip its gears out!",
-"Metal. My knuckles will hurt for days."
+"Metal. My knuckles will hurt for days.",
+"Nobody in there? Then nobody to stop me.",
+"I'll twist its head till something snaps.",
+"Don't let that metal grip you. It won't tire.",
+"Smash it. Then smash the bits.",
+"Made to fight. Fine. So am I.",
+"I want blood. All they've got is oil.",
+"Bend, damn you!"
 ]
 },
 "foes/Cultists": {
 "man": [
 "Call your god. I'll hit him too.",
 "Fanatics. They won't run. Good.",
-"Speak up, you robed rats!"
+"Speak up, you robed rats!",
+"I'll tear that hood off you.",
+"They stare. I hate people who stare.",
+"Their sort came recruiting once. I threw a bench.",
+"Don't listen to them. Hit them.",
+"Grrr. Holy men.",
+"I've got no soul to steal, cultist. Just fists.",
+"Whatever you worship, it won't save your ribs."
 ],
 "woman": [
 "Shut up with that praying!",
 "Grab them by the robes. Pull hard.",
-"A priest tried calming me once. Broke his nose."
+"A priest tried calming me once. Broke his nose.",
+"They want to die. That makes me nervous.",
+"Touch me with your curses and I'll bite.",
+"I never bowed to anyone. Not to that, either.",
+"Dark faith? I'll show you dark.",
+"If they start a spell, break their fingers.",
+"Smells like a temple. I hate temples.",
+"I'll ring your skull like a temple bell."
 ]
 },
 "foes/Demons": {
 "man": [
 "Let me go first. I want a demon.",
 "Horned brutes. My hands are itching.",
-"Back below, or I'll throw you!"
+"Back below, or I'll throw you!",
+"Demon! Over here! Me!",
+"People called me one of you. Prove it.",
+"I'll hang off those horns till you drop.",
+"Is that all hell sent?",
+"Look at me when you growl, demon.",
+"My heart's banging. I like it.",
+"I'll bite a demon. I don't care."
 ],
 "woman": [
 "Finally. I don't have to hold back.",
 "Snarl at me, demon. I'll snarl back.",
-"Don't anybody pull me off these demons."
+"Don't anybody pull me off these demons.",
+"They told me to be gentle. Not today.",
+"Come up from below, did you? Big mistake.",
+"I'll snap a horn and stick you with it.",
+"Demons don't scare me. Quiet people do.",
+"Kick the knees. Even demons have knees.",
+"If I go wild, stay clear of me.",
+"I'll spit in your eye, demon."
 ]
 },
 "foes/Devils": {
 "man": [
 "Keep your deal. I want your teeth.",
 "Contract? I'll stuff it down your throat.",
-"Talk to me and I swing."
+"Talk to me and I swing.",
+"Don't call me friend. I'll break your jaw.",
+"I can't read your paper. I can tear it.",
+"They'll say something nice. Then they'll stab you.",
+"Nobody bargains. Anybody bargains, I hit them too.",
+"A polite voice sold me once. Never again.",
+"You want my soul? Come and grab it.",
+"Say my name, devil, and I'll rip your tongue out."
 ],
 "woman": [
 "No bargains. I just want to hurt you.",
 "Hit them before they finish a sentence.",
-"Your horns. That's all I want, devils."
+"Your horns. That's all I want, devils.",
+"Sweet talk makes my fists close.",
+"I'd sooner lick the floor than sign.",
+"Which of you talks the most? You're first.",
+"Stuff your ears. I'll do the shouting.",
+"You can't charm me. Better ones have tried.",
+"No handshake. I'd take the hand off.",
+"Grrr. That's my answer."
 ]
 },
 "foes/Dragons": {
 "man": [
 "Breathe in. I'll punch your throat shut.",
 "I hate waiting. Burn something already!",
-"Scales come off. I'll find the edge."
+"Scales come off. I'll find the edge.",
+"Dragon! Pick on me!",
+"Spread out. Don't all burn at once.",
+"I'll kick the little ones out of the way.",
+"Get that tail away from me.",
+"Bite its tongue. I would.",
+"It's only a lizard. Hit it!",
+"My hands are sweating. Damn dragons. Let's go!"
 ],
 "woman": [
 "I want its eyes. You take the legs.",
 "I've been burnt before. It made me angrier.",
-"Give me a leg up. I'm biting that neck."
+"Give me a leg up. I'm biting that neck.",
+"Spit fire at me. I'll spit back.",
+"Scaly little rats. I'll stamp on you.",
+"The belly's soft. Get me under there.",
+"Don't freeze up. Move, or you'll cook!",
+"One dragon tooth. I want one.",
+"Roar at somebody else. I'm not moving.",
+"Claws? I've got nails."
 ]
 },
 "foes/Eldritch": {
 "man": [
 "What is that? I'm hitting it anyway.",
 "I'll tie you in knots. Then I'll pull.",
-"Make it stop wriggling! I'll make it stop!"
+"Make it stop wriggling! I'll make it stop!",
+"Don't look at it. Just swing.",
+"My head's splitting. Somebody's paying for that.",
+"That's too many eyes. I'll close some.",
+"It's slimy. I'll use my nails.",
+"I'm scared of it. So I'll hit harder.",
+"Go back where you crawled from!",
+"I'll pull those feelers out by the root."
 ],
 "woman": [
 "Thumbs in the eyes. Every last one.",
 "Touch me with that and I'll rip it off.",
-"Blink, damn you! All of you!"
+"Blink, damn you! All of you!",
+"Ugh. Kill it. Kill it now.",
+"I'll stamp on every arm it's got.",
+"If I start screaming, let me. I'll still fight.",
+"Does it have a neck? I need a neck.",
+"It's whispering. I'll rip its tongue out.",
+"Which end bites? Tell me!",
+"Grrr... It doesn't even care."
 ]
 },
 "foes/Ensorcelled thralls": {
 "man": [
 "Find me that enchanter. I'll use my hands.",
 "Hitting them feels wrong. I hate that.",
-"Nobody gets inside my head like that."
+"Nobody gets inside my head like that.",
+"I'll knock them flat. Nobody kills them.",
+"I'm told who to fight too. Not like this.",
+"Look at me! You in there?",
+"Whoever did this, I'll break their hands.",
+"I don't want this fight. First time ever.",
+"Those empty eyes. I can't stand them.",
+"I'll pin their arms. Somebody slap them awake."
 ],
 "woman": [
 "Get angry, damn you! Throw it off!",
 "They didn't pick this. Break legs, not necks.",
-"There's no anger in them. Makes me sick."
+"There's no anger in them. Makes me sick.",
+"Keep them off me. I hit too hard.",
+"I've got a cell. I've still got my head.",
+"Fight it! Scream! Do something!",
+"I'd sooner be beaten than be like that.",
+"They can't even swear at us. It's horrible.",
+"My fists won't close. Not on these people.",
+"I'll shout in their ears till they hear me."
 ]
 },
 "foes/Fae": {
 "man": [
 "They trip you and laugh. I know that sort.",
 "Too pretty. I'll fix that.",
-"A trick got me caught once. Grrr."
+"A trick got me caught once. Grrr.",
+"Fairies. Swat them.",
+"Stand still, you little pests!",
+"I don't play. I never did.",
+"You put spells on people for fun? Come here.",
+"I hate being made a fool. Hit them.",
+"That one's too quick. Corner it for me.",
+"Dance round me, fairy. I'll stamp on your toes."
 ],
 "woman": [
 "No games. I just hit.",
 "Pretty girls laughed at me once. Only once.",
-"I'll take the big ones. Stamp on the rest."
+"I'll take the big ones. Stamp on the rest.",
+"Touch my hair, fairy, and you lose a hand.",
+"Beautiful. So what? Beautiful things break.",
+"You're crueller than me. And they lock me up.",
+"What's the trick? Tell me, or I'll start swinging.",
+"Don't trust anything that smiles like that.",
+"Your queen can have my fist.",
+"They called me ugly tempered. I am. Ask them."
 ]
 },
 "foes/Gargoyles": {
 "man": [
 "I've punched walls. I'll punch you.",
 "Push them over! They'll smash.",
-"I want gravel. Nothing but gravel."
+"I want gravel. Nothing but gravel.",
+"Get down off your perch!",
+"I'll crack you right down the middle.",
+"Statues should keep still. I'll make them.",
+"My fists are ready. Stone or not.",
+"Mind your feet. They'll crush them.",
+"Don't stare at me, rock face.",
+"I broke rocks for years. I know how."
 ],
 "woman": [
 "I'll have your stone head off.",
 "Stone. Good. I needn't hold back.",
-"I kicked a statue once. Broke my toe."
+"I kicked a statue once. Broke my toe.",
+"Can't bite that. Damn it!",
+"Those things watched me from a temple roof once.",
+"Ugly lump. Come here and crumble.",
+"It can't feel me. I'll hit till it does.",
+"Get a rope on it. I'll pull.",
+"I'll put you back on the ground. In bits.",
+"Grind them down. I've got all day."
 ]
 },
 "foes/Ghosts": {
 "man": [
 "If you're somebody I killed, line up.",
 "My fist had better land on something.",
-"Stop wailing and get solid!"
+"Stop wailing and get solid!",
+"Dead once. I'll do it again.",
+"I don't like cold things near my neck.",
+"Ghosts! Come out of the walls and fight!",
+"I can't smell them. I don't like it.",
+"Swing anyway. Something might stick.",
+"My hair's up. Somebody hit something.",
+"You're dead. Why are you still angry?"
 ],
 "woman": [
 "How do I hit that?",
 "Enough wailing! Shut it!",
-"Don't you go through me. Don't you dare."
+"Don't you go through me. Don't you dare.",
+"I see right through you. I'm still coming.",
+"Is that one crying? Make it stop.",
+"Dead people should be quiet.",
+"Don't breathe them in. Spit if you do.",
+"Grrr. It isn't even scared of me.",
+"Who killed you? I'd have done it properly.",
+"I want warm blood. Not this."
 ]
 },
 "foes/Golems": {
 "man": [
 "It never gets angry? Then what's it for?",
 "Don't you loom over me!",
-"Scratch those runes off. I'll climb up."
+"Scratch those runes off. I'll climb up.",
+"Chop its feet. Let it drop.",
+"Who made this thing? I'll break them next.",
+"Big lump. I've fought bigger walls.",
+"When it falls, get clear. Then hit it.",
+"It doesn't know me. It'll know me soon.",
+"Golem! Turn your fat head!",
+"It just obeys. I had to be beaten first."
 ],
 "woman": [
 "Fall down, damn you!",
 "I can hit this all day. Good.",
-"You were told to hit me? Then hit me!"
+"You were told to hit me? Then hit me!",
+"Get me up on its shoulders.",
+"Dig the eyes out. See if it stops.",
+"It won't get tired. So finish it fast.",
+"Somebody trip it. I'll do the head.",
+"No shouting, no temper. It's wrong.",
+"Big things always think I'll run.",
+"Somebody carved you to obey. I'll carve you worse."
 ]
 },
 "foes/Greenskins": {
 "man": [
 "Shove me, orc. Go on, shove me!",
 "I'll throw a goblin at the orcs.",
-"Now that's a brawl. Let me in!"
+"Now that's a brawl. Let me in!",
+"Orcs! Finally, somebody who hits back!",
+"I'll headbutt the first orc I reach.",
+"Punch me, greenskin. I'll give it back double.",
+"Bite an orc. It shuts them up.",
+"Ha! Look at all those jaws to break.",
+"I fought an orc for bread once. I ate.",
+"Spit out your teeth, orc. I'll wait."
 ],
 "woman": [
 "Yell at me! I'll yell back!",
 "Which one's loudest? That one's mine.",
-"Goblins, don't you grab my ankles."
+"Goblins, don't you grab my ankles.",
+"Move over. I want the middle.",
+"An orc broke my nose once. I want another go.",
+"No rules, greenskins. Good.",
+"I'll take a tusk home. Maybe two.",
+"Let them come. I've been shut up too long.",
+"I'll swing a goblin by the ears.",
+"My cheeks are hot. I want that orc now."
 ]
 },
 "foes/Inquisitors": {
 "man": [
 "Point that finger. I'll bite it off.",
 "Your sort said I was cursed. Say it!",
-"Holy, are you? Bleed, then."
+"Holy, are you? Bleed, then.",
+"Guilty. Yes. Now come and get me.",
+"Hunters. You've never hunted me.",
+"They tie people up first. Don't let them.",
+"I spat on an inquisitor once. I'd do it again.",
+"Stop preaching or I'll stop your breath!",
+"You like hearing people scream? Scream yourself.",
+"Burn your own damn books."
 ],
 "woman": [
 "They burnt a woman I knew. Move aside.",
 "Bring a torch near me. You'll eat it.",
-"Tell me to kneel. Go on."
+"Tell me to kneel. Go on.",
+"Witch? Say that to my fist.",
+"They came for the angry girls first. Always.",
+"I've got nothing to confess. I've got knuckles.",
+"Break their hands. No more signing warrants.",
+"You're so clean. I'll fix that.",
+"I'd sooner choke than say sorry to an inquisitor.",
+"Call me wicked again. I'll ram that sermon back in."
 ]
 },
 "foes/Insects": {
 "man": [
 "Get it on its back. I'll stamp.",
 "Quit clicking at me, bug!",
-"Where's the soft bit? Show me."
+"Where's the soft bit? Show me.",
+"Big bugs. Big mess.",
+"I can hear it chewing. I'll break those jaws.",
+"Don't just stand there shuddering. Stamp!",
+"I ate beetles once. I was starving. Come here.",
+"Hit it till it stops twitching.",
+"I'll wear your shell for a hat, bug.",
+"Bugs don't scream. I'll scream for them."
 ],
 "woman": [
 "Crack it open!",
 "Put that leg near me. I'll snap it.",
-"I squash your sort in my cell. Come here."
+"I squash your sort in my cell. Come here.",
+"Stab it from under. Be quick.",
+"Sting me. I'll tear the sting out.",
+"Spiders. I want a big boot.",
+"Which one's the mother? I want her.",
+"I hate how they move. Make them stop.",
+"Rip the feelers off. They'll go blind.",
+"Spit your poison, bug! Go on!"
 ]
 },
 "foes/Mermen": {
 "man": [
 "I'll scrape those scales off with my nails.",
 "You stink of sea. Come closer.",
-"I'll nail you up to dry, fish."
+"I'll nail you up to dry, fish.",
+"Gills. I'll stick my fingers in.",
+"Fish with fists. Good. I'm bored of bread.",
+"I hate the sea. I hate you too.",
+"Flap at me again, fish. I dare you.",
+"I'll stuff sand down your gills.",
+"I'll tie your fins in a knot.",
+"Fish eyes. I can't tell where they're looking."
 ],
 "woman": [
 "Grab a fin and twist.",
 "Somebody held me under once. Never again.",
-"I've bitten fish raw. Come here."
+"I've bitten fish raw. Come here.",
+"Gut them. Same as any fish.",
+"Sailors said you sing. Don't.",
+"Cold, wet hands. Don't put them on me.",
+"Hold one still. I'll hit its gills.",
+"I threw a fishmonger in the harbour once. You're next.",
+"Salt in my cuts. I'll make you sorry.",
+"You've got fins. I've got elbows."
 ]
 },
 "foes/Plants": {
 "man": [
 "Grab me, weed. See what's left of you.",
 "I'm tearing off every petal.",
-"Nobody burn them. I want to rip."
+"Nobody burn them. I want to rip.",
+"Snap the stem. Snap it low.",
+"It's a bush. Why's it growling?",
+"I'll chew through you, vine!",
+"Nettles whipped me once. I whipped them back.",
+"I've dug worse out with my bare hands.",
+"Stamp on the seeds. Every one.",
+"A flower wants to bite me. Me!"
 ],
 "woman": [
 "Roots and all. I'm pulling it up.",
 "Thorns? I don't feel thorns.",
-"Weeds with teeth. I'll knock them out."
+"Weeds with teeth. I'll knock them out.",
+"Flowers never liked me. Good.",
+"Somebody gave me roses once. I threw them.",
+"It's got no throat. I'll strangle the stalk.",
+"Wrap round me and I'll rip you in half.",
+"I'm not getting eaten by a damn hedge.",
+"Tear the leaves off. Leave it bare.",
+"Grrr. Stupid bloody plant."
 ]
 },
 "foes/Skeletons": {
 "man": [
 "No throats. What do I squeeze?",
 "I'll snap you. Every rib.",
-"Bones don't bruise. That makes me angry."
+"Bones don't bruise. That makes me angry.",
+"Kick the skull. Kick it far.",
+"You died fighting? Die again.",
+"Rattle at me, bones. Go on.",
+"Pull the jaw off. It'll stop grinning.",
+"Smash the knees and they crawl. Then stamp.",
+"I've dug graves. Get back in one.",
+"No meat on them. Nothing to bite."
 ],
 "woman": [
 "Which bone hurts most? Tell me.",
 "I want a leg bone. I'll use it.",
-"I'll scatter you. Nobody will sort you out."
+"I'll scatter you. Nobody will sort you out.",
+"Twist the head. It comes right off.",
+"Who woke you? I'll hit them too.",
+"Even dead they follow orders. Makes me want to scream.",
+"Get the spine. Everything hangs off that.",
+"I want dust. Just dust.",
+"I'll stamp your ribs into splinters.",
+"Dead soldiers. I'd have fought you alive, too."
 ]
 },
 "foes/Slavers": {
 "man": [
 "Leave the slavers to me. All of them.",
 "Try selling me with a broken jaw.",
-"You count heads? I'll crack yours."
+"You count heads? I'll crack yours.",
+"You put people in carts. I'll put you under one.",
+"I can't think. I just want them dead.",
+"Somebody sold me. Was it you?",
+"You like whips? I'll feed you one.",
+"They'll beg. I won't be listening.",
+"They go for your arms first. Swing early.",
+"Your ledger's getting stuffed in your mouth, slaver."
 ],
 "woman": [
 "Don't let one slaver run. Not one.",
 "Remember me, slaver? You will.",
-"I know your sort's hands. I'll break them."
+"I know your sort's hands. I'll break them.",
+"I know how they tie knots. Cut fast.",
+"Pinch my arm and call me strong. I dare you.",
+"Catch me, then. Come on. Catch me.",
+"I've dreamt about this. Let me go first.",
+"Filth. All of you. Filth!",
+"What do you get for a head? Yours, I mean.",
+"I'm not going in another cart. Ever."
 ]
 },
 "foes/Slimes": {
 "man": [
 "It's got no face to hit!",
 "Burn me, slime. I'll still tear you up.",
-"Nothing in it to break. Damn thing!"
+"Nothing in it to break. Damn thing!",
+"Throw rocks at it. Big ones.",
+"Swallow me, slime, and I'll kick all day.",
+"Ugh. It's dripping. Hit it!",
+"Scoop it, burn it, I don't care. Kill it!",
+"Fight me properly, you puddle!",
+"How do you choke a slime?",
+"I bit one once. My tongue blistered."
 ],
 "woman": [
 "I'll stamp you flat, slime.",
 "It wobbles. Makes me sick.",
-"Burns heal. Let me at that slime."
+"Burns heal. Let me at that slime.",
+"Poke it. See if it flinches.",
+"I'd sooner fight ten men than that.",
+"If it splits, I'll hit both halves.",
+"Slime. Get off the floor and fight!",
+"It eats people whole? Not me. I'll claw out.",
+"It burns through leather. Hit it and jump back.",
+"No bones. No blood. What's the point of you?"
 ]
 },
 "foes/Soldiers": {
 "man": [
 "You, front rank. You're first.",
 "Took six soldiers to hold me, last time.",
-"Stop marching about and come here!"
+"Stop marching about and come here!",
+"Get in close. They can't swing in a crowd.",
+"Drums, flags, orders. I've got fists.",
+"You fight for wages. I like it.",
+"Which of you hits without being told?",
+"Pull one out. The rest will wobble.",
+"Stop shouting numbers and fight!",
+"They'll form up. Hit them before they do."
 ],
 "woman": [
 "Where's your captain? I want your captain.",
 "Break ranks, cowards!",
-"Soldiers laughed at me before. Go on, laugh."
+"Soldiers laughed at me before. Go on, laugh.",
+"The army wouldn't have me. Too angry, they said.",
+"Nice straight row. I'll knock it crooked.",
+"Don't wait for their horn. Go now!",
+"Salute this, soldier.",
+"They practise this. I just do it.",
+"Get round the side. Bite the end off.",
+"I never could march. I can break marchers, though."
 ]
 },
 "foes/Spirits": {
 "man": [
 "Don't you judge me, ancestors.",
 "I'm not praying to you. Move.",
-"Back to your trees, spirits! Go!"
+"Back to your trees, spirits! Go!",
+"My own ancestors would hit me too. Come on.",
+"Take a shape I can punch.",
+"This is your wood? Fight me for it.",
+"Howl, spirit. I'll howl louder.",
+"My neck's prickling. I hate old magic.",
+"Back home they feared you. I threw stones.",
+"You've had your life. Get out of mine."
 ],
 "woman": [
 "Don't you whisper at me, spirit.",
 "Can I grab a spirit? I'm trying it.",
-"Haunt me. Go on."
+"Haunt me. Go on.",
+"Grandmothers' ghosts. Fine. I fought mine alive.",
+"Curse me. I won't notice.",
+"That's no real animal. It'll still get my boot.",
+"I felt one brush me. Where is it?",
+"Somebody tell me where a spirit's weak.",
+"You're as old as the hills? I'll finish you.",
+"I've got enough anger for all of you, spirits."
 ]
 },
 "foes/Tribesmen": {
 "man": [
 "Your land? Come and shove me off it.",
 "Yell louder, tribe!",
-"Send me your wildest. I'll wait."
+"Send me your wildest. I'll wait.",
+"Wild? You don't know wild.",
+"Your gods can watch me flatten you.",
+"They fight angry. I know how that goes.",
+"I'd kill for my corner too. Still coming.",
+"Cursed ground, is it? I'll spit on it.",
+"I've got no tribe to cry for me. Hit me!",
+"Call on your ancestors. They can't stop my fist."
 ],
 "woman": [
 "Move, tribe, or I'll bury you here.",
 "No tribe ever wanted me. Fine.",
-"Let me run in screaming. They'll understand that."
+"Let me run in screaming. They'll understand that.",
+"I like how they scream. Scream back!",
+"Who's your chief? Send them out to me.",
+"Villages threw stones at me. Throw yours.",
+"You want us gone? Make us.",
+"Grrr. Your turn, tribe.",
+"They've got something to guard. That makes them mean.",
+"I'd have fitted in there. Too late."
 ]
 },
 "foes/Vampires": {
 "man": [
 "Quick, are you? Stand still!",
 "Drink from me and you'll choke.",
-"Old, are you? You won't get older."
+"Old, are you? You won't get older.",
+"Pale, smug leeches.",
+"Don't look bored with me, vampire!",
+"Grab it when it lunges. Then don't let go.",
+"Centuries old and never punched properly. I'll fix that.",
+"Somebody find me a sharp stick.",
+"They're fast. I'll swing before I see them.",
+"Turn into a bat. I'll swat you."
 ],
 "woman": [
 "My blood stays in me. Got that?",
 "Don't sweet-talk me, vampire.",
-"Come near my neck. I'll wring yours."
+"Come near my neck. I'll wring yours.",
+"Show me those fangs. I'll yank them out.",
+"Fancy manners. Filthy eaters.",
+"Drag them into the sun by the hair.",
+"I don't freeze for anyone, bloodsucker.",
+"Blood makes me wild too. Be careful, vampire.",
+"Nobody gets bitten. I'd have to hit you.",
+"You sleep in a box. I'll nail it shut."
 ]
 },
 "foes/Zombies": {
 "man": [
 "Rotten or not, I'm breaking you.",
 "Walk faster! I'm sick of waiting!",
-"Don't you drip on me."
+"Don't you drip on me.",
+"Go for the heads. Forget the rest.",
+"They don't even flinch. Damn corpses!",
+"I'll shove them over. You finish them.",
+"Dead and still walking. That makes me furious.",
+"My fist's going to sink in. Ugh.",
+"No fear in them. No fun in it.",
+"Flies, pus, teeth. I'm going in swinging."
 ],
 "woman": [
 "That arm's loose. Let me pull it.",
 "Get down and rot!",
-"Ugh, that stink. I'll flatten it."
+"Ugh, that stink. I'll flatten it.",
+"Slow. Good. I can take a run up.",
+"Don't you puke. Swing!",
+"I found a dead man in a ditch. Same smell.",
+"If I turn into that, smash my head.",
+"Lurch over here, corpse.",
+"They don't get tired. Chop the legs.",
+"I can't scare it. I can squash it."
 ]
 },
 "foes/Northern Jarldom": {
 "man": [
 "I'll split that round shield. Then you.",
 "Proud, are you, northerners? I'll fix that.",
-"Go and freeze somewhere else."
+"Go and freeze somewhere else.",
+"Axes! Good. I like axes.",
+"I'll yank that shield down. You stab.",
+"You crossed the sea for this beating?",
+"Get your boots off this ground, northerner!",
+"I'll take an axe off one of them.",
+"Lock your shields. I'll kick underneath.",
+"I wintered up there. Punched everybody by spring."
 ],
 "woman": [
 "Where's your longship? I'll kick a hole in it.",
 "My shoulder's going through that shield wall.",
-"Fetch your Jarl. Now."
+"Fetch your Jarl. Now.",
+"You think you're hard, northerner? Show me.",
+"Throw that axe and I'll throw it back.",
+"Hook the shield. Pull. Then hit the face.",
+"Your dead go to a feast? Off you go.",
+"Snow in your blood? I'll spill it and see.",
+"I'll send you home to your Jarl in pieces.",
+"Cold land, hot temper. Mine's hotter, northerner."
 ]
 },
 "foes/Western Kingdom": {
 "man": [
 "Archers first. I can't stand archers.",
 "Honour? I'll kick you when you're down.",
-"Which knight's the highest? I'll drop that one."
+"Which knight's the highest? I'll drop that one.",
+"Sir this, sir that. Shut up!",
+"A lord's men flogged me. I remember the colours.",
+"You won't get fair from me, knight.",
+"Your king's not here to save you.",
+"Ranks. I'll put you all on the floor.",
+"Your fine manners won't stop my knee, knight.",
+"I spit on your king. Now get angry."
 ],
 "woman": [
 "Don't you call me lady, knight.",
 "Shoot, then, archer! Shoot and see!",
-"I'll dent you, knight."
+"I'll dent you, knight.",
+"Knights. My fists itch already.",
+"Knights rode past while I got beaten. I saw.",
+"Don't go easy on me, knight. I won't.",
+"Somebody kneel to you? Not me.",
+"Hide behind your castle walls. I'll climb.",
+"Noble blood. Let's see some.",
+"They'll blow a trumpet. I'm not waiting for it."
 ]
 },
 "foes/Eastern Empire": {
 "man": [
 "Shout, damn you! Say something!",
 "One of you will flinch. I'll see it.",
-"Get angry, Empire!"
+"Get angry, Empire!",
+"Statues. I'll knock one over.",
+"Your emperor can't hear you. Scream.",
+"They don't get angry. So watch their hands.",
+"All that drill. I learnt in alleys.",
+"Throw mud at them. See what happens.",
+"They're waiting for us to rush. I'm rushing.",
+"I'll trip the whole neat row of you."
 ],
 "woman": [
 "So calm. Makes my skin crawl.",
 "Don't stare past me, guard!",
-"Let me loose. I'll wreck their neat drill."
+"Let me loose. I'll wreck their neat drill.",
+"Calm down, they told me. Like them? Never.",
+"Empire! Wake up!",
+"I'll get one to lose that temper.",
+"No mistakes, they say. I'll make them some.",
+"I hate that quiet. Somebody yell with me.",
+"Perfect, are you? I'll mess you up.",
+"What does it take to scare you lot?"
 ]
 },
 "foes/Southern Isles": {
 "man": [
 "What are you so cheerful about, islander?",
 "You'll swim home with broken arms.",
-"Too loud, sailors. My head hurts."
+"Too loud, sailors. My head hurts.",
+"Curved sword. I'll bend it straight.",
+"Sing now, sailor. Sing while you can.",
+"Pirates. I'll throw you to the crabs.",
+"Harpoon's only good at a distance. Get close.",
+"Sailors drank with me. Then I hit them.",
+"Warm folk, they say. I'll cool you off.",
+"I get seasick. Makes me want to hit sailors."
 ],
 "woman": [
 "Wink at me, sailor, and lose the eye.",
 "Poke that harpoon at me. Go on.",
-"I threw a sailor off a pier. Felt good."
+"I threw a sailor off a pier. Felt good.",
+"You took the wrong shore, islanders.",
+"Stop grinning and come here!",
+"I'd sink every boat you've got.",
+"Loud. I like loud. I'll still flatten you.",
+"Dance about all you want, sailor. I'll catch you.",
+"Call me sweetheart, sailor. I'll snap your oars.",
+"Grab their sword arm. Twist it back."
 ]
 },
 "foes/Wolfkin Tribes": {
 "man": [
 "I growl too, wolves. Hear it?",
 "Never had a pack. Don't want one.",
-"I'm grabbing the first tail I see."
+"I'm grabbing the first tail I see.",
+"Sniff me, wolf. That's temper.",
+"Hunt me. I'll hunt you back.",
+"Backs together. Wolves like a straggler.",
+"They called me a mad dog. Meet him, wolves.",
+"Hit one and they'll all come. Good.",
+"Bare your teeth properly, wolf!",
+"You share your meat? I fought for mine."
 ],
 "woman": [
 "Who leads your pack? Get out here.",
 "Ears back, wolf. I'm coming.",
-"Let the pack circle me. I want that."
+"Let the pack circle me. I want that.",
+"I'll have you by the scruff.",
+"They can smell blood. Mine's only making me angrier.",
+"Stop sniffing at me.",
+"Nobody ever fought beside me like that. Damn wolves.",
+"Snap at me and I'll snap your snout.",
+"I'll shave your tail bald, wolf.",
+"Somebody hunted me with dogs. I hate that howling."
 ]
 },
 "foes/Catfolk Bazaar": {
 "man": [
 "Don't you sneak behind me, cat.",
 "No deals. Get over here, cat.",
-"Cats trick me. Then I see red."
+"Cats trick me. Then I see red.",
+"What's my head worth, cat? Come and collect.",
+"Hands on your purses. Fists up.",
+"Hiss at me again!",
+"A cat sold me bad meat. I'm still angry.",
+"They go for the back. Stand against something.",
+"I'll swing you round by that tail.",
+"Quick little knives. I'll take the cuts."
 ],
 "woman": [
 "Purr at me and I'll wring your neck.",
 "Somebody corner a cat for me.",
-"Hold still, cat!"
+"Hold still, cat!",
+"Smile at me like that and I'll claw you.",
+"Here, kitty. Here.",
+"They dodge. So swing at where they'll land.",
+"Stop circling and stab me!",
+"Scratch me. I'll scratch deeper.",
+"Sly cats. Say what you mean!",
+"Stamp on the tail. They can't help yelping."
 ]
 },
 "foes/Elven Woods": {
 "man": [
 "Say it out loud, elf!",
 "I can't hear them. I don't like it.",
-"I'll snap every bow you've got."
+"I'll snap every bow you've got.",
+"Arrow in my arm won't stop me.",
+"Come down here and sweat, elf.",
+"Get in close. Bows are useless close.",
+"I'll chop your precious trees down.",
+"Look at me like dirt again. I dare you.",
+"Ears like that are made for pulling.",
+"Elves put me out of their woods. I'm back."
 ],
 "woman": [
 "So graceful. I want to trip one.",
 "No hiding up trees, elf. Come here.",
-"Too proud to yell, elves? I'm not."
+"Too proud to yell, elves? I'm not.",
+"Make some noise, elf!",
+"I'll scream till your birds leave.",
+"I snap twigs. I snap elves.",
+"If the roots move, that's them. Hit the druid.",
+"Turn your nose up. I'll flatten it.",
+"Quiet makes me nervous. Nervous makes me swing.",
+"Your woods? I spit on your moss."
 ]
 },
 "foes/Dragon Throne": {
 "man": [
 "Breathe on me, dragon. I dare you.",
 "Sod the gold. Give me the guards.",
-"Guards. I hate guards. Come here."
+"Guards. I hate guards. Come here.",
+"Big. Scaly. Mine.",
+"I'll hang on a horn till you drop.",
+"Get under the scales. Dig.",
+"Would your lord fight me? Ask!",
+"Puff some smoke, dragonkin. I'm waiting.",
+"I don't bow to thrones. I kick them.",
+"They're big. Hit the knees and shout."
 ],
 "woman": [
 "I want a dragon's horn. For my cell.",
 "Your lord can choke on that hoard.",
-"Do scales crack? I'm finding out."
+"Do scales crack? I'm finding out.",
+"Stand aside, scaly.",
+"I've fought guards in every town. You're bigger. Good.",
+"I'll peel you, dragonkin.",
+"Lower your horns and charge me!",
+"Loyal to a lizard on a pile. Pah!",
+"I'll snap your horn off and hit you with it.",
+"Get your scaly chin up. I'm aiming for it."
 ]
 },
 "foes/Orc Horde": {
 "man": [
 "At last. Somebody who'll hit me back.",
 "Louder, orc! I'm not scared!",
-"I'll headbutt the biggest orc."
+"I'll headbutt the biggest orc.",
+"Punch through me, orc. Try.",
+"You take things? Take this fist.",
+"They'll knock you down. Get up angry.",
+"Everybody says I should've been an orc.",
+"My knuckles against your jaw, orc. Now!",
+"Roar when you hit them. They like that.",
+"I'll swing till one of us drops, orc."
 ],
 "woman": [
 "Nobody tells orcs to be quiet. Lucky sods.",
 "Grab me, orc. Lose the arm.",
-"Stay back, squad. I want the orcs myself."
+"Stay back, squad. I want the orcs myself.",
+"They hit like carts. Hit them harder.",
+"Strong, are you? I'm nastier.",
+"Orcs don't say sorry. I like that.",
+"You want my food, orc? You'll lose fingers.",
+"I'm grinning. I can't help it. Orcs!",
+"Don't run from a horde. They love that.",
+"I got thrown out for fighting. Orcs get cheered."
 ]
 },
 "boss/Bandits": {

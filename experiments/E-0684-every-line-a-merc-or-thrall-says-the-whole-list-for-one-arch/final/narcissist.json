@@ -851,432 +851,936 @@
 "man": [
 "You'd rob a man this handsome? Shame on you!",
 "Did you stop us just to stare? I'd understand.",
-"I'd look wonderful on a wanted poster. Wasted on you."
+"I'd look wonderful on a wanted poster. Wasted on you.",
+"Take the purse. Leave my hair alone.",
+"You'll be telling people you met me.",
+"Somebody guard my left. It's my good side.",
+"I practised this scowl for days. Is it working?",
+"Robbers took my comb once. I wept.",
+"Which of you is the best looking? Just checking.",
+"I hope somebody's watching me do this."
 ],
 "woman": [
 "Would I fetch a big ransom? Guess high.",
 "Not one compliment? What rude bandits!",
-"Lurking where nobody sees you? I couldn't bear it."
+"Lurking where nobody sees you? I couldn't bear it.",
+"I'm the most precious thing on this road.",
+"Squad, am I standing well?",
+"You could've simply asked me for a smile.",
+"Touch one hair and I'll scream.",
+"I want them all looking at me. Now.",
+"Will they talk about me afterwards, do you think?",
+"Rob somebody plain!"
 ]
 },
 "foes/Beasts": {
 "man": [
 "No scratches above the neck, you animals!",
 "Are they hungry, or do they just like me?",
-"Keep those claws off my cheeks."
+"Keep those claws off my cheeks.",
+"Does being frightened spoil my looks?",
+"Don't sniff my hair!",
+"Good teeth, I suppose. Mine are better.",
+"Which one leads? It should see me first.",
+"If I'm bitten, let it be somewhere hidden.",
+"Growl away. I've a much nicer voice.",
+"Stay near, squad. I need somebody who can clap."
 ],
 "woman": [
 "Guard my throat, somebody. It's my finest feature.",
 "Don't you dare drool on me.",
-"I've brushed nicer coats than yours, beasts."
+"I've brushed nicer coats than yours, beasts.",
+"Cats adore me. Why don't these?",
+"Not my ears. They match perfectly.",
+"I'll try smiling at them. It usually works.",
+"All this beauty, and they only smell supper.",
+"Could an animal remember me? I'd like that.",
+"Keep them off my hair, squad!",
+"I don't want a scar. Not even a charming one."
 ]
 },
 "foes/Celestials": {
 "man": [
 "Finally, a light that does me justice.",
 "Heaven sent all of you? For me?",
-"Am I glowing? Somebody say I'm glowing."
+"Am I glowing? Somebody say I'm glowing.",
+"Tell them up there I turned out beautifully.",
+"I'd look magnificent with wings.",
+"You can't punish me for good bones.",
+"I feel second best. I hate it.",
+"Did you take extra care over me? Be honest.",
+"Look at me while you're judging me!",
+"People have called me angelic. I see why now."
 ],
 "woman": [
 "Don't you dare outshine me!",
 "You must've watched me from up there. Well?",
-"Don't frown at me, angels. I'm heaven's finest work."
+"Don't frown at me, angels. I'm heaven's finest work.",
+"Who does your hair up there?",
+"Being pretty isn't a sin! Is it?",
+"Save me a feather, somebody. It'll suit me.",
+"Is this about my mirror? I'm keeping it.",
+"They want me back in heaven. Don't let them!",
+"Is there anybody like me up there? Truthfully?",
+"Sing about me when you go home."
 ]
 },
 "foes/Constructs": {
 "man": [
 "Nobody inside? Then who's watching me?",
 "I winked at them. Not one extra tick!",
-"Keep your gears away from my nose."
+"Keep your gears away from my nose.",
+"Metal can't blush. I feel quite wasted.",
+"Have they even got eyes for me?",
+"My hair could catch in those wheels. Careful!",
+"Their maker should've asked me to pose.",
+"I've never been ignored by so many at once.",
+"Keep that oil off my hands.",
+"Does it know I'm beautiful? Can it know?"
 ],
 "woman": [
 "Metal never wrinkles? Now I'm jealous.",
 "Could somebody build one of me? Afterwards?",
-"Ticking doesn't count as applause, machines."
+"Ticking doesn't count as applause, machines.",
+"Could I see myself in one, if we polished it?",
+"They'll never tell anybody how I looked.",
+"Not one heart to break! Where do I begin?",
+"Squad, you'll have to do all the admiring.",
+"Don't dent me. I can't be hammered straight.",
+"I had a clockwork bird once. It sang to me.",
+"Every bit of me is real, thank you."
 ]
 },
 "foes/Cultists": {
 "man": [
 "Worship something pretty. I'm right here!",
 "I'd make a gorgeous sacrifice. Don't let them!",
-"You kneel to that? With me standing here?"
+"You kneel to that? With me standing here?",
+"Look up from your prayers! You're missing me.",
+"You'd be happier adoring me. I answer.",
+"Why a dark faith? Nobody could see me.",
+"I do my devotions too. Every morning, at the mirror.",
+"Say a chant with my name in it.",
+"One kind word for my cheekbones, cultists. Just one.",
+"Don't let them put a hood on me!"
 ],
 "woman": [
 "Does your god know about me yet?",
 "I've had followers too. Mine brought flowers.",
-"Pray for skin like this, cultists!"
+"Pray for skin like this, cultists!",
+"All that devotion, and none of it mine.",
+"I'd never ask you to die for me. Only sigh.",
+"Keep their candle wax out of my hair.",
+"Would you kneel for me, squad? Just once?",
+"Curse anything but my complexion!",
+"Your god stays hidden? I never would.",
+"I'm shivering. I still look well, don't I?"
 ]
 },
 "foes/Demons": {
 "man": [
 "Do my shoulders seem small beside theirs? Be kind.",
 "Would horns suit me? Be honest.",
-"Not the nose, you brutes!"
+"Not the nose, you brutes!",
+"I feel small. I don't like feeling small.",
+"If I fall, catch me gracefully.",
+"You're built for this. I'm built for portraits.",
+"Cover me, but don't block the view.",
+"I had a black eye once. I hid for weeks.",
+"They'll go for the prettiest. That's me, squad!",
+"Mind my jaw!"
 ],
 "woman": [
 "They haven't even noticed my eyes!",
 "I was told beauty can't beat a demon. Watch.",
-"Have you no mirrors down below? You poor things."
+"Have you no mirrors down below? You poor things.",
+"Nobody below has ever seen anything like me.",
+"My hands are shaking. Still elegant, though.",
+"Gently, you lumps! I'm delicate.",
+"If I lose a tooth, I'll never smile again.",
+"Don't let them drag me down. Nobody would see me!",
+"Brutes! Who raised you to ignore me?",
+"Will I smell of sulphur after this? I'd die."
 ]
 },
 "foes/Devils": {
 "man": [
 "If they praise my chin, hold me back.",
 "Offer me beauty, devils? I've got plenty.",
-"My soul? Didn't you notice my profile?"
+"My soul? Didn't you notice my profile?",
+"No bargain that touches my hair.",
+"They'd promise me a crowd. I'd be tempted.",
+"You can't buy me. You can look, though.",
+"My smile's better than yours. Mine's honest.",
+"So courteous, these devils. I wish they meant it about me.",
+"Your contract had better spell my name beautifully.",
+"A devil's bow is nearly as graceful as mine."
 ],
 "woman": [
 "Twenty more years of this face? How much?",
 "Careful, devils. I've been flattered by experts.",
-"Sell myself? I'm far too fond of me."
+"Sell myself? I'm far too fond of me.",
+"What did the last beauty sell you? Poor thing.",
+"I've already got everything. Look at me.",
+"I only believe them about my hair.",
+"They'd have my looks away while I blinked.",
+"Could you make everyone adore me? No! Don't answer.",
+"Is there a line about wrinkles? Only asking.",
+"Promise you won't trade me for anything, squad."
 ]
 },
 "foes/Dragons": {
 "man": [
 "Mind my eyebrows with that fire!",
 "Remember how I stand here. I want it painted.",
-"Firelight flatters me. Not that much of it!"
+"Firelight flatters me. Not that much of it!",
+"Dragons love precious things. Hide me!",
+"Burn anything you like, but not my hair.",
+"Put me in the song. Near the start.",
+"Does it know it's looking at somebody special?",
+"It has servants? I've always deserved servants.",
+"Would it keep me with the treasure? I'd understand.",
+"Eat me, and you'll never see me again!"
 ],
 "woman": [
 "Soot is not my colour!",
 "Such scaly skin! Has nobody offered you cream?",
-"Don't singe me, dragon. I'm irreplaceable."
+"Don't singe me, dragon. I'm irreplaceable.",
+"Old tales always have a beauty. Here I am.",
+"They always feed the prettiest to dragons. I'm worried.",
+"Heat makes my cheeks pink. Is it nice?",
+"You're old, dragon. Ever seen better than me?",
+"I can't end up as ash. Not me!",
+"I'd wear one of those scales at my throat.",
+"Hold still, dragon, and take me in."
 ]
 },
 "foes/Eldritch": {
 "man": [
 "All that staring, and I'm not enjoying it.",
 "My head hurts. Am I still handsome?",
-"I'm going foggy. Somebody say I'm here!"
+"I'm going foggy. Somebody say I'm here!",
+"Hold up a mirror. I need to check.",
+"What colour are my eyes? Quickly!",
+"It doesn't know what beautiful means. I'm frightened.",
+"Don't let me go mad. It'd ruin my expression.",
+"Squad, look at me. Normal eyes, please.",
+"My smile's gone crooked. Is that thing doing it?",
+"If it gets into my mind, it'll only find me."
 ],
 "woman": [
 "I can't picture my own face! Help me!",
 "Those eyes make me feel ugly. Me!",
-"Ugh. Not my wrists, you horrors!"
+"Ugh. Not my wrists, you horrors!",
+"I keep touching my nose. Still there.",
+"Remember me as I was this morning, squad.",
+"I'm lovely. I'm lovely. I'm still lovely.",
+"Somebody describe me. Slowly. Start with my hair.",
+"If I start drooling, turn me away from everyone.",
+"I dreamt this once. Nobody knew me.",
+"It's muddling my head. Say my name adoringly, squad."
 ]
 },
 "foes/Ensorcelled thralls": {
 "man": [
 "They stare right through me. It's horrible.",
 "Look at me, poor darlings. Only at me.",
-"Whoever's in your heads, think of me instead!"
+"Whoever's in your heads, think of me instead!",
+"Somebody else choosing my expression? I'd hate it.",
+"Blink if you think I'm lovely.",
+"I'll be the first thing you see, I promise.",
+"Hold one still, squad. I'll smile at them.",
+"They won't even remember meeting me. That's cruel.",
+"You'd like me. Everybody does. Try!",
+"Could an enchanter make me forget my own looks?"
 ],
 "woman": [
 "Come back to yourselves! You'll get to meet me.",
 "Shame on that enchanter! I charm people honestly.",
-"Don't spoil their faces, squad. I'd never forgive it."
+"Don't spoil their faces, squad. I'd never forgive it.",
+"If I'm taken, keep my hair combed.",
+"Do you know me? People usually remember me.",
+"My voice is lovely. Follow it out!",
+"Show them a mirror. It always brings me back.",
+"Be gentle. They could be admirers by supper.",
+"I'd cry for them, but my eyes go puffy.",
+"I want everybody's eyes too. But not like this."
 ]
 },
 "foes/Fae": {
 "man": [
 "Are they prettier than me? Say no. Quickly!",
 "They're beautiful. I feel quite ill.",
-"Have they made me plain? Somebody check!"
+"Have they made me plain? Somebody check!",
+"One of you must fancy me. Speak up!",
+"Let's play who's loveliest. I'll go first.",
+"Don't let them trick me out of my looks.",
+"Quick, squad, all of you look at me.",
+"Leave my ears the shape they are!",
+"I've been the prettiest everywhere, until now.",
+"How do they get their hair like that?"
 ],
 "woman": [
 "They never age. I could scream.",
 "I was the village beauty. Don't compare us!",
-"Stand close to me. They make me feel ordinary."
+"Stand close to me. They make me feel ordinary.",
+"That's fairy magic, surely. Mine's all real.",
+"How long did you take getting ready? Tell me!",
+"If you must change me, make it something pretty.",
+"I've never wanted to scratch anybody before.",
+"Cruel doesn't suit you. I've tried it on myself.",
+"Who's the fairest at your court? Bring them here.",
+"My cheeks are hot. Is this jealousy?"
 ]
 },
 "foes/Gargoyles": {
 "man": [
 "Who'd carve that, with me around?",
 "I always wanted a statue. Not one like that!",
-"Watch for stone chips. I've got delicate cheeks."
+"Watch for stone chips. I've got delicate cheeks.",
+"If I turn to stone, arrange my arms nicely.",
+"I couldn't bear pigeons on my head.",
+"I'll have grit in my hair for days.",
+"Don't crush my hands. They're lovely hands.",
+"Stand still and be looked at? I'd never have left.",
+"Somebody should've put me up there instead.",
+"Can stone eyes see me properly?"
 ],
 "woman": [
 "Oh, your poor faces!",
 "Will I last as well as stone? Say yes.",
-"Get away from me, uglies. We clash."
+"Get away from me, uglies. We clash.",
+"Did people really stop to look at you?",
+"Guard my nose. Statues always lose theirs.",
+"Will somebody carve me, when I'm gone?",
+"So that's what scowling does. I'll stop.",
+"Back on your ledge! They should look at me.",
+"Stone dust makes me look old. Fight quickly.",
+"Even stone got up to see me."
 ]
 },
 "foes/Ghosts": {
 "man": [
 "Can they still see me? Ask them!",
 "Nobody looks at them now. I'd wail too.",
-"I'm not see-through as well, am I? Check!"
+"I'm not see-through as well, am I? Check!",
+"Haunt me if you like. I adore company.",
+"Will anybody sigh over me when I'm dead?",
+"Pale doesn't suit me at all.",
+"No cold fingers on my neck, ghosts!",
+"Were you beautiful once? Tell me about it.",
+"If I die, miss me terribly. Promise, squad.",
+"Wailing ruins the voice. Mine's pure velvet."
 ],
 "woman": [
 "Does dying ruin the complexion? It does!",
 "I can't die yet. I'm still in bloom.",
-"Nobody floats through me! I'm to be noticed."
+"Nobody floats through me! I'm to be noticed.",
+"Do you stay the age you died? I must know.",
+"Squad, have I still got my colour?",
+"Did everybody forget you? That frightens me most.",
+"Did any of you die of love for me?",
+"I'd make a beautiful ghost. Not today, please.",
+"Stop moaning and pay me some attention.",
+"I cheered up a funeral once, just by arriving."
 ]
 },
 "foes/Golems": {
 "man": [
 "Has your maker ever tried a jaw like mine?",
 "Did your orders mention how handsome I am?",
-"Clay? I'd model for clay. Ask your maker."
+"Clay? I'd model for clay. Ask your maker.",
+"Don't step on me. I'm one of a kind.",
+"Nobody had to build me. I simply arrived.",
+"Turn your heads, golems. I'm over here.",
+"I'd look marvellous riding on those shoulders.",
+"Mind my profile with those fists!",
+"I can stand still too, if I'm being admired.",
+"Can a golem be dazzled? I'm going to try."
 ],
 "woman": [
 "Never tired? I need ten hours for this face.",
 "You obey orders? Then pay me a compliment!",
-"Runes? I'd want mine somewhere flattering."
+"Runes? I'd want mine somewhere flattering.",
+"Careful! Nobody can make me new fingers.",
+"If it obeys, tell it to kneel to me.",
+"I can't flirt with a golem. I feel useless.",
+"They don't even know they're plain. How restful.",
+"Somebody worked for weeks on these. I woke up perfect.",
+"Gasp when I hit it, squad. The golem won't.",
+"They're huge. I'll still be noticed, won't I?"
 ]
 },
 "foes/Greenskins": {
 "man": [
 "Is that cheering for me? Louder, orcs!",
 "What a crowd! Quick, which is my good side?",
-"Let the goblins in front. They'll want to see me."
+"Let the goblins in front. They'll want to see me.",
+"Chant my name, orcs! I'll teach you it.",
+"I've dreamt of a crowd this size.",
+"Which goblin gets to boast about fighting me?",
+"Green's a hard colour to wear. I could.",
+"If those orcs boo me, I'll cry.",
+"Mind my teeth! Orcs go for the teeth.",
+"Do orcs ever whistle at people? I'd like that."
 ],
 "woman": [
 "Shout about me, goblins! Start with the eyes.",
 "They're louder than me. I won't have it!",
-"No headbutts! I need this forehead."
+"No headbutts! I need this forehead.",
+"Do goblins hold beauty contests? I'd enter.",
+"I was harvest queen once. That crowd had manners.",
+"Hush, orcs! I'm making my entrance.",
+"An orc proposed to me once. I was flattered.",
+"No mud on me, you rowdy things!",
+"If I win, will they carry me about?",
+"Pick your best orc for me. I deserve it."
 ]
 },
 "foes/Inquisitors": {
 "man": [
 "Is vanity on your list? I'm only asking.",
 "Burn me? With these cheekbones?",
-"Judge me, then. But have a proper look first."
+"Judge me, then. But have a proper look first.",
+"I confess. I've been admiring myself since breakfast.",
+"Question me, hunters. I love talking about me.",
+"No witch did this. I was born beautiful.",
+"A trial? Would there be a big crowd?",
+"Don't you dare shave my head!",
+"Nobody's ever hated me at first sight before.",
+"Who spoke ill of me? Was it my chin?"
 ],
 "woman": [
 "Guilty of what? Being gorgeous?",
 "Such sour faces! Holiness does nothing for the skin.",
-"I've bewitched a few hearts. No magic, I swear!"
+"I've bewitched a few hearts. No magic, I swear!",
+"Witches have warts. I haven't got one!",
+"Pride's my only sin, and I've earned it.",
+"Forgive me, hunters? People always do.",
+"No ropes! My neck marks so easily.",
+"I swear on my own portrait, I'm innocent.",
+"Don't preach at me. Admire me or fight me.",
+"If they burn my portraits, I'll never recover."
 ]
 },
 "foes/Insects": {
 "man": [
 "So many legs, and mine are still the finest.",
 "Don't bite my lip! It'll swell!",
-"Do bugs even know what handsome is?"
+"Do bugs even know what handsome is?",
+"No stings! I come up in dreadful lumps.",
+"Is anything crawling on me? Check all of me.",
+"Squash it over there. I mustn't be splashed.",
+"A ladybird chose my finger once. We looked perfect.",
+"Bees always follow me. I must smell divine.",
+"Nobody paint me next to one of those.",
+"Could they find somebody less delicious than me?"
 ],
 "woman": [
 "Butterflies may land on me. You may not.",
 "Shoo! I'm too beautiful for bugs.",
-"Don't let them wrap me up! I'd be hidden."
+"Don't let them wrap me up! I'd be hidden.",
+"I may shriek. Tell me if it's pretty.",
+"Spin me some silk and go away, bugs.",
+"Will any of these turn into something prettier?",
+"Don't bite me! I've such tender arms.",
+"Guard my ankles, somebody. They're exquisite.",
+"I'll itch all night. What about my beauty sleep?",
+"One bite on the nose would finish me."
 ]
 },
 "foes/Mermen": {
 "man": [
 "Do scales itch? My skin's like silk. Feel it.",
 "I fell for myself in a pond. Don't spoil water!",
-"Sea folk! Did you come up just for me?"
+"Sea folk! Did you come up just for me?",
+"I've got legs, sea folk. Jealous?",
+"I should be carved on the front of a ship.",
+"Seaweed doesn't suit me. I've tried.",
+"My fingers wrinkle in water. Hurry!",
+"Tell the whole sea about me.",
+"Is it too murky down there to admire anybody?",
+"I'd want a shell throne, sea folk. A big pink one."
 ],
 "woman": [
 "Fishy fingers off me!",
 "I'd have made a marvellous mermaid. Wouldn't I?",
-"Salt dries my skin out. Be quick, everyone!"
+"Salt dries my skin out. Be quick, everyone!",
+"Drowned people go puffy. Don't let me drown!",
+"Nobody with fins has ever admired me before.",
+"Fish nibbled my toes once. I understood them.",
+"Do you think we're ugly, sea folk? Even me?",
+"I gleam too, sea folk. Without any scales.",
+"Those fins are gorgeous. Why did nobody give me fins?",
+"I only bathe in warm water, sea folk. With petals."
 ]
 },
 "foes/Plants": {
 "man": [
 "Do plants turn towards me, like the sun?",
 "One thorn in this nose and I'll scream.",
-"Watch me prune!"
+"Watch me prune!",
+"Scratch somebody less delicate, you thornbush!",
+"People call me a rose. I'm offended now.",
+"No sap on my hands, please.",
+"They should name a flower after me. A gentler one.",
+"Do those flowers smell better than I do?",
+"Bloom all you like. People notice me first.",
+"I stood among lilies once. Nobody saw the lilies."
 ],
 "woman": [
 "Flowers, and not one of them for me?",
 "My admirers sent roses without teeth.",
-"Not the cheeks, you prickly brute!"
+"Not the cheeks, you prickly brute!",
+"You'll wilt by winter. I shan't.",
+"I wanted flowers today. Not like this.",
+"I'll wear the prettiest one, once it's dead.",
+"Squad, if it scratches me, say nothing.",
+"I wither too, when nobody looks at me.",
+"Somebody tended these? I need tending far more.",
+"Are they blooming for me? They should be."
 ]
 },
 "foes/Skeletons": {
 "man": [
 "Nice jaw, bones. Mine's nicer.",
 "If I die, bury me with my portrait.",
-"I must never get that thin."
+"I must never get that thin.",
+"You had lips once. I'm so sorry.",
+"Did you have dimples, soldier? Mine are famous.",
+"My bones are marvellous. They're staying inside.",
+"That's no way to grin, bones. Watch me.",
+"I can't look at them. I'll admire my hands.",
+"I want a monument. Not this. Never this.",
+"Dead, with better posture than me? Never!"
 ],
 "woman": [
 "Would my skull be pretty? Be honest.",
 "No cheeks left. How do they bear it?",
-"Stare at me, bones. I'll allow it."
+"Stare at me, bones. I'll allow it.",
+"Quick, admire my skin. I've still got skin!",
+"Did anybody paint you while you lived?",
+"I'll never be bones. I simply won't.",
+"I'll end up like that? I feel sick.",
+"Don't rattle at me. Sigh, if you can.",
+"You never lived to see me. Poor soldiers.",
+"I need a compliment before I touch a skeleton."
 ]
 },
 "foes/Slavers": {
 "man": [
 "Chains? On these wrists?",
 "Lock me away, where nobody sees me? Never!",
-"If they took me, you'd all notice, wouldn't you?"
+"If they took me, you'd all notice, wouldn't you?",
+"My smile's free, slavers. You can't sell it.",
+"Nobody you know is good enough to own me.",
+"Nobody orders me to look pretty!",
+"Stared at on a block? Even I'd hate that.",
+"I belong to me. I'm very happy there.",
+"You see all this beauty and think of money?",
+"I'd never sing for a master. Only for admirers."
 ],
 "woman": [
 "I'm to be admired, slavers. Never owned.",
 "I know that look, slavers. It isn't a compliment.",
-"I'm not smiling for you lot."
+"I'm not smiling for you lot.",
+"A slaver once guessed my price. I felt sick.",
+"Who'd adore me in a cage?",
+"My ankles are for dancing, not irons.",
+"If you've got captives, I want to rescue them. Me!",
+"I do want to be looked at. Not by you.",
+"I'd pine away without my admirers.",
+"Squad, tell them I'm not for sale. Say it proudly."
 ]
 },
 "foes/Slimes": {
 "man": [
 "Don't splash! I've only just got myself perfect.",
 "Swallow me? I'd be wasted in there!",
-"Ugh, shapeless. Have some pride, slime."
+"Ugh, shapeless. Have some pride, slime.",
+"Not on my skin! Anywhere but my skin!",
+"One burn on this neck and I'm never going out.",
+"I've had mud baths. This isn't one.",
+"No splashing my hands. They're my second best feature.",
+"It would swallow just anybody. I'm insulted.",
+"If I come out slimy, pretend you don't know me.",
+"Slime glistens. I glow. There's a difference."
 ],
 "woman": [
 "Is that me, reflected in the slime? Still gorgeous.",
 "It can't even admire me. What's it for?",
-"If it burns me, tell me I'm still pretty."
+"If it burns me, tell me I'm still pretty.",
+"I'm not going home sticky. People wait to see me.",
+"If it burns my legs, I'll weep for a year.",
+"Away from my waist, you blob!",
+"My lashes would burn off! All of them!",
+"I smell of roses. Stay back, slime.",
+"How dare a puddle ignore me!",
+"I'd rather be stabbed than blistered. Truly."
 ]
 },
 "foes/Soldiers": {
 "man": [
 "How do you bear it, soldiers, all looking alike?",
 "Put me in a row? I'd vanish.",
-"A sergeant hid me in the back row. Me!"
+"A sergeant hid me in the back row. Me!",
+"Soldiers, about turn! No, towards me!",
+"Is there a captain? Captains usually like me.",
+"I won't wear a helmet. It hides my jaw.",
+"Which soldier's been sneaking looks at me?",
+"They should've painted me to bring in recruits.",
+"Did nobody drill you to smile at me?",
+"Front rank, you've got the best view of me."
 ],
 "woman": [
 "A parade! Is it for me?",
 "All those soldiers, and not one head turning.",
-"Break ranks, darlings. Come and admire me."
+"Break ranks, darlings. Come and admire me.",
+"I broke a whole garrison's hearts once. Yours?",
+"Let me inspect you, soldiers. Then you inspect me.",
+"So many of them! I do like a full house.",
+"With this profile, I'd be your general by now.",
+"Don't aim at me. It'd be a dreadful waste.",
+"Soldiers used to carry my likeness to war.",
+"Who's your prettiest soldier? I only want to compare."
 ]
 },
 "foes/Spirits": {
 "man": [
 "Ancestors, look how well I turned out!",
 "Which animal would I be? Something glossy, surely.",
-"You've watched me all my life, spirits. Wasn't it wonderful?"
+"You've watched me all my life, spirits. Wasn't it wonderful?",
+"Put my likeness in the stars, old ones.",
+"Birds go quiet when I walk in the woods.",
+"Nature took trouble over me. Don't undo it, spirits!",
+"Will I be a spirit someday? Would people visit?",
+"A shrine. I'd be so good at having a shrine.",
+"I carved myself on a tree once. Sorry, spirits.",
+"Spare me one glance, old spirits. Just one."
 ],
 "woman": [
 "Ancestors, which of you gave me these cheekbones?",
 "Can spirits see me? Properly, I mean?",
-"I've spent hours at your pools, spirits. Admiring me."
+"I've spent hours at your pools, spirits. Admiring me.",
+"Was it you, making the breeze flatter me?",
+"Spirits, was there ever a beauty like me before?",
+"I picked your flowers. They suited me. Are you angry?",
+"Don't age me, spirits! Anything but that!",
+"Bless me, ancestors. Mostly from the neck up.",
+"If you need a shape, spirits, borrow mine. Carefully.",
+"Were you hoping for somebody humble, spirits? I can't do it."
 ]
 },
 "foes/Tribesmen": {
 "man": [
 "You live out here with nobody watching? How?",
 "I could be your idol, tribe. Think about it.",
-"Yell at me, tribe, not them!"
+"Yell at me, tribe, not them!",
+"I'd be the pride of any tribe.",
+"Would your tribe paint my cheeks for me?",
+"Has your chief got a chin like this?",
+"Trespassing? I decorate a place, tribe.",
+"They want me gone. Nobody ever wants me gone!",
+"Name a hill after me and we'll leave.",
+"Wild folk must long for somebody well groomed."
 ],
 "woman": [
 "Do you carve statues out here? I'll pose.",
 "I'd guard me that fiercely too.",
-"Has your tribe no songs about me yet?"
+"Has your tribe no songs about me yet?",
+"Let me through, tribe. I improve the view.",
+"What's your tribe's word for beautiful? Say it to me.",
+"I'd wilt out here. Who'd compliment me?",
+"Crown me with feathers, tribe. Then we'll be friends.",
+"Will your tribe describe me round the fire?",
+"No war paint for me! My skin's too fine.",
+"I want this tribe to miss me afterwards."
 ]
 },
 "foes/Vampires": {
 "man": [
 "Bite somebody else. I bruise.",
 "Don't stand me near a vampire. I'll look tired.",
-"Of course they want my blood. Who wouldn't?"
+"Of course they want my blood. Who wouldn't?",
+"Compare profiles with me, vampire. I dare you.",
+"Not the neck! Artists adore my neck.",
+"Should I try being that pale? Be truthful.",
+"I need daylight, vampires. I'm wasted on the night.",
+"Could a vampire still sit for a portrait?",
+"Fangs would spoil my smile.",
+"No sipping, vampires. I'm only for looking at."
 ],
 "woman": [
 "No reflection? Ever? Oh, you poor things.",
 "They never age. I'm not jealous. I'm not!",
-"Who's more elegant, them or me? Quickly!"
+"Who's more elegant, them or me? Quickly!",
+"Who says you're beautiful, vampires? Anybody?",
+"I blush beautifully. I need my blood for that.",
+"Two holes in this throat? Never!",
+"I want their posture. Only their posture.",
+"Don't kiss my hand, vampire. I know where it leads.",
+"Would I be prettier undead? No. Surely not.",
+"If they drain me, squad, pinch my cheeks pink."
 ]
 },
 "foes/Zombies": {
 "man": [
 "I bathed for this?",
 "Is rot catching? Quick, check my nose.",
-"They're slow. Good. You'll all see me properly."
+"They're slow. Good. You'll all see me properly.",
+"Don't drip on me, you dead things!",
+"Rotten fingers on my skin? I'd never feel clean.",
+"Bury me perfumed, squad. Promise me that.",
+"They'd eat me like anybody else. That's the horror.",
+"Who's got scent? I can't smell of corpses.",
+"Were any of these dead my admirers? I hope not.",
+"Wrinkling my nose at them will leave a line!"
 ],
 "woman": [
 "Don't let me rot. Promise me.",
 "Even the dead come shuffling over to me.",
-"If I smell like that after, lie to me."
+"If I smell like that after, lie to me.",
+"Bits drop off them! I need all my bits.",
+"I've been called delicious. Not by corpses, please.",
+"I'll need three baths and a great deal of praise.",
+"Nobody will dance with me if I smell of this.",
+"Shoulders back, corpses! Walk like me!",
+"Somebody living, say I'm sweet. Quickly.",
+"Don't breathe on me, zombie. Do you even breathe?"
 ]
 },
 "foes/Northern Jarldom": {
 "man": [
 "I'd make a gorgeous jarl. Just look.",
 "Rowing gives them shoulders. Look at mine instead.",
-"Keep that axe off my ears. They match."
+"Keep that axe off my ears. They match.",
+"Nobody would see my figure under northern furs.",
+"Does your jarl want somebody beautiful at the table?",
+"Chapped lips! That's what the north would give me.",
+"I'm prouder than any northerner, and with better reason.",
+"I want a saga. A long one, mostly describing me.",
+"Scars may suit you, northerner. They won't suit me.",
+"Would your jarl rise when I came in?"
 ],
 "woman": [
 "Carve me on the front of your longship!",
 "Mind those axes. This nose is perfect.",
-"How would I stay this pretty in your cold?"
+"How would I stay this pretty in your cold?",
+"A jarl sent me amber. It matched me perfectly.",
+"Frost and I don't agree. I'm made for candlelight.",
+"Stop admiring your axes, northerners. I'm here.",
+"I'd launch every longship you've got.",
+"Do they praise beauty up north, or only strength?",
+"I won't be burned in a longship. What a waste!",
+"Half the north shall hear I was dazzling."
 ]
 },
 "foes/Western Kingdom": {
 "man": [
 "They'd never knight me. Jealousy, I expect.",
 "Kneel to me, sir knight. It'd suit us both.",
-"Hang my portrait in your castle and I'll forgive you."
+"Hang my portrait in your castle and I'll forgive you.",
+"Which rank is for the most beautiful? I'll have that.",
+"Put me on your banner, knights. Lions are overdone.",
+"Swear on your honour that I'm dazzling.",
+"No common foot soldier kills me. Send a duke!",
+"Whoever's on your coins hasn't got my profile.",
+"I bow better than any knight. Watch my wrist.",
+"I'd win your tournaments just by riding past."
 ],
 "woman": [
 "Which of you knights will fight for my favour?",
 "A knight wrote me a poem once. Too short.",
-"Archers, not my good side!"
+"Archers, not my good side!",
+"Present arms, knights! I'm passing.",
+"I'd wave so beautifully from a castle balcony.",
+"Rank me, knights. First, I hope?",
+"I don't want honour, knights. I want applause.",
+"Your kingdom's full of towers. Name one after me.",
+"Nobody at your court would dare sit beside me.",
+"Do your minstrels need somebody new to sing about?"
 ]
 },
 "foes/Eastern Empire": {
 "man": [
 "Nobody's ever been that calm around me.",
 "They drilled for years. I was born like this.",
-"Somebody gasp at me, quickly. The guards won't."
+"Somebody gasp at me, quickly. The guards won't.",
+"One raised eyebrow, guards. That's all I ask.",
+"Paint me on silk. Your Empire does it beautifully.",
+"I can't read those guards. Do they like me?",
+"Your Empire should've sent an artist, not guards.",
+"I feel I'm performing to an empty room.",
+"Even their calm is graceful. I'm rather put out.",
+"If one guard smiles at me, I've won."
 ],
 "woman": [
 "Blink if I'm gorgeous, guards.",
 "They didn't even glance at me. Am I all right?",
-"Is anybody at your court this pretty?"
+"Is anybody at your court this pretty?",
+"I've practised that calm look. Mine has dimples.",
+"Am I boring you, guards? I've never bored anybody.",
+"Put me on one of your vases, Empire.",
+"Staying calm in front of me is rude, guards.",
+"Whisper about me, squad. The guards are too quiet.",
+"Would the Empire write verses about my wrists?",
+"The Empire's never late. I need hours to get ready."
 ]
 },
 "foes/Southern Isles": {
 "man": [
 "I want a curved sword. Imagine me!",
 "Sailors always waved at me. Every ship.",
-"Are you islanders this warm to everyone, or just me?"
+"Are you islanders this warm to everyone, or just me?",
+"Would you islanders have me tattooed on your arms?",
+"Your island sun would turn me to gold.",
+"Sing about me, sailors. You've got the lungs.",
+"Wind and salt! How do islanders stay smooth?",
+"I'd look wonderful on a beach. Just lying there.",
+"Laugh with me, islanders. Never at me.",
+"Do you gossip in every harbour? I hope I'm in it."
 ],
 "woman": [
 "Whistle at me, islanders. Go on.",
 "A sailor swore I was prettier than the sea.",
-"Careful with those harpoons! I'm irreplaceable."
+"Careful with those harpoons! I'm irreplaceable.",
+"Coral would look divine on me, islanders.",
+"Do you dance, sailors? I want to be watched dancing.",
+"Sailors forget whoever's ashore. Don't forget me.",
+"Your island sun would ruin my complexion!",
+"Would I be famous on your islands by summer?",
+"Raid my room, and you'll only find portraits.",
+"I'd need your best cabin, sailors. With flattering light."
 ]
 },
 "foes/Wolfkin Tribes": {
 "man": [
 "Would wolf ears suit me? Somebody answer.",
 "Sniff all you like, wolfkin. I'm worth it.",
-"Naturally, the pack wants me first."
+"Naturally, the pack wants me first.",
+"Wag for me, wolfkin. One small wag.",
+"I've no tail. Do I look unfinished to you?",
+"No biting! My calves are perfect.",
+"I was never any good in a pack. I stand out.",
+"Who grooms you, wolfkin? I'd want the best one.",
+"Chase me, then. I look splendid running.",
+"You'd leave your pack for me, wolfkin. Wouldn't you?"
 ],
 "woman": [
 "If they circle us, they'll see my bad side.",
 "Are those ears pricked up for me?",
-"In a pack, who gets all the admiring?"
+"In a pack, who gets all the admiring?",
+"Hunt something plainer, wolfkin!",
+"I've been pursued before, wolfkin. With poems.",
+"Would your pack let me be the pretty one?",
+"Your tails will show if you like me, wolfkin.",
+"I hate being prey. I'm used to being adored.",
+"Shed on me, wolfkin, and I'll be furious.",
+"I'll howl too, wolfkin. Mine will be prettier."
 ]
 },
 "foes/Catfolk Bazaar": {
 "man": [
 "Cats never look when you call. It hurts.",
 "Your Bazaar sold me a face cream. Did it work?",
-"I'm priceless, cat. Knives away."
+"I'm priceless, cat. Knives away.",
+"Am I not worth a purr, cats?",
+"There's a price on my head? Only my head?",
+"Cats admire themselves all day. I feel understood.",
+"Steal my purse, cat, never my looks.",
+"Your Bazaar should sell little copies of me.",
+"How much for your whole Bazaar to stare at me?",
+"Their tails move so well. I'm rather envious."
 ],
 "woman": [
 "What would you pay for my portrait, cats?",
 "Scratch my cheek and I'll never forgive you.",
-"Flatter me, cat. I might even buy something."
+"Flatter me, cat. I might even buy something.",
+"I'd wear cat ears better than any cat.",
+"You sell everything. Do you sell compliments?",
+"Who spends longer grooming, cats? You or me?",
+"Your Bazaar's perfume made me smell of fish!",
+"Pay attention to me, cats, or I'll sulk.",
+"They move like silk. So do I, when watched.",
+"No cat turns its back on me!"
 ]
 },
 "foes/Elven Woods": {
 "man": [
 "Say something, elves! About me, ideally.",
 "Don't all stare at the elves. I'm here!",
-"An elf ignored me all evening. I still ache."
+"An elf ignored me all evening. I still ache.",
+"How old are you, elves? And what do you use?",
+"Those pointed ears get all the notice. It's cheating.",
+"Paint me beside an elf. I'd win.",
+"Nobody warned me elves were this graceful. I'm upset.",
+"One nod from an elf would do me. One.",
+"Is my walk as graceful as theirs? Watch.",
+"I'm the finest thing in your woods, elves. Admit it."
 ],
 "woman": [
 "Fine, elves, you're pretty. Now say it back.",
 "Am I still the prettiest one here? Somebody answer!",
-"Will you remember me in three hundred years, elves?"
+"Will you remember me in three hundred years, elves?",
+"I'm still young, elves. Beat that.",
+"Would moss and moonlight do that for my skin?",
+"Somebody called me elfin. I lived on it for weeks.",
+"Even elves must sigh at somebody. Sigh at me!",
+"Carve my name in your oldest tree, elves.",
+"No arrows in these arms, elves. They're perfect.",
+"You guard beautiful things, wardens. Why not me?"
 ]
 },
 "foes/Dragon Throne": {
 "man": [
 "Does your lord hoard good-looking men? Just asking.",
 "No fire, dragonkin! I've only the two eyebrows.",
-"Guard me instead of the gold. I'm worth more."
+"Guard me instead of the gold. I'm worth more.",
+"Your lord may look at me. No touching.",
+"I'd look better on that throne than your lord.",
+"Polish your scales, dragonkin. I'm still smoother.",
+"Who polishes your horns? I want them for my nails.",
+"Announce me to your lord. Take your time over it.",
+"One horn in my cheek and I'm finished.",
+"Does your lord give compliments, or only orders?"
 ],
 "woman": [
 "All that treasure, and your lord never sent for me?",
 "Come closer. I want to admire me in those scales.",
-"Dragonkin, does your lord own a decent mirror?"
+"Dragonkin, does your lord own a decent mirror?",
+"Which treasure is your lord's favourite? I'd replace it.",
+"Gold suits me so well. Would your lord lend some?",
+"You guard your lord all day. Who admires you?",
+"Scorch me and your lord will be sorry.",
+"Dragonkin, hasn't one of you an arm to offer me?",
+"Bring your lord out. I'm worth getting up for.",
+"Can I outshine a whole hoard? Say I can."
 ]
 },
 "foes/Orc Horde": {
 "man": [
 "Flex if you like, orc. I'll flex back.",
 "Strong, yes. But has anyone ever painted you, orc?",
-"Careful, orc! Years went into this jaw."
+"Careful, orc! Years went into this jaw.",
+"Do I look delicate beside orcs? Say no.",
+"Tusks! Where would my smile go?",
+"Nobody in that Horde moves like I do.",
+"Strong orcs are common. I'm rare.",
+"My ears hurt. Shout something flattering, orcs.",
+"An orc's fist would snap my beautiful fingers!",
+"I want one orc to stop and sigh at me."
 ],
 "woman": [
 "Quieter, orcs! Nobody's watching me.",
 "Do orcs think I'm pretty? I must know.",
-"Break my nose and I'll weep for years."
+"Break my nose and I'll weep for years.",
+"The Horde takes what it wants. Doesn't it want me?",
+"Gently, orcs. I'm porcelain.",
+"An orc carried me over a puddle. I felt adored.",
+"Orcs spit! Shield me, somebody!",
+"Do orcs fret about ageing? I do, dreadfully.",
+"If they grab my wrist, it'll show for weeks.",
+"I could tame that Horde with one smile. Watch."
 ]
 },
 "boss/Bandits": {

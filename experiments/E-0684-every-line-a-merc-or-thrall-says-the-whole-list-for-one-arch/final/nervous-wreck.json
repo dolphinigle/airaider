@@ -851,432 +851,936 @@
 "man": [
 "Robbers! I knew it! Robbers!",
 "Is that all of them? Bandits always have more in the bushes!",
-"My coins aren't in my boot! Why did I say boot?"
+"My coins aren't in my boot! Why did I say boot?",
+"I took the long road for years because of you!",
+"What if they want hostages? I'd be a terrible hostage!",
+"Please just go home! Haven't you got homes?",
+"I lay awake all night picturing robbers! Exactly these!",
+"My hands are shaking. Is that bad? They'll see that!",
+"Don't look rich! Nobody look rich!",
+"Are they counting us? Why would they count us?"
 ],
 "woman": [
 "Which one's behind me? There's always one behind me!",
 "They teased me for carrying a whistle! Where's my whistle?",
-"Watch their hands!"
+"Watch their hands!",
+"My savings are in my pillow! Is that safe? Is it?",
+"Guard the packs! No, guard me! No, both!",
+"Why us? Do we look easy? It's me, isn't it?",
+"Every stranger on the road, I thought it was you!",
+"I'll scream! I'm very loud!",
+"What if one gets away and comes back with cousins?",
+"Which one's the mean one? I'll stand somewhere else!"
 ]
 },
 "foes/Beasts": {
 "man": [
 "All those teeth! Whose idea was this?",
 "They're more afraid of us? Who checked? Who actually checked?",
-"Nobody get bitten! Bites go bad, and then it's fever!"
+"Nobody get bitten! Bites go bad, and then it's fever!",
+"Are they hungry? They look hungry. When did they last eat?",
+"They can smell fear! I'm nothing but fear!",
+"Who's got food on them? Throw it! Throw it far!",
+"Have they got young? Are we too near their young?",
+"Fur, claws, fleas! Oh, they'll have fleas as well!",
+"Cows frighten me! Cows! And now I've got to fight these!",
+"Back to your dens! It's nice there! It's safe there!"
 ],
 "woman": [
 "Was that a growl? Was that my stomach?",
 "I can't climb trees! Why did I never learn trees?",
-"Do we run? Don't run!"
+"Do we run? Don't run!",
+"They've picked me. I can feel it. They've picked me!",
+"Nobody fall over! They go for whoever falls over!",
+"Is that foam? Are they mad? Don't touch the foam!",
+"How fast are they? Faster than me? Everything's faster than me!",
+"Can they hear my heart? I can hear my heart!",
+"I wanted a cat. Now I don't even want a cat!",
+"Back to back! Please! I need somebody's back!"
 ]
 },
 "foes/Celestials": {
 "man": [
 "I said my prayers! I missed one! Was it that one?",
 "Where do we hide? They've got wings, they'll see us anywhere!",
-"If heaven's against us, who do I pray to now?"
+"If heaven's against us, who do I pray to now?",
+"Is it a sin to hit one? Somebody must know!",
+"They're so bright! I can't see! Can anyone see?",
+"If we beat heaven, do we get in trouble?",
+"I stole a pear once! Is this about the pear?",
+"Will there be lightning? Nobody stand up too straight!",
+"I was afraid of everything except angels! Now look!",
+"You've got the wrong people! Check again! Please check!"
 ],
 "woman": [
 "Who's been talking to them? What did they say I did?",
 "Watch above! Oh, my neck. Watch above anyway!",
-"I asked them to watch over me! Not like this!"
+"I asked them to watch over me! Not like this!",
+"Is this the end of the world? Is it today?",
+"I've felt guilty all week! I knew it was for something!",
+"Do we kneel? Do we fight? I can't do both!",
+"What if they're right? What if we're the bad ones?",
+"Don't let them lift you! They'll drop you!",
+"I've been good! I've been too scared not to be!",
+"Please don't judge me today! I slept so badly!"
 ]
 },
 "foes/Constructs": {
 "man": [
 "Is it meant to tick like that? Is it getting faster?",
 "Do they wind down? How long? Can we wait somewhere else?",
-"All that metal, and I'm so soft! We're all so soft!"
+"All that metal, and I'm so soft! We're all so soft!",
+"They don't get tired? Ever? I'm tired already!",
+"Who wound them up? Are they near? Are they watching us?",
+"What if they burst? Things with springs burst!",
+"They don't blink! Why would anyone build that?",
+"Does it know I'm scared? Does it know anything?",
+"Would they rust? Why does nobody ever bring a bucket?",
+"What if one falls on me? Who'd lift it?"
 ],
 "woman": [
 "Something clicked! Which one clicked?",
 "You can't beg a machine! I've got nothing else ready!",
-"Tie your hair back! Cogs catch hair! Cogs catch everything!"
+"Tie your hair back! Cogs catch hair! Cogs catch everything!",
+"Do they stop once we're down? Who'd make them stop?",
+"They don't breathe! I keep listening for it!",
+"Stop! Halt! Off! What's the word? There must be a word!",
+"I don't trust mills! I don't trust pumps! Now these!",
+"What if a bit flies off? Cover your eyes!",
+"All that grinding! It's in my teeth! Has anyone got oil?",
+"Will they stop when it gets dark? Do machines know it's dark?"
 ]
 },
 "foes/Cultists": {
 "man": [
 "Are they cursing us already? My left foot's gone funny!",
 "Don't bleed near them! They'll use it!",
-"Robes! You can't see what's under robes! Knives, probably. Or worse."
+"Robes! You can't see what's under robes! Knives, probably. Or worse.",
+"Is it a full moon? Is it a special day? Oh no.",
+"Don't breathe the smoke! Is there smoke? There's usually smoke!",
+"They're not even scared! How can they not be scared?",
+"Don't choose me! I don't want to be chosen!",
+"Did anyone take my hair? They only need one hair!",
+"I had a very quiet neighbour. Was it this? Was it?",
+"Stop them mumbling! Something always comes when they mumble!"
 ],
 "woman": [
 "Don't say your name! They do things with names!",
 "Who are they praying to? Is it listening? Is it coming?",
-"Nobody step in any circles! Check the ground! Any circles?"
+"Nobody step in any circles! Check the ground! Any circles?",
+"Don't listen to the words! Hum! Anybody, hum!",
+"Check me for strange marks after! Promise you'll check!",
+"Is it knives or snakes with them? Please not snakes!",
+"What did it promise you? Was it worth all this?",
+"I saved salt for this! Where do I throw it?",
+"Do we know any of them? I can't look!",
+"Keep me in the middle! They take from the edges!"
 ]
 },
 "foes/Demons": {
 "man": [
 "They came up from below? So the ground's not safe either?",
 "Horns! Right through me, I know it!",
-"I knew demons were real! And they all said don't fuss!"
+"I knew demons were real! And they all said don't fuss!",
+"Are they hot? Do they burn you if you touch them?",
+"They like this! Why does anyone like this?",
+"Please let it be quick. No! Let it be never!",
+"Don't get grabbed! They'll drag us down with them!",
+"Every bump in the night! It was you, wasn't it?",
+"Can I be sick first? Is there time?",
+"Go round the side! No, stay! No, go round!"
 ],
 "woman": [
 "Don't make them angry! Oh, they came angry!",
 "My legs want to go! I'm holding them here!",
-"The belly? The knees? Where are demons soft? Quick, where?"
+"The belly? The knees? Where are demons soft? Quick, where?",
+"Does holy water work? Who's got some? Why has nobody got some?",
+"They'll break my bones! I need all my bones!",
+"I'm going to shout! If I'm shouting, I can't faint!",
+"Did they come for me? Is it because I swore?",
+"I can smell burning! Is that them? Is it us?",
+"Who's staying next to me? Say you're staying!",
+"If we kill them, do they come back? Angrier?"
 ]
 },
 "foes/Devils": {
 "man": [
 "They're being polite! That's the worst sign! Get ready!",
 "I nodded! Does nodding count?",
-"Is my soul still in there? How would I know?"
+"Is my soul still in there? How would I know?",
+"I can't say no to people! This is my nightmare!",
+"I signed something last week! Who was that clerk?",
+"If it sounds fair, hit them! Hit them faster!",
+"No! Whatever it is, no! Was that clear enough?",
+"Do they know what I want? I only want to sleep!",
+"Has anyone here made a deal? I won't be cross!",
+"Is it a trick if they lose? Is it a trick anyway?"
 ],
 "woman": [
 "Do they know my name? Who said my name?",
 "If I start saying yes, stand on my foot! Hard!",
-"There's a catch! Where's the catch? I always find it!"
+"There's a catch! Where's the catch? I always find it!",
+"Nobody promise anything! Not even to be careful!",
+"I said I'd give anything for some quiet! Did they hear?",
+"Is maybe a yes? I say maybe all the time!",
+"Don't pick up any paper! Don't touch a pen!",
+"Who've they talked to already? Be honest! Was it you?",
+"Is anyone else starting to like them? Stop it! Stop liking them!",
+"I lie awake over a borrowed cup! I can't owe a devil!"
 ]
 },
 "foes/Dragons": {
 "man": [
 "Do they chew, or is it straight down? I need to know!",
 "All my life I've watched for dragons. They laughed at me!",
-"Don't bunch up! One breath and we're all cinders!"
+"Don't bunch up! One breath and we're all cinders!",
+"I check every candle twice! Twice! And now dragons!",
+"Did we wake them? Who was loud? Was it me?",
+"We never touched your gold! Nobody touched any gold!",
+"The small ones bite too! Watch the small ones!",
+"Is it hot? Is it just me? It's hot!",
+"How thick are scales? Thicker than us? Much thicker?",
+"I don't want to be eaten! Anything but eaten!"
 ],
 "woman": [
 "Water! Who's got water? Is that all the water?",
 "Look up! Is there another? There's always a bigger one!",
-"Get behind something stone! Not wood! Stone!"
+"Get behind something stone! Not wood! Stone!",
+"Who decided we could fight dragons? Did they mean us?",
+"Don't run straight! Zigzag! Everyone zigzag!",
+"Is my hair singed? It smells singed! Somebody smell it!",
+"They can hear a whisper a mile off! Shh! Shh!",
+"Is it under the chin? Under the wing? I forget!",
+"My bucket's by my bed! What use is it there?",
+"Please be full. Please have had a big breakfast."
 ]
 },
 "foes/Eldritch": {
 "man": [
 "They're all looking at me! All the eyes! All of them!",
 "I've dreamt these. I've dreamt exactly these! Am I awake?",
-"My head's buzzing. Is yours? Is that them getting in?"
+"My head's buzzing. Is yours? Is that them getting in?",
+"Don't count the eyes! I counted! Don't count them!",
+"I worry about everything, and I never thought of this!",
+"What's that smell? Is it the sea? Why the sea?",
+"Where did they get in? Is it shut? Somebody shut it!",
+"Something's humming. Please say it's one of you.",
+"Which way's up? Hold on to me! Which way's up?",
+"I'll never sleep again! I hardly slept as it was!"
 ],
 "woman": [
 "They know what I'm afraid of! They've got the whole list!",
 "Quick, ask me my name! I want to check!",
-"Where do the arms stop?"
+"Where do the arms stop?",
+"Are they wet? Please don't let them be wet!",
+"They shouldn't bend that way! Nothing should bend that way!",
+"What do they want? What if they don't want anything?",
+"If I go strange, shout at me! Keep shouting!",
+"Think of soup! Think of socks! Think of anything else!",
+"Is it still today? It felt like today a moment ago!",
+"Something whispered! Right inside my ear! Did it whisper to you?"
 ]
 },
 "foes/Ensorcelled thralls": {
 "man": [
 "They can't help it! Could that happen to us? Could it already?",
 "Find the enchanter! Quick, before they get in my head too!",
-"I'm sorry! I know it isn't you!"
+"I'm sorry! I know it isn't you!",
+"What if I know one of them? Don't let me look!",
+"If it gets me, tie me up! Tight!",
+"Are they awake in there? Are they screaming in there?",
+"I'm so easy to boss about! I'd be first!",
+"Does it hurt when it wears off? Will they remember us?",
+"Keep your heads busy! Sums! Everybody do sums!",
+"Do we all still feel like ourselves? Everyone? Answer me!"
 ],
 "woman": [
 "Oh, I don't like their eyes. Nobody's in their eyes.",
 "They didn't choose this! Careful! Not the head!",
-"I heard a voice this morning! Was that mine?"
+"I heard a voice this morning! Was that mine?",
+"Wake up! Fire! Thieves! Oh, why won't you wake up?",
+"What if we kill one? I'd never forgive myself!",
+"How did they get caught? Was it a drink? A song?",
+"They're not even frightened. They should be frightened!",
+"Are my hands still mine? Yes. Check again. Yes.",
+"Trip them! Sit on them! Just don't kill them!",
+"If I go quiet, worry! I'm never quiet!"
 ]
 },
 "foes/Fae": {
 "man": [
 "Did I just agree to a game? I only said hello!",
 "Is that music? Cover your ears!",
-"Don't turn me into anything! Especially not a frog!"
+"Don't turn me into anything! Especially not a frog!",
+"What are the rules? Fairies always have rules!",
+"Who's got iron? They hate iron! Do they hate iron?",
+"I lost a button last week! Was that you?",
+"I don't like games! I never win games!",
+"Don't dance! If your feet start, sit down!",
+"Has anyone been swapped? Count us! Count us again!",
+"Did I offend you? Did I step on a flower?"
 ],
 "woman": [
 "Don't thank them! Don't laugh! What else mustn't we do?",
 "Don't you giggle! I know when I'm being giggled at!",
-"Is that really you? Say something only you'd say!"
+"Is that really you? Say something only you'd say!",
+"Turn your socks inside out! It helps! I think it helps!",
+"No gifts! Keep your gifts! I don't want any gifts!",
+"Is the ground real? Are we real? Somebody pinch me!",
+"Don't follow any little lights! Promise me! No lights!",
+"Will they keep us? How long do they keep people?",
+"Don't steal my voice! I need it for screaming!",
+"Are the little ones worse? They're worse, aren't they?"
 ]
 },
 "foes/Gargoyles": {
 "man": [
 "I always said statues watch you! Nobody believed me!",
 "How many roofs have I walked under? They were up there!",
-"Mind your heads! If one drops on us, we're flat!"
+"Mind your heads! If one drops on us, we're flat!",
+"What hurts stone? Anyone? Does anything hurt stone?",
+"What's the fort made of? Is it stone? Oh no.",
+"How long were they just standing there? Did they hear us?",
+"Stone fists! Oh, my teeth! My poor teeth!",
+"Were they holding something up? Is it going to fall?",
+"Can they turn us to stone? My neck's stiff already!",
+"I'd lose to a plain wall! These can hit back!"
 ],
 "woman": [
 "Which ones are just statues? Somebody go and poke them!",
 "Don't lean on anything! It might be one of them!",
-"I always bow to statues! It hasn't helped!"
+"I always bow to statues! It hasn't helped!",
+"There was one over our chapel door! Is it still there?",
+"Can they run? Stone can't run! Say it can't run!",
+"What else is alive? The doorstep? The well?",
+"They don't bleed! How will we know if we're winning?",
+"I can hear scraping. Is that them? I hate scraping!",
+"Stop being alive! You were fine as you were!",
+"Did I wake them? I didn't touch anything! Did I?"
 ]
 },
 "foes/Ghosts": {
 "man": [
 "Did it go through me? I felt something go through me!",
 "What did you die of? Is it catching?",
-"I said that wailing wasn't the wind! I said so for ages!"
+"I said that wailing wasn't the wind! I said so for ages!",
+"What if they don't know they're dead? Who breaks it to them?",
+"Don't breathe them in! Mouths shut!",
+"If I die here, do I end up wailing too?",
+"Salt! Wasn't it salt? Or was that for slugs?",
+"Are they sad or angry? I can't work out which!",
+"Somebody hum! I can't bear that wailing!",
+"There could be one inside the ground! Right under us!"
 ],
 "woman": [
 "Has it turned cold? Feel my hands! It's turned cold!",
 "Can you even hit a ghost? Who's tried?",
-"Don't let it be somebody I know! Do I know them?"
+"Don't let it be somebody I know! Do I know them?",
+"Is everyone here alive? Say something, all of you!",
+"Did we walk over a grave? Whose grave was it?",
+"I sleep with my head covered because of you!",
+"What if one gets inside me and won't come out?",
+"Oh, that wailing! I'll hear it for weeks!",
+"They can't die twice! So how does this end?",
+"Can they see us properly? Maybe we're the blurry ones!"
 ]
 },
 "foes/Golems": {
 "man": [
 "Was that one step? Just one?",
 "Who made them? Are they cross with us? Can we apologise?",
-"Go home! That's an order! Oh, why won't it work for me?"
+"Go home! That's an order! Oh, why won't it work for me?",
+"Can they squash a person flat? All the way flat?",
+"What were they ordered to do? All of us? Or just one?",
+"Is the ground strong enough for them? It's shaking!",
+"I get tired on stairs! They never get tired!",
+"Don't hide behind me! I was going behind you!",
+"One little rune wrong and they'd go mad! Who checked the runes?",
+"I feel like a beetle!"
 ],
 "woman": [
 "Where are the runes? Rub them out! Does that work?",
 "If one trips, which way does it fall? Not this way!",
-"It won't stop if I scream, will it?"
+"It won't stop if I scream, will it?",
+"Where's their maker? Shout for them! Somebody shout for their maker!",
+"Do they know we're people? Do they know we're soft?",
+"If it picks me up, I'll faint! Then what?",
+"Spread out! One foot could get three of us!",
+"I can't read runes! What if they say kill everyone?",
+"Is it clay? Could we wet it? Would it go soft?",
+"They don't even hate us! That's so much worse!"
 ]
 },
 "foes/Greenskins": {
 "man": [
 "So loud! I can't hear what's creeping up on us!",
 "Orcs and goblins? Both? Couldn't it be one or the other?",
-"Watch the goblins! They go for the knees! I need my knees!"
+"Watch the goblins! They go for the knees! I need my knees!",
+"What's the shouting about? Is it about us? Is it about me?",
+"Somebody's told them where we are! Who was it?",
+"They'll want a trophy! I don't want to be a trophy!",
+"Don't shout back! It only cheers them up!",
+"My ears! My poor ears!",
+"How do they all sleep in one camp? I'd never sleep!",
+"I've had orc dreams since I was small! They were quieter!"
 ],
 "woman": [
 "They like fighting! How can they like it? I feel sick!",
 "I can't shout that loud! Somebody shout back for me!",
-"Stand still! I've lost track of the little ones!"
+"Stand still! I've lost track of the little ones!",
+"Do goblins bite? Are their teeth clean? I bet they aren't!",
+"Count the goblins! No, they won't hold still! Count again!",
+"Are they going to charge? All at once? Can't they take turns?",
+"Hands on your pockets! Goblins have quick little hands!",
+"Can't we just say they won? They'd like that!",
+"I jump when a door shuts! And now orcs!",
+"Who stands at the front? Is it decided? It isn't me?"
 ]
 },
 "foes/Inquisitors": {
 "man": [
 "I didn't do it! What was it? I didn't do it!",
 "Have they got a fire ready? They burn witches! Do I count?",
-"Which prayer do they want? I know three! I'll say all three!"
+"Which prayer do they want? I know three! I'll say all three!",
+"I sneezed in chapel once! Do they know about that?",
+"I've got a wart! Is a wart enough?",
+"What if I am guilty and nobody's mentioned it?",
+"They're so sure! I'm not even sure of my own name!",
+"Has anyone got anything odd in their pockets? Herbs? Feathers? Anything?",
+"I dreamt something wicked last night! Do they punish dreams?",
+"Swear I'm ordinary! Somebody swear I'm ordinary! Loudly!"
 ],
 "woman": [
 "Don't question me! I'd confess to anything! I'd confess to weather!",
 "I talk to myself! That's not a spell! It's only worrying!",
-"Who reported us? Was it the neighbours? Somebody reported us!"
+"Who reported us? Was it the neighbours? Somebody reported us!",
+"Do they drown you to check? And if you float?",
+"Everyone look innocent! Not like that! That looks worse!",
+"If I shake, they'll say I'm possessed! I'm always shaking!",
+"I've never cursed anyone! I've only thought it! Once!",
+"Don't say you know me! It's safer for you!",
+"Is there a trial? Do we get a trial? Do they bother?",
+"I burnt my old letters! Did I burn them all?"
 ]
 },
 "foes/Insects": {
 "man": [
 "Too many legs! Far too many!",
 "I shake my boots out for the little ones! And now this!",
-"Are there eggs? There'll be eggs. Nobody step on the eggs!"
+"Are there eggs? There'll be eggs. Nobody step on the eggs!",
+"Where do they come out of? Is there a hole? Is it big?",
+"Check above! Spiders drop! They always drop!",
+"How many eyes is that? Which ones are looking at me?",
+"Don't get stung! I swell up! I swell up terribly!",
+"If they're this big, what eats them?",
+"I hate how fast they go! Nothing should go that fast!",
+"Not the face! Not my face!"
 ],
 "woman": [
 "What do they eat? Don't answer! What do they eat?",
 "Where's the web? There's a web somewhere! Don't move!",
-"Do they jump? Say they don't jump!"
+"Do they jump? Say they don't jump!",
+"Tuck everything in! Sleeves, trousers, all of it! Tuck it in!",
+"I once found one in my bed! A tiny one! I moved rooms!",
+"Did that one look dead? They pretend! Don't go near it!",
+"Is the venom quick? Is it better if it's quick?",
+"They walk on walls! Nowhere's safe if they walk on walls!",
+"I'm itching all over! Is it them? Is it only me?",
+"Who's been feeding them? They can't just get that big!"
 ]
 },
 "foes/Mermen": {
 "man": [
 "I stay away from the sea! I was careful! They came anyway!",
 "Drowning was third on my list! Third!",
-"Is the tide coming in? Are they bringing it with them?"
+"Is the tide coming in? Are they bringing it with them?",
+"Don't let them drag you off! It's always dragging with them!",
+"I don't even like baths! I don't like deep bowls!",
+"What else followed them up? Is there something bigger behind them?",
+"Did we eat their fish? Is this about the fish?",
+"Can they breathe up here? Why can they breathe up here?",
+"Is it raining? Would rain make them stronger?",
+"They're cold! I just know they'd be cold to touch!"
 ],
 "woman": [
 "I can't swim! Are we near water? How near?",
 "Careful, fins have spines! Some have poison! Do these have poison?",
-"How long can they stay out of water? Can't we just wait?"
+"How long can they stay out of water? Can't we just wait?",
+"Do they sing? Is it mermen who sing? Cover your ears!",
+"I knew something was under there! I always lifted my feet!",
+"Get them away from the water! Or get us away! Something!",
+"What do they do with people down there? Do they bury them?",
+"They don't blink much, do they? Fish don't blink!",
+"My chest's gone tight! I'm not even wet!",
+"I lived by a pond once. I moved because of the pond."
 ]
 },
 "foes/Plants": {
 "man": [
 "That one moved. That one too. Oh, they're all moving!",
 "Do they spit? Some plants spit. Cover your eyes!",
-"I kept off the grass my whole life because of this!"
+"I kept off the grass my whole life because of this!",
+"Is it behind us too? Grass is behind us! Everywhere's grass!",
+"It's got my foot! No. No, that's my own foot.",
+"I ate a salad yesterday! Do they know?",
+"Do they feel it when you cut them? Do they scream?",
+"Thorns! They'll go septic! Thorns always go septic!",
+"Has anyone watered these? Why would anyone water these?",
+"Not round my neck! Anywhere but my neck!"
 ],
 "woman": [
 "Teeth! What does a flower want with teeth?",
 "Is it the itchy kind? I'm itching. I'm itching already!",
-"Somebody gave me flowers once. I was right to worry!"
+"Somebody gave me flowers once. I was right to worry!",
+"There's a pot on my windowsill! I left it alone in there!",
+"Fire! Do we use fire? What if the whole wood goes up?",
+"Which ones are ordinary plants? I can't tell! Hit them all!",
+"Is that pollen? I can't fight and sneeze!",
+"They've got no ears! I can't even beg!",
+"I hate the quiet ones! A bear at least growls!",
+"I swallowed a pip once. I've worried about it ever since."
 ]
 },
 "foes/Skeletons": {
 "man": [
 "No eyes! How are they looking at me with no eyes?",
 "Stop rattling! I hear that in bed already!",
-"Count the pieces after. I don't want a hand following me."
+"Count the pieces after. I don't want a hand following me.",
+"Did they lose their war? They were soldiers! Real ones!",
+"What if the heads roll? What if one rolls at me?",
+"Who dug them up? Did they dig themselves up?",
+"Will that be me? Still fighting? I can't even rest then?",
+"They can't be scared any more! That's not fair!",
+"What killed them? Is it still about?",
+"I can feel all my bones! Every one! They're all shaking!"
 ],
 "woman": [
 "What clicked? Was that them? Was that my knee?",
 "Where do I hit them? They're all gaps!",
-"Is that what's inside me? Right now?"
+"Is that what's inside me? Right now?",
+"Can they come apart and still get us? Even just the arms?",
+"Smash them small! Smaller! I want to be sure!",
+"They don't bleed, they don't breathe, what do they do?",
+"How many died here? Are we standing on the rest?",
+"Would a dog help? Dogs like bones! Who's got a dog?",
+"I jumped at a coat stand last night! And now this!",
+"They must be so cold. Oh, don't make me sorry for them!"
 ]
 },
 "foes/Slavers": {
 "man": [
 "Not ropes. Keep the ropes off me, I can't breathe!",
 "If they get me, come and find me. Swear it!",
-"You don't want me! I drop things! I faint!"
+"You don't want me! I drop things! I faint!",
+"Where's the cart? They'll have a cart somewhere! With a cage!",
+"Don't get separated! That's when they take you!",
+"How much would I fetch? No! I don't want to know!",
+"Is anyone missing? Count! Is everybody still here?",
+"Have they been following us? How long? Since this morning?",
+"Nets! They might have nets! Watch out for nets!",
+"You can't sell people! You can't! Why doesn't anybody stop you?"
 ],
 "woman": [
 "I'll bite! I'll scream! I've practised both!",
 "I've bolted my door against you since I was little!",
-"They called me silly for fearing you. I wasn't silly!"
+"They called me silly for fearing you. I wasn't silly!",
+"If they grab me, grab my other arm! Don't let go!",
+"I've planned how to escape! Eleven ways! I've forgotten them all!",
+"Which of us would they want first? Hide that one!",
+"Did anyone talk to a friendly stranger today? Anyone at all?",
+"I won't go! I'll lie down! I'll make myself heavy!",
+"Are there people locked up somewhere? Do they know we're here?",
+"What if they sell us to different places?"
 ]
 },
 "foes/Slimes": {
 "man": [
 "Check your boots! It gets in through the seams!",
 "Nobody slip! Oh, I'm going to slip. I know I am.",
-"No bones! How do you stop something with no bones?"
+"No bones! How do you stop something with no bones?",
+"Which way's it going? It hasn't got a front!",
+"Don't put your hand in! I know you want to!",
+"What's that inside it? Is that somebody's shoe?",
+"I can't scream if I'm inside one! Nobody would hear!",
+"Is it breathing? It's wobbling! Why's it wobbling?",
+"Would it dry out? Can we wait for a hot day?",
+"I'm never lifting a damp stone again! Never!"
 ],
 "woman": [
 "Is it on me? Look at my back! Is it on me?",
 "Don't let it drip on you! It burns, I know it burns!",
-"That's jelly ruined for me. And soup. And porridge."
+"That's jelly ruined for me. And soup. And porridge.",
+"Is that a puddle or one of them? Don't step there!",
+"Can it get in through your nose? Cover your nose!",
+"How long does it take to swallow you? Is it slow?",
+"Who do we pull out first? Shall we agree that now?",
+"Oh, it's the wet noise! I can't stand the wet noise!",
+"What was it, to begin with? Was it a person?",
+"I'll need a bath! What if that makes it grow?"
 ]
 },
 "foes/Soldiers": {
 "man": [
 "You're not here to call me up, are you?",
 "All those boots together. It goes right through my stomach!",
-"A sergeant sent me away once. He said I twitched."
+"A sergeant sent me away once. He said I twitched.",
+"Is there a war? Did I miss a war?",
+"Are there more coming? There's never just one lot of soldiers!",
+"We're not standing in rows! Should we be in rows?",
+"Did we break a law? Which one? There are so many!",
+"They've all got the same face on! Nobody looks worried!",
+"Archers! Have they got archers? Where do they put the archers?",
+"Can't somebody say sorry and we all go home?"
 ],
 "woman": [
 "They've practised this! When did we last practise?",
 "Please, whose are you? Are you sure it's us you want?",
-"I could never march. I'd trip, and the whole row would go."
+"I could never march. I'd trip, and the whole row would go.",
+"What if it's a mistake? What if they've got the wrong road?",
+"Get them out of step! Everything falls apart without the step!",
+"I hid in a cupboard whenever soldiers came through! Where's a cupboard?",
+"Don't salute! Or do we? Is it rude if we don't?",
+"They won't stop for crying! They're trained not to!",
+"Somebody said drums. Are there drums? I can't do drums!",
+"Mind the sides! They come round the sides!"
 ]
 },
 "foes/Spirits": {
 "man": [
 "Did it go cold? It went cold. I felt that!",
 "Can you even hit a spirit? Won't my hand go through?",
-"Don't curse me! I've got enough going wrong!"
+"Don't curse me! I've got enough going wrong!",
+"Whose ancestors are they? They're not mine, are they?",
+"I've let my family down! They've come to say so!",
+"Is the wood angry? Is the river? Is everything angry with us?",
+"Don't look the animal ones in the eye! Or do you?",
+"How old are they? Do they get crosser as they get older?",
+"I talk to trees when I'm frightened! Were you listening?",
+"Will it rain frogs after this?"
 ],
 "woman": [
 "Did I step on something sacred? I did, didn't I?",
 "Sorry! Whatever it was, I'm sorry!",
-"What if one follows us home? What if it likes my room?"
+"What if one follows us home? What if it likes my room?",
+"If we win, will the crops fail? Will it be our fault?",
+"I picked some berries this week! Were they yours?",
+"Nobody break a twig! Not one twig!",
+"What do they see when they look at us? Is it bad?",
+"I asked my ancestors for a sign! I meant a small one!",
+"They were here first! Oh, we should never have come!",
+"Can you make peace with a spirit? Quickly, I mean?"
 ]
 },
 "foes/Tribesmen": {
 "man": [
 "Do they use poison? Somebody said poison. Nobody get scratched!",
 "Don't smile at them! It might mean something awful here!",
-"How many more are hiding? It's always more than you think!"
+"How many more are hiding? It's always more than you think!",
+"Is this their burial ground? Are we standing on somebody's uncle?",
+"We only came down the road! It looked like a road!",
+"Do they take heads? Somebody once said they take heads!",
+"Put your hands up! No, that might be rude! Hands down!",
+"Traps! There'll be pits! Test the ground first!",
+"Is there somebody in charge? Could we give them a present?",
+"Oh, they really mean it!"
 ],
 "woman": [
 "Did we cross a line? Was it marked? I never saw it!",
 "I haven't touched anything! Not a berry! Not a twig!",
-"We can leave! Can't we just leave?"
+"We can leave! Can't we just leave?",
+"Don't point at anything! It could be holy!",
+"How do you say sorry in their language? Does anyone know?",
+"They think we've come to take it! I don't even want it!",
+"Blowpipes! Is it this lot who have blowpipes?",
+"I get lost in my own street! Of course we've trespassed!",
+"They're not afraid of us at all, are they?",
+"Who read the map? Who was it?"
 ]
 },
 "foes/Vampires": {
 "man": [
 "I get dizzy from a pinprick. I can't spare any blood!",
 "Which one's staring at me? One of them is, I feel it!",
-"Years I've carried garlic. Years! And today I forgot it!"
+"Years I've carried garlic. Years! And today I forgot it!",
+"Is the sun up? How long until the sun's properly up?",
+"They can hear my blood! It's going so fast!",
+"Don't be polite to them! That's how it starts!",
+"Does it hurt, being bitten? Or is it nice? That's worse!",
+"I've slept in a scarf for years, and everybody laughed!",
+"Stakes! Who brought a stake? Nobody? Not even a chair leg?",
+"Collars up! Chins down!"
 ],
 "woman": [
 "Nobody bleed! Not one drop!",
 "Don't blink, they're so quick. Oh no, I blinked!",
-"I never invited you in! I never invite anybody in!"
+"I never invited you in! I never invite anybody in!",
+"Check my neck! Is there a mark? Look properly!",
+"If I start fancying blood, lock me in the cellar!",
+"They're centuries old! They've done this thousands of times!",
+"I nail my window shut at night! They're why!",
+"Don't listen if they call you over! Hold on to my arm!",
+"Has anyone got a mirror? I want to check all of us!",
+"They look so calm and so hungry!"
 ]
 },
 "foes/Zombies": {
 "man": [
 "They're slow. That's good. So why am I still shaking?",
 "Bury me deep, all right? Really deep. With a rock on.",
-"I can outrun these. Unless I trip. Oh, I'll trip!"
+"I can outrun these. Unless I trip. Oh, I'll trip!",
+"That smell! Is it catching? Can you catch it from the smell?",
+"Did that one blink? Dead things shouldn't blink!",
+"Don't get cornered! It's slow, and then you're cornered!",
+"Who buried them so badly? Who does a job like that?",
+"I check I'm breathing every morning! Now I'll check twice!",
+"Is anything dropping off them? Don't step in it!",
+"They never stop for a rest! We'll have to, and they won't!"
 ],
 "woman": [
 "What if I know one? What if one knows me?",
 "I'm going to be sick. No. Yes. No.",
-"If I'm bitten, do I turn? How fast? Be honest!"
+"If I'm bitten, do I turn? How fast? Be honest!",
+"Did anyone get scratched? Scratches count! I think scratches count!",
+"They want to eat us! Actually eat us! With those teeth!",
+"Hold your sleeves over your mouths! Are you holding them?",
+"Is it a plague? Was it in the water? I drank the water!",
+"They were somebody's neighbours! They had breakfast once! Oh, it's horrible!",
+"Stay down! Oh, do stay down!",
+"Is that moaning them? It isn't one of us?"
 ]
 },
 "foes/Northern Jarldom": {
 "man": [
 "They like this! They actually like fighting! Oh, we're done for.",
 "You northerners would've thrown me off the boat by now.",
-"If they bang those shields, I'll jump. I'm warning you now."
+"If they bang those shields, I'll jump. I'm warning you now.",
+"Don't insult their beards! Or their boats! Or anything!",
+"Do they throw the axes? Can an axe turn corners?",
+"I wear two blankets in summer! The North would finish me!",
+"Which ones are the mad ones? Don't they have mad ones?",
+"Did they come by longship? Are there more longships?",
+"I can't even chop firewood! I shut my eyes!",
+"Mind your fingers! Axes take fingers!"
 ],
 "woman": [
 "Axes. It would be axes. I have dreams about axes.",
 "You go out on that sea on purpose? In the dark?",
-"Isn't it freezing up there? Have you all still got your toes?"
+"Isn't it freezing up there? Have you all still got your toes?",
+"Under the shield or over it? Quick, which? Under?",
+"Don't let them make a wall! They do that with shields!",
+"I'm shivering, and it isn't even the North!",
+"Is this a raid? Is it gold you're after? Or people?",
+"How's anyone that brave? Does it run in the water up there?",
+"Nobody call them cowards! Nobody even say the word!",
+"An axe doesn't even need to be sharp! Think about that!"
 ]
 },
 "foes/Western Kingdom": {
 "man": [
 "Nobody challenge me to a duel! I'd panic and say yes!",
 "Did they bring horses? I can hear hooves! Can you hear hooves?",
-"Castles have dungeons, don't they? I can't do dungeons!"
+"Castles have dungeons, don't they? I can't do dungeons!",
+"Can an arrow go through a person and hit the next one?",
+"Who have we offended? Is it a lord? Is it the king?",
+"They'll have rules for this! We don't know the rules!",
+"A knight can't even hear you beg in a helmet!",
+"Where are the gaps? There must be gaps in all that armour!",
+"If they take prisoners, who'd pay for me? Would you?",
+"Watch for lances! Long things! Anything long!"
 ],
 "woman": [
 "Should I have curtsied? Is it too late to curtsey?",
 "Where are the archers? Can anybody see the archers?",
-"If I yield, do you have to be nice? Is that a rule?"
+"If I yield, do you have to be nice? Is that a rule?",
+"Spread out! Archers love a crowd!",
+"I bumped into a knight once! I apologised for a week!",
+"Is there a law against hitting a noble? Which ones are nobles?",
+"Honour makes people stubborn! They won't ever stop!",
+"Can't the top one just have a quiet word with us?",
+"They've trained since they could walk! I've worried since I could walk!",
+"I'll yield! No, I won't! I might! Don't rush me!"
 ]
 },
 "foes/Eastern Empire": {
 "man": [
 "Not one cough. All those guards and not one cough!",
 "Go on, start! The waiting's worse! No, don't start!",
-"They've spotted the shaky one. It's me. I'm the shaky one."
+"They've spotted the shaky one. It's me. I'm the shaky one.",
+"Did anyone see them breathe? I'm watching, and I can't see it!",
+"They know exactly what comes next! I never know what comes next!",
+"I dropped something! They all heard it! Oh, they all heard it!",
+"Who's the captain? They all stand like the captain!",
+"Has the whole Empire heard of us? Are we on a list?",
+"Don't copy them! I tried! I got my feet muddled!",
+"Is it an insult if I shake? I don't mean it!"
 ],
 "woman": [
 "Shout something! Anything! You're frightening me!",
 "How do you keep your hands still? Mine won't. They never have.",
-"Calm down, everyone says to me. Well, they're calm, and it's horrible!"
+"Calm down, everyone says to me. Well, they're calm, and it's horrible!",
+"They've got a plan! I can see they've got a plan!",
+"Somebody must be nervous in there! Just one of you? Anyone?",
+"Is there a signal? Watch for a nod! Watch for anything!",
+"I practised being calm once. I got a nosebleed.",
+"They won't make a mistake! We'll make all of them!",
+"How far did they march for this? All the way from the East?",
+"Talk to me, somebody! It's too quiet!"
 ]
 },
 "foes/Southern Isles": {
 "man": [
 "Don't throw the harpoons! I'm hopeless at dodging!",
 "Sailors always slap me on the back. I nearly die every time.",
-"Stop being friendly! I'll relax, and then you'll stab me!"
+"Stop being friendly! I'll relax, and then you'll stab me!",
+"Are those harpoons barbed? Do they come out again?",
+"Is it a raid or a party? I don't like either!",
+"They've fought on wet decks in storms! I slip on dry floors!",
+"I hate loud and friendly! I never know when to run!",
+"I bet they've wrestled sharks! Look at them! They have!",
+"Do sailors fight dirty? It's sand in the eyes, isn't it?",
+"Stand sideways! There's less of you to harpoon!"
 ],
 "woman": [
 "Why are they so cheerful? Who's cheerful before a fight?",
 "I get seasick. I've got it now, just from sailors!",
-"The swords are curved! Which way do I duck?"
+"The swords are curved! Which way do I duck?",
+"Are they pirates? Is raider just a nice word for pirates?",
+"Something bad happens every time people sing near me!",
+"I'd burn in the Isles! I'd burn, and then I'd drown!",
+"One's going to wink at me! I'll go to pieces!",
+"Who are they shouting to? Are there more coming up behind?",
+"They're not worried about anything! It isn't healthy!",
+"Nobody whistle! Sailors say it brings storms! Don't even hum!"
 ]
 },
 "foes/Wolfkin Tribes": {
 "man": [
 "Shh! With those ears, they've heard our whole plan!",
 "One dog chased me once. One! How many is this?",
-"Does a wagging tail mean good? Does it mean good on them?"
+"Does a wagging tail mean good? Does it mean good on them?",
+"Did I wash? They'll track me for miles!",
+"Don't show them your throat! Chins down, everyone!",
+"They're hunters! That makes us the deer! I don't want to be the deer!",
+"Who's the leader of the pack? Is it the quiet one?",
+"Is it a full moon thing? Or are they always wolfkin?",
+"Nobody throw a stick! They'd be furious!",
+"I climb on the table when dogs come in!"
 ],
 "woman": [
 "Who's looking behind us? Packs come round behind! Somebody look!",
 "Don't run! Nobody run! They chase what runs! I want to run!",
-"Please don't howl! That means more of you!"
+"Please don't howl! That means more of you!",
+"Their ears will move first! Watch the ears!",
+"Do they bite as well? They've got weapons! They wouldn't bite too?",
+"I can't outrun a pack! I can't outrun a puppy!",
+"If you hurt one, they'll all come! All of them!",
+"Did that one growl? I felt it in my teeth!",
+"How long have they been tracking us? Since yesterday? Since breakfast?",
+"Don't stare! It's a challenge if you stare!"
 ]
 },
 "foes/Catfolk Bazaar": {
 "man": [
 "Did somebody pay you to do this? Who? Who hates us?",
 "Wear a bell, can't you? I never hear you coming!",
-"Where are the knives? You never see the knives until it's too late!"
+"Where are the knives? You never see the knives until it's too late!",
+"I can't haggle! I always end up paying more!",
+"Did one go behind me? I felt a tail! Was that a tail?",
+"Is there a price on me? Is it high? Who set it?",
+"I never paid for that spoon! Is this about the spoon?",
+"They can see in the dark! I can't see in the day!",
+"Count them! Now count again! Is it fewer?",
+"Poisoned knives? Would they? They would!"
 ],
 "woman": [
 "My purse! No, it's here. Is it lighter? It feels lighter!",
 "What would you charge to go home? I've got buttons!",
-"Don't say a number! Any number! That's how they get you!"
+"Don't say a number! Any number! That's how they get you!",
+"I owe somebody money! I'm sure I do! Was it catfolk?",
+"They play with things first! Cats do! They play with them!",
+"Check your straps! They'll cut a strap and you'd never know!",
+"Is it cheaper to lose? Oh, I hate bargaining!",
+"They're too quick! By the time I scream, it's done!",
+"Who've they already robbed? Is everybody's belt still on?",
+"Nobody look interested in anything!"
 ]
 },
 "foes/Elven Woods": {
 "man": [
 "Don't turn me into a toad, druids! I'd be a terrible toad!",
 "I only ever cut dead wood! I swear it was dead!",
-"Hundreds of years, and nothing got you? How did you manage it?"
+"Hundreds of years, and nothing got you? How did you manage it?",
+"Did I snap a twig? Is that what this is about?",
+"Are the trees on their side? They are, aren't they?",
+"We had a campfire! Oh no, we had a campfire!",
+"An elf can hit a moving leaf! I'm much bigger than a leaf!",
+"Don't touch the bark! Don't even lean!",
+"They'll remember my face for a thousand years!",
+"I breathe too loudly for a wood! I always have!"
 ],
 "woman": [
 "How long have you been following us? Days? Did I snore?",
 "Was that an arrow? Was that a bird?",
-"They're so graceful. I walk into doors. Oh, this is awful."
+"They're so graceful. I walk into doors. Oh, this is awful.",
+"Heads down! Is everyone's head down? Mine's down!",
+"I'm sitting on wood all day at home! Do they know?",
+"Will the druids set the roots on us? Lift your feet!",
+"I picked up a pine cone! I'll put it back!",
+"They've never been clumsy! Not once! In all those years!",
+"Is there a path we're allowed on? Is there even one?",
+"Nobody mention axes!"
 ]
 },
 "foes/Dragon Throne": {
 "man": [
 "Mind the horns! Everyone mind the horns! I'm minding the horns!",
 "If the guards are this big, how big's the lord?",
-"Don't breathe at me! Breathe over there! Over there!"
+"Don't breathe at me! Breathe over there! Over there!",
+"Did somebody take a coin? Just one coin? Own up!",
+"I don't even like gold! It makes me nervous!",
+"One swing of that tail and my legs are gone!",
+"Where do you even hit them? It's scales all the way down!",
+"I smell smoke! I do! I smell smoke!",
+"Does the lord count the hoard every night? I would!",
+"Stay off the dry grass! Is it dry?"
 ],
 "woman": [
 "Is it getting warm? Is anybody else warm? Is that them?",
 "Who's got water? We need a bucket. We need ten buckets!",
-"Is your lord asleep? Let's all whisper. Please, let's whisper."
+"Is your lord asleep? Let's all whisper. Please, let's whisper.",
+"We're not thieves! Does anybody here look like a thief? Oh dear!",
+"They're bigger than my door! I'd never have shut them out!",
+"I burn my tongue on soup! I can't face fire!",
+"Would the lord come down here? In person? For us?",
+"Don't wear anything shiny! Hide it! Hide the shiny things!",
+"Claws as well? Horns, scales, and claws as well?",
+"Don't let them sneeze!"
 ]
 },
 "foes/Orc Horde": {
 "man": [
 "I'm going to be squashed. I always knew I'd be squashed.",
 "Take the lot! Just don't pick me up! I hate being lifted!",
-"Which of us looks weakest? It's me, isn't it? Oh, it's me."
+"Which of us looks weakest? It's me, isn't it? Oh, it's me.",
+"I can feel them stamping! It's coming up through my feet!",
+"Is it a whole horde? How many's a horde?",
+"I hid my good spoon this morning! I knew it!",
+"Don't try to block it! Get out of the way! Just get out!",
+"They could fold me up! Like washing!",
+"My voice has gone! They've got so much voice, and mine's gone!",
+"Is the fort locked? Did anybody lock the fort?"
 ],
 "woman": [
 "Don't shout! I can't think when you shout!",
 "Nobody said they'd be this big. Did somebody say? Was I listening?",
-"What if I hit one and it only gets angry?"
+"What if I hit one and it only gets angry?",
+"Is it food they want? Gold? The fort? Oh, not the fort!",
+"I flinch at a handshake! How do I fight an orc?",
+"They're so strong! One slap and I'd be in the next valley!",
+"I don't think they've ever been scared! Not for one minute!",
+"Duck! Is it time to duck? I'm ducking anyway!",
+"Has anyone ever said no to an orc horde? How did it go?",
+"Both hands! Hit them with both hands!"
 ]
 },
 "boss/Bandits": {

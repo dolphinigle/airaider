@@ -731,432 +731,936 @@
 "man": [
 "I used to leave bread out for outlaws.",
 "I'll bandage your wounded too, outlaws.",
-"Some robbers are only frightened. Go easy."
+"Some robbers are only frightened. Go easy.",
+"Outlaws, what trouble put you on this road?",
+"I'll pray for both sides, robbers included.",
+"Is anyone waiting up for you, outlaws?",
+"If a robber falls, let me sit with them.",
+"You could still turn back, outlaws.",
+"I wish them one honest breakfast, these outlaws.",
+"Robbers, I'd sooner learn your names than fight you."
 ],
 "woman": [
 "Robbers, I forgive you. Now stand aside.",
 "Being hunted must wear you thin, outlaws.",
-"Spare any robber who gives up."
+"Spare any robber who gives up.",
+"Take my blessing, robbers. It's all I carry.",
+"I hope they see tomorrow's sunrise, outlaws or not.",
+"My cell is warmer than a bandit's ditch.",
+"Steady, friends. Outlaws are only people.",
+"I'll remember these robbers in my evening prayers.",
+"You could be somebody's good neighbour, outlaw.",
+"I'd rather wash a robber's wounds than make them."
 ]
 },
 "foes/Beasts": {
 "man": [
 "I once sat up with a frightened wolfhound.",
 "We're the strangers here, not these animals.",
-"Lower your voices. We may only have scared them."
+"Lower your voices. We may only have scared them.",
+"Make it quick for them, friends. No cruelty.",
+"Perhaps they have young close by.",
+"Stand still a moment. They may pass us by.",
+"What's troubling you, poor beasts?",
+"My heart's quite slow. Stand near me, friends.",
+"May their dens be warm again by nightfall.",
+"I won't call them savage. They keep no grudges."
 ],
 "woman": [
 "Breathe slowly. Animals can smell a worry.",
 "There's no hatred in a beast.",
-"I'll grieve for these creatures afterwards."
+"I'll grieve for these creatures afterwards.",
+"Hush now, wild things. Hush.",
+"They woke to the same sunrise we did.",
+"Is one of them ill, do you think?",
+"Animals used to come right up to me.",
+"Run home, little wild hearts.",
+"They're only living as they were made to.",
+"I'm not afraid of their teeth. Stay by me."
 ]
 },
 "foes/Celestials": {
 "man": [
 "Heaven's own, and still so angry.",
 "I'd kneel, angels, but I'm needed here.",
-"Don't curse them. They believe they're doing good."
+"Don't curse them. They believe they're doing good.",
+"Forgive us, bright ones. We must stand here.",
+"I thought angels would have kinder faces.",
+"Did you hear me from my cell, angels?",
+"Don't be ashamed, friends. Heaven hasn't left us.",
+"Such light. It's like dawn through my bars.",
+"I can love heaven and still stand here.",
+"How small our quarrel looks beside those wings."
 ],
 "woman": [
 "Even heaven can be mistaken, I think.",
 "Who comforts you, angel, when you're troubled?",
-"Lower your wings. We mean heaven no harm."
+"Lower your wings. We mean heaven no harm.",
+"Would you judge us so quickly, angels, if you stayed?",
+"My faith can bear this, friends. Can yours?",
+"Angels, look at us kindly. Just once.",
+"I always hoped to meet an angel gently.",
+"They've come so far from home to be angry.",
+"Bless you, angels, whatever you do to us.",
+"Don't tremble. It's only light with wings."
 ]
 },
 "foes/Constructs": {
 "man": [
 "Poor metal. Nobody taught it mercy.",
 "I'd sooner see you turning a mill, machine.",
-"Kind words won't stop these machines. A pity."
+"Kind words won't stop these machines. A pity.",
+"It can't hear a prayer. I'll say one anyway.",
+"Listen to it tick. Almost restful.",
+"Did its maker ever get any sleep?",
+"Rest now, machine. Your work is done.",
+"I've no one to forgive here. Only metal.",
+"Stay calm, friends. The machine can't be angry.",
+"Somebody should have taught them to stop."
 ],
 "woman": [
 "No soul to worry over. How strange.",
 "Can a machine grow weary, I wonder?",
-"Strike the metal freely. Nothing in there suffers."
+"Strike the metal freely. Nothing in there suffers.",
+"Nobody will mourn these machines. I might, a little.",
+"Be still, iron thing. Be still.",
+"Do they ever get to see the morning?",
+"Machines don't tire, friends, so save your breath.",
+"They were given orders. I understand that.",
+"Whoever wound you up should let you rest.",
+"For once I needn't pray for both sides."
 ]
 },
 "foes/Cultists": {
 "man": [
 "You kneel too. We're not so different.",
 "Be gentle. Somebody misses them at supper.",
-"Lost your way? There's room beside me."
+"Lost your way? There's room beside me.",
+"Don't hate them for believing, friends.",
+"I'd walk any one of them out of there.",
+"I've doubted too, cultists. Nobody struck me down.",
+"Somebody taught them those words when they were grieving.",
+"May they find a gentler god after this.",
+"You needn't be afraid of your own priests.",
+"If a cultist weeps, put your sword away."
 ],
 "woman": [
 "Who frightened you into such a faith?",
 "Come out of the dark, friends. It's allowed.",
-"Don't mock their god. They're lost enough."
+"Don't mock their god. They're lost enough.",
+"You were lonely, and they took you in. Yes?",
+"Sit and talk with me, robed ones.",
+"Gently, friends. Faith can lead anyone astray.",
+"I had doubts in my cell. They passed.",
+"Their prayers sound so unhappy.",
+"You may leave that faith. Nobody here would scold.",
+"There's a sunrise waiting for you, cultists."
 ]
 },
 "foes/Demons": {
 "man": [
 "They want us to hate them. Don't.",
 "Were you made this angry, demons?",
-"I pray for demons too. Somebody should."
+"I pray for demons too. Somebody should.",
+"Come and be quiet with me, demon.",
+"Has anyone ever spoken softly to you, demons?",
+"Don't borrow their anger, friends. Keep your own hearts.",
+"Demons. My prayers will be long tonight.",
+"Breathe out, demon. Let some of it go.",
+"I wish they'd known one gentle morning.",
+"Bless you, horned one. I do mean it."
 ],
 "woman": [
 "So much rage. Doesn't it tire you?",
 "Shout all you like, demon. I'm calm.",
-"Does the sun never reach you down there?"
+"Does the sun never reach you down there?",
+"Stand close, friends. Their fury can't get inside us.",
+"I had a temper once. I do understand, demons.",
+"Poor demons. Born into all that noise.",
+"Look at me, demon. I'm not your enemy.",
+"They were never sung to sleep, I think.",
+"You may put your anger down here, demon.",
+"I'd sit beside a wounded demon. I wouldn't mind."
 ]
 },
 "foes/Devils": {
 "man": [
 "My soul is spoken for, devil.",
 "It must be lonely, devil, trusting nobody.",
-"I'd hear your troubles, devil. No bargain needed."
+"I'd hear your troubles, devil. No bargain needed.",
+"I want for nothing, devil. Truly.",
+"Let them talk, friends. Think of home.",
+"Devil, has anyone ever forgiven you?",
+"Such fine manners. I wish they were meant.",
+"If you're tempted, friends, say so. I'll listen.",
+"Devil, you could simply tell us the truth.",
+"One promised me an open door. I prayed instead."
 ],
 "woman": [
 "What did you sign, devil, to end up here?",
 "Don't listen if it promises to end your troubles.",
-"Your bargains only make me sad."
+"Your bargains only make me sad.",
+"You can't sell me morning, devil. I have it.",
+"Smile all you like. I see you're unhappy.",
+"Friends, bring your wishes to me, not to devils.",
+"Poor devils, always counting what they're owed.",
+"No clever words, devil. Just sit quietly with me.",
+"I've made one promise, devil, and it's to heaven.",
+"If one of you signed something, I shan't scold."
 ]
 },
 "foes/Dragons": {
 "man": [
 "How many summers have you seen, dragon?",
 "So much fire, and nobody to warm.",
-"Fly off, dragon. The sky is wide."
+"Fly off, dragon. The sky is wide.",
+"Breathe with me, friends. Let the dragon roar.",
+"Bless me, what a creature to have made.",
+"I've prayed by candles. Never by dragon fire.",
+"If it burns us, I'll still forgive it.",
+"Gently, dragon. We're very small.",
+"I hope the little scaly ones run away.",
+"I'd have liked to watch dragons at sunrise."
 ],
 "woman": [
 "A dragon is a marvel. I'm sorry for this.",
 "If I burn, don't turn back for me.",
-"Go back to sleep, dragon. No harm done."
+"Go back to sleep, dragon. No harm done.",
+"What are you guarding so fiercely, dragon?",
+"Old one, aren't you weary of fighting?",
+"Spare the small ones, if they'll let us.",
+"I'm warm and calm. Come, dragon.",
+"I prayed to see a wonder. Here it is.",
+"Do dragons grieve for each other, I wonder?",
+"I'll tell the other captives how lovely dragons are."
 ]
 },
 "foes/Eldritch": {
 "man": [
 "Think of a green field. Stay there.",
 "Does our world hurt your eyes, poor thing?",
-"Hum something with me. It steadies the mind."
+"Hum something with me. It steadies the mind.",
+"So many eyes. Is there any kindness in them?",
+"Shut your eyes, friends, and hear my voice.",
+"Even this, I think, can be prayed for.",
+"It whispers. I'd rather listen to you, friends.",
+"I don't understand you, creature. Bless you anyway.",
+"Say your mother's name, friends. Hold on to it.",
+"Go home, strange one, beyond our sky."
 ],
 "woman": [
 "If your mind hurts, look at me instead.",
 "Did you lose your way, strange creature?",
-"My mind is still. Come no further in."
+"My mind is still. Come no further in.",
+"Oh... which of your eyes should I speak to?",
+"It's inside my prayers. Gently, now. Out.",
+"Does anyone love it, where it comes from?",
+"I'm frightened, and that's all right.",
+"Afterwards, come and tell me what you saw.",
+"You must be so far from your own kind.",
+"Count your breaths with me, not its eyes."
 ]
 },
 "foes/Ensorcelled thralls": {
 "man": [
 "I'm a captive too. I'd never hate you.",
 "Come back to yourselves. We'll wait.",
-"Can you still pray in there? I'll pray for you."
+"Can you still pray in there? I'll pray for you.",
+"Forgive them, friends. Their hands aren't their own.",
+"Hold on in there. We know it isn't you.",
+"I have my cell. They haven't even that.",
+"Turn your blades aside. They're captives.",
+"Enchanter, let these people sleep in their own minds.",
+"I'd give them my own quiet, if I could.",
+"When you wake, I'll be sitting beside you."
 ],
 "woman": [
 "They left me my mind. Yours was taken.",
 "Somebody at home is praying for each of you.",
-"I'll learn your names once you're free."
+"I'll learn your names once you're free.",
+"Do you remember your mornings, poor captives?",
+"My body's kept too. I know half of it.",
+"Think of someone you love. Follow them back.",
+"I'll pray for the enchanter as well. It's hard.",
+"Somewhere inside, they're asking us to be careful.",
+"Catch them if they fall. Don't let them drop.",
+"Wake slowly, dear ones. There's no hurry."
 ]
 },
 "foes/Fae": {
 "man": [
 "Has a fairy ever wept, I wonder?",
 "Keep your own name to yourselves, friends.",
-"Such beauty, fairies, and so little kindness."
+"Such beauty, fairies, and so little kindness.",
+"I don't mind being laughed at, fairies.",
+"Friends, if you hear music, hear me praying too.",
+"They play so hard. Are they unhappy?",
+"Bless the fairies. They'll dislike that, I'm afraid.",
+"Trick me, fairies, and let the others be.",
+"I loved the fairy tales. I still do.",
+"I'd show you a plain sunrise, fairies. No magic."
 ],
 "woman": [
 "Your tricks can't upset me, fair folk.",
 "If the fairies tease you, let it float by.",
-"Is it dull, being lovely for so long?"
+"Is it dull, being lovely for so long?",
+"I'm a captive already, fairies. Your court can't tempt me.",
+"Dawn is lovelier than they are, friends. Remember that.",
+"Let them giggle. We'll stay quiet together.",
+"I'd pray for you, fairies, if you'd let me.",
+"They've never had to comfort anyone, I think.",
+"If they make you weep, come to me.",
+"Come, fairies, what's really the matter?"
 ]
 },
 "foes/Gargoyles": {
 "man": [
 "Do you miss the birds, gargoyle?",
 "Come down gently, statue. Nobody need break.",
-"Perhaps it guarded a temple once."
+"Perhaps it guarded a temple once.",
+"All those years of quiet, and now this.",
+"You had such stillness, statue. Go back to it.",
+"Stone walls have been good company to me.",
+"Who woke you, old stone? It was unkind.",
+"Sleep again, gargoyle. We'll walk softly.",
+"You've watched so many sunrises, gargoyle. I envy you.",
+"Patience, friends. Stone is slow to give in."
 ],
 "woman": [
 "Did the waking hurt you, stone creature?",
 "I've knelt beside statues like you.",
-"Stone can crack. Don't lose heart."
+"Stone can crack. Don't lose heart.",
+"Does the morning sun warm you, old stone?",
+"I talk to my cell wall. It's never answered.",
+"Such a sad face to be given, gargoyle.",
+"Let the moss grow back over you, gargoyle.",
+"Gargoyle, I'd sweep the leaves off you every morning.",
+"I'm sorry, gargoyle. You were made to be looked at.",
+"My heart aches a little, striking something so old."
 ]
 },
 "foes/Ghosts": {
 "man": [
 "Are you cold, spirits? You sound cold.",
 "They laughed and ate once, like us.",
-"I'll join you one day, spirits. Not yet."
+"I'll join you one day, spirits. Not yet.",
+"Sit down by me, lost ones. I've time.",
+"I'll leave a candle burning for these ghosts.",
+"You needn't haunt anyone. We'll remember you.",
+"I heard a ghost in the cells once. We talked.",
+"Walk towards the morning, spirits. It's that way.",
+"Leave your sorrow with me, spirits. I'll carry it.",
+"I'd have held your hand, ghost, had I known you."
 ],
 "woman": [
 "I've sat with the dying. Ghosts don't scare me.",
 "Don't hate them. Grief sounds like that.",
-"Go on, spirits. Nobody's angry with you now."
+"Go on, spirits. Nobody's angry with you now.",
+"Your troubles are over, spirits. You can stop.",
+"Don't shout at the dead, friends.",
+"Does it help you to cry, spirits?",
+"My grandmother's ghost would be welcome. So are you.",
+"Quietly, now. They've forgotten they may rest.",
+"I hope someone still visits their graves.",
+"It's nearly dawn for you, poor wanderers."
 ]
 },
 "foes/Golems": {
 "man": [
 "Somebody's hands shaped you, golem. Carefully, too.",
 "It bears us no malice. Mind its feet.",
-"They say we were clay once too, golem."
+"They say we were clay once too, golem.",
+"Who will let you rest, golem, if we don't?",
+"Such patience in that great face.",
+"I carry stones too, golem. I know the weight.",
+"Slow down, friends. It won't be hurried.",
+"Golem, may I call you brother?",
+"Let it lie down in the grass afterwards.",
+"It has never known a Sunday, that one."
 ],
 "woman": [
 "You only do as you're ordered. I understand.",
 "Find the runes. Let it finally stop.",
-"May your work end today, golem."
+"May your work end today, golem.",
+"I wonder if it likes the rain.",
+"Be calm, friends. It has no temper to lose.",
+"It looks so alone, even among its own kind.",
+"You may set your burden down now, golem.",
+"Birds could nest on those shoulders, if it rested.",
+"I hope no one ever wakes it for work again.",
+"Golem, I'd have sat with you in the evenings."
 ]
 },
 "foes/Greenskins": {
 "man": [
 "Such good spirits, orcs. Must we fight?",
 "Boys called me soft, orcs. I didn't mind.",
-"I'd sooner hear you sing, goblins."
+"I'd sooner hear you sing, goblins.",
+"Goblins, does anyone at home worry about you?",
+"All that noise, and my heart's still quiet.",
+"Let's finish this kindly, if orcs allow it.",
+"Careful with the little goblins, friends.",
+"Nobody call them ugly. They have feelings too.",
+"Let the goblins run if they've had enough.",
+"I'll wash the orcs' wounds as gently as ours."
 ],
 "woman": [
 "Orcs laugh so easily. I rather envy that.",
 "Shout, goblins. I can wait until you've finished.",
-"Are you never tired, goblins? Come and rest."
+"Are you never tired, goblins? Come and rest.",
+"Good morning, orcs. Need we do this?",
+"Let their shouting pass over you, friends.",
+"You'd be good company at a feast, goblins.",
+"Orcs, which of you is secretly tired?",
+"My sisters in prayer would faint at this din.",
+"I don't share your joy in this, orcs.",
+"Mend your quarrels with us over supper, goblins."
 ]
 },
 "foes/Inquisitors": {
 "man": [
 "It must be tiring, inquisitor, suspecting everybody.",
 "Leave your fires unlit, inquisitors. I beg you.",
-"They think they're saving us. Remember that."
+"They think they're saving us. Remember that.",
+"Inquisitor, when did you last doubt yourself?",
+"Don't answer their anger, friends. Just stand.",
+"I'd hear your confession, inquisitor, if you wished.",
+"We keep the same holy days, inquisitors.",
+"Inquisitors, somebody loves each person you accuse.",
+"I'd wash your feet, inquisitor, and mean it.",
+"I hope someone's gentle with you, inquisitors, when you're old."
 ],
 "woman": [
 "Who taught you to fear your neighbours so?",
 "Your god and mine might be friends, inquisitor.",
-"There's no witch here. Be at ease."
+"There's no witch here. Be at ease.",
+"Who did you lose, inquisitor, to become this?",
+"Judge me gently, if you must judge.",
+"Put down your lists of names, inquisitors.",
+"My faith never needed a torch, inquisitors.",
+"How heavy it must be, all that certainty.",
+"I'll forgive them. Give me until evening.",
+"Come and see the sunrise with us sinners, inquisitors."
 ]
 },
 "foes/Insects": {
 "man": [
 "I kept bees once. Move slowly, friends.",
 "I don't find them ugly. Truly.",
-"Whoever made those legs took great care."
+"Whoever made those legs took great care.",
+"A spider shares my cell. We get along.",
+"Go back under your leaves, little ones. Big ones.",
+"I never could step on a beetle.",
+"Breathe, friends. It's only a spider, grown large.",
+"They've a home near here, I expect.",
+"We'd look dreadful to them, I suppose.",
+"Shh. They feel it when you stamp."
 ],
 "woman": [
 "Don't shudder. They can't help their legs.",
 "They're living things too. Make it quick.",
-"Let them crawl past, if they will."
+"Let them crawl past, if they will.",
+"Spiders make such lovely webs at dawn.",
+"I used to carry moths out to the garden.",
+"Hold steady. They mean us no spite.",
+"Look at the colours on that shell.",
+"Crawl home, dear creatures. We'll let you.",
+"They work so hard, all of them together.",
+"I'm sorry you grew so large, little one."
 ]
 },
 "foes/Mermen": {
 "man": [
 "Do you have songs down there, sea folk?",
 "Such lovely scales. I'm sorry, sea folk.",
-"May the waves carry you off unharmed."
+"May the waves carry you off unharmed.",
+"Has something gone wrong in your waters?",
+"Return to the sea, friends. It must miss you.",
+"Let any who swim away go freely.",
+"I'd give a sailor's blessing, but I know none.",
+"Gently, sea folk. We haven't come to take anything.",
+"I'd like to hear the tide with you, sea folk.",
+"Let the sea have its people back alive."
 ],
 "woman": [
 "The sea used to calm me. Is it yours?",
 "Did our boats trouble you, sea folk?",
-"How does sunrise look from under the sea?"
+"How does sunrise look from under the sea?",
+"Do the drowned find rest with you, sea folk?",
+"I think they're more frightened of us.",
+"You move like water. It's lovely to see.",
+"Keep your hearts calm, friends. Calm as a harbour.",
+"I'd love to float once, and hear nothing.",
+"If you've children in the sea, go to them.",
+"Is the air hard on you, sea folk?"
 ]
 },
 "foes/Plants": {
 "man": [
 "Even thorns lean towards the light. Forgive me.",
 "Peace, green things. Be still.",
-"I grew roses at home. This saddens me."
+"I grew roses at home. This saddens me.",
+"A weed grows by my cell. I water it.",
+"I've never had to fear a flower before.",
+"Cut only what reaches for you, friends.",
+"You could simply grow, you know.",
+"I'd have sat in your shade gladly.",
+"Is it thirsty, or is it angry?",
+"Save me a seed from it, friends."
 ],
 "woman": [
 "Go gently with the roots. Something may grow back.",
 "You only wanted rain, didn't you, green ones?",
-"I'm sorry, flowers. You'd have been lovely."
+"I'm sorry, flowers. You'd have been lovely.",
+"Good morning, flowers. Must you bite?",
+"Something's poisoned their soil, I think.",
+"I still think it's beautiful, teeth and all.",
+"I'd plant you somewhere sunny, if you'd let me.",
+"Mind the buds, friends. They've done nothing yet.",
+"I talk to flowers. None ever came closer.",
+"Thorns only mean it's afraid of being picked."
 ]
 },
 "foes/Skeletons": {
 "man": [
 "Did word ever reach your families?",
 "Rest those bones, friends.",
-"I'll say a blessing where they fall."
+"I'll say a blessing where they fall.",
+"Your watch is over, soldiers. Sleep.",
+"Were you very young, I wonder?",
+"There's nothing left to defend, old soldiers.",
+"I don't mind your faces. We'll all wear them.",
+"Who keeps you from your graves, soldiers?",
+"We'll dig them a proper resting place afterwards.",
+"Even now they stand by one another."
 ],
 "woman": [
 "The order to stop never reached you, soldiers.",
 "I wish I knew what your friends called you.",
-"Let go, soldiers. Nobody will blame you."
+"Let go, soldiers. Nobody will blame you.",
+"Aren't you homesick, old bones?",
+"I'll gather them up myself. Every small bone.",
+"You were brave, soldiers. That's enough now.",
+"Don't be frightened. We've all got one inside.",
+"How many mornings have you missed, soldiers?",
+"I'd put a warm blanket over every one of them.",
+"The grass is soft, old soldiers. Lie in it."
 ]
 },
 "foes/Slavers": {
 "man": [
 "You can sell a body. Nothing more.",
 "Leave this trade. You'd find some peace.",
-"You've frightened many people, slavers. I still forgive you."
+"You've frightened many people, slavers. I still forgive you.",
+"Slavers, do you ever dream of their faces?",
+"I know that look. They're counting us.",
+"I've no hatred for you. It surprises me too.",
+"They took my brother's friend. I still think of him.",
+"Friends, don't become cruel because they are.",
+"I remember being priced. I thought of home.",
+"Who first taught you that people are goods?"
 ],
 "woman": [
 "I was taken too, slavers. My soul stayed mine.",
 "Selling people must be a lonely trade.",
-"Slavers, I still ask heaven to soften you."
+"Slavers, I still ask heaven to soften you.",
+"Would you want this for your own, slaver?",
+"My knees are weak, but my heart's quiet.",
+"Someone they sold is watching this same sky.",
+"What do you buy with it, slavers? Any comfort?",
+"Let the slavers live, friends, if you can bear it.",
+"I'll sit with their captives afterwards, if there are any.",
+"You can't take my mornings, slavers."
 ]
 },
 "foes/Slimes": {
 "man": [
 "Look how the light goes through it.",
 "It's only hungry. I can't hate it.",
-"I'll bathe your burns after."
+"I'll bathe your burns after.",
+"It has no face. I'll be kind regardless.",
+"Slowly, friends. It isn't in any hurry.",
+"It wobbles so softly. Almost sweet.",
+"I don't think slime can be wicked.",
+"Go and find a quiet pond, slime.",
+"Has it ever been anything else, poor thing?",
+"Nobody ever gave thanks for slime. I could."
 ],
 "woman": [
 "It can't know that it burns.",
 "Stay calm if it swallows you. We'll reach in.",
-"Go around us, slime. Please."
+"Go around us, slime. Please.",
+"It shines like dew on the grass.",
+"Step back, friends. It only wants to touch things.",
+"What a simple life it must have.",
+"Stay there, slime. That's right. Stay.",
+"Even this was wanted by somebody, surely.",
+"I'd let it be, if it would let us.",
+"Are you in there, slime? Can you hear me?"
 ]
 },
 "foes/Soldiers": {
 "man": [
 "They're told where to stand. So am I.",
 "I wish both sides home by sunset.",
-"Bless that front row."
+"Bless that front row.",
+"Which of you is frightened, soldiers? I won't judge.",
+"I hope their captain loves them.",
+"They've left warm beds for this, same as us.",
+"Steady, friends. They're as nervous as we are.",
+"Did any of you choose this, soldiers?",
+"I'd carry your letters home, soldiers.",
+"So many boots. So many worried families."
 ],
 "woman": [
 "Every one in that line has a name.",
 "You march so well together. Walk away together.",
-"I'll remember both sides tonight, soldiers."
+"I'll remember both sides tonight, soldiers.",
+"That one at the end looks homesick.",
+"Did you sleep at all, soldiers? I didn't.",
+"No cheering when they fall, friends. Promise me.",
+"I'd have brought them water, on another day.",
+"Has anyone thanked you for your marching, soldiers?",
+"I can't see enemies there. Only tired people.",
+"Keep their wounded out of the mud, friends."
 ]
 },
 "foes/Spirits": {
 "man": [
 "Peace, old spirits. What troubles you?",
 "We left you bread at harvest, back home.",
-"Forgive us, spirits."
+"Forgive us, spirits.",
+"Lower your voices, friends. This is holy ground.",
+"Have we forgotten something we promised you?",
+"Were we too loud for you, old ones?",
+"They aren't cruel. They've been forgotten, that's all.",
+"Let me kneel a moment. They may soften.",
+"Old ones, I've brought you nothing but my respect.",
+"Watch over us afterwards, spirits, if you can."
 ],
 "woman": [
 "Are you grieving, spirits? I'd stay and listen.",
 "The old women taught me to greet you, spirits.",
-"Spirits, I come to you with an open heart."
+"Spirits, I come to you with an open heart.",
+"Old ones, you were here before every sorrow of ours.",
+"The air's gone so still. They're near.",
+"Don't be harsh. Somebody's ancestors are standing there.",
+"Would you know me, spirits, if I sang?",
+"Show us the way around, old ones. We'll go.",
+"They feel older than any prayer I know.",
+"Rest in your rivers, spirits. We'll be careful."
 ]
 },
 "foes/Tribesmen": {
 "man": [
 "Bless your hearths, tribe. I'm sorry.",
 "Could we not sit down together, tribe?",
-"I'd have shared your fire gladly."
+"I'd have shared your fire gladly.",
+"Whose graves are on this land, tribe?",
+"Show us your boundary. I'd walk around it.",
+"I can't call them wild. They're only worried.",
+"Step back slowly, everyone. Let them see we can.",
+"Nobody mocks their customs. Not near me.",
+"Tribe, I'd take my shoes off to walk here.",
+"If their hunters fall, who feeds the old ones?"
 ],
 "woman": [
 "I want nothing of yours, tribe.",
 "They're afraid for their land. I would be.",
-"If any run back to their tribe, let them."
+"If any run back to their tribe, let them.",
+"Who sings to your children at night, tribe?",
+"Leave their sacred things standing, whatever happens.",
+"Your elders must be anxious for you.",
+"Go softly. This is somebody's whole world.",
+"Keep away from their huts. Children may be sleeping.",
+"They've watched the sun rise here all their lives.",
+"Your anger makes sense to me, tribe."
 ]
 },
 "foes/Vampires": {
 "man": [
 "You may have my blood. Nothing more.",
 "So many years, and still thirsty. I'm sorry.",
-"I could tell you about sunrise."
+"I could tell you about sunrise.",
+"Who made you this way, vampire? Did you agree?",
+"I'm not afraid of a long night, vampires.",
+"Let them rest at last. That's kindness, now.",
+"Is there anyone left who knew you young?",
+"Such old, tired eyes.",
+"I'd keep a vampire company until dawn.",
+"Vampire, do you still know any prayers?"
 ],
 "woman": [
 "You were somebody's neighbour, before the thirst.",
 "How lonely, to be feared at every door.",
-"Be sorry, vampires. It isn't too late."
+"Be sorry, vampires. It isn't too late.",
+"How many goodbyes have you said, vampires?",
+"I don't envy them one of those years.",
+"Don't let their beauty trouble you. Look at me.",
+"Would you walk into the dawn with me?",
+"Hunger made them cruel. I've been hungry too.",
+"Are you sorry when you wake, I wonder?",
+"My blood's very ordinary, vampires. So is my fear."
 ]
 },
 "foes/Zombies": {
 "man": [
 "Your souls have gone ahead. Follow them.",
 "Rest, friend. You've walked enough.",
-"It's only a body now. Be gentle."
+"It's only a body now. Be gentle.",
+"Who didn't get to bury you?",
+"Careful of their faces. Somebody kissed those.",
+"I've washed the dead before. They don't frighten me.",
+"Lie back in the earth. It's soft there.",
+"No jokes about them, all right?",
+"This time I'll see you're buried properly.",
+"Quietly now, old neighbour. It's over."
 ],
 "woman": [
 "Slowly, now. These were people.",
 "Don't mind the smell. They can't help it.",
-"I'll find some flowers for them afterwards."
+"I'll find some flowers for them afterwards.",
+"I'm so sorry they woke you like this.",
+"Don't look for anyone you knew among them.",
+"They should be under grass and daisies.",
+"Is there still a little of you left?",
+"I'll say the burial words while we work.",
+"Your troubles ended once. Let them stay ended.",
+"It reaches out as if it wants comfort."
 ]
 },
 "foes/Northern Jarldom": {
 "man": [
 "Are your winters very dark, northerners?",
 "Peace to your longships.",
-"Lower your axes. Somebody's keeping your fire lit."
+"Lower your axes. Somebody's keeping your fire lit.",
+"Your gods are louder than mine, northerners.",
+"I don't need a glorious death. Nor do you.",
+"Somebody carved those longships with love.",
+"They're proud, so let them leave proudly.",
+"Have you lost many to the cold?",
+"A northerner taught me to sit with silence.",
+"Warm your hands first, Jarldom. Then decide."
 ],
 "woman": [
 "Your snow must be lovely at dawn.",
 "Come out from behind your shields. Talk with me.",
-"Proud hearts, northerners. Let them soften a little."
+"Proud hearts, northerners. Let them soften a little.",
+"Does your jarl know each of you by name?",
+"They've crossed cold water for this. How sad.",
+"Let them keep their axes if they yield.",
+"Snow makes everything quiet. I'd love your country.",
+"Stand easy. Their shouting is half courage, half fear.",
+"I'd knit for every one of those cold northerners.",
+"Northerners, may the thaw come early for you."
 ]
 },
 "foes/Western Kingdom": {
 "man": [
 "Bless the archers. Bless whoever they aim at.",
 "Does all that honour weigh on you, knights?",
-"Knights, spare your foot soldiers this."
+"Knights, spare your foot soldiers this.",
+"I'd kneel to you, knights, and mean it kindly.",
+"Castles have cells too. I think of those people.",
+"Loose your arrows into the grass, archers.",
+"Who do you talk to, knight, when you're ashamed?",
+"They were children playing at knights, once.",
+"Your king needn't hear about it, if you leave.",
+"I hope there's a chapel where you sleep, knights."
 ],
 "woman": [
 "Is mercy still in your vows, knights?",
 "I miss bells. Do your castles have them?",
-"I have no rank, knights. It's a relief."
+"I have no rank, knights. It's a relief.",
+"Would your honour suffer if we simply talked?",
+"Visit your prisoners, knights. They'd be glad of it.",
+"I've scrubbed floors for lords. They sleep badly.",
+"Archers, let your arms rest a while.",
+"Be courteous to them. It may calm everyone.",
+"What would your mothers say, knights?",
+"I was taught to curtsey, not to fight knights."
 ]
 },
 "foes/Eastern Empire": {
 "man": [
 "What stillness. I could sit beside them.",
 "So quiet. Are any of them frightened?",
-"Peace, guards. You may rest too."
+"Peace, guards. You may rest too.",
+"You breathe together, guards. It's beautiful.",
+"What do they think about, standing so still?",
+"I learned stillness in a cell. Where did you?",
+"Nobody rush. They aren't rushing either.",
+"Somebody must worry, behind those calm faces.",
+"You may put down your duty for an hour.",
+"I've no quarrel with a single one of you."
 ],
 "woman": [
 "Don't fear their calm. Borrow some.",
 "They stand like people at prayer.",
-"Did you choose this, guards? I'd like to know."
+"Did you choose this, guards? I'd like to know.",
+"One of them just wants to sit down, surely.",
+"I'd bow to them, if there were time.",
+"Slow hearts, everyone. Slow as theirs.",
+"Is there tea in the mornings, where you serve?",
+"Guards, nobody would think less of you for leaving.",
+"So much care in them. I wish it healed.",
+"They're calm. That doesn't mean they're cold."
 ]
 },
 "foes/Southern Isles": {
 "man": [
 "I'd love to see sunrise from your islands.",
 "Fair winds to you, islanders.",
-"Does somebody light a lamp for you, sailors?"
+"Does somebody light a lamp for you, sailors?",
+"Who waits on the quay for you, islanders?",
+"Such warm voices. I can't dislike them.",
+"Go back to your boats while the sea's kind.",
+"Have you left many villages weeping, raiders?",
+"I'd mend your nets, islanders, sooner than this.",
+"Let their harpoons fall, and leave them be.",
+"They sound like people I'd have sung with."
 ],
 "woman": [
 "Keep your laughter, islanders. Put the swords away.",
 "May you all see your harbour again.",
-"I've never seen the sea. Tell me about it, sailors."
+"I've never seen the sea. Tell me about it, sailors.",
+"Islanders, have you buried many at sea?",
+"Is the water really as blue as they say?",
+"I hope your mothers can't see you raiding.",
+"They're laughing so nobody sees they're nervous.",
+"Sit in the warm with me, islanders, and talk.",
+"Take nothing from them but their swords.",
+"It must be hard, always leaving someone behind."
 ]
 },
 "foes/Wolfkin Tribes": {
 "man": [
 "If one falls, the whole pack grieves.",
 "Peace to your pack, wolfkin.",
-"Who comforts you, wolfkin, when you lose somebody?"
+"Who comforts you, wolfkin, when you lose somebody?",
+"You hunt to feed someone. I do understand.",
+"Let them carry their fallen away, if they ask.",
+"Don't corner them. Nobody thinks kindly in a corner.",
+"Listen to my heart, wolfkin. It isn't angry.",
+"Lie down in the long grass, wolfkin. Rest.",
+"Wolfkin, I'd trust you to watch over my sleep.",
+"Nobody strike a wolfkin who's shielding another."
 ],
 "woman": [
 "Keen ears, wolfkin. I'll ask softly. Please stop.",
 "Are your little ones waiting at home, wolfkin?",
-"Such a close pack. I'm sorry it's come to this."
+"Such a close pack. I'm sorry it's come to this.",
+"Which of you is the worrier, wolfkin?",
+"I hear you howling, some nights. It comforts me.",
+"No hunting us, wolfkin. We aren't your prey.",
+"How warm it must be, sleeping in a pack.",
+"Don't call them dogs. They're people.",
+"Your grandmothers must have wonderful stories, wolfkin.",
+"If one's left alone, I'll stay with them."
 ]
 },
 "foes/Catfolk Bazaar": {
 "man": [
 "I own nothing, catfolk. It's very restful.",
 "Lay down the knives. Sit in the sun.",
-"All that bargaining. Aren't you tired, catfolk?"
+"All that bargaining. Aren't you tired, catfolk?",
+"I was sold once, catfolk. Not for very much.",
+"Let them slip away. I shan't call after them.",
+"I'd trust you, catfolk, if you'd let me.",
+"Were you very poor once? I think so.",
+"Don't hate them for being sly. They've had to be.",
+"I'd like to see them nap without one eye open.",
+"If a catfolk begs for mercy, believe them."
 ],
 "woman": [
 "Somebody must have cheated you badly, catfolk.",
 "Take my prayers, catfolk. There's no price.",
-"Quick hands. I wish they held something gentler."
+"Quick hands. I wish they held something gentler.",
+"Walk off quietly. We'll never say we saw you.",
+"They're so graceful. I could watch them all day.",
+"What's a kind word worth in your Bazaar?",
+"I think they'd rather be curled up somewhere warm.",
+"You could be generous, just once. It's lovely.",
+"If I had a coin, catfolk, you could have it.",
+"Soft feet, soft ears. I wish them soft days."
 ]
 },
 "foes/Elven Woods": {
 "man": [
 "Forgive our noise, wardens.",
 "The light through your trees must be lovely.",
-"Does your pride ever let you rest, elves?"
+"Does your pride ever let you rest, elves?",
+"I've never heard people be so quiet.",
+"We'll gather no wood here, wardens. I promise.",
+"Elves, have you grown tired of all us strangers?",
+"Druid, is the forest unwell? Is that it?",
+"They don't hate us. They've just stopped hoping.",
+"Elves, is there one among you who'd speak with me?",
+"I could grow old happily in woods like yours."
 ],
 "woman": [
 "Nobody harm their trees, please.",
 "Proud wardens. I think they're lonely.",
-"I'd tread softly in your woods, wardens."
+"I'd tread softly in your woods, wardens.",
+"Could I ask your trees for shelter, wardens?",
+"The birds have stopped. They're worried for you, elves.",
+"It's no shame to speak to us, wardens.",
+"Do you still notice the spring, after so many?",
+"Somebody cut your trees once. I'm sorry for it.",
+"I'd tend your saplings, wardens, if you'd have me.",
+"Put out every flame. Let the elves see it."
 ]
 },
 "foes/Dragon Throne": {
 "man": [
 "Does your lord sleep well on that gold?",
 "Would your lord weep for you, dragonkin?",
-"I'm not after your lord's hoard. I want nothing."
+"I'm not after your lord's hoard. I want nothing.",
+"We both belong to somebody, dragonkin.",
+"Keep the hoard. Keep your lives as well.",
+"I hope the Throne sees their families fed.",
+"Kneeling makes my knees ache too, dragonkin.",
+"They're loyal. I can't think badly of that.",
+"Let your fire go out for a while, dragonkin.",
+"If they step aside, no one strikes them."
 ],
 "woman": [
 "There's a heart under those scales.",
 "Do you ever see the morning, guarding that hoard?",
-"So strong, these dragonkin. I hope they'll yield."
+"So strong, these dragonkin. I hope they'll yield.",
+"Your scales are like sunrise on a river.",
+"Has your lord ever asked if you were tired?",
+"Don't be afraid of their size. Stay gentle.",
+"I'd feel sorry for anyone alone with so much.",
+"Were you proud, the day you joined the Throne?",
+"Nobody's gold is worth your life, dragonkin.",
+"Let the dragonkin keep their pride. They've earned it."
 ]
 },
 "foes/Orc Horde": {
 "man": [
 "So much shouting. What hurts, orcs?",
 "Peace, orcs. Peace.",
-"I'll sit with your wounded too, orcs."
+"I'll sit with your wounded too, orcs.",
+"Who took things from you first, orcs?",
+"I've nothing worth carrying off, orcs. Only myself.",
+"Will it be enough, orcs, when you have it?",
+"Somewhere an orc mother's listening for the door.",
+"Strong arms. They'd build a lovely barn.",
+"I don't think badly of you, Horde.",
+"Spare the ones who throw down their weapons."
 ],
 "woman": [
 "Shout if it helps you, Horde. I'll wait.",
 "Has anyone been gentle with you, orcs?",
-"If you're hungry, Horde, we could share."
+"If you're hungry, Horde, we could share.",
+"What do you really want, orcs? Underneath it all?",
+"I've been carried off before. I'm still myself.",
+"Let the noise go through you, like wind.",
+"Do you sing your little orcs to sleep?",
+"Sit down, big one. Nobody's chasing you.",
+"They've never been allowed to be frightened, I think.",
+"I'm small beside all that noise. I don't mind."
 ]
 },
 "boss/Bandits": {

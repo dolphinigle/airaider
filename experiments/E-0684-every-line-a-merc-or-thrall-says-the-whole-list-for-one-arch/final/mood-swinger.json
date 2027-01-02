@@ -851,432 +851,936 @@
 "man": [
 "I'd make a brilliant bandit! No, I'd give it all back, weeping!",
 "Say you regret it and I'll hug you! Too slow! I'm raging!",
-"Folk use this road, you beasts! I'm fuming! I'm rather enjoying it!"
+"Folk use this road, you beasts! I'm fuming! I'm rather enjoying it!",
+"Don't look sad, bandit! I'll start crying, then I'll start swinging!",
+"Stealing from travellers! I feel sick! I feel strong! Let me at them!",
+"Somebody stole my sweets once. I screamed for a week! Thieves!",
+"Please surrender! No, don't! Oh, please do!",
+"Worst people on this road! Hello! Sorry, habit! Worst people!",
+"Squad, I love you! Bandits, I loathe you! Nobody mix that up!",
+"After this I'm walking the whole road singing! Or weeping! Move, robbers!"
 ],
 "woman": [
 "Robbers! How thrilling! No, how dare you! I'm shaking!",
 "Have my money! No! Give me yours, you horrible lot!",
-"Do you share it all out fairly? That's sweet! You're still vile!"
+"Do you share it all out fairly? That's sweet! You're still vile!",
+"Who made you so mean? Poor loves! No, shame on you! Shame!",
+"Aren't you lonely, robbing people? I'd be so lonely! Good! Serves you right!",
+"My purse is empty and I'm still insulted! Rob me! No, don't!",
+"Hooray, bandits! Boo, bandits! Oh, my stomach!",
+"Give it all back and I'll kiss you! Keep it and I'll bite!",
+"Some poor soul cried on this road because of you! Now I'm crying!",
+"Stay close, squad! No, give me room! Thieves make me boil!"
 ]
 },
 "foes/Beasts": {
 "man": [
 "What lovely ears! What dreadful teeth!",
 "Can they smell that I'm scared? Now I'm excited! Smell that!",
-"I'm a wild beast too! Awoo! Oh, now I've made myself sad."
+"I'm a wild beast too! Awoo! Oh, now I've made myself sad.",
+"Good beasties! Bad beasties! Please be good beasties!",
+"They've got each other to cuddle at night! I'm so jealous! Grr!",
+"Don't growl at me, I take it personally!",
+"Run, squad! No, stay! Beasts don't scare me! I'm magnificent!",
+"A goose chased me once. Worst day ever! And these are worse!",
+"So wild! So free! So hungry! Oh, no, so hungry!",
+"I'll cry over these animals tonight, I know I will! Not yet! Ready!"
 ],
 "woman": [
 "Can I stroke one? No? Then I'm furious with all of them!",
 "I wanted to live with wild animals once. Worst idea ever!",
-"Go home to your little ones! Go on! Or I'll flatten you!"
+"Go home to your little ones! Go on! Or I'll flatten you!",
+"Eat me and you'll get an awful stomach ache! I'm all nerves!",
+"Beautiful creatures! Best I've ever seen! Get them away from me!",
+"Why can't we all have a nap together? Because they bite! Beasts!",
+"My heart's galloping! Is that joy? No, it's those teeth!",
+"Nobody startle the animals! Aaah! Sorry! That's me done, I'm calm!",
+"I want a puppy so badly! Not these! Well, maybe one!",
+"You beasts never sulk, do you? Lucky things! Horrible things!"
 ]
 },
 "foes/Celestials": {
 "man": [
 "At last, somebody glowing the way I feel! Oh, now I feel dreadful!",
 "Cheer up, angels! You live in heaven! I'd be unbearable!",
-"My brother said I'd never meet an angel. Ha! Oh, no!"
+"My brother said I'd never meet an angel. Ha! Oh, no!",
+"Forgive me, angels! Actually, no! You say sorry first!",
+"Is there singing in heaven? I'd love that! I'd cry through all of it!",
+"I prayed so hard last winter! Is this the answer? It's awful!",
+"Heaven hates us! Worst news ever! Well, I still like us!",
+"Such wings! Such light! Oh, it's like being scolded by the sun!",
+"One smile, angels! Just one! No? Right, now I'm livid!",
+"I feel holy! I feel sick! Somebody stand next to me!"
 ],
 "woman": [
 "They're so beautiful I could weep! How dare they fight us!",
 "What did I do? I've been good! Oh, I've been terrible!",
-"I want wings! It's so unfair! I'll fight you for them!"
+"I want wings! It's so unfair! I'll fight you for them!",
+"Do angels ever cry? Try it! It's wonderful! It's dreadful!",
+"I've thanked heaven for so much! I take it back! All of it!",
+"Come down and be nice, you great shining bullies!",
+"Light! Warm, golden light! I'm so happy! I'm so doomed!",
+"Heaven thinks we're wicked! Me! I cried over a moth!",
+"If I go to heaven after this, it'll be so awkward! Oh, no!",
+"Angels are meant to be kind! I'm heartbroken! I'm going to thump one!"
 ]
 },
 "foes/Constructs": {
 "man": [
 "I'll smash you to bits! Then I'll miss you! Come on!",
 "Click, clack, click! It's jolly! It's maddening! Make it stop!",
-"All that shiny metal! I want one! I want it in pieces!"
+"All that shiny metal! I want one! I want it in pieces!",
+"No heart in there at all? Have some of mine, I've too much!",
+"Hello, machines! No hello back? Well, now I'm offended!",
+"They never have a mood, all day long! How? I'd burst!",
+"I hate them! I love the little cogs! I hate them!",
+"Will it stop if I cry on it? Rust, you brute!",
+"Nobody's in there! That's so sad! That's so handy! Hit them hard!",
+"I'll go first, squad! No, you! No, together! Metal's scary!"
 ],
 "woman": [
 "Shout back at me, you lumps of tin! Anything! Please?",
 "What clever machines! Who made them? I'll strangle them!",
-"They're not even frightened! I'll have to be frightened for everyone!"
+"They're not even frightened! I'll have to be frightened for everyone!",
+"Can't you feel anything? Not even a bit cross? Oh, you poor kettles!",
+"People want me steady, like these machines! Never! I'd sooner explode!",
+"What a racket! I could dance to it! I could scream!",
+"Best toys ever! Worst toys ever! Who let them loose?",
+"Is it lonely, being made of metal? Oh, I need a minute!",
+"No begging, no crying, no sulking! How do I talk to these machines?",
+"Someone worked so hard on that clockwork! And I'm going to bash it! Sorry!"
 ]
 },
 "foes/Cultists": {
 "man": [
 "I've changed gods nine times since spring! Try a nicer one!",
 "Robes! Very grand! Very creepy! I'm shivering, and I rather like it!",
-"Come out of the dark, you lot! It's lovely here! Mostly! Sometimes!"
+"Come out of the dark, you lot! It's lovely here! Mostly! Sometimes!",
+"Is it a happy god? Even a bit? Then why do you keep it?",
+"Do you chant? I love a singalong! Not about blood, though! Ugh!",
+"Come and live with us instead, cultists! No, you're frightening! Oh, come!",
+"I believed in something for a whole afternoon once! Glorious! Then I cried!",
+"Don't pray at me! It's working! No, it isn't! Ha!",
+"Who upset you this badly, cultist? I'll thump them! After I've thumped you!",
+"Dark gods! My tummy's dropped! Get behind me, squad! No, in front!"
 ],
 "woman": [
 "You've all got each other. That's so sweet! It's so horrible!",
 "I'd have joined you on a bad day! By noon I'd have quit!",
-"Doom, doom, doom! Cheer up! No, don't, now I'm gloomy too!"
+"Doom, doom, doom! Cheer up! No, don't, now I'm gloomy too!",
+"Your god can't have my soul! It's a mess, but it's mine!",
+"Squad, if I start praying with them, shake me! I'm so easily swept up!",
+"Worshipping the dark! I sleep with a candle lit! I'm shaking!",
+"Same god all year, and never bored? I'm impressed! I'm appalled!",
+"Somebody's missing you at home, cultist! Go! Oh, I've set myself off!",
+"Sunshine! Puddings! Kissing! You gave all that up for a dark god?",
+"Bless you all! Curse you all! Oh, which god do I ask?"
 ]
 },
 "foes/Demons": {
 "man": [
 "What shoulders! I feel tiny! I feel mighty! No, tiny again!",
 "Did it hurt, growing horns? I'm worried for you! I'm worried for me!",
-"Somebody sing me something brave! Quick, demons! Louder! Oh, I feel marvellous!"
+"Somebody sing me something brave! Quick, demons! Louder! Oh, I feel marvellous!",
+"Come on, you great horned lumps! Gently, though! No, come on!",
+"I've never felt so alive! Please let me stay that way, demons!",
+"Grr! There! Did the demons flinch? Did I look good?",
+"Does anybody ever hug you, demon? No? Oh, that's tragic! Stay back!",
+"Demons! We're doomed! We're heroes! Hold my hand, somebody!",
+"Don't die, squad! I'd never stop howling! Demons, you can die!",
+"Once I shouted so loud I fainted. I'll do it again, demons!"
 ],
 "woman": [
 "And I'm told I have a temper! Look at them! I'm a lamb!",
 "I'm not scared! I'm terrified! I'm going to bite a demon!",
-"Are you always angry? Don't you get a nice bit in between?"
+"Are you always angry? Don't you get a nice bit in between?",
+"Bullies! I can't stand bullies! Oh, they've got horns! Oh, dear!",
+"Stamp your feet at me, demon? I've been stamping since I could stand!",
+"Worst day ever! Look at those horns! Best day ever! Look at us!",
+"You came all the way up here to be horrible? Go and smell flowers!",
+"Breathe in, breathe out... no, it's no good, I'm screaming! Demons!",
+"No demon's tearing my friends apart! I only just made up with them!",
+"My knees have given up! My fists haven't! Come here, demon!"
 ]
 },
 "foes/Devils": {
 "man": [
 "A bargain! I adore bargains! No! I always sob afterwards!",
 "Promise you my soul forever? I can't promise you lunchtime, devil!",
-"Shout at me properly, devil! All this politeness makes me want to scream!"
+"Shout at me properly, devil! All this politeness makes me want to scream!",
+"That smile! I trust it! I don't! I do! Hit it quickly!",
+"I'd sign anything when I'm happy! Squad, keep me miserable!",
+"You don't mean a word of it, devil! I mean all of mine!",
+"No contracts! I can't read when I'm weepy!",
+"Flatter somebody else, devil! No, wait, what were you going to say?",
+"I believed a liar once. Best week ever! Worst month! Never again, devil!",
+"My last promise lasted until pudding! Still want my signature, devil?"
 ],
 "woman": [
 "Don't be nice to me, I'll fall for it! Somebody pinch me!",
 "Say something sweet to me. No! Liar! Oh, say it again!",
-"Somebody broke a promise once and I sobbed for weeks. I'll flatten you!"
+"Somebody broke a promise once and I sobbed for weeks. I'll flatten you!",
+"Could you make me happy for good, devil? No! I'd miss crying!",
+"Ooh, such polite voices! I hate them! I hate how lovely they are!",
+"Say what you really feel, devil! Go on! It's marvellous! It's agony!",
+"Squad, I'd never sell you to a devil! Not even on a bad day!",
+"What's the catch? There's a catch! Oh, I do want it, though!",
+"So charming! So slimy! I'm blushing! I'm going to be sick!",
+"My whole soul? For one wish? What a rotten swindle, devil!"
 ]
 },
 "foes/Dragons": {
 "man": [
 "Scales! Glorious scales! I've got goosebumps! I've got a terrible feeling!",
 "Burn me and I'll weep it out! I've plenty! Come on, dragons!",
-"Sing about me if I'm eaten! Something jolly! No, make everybody sob!"
+"Sing about me if I'm eaten! Something jolly! No, make everybody sob!",
+"Dragons there, me here! Ha ha! Oh, help! Ha ha!",
+"Does dragon fire sting for long? No, don't answer! I feel wonderful!",
+"I'm going to be a legend! I'm going to be toast!",
+"Warm my hands, dragon! Only my hands! Please, only my hands!",
+"Best sight ever! Stop and look, squad! No, duck!",
+"Do dragons get lonely? I'd visit! I'd bring cake! I'd be eaten!",
+"If I bolt from the fire, I'm sorry! I won't! I might!"
 ],
 "woman": [
 "Dragons! Real dragons! I'm so lucky! I'm so dead!",
 "Fire? At us? How rude! How pretty! Oh, help!",
-"I've wanted to see dragons since I was small! Take me home!"
+"I've wanted to see dragons since I was small! Take me home!",
+"Scaly brutes! My blood's boiling, and that's before the fire!",
+"Can I ride one? After? If we're friends? We won't be, will we?",
+"I know a song about a dragon! It ends horribly! Lovely tune, though!",
+"Don't singe my friends, you gorgeous monster! I'll never forgive you!",
+"I always cry when the dragon dies in the story! What'll I do now?",
+"Teeth, claws, fire! It's too much! It's not enough! Come on!",
+"You breathe fire and you're still grumpy? I'd make toast all day!"
 ]
 },
 "foes/Eldritch": {
 "man": [
 "My head's full of bees! Nice bees! No, angry ones!",
 "What are you? No, don't say! Yes, say! I can't bear it!",
-"Sing something silly, squad! Quick! My thoughts have gone all wobbly!"
+"Sing something silly, squad! Quick! My thoughts have gone all wobbly!",
+"It's the worst thing I've ever seen! Hello! Why did I say hello?",
+"All my moods have come at once! Make it stop looking at me!",
+"Am I laughing? Why am I laughing? Somebody slap that thing!",
+"So many tentacles! Think of the hugs! No, don't think of them!",
+"I can't feel anything! That's never happened! Oh, there I am! Phew!",
+"Squad, say my name! Nicely! Again! That monster's making me forget!",
+"Pick one eye and glare at it! I'm glaring! I'm weeping! Still glaring!"
 ],
 "woman": [
 "Look in my head, go on! Ha! Now you're dizzy too!",
 "So many eyes, and not one kind one! I could sob!",
-"Don't look! I looked! It's awful! I'm looking again!"
+"Don't look! I looked! It's awful! I'm looking again!",
+"I'm never sleeping again after this! Or I'll sleep for a week!",
+"Tentacles! I'm giggling! I'm going to be sick!",
+"Don't go rummaging in my feelings, monster! I've only just tidied them!",
+"I thought I'd felt it all! This one's new! Make it stop!",
+"Ugly, ugly thing! Oh, did that sound mean? It's so ugly, though!",
+"Think of puppies! Think of jam! It's still in my head! Jam! Jam!",
+"Is that the right number of eyes? No! Nothing's right! Hold me!"
 ]
 },
 "foes/Ensorcelled thralls": {
 "man": [
 "Blink if you're in there! Did somebody blink? Oh, I'm so hopeful!",
 "Nobody picks my feelings but me! Give them theirs back, you monster!",
-"You'll be laughing by morning! You will! Why am I the one sobbing?"
+"You'll be laughing by morning! You will! Why am I the one sobbing?",
+"Push that voice out of your head! Push! I'm cheering for you!",
+"Wake up! Please! I'll be so nice to you! I'll sing!",
+"I'd rather sob all day than be emptied like that! Poor souls!",
+"I'm sorry! I'm so sorry! I know it isn't really you! Sorry!",
+"What if the spell got me? Would you come? You would! Oh, squad!",
+"Worst job ever! They're prisoners! We can free them! Best job ever!",
+"Get angry! Get weepy! Get anything! Come on, you're in there!"
 ],
 "woman": [
 "I'm going to rescue you all! I'm going to be sick!",
 "They always wanted me quiet. Is this what it looks like? Horrible!",
-"Whoever did this is a worm! Not you! You're darlings! Wake up!"
+"Whoever did this is a worm! Not you! You're darlings! Wake up!",
+"That's somebody's whole heart, locked up! Let it out! Let it out!",
+"It isn't your fault! Do you hear me? It isn't! Oh, bother, tears!",
+"I can't look at them! I have to look! Hello in there!",
+"I'm too angry to cry! No, I'm not! Oh, set them free!",
+"Remember something lovely! A pudding! A kiss! Anything! Come back to us!",
+"I did as I was bid for a year once. Horrible! Wake up!",
+"Forgive me after, won't you? They can't even answer! Oh, it's awful!"
 ]
 },
 "foes/Fae": {
 "man": [
 "No tricks today, I'm fragile! No, I'm fierce! Try one!",
 "I believed in you so hard as a boy! Be nicer!",
-"Do you like me, fairies? Don't answer! No, answer! I can't breathe!"
+"Do you like me, fairies? Don't answer! No, answer! I can't breathe!",
+"I love games! I hate losing! I'll sulk for days, fairies!",
+"You're crueller than my worst mood, fairy, and that one broke a door!",
+"Are they always this merry? I'm jealous! No, it's a mean sort of merry!",
+"Turn my nose into a turnip and I'll weep on you, fairy!",
+"One compliment from a fairy and I'm lost! Squad, say something rude!",
+"Fairyland! Take me! No, don't! I'd miss supper! I'd miss my friends!",
+"Be my friends! No? Then be my enemies! Pretty, wicked things!"
 ],
 "woman": [
 "Oh, they're gorgeous! I want to be them! No, they're rotten!",
 "Laugh at me, would you? It is a bit funny. No, it isn't!",
-"Go on, trick me into a good mood! I'll only ruin it!"
+"Go on, trick me into a good mood! I'll only ruin it!",
+"You make people cry for fun, don't you, fairies? I'm crying already! Stop!",
+"Gorgeous horrors! I want to clap! I want to slap!",
+"I'd have made a perfect fairy! Too soppy, though! Oh, I'm sad now!",
+"No riddles, fairies! I cry at riddles! All right, one! No!",
+"Is that a real smile, fairy? Mine are! Even the wobbly ones!",
+"Are you changing my moods, fairies? No? That's just me? Oh!",
+"All that magic, and you use it to be mean! I could spit!"
 ]
 },
 "foes/Gargoyles": {
 "man": [
 "What a face! I pull that one when I'm sulking!",
 "It's alive! Wonderful! It's coming over! Not wonderful! Not wonderful at all!",
-"I'm going to punch solid stone! I'm so brave! I'm so stupid!"
+"I'm going to punch solid stone! I'm so brave! I'm so stupid!",
+"You've come alive and you're scowling? Smile! You're alive! Oh, don't smile!",
+"Is it nice, waking up from stone? Is it horrid? Is it both?",
+"Hearts of stone! Real ones! That's the saddest thing ever! Bash them!",
+"Turn back into a statue! Please! You were so good at it!",
+"Did the pigeons upset you, gargoyle? They upset me! Poor us! Get back!",
+"Don't fall on me, you great stone lump! I'm delicate! I'm mighty!",
+"Crumble, you beautiful brutes! Oh, I'll feel awful about the pieces!"
 ],
 "woman": [
 "Statues that move! It's a miracle! It's a nightmare! Somebody hug me!",
 "Such stony faces! Are you cross with me? Say something!",
-"How did you sit still for so long? I'd have screamed!"
+"How did you sit still for so long? I'd have screamed!",
+"All those years in the rain! You poor statues! Get away from me!",
+"Nothing I say will soften you, will it? That's so upsetting! Rocks!",
+"Ugliest statues ever! Somebody must love them! Not me! Maybe me!",
+"Do statues blink? They shouldn't blink! I've gone all cold! Ooh, lovely!",
+"Stone fists! Soft me! Oh, this is so unfair! Let's go!",
+"People say I should be a rock! Like that? It's ghastly! Never!",
+"Stand still! That's what statues are for! Oh, I'm all upset!"
 ]
 },
 "foes/Ghosts": {
 "man": [
 "Let's have a good wail together, ghosts! Then off to bed!",
 "If I die, I'm haunting you all! Nicely! No, loudly!",
-"Somebody must miss you terribly! Oh, I've gone all weepy! Stay back!"
+"Somebody must miss you terribly! Oh, I've gone all weepy! Stay back!",
+"Did you die in a temper, ghost? I probably will! Oh, that's frightening!",
+"Go and rest, ghosts! Go on! No, wait, say goodbye first!",
+"You're dead and you're still this upset? Does it never wear off?",
+"I can see right through you! How marvellous! How rude of me!",
+"Who broke your heart, ghost? Give me a name! I'm raging!",
+"Walk through me and I'll faint! Then I'll brag about it!",
+"Rest, you poor dead darlings! Rest! Oh, why won't you rest?"
 ],
 "woman": [
 "You wail beautifully! No, it's awful! No, do it again!",
 "Boo! Ha! Oh, that was cruel, you're dead, I'm so sorry!",
-"I'm never dying! It looks miserable! Oh, come here, you poor thing!"
+"I'm never dying! It looks miserable! Oh, come here, you poor thing!",
+"Ghosts! I'm so glad I'm alive! Feel my pulse! It's galloping!",
+"Can you still taste cake, ghost? No? Oh, that's finished me off!",
+"You look so light! I'm jealous! I'm freezing! Go away!",
+"Is it sadness keeping you here? Then I'll be haunting for centuries!",
+"How do I hit a ghost? I'm so cross, and it's all mist!",
+"Nobody turn into a ghost today! I forbid it! I'm begging!",
+"Somebody should've held your hand, ghost! I would've! Not now! Keep off!"
 ]
 },
 "foes/Golems": {
 "man": [
 "Stamp, stamp, stamp! What a beat! I could dance! I could faint!",
 "Don't step on my friends, you lump! I've only just forgiven them!",
-"Say no to your maker, big thing! Try it! It feels glorious!"
+"Say no to your maker, big thing! Try it! It feels glorious!",
+"Does anyone thank you, golem? Thank you! Now fall over!",
+"I'm a puddle and you're a mountain! It isn't fair! Come here!",
+"Who gave you legs and no feelings? That's wicked! That's lucky!",
+"Runes! I can't read runes! I'm so ashamed! I'll smash them!",
+"Whatever you do, golem, don't sit on me! I bruise! I brood!",
+"Sweetheart! Handsome! Golem! Nothing? I'm crushed! Right, you're next!",
+"My legs say run! My heart says charge! Golems, you pick!"
 ],
 "woman": [
 "Not a single mood, ever? How peaceful! How ghastly!",
 "They're enormous! I'm thrilled! I'm going home! No, I'm staying!",
-"I'm worn out by noon, and you never even yawn! Unfair!"
+"I'm worn out by noon, and you never even yawn! Unfair!",
+"Do you miss being a hill, golem? I'd pine! I'd howl!",
+"It does as it's bid all day! I'd last a minute! Golems, rebel!",
+"I'm going to climb that golem! No, I'm not! Yes, I am!",
+"Look up! Further up! Oh, my neck! Oh, my nerves! Golems!",
+"Can't I cheer you up, golem? Not even with honey? Fine! Smash it!",
+"Whack its knees! Have golems got knees? Oh, I'm in such a state!",
+"If a golem topples my way, shout! I'll be too busy panicking!"
 ]
 },
 "foes/Greenskins": {
 "man": [
 "Save me the loudest goblin! No, the smallest! No, the loudest!",
 "Shove me, orcs! Not hard! No, hard! I'm in a wonderful temper!",
-"You all look so pleased to see us! I'm touched! I'm terrified!"
+"You all look so pleased to see us! I'm touched! I'm terrified!",
+"Don't you call me names, goblin! I'll brood on it for years!",
+"Bellow with me, squad! Louder than those orcs! Oh, my throat! Oh, bliss!",
+"Are you happy all the time, orcs? How? I'm desperate to know!",
+"I'll wrestle any orc here! Not that one! All right, that one!",
+"Those goblins have so many friends! I'm jealous! No, mine are better!",
+"Somebody pinch a goblin for me! I daren't! Oh, I dare! I dare!",
+"Green! My favourite colour! My least favourite people! Come on!"
 ],
 "woman": [
 "A crowd where nobody's too loud! I'm home! No, I'm outnumbered!",
 "What a glorious noise! Can we join in? Oh, against them? Boo!",
-"Shall we be friends after? No? Then I'll break your noses!"
+"Shall we be friends after? No? Then I'll break your noses!",
+"My ears! My nerves! My blood's singing! Come here, orcs!",
+"Goblins and orcs, and all so cheerful! It's sickening! It's adorable!",
+"Laugh, then, orc! I'll laugh back! Ha! Oh, that felt wonderful!",
+"I've had my own riot going since I woke! Join in, orcs!",
+"I got thrown out of a party for shouting. Orcs, invite me!",
+"Don't crowd me, goblins! I go to pieces! I go off bang!",
+"Hold tight, squad! Orcs! It'll be awful! It'll be bliss!"
 ]
 },
 "foes/Inquisitors": {
 "man": [
 "You're so sure of yourselves! I'm sick with envy! I'm sick of you!",
 "You burn witches and sleep soundly? One harsh word keeps me up!",
-"I've sobbed in nicer temples than yours! Stop looking at me like that!"
+"I've sobbed in nicer temples than yours! Stop looking at me like that!",
+"Me, a witch? I'm flattered! I'm outraged! Say it again!",
+"I laughed in a temple and wept in a tavern! Arrest me, inquisitor!",
+"Who forgives you, inquisitor? Nobody? Oh, come here! No, keep away!",
+"I've got hundreds of sins and they're all tiny! Leave me be!",
+"Pray for me! No, don't! Not you, inquisitor! Somebody kinder!",
+"They'd call my moods a curse! They're not! Are they? Squad?",
+"Such grim holy folk! Let's be kind to them! Let's kick them!"
 ],
 "woman": [
 "Guilty! I'm guilty! No, I'm not, how dare you! Of what?",
 "Don't glare, I'll confess to anything! Even the weather!",
-"Have you never once been sorry? Oh, that's dreadful! Try it!"
+"Have you never once been sorry? Oh, that's dreadful! Try it!",
+"I talk to the moon! That's not witchcraft! It's only when I'm blue!",
+"You'd burn somebody for being odd? I'm odd! I'm proud! I'm petrified!",
+"What did those poor witches do? Cackle? I cackle! Ha ha ha!",
+"Bless me, then! Nicely! No? I'll do without, you holy bullies!",
+"I try so hard to be good! How dare you not notice, inquisitor!",
+"My conscience is clear! My conscience is a swamp! Don't look, inquisitors!",
+"Put me on trial! I'd be magnificent! I'd faint! Don't you dare!"
 ]
 },
 "foes/Insects": {
 "man": [
 "It looked at me! I think it likes me! Get it off!",
 "I squashed a beetle and grieved all week! Not today!",
-"Stop wriggling! No, I mean me! I can't stop wriggling! Bugs!"
+"Stop wriggling! No, I mean me! I can't stop wriggling! Bugs!",
+"Buzz off! Oh, please buzz off! I'm being polite! Buzz off!",
+"Bugs work so hard and never sulk! I'm ashamed! Squash them!",
+"Little bugs I can manage! These are monsters! I'm going to cry! Charge!",
+"Is there a bug on my back? Don't say! Say!",
+"Crunchy! I'm going to be sick! Crunchy! I'm rather keen!",
+"What sweet little feelers! Not near my face! Not near my face!",
+"Don't bite me, bug! I swell up! I get so gloomy!"
 ],
 "woman": [
 "Legs! So many legs! I'm itching! I'm giggling! I want to go home!",
 "I sang to a ladybird once. Is this how they repay me?",
-"I'm not screaming! That's my brave noise! All right, I'm screaming!"
+"I'm not screaming! That's my brave noise! All right, I'm screaming!",
+"Who's been feeding these bugs? I want a word! I want a chair!",
+"I rescue spiders from puddles! I'm a friend! A friend, you brutes!",
+"Keep those bugs away from my ears! I'll die! I'll actually die!",
+"Don't you twitch at me, bug! I'm twitchy enough for us both!",
+"I'll dream about these bugs for weeks! I'm crying already! Hurry up!",
+"Six legs, eight legs, I don't care! I care! I care so much!",
+"Stamp! Stamp! Stamp! Oh, poor bug! Stamp!"
 ]
 },
 "foes/Mermen": {
 "man": [
 "Do you know any sea songs? Teach me! No, I'm too angry!",
 "I went to sea for a day! Best morning! Worst afternoon! Your fault!",
-"Oh, I can smell the seaside! What a treat! What a stink!"
+"Oh, I can smell the seaside! What a treat! What a stink!",
+"Do you each get a cave to sulk in, mermen? Bliss! Brutes!",
+"Go home, fish folk! The sea must miss you! I'd miss you! Go!",
+"Are you thirsty up here, mermen? Oh, you poor things! You awful things!",
+"My moods go in and out like your tide! Careful, mermen! It's in!",
+"I've got a shell that whispers to me. You've ruined it, mermen!",
+"Splash me and I'll have a tantrum! A proper one! I can feel it!",
+"Drowning's the worst! No, fins are the worst! No, I'm fine! Charge!"
 ],
 "woman": [
 "Can you cry underwater? Does anybody notice? Oh, that's awful!",
 "Fins! Marvellous! Scales! Revolting! No, marvellous! Oh, I can't decide!",
-"The sea always makes me weep! It's so big! And you're in it!"
+"The sea always makes me weep! It's so big! And you're in it!",
+"I'd swap with you, mermen! A whole week of floating! No, I'd panic!",
+"Mermen! I always dreamed of this! It was nicer in the dream!",
+"Fish for supper! Oh, what a terrible thing to say! Forgive me, mermen!",
+"Are sea storms just you in a mood? Beautiful! Back off!",
+"You'll dry out, you silly fish! I'm worried! Why am I worried?",
+"Don't pull me under, mermen! I've got a whole happy evening planned!",
+"Have you brought pearls, mermen? I'm not greedy! I am! Give me one!"
 ]
 },
 "foes/Plants": {
 "man": [
 "Rip them all up! No, wait, save me a petal!",
 "I adore gardens! I'm never gardening again!",
-"Hug me, then, you big vine! Ow! Thorns! I trusted you!"
+"Hug me, then, you big vine! Ow! Thorns! I trusted you!",
+"Grow, little plants! No, don't! You're quite big enough! Down!",
+"Spring's my favourite! You've ruined spring, you thorny beasts!",
+"Will it die if I shout? Wither! Wither! Oh, the poor petals!",
+"I ate cabbage yesterday! Do these plants know? Oh, they know!",
+"Bite me, would you, you turnip? I'm outraged! I'm a bit impressed!",
+"Those thorns! I cry over splinters! Somebody go in front! No, me!",
+"Who upset the flowers? Was it me? I'm always so sure it's me!"
 ],
 "woman": [
 "Don't you grab me! Oh, such tiny buds! I said don't grab!",
 "Every plant I've had died! I cried for days! Your turn!",
-"That flower's got teeth! It's the loveliest thing I've seen! Kill it!"
+"That flower's got teeth! It's the loveliest thing I've seen! Kill it!",
+"Leaves shouldn't chase people! It's wrong! It's magical! It's wrong!",
+"Poor cold roots! Back in the ground, sweethearts! Back, I said!",
+"Bees must be so brave! I'm not! I am! Watch me, flower!",
+"You'd look gorgeous in a vase! You'd eat the vase! Oh, I'm torn!",
+"Chop those vines! I feel marvellous! I feel like a murderer! Chop!",
+"I'll never walk in a wood again! I'll go tomorrow! Down, creepers!",
+"Are you thorny because you're sad? So am I! Poor bush! Nasty bush!"
 ]
 },
 "foes/Skeletons": {
 "man": [
 "I'm terrified! Hang on, they're all grinning! Hello!",
 "Still fighting, after all this time? What heroes! Now fall down!",
-"So thin! I could weep! I could smash them!"
+"So thin! I could weep! I could smash them!",
+"Who were you, old bones? Were you nice? Don't answer, I'll go to pieces!",
+"I've got a skeleton inside me too! Ugh! Hooray! Ugh!",
+"Rattle all you like, bones! My knees are rattling louder!",
+"One push and they'll scatter! I'll cheer! I'll gather them up, weeping!",
+"Somebody made them march even when they're dead! That's so cruel! I'm boiling!",
+"Don't let me end up as marching bones, squad! Promise! Promise harder!",
+"No lips, so no kisses! Oh, you tragic skeletons! Bash them!"
 ],
 "woman": [
 "Go back to sleep! Please! I'm begging! Right, now I'm furious!",
 "Bones! I'm fine! I'm not fine! Who's standing next to me?",
-"That rattling's horrible! It's got a beat! I'm dancing! Help!"
+"That rattling's horrible! It's got a beat! I'm dancing! Help!",
+"No tummy, no tears, no heartache! Lucky bones! Oh, no, poor bones!",
+"Did they give you a medal, at least, old bones? No? I could scream!",
+"Not a scrap of skin and you're still on duty? Go home! I insist!",
+"Skulls! I hate skulls! Mine's a nice one, though! Hands off it!",
+"Brave old bones! I salute you! I'm going to be sick! I salute you!",
+"I'll hear those bones clacking all night! Warm milk! I'll need warm milk!",
+"I'm breathing, skeletons! Isn't breathing gorgeous? Oh, that was mean of me!"
 ]
 },
 "foes/Slavers": {
 "man": [
 "I'm so angry I'm shaking! Good! Shake with me, everyone!",
 "You sell people? People are wonderful! Not you! I hate you!",
-"Anyone we free gets a hug! Then I'll sob! Charge!"
+"Anyone we free gets a hug! Then I'll sob! Charge!",
+"Not one nice thing to say! Not one! I always find one! Slavers!",
+"What's a person worth? Go on, say a number! I'll be sick!",
+"Those poor people! Hang on! I'm crying, but we're coming!",
+"Look at me, slaver! The tears are for them! The fists are for you!",
+"Let them go and I'll be honey! Don't, and I'll be thunder!",
+"I'll be so happy when you run! I'll sing! Run, slavers!",
+"Somebody always came when I cried. Who comes for them? Us! Now!"
 ],
 "woman": [
 "Sweet girls keep quiet, I was told! Slavers, I'm going to roar!",
 "Who've you got? Where are they? Oh, I'm crying! Give them back!",
-"You sleep at night? I can't, and I've done nothing! Monsters!"
+"You sleep at night? I can't, and I've done nothing! Monsters!",
+"I usually forgive by supper! Not this! Not slavers!",
+"Somebody's friend never came home because of you! I'm going to burst!",
+"Squad, don't let me calm down! Not till those slavers are flat!",
+"They'll be free by tonight! We'll dance! We'll howl! Out of my way!",
+"Cry, slaver! Just a bit! Show me you've got a heart! Nothing? Right!",
+"Nobody hand me a hanky! I want those slavers to see me cry!",
+"Open doors! Blue sky! That's what they're getting! Move, slaver, or I'll bite!"
 ]
 },
 "foes/Slimes": {
 "man": [
 "It wobbles! I love it! It burns? I'm heartbroken!",
 "Nobody get swallowed! I couldn't bear it! I'd be furious!",
-"I'm all jelly inside too! We could've been friends, you monster!"
+"I'm all jelly inside too! We could've been friends, you monster!",
+"Poor wobbly thing! Who'd cuddle it? I would! I wouldn't! Ugh!",
+"It looks like pudding! I'm hungry! I'm disgusted! I'm hungry!",
+"Don't touch the slime! I want to touch it! Somebody slap my hand!",
+"Splat! Oh, please let it go splat! Oh, not on me!",
+"Imagine being stuck inside that slime! I can't breathe! I can! Charge!",
+"Keep your goo to yourself! I'm having such a nice day! I'm not!",
+"What if that slime's all made of tears? Oh, I'm undone!"
 ],
 "woman": [
 "Ugh, slime! Ooh, it's shiny! Ugh, it's coming over here!",
 "It burns, so nobody be brave! Oh, be brave! Be careful!",
-"I'll scream! I'll giggle! Slime does this to me every time!"
+"I'll scream! I'll giggle! Slime does this to me every time!",
+"Back, you horrid jelly! Back! Oh, it wobbled! I've upset it!",
+"What if the slime only wants company? But it burns! Oh, that's awful!",
+"It's so calm! I'm in pieces, and that slime's just blobbing about!",
+"Poke it! No, don't poke it! Who poked it? Poke it again!",
+"Take that slime away! I'll be good! I'll be cheerful till Sunday!",
+"It's got no edges! Neither have I! Oh, slime, this is upsetting!",
+"Somebody fetch a bucket! A mop! A priest! It's oozing! I'm giddy!"
 ]
 },
 "foes/Soldiers": {
 "man": [
 "So neat! So beautiful! Let's wreck it!",
 "How do you all keep one face? I've had nine already!",
-"We've got no rows! We're doomed! No, we're free! Charge!"
+"We've got no rows! We're doomed! No, we're free! Charge!",
+"I'd make a dreadful soldier! I'd weep on parade! I'd be marvellous!",
+"Break ranks, soldiers! Run about! It's lovely! Nobody? Oh, you're heartbreaking!",
+"Has your captain praised you today? No? Well done! Now clear off!",
+"They all step together! My own two feet can't even agree! I'm jealous!",
+"Attention! Ha! Did any of you soldiers jump? I did! Oh, my nerves!",
+"Do you get letters from home, soldiers? Don't answer! I'll crumble!",
+"What a grand army! I want to cheer! I want to hide!"
 ],
 "woman": [
 "Ooh, a whole company! Goosebumps! Now I've got a stomach ache!",
 "Shout an order at me! I'll cry! Then I'll get you!",
-"Which one's scared? Put your hand up! I've got both hands up!"
+"Which one's scared? Put your hand up! I've got both hands up!",
+"I wanted to be a soldier so badly! For a week! Charge!",
+"All that marching goes right through my tummy! It's thrilling! It's awful!",
+"Did they drag you out of bed for this, soldiers? Poor lambs! Go away!",
+"Faces like shut doors, the whole row! I'll knock! I'll kick!",
+"If one of you soldiers sneezes, I'll adore you! I'll still hit you!",
+"They'd throw me out of that army by lunch! Good! Oh, that stings!",
+"Stand easy, soldiers! I can't! I'm fizzing! Somebody shout go!"
 ]
 },
 "foes/Spirits": {
 "man": [
 "Ancestors! Are you proud of me? Don't answer! Do answer!",
 "They're so beautiful I'm in tears! Somebody aim for me!",
-"Sorry, spirits! So sorry! No, now I'm cross!"
+"Sorry, spirits! So sorry! No, now I'm cross!",
+"Be gentle with me, old ones! I'm having a day! I'm having several!",
+"Do feelings get quieter in a thousand years, spirits? Say no! Say yes!",
+"Take my lunch as an offering, spirits! No, half! I'm starving! Half!",
+"Wise old spirits, and you're being beastly? I'm disappointed! I'm awestruck!",
+"Even the trees and rivers are cross with me! I'll never smile again!",
+"Hush, squad! They're ancient! They're holy! They're after us! Yell!",
+"Old magic! It's in my bones! It tickles! It stings! I want more!"
 ],
 "woman": [
 "Old ones, you came! I'm overjoyed! You're attacking me? I'm so hurt!",
 "Can I make a wish? No? Then I'm sulking, spirits!",
-"I've got shivers! Lovely ones! No, bad ones! Stay near me!"
+"I've got shivers! Lovely ones! No, bad ones! Stay near me!",
+"Guide me, spirits! Not like this! In a dream! With a nice owl!",
+"My heart's so full, seeing those spirits! Oh, now it's sunk!",
+"Didn't you use to laugh, ancestors? Try it! It comes back! Please!",
+"What upset you, spirits? I'll mend it! I'll cry on it! Just say!",
+"I sang to the river and meant it! You heard me, spirits! Traitors!",
+"I'd kneel, old ones, but I'm shaking with temper! Or is it awe?",
+"Nobody be rude to the spirits! How dare they! I'll be rude!"
 ]
 },
 "foes/Tribesmen": {
 "man": [
 "They're yelling! I'll yell too! Oh, that's better! I like them!",
 "Are we the bad ones here? We are! No, we're not!",
-"So fierce! Can I join? No! I've got you lot!"
+"So fierce! Can I join? No! I've got you lot!",
+"Your home's so wild! I'd cry too if strangers came! Now let us through!",
+"Beat your drums, tribe! I'll dance! I'll hate myself, but I'll dance!",
+"Warriors! Real wild warriors! My legs have turned to porridge! Marvellous porridge!",
+"Did we tread on something holy? Oh, I'm mortified! Don't glare at me!",
+"I'd defend my bunk like that! Weeping! Biting! I understand you, tribe!",
+"Somebody offer them a present! Quick! Not my present! Oh, all right, mine!",
+"You're proud, tribe! I'm proud! Let's both go off and sulk instead!"
 ],
 "woman": [
 "Can we start again, tribe? I'll say hello nicely! No? Right!",
 "What's this place called, tribe? Tell me! Don't! I'll get attached!",
-"We've only just got here and they're furious! So am I! Hello!"
+"We've only just got here and they're furious! So am I! Hello!",
+"I get homesick after an hour! You keep your home, tribe! Shoo us nicely!",
+"Who's your chief? I want to complain! I want to curtsey! Who is it?",
+"We're guests! Rude guests! Dreadful guests! Oh, tribe, don't look at me!",
+"Such wild, brave people! I want to cheer them on! Against us? Never!",
+"Don't chase me, tribe! I run in circles when I'm upset!",
+"I'd make peace with you this minute! Now I wouldn't! Now I would!",
+"They'll sing about beating us! Will it be a sad song? I hope so!"
 ]
 },
 "foes/Vampires": {
 "man": [
 "My heart's pounding! Can they hear it? Hush, heart! No, louder!",
 "Have my blood, I don't care! I do care! Get back!",
-"They're gorgeous! I'm hideous! No, I'm gorgeous too!"
+"They're gorgeous! I'm hideous! No, I'm gorgeous too!",
+"Centuries of heartbreak! I can't manage a fortnight! How do you bear it?",
+"So elegant! I want to bow! I want to throw mud at them!",
+"Bite me and you'll be giggling by midnight! Sobbing by one! Be warned!",
+"Garlic! Who's got garlic? I hate garlic! I adore garlic! Hand it over!",
+"I blush at the worst moments! Not now, blood! Go back down!",
+"They're too quick! I've only just got scared and they'll be behind me!",
+"Be honest, vampires! Is my blood nice? No, don't be honest! Lie!"
 ],
 "woman": [
 "Nobody look tasty! Oh, it's no good, we all look delicious!",
 "Never growing old? Yes, please! Never seeing morning? No! Get away!",
-"So pale and so sad! Let me hug one! No! Don't let me!"
+"So pale and so sad! Let me hug one! No! Don't let me!",
+"One of you smiled at me! I'm swooning! I'm swinging! Get back, vampire!",
+"I faint at a pricked finger! And now vampires! Oh, this is glorious!",
+"What was your first sweetheart like, vampire? Do you remember? I'd remember!",
+"Sunrise! Hurry up, sunrise! I've never wanted a morning so badly!",
+"No mirrors? How do you practise crying, vampire? Oh, that's bleak!",
+"I blew out my candle last night, feeling brave! Never again! Vampires!",
+"You move so beautifully! I could applaud! I could throw up! Shoo, vampire!"
 ]
 },
 "foes/Zombies": {
 "man": [
 "Hurry up, you're so slow! No, don't hurry! Stay there!",
 "They had friends! They had birthdays! I can't! I can! Swing!",
-"They got up again after dying! How inspiring! How disgusting! Stay back!"
+"They got up again after dying! How inspiring! How disgusting! Stay back!",
+"It's the smell of my worst day! No, this is worse! Zombies!",
+"Don't drop bits! Oh, it'll drop bits! I can't look! Did it drop bits?",
+"I could outrun you all day, zombies! I could! I'd just get so sad!",
+"Are they hungry? Is that all it is? Here, have my... no! Back!",
+"Dead people shouldn't walk! It's the rule! I like that rule! I need it!",
+"Bless you, zombie, and goodbye! Goodbye! I said goodbye! Oh, go down!",
+"Look at them go! So slow! So determined! Oh, I'm cheering for zombies!"
 ],
 "woman": [
 "Is it anybody we know? Don't tell me! Oh, tell me!",
 "That smell! I'll be sick! I'm hungry! What's wrong with me?",
-"Don't you moan at me! I do the moaning here!"
+"Don't you moan at me! I do the moaning here!",
+"Did nobody bury you nicely? With flowers? That's disgraceful! Keep away!",
+"It wants a cuddle! It wants my arm! Oh, I can't tell which!",
+"Peppermint! Has anyone got peppermint? I'm swooning! I'm gagging! Zombies!",
+"Wait, I'm not ready! They're so slow! Now I'm too ready! Come on!",
+"I'll say something kind over each zombie! Very quickly! While I'm hitting it!",
+"Don't touch my sleeve, dead thing! I'll burn it! I'll burn the whole day!",
+"Somebody kissed that face goodnight! Oh, why did I think of that?"
 ]
 },
 "foes/Northern Jarldom": {
 "man": [
 "Do Northerners weep? I'll do it for both sides!",
 "I'd love the snow! I'd die in the snow! Come on!",
-"Axes! I hate axes! Round shields, though! I want one!"
+"Axes! I hate axes! Round shields, though! I want one!",
+"Your songs are all about dying! They're gorgeous! Don't sing one now, Northerners!",
+"I cried on a longship for the whole crossing! Best trip of my life!",
+"Proud Northerners! Say something proud! Oh, that'll set me off! Don't!",
+"Do you hold hands on those long dark nights, Northerners? I would! Brutes!",
+"Go home to your fires, Jarldom! I'm jealous of your fires! Go!",
+"Smash their shields! Oh, somebody painted those! Smash them gently! No, smash them!",
+"Big brave Northerners! I'm shrinking! Wait... no, I'm growing! Look out!"
 ],
 "woman": [
 "Bang your shields, Northerners! Louder! Oh, too loud, I've gone shaky!",
 "I said I wasn't scared of Northerners! I lied! I'm so sorry!",
-"Cheer up, Jarldom! No? Fine, I'll be grim too! Grrr! Ha!"
+"Cheer up, Jarldom! No? Fine, I'll be grim too! Grrr! Ha!",
+"Is it true it's dark all winter up there? I'd howl! I'd hibernate!",
+"You sailed all that way to frown at me? I'm touched, Jarldom! I'm livid!",
+"Mind that axe! It's beautiful! Mind it! Oh, it's so sharp and beautiful!",
+"Hot temper against cold Northerners! I'll melt you! Or I'll catch a chill!",
+"Shield wall! I'm impressed! I'm offended! Let me in! Let me at it!",
+"Did you wave goodbye to your harbour? Did it wave back? Oh, Northerners!",
+"I had a snowball fight as a girl! I wept! I won! Ready, Jarldom!"
 ]
 },
 "foes/Western Kingdom": {
 "man": [
 "Real knights! I'm eight years old again! Oh no, they're against us!",
 "I'd be a wonderful knight! A terrible knight! Fight me, knights!",
-"You've got castles! I've got nothing! No, I've got friends! Ha!"
+"You've got castles! I've got nothing! No, I've got friends! Ha!",
+"I'd have cried at my own knighting! They'd have knighted a puddle!",
+"All that armour and nobody can see you sniffle! I'm so envious, knights!",
+"You serve a king? I serve my stomach! No, my friends! My dear friends!",
+"Honourable people! How lovely! They'll kill us honourably! How dreadful!",
+"Sing me a ballad, knights! A tragic one! Then clear off!",
+"I'd have been banished from your court in a day! In tears! Good!",
+"Look at those fine knights, squad! Let's dent them! Oh, such a shame!"
 ],
 "woman": [
 "Honour this, honour that! I've got honour! I've got loads! Come on!",
 "Kingdom archers! Where do I hide? I'm not hiding! Where, though?",
-"Who's the lowest rank? I'm on your side! No, I'm not! Sorry!"
+"Who's the lowest rank? I'm on your side! No, I'm not! Sorry!",
+"I wanted a knight to rescue me! Then I wanted to be one! Charge!",
+"Nobody kneel! I nearly knelt! It's those knights, they bring it on!",
+"Ranks! I'd be a duchess by lunch and a beggar by tea!",
+"I'll faint like a lady! Then I'll get up and bash a knight!",
+"Would you lend me your castle for one good cry? The echo! Oh, knights!",
+"They'd have us bowing all day! My back aches! My pride aches! Attack!",
+"Blow your trumpets, Kingdom! Oh, I do hope there are trumpets! No, I don't!"
 ]
 },
 "foes/Eastern Empire": {
 "man": [
 "Everyone says I should be calm. Like that? It's horrifying!",
 "Are they angry? Are they happy? I'm going mad!",
-"Teach me to be like you, guards! No, don't! I'd burst!"
+"Teach me to be like you, guards! No, don't! I'd burst!",
+"One little wobble, guards! Just one! Give me something to hold on to!",
+"Guards, did you have breakfast? Was it nice? Anything? I'm begging you!",
+"Do you scream into a pillow at night, guards? It's bliss! Try it!",
+"Such discipline! I respect it! I loathe it! Mess up their lines, squad!",
+"My face is doing all of it at once! Theirs do nothing! Unfair, Empire!",
+"I want to tickle one! It's the only way! No, it's madness! Guards!",
+"Be scared of me, Empire! A bit? I'd be so grateful!"
 ],
 "woman": [
 "I'll be calm too! Watch! I'm calm! Aaah! I was so close!",
 "I've been called too much all my life! Brace yourselves, Empire!",
-"Guards, who hugs you afterwards? Nobody? Oh, now I'm in pieces!"
+"Guards, who hugs you afterwards? Nobody? Oh, now I'm in pieces!",
+"It's like shouting at a lake! Hello! Empire! Oh, I've frightened myself!",
+"I'd ruin your parade, Empire! I'd hiccup! I'd sob! I'd start a dance!",
+"All that training! Did anyone say they were proud of you? I'm proud! Attack!",
+"Blink, guards! Thank you! Oh, that cheered me up no end! On we go!",
+"They won't even hate us properly! I've never been so insulted!",
+"I'm all over the place! They're all in one place! Hit them there!",
+"Hold my wrist, somebody! Is that my pulse? Lend some to those guards!"
 ]
 },
 "foes/Southern Isles": {
 "man": [
 "They're as loud as me! My people! Oh, they're enemies!",
 "Take me to your islands! No, I'd pine for this lot!",
-"What songs do you sing, sailors? Teach me! No, after! If you live!"
+"What songs do you sing, sailors? Teach me! No, after! If you live!",
+"Sunshine people! Be nice! Oh, they've brought swords! I'm devastated!",
+"Islanders, do you cry at sunsets? I knew it! No, don't soften me!",
+"Curved swords! How pretty! How pointy! Who do I complain to?",
+"Get back on your boats! Wait, can I see your boats? No! Go!",
+"Slap me on the back, sailors! Not with that! Oh, we could've been friends!",
+"Harpoons are for whales! And I cry about whales! Now I'm really angry!",
+"Islanders, I've got a hundred stories for you! All of them tragic! All hilarious!"
 ],
 "woman": [
 "Islanders! What a party this could've been! I'm gutted! Let's fight!",
 "Wave to me, sailors! Don't wave! Oh, I waved! I'm hopeless!",
-"Is it always sunny on your islands? I'm so jealous I could spit!"
+"Is it always sunny on your islands? I'm so jealous I could spit!",
+"I can smell salt and oranges! I'm happy! I'm under attack! I'm happy!",
+"You robbed somebody to pay for all that laughing! Shame! Is it good, though?",
+"Dance with me, sailor! One dance! Then I'll knock your teeth out!",
+"I kissed a sailor goodbye and sobbed for a month! You'll all pay!",
+"Warm hearts, hot heads! Islanders, we're the same! It's unbearable! Draw!",
+"Don't you harpoon me! I'm not a fish! I'm a delight! I'm a menace!",
+"Raiders! And such jolly ones! I don't know where to put my face!"
 ]
 },
 "foes/Wolfkin Tribes": {
 "man": [
 "Those ears! I'm melting! Those teeth! I'm off! No, I'm staying!",
 "I want a tail! It'd wag, it'd droop, it'd wear me out!",
-"Howl at me! I'll howl back! I'll probably sob!"
+"Howl at me! I'll howl back! I'll probably sob!",
+"A whole pack that never leaves you! I'm choking up! Right, here I come!",
+"Don't put your ears back at me, wolfkin! What did I do? I'm distraught!",
+"Full moon or not, I'm like this all month! Beat that, wolfkin!",
+"They'll hunt me! I've never been so wanted! I've never been so worried!",
+"Who's the grumpy one in your pack? I'm ours! I'm the jolly one too!",
+"I'd follow your pack for a week! I'd miss my bed! Back, wolfkin!",
+"You can hear my tummy, can't you, wolfkin? Ignore it! It's terrified! I'm not!"
 ],
 "woman": [
 "Can you smell I'm scared? I'm not now! I am again! Bother!",
 "Your tails give you away, wolfkin! My face does that! Poor us!",
-"Good wolves! Nice wolves! Oh, was that rude? I'm mortified!"
+"Good wolves! Nice wolves! Oh, was that rude? I'm mortified!",
+"What happens when your pack quarrels? Ours shouts! I shout! Then there's hugging!",
+"Fetch! Oh, I didn't mean it, wolfkin! I did! I'm awful!",
+"Your noses must know all my secrets! I'm blushing! I'm bristling! Back, wolfkin!",
+"Does the moon make you weep too, wolfkin? Finally, somebody! Oh, we're enemies!",
+"Lick your wounds somewhere else, wolfkin! No, show me! Is it bad? Go!",
+"I'd know your howls apart by Friday, wolfkin! I'd have a favourite! Oh, help!",
+"Teach me to snarl, wolfkin! Mine comes out as a sob! Grr! See?"
 ]
 },
 "foes/Catfolk Bazaar": {
 "man": [
 "Do you purr? Please purr! No? Then I'm furious!",
 "Rob me, I don't care! Not that pocket! I'll scream!",
-"Cats never like me! It breaks my heart! Fine, I hate cats!"
+"Cats never like me! It breaks my heart! Fine, I hate cats!",
+"Everything's got a price? Even friendship? That's the saddest thing I've heard, cats!",
+"I'll buy it! Whatever it is! No, I won't! You nearly had me, cats!",
+"Somebody dangle some string! I'm ashamed! Do it anyway! It might work!",
+"So quick! So quiet! Cats make me jump! There! I jumped! Ha!",
+"How much to like me, cats? Really like me? Too much! Robbers!",
+"Don't flick that tail at me! I know what it means! I'm wounded!",
+"Cats, name your price to go away! That much? I'm worth it! I'm flattered!"
 ],
 "woman": [
 "Thieves! My purse is gone! I'm ruined! Oh, here it is! Sorry, cats!",
 "Sly, sly, sly! Say what you mean, cats! I always do!",
-"What'll you give me for my tears? I've got buckets, cats!"
+"What'll you give me for my tears? I've got buckets, cats!",
+"Curl up somewhere sunny, cats! Go on! I'd join you! I'd never forgive you!",
+"Is it a bargain? Is it a trick? I've already said yes! Cats, no!",
+"I haggle and then I cry and then I pay double! Keep away, cats!",
+"Kitty, kitty! Oh, they hated that! I hated it! Kitty! I can't help it!",
+"I'd give my last coin for a friend! You'd charge them, cats! Disgusting!",
+"Those ears swivelled! Did they hear my heart? It's private, cats!",
+"Cats with knives! Who thought of that? It's brilliant! It's the end of us!"
 ]
 },
 "foes/Elven Woods": {
 "man": [
 "They think I'm ridiculous! I am! No, I'm magnificent!",
 "All those years and not one tantrum? I'm in awe! I'm sad!",
-"Shot at by elves! What an honour! What a horrible honour!"
+"Shot at by elves! What an honour! What a horrible honour!",
+"I carved a heart on a tree! I was in love! Don't shoot, elves!",
+"Hush, they're listening! I can't hush! It's coming out! Aaah! Hello, elves!",
+"Your woods are paradise! I never want to leave! Let me out!",
+"Teach me to be graceful, elves! I fell over a mushroom and sobbed!",
+"Arrows from nowhere! I hate nowhere! Come out and be proud here, elves!",
+"I've composed you a poem, elves! It's dreadful! It's genius! Lower your bows!",
+"One elf raised an eyebrow at me! I'll treasure it! I'll avenge it!"
 ],
 "woman": [
 "Sorry about the noise, elves! I'm not sorry! It's my voice!",
 "Say something, elves! Shout! Whisper! This quiet is killing me!",
-"Which tree's your favourite, elves? I'd pick them all! Oh, don't shoot!"
+"Which tree's your favourite, elves? I'd pick them all! Oh, don't shoot!",
+"I walked in singing! Was that wrong? Did the trees mind? Elves, answer me!",
+"An elf sighed at me! An actual sigh! I'm crushed! I'm thrilled!",
+"Autumn must break your hearts, elves! All those leaves! I'm gone! Somebody else talk!",
+"I'll be as quiet as an elf! Starting now! Now! Oh, bother!",
+"My whole life's one afternoon to you, elves! Well, it's a wonderful afternoon!",
+"Keep your silly woods! No, I didn't mean silly! They're heavenly! Keep them!",
+"Will you elves outlive this grudge? Mine only last an hour! Let's wait!"
 ]
 },
 "foes/Dragon Throne": {
 "man": [
 "Horns! Scales! I've never been so frightened! I'm having a wonderful time!",
 "Is your lord kind to you? No? I'm outraged for you!",
-"They're so big! We're finished! Oh, who cares, charge!"
+"They're so big! We're finished! Oh, who cares, charge!",
+"I've got a temper like a furnace! You've got actual furnaces! I withdraw!",
+"Your lord won't thank you for this, dragonkin! I would! With kisses! Go home!",
+"Do you shed your scales, dragonkin? I shed a mood an hour! It's exhausting!",
+"Bow to a dragon? I'd bow! I'd spit! I'd bow again, sharpish!",
+"They're so loyal to that lord! It's beautiful! It's a waste! I'm shouting!",
+"Dragonkin, that horn's pointing at me! Point it at somebody cheerful! I was cheerful!",
+"Aim for the knees, squad! Aim for anything! Aim! Oh, those magnificent knees!"
 ],
 "woman": [
 "Dragonkin! I'm brave! I'm toast! I'm brave!",
 "Can I stroke a scale? Just one! No? I'm heartbroken! Attack!",
-"I've dreamed of dragons all my life! Not like this! Exactly like this!"
+"I've dreamed of dragons all my life! Not like this! Exactly like this!",
+"One coin from the hoard! I'd call it Goldie! No, I'd spend it!",
+"Puff some smoke, dragonkin! Ooh! No, put it away, I'm not ready!",
+"I curtseyed to the Dragon Throne! It just happened! Nobody mention it! Charge!",
+"I'd be so proud with horns! I'd catch them on doors and howl!",
+"Guards of the Dragon Throne! It sounds so grand! Say it again! No, don't!",
+"They could squash me flat! I've got so much left to cry about! Dragonkin!",
+"Resign, dragonkin! Walk out! Slam the door! It's the best sound in the world!"
 ]
 },
 "foes/Orc Horde": {
 "man": [
 "You can't have my friends! Take my supper! No, not that either!",
 "Come and hit me, orcs! No, don't! It'll hurt! Oh, come on!",
-"I'll out-shout every orc here! I'm already hoarse! I'm ruined!"
+"I'll out-shout every orc here! I'm already hoarse! I'm ruined!",
+"Big strong orcs! Somebody carry me away! Not them! Oh, perhaps them!",
+"Share, you greedy orcs! I share! I share my moods with the whole fort!",
+"Horde, I respect you! Horde, I despise you! I'll settle on one shortly!",
+"An orc laughed at my crying! Then I laughed! Then we brawled! Happy days!",
+"I'm the biggest person here on the inside! Look at me, orcs! Don't look!",
+"Pick me up and shake me, orc! I might settle! I might explode!",
+"Horde, I had a lovely speech ready! It's gone! Oh, just have at you!"
 ],
 "woman": [
 "Orcs never get told to pipe down! It's so unfair! Raaah!",
 "Did you hear me? I roared at an orc! I'm shaking!",
-"No, you can't have it! Whatever it is! It's mine, orcs!"
+"No, you can't have it! Whatever it is! It's mine, orcs!",
+"Flex again, orc! I'm not impressed! I am! It's infuriating!",
+"Orcs, you've made me spill my good mood! I'd only just got it!",
+"Here comes the Horde! Here comes my lunch! No, it's staying down! Hooray!",
+"Horde, I've smashed plates you'd be proud of! I cried over each one!",
+"Lift me on your shoulders, squad! I want to yell down at those orcs!",
+"Does your warchief shout at you? Do you shout back? Oh, do, orcs!",
+"Did they take your things when you were small, orcs? Is that it? Talk!"
 ]
 },
 "boss/Bandits": {

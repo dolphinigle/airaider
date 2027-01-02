@@ -851,432 +851,936 @@
 "man": [
 "You could've mended this road instead.",
 "Hiding behind bushes all day? I couldn't.",
-"The fort needs roofers. Think about it."
+"The fort needs roofers. Think about it.",
+"Which of you has ever finished a job?",
+"Just one more gang, then I'll rest.",
+"I couldn't eat a supper I'd stolen.",
+"Hands up, who can lay bricks?",
+"Clear this road. Carters have deliveries to make.",
+"I'll take the busiest one.",
+"We'll return what they took. I'll do the rounds."
 ],
 "woman": [
 "Somebody sweated for everything you've stolen.",
 "Don't let them scatter. I hate chasing.",
-"Up all night just to rob people? Why?"
+"Up all night just to rob people? Why?",
+"Give it back and I'll find you work.",
+"A whole week's wages, gone in a minute. Shameful.",
+"Robbers! Right, let's get this road open.",
+"Market folk start early. They need this road safe.",
+"You've got two good hands each. Use them!",
+"Just one more robbery? Not today.",
+"I carried my earnings home scared, because of you."
 ]
 },
 "foes/Beasts": {
 "man": [
 "Shoo! I've a fence to finish.",
 "Nobody's idle in a pack. Stay sharp.",
-"Up at dawn to hunt. I respect that."
+"Up at dawn to hunt. I respect that.",
+"Quick, before they get to somebody's sheep.",
+"I've mended a lot of fences after beasts like you.",
+"Back to the woods! I'm busy.",
+"I'm not fast enough to outrun them. I've tried.",
+"They don't take a day off either.",
+"Just one more herd to drive off. Come on!",
+"Could we scare them away? It'd save an hour."
 ],
 "woman": [
 "I've milked worse tempers than yours, every morning.",
 "Both sides, everyone! They'll try to get behind us.",
-"Haven't you got young to feed? Go on!"
+"Haven't you got young to feed? Go on!",
+"I skipped breakfast too. I'm not biting anyone.",
+"Whose flock have you been at?",
+"I used to do the lambing alone. Come on, then.",
+"Off you go! We've both got work to do.",
+"I'd rather be mucking out after you.",
+"If I'm bitten, bind it quickly. I've things to do.",
+"Spread out a little. Give yourselves room to work."
 ]
 },
 "foes/Celestials": {
 "man": [
 "If I'm to be judged, be quick.",
 "I do pray. I just do it walking.",
-"With light like that, I'd never stop for the night."
+"With light like that, I'd never stop for the night.",
+"I work on holy days. Is this about that?",
+"Who does the work while you're down here?",
+"I meant to rest on the seventh day. Honestly.",
+"Wings! Think how quickly I'd get round.",
+"Judge me by what I've finished.",
+"I mended a chapel roof once. Does that count?",
+"Not heaven yet. I've too much left to do."
 ],
 "woman": [
 "Did I not do enough? Is that it?",
 "Come down here and help, or move.",
-"Heaven sounds restful. I'd be miserable."
+"Heaven sounds restful. I'd be miserable.",
+"I gave up my free days. What more, angels?",
+"I can't die today. My list's too long.",
+"I scrubbed your temple steps for years!",
+"Wait till they swoop, then get to work.",
+"Does anybody up there ever say well done?",
+"Just one more good deed. Would that do?",
+"Hurry up and judge. I'm needed elsewhere."
 ]
 },
 "foes/Constructs": {
 "man": [
 "When were you last oiled? Be honest.",
 "Save me the springs. I've a use for them.",
-"My old master wished I ran like that."
+"My old master wished I ran like that.",
+"Somebody worked hard on these. I hate breaking them.",
+"No meals, no breaks. I'm a bit jealous.",
+"Who left you running?",
+"Could you carry timber instead?",
+"They won't get tired. Neither will I.",
+"People call me one of those. I'm not.",
+"Just one more loose bolt, and down it goes."
 ],
 "woman": [
 "Who winds you up every morning?",
 "Don't wait for them to tire. Go!",
-"Nobody ever thanks you either, do they?"
+"Nobody ever thanks you either, do they?",
+"Jam the wheels! That always held us up.",
+"What a waste of good metal. Put it to work!",
+"They can't enjoy finishing anything. That's sad.",
+"Right, machines. Let's see who's done first.",
+"I'd have you turning a millstone by noon.",
+"I'd love an hour with your insides and a screwdriver.",
+"Smash the small wheels. The big ones need them."
 ]
 },
 "foes/Cultists": {
 "man": [
 "Kneeling all night? My legs would itch.",
 "Leave the robes. I'll find you a trade.",
-"Get in quick, or they'll start chanting."
+"Get in quick, or they'll start chanting.",
+"Does your god ever lend a hand?",
+"You'd make a fine barn crew, all of you.",
+"Who's bringing in your harvest, cultists?",
+"Interrupt them. Nobody finishes a spell when they're interrupted.",
+"Just one more prayer? No. Put it down.",
+"I haven't time for the end of the world.",
+"Split them up before they get started."
 ],
 "woman": [
 "All that devotion, and nothing built.",
 "I gave a bad master years, too. Walk out!",
-"Don't you dare summon anything. I've plans tonight."
+"Don't you dare summon anything. I've plans tonight.",
+"I know that look. They can't leave off either.",
+"Go home! There must be work waiting for you.",
+"I'd never sit through the sermons.",
+"The quiet one's busy with something. Get there first!",
+"You work so hard for something so horrible.",
+"No dark rites. People have to be up tomorrow.",
+"Did it promise you rest? Mine did too."
 ]
 },
 "foes/Demons": {
 "man": [
 "What do you build down there? Anything?",
 "I've outlasted stronger than you, every harvest.",
-"Such strength, and you only smash with it?"
+"Such strength, and you only smash with it?",
+"I'll tire you out, demon. I tire everyone.",
+"Big lads scared me, until I worked beside them.",
+"One at a time. That's how you shift anything heavy.",
+"You could pull a plough with those shoulders.",
+"Is there ever a day off in hell?",
+"I'll be sore tomorrow. I'll work anyway.",
+"Hell must be badly run, if you're up here."
 ],
 "woman": [
 "They said the quarry was too heavy for me, too.",
 "Right. Heavy lifting. I'm ready.",
-"Let them swing themselves tired, then go in."
+"Let them swing themselves tired, then go in.",
+"I've moved bigger things than you before breakfast.",
+"Back down you go. We're busy up here.",
+"Does anyone down there do the mending?",
+"Everyone said leave it to somebody bigger. I never did.",
+"Knees first. Then they're easier to manage.",
+"Those horns will catch on everything. Use that, everyone.",
+"I had today planned out, demons. You weren't in it."
 ]
 },
 "foes/Devils": {
 "man": [
 "What would I do with an easy life?",
 "They'll talk till supper if we let them. Move!",
-"No bargains, devils. I do my own work."
+"No bargains, devils. I do my own work.",
+"Is there any honest work in hell?",
+"Don't read it. We haven't got all day.",
+"I shook on a bad deal once. Nine years' work.",
+"Devils always offer rest. I do get tempted.",
+"Talk while you fight, devil. I can do both.",
+"I'd rather earn it, thank you.",
+"Watch their hands while they're talking."
 ],
 "woman": [
 "I've never owed anyone. I won't start with you.",
 "Can your contract add hours to the day? No?",
-"I always finish what I promise. So no promises, devils."
+"I always finish what I promise. So no promises, devils.",
+"You'd offer me a day off. I'd only fret.",
+"Too polite. They want something done for nothing.",
+"I've been flattered into extra work before. Not today.",
+"Nobody answer them! Just get on with it.",
+"I want things done, not promised.",
+"I read every line, devil. Even the tiny ones.",
+"My old mistress smiled like that. Then came the chores."
 ]
 },
 "foes/Dragons": {
 "man": [
 "Asleep on your gold for years. Shameful.",
 "Our forge could use a breath like that.",
-"No fire near the fort. I've timber drying."
+"No fire near the fort. I've timber drying.",
+"One sneeze and there goes a month's thatching.",
+"Do the small ones do all your work, dragon?",
+"I've rebuilt a burnt barn. I won't do it twice.",
+"How long would scales that size take to clean?",
+"I'm sweating already, and we haven't started.",
+"Who's going to rebuild whatever you burn, dragon? Me.",
+"I want that fire out by supper, everyone."
 ],
 "woman": [
 "I've stood at bread ovens hotter than you.",
 "From the sides, everyone! Never the front!",
-"I got up early for this. Come on, dragon!"
+"I got up early for this. Come on, dragon!",
+"You burn in a minute what takes us years.",
+"Little ones first. They'll get under our feet.",
+"What do you need gold for? You never go out!",
+"It has to breathe in sometime. Be ready.",
+"Those fields took somebody all spring, dragon.",
+"Big job, this. Let's make a start.",
+"My hands are shaking. Quick, let's get going."
 ]
 },
 "foes/Eldritch": {
 "man": [
 "Do all those eyes ever shut?",
 "My list... I can't remember my list.",
-"I'm counting nails. It keeps my head straight."
+"I'm counting nails. It keeps my head straight.",
+"I don't know where to start. I always know.",
+"Was I doing something? I was doing something.",
+"Give me a job. Any job. Quickly!",
+"Too many arms, and no honest use for them.",
+"It makes everything I've built feel small.",
+"That's not made right. None of it's joined properly.",
+"I'd rather dig ditches forever than look at that."
 ],
 "woman": [
 "I want to sit down. Something's very wrong.",
 "Eyes on your boots, and swing!",
-"My thoughts won't line up. I hate this."
+"My thoughts won't line up. I hate this.",
+"It's looking at everything I haven't done.",
+"Fold, press, stack. Fold, press, stack. That's better.",
+"How many eyes? No, don't count them!",
+"I've seen odd things when I'm overtired. Never that.",
+"Let's get this finished. I want ordinary work again.",
+"I've forgotten how to tie a knot. Me!",
+"I can't tidy that away. I can't even look."
 ]
 },
 "foes/Ensorcelled thralls": {
 "man": [
 "That's no master worth sweating for. Stop!",
 "I've had that stare, after three nights awake.",
-"They never chose this shift. I always did."
+"They never chose this shift. I always did.",
+"Wake up! You've got your own lives to get to.",
+"Somebody's fields are standing empty because of this.",
+"Whose work are you doing? It isn't yours.",
+"Hold on, friends. We'll have you out by supper.",
+"Find the enchanter and the job's half done.",
+"They must be worn out. Look at them.",
+"Just one more minute, friends. We're coming."
 ],
 "woman": [
 "How many days have they lost to this?",
 "Go gently. I'll walk every one of them home.",
-"Did anybody even let them sleep?"
+"Did anybody even let them sleep?",
+"What were you in the middle of, before this?",
+"I've worked without a thought in my head. Not like that.",
+"Nobody should be worked like this. Nobody!",
+"Put it down, love. Your shift's over.",
+"I'll sit with them afterwards. Yes, sit.",
+"That enchanter should do their own dirty work.",
+"Can you hear me? You're allowed to rest."
 ]
 },
 "foes/Fae": {
 "man": [
 "Dancing till dawn? What a waste of a dawn.",
 "Have you ever had a blister? Any of you?",
-"No games. I never learned how."
+"No games. I never learned how.",
+"Do you fairies make anything, or just mischief?",
+"I lost a day to a fairy ring. A whole day!",
+"Don't follow the music. We've work to do.",
+"Pretty hands. Never lifted a bucket, I bet.",
+"No riddles, please. I'm in a rush.",
+"Fairies, who mends your roof when it rains?",
+"I can't tell what's real. I'll hit everything, then."
 ],
 "woman": [
 "So who's been hiding my tools? You?",
 "I've waited on fine folk like you. Never again.",
-"Bored, are you? I've never once been bored."
+"Bored, are you? I've never once been bored.",
+"I heard fairies mend shoes at night. Not you, then.",
+"Turn my hair to straw later. I'm busy.",
+"I'd give you an honest day's work, fairies. Just one.",
+"I used to wish you'd come and help me.",
+"Don't play with them. They've got forever. We haven't.",
+"So lovely, and so cruel to the help.",
+"Tricks won't slow me down. Well, not much."
 ]
 },
 "foes/Gargoyles": {
 "man": [
 "Who's minding the gutters, then?",
 "Centuries sitting still. I'd have cracked too.",
-"I should've brought the big chisel."
+"I should've brought the big chisel.",
+"Some mason spent years on you. Behave!",
+"I've cut stone all day. It never hit back.",
+"This'll blunt everything we've got. I'll sharpen it tonight.",
+"Stone dust. Cover your mouths, everyone.",
+"Finally up and about? Good. Now go home.",
+"I could build a good wall out of you.",
+"I've patched walls all my life. Now one's angry."
 ],
 "woman": [
 "And people say sitting still does no harm!",
 "Aim for the thin parts. Stone snaps there.",
-"All that rubble to clear after. I'll do it."
+"All that rubble to clear after. I'll do it.",
+"I've dusted statues. None of them ever moved!",
+"Hammers, if you've got them. Hammers!",
+"You had one job, gargoyle. Sit on the roof.",
+"Chip away at it. That's how big jobs get done.",
+"Were you awake all those years? Doing nothing?",
+"I'd have put you to work holding up a bridge.",
+"Don't let it land on you. I can't lift that."
 ]
 },
 "foes/Ghosts": {
 "man": [
 "Lie down. Somebody else has your shift.",
 "Couldn't settle either, could you?",
-"That'll be me one day, haunting an unswept yard."
+"That'll be me one day, haunting an unswept yard.",
+"I'm up at all hours. I've never minded company.",
+"Was it worth it, all that hurrying?",
+"Just one more night, is that what you said?",
+"Ghosts, you're free. Nobody's expecting you anywhere.",
+"I never went to my old master's burial. Too busy.",
+"Wail if you must, but let us past.",
+"It's the cold that slows you. Move about!"
 ],
 "woman": [
 "What didn't you finish? I'll do it for you.",
 "Does nobody tend your graves? I'll come and weed.",
-"Do ghosts get tired? You sound worn out."
+"Do ghosts get tired? You sound worn out.",
+"You've got forever, and you spend it crying?",
+"Is there a message? I can deliver it tomorrow.",
+"Don't stand there shivering. Swing at something!",
+"I'm not ready to join you. I've seeds to sow.",
+"Come on, ghosts, off to bed.",
+"I rush past graveyards. I'm sorry, I should've visited.",
+"Is there a chore that would settle you, ghosts?"
 ]
 },
 "foes/Golems": {
 "man": [
 "They used to call me one of you.",
 "What are your orders? Maybe I can help.",
-"Finally, somebody who can keep up."
+"Finally, somebody who can keep up.",
+"I tried to outlast a mule once. This is worse.",
+"Whoever built you took real care.",
+"Follow orders all you like. I'm getting past.",
+"Does it know when a job's over?",
+"Clay cracks if you dry it too quickly. Remember that.",
+"You never ache, do you? I'd love that.",
+"Somebody heavy for me to shift. Lovely."
 ],
 "woman": [
 "Who's resting while you do everything?",
 "You could say no, golem. I'm still learning how.",
-"What a pity. You'd be marvellous at hauling."
+"What a pity. You'd be marvellous at hauling.",
+"Who forgot to tell you to go home?",
+"Trip it. I'll never push that over alone.",
+"I'd make one to do my resting for me.",
+"One each? No? All right, I'll take two.",
+"I hope your maker at least says thank you.",
+"It's only following instructions. I feel bad about this.",
+"Did they build you in a hurry? I'd have checked twice."
 ]
 },
 "foes/Greenskins": {
 "man": [
 "You do this for fun? On purpose?",
 "Less shouting. Some of us are busy.",
-"So many strong backs. We could raise a barn."
+"So many strong backs. We could raise a barn.",
+"All right, orcs, you've got my whole morning.",
+"How do you lot ever get up for anything?",
+"Goblins are quick. I'll be quicker.",
+"I've never been to a party that loud.",
+"Somebody count them, so we know how long it'll take.",
+"You'd be unstoppable with a plan, orcs.",
+"I can't enjoy a fight. I only want it finished."
 ],
 "woman": [
 "Yes, yes, very loud. Can we begin?",
 "Line up, orcs. I'll get to everyone.",
-"Is nobody in charge over there? Honestly."
+"Is nobody in charge over there? Honestly.",
+"I wish I enjoyed anything that much.",
+"Don't you have a roof to patch somewhere, orcs?",
+"They're fresh as daisies. We've been up for hours.",
+"Go on, cheer. I'll start without you.",
+"Too much noise, no order. Use that.",
+"Orcs! I had a free hour, and now this.",
+"I've a delivery at dawn, goblins. Out of the road!"
 ]
 },
 "foes/Inquisitors": {
 "man": [
 "When would I have time for witchcraft?",
 "Guilty? Yes. I sat down yesterday.",
-"That's good firewood you waste on stakes."
+"That's good firewood you waste on stakes.",
+"Ask the neighbours. They hear me hammering all night.",
+"How many innocent people did you get through today?",
+"I've no time for a trial. Move aside.",
+"I confess to skipping meals. Is that a sin?",
+"You never doubt yourselves? I check everything twice.",
+"You hunted a good herbwife. Who heals them now?",
+"My candle's lit late because I'm busy, inquisitor."
 ],
 "woman": [
 "Who looks after the homes you've emptied?",
 "I'm not kneeling unless something needs scrubbing.",
-"What have you people ever mended?"
+"What have you people ever mended?",
+"I feel guilty every day. You can't add to it.",
+"Put the torches out and go home.",
+"People called me unnatural for finishing early.",
+"Question me while I'm moving, or not at all.",
+"Did you check, even once? Did you ask anybody?",
+"I know people who never miss a duty. They're kinder.",
+"I'm not sorry, inquisitors. I'm in a hurry."
 ]
 },
 "foes/Insects": {
 "man": [
 "So it's your webs I'm always sweeping!",
 "Is one on my back? Never mind, go.",
-"With that many legs, I'd never stop."
+"With that many legs, I'd never stop.",
+"Ants, I admire. You lot, I'm not sure.",
+"They'll have eggs somewhere. That's tomorrow's job.",
+"I had beetles in my timber once. Small ones.",
+"How long did that web take you, spider?",
+"Hurry. My skin's crawling and I can't scratch.",
+"Shells are hard. Go in underneath.",
+"Who's going to sweep up all those legs? Me."
 ],
 "woman": [
 "Ugh. Ugh. Right, get on with it.",
 "If I'm webbed, cut me out. I can't lie still.",
-"We find the nest after, or they'll be back."
+"We find the nest after, or they'll be back.",
+"I looked after bees once. They had manners.",
+"Eyes up! They drop from above.",
+"Not in my grain store, you don't.",
+"Spiders sit and wait all day. I couldn't bear it.",
+"I'm going to itch all week.",
+"Crush it properly. Don't leave it half squashed.",
+"Is this what was eating the cabbages?"
 ]
 },
 "foes/Mermen": {
 "man": [
 "How do you build when nothing dries?",
 "Scales blunt a blade. There goes my evening.",
-"I only swim if there's something to fetch."
+"I only swim if there's something to fetch.",
+"Don't let them pull us in. We'd lose hours.",
+"I've gutted herring from dark till dark. Never met these.",
+"Go home, merfolk. The tide won't wait.",
+"Are your nets torn? Is that why you're angry?",
+"I'd be hopeless down there. I can't float. I fidget.",
+"Who mends the boats you sink?",
+"If it's about the fishing, we can share."
 ],
 "woman": [
 "Is it ever morning, down where you live?",
 "Does the tide ever let you finish anything?",
-"Fins or no fins, you're in my way."
+"Fins or no fins, you're in my way.",
+"Salt gets into every hinge. I'll be oiling for days.",
+"What do you farm down there? Honestly, I'm curious.",
+"I packed fish one winter. My fingers never warmed up.",
+"Back in the sea, please. We've a full day.",
+"I've never sat on a beach. Not once.",
+"Look out for the spines. Those cuts fester.",
+"Do you have mornings off when the sea's calm?"
 ]
 },
 "foes/Plants": {
 "man": [
 "Can we compost these? I've a bed ready.",
 "Mind the thorns. I'll clear us a path.",
-"You grew all that without anybody watering you?"
+"You grew all that without anybody watering you?",
+"I turned my back for one minute, and look.",
+"Go for the roots, or we'll be here again tomorrow.",
+"Plants that get up and go. I can't fault that.",
+"Does it grow back? Please say it doesn't.",
+"I never notice flowers. I've noticed these.",
+"I cleared a whole field once. It didn't fight.",
+"Hack it short, then shorter. Don't admire it."
 ],
 "woman": [
 "Weeds with teeth. I'll take this row.",
 "Keep the long vines. They'd make good rope.",
-"Somebody skipped the weeding."
+"Somebody skipped the weeding.",
+"I only wanted to pick herbs this week.",
+"Which of you is a weed, and which isn't?",
+"If a vine grabs you, shout. I'm quick with knots.",
+"I rushed my pruning last year. Is this my fault?",
+"Plants should stay where they're put!",
+"You could've been a nice hedge.",
+"Thorns in my fingers all night again. Fine. Come on."
 ]
 },
 "foes/Skeletons": {
 "man": [
 "No muscle left, and still they turn up.",
 "What was left undone, soldiers? Tell me.",
-"Hit the joints. I've mended enough chairs to know."
+"Hit the joints. I've mended enough chairs to know.",
+"Will I still be getting up, when I'm bones?",
+"Somebody dig the graves deeper next time. I'll do it.",
+"Your war's finished, soldiers. What'll you do next?",
+"I skip meals too, but not like that.",
+"How many years without a day's leave, soldiers?",
+"They rattle. At least we'll hear them coming.",
+"I'd want to be buried with my tools."
 ],
 "woman": [
 "Still on duty? Who was meant to relieve you?",
 "Nobody sent them home. That's not right.",
-"Stack the bones neatly afterwards, please."
+"Stack the bones neatly afterwards, please.",
+"I'd haunt my sergeant, not us.",
+"I'll dig till dark if it lets them rest.",
+"You did your duty. Why can't you leave it?",
+"Is this what happens if I never sit down?",
+"Smash the knees. They can't march without knees.",
+"Old bones, still answering the bell. I understand that.",
+"Even the dead are up and busy. I'm late."
 ]
 },
 "foes/Slavers": {
 "man": [
 "This one I'd do unpaid.",
 "Do an honest day's work, slavers!",
-"If there are chains, I'm breaking every link."
+"If there are chains, I'm breaking every link.",
+"I've never been so glad I got up early.",
+"I tire myself out because I choose to. Understand?",
+"We finish this today. No leaving it for tomorrow.",
+"You'd have sold me for a good price. Try it.",
+"Just one more slaver gone is never enough.",
+"Block the road behind them. Hurry!",
+"Who buys from you? I'm making a list."
 ],
 "woman": [
 "Look for keys. Somebody may be locked up.",
 "I'd skip a week's sleep to catch slavers.",
-"Not one slaver gets away. I'll chase."
+"Not one slaver gets away. I'll chase.",
+"I've been told I toil like a slave. Never say that.",
+"Supper can wait. So can everything. Get them!",
+"Did you ever carry anything yourselves, slavers?",
+"Find their ledger. It'll have names in it.",
+"I signed on too young once. I could still leave.",
+"People aren't tools!",
+"Beds, soup, blankets. We'll need plenty for whoever's freed."
 ]
 },
 "foes/Slimes": {
 "man": [
 "Buckets. We should've brought buckets.",
 "Wipe your blades after. Slime eats good steel.",
-"What has it swallowed? Somebody may need that back."
+"What has it swallowed? Somebody may need that back.",
+"I've unblocked drains that looked like you.",
+"Long handles, everybody. Nobody get close.",
+"That'll ruin a good floor.",
+"It splits? Then that's twice the job.",
+"Throw sand on it. Sand soaks up anything.",
+"No bones, no back to break. Lucky thing.",
+"Come along, slime, I haven't got all day."
 ],
 "woman": [
 "Where do you even start on a slime?",
 "Don't touch it. Burns cost us days.",
-"It eats, it wobbles. Is that its whole day?"
+"It eats, it wobbles. Is that its whole day?",
+"I'd only just got the last stain out.",
+"It's slow. I can't stand slow. Attack!",
+"Could we boil it down for glue?",
+"Scrape it off quickly if it lands on you.",
+"Hungry all day and never cooks a thing.",
+"I've nothing against you, slime. You're in the way.",
+"Don't leave any. Those little blobs grow."
 ]
 },
 "foes/Soldiers": {
 "man": [
 "Everybody got a task? Good. Forward.",
 "Who digs your ditches, soldiers? I'd shake their hand.",
-"In my old company I volunteered. They hated that."
+"In my old company I volunteered. They hated that.",
+"They've had breakfast. I can tell. We should've too.",
+"Go home, soldiers. It's nearly planting time.",
+"You march well. Where are you marching to?",
+"I hated leave. I walked about the camp all day.",
+"They wait for orders. We needn't.",
+"I've dug enough trenches to know you're tired, soldiers.",
+"Their captain's planned this. I've planned it twice."
 ],
 "woman": [
 "Front rank first, then the next. Keep going.",
 "Is your sergeant never pleased either, soldiers?",
-"I've drilled too. Before sunrise."
+"I've drilled too. Before sunrise.",
+"Find whoever's giving the orders. Start there.",
+"I took everybody's night watch once. Nobody argued.",
+"Do they pay you extra for this, soldiers?",
+"Good straight lines. It's a shame to spoil them.",
+"They've drilled for this. So have we. Move!",
+"Somebody's cooking for that many? I feel for them.",
+"I don't want to hurt anybody who's only on duty."
 ]
 },
 "foes/Spirits": {
 "man": [
 "Forgive me, spirits. I was working and forgot to pray.",
 "I'd sooner dig you a well than fight, spirits.",
-"Ancestors, did you get everything done in time?"
+"Ancestors, did you get everything done in time?",
+"I still use my grandfather's way of sharpening. Tell him.",
+"We'll plant two trees for every one. I'll start tonight.",
+"Old ones, what needs mending here?",
+"I never sat and listened to my elders. I'm sorry.",
+"Is this resting ground? I wouldn't know it.",
+"Just one more minute, spirits, and we're gone.",
+"Step lightly. This place is somebody's home."
 ],
 "woman": [
 "Ancestors, I've not been idle. I promise.",
 "Did we rush past something sacred? I do rush.",
-"Quick and respectful, please. These are spirits."
+"Quick and respectful, please. These are spirits.",
+"Did I forget your offering? I'm so sorry. I forgot.",
+"Grandmother told me to slow down. Did she send you?",
+"We only need to get past. May we?",
+"I always take the first pick of berries. Was that yours?",
+"I never look up at the trees. I should.",
+"Don't trample anything! They're upset enough.",
+"If it's rest you want, spirits, I can't teach it."
 ]
 },
 "foes/Tribesmen": {
 "man": [
 "Show me the boundary, tribe. I'll build the fence.",
 "Wild? Somebody feeds that whole tribe every day.",
-"Warriors, have you no harvest to bring in?"
+"Warriors, have you no harvest to bring in?",
+"What did we tread on, tribesmen? I'll replant it.",
+"Did somebody cross your land without asking? Us?",
+"I'd have chosen this valley too. Good soil.",
+"Tribe, who taught you to tan hides?",
+"I've never belonged anywhere that hard.",
+"We could trade, tribe. I've nails, good ones.",
+"Warriors, we'll fill in our fire pits. I always do."
 ],
 "woman": [
 "I'd guard my patch that hard too.",
 "Can't we just talk, tribesmen? It'd be quicker.",
-"That tribe won't rest. Good, neither will I."
+"That tribe won't rest. Good, neither will I.",
+"I left my own village too quickly. You stayed.",
+"Let us through, tribe. We won't even sit down.",
+"How early did you get up to catch us?",
+"They've hunted together for years. Don't get separated.",
+"I'd rather learn your basket weaving than fight you.",
+"Warriors, we're only passing. We're always only passing.",
+"If this is your home, I'm sorry. I'll hurry."
 ]
 },
 "foes/Vampires": {
 "man": [
 "They're fast. Don't stop moving.",
 "Sunrise is my best hour, vampires. Is it yours?",
-"Elegant, yes. Have they carried a bucket in centuries?"
+"Elegant, yes. Have they carried a bucket in centuries?",
+"I do my best carving at midnight. Go away, vampires.",
+"I've fence posts at home. Sharpening them takes a minute.",
+"You've had servants for centuries. Did you thank one?",
+"Never growing old. Imagine finishing everything!",
+"Collars up, everyone. Cover your necks.",
+"Bite me and you'll be up till noon.",
+"I'd miss mornings too much to be one."
 ],
 "woman": [
 "Up all night, vampires? So am I.",
 "All those centuries! I'd have built a town.",
-"I can't spare the blood. I've jobs tonight."
+"I can't spare the blood. I've jobs tonight.",
+"I'd miss breakfast. Well, I miss it anyway.",
+"Somebody airs those coffins for you, I suppose?",
+"Don't chase them. Make them come to us.",
+"You rest all day? Every day? How?",
+"Garlic! I planted a whole row. It's at home.",
+"Hundreds of years, and you never learned to cook.",
+"Anybody bitten tells me at once. No being brave."
 ]
 },
 "foes/Zombies": {
 "man": [
 "So slow! I can't bear to watch.",
 "Go on, lie down. I'll cover your shift.",
-"Somebody's missing a good worker there."
+"Somebody's missing a good worker there.",
+"I've dragged myself about like that, at harvest end.",
+"Legs first. Then they can't follow us home.",
+"I'll need a longer trench for all these.",
+"What was your trade, friend? Do your hands remember?",
+"Don't let them crowd you. Slow still gets there.",
+"I skipped lunch. For once I'm glad.",
+"Burn what's left, or the well goes bad."
 ],
 "woman": [
 "Dead, and still on their feet. I understand.",
 "They're slow. Let's not be.",
-"I've been warned I'd end up a zombie."
+"I've been warned I'd end up a zombie.",
+"Who let the graveyard gate go unmended?",
+"I'll need hot water and a lot of soap.",
+"Quick, while they're still turning round.",
+"They don't feel it when they're hurt. I do that.",
+"That smell's going to be in everything by tonight.",
+"I'll be digging graves till midnight. Somebody has to.",
+"Zombies in the lanes, and the milk still needs fetching!"
 ]
 },
 "foes/Northern Jarldom": {
 "man": [
 "Round shields are only planks. Planks split.",
 "I'd do well up north. All that firewood to chop.",
-"I caulked a longship one winter. My fingers still ache."
+"I caulked a longship one winter. My fingers still ache.",
+"Short days up there. How do you fit everything in?",
+"Who's salting the fish while you're raiding?",
+"Those axes should be splitting logs, northerners.",
+"I can't be cold if I'm moving. Come on!",
+"You row all day, then fight? I'm impressed.",
+"Just one more raid before winter, is it?",
+"I'd love to see how you joint those roofs."
 ],
 "woman": [
 "How many hours goes into a longship?",
 "I knew a Jarldom woman. She outrowed me.",
-"Northerners! Good, they won't dawdle."
+"Northerners! Good, they won't dawdle.",
+"I've shovelled snow since I could stand. Try me.",
+"They'll lock shields. Get in before they do.",
+"Your jarl could've sent a letter.",
+"I wanted to go north once. I never found time.",
+"Such proud people. I only feel proud of lists.",
+"I've got wool to card, northerners. Hurry up.",
+"Don't stand and trade blows with them. Circle round."
 ]
 },
 "foes/Western Kingdom": {
 "man": [
 "Does honour get the hay in, knights?",
 "I mucked out for a knight. Never learned my name.",
-"Get in close. Archers can't work up close."
+"Get in close. Archers can't work up close.",
+"I built half a castle wall. Never saw inside.",
+"Let the squires go home. They'll have been up longest.",
+"Sir knight, when did you last saddle your own horse?",
+"Ranks! I never waited long enough for promotion.",
+"They'll want to bow first. Don't wait for it.",
+"A lord promised me Sundays off. I didn't want them.",
+"Good arrows, those. I'll gather them up afterwards."
 ],
 "woman": [
 "Skip the speeches, knights. I've a full day.",
 "Archers first, then knights. Quick as you can.",
-"Do knights polish their own armour?"
+"Do knights polish their own armour?",
+"I ran a castle kitchen for a month. Lovely chaos.",
+"Tell your king we're too busy for a war.",
+"I never curtsied quickly enough for your sort.",
+"They're slow getting up. Knock the knights over!",
+"I'd make a terrible lady. All that embroidery, sitting.",
+"Archers, your fingers must be raw. Go home.",
+"No duels, please. Everyone at once, it's quicker."
 ]
 },
 "foes/Eastern Empire": {
 "man": [
 "Who checks your work, guards? It's very good.",
 "I applied to the Empire. Too restless, they said.",
-"Don't wait for the Empire to slip. Make them work."
+"Don't wait for the Empire to slip. Make them work.",
+"Not a foot out of place. I'm nearly ashamed.",
+"I hurry. They don't. That worries me.",
+"Be untidy, everyone. They won't have practised for that.",
+"I walked your Empire's roads. Beautifully laid, every stone.",
+"Do they let you off at festivals, guards?",
+"I can't stand that calm. Somebody say something!",
+"Strike where two shields meet. It's always the join."
 ],
 "woman": [
 "Imperial guard. I should've trained longer last night.",
 "No slacking today. The Empire won't.",
-"An Imperial guard taught me to sharpen properly."
+"An Imperial guard taught me to sharpen properly.",
+"I'd fit in there. That frightens me a little.",
+"Did you ever get told well done, guards?",
+"Breathe. They're calm, so we'll be calm. I'll try.",
+"I drank tea with an Imperial once. It took hours!",
+"They'll wait for us to rush. I always rush.",
+"Watch their feet. They all step together.",
+"I had an Imperial teacher. Nothing I did was enough."
 ]
 },
 "foes/Southern Isles": {
 "man": [
 "I'd scrub your whole deck for a sailing lesson.",
 "Loud, aren't they? I can't hear myself plan.",
-"Salt ruins blades, islanders. Do you oil yours?"
+"Salt ruins blades, islanders. Do you oil yours?",
+"I tried a hammock once. I lasted a minute.",
+"It's too warm in the Isles. Nobody hurries.",
+"Curved swords come round the side. Watch your elbows.",
+"You should be home before the storms, sailors.",
+"I know eleven knots. Teach me a twelfth, sailor.",
+"Cut the harpoon lines first. Then they're just poles.",
+"I'd have to be tied down on a long voyage."
 ],
 "woman": [
 "Sailors, is your boat properly tied up?",
 "An islander once made me rest. I hated it.",
-"You sing when you haul, don't you? I like that."
+"You sing when you haul, don't you? I like that.",
+"Did you load that ship yourselves, raiders?",
+"I sold lemons from your islands. Up at four.",
+"How do you laugh so much on so little rest?",
+"Raiders, somebody spent all year growing what you take.",
+"They throw, then they're empty handed. Go then!",
+"I'd be scraping barnacles by sunrise, on your ship.",
+"I envy them a bit. They look forward to evenings."
 ]
 },
 "foes/Wolfkin Tribes": {
 "man": [
 "Stay together. I'll slow down. I promise.",
 "My old crew was a pack. I miss the noise.",
-"Does everybody in the pack pull their weight?"
+"Does everybody in the pack pull their weight?",
+"You can smell I've been up since four, can't you?",
+"I eat alone, usually. Standing. You lot don't, I hear.",
+"My traps never caught a wolf. I checked them hourly.",
+"Wolfkin, is the smokehouse full already? Then why hunt us?",
+"Watch the quiet ones. They're circling.",
+"Just one more mile, and they'd still follow.",
+"I run on my own. I'd never manage in step."
 ],
 "woman": [
 "Which of you takes the night watch? I'd volunteer.",
 "Split the pack. I'll start on the left.",
-"Would a pack make me rest? Probably."
+"Would a pack make me rest? Probably.",
+"If one howls, more will come. Be quick.",
+"I don't ask for help. Today I'm asking. Stay near.",
+"Aren't there cubs to feed at home, wolfkin?",
+"They've been tracking us. I thought I'd been careful.",
+"I can't outrun a wolfkin. I've never tried resting first.",
+"You'd hear me get up, every single morning.",
+"I was always first home with the kindling. Race me, wolfkin?"
 ]
 },
 "foes/Catfolk Bazaar": {
 "man": [
 "Please don't dodge, cats. I've a list.",
 "What would you pay a good carpenter, cats?",
-"A catfolk trader told me to nap. I was insulted."
+"A catfolk trader told me to nap. I was insulted.",
+"Everything has a price? My time's very dear, cats.",
+"I made a cat a cabinet once. They scratched it.",
+"Tie your purses tight. I earned mine slowly.",
+"Catfolk, who sweeps up when the bazaar shuts?",
+"How do they nap and still get rich?",
+"I'll mend your market stalls if you leave. Fair?",
+"Cats only move when they want to. Strange life."
 ],
 "woman": [
 "Do you sell spare hours, catfolk? I'd buy.",
 "No haggling, cats. I haven't the time.",
-"Quick, aren't they? Good. I hate dawdling."
+"Quick, aren't they? Good. I hate dawdling.",
+"I ran a stall beside yours. I opened earlier.",
+"Whatever you've been paid for this, was it enough?",
+"Corner them. I'm not running round all afternoon.",
+"Shouldn't you be setting up your stalls, cats?",
+"I sold too cheaply for years. Cats noticed.",
+"You lie in the sun for hours? Just lie there?",
+"Tell me the price of peace, cat. Quickly, please."
 ]
 },
 "foes/Elven Woods": {
 "man": [
 "Elf, how do you wait so patiently? I can't.",
 "Does anybody sweep your woods, wardens? All the leaves?",
-"An elf called my year's work hasty. It stung."
+"An elf called my year's work hasty. It stung.",
+"We only take fallen wood, wardens. I check.",
+"I'll never live long enough to get that good.",
+"Listen for the bowstring. I'll try to stand still.",
+"I talk too fast for elves. They always wince.",
+"Wardens, may I ask how you season your bows?",
+"They were here ahead of us. I hate being second.",
+"Proud of your woods? You should be. They're well tended."
 ],
 "woman": [
 "Hundreds of years to practise. I'm jealous, elves.",
 "Elven archers. Nobody stand about.",
-"I've planted more trees than I've felled, elf."
+"I've planted more trees than I've felled, elf.",
+"Zigzag, everyone. It's hard to hit somebody in a hurry.",
+"Elves, what do you do first thing in the morning?",
+"Did I step on a seedling? Tell me where.",
+"Druids, could you look at my beans sometime?",
+"They think we're mayflies. Well, I've a busy day.",
+"So quiet. I'd hum. I always hum when I'm busy.",
+"Run for the trees. Arrows need a clear view."
 ]
 },
 "foes/Dragon Throne": {
 "man": [
 "Two of us to each dragonkin. Share the load.",
 "I'd go mad guarding a heap of gold.",
-"Tell your lord to build a bridge with it."
+"Tell your lord to build a bridge with it.",
+"Does your lord ever get up off that gold?",
+"I'd polish one coin and have to polish them all.",
+"I was a watchman once. I patrolled the whole town.",
+"You do everything, and your lord just sits there.",
+"Just one more coin for the heap? It's never enough.",
+"That hoard could roof every house in the valley.",
+"Strong, loyal and up all night. I'd hire you."
 ],
 "woman": [
 "I'd have that hoard counted and shelved by morning.",
 "Scales are tough. Keep hitting the same spot.",
-"Does the Dragon Throne pay you for nights?"
+"Does the Dragon Throne pay you for nights?",
+"Who relieves you at the door, dragonkin?",
+"I served a lord who never stood up, too.",
+"Have you asked your lord for a rise? You should.",
+"They're bigger than us, so nobody takes one alone.",
+"Dragonkin, do your horns get in the way of chores?",
+"I'd last one shift at that throne, standing still.",
+"Loyal to the last. I do hope somebody deserves it."
 ]
 },
 "foes/Orc Horde": {
 "man": [
 "You want it? Earn it, orcs.",
 "Good strong backs, orcs. What a waste.",
-"Brace like you're holding up a barn. Orcs!"
+"Brace like you're holding up a barn. Orcs!",
+"I bled for that grain. The Horde can't have it.",
+"I rebuilt a village after the Horde. Every door.",
+"Could I borrow three of you for a ridge beam?",
+"My ears are ringing, and they've only said hello.",
+"Orcs, I'd teach you masonry. I mean it.",
+"I've only just fixed the gate, orcs. Don't you dare.",
+"Hold them here. There are people's barns behind us."
 ],
 "woman": [
 "Clear these orcs out before they break something.",
 "So much noise, orcs. Can we get on?",
-"Take the biggest orc first, while we're fresh."
+"Take the biggest orc first, while we're fresh.",
+"I've hidden the good flour from orcs, twice.",
+"They broke my loom, years ago. I built a better one.",
+"Orcs, does anybody in the Horde cook for you?",
+"I'm scared of them. I'll be scared later. Forward!",
+"You take, and we have to make it all again.",
+"Orcs, I've carried heavier than you up a ladder.",
+"I've jam to label tonight. Let's be quick, orcs."
 ]
 },
 "boss/Bandits": {

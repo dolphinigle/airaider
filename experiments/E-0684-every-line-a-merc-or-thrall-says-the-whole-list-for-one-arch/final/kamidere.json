@@ -851,432 +851,936 @@
 "man": [
 "Had you begged, I would have given you gold.",
 "What they stole goes home today. I decree it.",
-"Bring me their chief. I will pass sentence."
+"Bring me their chief. I will pass sentence.",
+"Robbers on my road. What insolence.",
+"I own this road. I own all roads.",
+"You may work for me instead, mortals.",
+"Stand behind my glory, squad. Then strike.",
+"Petty. Steal a kingdom or go home.",
+"Your purses are safe, mortals. I am here.",
+"I want their apology in full, and loudly."
 ],
 "woman": [
 "You tried to rob a goddess. Repent.",
 "Offerings are given to me, never taken.",
-"Lay your loot at my feet. Be grateful."
+"Lay your loot at my feet. Be grateful.",
+"Outlaws? My law reaches everywhere.",
+"Which of you dared block my way?",
+"Travellers will light candles to me after this.",
+"I grew up poor, bandits. I robbed nobody.",
+"Shameful. You could have served me.",
+"Take their weapons first. Their pride comes next.",
+"Mortals who rob mortals. How small."
 ]
 },
 "foes/Beasts": {
 "man": [
 "You hunt by my leave. I withdraw it.",
 "Stay near me. No beast eats what is mine.",
-"Dogs always obeyed me. You wild ones will learn."
+"Dogs always obeyed me. You wild ones will learn.",
+"Down, all of you. Your god is here.",
+"I name myself leader of this pack.",
+"Such fine beasts. They should guard my temple.",
+"Be quick, mortals. I dislike hearing animals suffer.",
+"Insolence, and from something with fleas.",
+"Back to your woods. I permit it.",
+"A bull bowed to me once. Follow its example."
 ],
 "woman": [
 "Lie down, beasts. I have spoken.",
 "Biting me is blasphemy.",
-"I will spare whichever beast lowers its head."
+"I will spare whichever beast lowers its head.",
+"Poor creatures. Nobody taught them about me.",
+"I made you wild. I can regret it.",
+"My cat knew I was divine. Learn from her.",
+"You smell a goddess, beasts. Remember it.",
+"No animal chooses my hour of death.",
+"Not one scratch on my followers, beasts. I forbid it.",
+"I shall have your likeness carved beside my altar, beasts."
 ]
 },
 "foes/Celestials": {
 "man": [
 "Keep my throne up there dusted, angels.",
 "Come down here. I do not look up to anyone.",
-"Stay calm, all of you. I outrank angels."
+"Stay calm, all of you. I outrank angels.",
+"Insolence. You forgot to sing.",
+"Who gave you permission to judge my people?",
+"Your light is adequate. Mine is warmer.",
+"Return to heaven. Say I am busy.",
+"Aim for the wings, mortals. I absolve you.",
+"So heaven is jealous. I expected this.",
+"I shall need new angels after today."
 ],
 "woman": [
 "Heaven sent me an escort. It is late.",
 "You serve the wrong heaven. Serve me.",
-"Fold your wings when I am speaking."
+"Fold your wings when I am speaking.",
+"You are late with my crown, angels.",
+"Kneel in the air, if you must.",
+"I left heaven. It was beneath me.",
+"Do not tremble, mortals. Your goddess is closer.",
+"Righteous, are you? I decide what is righteous.",
+"As a girl, I waited for you. Disappointing.",
+"Wings do not impress me. Obedience does."
 ]
 },
 "foes/Constructs": {
 "man": [
 "Wind down. Now.",
 "They built you without any awe. Shoddy work.",
-"Save me one small cog. It will be my tribute."
+"Save me one small cog. It will be my tribute.",
+"Silence that ticking. I am about to speak.",
+"Which mortal wound you up against me?",
+"Break them, mortals. I will bless the pieces.",
+"I shall have one rebuilt to carry my throne.",
+"My breath gave you no life. Return it.",
+"Your maker owes me an explanation.",
+"I prefer mortals. They can adore me."
 ],
 "woman": [
 "Metal cannot worship. I have no use for it.",
 "Stop moving, machines. I command it.",
-"Nobody's inside them. I needn't show mercy."
+"Nobody's inside them. I needn't show mercy.",
+"Rust. I command it.",
+"You were made by hands. I was not.",
+"Strike the joints, mortals. I have chosen them.",
+"Even a kettle sings for me. You only clank.",
+"Be grateful, mortals. You were given hearts.",
+"No soul, no prayers, no mercy.",
+"One of you will ring my temple bells."
 ]
 },
 "foes/Cultists": {
 "man": [
 "Your dark god may come and apologise to me.",
 "Insolence. Praying to somebody else in front of me.",
-"Stay by me. Their darkness has no claim on you."
+"Stay by me. Their darkness has no claim on you.",
+"I am right here, fools. Pray properly.",
+"How long have you prayed without an answer?",
+"Burn their holy book. I shall dictate another.",
+"I forgive one false god a day. Begin.",
+"Do my followers chant? They should. Louder than these.",
+"Bring me their priest. I have corrections.",
+"I am jealous of nobody. Destroy their shrine."
 ],
 "woman": [
 "You kneel to the wrong one, fools.",
 "Such devotion, wasted on the dark.",
-"I answer my worshippers. Your god is silent."
+"I answer my worshippers. Your god is silent.",
+"Convert now. I am feeling generous.",
+"What does the dark give you that I cannot?",
+"My own followers are fewer. They are better.",
+"Insolence. Those hymns should have my name in them.",
+"Come into my light, lost ones.",
+"Mortals, show them what true faith can do.",
+"I was called mad, too. I was right."
 ]
 },
 "foes/Demons": {
 "man": [
 "My calm frightens bigger things than you, demon.",
 "Leave me the largest. It deserves the honour.",
-"Hold firm. I have decided nobody falls today."
+"Hold firm. I have decided nobody falls today.",
+"Below is where you belong. Below me.",
+"Strong backs. You could have built my temple.",
+"Who let you up here without my permission?",
+"I fear nothing with hooves or horns.",
+"Push them back down, mortals. I bless your arms.",
+"Insolence. Even hell should know my name.",
+"You were born for violence. I was born for worship."
 ],
 "woman": [
 "Horns do not make you my equal.",
 "Crawl back below. I did not summon you.",
-"All that muscle, and no reverence."
+"All that muscle, and no reverence.",
+"Return to your pit, and close it behind you.",
+"Brutes. I expected hell to send its king.",
+"My mortals are small. They have me.",
+"Be proud, mortals. Hell itself envies you your goddess.",
+"You will not touch one hair of my faithful.",
+"I have stared down worse at family dinners.",
+"I should like those horns above my throne."
 ]
 },
 "foes/Devils": {
 "man": [
 "Call me lord again. Then be silent.",
 "My word needs no ink, devil.",
-"You smile too much. I dislike it."
+"You smile too much. I dislike it.",
+"You have nothing to offer a god, devil.",
+"Bargain with me? I give. I do not trade.",
+"Read my terms instead. Kneel. That is all.",
+"Insolence, with good manners. Still insolence.",
+"These mortals are already mine, devil. Body and soul.",
+"I see every lie you are hiding.",
+"Bow lower. You almost meant it."
 ],
 "woman": [
 "Your flattery is correct, devil. Your contract is not.",
 "My followers' souls are not for sale.",
-"Keep your bargains. I lack nothing."
+"Keep your bargains. I lack nothing.",
+"Politeness is not worship. I know the difference.",
+"Burn the contracts. I have read enough.",
+"Who do you take me for, a mere queen?",
+"False praise. I can taste it.",
+"Sign yourselves over to me, devils. I am fair.",
+"Suitors made me prettier promises. I refused them, too.",
+"Enough talk. My patience is holy, not endless."
 ]
 },
 "foes/Dragons": {
 "man": [
 "Whatever you hoard, dragon, is now mine.",
 "Breathe elsewhere, dragon.",
-"Do not stare at its teeth. Look to me."
+"Do not stare at its teeth. Look to me.",
+"At last, something almost worthy of me.",
+"Mortals, you will not burn. I forbid it.",
+"I shall ride one of you home.",
+"Scales, claws, fire. And still not a god.",
+"They will paint this on my temple wall.",
+"Fold your wings, dragon. You are blocking my sun.",
+"Dragons, I permit you one roar. Make it respectful."
 ],
 "woman": [
 "Bow your head, dragon. Lower.",
 "Dragon fire would not dare burn me.",
-"Leave your dragon, little servants. I am the better mistress."
+"Leave your dragon, little servants. I am the better mistress.",
+"Your gold would suit my altar, dragon.",
+"Insolence. Nobody breathes fire at a goddess.",
+"Old songs praise dragons. New ones will praise me.",
+"Swallow that flame. I am speaking.",
+"Shelter behind me, mortals. Fire knows its mistress.",
+"People feared you, dragon. They will adore me.",
+"Be my steed, or be my rug."
 ]
 },
 "foes/Eldritch": {
 "man": [
 "I do not understand it. That is its fault.",
 "Get out of my mind. It is occupied.",
-"Close those eyes. All of them."
+"Close those eyes. All of them.",
+"Return to whatever hole the world forgot.",
+"Look at me, mortals. Only at me.",
+"I made no place for you in this world.",
+"Madness? My mind is too great to break.",
+"Even nightmares must kneel.",
+"Is this what other gods create? Embarrassing.",
+"My head aches. Somebody will be punished for it."
 ],
 "woman": [
 "So many eyes. Finally, I am properly seen.",
 "You come from beyond. I still outrank you.",
-"I did not approve this creature. Remove it."
+"I did not approve this creature. Remove it.",
+"Blink, creature. You are staring at a goddess.",
+"Whisper all you like. I only hear prayers.",
+"Mortals, think of my face. It will steady you.",
+"Insolence, with tentacles.",
+"It hurts to look at me, too, they say.",
+"I dislike this feeling. I forbid it to continue.",
+"Nothing lies beyond me. Certainly not you."
 ]
 },
 "foes/Ensorcelled thralls": {
 "man": [
 "You are forgiven. This is not your doing.",
 "Hold back your strength. I want them alive.",
-"Be calm. I have come to free you."
+"Be calm. I have come to free you.",
+"Wake, mortals. A god is calling you.",
+"Which enchanter dares to play god near me?",
+"I rule hearts. This enchanter only steals heads.",
+"Fight it, mortals. I lend you my will.",
+"Nobody else may command my future worshippers.",
+"You will wake free, and be grateful.",
+"Chains on the mind. What a cowardly throne."
 ],
 "woman": [
 "Stolen obedience is worthless. I want it given.",
 "Spare them. They will worship me afterwards.",
-"People tried to rule my mind, too. They failed."
+"People tried to rule my mind, too. They failed.",
+"Hear my voice, poor mortals. Only mine.",
+"Insolence. Those minds were not yours, enchanter.",
+"Gently. These people will need their bones.",
+"Sleep, mortals. I will take your burden.",
+"When you wake, mine is the first face you see.",
+"Somewhere inside, they are praying to me.",
+"I was told to obey, once. Resist, mortals."
 ]
 },
 "foes/Fae": {
 "man": [
 "Cruelty is for small gods. Give it up.",
 "Believe nothing they show you. Believe me.",
-"I will not dance for you."
+"I will not dance for you.",
+"Your court has a new king. Rejoice.",
+"Mortals, accept no gifts today except my blessing.",
+"Pretty. I am still prettier, and far kinder.",
+"Who laughs? I permitted no laughter.",
+"No riddles. I am the answer.",
+"Little lords of little mushrooms. Kneel.",
+"I won every game as a boy. I decreed it."
 ],
 "woman": [
 "Fairy court, you may curtsey now.",
 "I do not play games. I am obeyed.",
-"Trick my followers, and you answer to me."
+"Trick my followers, and you answer to me.",
+"Which of you is queen? Stand down.",
+"Beauty should inspire prayer, not screaming.",
+"Seize them, mortals, however charming they are.",
+"Stop your tricks. I work miracles.",
+"You are spoiled, fairies. I recognise it.",
+"Your flowers may stay. You may not.",
+"I was never your changeling. I was always divine."
 ]
 },
 "foes/Gargoyles": {
 "man": [
 "Back to your perch, gargoyle. Stay.",
 "My statue had the wrong nose. I smashed it.",
-"Stone should hold up my ceiling, not attack me."
+"Stone should hold up my ceiling, not attack me.",
+"Who woke you? I ordered no miracle.",
+"Return to stone. That was your best work.",
+"I shall have you recarved in my likeness.",
+"Crack them open, mortals. I bless your blows.",
+"Insolence, from a gutter spout.",
+"You guarded some lesser god's roof. I pity you.",
+"Rubble will do nicely for my temple path."
 ],
 "woman": [
 "Statues should be of me.",
 "Be still, stone. Nobody gave you leave to move.",
-"Ugly carving. My temple will have none."
+"Ugly carving. My temple will have none.",
+"I need new pedestals. Step down.",
+"Mortals, carve my name in whatever is left.",
+"Sculptors begged to carve me. Nobody begged for you.",
+"You waited centuries to meet me. Behave.",
+"Life is mine to grant, gargoyle. Give it back.",
+"Hold your ground, mortals. My faith in you is harder.",
+"Monsters on rooftops, and no goddess. Poor taste."
 ]
 },
 "foes/Ghosts": {
 "man": [
 "You may stop grieving now. I am here.",
 "Nobody walks through me. Go around.",
-"Go to sleep, ghosts."
+"Go to sleep, ghosts.",
+"Death was your master. I am a better one.",
+"Stand still, pale ones. I grant you rest.",
+"Mortals, I do not permit you to join them.",
+"Your graves were comfortable. Return to them.",
+"Who buried you without my blessing?",
+"I have no regrets to haunt. Try elsewhere.",
+"Even the dead come to me eventually."
 ],
 "woman": [
 "Stop wailing. I will hear your prayers.",
 "You died without worshipping me. How sad.",
-"I release you, spirits. Be grateful."
+"I release you, spirits. Be grateful.",
+"Quietly, ghosts. I receive the dead one by one.",
+"The afterlife is mine. I did not open the door.",
+"My grandmother's ghost would have bowed by now.",
+"Do not shiver, mortals. I rule the dead, too.",
+"You may haunt my temple. Silently.",
+"I can see your sorrow. It ends today.",
+"Whoever wronged you will answer to me, spirits."
 ]
 },
 "foes/Golems": {
 "man": [
 "Forget your orders, golem. Take mine.",
 "Scratch out its runes. I dislike the wording.",
-"You will carry my chair, golem. It is decided."
+"You will carry my chair, golem. It is decided.",
+"Topple them, mortals. I have loosened the ground.",
+"I could make better from river clay.",
+"Big is not the same as great, golem.",
+"Kneel slowly. I do not want the ground shaken.",
+"Whoever shaped you never saw my face. Pity.",
+"Somebody carved those runes and left out my name.",
+"Huge, and still I look down on you, golem."
 ],
 "woman": [
 "Kneel, golem. I outrank your maker.",
 "Obedience without worship. How dull.",
-"Your maker should have come and bowed personally."
+"Your maker should have come and bowed personally.",
+"I shall keep one to hold up my temple.",
+"Do you even know who stands before you?",
+"Giants, and not one thought of me inside.",
+"Mortals, strike where I look.",
+"Your maker works you without rest. I disapprove.",
+"They will make fine steps to my throne.",
+"Everyone wanted me obedient as a golem. Look now."
 ]
 },
 "foes/Greenskins": {
 "man": [
 "Wash your hands, goblins, if you must touch me.",
 "Lose to me, orcs, and you may feast with me.",
-"I grant you this fight, orcs. Enjoy it."
+"I grant you this fight, orcs. Enjoy it.",
+"I like your spirit, orcs. It should be mine.",
+"Who is your biggest? I shall humble that one.",
+"Goblins, stop shoving. There is enough of me.",
+"You love battle? Then love its god.",
+"Finally, a crowd worthy of my entrance.",
+"Brawl elsewhere, or brawl in my name.",
+"I was scolded for fighting as a boy. Wrongly."
 ],
 "woman": [
 "Cheer louder, orcs. I have arrived.",
 "Such noise. Chant for me, or hush.",
-"Goblins, I will accept you as worshippers."
+"Goblins, I will accept you as worshippers.",
+"You may boast of this defeat, orcs.",
+"Such joy. You should dedicate it to me.",
+"Form a line, goblins. Shortest at the front.",
+"Mortals, do not let orcs outshine your devotion.",
+"Your chief may kiss my hand. Afterwards.",
+"I was told ladies hate a brawl. I decide.",
+"Rowdy little congregation. I could grow fond of it."
 ]
 },
 "foes/Inquisitors": {
 "man": [
 "Your trial is over. You lost.",
 "Nobody in my company is guilty. I decided it.",
-"A priest called me blasphemous. He apologised later."
+"A priest called me blasphemous. He apologised later.",
+"You hunt witches. You have found a god.",
+"Confess to me, inquisitors. I have time.",
+"Which scripture forgot to mention me? Correct it.",
+"Fear nothing, mortals. I have already absolved you.",
+"You swore to serve heaven. Here I stand.",
+"Zeal is welcome. Point it at me properly.",
+"Your faith is strong. Your eyes are poor."
 ],
 "woman": [
 "You do not judge me. I judge.",
 "Doubting me is the only heresy here.",
-"They called me witch. The word is goddess."
+"They called me witch. The word is goddess.",
+"Lower your voices. You are in holy company.",
+"My followers confess to me, and nobody else.",
+"Search me for sin. You will find perfection.",
+"Who forgives you, inquisitors? Only I can.",
+"You would burn your own goddess. Think again.",
+"I have heard kinder sermons from crows.",
+"They frightened my village once. Never again."
 ]
 },
 "foes/Insects": {
 "man": [
 "I am not afraid. Keep it off me.",
 "Bees serve one ruler. Take note, insects.",
-"Be small again. I command it."
+"Be small again. I command it.",
+"Off my path, crawlers.",
+"Spin me a throne of silk, spiders. Then leave.",
+"Who fed you so much? I demand a name.",
+"Mortals, guard my back. I grant you that honour.",
+"So many legs, and none of them bends properly.",
+"You live one summer. I live forever.",
+"No web holds a god, spider."
 ],
 "woman": [
 "I never approved of insects this size.",
 "Squash them. I have ruled.",
-"They crawl before me. That much is proper."
+"They crawl before me. That much is proper.",
+"Shoo. Your goddess has spoken.",
+"I shall allow butterflies. Nothing else.",
+"Spiders, I do not share my corners.",
+"Be brave, mortals. I am being brave for everyone.",
+"Into the ground with you. Deeper.",
+"The swarm needs a queen. I decline.",
+"I spared a spider as a girl. Repay me."
 ]
 },
 "foes/Mermen": {
 "man": [
 "You came ashore to see me. Understandable.",
 "Dry off, mermen. Then you may address me.",
-"Splash me, and I will drain your sea."
+"Splash me, and I will drain your sea.",
+"Your sea king may send me pearls.",
+"Leave your waves behind. Here, I am the storm.",
+"Mortals, do not let them drag you from me.",
+"I could walk on your sea. I choose not to.",
+"Sailors pray to me now, mermen. Not to you.",
+"Back to the deep. I have finished with you.",
+"Kneel, or whatever it is you do with fins."
 ],
 "woman": [
 "The sea belongs to me, mermen. So do you.",
 "Tides obey me. Learn from them.",
-"Return to the water. I am being kind."
+"Return to the water. I am being kind.",
+"Sing for me, sea folk, and I may soften.",
+"Salt and scales. Is that your offering?",
+"I calmed a storm once, by scowling. Be warned.",
+"Who rules you down there? They may visit me.",
+"I want a crown of coral, mermen. Fetch it.",
+"Even your deepest trench has heard of me, mermen.",
+"Lower your fins. I have not finished being admired."
 ]
 },
 "foes/Plants": {
 "man": [
 "I did not permit you to walk.",
 "Flowers belong at my feet. Lie down.",
-"Thorns. You would scratch a god."
+"Thorns. You would scratch a god.",
+"Grow where I planted you.",
+"Cut me a path, mortals. A wide one.",
+"Flowers with teeth. I must have been tired that day.",
+"Bloom for me, and I will spare your roots.",
+"Autumn comes when I say. I say now.",
+"My garden at home never dared bite me.",
+"Keep your vines to yourselves. My people are not trellises."
 ],
 "woman": [
 "You drink my rain, then bite me. Insolence.",
 "No vine may keep you. You belong to me.",
-"Suitors brought me flowers. Those ones behaved."
+"Suitors brought me flowers. Those ones behaved.",
+"I accept garlands. I do not accept thorns.",
+"Who watered these without asking me?",
+"Bow, as the wheat does when I pass.",
+"Mortals, weed this place. I find it untidy.",
+"Let go of the ground, if you dare face me.",
+"Such pretty petals. Close your mouths.",
+"I shall let one seed live. Be grateful."
 ]
 },
 "foes/Skeletons": {
 "man": [
 "Even bones can kneel. Show me.",
 "Your war is over. I have ruled it so.",
-"Death took you, and still you defy me."
+"Death took you, and still you defy me.",
+"Rattle quietly. A god is present.",
+"You died bravely once. Once was enough.",
+"Which king left you unburied? I am ashamed of him.",
+"I will have your names carved in my temple.",
+"Fear no bones, mortals. You are full of them.",
+"Back to dust. I made plenty of room there.",
+"Your general is gone. Your god remains."
 ],
 "woman": [
 "Crumble. I permit it.",
 "I remember your prayers, soldiers. You may stop now.",
-"Whoever raised these bones has stolen from me."
+"Whoever raised these bones has stolen from me.",
+"To your graves, soldiers. That is a holy order.",
+"You need a blessing, not another battle.",
+"I grant you the peace your kings refused you.",
+"So thin. Did nobody leave you offerings?",
+"Break them gently, mortals. They were somebody's faithful.",
+"Empty eyes. Even so, lower them.",
+"Sleep now. I will keep your watch."
 ]
 },
 "foes/Slavers": {
 "man": [
 "You would sell my worshippers. Unforgivable.",
 "I forgive much. I do not forgive slavers.",
-"No coin buys those under my protection."
+"No coin buys those under my protection.",
+"Kneel, slavers. It is the last kindness I offer.",
+"Every soul you sold was mine.",
+"Mortals, today you are my wrath.",
+"Hand me the keys. Then pray.",
+"Did you think no god was watching?",
+"Your gold will feed those you stole.",
+"I have thunder saved for people like you."
 ],
 "woman": [
 "I will hear no prayers from you.",
 "A man once guessed my price. He regrets it.",
-"People give themselves to me freely. You steal them."
+"People give themselves to me freely. You steal them.",
+"Chains offend me. So do you.",
+"Those people have a goddess now. Release them.",
+"I curse your trade, your roads and your sleep.",
+"Show them no awe, mortals. They are very small.",
+"They would have married me off for cattle. Never again.",
+"My mercy ends exactly here.",
+"Each captive will walk out with my blessing."
 ]
 },
 "foes/Slimes": {
 "man": [
 "It has no knees. I will overlook that.",
 "Stand behind me. I forbid it to burn you.",
-"I never approved the making of this."
+"I never approved the making of this.",
+"Dry up. I have spoken.",
+"Did some lesser god spill you?",
+"You swallow everything, and worship nothing.",
+"Take a shape before you face me.",
+"Mortals, go carefully. I have only one of each.",
+"Burn me? I am the one who burns.",
+"I could shape you into something useful. I refuse."
 ],
 "woman": [
 "I am told goddesses love all creatures. No.",
 "Swallow my followers and I will have them back.",
-"You may tremble, slime. It suits you."
+"You may tremble, slime. It suits you.",
+"Ooze away. You are dismissed.",
+"I asked for a worthy foe. Who sent this?",
+"Do not touch me. Few are ever allowed.",
+"Mortals, if it burns, I will heal you myself.",
+"I will have the ground blessed after this.",
+"You cannot dissolve what is divine, slime.",
+"Poor shapeless thing. Nobody ever gave you a purpose."
 ]
 },
 "foes/Soldiers": {
 "man": [
 "Halt. Your god is speaking.",
 "Such neat rows. You may worship me like that.",
-"Forget your commander. You take my orders now."
+"Forget your commander. You take my orders now.",
+"Salute, soldiers. Higher.",
+"You march well. March home.",
+"My few are worth your whole company.",
+"Lay down your arms, and I will feed you all.",
+"I never served in any army. Armies serve me.",
+"Mortals, break that line. I have willed a gap.",
+"Your captain may approach me. Alone, and humbly."
 ],
 "woman": [
 "So many soldiers, sent for me. Fitting.",
 "Go home, soldiers. I excuse you from dying.",
-"They told me to wait behind the soldiers. Never."
+"They told me to wait behind the soldiers. Never.",
+"Eyes on me, soldiers. At last, some discipline.",
+"Does your pay include dying before a goddess?",
+"Part, soldiers. I walk through the middle.",
+"I would know each of your names. Your commander does not.",
+"At ease. I have not decided your fate.",
+"Drill cannot prepare you for me.",
+"Mortals, they have orders. You have a goddess."
 ]
 },
 "foes/Spirits": {
 "man": [
 "Old spirits, you know what I am. Bow.",
 "At last, someone fit to witness me.",
-"They worshipped you before me. That is over."
+"They worshipped you before me. That is over.",
+"You guard this land. I own it. We should agree.",
+"Ancestors, your descendants are in good hands. Mine.",
+"Sleep, old ones. I will watch the forest.",
+"Were you here before me? I doubt it.",
+"Mortals, be respectful. Then be victorious.",
+"I expected my own ancestors to be prouder.",
+"Your age earns you one warning from me."
 ],
 "woman": [
 "Speak your grievance, spirits. I am listening.",
 "I shall build you a shrine. Beside my larger one.",
-"Be calm. A goddess is here."
+"Be calm. A goddess is here.",
+"Who neglected you? I will punish them.",
+"Wear any shape you like. I know you.",
+"The mountains made room for me, spirits. So will you.",
+"Grandmothers, lower your voices. I am no child.",
+"Your anger is just. Your target is not.",
+"Do not fear the ancestors, mortals. They answer to me.",
+"As a girl, I heard you whisper my name."
 ]
 },
 "foes/Tribesmen": {
 "man": [
 "Louder. A god should be greeted properly.",
 "Such courage. Spend it in my service.",
-"Whatever gods you pray to, I outrank them."
+"Whatever gods you pray to, I outrank them.",
+"Your land may stay yours. Your worship may not.",
+"I come to your hills as a blessing. Accept it.",
+"Warriors, make a place for me among your idols.",
+"Fetch your chief. I will confirm their rank.",
+"Move aside, and your harvest will be good.",
+"Wild, free and godless. I can mend one.",
+"Strike softly. These people will need me tomorrow."
 ],
 "woman": [
 "Bring me your wise woman. She will know me.",
 "I came as a guest. You should have sung.",
-"Spare the brave ones. I want them."
+"Spare the brave ones. I want them.",
+"Your ancestors promised you a goddess. Look up.",
+"Who said you could own ground I walk on?",
+"Dance for rain no longer. Ask me.",
+"Peace, warriors. I offer it once.",
+"My squad will harm no village. That is law.",
+"Teach your children my name, tribesmen.",
+"I, too, was called wild. They meant holy."
 ]
 },
 "foes/Vampires": {
 "man": [
 "Divine blood is not for you.",
 "You are merely old. I am eternal.",
-"Guard your throats. I still require you all."
+"Guard your throats. I still require you all.",
+"Centuries of night, and you never found me?",
+"Bow properly. You had centuries to practise.",
+"Elegant. I would have you pour my wine.",
+"You fear the sun. I am brighter.",
+"Immortality was not yours to take.",
+"I do not find pale people mysterious.",
+"So quick. Hurry to your knees, then."
 ],
 "woman": [
 "I shall tell the sun about you.",
 "You want my throat. Want it from there.",
-"Nobody drinks from my followers."
+"Nobody drinks from my followers.",
+"Back to your coffins. I have ended the night.",
+"How many centuries since you last prayed?",
+"Collars up, my faithful. I will not share you.",
+"Admire me from a distance, bloodsuckers.",
+"I offer you a true death. Be grateful.",
+"Charm me? I have been adored by experts.",
+"An old count courted me once. I prefer daylight."
 ]
 },
 "foes/Zombies": {
 "man": [
 "You may not approach me smelling like that.",
 "They shuffle to me like tired pilgrims. Pitiful.",
-"End this quickly. The stench offends me."
+"End this quickly. The stench offends me.",
+"Halt, corpses. You are not expected until judgement day.",
+"Who disturbed my dead?",
+"Your suffering ends because I say so.",
+"Slowly is no way to approach a god.",
+"Fire, afterwards. I want this ground made clean.",
+"I want incense. Immediately.",
+"I promised the dead rest. I keep my promises."
 ],
 "woman": [
 "I never answered a prayer for this.",
 "Be still, dead ones.",
-"I pity them. Remember this day."
+"I pity them. Remember this day.",
+"The grave was my gift. Go back to it.",
+"You were loved once. I will honour that.",
+"Stop shuffling. Kneel, if the knees still hold.",
+"This is no resurrection. I would do it beautifully.",
+"Do not weep for them yet. Strike first.",
+"I sat with the dying once. They went peacefully.",
+"Rot has no place in my presence."
 ]
 },
 "foes/Northern Jarldom": {
 "man": [
 "You rowed far to see me. I approve.",
 "I will accept a longship as your apology.",
-"The cold obeys me. So will you."
+"The cold obeys me. So will you.",
+"Jarls, I have a seat for you. Below me.",
+"Your sagas lack a god like me. Begin one.",
+"I admire pride. Yours is in my way.",
+"Snow falls more quietly than you do.",
+"Split their shield wall. I have cursed it.",
+"I will drink with your dead heroes, not you.",
+"Did no one up north foresee me?"
 ],
 "woman": [
 "Break their shields. I wish to see their faces.",
 "Carve me on your longships. I permit it.",
-"Insolence. Even your winter is politer."
+"Insolence. Even your winter is politer.",
+"Your jarl should have come to me with furs.",
+"I shall melt your winters, if you kneel now.",
+"Round shields. Good. Lay them down as my path.",
+"Your shieldmaidens may join my temple guard.",
+"Those who fall today will dine at my hall.",
+"Stand close. I am warmer than any northern fire.",
+"Your skalds will need a grander word for me."
 ]
 },
 "foes/Western Kingdom": {
 "man": [
 "Knights, you knelt to the wrong throne.",
 "They taught me to bow to knights. I refused.",
-"Your king rules because I am patient."
+"Your king rules because I am patient.",
+"Dismount from your honour, knights. Kneel in the dirt.",
+"I could knight every one of you. Ask nicely.",
+"Ranks? There is me, and there is everyone else.",
+"My squad has no titles. I gave them glory.",
+"Who sends good knights against heaven?",
+"Your king may write to me. I might answer.",
+"I was born in no castle. Castles came after."
 ],
 "woman": [
 "Do not call me my lady. It is too little.",
 "Your castles will make adequate temples.",
-"Archers, aim elsewhere. I insist."
+"Archers, aim elsewhere. I insist.",
+"Crowns are made by goddesses. I can unmake one.",
+"Rise, knights, only when I say so.",
+"They wanted me as a lady in waiting. Me.",
+"Your chivalry should have begun with worship.",
+"Good knights, lay your swords at my feet.",
+"You bow to blood and birth. I have divinity.",
+"Have your bards never sung of me? Dismiss them."
 ]
 },
 "foes/Eastern Empire": {
 "man": [
 "Such calm. You have felt my presence.",
 "I, too, have never needed to shout.",
-"That discipline is wasted on an Empire. Serve me."
+"That discipline is wasted on an Empire. Serve me.",
+"Your Emperor claims heaven's favour. I never gave it.",
+"Break formation. I find it smug.",
+"Perfect drill. Now perfect your bow.",
+"Guards, I will be addressed before you attack.",
+"Disturb their calm. I want to hear them gasp.",
+"Which of you will carry word of me home?",
+"I respect silence. Keep it while you lose."
 ],
 "woman": [
 "Stay calm, guards. This is only divine punishment.",
 "Do not envy their drill. You have me.",
-"Tell your Empire it has offended me."
+"Tell your Empire it has offended me.",
+"Not one of you blinked. Blink. I am radiant.",
+"Guards, you have trained all your lives to meet me.",
+"I see doubt behind that calm. Good.",
+"I was taught to sit still. I chose a throne.",
+"Be untidy, my squad. It will upset them.",
+"You protect an Empire. I protect the world.",
+"Step back, all together. You are good at that."
 ]
 },
 "foes/Southern Isles": {
 "man": [
 "I calmed your seas, and you raise blades. Shameful.",
 "The tide waits for me, sailors. So will you.",
-"Raiders. You will go home with nothing."
+"Raiders. You will go home with nothing.",
+"Your gold, your rum, your apologies. In that order.",
+"I like the sun where you live. I put it there.",
+"Curved swords. Even your steel bows to me.",
+"No raider takes a soul from my squad.",
+"Sing if you must. Make it a hymn.",
+"Who pilots you? They steered you to ruin.",
+"I was seasick once. The sea was punished."
 ],
 "woman": [
 "Sailors bring me pearls. You bring harpoons. Insolence.",
 "Your warmth pleases me, islanders. Your blades do not.",
-"Quiet, islanders. I will not shout over you."
+"Quiet, islanders. I will not shout over you.",
+"You prayed for good wind. I regret sending it.",
+"Drop your hooks, sailors. I am nobody's catch.",
+"Your islands will hold a festival for me yearly.",
+"Come, be loud in my honour instead.",
+"Raiders, return whatever you took. I am watching.",
+"Stay out of harpoon reach. I am not finished with you.",
+"Back to your ships, before I call the storm."
 ]
 },
 "foes/Wolfkin Tribes": {
 "man": [
 "Your pack lacks a god. I accept.",
 "You hunt a god. Your elders should have warned you.",
-"Ears down. You stand before me."
+"Ears down. You stand before me.",
+"Howl for me, wolfkin. I have earned a hymn.",
+"Every pack needs a moon. Look at me.",
+"Who leads you? They may walk at my heel.",
+"You hunt well. Hunt in my name.",
+"Good ears. Then you heard me say kneel.",
+"Your loyalty is beautiful. I envy nothing else.",
+"Your hunt ends here. I have closed the season."
 ],
 "woman": [
 "Your whole pack, for one goddess. Sensible.",
 "Let them circle us. I belong in the centre.",
-"You can smell it on me, wolves. Divinity."
+"You can smell it on me, wolves. Divinity.",
+"Bring your cubs to me for blessing. Not for war.",
+"Stay together. I will not have one of you picked off.",
+"Your tails betray you. You are already in awe.",
+"I walked among wolves as a girl. They parted.",
+"Hunters, I am nobody's prey. Lower your eyes.",
+"Roll over, wolfkin. I accept no other surrender.",
+"Your elders will howl about me for generations."
 ]
 },
 "foes/Catfolk Bazaar": {
 "man": [
 "You may purr when this is over.",
 "Sly ones. Nothing is hidden from me.",
-"My favour is not for sale at your bazaar."
+"My favour is not for sale at your bazaar.",
+"Everything has a price? Name the price of heaven.",
+"I am beyond your scales and your coins.",
+"Who paid you? They wasted their money.",
+"Quick paws. Use them to light my candles.",
+"Guard your backs. I shall guard the rest.",
+"Serve me, and you will never need to steal.",
+"A merchant weighed me in gold once. Too little gold."
 ],
 "woman": [
 "I do not haggle. Surrender.",
 "Cats come to me in time. So will you.",
-"Guard my offerings. These ones have quick fingers."
+"Guard my offerings. These ones have quick fingers.",
+"Cats were worshipped once. I have taken over.",
+"Whatever you were paid, catfolk, I am worth more.",
+"Sheathe your claws. I may scratch your ears later.",
+"I will inspect your bazaar. Close it until then.",
+"Sell me your loyalty. I pay in blessings.",
+"Watch the shadows for me. I want no surprises.",
+"Such soft ears, for such hard hearts."
 ]
 },
 "foes/Elven Woods": {
 "man": [
 "Your silence is correct. I am speaking.",
 "Archers, I do not consent to your arrows.",
-"Be proud, elves. You will lose to me."
+"Be proud, elves. You will lose to me.",
+"Old, are you? I remember your forest as seeds.",
+"Wardens, open the woods. A god wishes to walk.",
+"I have waited centuries for elves to bow. Begin.",
+"Get among them quickly. I dislike being shot at.",
+"Your pride is well made. I shall keep it.",
+"Druids, name your oldest tree after me.",
+"Speak, elves. I grant you one sentence each."
 ],
 "woman": [
 "Druids, the trees prayed to me first.",
 "Listen for the bowstrings. I require you alive.",
-"You move beautifully, elves. I'd have you dance for me."
+"You move beautifully, elves. I'd have you dance for me.",
+"Elves, you have finally met your better. Breathe.",
+"I expected flowers from the woods. I received arrows.",
+"Your songs are missing a verse. I am it.",
+"Graceful even in error. I forgive a little.",
+"Ageless faces, and not one smile for me?",
+"Elves, lend me your forest for my summer temple.",
+"Wardens, you have guarded these woods for my arrival."
 ]
 },
 "foes/Dragon Throne": {
 "man": [
 "You guard the wrong throne.",
 "That hoard will do as a first offering.",
-"Bow those horns. Lower."
+"Bow those horns. Lower.",
+"Your lord sits on gold. I sit above kings.",
+"Dragonkin, come and guard something holy.",
+"Send your lord out. I will not climb stairs.",
+"Such loyalty to a miser. I would reward you.",
+"Aim between the scales. I left gaps there.",
+"I have thrown down one throne already. Yours is next.",
+"Horns are merely unfinished crowns. I can finish them."
 ],
 "woman": [
 "Those scales are handsome. I take the credit.",
 "Your lord needs guarding. I never have.",
-"Fire does not impress me. I made it."
+"Fire does not impress me. I made it.",
+"Kneel, dragonkin. Your lord will copy you soon.",
+"I shall sit on that Dragon Throne. Keep it warm.",
+"What has your lord given you? I give eternity.",
+"Gold is for altars, guards. Not for sleeping on.",
+"Do not fear their size. I made you braver.",
+"Your lord hides behind you. I stand in front.",
+"Serve me, and you may keep your horns."
 ]
 },
 "foes/Orc Horde": {
 "man": [
 "Lower your voice, mortal. I am right here.",
 "Orcs, nothing is taken from me. I give.",
-"Your strength pleases me. It will carry my throne."
+"Your strength pleases me. It will carry my throne.",
+"The Horde has found its god. Rejoice, orcs.",
+"Call your warlord. I have a place at my feet.",
+"Hold steady. I have weighed them, and we are heavier.",
+"Take my blessing, orcs. It is all you get.",
+"Big, loud, and still beneath me.",
+"Boys bigger than me knelt, too. Your turn, orcs.",
+"I want this Horde quiet by nightfall."
 ],
 "woman": [
 "Take nothing. Touch nothing. Leave.",
 "Their noise cannot hurt you. I forbid it.",
-"Stand behind me. They'll want me first."
+"Stand behind me. They'll want me first.",
+"I am what every orc should fight for.",
+"Your warlord is a mere mortal. Consider your options.",
+"Let them charge. They will break upon my will.",
+"You want everything you see? Want my forgiveness.",
+"I was warned about orcs. Nobody warned the orcs.",
+"Orcs, I decide who is strong here.",
+"Orcs, you may fear me. It is no disgrace."
 ]
 },
 "boss/Bandits": {

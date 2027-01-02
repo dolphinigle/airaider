@@ -731,432 +731,936 @@
 "man": [
 "You can rob me! I've got half a biscuit!",
 "My knees are knocking. Ha! Listen to them!",
-"Stay close to me, everyone. I'll do the chatting."
+"Stay close to me, everyone. I'll do the chatting.",
+"Morning, bandits! Or evening! I lose track in my cell!",
+"Is there any chance you'd just let us past?",
+"I'll sing something cheerful. You lot do the fighting!",
+"Ooh, new people! Shame about the robbing.",
+"Whoever's nervous, look at me. I'm still smiling!",
+"I bet one of them's got a lovely singing voice.",
+"Let's all get back for supper, please!"
 ],
 "woman": [
 "Good news, everyone! They look as nervous as us!",
 "You've got women in your gang? Oh, good for you!",
-"Is everyone ready? I'm nearly ready!"
+"Is everyone ready? I'm nearly ready!",
+"I used to walk roads like this alone, whistling loudly.",
+"Oh, I do hope nobody gets badly hurt.",
+"We've got nothing nice, honestly! Try somebody else!",
+"One of you looks kind. I'm going to stand opposite you!",
+"Ooh, my heart's going! At least I know it works!",
+"Somebody must miss you at home. Anyway! Here we go!",
+"Ooh, a robbery! My knees have gone all silly!"
 ]
 },
 "foes/Beasts": {
 "man": [
 "Easy now! I'm mostly bone, honestly!",
 "I had a dog at home. Anyway! Here they come!",
-"Can I stroke one after, if it's friendly?"
+"Can I stroke one after, if it's friendly?",
+"Ooh, listen to that growling! I can feel it in my tummy!",
+"Nobody run! I'm the slowest, and I'd miss you!",
+"Good beasties. Lovely beasties. Please go home.",
+"They've got the whole wild to run in. Lucky things!",
+"My legs want to leave. I've told them no!",
+"Look at those teeth! All their own, too!",
+"I'd love to see them asleep in a heap."
 ],
 "woman": [
 "I'll make myself big. Raaah! Did that work?",
 "I used to look after geese. Geese are worse, honestly!",
-"Aren't you handsome! Stay over there!"
+"Aren't you handsome! Stay over there!",
+"Hello, you lot! Is this your home? Sorry to barge in!",
+"Clap your hands, everyone! Loud as you can!",
+"They've got each other, haven't they? That's nice, at least.",
+"I used to fall asleep to howling. It sounded friendlier then!",
+"Go on, shoo! There's nicer dinners than us!",
+"Ooh, I've gone all goosebumps! Has anybody else?",
+"I'm talking softly so they'll like me. Is it working?"
 ]
 },
 "foes/Celestials": {
 "man": [
 "Wow! Real wings! I'm glad I got to see that!",
 "Mum said they'd watch over me. Ha! Well, they're watching!",
-"All that light! My cell could do with some."
+"All that light! My cell could do with some.",
+"Are you cross with us? Can't we talk about it?",
+"I sang hymns in my cell! Did you hear any?",
+"Ooh, what's it like, flying? I'd never come down!",
+"I'm not wicked, honestly! I'm just with them!",
+"They came all this way down for us! Fancy that!",
+"Please be gentle. I've been as good as I could!",
+"I thought heaven would sound like singing. Anyway! Brace yourselves!"
 ],
 "woman": [
 "Did you get my prayers up there? I sent loads!",
 "If a feather drops, I'm keeping it.",
-"I'm squinting, not scowling! You're very bright!"
+"I'm squinting, not scowling! You're very bright!",
+"Does anybody up there ever giggle? I do hope so.",
+"If I've done wrong, tell me! Don't just glare!",
+"Ooh, mind the wings, everyone! They'll knock you flat!",
+"Heaven's real, then! That's cheered me up no end!",
+"I thought you'd come to help. Never mind! We'll manage!",
+"Who's the jolliest one in heaven? Can we talk to them?",
+"Ooh, I've come over all trembly, and a bit holy!"
 ]
 },
 "foes/Constructs": {
 "man": [
 "Hello? Anybody in there? No? Just me, then!",
 "I want a little wheel to keep, after.",
-"They don't even blink. Ooh, I don't like that."
+"They don't even blink. Ooh, I don't like that.",
+"They've got a good beat! I could sing to that!",
+"Can they get tired? Please say they get tired!",
+"Nobody's going to cry over these. That makes it easier!",
+"I'd hate to be made without a laugh in me.",
+"Somebody sat and made every bit of that. Lovely work!",
+"I said hello and got a clank. I'll take it!",
+"I used to love a windmill. This is less relaxing!"
 ],
 "woman": [
 "Click, click, click. Now I'm breathing in time with them!",
 "Give them a good thump, everyone!",
-"No faces to smile at. That's my best trick gone!"
+"No faces to smile at. That's my best trick gone!",
+"Ooh, look at all the little moving bits!",
+"Do they know any other tunes, or just clank?",
+"I do wish one would say something. It's too quiet!",
+"We get tired and they don't. So let's be quick!",
+"I had a wind-up bird once. I loved that bird.",
+"Poke something in the cogs! Anything! Not your hand!",
+"All that clanking, and nobody in there to giggle with!"
 ]
 },
 "foes/Cultists": {
 "man": [
 "Cheer up, you lot! It can't be that dark!",
 "Do you ever have a laugh, in your temple?",
-"Those robes look warm, I'll give them that!"
+"Those robes look warm, I'll give them that!",
+"Sing us one of your hymns! Has it got a chorus?",
+"Have any of you seen the sun lately? It's lovely!",
+"I was low once, too. Singing helped. Try it!",
+"Ooh, all that muttering! It gives me the shivers!",
+"I'll sing louder than their chanting. Ready? Laaa!",
+"You're not taking anybody here. I like them all!",
+"I don't like how quiet they've made themselves."
 ],
 "woman": [
 "Did somebody tell you smiling's not allowed?",
 "I've sat in the dark too. I made up silly rhymes!",
-"Don't stare back, everyone. Count their noses, like me!"
+"Don't stare back, everyone. Count their noses, like me!",
+"Are you all friends, at least? I hope you're friends!",
+"The dark's not so special. I've had plenty of it!",
+"Ooh, I bet one of you still likes puddings!",
+"What did it promise you? I hope it was nice.",
+"I nearly gave up once, too. Then a bird sang!",
+"They frighten me more than swords do, honestly.",
+"Who's waiting for you at home? Go and see them!"
 ]
 },
 "foes/Demons": {
 "man": [
 "Goodness, the shoulders on them! I feel like a twig!",
 "I'm smiling because I'm scared. It does help!",
-"Stand by me, somebody? I'd like the company."
+"Stand by me, somebody? I'd like the company.",
+"Hello up there! Lovely horns! Please don't use them!",
+"Ha! And I was scared of the cell door!",
+"I sang through worse than you! Well, nearly worse!",
+"Did anybody else just squeak? It was me, then!",
+"Does anything make them happy? Apart from this?",
+"I got through my first night. I'll get through them.",
+"Ooh, that roar! They'd be marvellous in a choir!"
 ],
 "woman": [
 "Is everyone's tummy doing flips, or just mine?",
 "Let's all yell together! It feels lovely!",
-"Deep breath, everyone. Ooh, no, they smell awful!"
+"Deep breath, everyone. Ooh, no, they smell awful!",
+"Was anybody ever nice to you, down there?",
+"They've come up for some fresh air! Shame about the temper!",
+"I told myself it'd be something little. Ha! Never mind!",
+"I'd give anything for my nice cold cell just now!",
+"If I scream, don't worry. I'll be laughing after!",
+"Ooh, they stamp, and my teeth rattle! Listen!",
+"I've got a happy song saved for the worst bit. This is it!"
 ]
 },
 "foes/Devils": {
 "man": [
 "No bargains for me, thanks! I've got nothing to swap!",
 "I can't read your contract, friend. Bad luck!",
-"My dad signed something like that. Anyway! Heads up!"
+"My dad signed something like that. Anyway! Heads up!",
+"Ooh, what a lovely voice! I mustn't listen to it!",
+"You can't cheer me up with gold. I'm cheerful already!",
+"Somebody talk to me, quick! Anything! The weather!",
+"They smile as much as I do. I don't like it!",
+"Whatever they promise you, everyone, the answer's no thank you!",
+"I'd have said yes, that first night. Glad you're late!",
+"I trust people too quickly. I know I do. Help!"
 ],
 "woman": [
 "You can't have my smile. I'm using it!",
 "A pedlar with manners like yours sold me a blind hen.",
-"I do chatter. Somebody nudge me if I say yes!"
+"I do chatter. Somebody nudge me if I say yes!",
+"Oh, they're ever so polite! Is that the bad sign?",
+"I'll sing over them! Nobody can sign anything then!",
+"Ooh, no, put that pen away! Shoo!",
+"Is that what a false smile looks like? Mine's real, I promise!",
+"What would I even ask for? A window! No! Stop it!",
+"Nobody shake hands with them, please! Not even to be friendly!",
+"I believed somebody like you once. I was sad for weeks."
 ]
 },
 "foes/Dragons": {
 "man": [
 "Dragons! Actual dragons! My brother will never believe me!",
 "Well, at least we'll be warm!",
-"Ooh, the little ones have tails too!"
+"Ooh, the little ones have tails too!",
+"Oh, they're magnificent! I want to cry! Happy crying!",
+"I used to sing about dragons. The songs got it wrong!",
+"Please don't breathe in. Please don't breathe in!",
+"How do you sleep, with a fire in your tummy?",
+"I'll tell the mouse all about this, if I'm spared!",
+"Anybody who's on fire, shout! I'll come and pat you!",
+"Ooh, those scales! I could look at them for hours!"
 ],
 "woman": [
 "Is it rude to ask how old you are?",
 "Spread out, everyone! Let's not be one big roast!",
-"Such lovely colours! Now I've seen the teeth. Oh dear."
+"Such lovely colours! Now I've seen the teeth. Oh dear.",
+"Is it all lizards where you live? It sounds cosy!",
+"Ooh, I've gone hot and cold at once!",
+"I hope it's already had its dinner.",
+"I once singed my hair on a candle. I cried all night!",
+"Think how good this'll sound round the fire, everyone!",
+"Oh, dragon, what a fright you gave me! I nearly swallowed my tongue!",
+"Wet your sleeves, everyone! Quick, before the fire comes!"
 ]
 },
 "foes/Eldritch": {
 "man": [
 "So many eyes! Which one do I wave at?",
 "I'm thinking about pancakes. Just pancakes. Big hot pancakes.",
-"That's... no. No, I'm fine! I'm fine!"
+"That's... no. No, I'm fine! I'm fine!",
+"Everybody talk! Say anything! I don't like the quiet in my head!",
+"Ha! Ha ha! Sorry. I can't seem to stop.",
+"Look at my face instead, everyone! It's a friendly one!",
+"What was that song? I knew it just now.",
+"Hello! Are you lost? You look very far from home!",
+"I'll be glad of four plain walls tonight!",
+"Ooh, it's wriggling. I wish it wouldn't wriggle."
 ],
 "woman": [
 "Somebody pinch me. Ow! Oh dear, it's still there.",
 "My name, my mum's name, the colour of our door. Good!",
-"I've had dreams like this. I always woke up, though!"
+"I've had dreams like this. I always woke up, though!",
+"La la la! I'm not looking! La la la!",
+"Does it want a cuddle, with all those arms? No? Good!",
+"Oh, my head! It's like bells! Nasty bells!",
+"I'm going to look at my feet. Hello, feet!",
+"I've got the giggles, and nothing's funny. Help!",
+"It's looking at me. All of it's looking at me!",
+"Sunshine. Warm bread. Kittens. Come on, head, join in!"
 ]
 },
 "foes/Ensorcelled thralls": {
 "man": [
 "Hello in there! Hang on, we're coming!",
 "I know they don't want this. Look at their faces.",
-"Can you hear me, friends? Think of somebody you love!"
+"Can you hear me, friends? Think of somebody you love!",
+"Aww, no. They look so tired! Somebody let them rest!",
+"Don't be frightened! You'll feel like yourselves again soon!",
+"I'll sing something everybody knows. Maybe it'll get through!",
+"At least nobody's ever had my head. Poor loves!",
+"I don't want to fight them. I'll do it, but I don't!",
+"They might be lovely! We could be friends, after!",
+"It isn't your fault! Any of it! I know you can't help it!"
 ],
 "woman": [
 "I got told to come too, you know. Hello!",
 "Save your cross faces for whoever did this, everyone.",
-"That could've been me. No, no, chin up!"
+"That could've been me. No, no, chin up!",
+"Don't cry in there! Or do! I won't tell!",
+"Hit them softly, please! They didn't choose this!",
+"What makes you laugh? Try and remember! Go on!",
+"I'll sit with them after, if I'm let.",
+"It's the empty look I can't bear. Blink, somebody!",
+"Ooh, I saw one twitch! They're still in there!",
+"You'll laugh again, I promise! I didn't think I would, either!"
 ]
 },
 "foes/Fae": {
 "man": [
 "I'm good at games! Not this sort, maybe.",
 "Don't laugh at their jokes. I nearly did!",
-"Are you smiling at me? I don't think I like it."
+"Are you smiling at me? I don't think I like it.",
+"Do you know any songs? No, don't! I'd never leave!",
+"I love a laugh, but that one's got teeth in it!",
+"Could you play something where nobody gets hurt?",
+"Nobody eat anything they offer! Even if it's cake!",
+"I used to wish on fairy rings. I wished for company!",
+"I'd make a terrible toad! Please don't!",
+"Ooh, fairies! I've gone giddy! Is that me, or is that you?"
 ],
 "woman": [
 "Is that your real face? It's ever so good!",
 "I looked for you under the bluebells when I was little.",
-"No, I don't want to dance! Well, I do. No!"
+"No, I don't want to dance! Well, I do. No!",
+"Oh, that's a cruel sort of giggle! I don't like it!",
+"You've got the whole forest! Can't you just be happy?",
+"Ooh, sparkles! No! Look away, everyone! Look away!",
+"Don't be mean to us. We'd have been lovely to you!",
+"Would you like a riddle? I only know one!",
+"Is anybody missing? Count us again! They love to pinch people!",
+"I told everyone fairies were kind. I'll have to apologise!"
 ]
 },
 "foes/Gargoyles": {
 "man": [
 "And I said good morning to one last week!",
 "I carried stone as a lad. It never chased me!",
-"Maybe they're just stiff and want a stretch!"
+"Maybe they're just stiff and want a stretch!",
+"I talk to my cell wall. Please don't let it answer!",
+"Were you listening, all that time? What did you hear?",
+"Give us a smile! No? Carved that way, I suppose!",
+"Ooh, it grinds when they move! Right through my teeth!",
+"Stand clear if one topples, everyone! I mean it!",
+"Imagine standing still for years, with nobody to chat to!",
+"I've just had a sing near a statue. I'm so embarrassed!"
 ],
 "woman": [
 "Do you remember being a rock? Was it peaceful?",
 "Gran said my face would stick like that!",
-"I used to stick my tongue out at statues. Sorry!"
+"I used to stick my tongue out at statues. Sorry!",
+"You were up there in all that rain! Poor you!",
+"I named a statue once. Please don't be that one!",
+"Go on, go back to sleep! It's nicer up high!",
+"I sat still for days once, too. I know it's hard!",
+"Dodge, everyone! Dodge! They look ever so heavy!",
+"Ooh, they moved! Did everybody see? They really moved!",
+"Look at those stone claws! Who'd carve a thing so grumpy?"
 ]
 },
 "foes/Ghosts": {
 "man": [
 "Oh, you poor loves. What a noise to make.",
 "I can see straight through them! Look, there's the wall... or something!",
-"Shall we hum a bit? They sound so lonely."
+"Shall we hum a bit? They sound so lonely.",
+"I got so lonely once, I wailed a bit too. It helped!",
+"You can tell us all about it! We'll listen!",
+"I'd still want company, if I were a ghost.",
+"Ha! My hair's standing up! All of it!",
+"Everybody breathe out! Look, little clouds! We're still alive!",
+"Come and haunt me instead, ghosts! I'd love the chat!",
+"Wail a bit lower, friend! There, that's nearly a tune!"
 ],
 "woman": [
 "Boo! There, now we're even!",
 "What were you called? I'd love to know.",
-"I'm not crying, it's the cold! Come on, everyone!"
+"I'm not crying, it's the cold! Come on, everyone!",
+"Aww, don't wail! You'll set me off!",
+"Did nobody come to say goodbye to you?",
+"I used to hide from ghosts under a blanket. Anybody got one?",
+"Can they feel a hug? I'd give it a go!",
+"Let's be loud and warm and alive, everyone!",
+"Oh, don't look so sad! What was your favourite supper?",
+"I heard wailing my first night. I hope it wasn't you lot!"
 ]
 },
 "foes/Golems": {
 "man": [
 "I'll wear them out! Oh. They don't get tired?",
 "Everyone called me the strong one at home. Ha! Not today!",
-"Hello up there! Can you hear me? No? Never mind!"
+"Hello up there! Can you hear me? No? Never mind!",
+"Ooh, the ground's jumping! I can feel it in my teeth!",
+"Do they know we're people? I don't think they know.",
+"Somebody tell them they've done enough! They can stop now!",
+"If one falls over, run sideways! Sideways, everyone!",
+"I wish they'd grumble a bit. I'd feel better!",
+"It must've taken somebody months! And now we've got to break it!",
+"Has anybody thanked you for all that work? Thank you!"
 ],
 "woman": [
 "I made a clay duck once. It never hit anyone!",
 "Whoever made you forgot the smile!",
-"My legs want to leave. The rest of me's staying!"
+"My legs want to leave. The rest of me's staying!",
+"Goodness! I've got to look up and up and up!",
+"Does anybody know what those runes say? Something nice, maybe?",
+"They never get a lie down! That's awful!",
+"I'll shout when it swings! Listen out for me!",
+"Don't let it step on anybody! Oh, I can't look!",
+"You could be carrying somebody's shopping! Wouldn't that be nicer?",
+"Chip, chip, chip! We'll get there, everyone! Cheer up!"
 ]
 },
 "foes/Greenskins": {
 "man": [
 "Goodness, I can't hear my own teeth chatter!",
 "It's like market day back home, only with more biting!",
-"I bet they'd be fun, if they weren't hitting us."
+"I bet they'd be fun, if they weren't hitting us.",
+"They've woken me up, I'll say that! What a racket!",
+"Do you lot have a party after? I bet you do!",
+"Cheer back, everyone! Come on! Hip hip!",
+"I was in a tavern brawl once. I hid and hummed!",
+"I like a good shove, but they really mean it!",
+"Watch the little goblins! They go for your shins!",
+"They're having a better time than me, and I'm trying hard!"
 ],
 "woman": [
 "People say I laugh like a goblin. Let's compare!",
 "My brothers fought like this over the last potato!",
-"Louder! I can do loud too!"
+"Louder! I can do loud too!",
+"Ha! Somebody over there's got a filthy laugh! I like it!",
+"Does nobody in your lot like a quiet night?",
+"I was always told I'm too noisy. Not next to them!",
+"What are you shouting? Is it rude? Teach me!",
+"They'll be singing about this later. I hope we are too!",
+"I'd join in, if it was only dancing!",
+"Ooh, here comes the noise! Stay where I can see you!"
 ]
 },
 "foes/Inquisitors": {
 "man": [
 "You look tired, all of you. Long road?",
 "Guilty of what? Humming? I do hum a lot.",
-"Please don't light any fires. I'm asking cheerfully!"
+"Please don't light any fires. I'm asking cheerfully!",
+"I've been locked up already, honestly! You're too late!",
+"Not one smile between them! That makes me so nervous.",
+"What if I've done something and I don't know it?",
+"I say my prayers! I just say them cheerfully!",
+"Is laughing a sin? Oh, I'm in trouble, then!",
+"Nobody admit to anything! Not even to be helpful!",
+"Do you lot let anybody off? Just once in a while?"
 ],
 "woman": [
 "The neighbours called me a witch. I only laughed a lot!",
 "I'll confess! It was me who ate the jam!",
-"Ooh, what a glare! My old teacher had that one."
+"Ooh, what a glare! My old teacher had that one.",
+"Oh, don't shout at me! I'll say yes to anything!",
+"What do you do for fun, when nobody's guilty?",
+"I smile when I'm scared. It doesn't mean I did it!",
+"You could be wrong! It's all right to be wrong!",
+"I hate how sure they are. It gives me a chill.",
+"Has anybody told you you're doing well? Maybe that's it!",
+"I talked to a cat once, and people stared. Just chatting, sirs!"
 ]
 },
 "foes/Insects": {
 "man": [
 "Look at all those legs! Imagine buying socks!",
 "There's a spider in my cell. A small one. Good spider.",
-"Hello, big fellow! Aren't you a funny colour?"
+"Hello, big fellow! Aren't you a funny colour?",
+"Ooh, listen to that clicking! It's gone down my back!",
+"Is that one looking at me? Which bit's the face?",
+"Duck if they jump! I think they can jump!",
+"What a lovely shiny back! What horrible jaws!",
+"Don't get wrapped up, anybody! I'm no good with knots!",
+"I'd be all right if they'd stop twitching!",
+"Somebody brush my neck! Is there one on my neck?"
 ],
 "woman": [
 "Nobody scream. All right, one scream each!",
 "What do you eat? No, don't tell me!",
-"Now I'm itchy all over. Is anyone else itchy?"
+"Now I'm itchy all over. Is anyone else itchy?",
+"Oh, they're hairy! Why did I look so closely?",
+"Ladybirds are nice. I'm thinking about ladybirds!",
+"I'll never squash a little one again! I promise!",
+"Do they buzz? I can bear anything but buzzing!",
+"Tuck your hair in, everyone! And your sleeves!",
+"Look how clever their little feet are! Ugh! No! Get back!",
+"I had a moth that visited me. We got on so well!"
 ]
 },
 "foes/Mermen": {
 "man": [
 "Fish people! Oh, I've always wanted to see the sea!",
 "Look how the scales shine! Like new pennies!",
-"You came all this way? On those feet? Well done!"
+"You came all this way? On those feet? Well done!",
+"You must be parched up here, you poor things!",
+"I can't swim! I splash about and laugh, mostly!",
+"Do you know any sailors' songs? I only know half of one!",
+"Ooh, they smell like the seaside! I could close my eyes!",
+"Did somebody drop something nasty in your water? We're sorry!",
+"I'd love a paddle with you lot, if you weren't so cross!",
+"Fins! Look at those! Aren't they smart?"
 ],
 "woman": [
 "Is it true you've got palaces down there?",
 "I sold fish for years! Oh, don't tell them that!",
-"I wanted a tail so badly when I was small!"
+"I wanted a tail so badly when I was small!",
+"Do you have names for all the waves?",
+"Ooh, those gills are fluttering! Is that nerves? Me too!",
+"I had a shell that hummed. I listened to it every night!",
+"Have you seen a whale? Oh, tell me you've seen a whale!",
+"I thought you'd all have harps! That's not a harp!",
+"Don't be angry! We hardly splash in your sea at all!",
+"The sea's so big! Can't we all just share?"
 ]
 },
 "foes/Plants": {
 "man": [
 "Look at that, a garden that comes to meet you!",
 "I sat on a thistle as a boy. This looks worse!",
-"Down, petal! Down!"
+"Down, petal! Down!",
+"I had a little weed growing in my wall. I loved it!",
+"Ooh, something's rustling! Tell me that's one of us!",
+"I'm sorry about all the salad! I didn't know!",
+"I've missed green things so much! Not this much!",
+"You'd look so cheerful in a window box!",
+"Ow! I haven't even touched it yet, and I'm wincing!",
+"I never thought I'd be frightened of a flower. Ha!"
 ],
 "woman": [
 "Oh, that flower's got teeth! Hello, you!",
 "Mind your ankles, everyone, the vines grab!",
-"I'm not scared, I'm just... has anyone got a rake?"
+"I'm not scared, I'm just... has anyone got a rake?",
+"Is that lovely smell you? Oh, what a shame!",
+"I talk to plants! They've never answered like this!",
+"Don't sniff anything, everyone! I nearly did!",
+"It bites! The flower bites! Who'd do that to a flower?",
+"Wouldn't you rather just sit in the sun? I would!",
+"Let's get home without a single thorn in anybody!",
+"I'd still like to pick one, after. A quiet one!"
 ]
 },
 "foes/Skeletons": {
 "man": [
 "So that's what we look like inside! Isn't it clever?",
 "Do they rattle when they run? Oh, they do!",
-"Dad called me skin and bones. He should see these!"
+"Dad called me skin and bones. He should see these!",
+"You can stop now! The war's over! I think it's over!",
+"Goodness, they don't give up! I do admire that!",
+"Were you friends, all of you? You've stuck together!",
+"I'm going to eat a big supper after seeing that!",
+"Ooh, that clatter! Like somebody dropping all the spoons!",
+"I'd hate to be marched about when I was dead!",
+"Give me your hand, somebody! A warm one! That's better!"
 ],
 "woman": [
 "Look at them, still smiling! That's the spirit!",
 "At least there's no blood with bones. That's something!",
-"I can hear my knees knocking. Or is that them?"
+"I can hear my knees knocking. Or is that them?",
+"You must be so tired! All those years standing up!",
+"Did you get any letters from home? I hope you did!",
+"Aim for the middle, everyone! They'll fall to bits!",
+"I'd want a nice shady spot, and no more fighting.",
+"Were any of you funny? I bet one of you was!",
+"I'm pinching my own arm! Lovely and squashy! Still here!",
+"They clack like knitting needles! I used to find that cosy!"
 ]
 },
 "foes/Slavers": {
 "man": [
 "Oh, I know this sort. Let's sing something loud!",
 "They squeezed my arm like I was an ox. Cheeky!",
-"You didn't get my singing, and you won't get theirs!"
+"You didn't get my singing, and you won't get theirs!",
+"I still hear that sort of voice at night. Anyway!",
+"You told me nobody laughs for long. Well, listen! Ha!",
+"Is anybody locked up back there? Shout! We're here!",
+"I'm shaking, but I'm not going with you! Not again!",
+"Don't let them split us up! They always split you up!",
+"I learned everybody's name in that wagon. Every single one!",
+"I'd like one of them to say sorry. Just one!"
 ],
 "woman": [
 "Not them. Anyway! Who's standing next to me?",
 "Hey, you lot! I'm already taken, sorry!",
-"I'm smiling, but I really do want to hit one."
+"I'm smiling, but I really do want to hit one.",
+"They'll talk sweetly first! Don't believe a word of it!",
+"I held a stranger's hand all the way to market. I hope they're well!",
+"Ooh, my tummy's dropped. I know those voices.",
+"I cried the first night, and then I stopped. You didn't win!",
+"Somebody stand behind me! They come up from behind!",
+"Let's send them off with nobody! Not one of us!",
+"I used to be scared of you. I still am! I'm here, though!"
 ]
 },
 "foes/Slimes": {
 "man": [
 "Keep your fingers in, everybody!",
 "I fell in a bog at seven. I came out laughing!",
-"Do we hit it or stir it?"
+"Do we hit it or stir it?",
+"Ooh, it gurgled! I think it's hungry!",
+"Is there something in there? I hope it's not somebody!",
+"Don't step in the puddles! They might be it!",
+"What a marvellous colour! What a terrible smell!",
+"Does it get lonely, being a blob? It looks lonely!",
+"Ow, it's fizzing! Get back, everyone! It spits!",
+"I loved mud pies! I've gone off them now!"
 ],
 "woman": [
 "Ooh, they wobble! Look at them wobble!",
 "It looks just like my mother's plum jelly. Poor Mum!",
-"Can you tickle a slime? I suppose I'll find out!"
+"Can you tickle a slime? I suppose I'll find out!",
+"Squelch! Oh, that's a lovely noise! Oh, it's coming closer!",
+"It hasn't got a face! How do I cheer it up?",
+"I don't want to be swallowed! I've got so much to say!",
+"I had frogspawn in a jar once. I was so proud!",
+"Watch your toes, everyone! It creeps!",
+"Ugh, it slurped! Did you hear? It slurped at us!",
+"Let's all get out of this with our boots on!"
 ]
 },
 "foes/Soldiers": {
 "man": [
 "I tried marching with my brothers. I kept skipping!",
 "Oh, they all stopped together! That was lovely!",
-"Big breath, everyone. We've got this!"
+"Big breath, everyone. We've got this!",
+"One of you wants to laugh! I can tell! Go on!",
+"Who's got your supper on, back at camp? I'm jealous!",
+"I like the drums! Do they have drums? I hope so!",
+"Did you lot choose this, or were you told to?",
+"They look so neat! I feel like a dropped basket!",
+"Is it nice, always having somebody next to you?",
+"Don't worry about the shouting, everyone! It's only their sergeant!"
 ],
 "woman": [
 "Good day, soldiers! Long walk, was it?",
 "I bet the one at the back needs a wee.",
-"That's a lot of boots. Never mind, we've got us!"
+"That's a lot of boots. Never mind, we've got us!",
+"Ooh, they're all so serious! Did somebody die? Oh, sorry!",
+"Wave if you'd rather be home! I won't tell your captain!",
+"We're messier than them, but I like us better!",
+"Does anybody get to talk in there? I'd burst!",
+"Don't let them close up round us! I hate being shut in!",
+"Who picks the marching song? I'd want to pick it!",
+"Let's make a line too! Oh, ours is lovely! Wobbly, but lovely!"
 ]
 },
 "foes/Spirits": {
 "man": [
 "Grandad, if that's you, I still know your songs!",
 "I'll hum something gentle. It might calm them down.",
-"Please don't be cross with us!"
+"Please don't be cross with us!",
+"Have you been watching over this place all alone?",
+"I used to thank the trees. Was that you lot?",
+"It's like the whole wood's breathing! Can you feel it, everyone?",
+"I didn't come to spoil anything! I was brought along!",
+"Do you remember what laughing's like? I'll show you! Ha!",
+"I hope somebody still tells stories about you!",
+"Oh, don't go for us! I was just starting to love you!"
 ],
 "woman": [
 "Oh... they're beautiful. Do we really have to?",
 "Sorry to bother you, spirits! We'll be quick!",
-"Is it rude to wave? I'm going to wave!"
+"Is it rude to wave? I'm going to wave!",
+"I left a flower at a shrine once. Did you get it?",
+"We don't want your home! We'll be off soon, honestly!",
+"Whisper, everyone! I don't know why! It feels polite!",
+"They've seen so many springs! I'd love to hear about them!",
+"Was it us that woke you? I'm a bit loud, sorry!",
+"Don't be sad, old ones! People still talk to the rivers!",
+"I'm scared, and it's so lovely! Both at once! Ooh!"
 ]
 },
 "foes/Tribesmen": {
 "man": [
 "We only came for a... oh, they're not listening.",
 "Easy now, friends! Easy!",
-"My uncle guarded his pear tree just like that!"
+"My uncle guarded his pear tree just like that!",
+"We didn't mean to barge in, honestly! We're a friendly lot!",
+"Is this where you grew up? It's beautiful!",
+"What's your word for friend? I'd like to shout it!",
+"Ooh, that yell went all the way down to my boots!",
+"I hope nobody gets hurt over a bit of ground.",
+"Do you dance, in your tribe? I bet you all dance!",
+"They've all turned out together! Isn't that something?"
 ],
 "woman": [
 "We're in their garden, aren't we? Oh dear.",
 "Hello! I like your shouting! Very strong!",
-"I'd be cross too if we turned up at mine."
+"I'd be cross too if we turned up at mine.",
+"Ooh, they really love this place! You can hear it!",
+"Don't trample anything, everyone! It might be special to them!",
+"We could swap songs instead! I'd start!",
+"I wish somebody had stood up for my village like that.",
+"Are those your cousins? You all shout the same way!",
+"Nobody laugh! I know I'm laughing! It's nerves!",
+"Is there a grandmother in charge? Let me talk to her!"
 ]
 },
 "foes/Vampires": {
 "man": [
 "Good evening! Or morning! What do you lot say?",
 "I whistle when I'm scared. Sorry, it'll be loud!",
-"Imagine all the old songs they must know!"
+"Imagine all the old songs they must know!",
+"Ooh, they're quick! I blinked and missed it!",
+"Don't you miss breakfast? I'd miss breakfast so much!",
+"What do you do with all those nights? Don't you get lonely?",
+"They move so quietly. Somebody make a noise!",
+"I'd share most things, but I need my blood!",
+"Do you still laugh, after all those years? I hope so!",
+"My heart's thumping! Oh no, can they hear that?"
 ],
 "woman": [
 "Ooh, look at those cheekbones! Not fair!",
 "You won't like me, I'm mostly turnip soup!",
-"They're so pale! And people said I needed more sun!"
+"They're so pale! And people said I needed more sun!",
+"Stay close enough to touch, everyone! They're ever so fast!",
+"I'd miss the sunshine too much! Don't you miss it?",
+"My neck's gone all tingly! Has yours?",
+"I was so pale when I first came out! Don't get ideas!",
+"They look sad, under all that elegance. Anyway! Watch out!",
+"I talk too much to be anybody's supper!",
+"No biting, vampires! I've only just got some colour back!"
 ]
 },
 "foes/Zombies": {
 "man": [
 "Oh, mate, you've dropped a bit!",
 "Don't let them hug you, whatever you do!",
-"They moan all on one note. I could help with that!"
+"They moan all on one note. I could help with that!",
+"Phew! That's strong! Breathe through your mouths, everyone!",
+"They don't give up, do they? One foot, then the other!",
+"Did it hurt, waking up? I hope you didn't notice!",
+"If one of us gets bitten, we look after them! Agreed?",
+"I've had mornings when I walked like that!",
+"Ooh, no! It looked at me! I felt so sorry!",
+"After this I want to smell some fresh bread!"
 ],
 "woman": [
 "They're slow! I love it when they're slow!",
 "I'll never complain about my cell's smell again.",
-"Come on, slowcoaches, my legs are going wobbly waiting!"
+"Come on, slowcoaches, my legs are going wobbly waiting!",
+"We'll tuck you back in, I promise! Nice and deep!",
+"Don't get backed into a corner! They just lean on you!",
+"Is that moaning a word? I think it wants something!",
+"Think of soap, everyone! Think of lavender!",
+"I hope none of them's anybody we know.",
+"Somebody ought to have let you sleep. I'm sorry!",
+"Ugh, it's in my mouth! The smell's in my mouth!"
 ]
 },
 "foes/Northern Jarldom": {
 "man": [
 "I bet they sing beautifully on those ships!",
 "I tried to grow a beard like theirs. Seven hairs!",
-"Axes! Everybody duck when I shout duck!"
+"Axes! Everybody duck when I shout duck!",
+"Brr! Just looking at you northerners makes me want soup!",
+"What's it like, rowing all together? I'd love a go!",
+"They bang on those shields and my heart joins in! Ooh!",
+"You must tell such stories in those long winters!",
+"I hope none of us ends up in their songs!",
+"I got through a cold winter by humming. You'd understand!",
+"They're so proud! I'd love to be proud of something!"
 ],
 "woman": [
 "Those round shields would make such good sledges!",
 "Big axes. Very big axes. I'm fine!",
-"Do your women fight too? Good for them!"
+"Do your women fight too? Good for them!",
+"Do you all huddle up in winter? That sounds so cosy!",
+"I'd name my ship after a duck! What's yours called?",
+"Watch the edge of that shield! They shove with it!",
+"I hear you laugh at storms! I do that too!",
+"Ooh, they make the cold sound like something to brag about!",
+"I've shivered through some nights, northerners! I didn't moan either!",
+"Cheer as loud as they do, everyone! It warms you up!"
 ]
 },
 "foes/Western Kingdom": {
 "man": [
 "Ooh, do you live in a castle? A proper one?",
 "There's a song about knights. It's a bit rude, sorry!",
-"They look so noble! I've got mud in my ear!"
+"They look so noble! I've got mud in my ear!",
+"Are you allowed to laugh in front of your king?",
+"Look out for arrows, everyone! I do hate the whistling!",
+"Is it honourable if we all just go for a picnic?",
+"Somebody in that lot's brand new. Be brave, you!",
+"Knights! Do you take prisoners? I'm very good company, honestly!",
+"I learned a knight's ballad through a wall! All nine verses!",
+"Ooh, all that honour! Spare a bit for us, sirs!"
 ],
 "woman": [
 "Real knights! I used to curtsey to my broom, practising.",
 "Good morning, sirs! And whoever does all your carrying!",
-"All those ranks, and I'd still be under the bottom one!"
+"All those ranks, and I'd still be under the bottom one!",
+"If I surrender, do I get a cup of tea?",
+"Careful, everyone! Archers! Don't stand about like washing!",
+"Does your horse have a name? Have you got a horse?",
+"Who looks after you when you're poorly, sir knight?",
+"I hope honour means you stop when somebody's down.",
+"Ooh, such good posture! I've stood up straighter already!",
+"You foot soldiers look worn out! Does anybody cheer for you?"
 ]
 },
 "foes/Eastern Empire": {
 "man": [
 "Lovely and tidy, aren't they? Shall we go and mess it up?",
 "My brothers could never line up without a shoving match!",
-"All right, tummy, stop fluttering!"
+"All right, tummy, stop fluttering!",
+"Did somebody teach you not to smile? That's a shame!",
+"Do you have a favourite out of all the drills?",
+"I wish I had some of that calm! Lend me a bit!",
+"I'm going to chatter all through this! It's how I cope!",
+"Even their breathing matches! It's given me goosebumps!",
+"Is the Empire as big as they say? I'd love to see it!",
+"I bet they're a riot when the captain's asleep!"
 ],
 "woman": [
 "Hello! Anybody? A wave? No? All right then!",
 "I never could stand still. I got smacked for it.",
-"They're so calm, it's making me giggle. Sorry!"
+"They're so calm, it's making me giggle. Sorry!",
+"I saw a mouth twitch! I did! That guard's got a giggle!",
+"Stay lively, everyone! They won't know what to do with lively!",
+"I'm frightened of the quiet ones. I always have been!",
+"You must have such tidy bedrooms!",
+"I practised being calm every night. I got as far as humming!",
+"Blink if you're bored, guards! I'd be so bored!",
+"Ooh, that hush before they start! I want to fill it with chatter!"
 ]
 },
 "foes/Southern Isles": {
 "man": [
 "Sailors! They know all the best songs!",
 "Harpoons! I'm not a fish, I promise!",
-"Do you get seasick? I got sick on a hay cart!"
+"Do you get seasick? I got sick on a hay cart!",
+"I can smell oranges! Or I'm just wishing for oranges!",
+"Is it all sunshine, where you live? I'd never come inside!",
+"Those swords bend! Look! Watch out for the curly end!",
+"I'd have made a cheerful sailor! Useless, but cheerful!",
+"You're the jolliest raiders I've met! I'm still scared!",
+"Ooh, is that salt I can smell? I feel braver already!",
+"Teach me a rude sailor's word! I'll shout it back at you!"
 ],
 "woman": [
 "Ooh, they're loud! I think I'd like them!",
 "Is the sea really warm where you're from?",
-"I'd rather share a supper with this lot, honestly."
+"I'd rather share a supper with this lot, honestly.",
+"Have you got parrots? Oh, I do hope you've got parrots!",
+"I've only seen the sea in a painting. Is it that blue?",
+"If they throw something, drop flat! I'll be down there already!",
+"Do you dance on deck? Barefoot? I'd do it barefoot!",
+"Ooh, I'd go anywhere warm with you, if you'd stop raiding!",
+"Whoop back at them, everyone! Let's be a crew too!",
+"Did you see dolphins on the way? I'd have squealed!"
 ]
 },
 "foes/Wolfkin Tribes": {
 "man": [
 "Nobody get left on their own, all right?",
 "Good evening, wolves! I'm terribly chewy!",
-"Five of us in one bed at home. We were a pack too!"
+"Five of us in one bed at home. We were a pack too!",
+"Do you howl together at night? I'd join in!",
+"Ooh, those ears heard my tummy rumble, I'm sure of it!",
+"What's it like having a tail? Does it help you balance?",
+"Backs together, everyone! They like to come round the side!",
+"I'd be a cheerful sort of wolf! Too noisy for hunting!",
+"Good ears, those! Cover them, wolves, I'm about to yell!",
+"I'd give you all my supper, wolves, if you'd just sit!"
 ],
 "woman": [
 "Oh, their ears move! Did you see that?",
 "I had a dog who looked at me like that.",
-"Can you smell I'm frightened? Well, I'm cheerful too, so sniff again!"
+"Can you smell I'm frightened? Well, I'm cheerful too, so sniff again!",
+"Does your tail wag when you're happy? You can't hide anything!",
+"Oh, they'd be so warm to sleep next to!",
+"Awoo! Come on, everyone! Awoo! It helps!",
+"What happens to the one who lags behind? You wait, don't you?",
+"Do your little ones practise howling? I'd melt!",
+"I'm the easy one to catch! Somebody stand near me!",
+"I hope they all get to curl up together tonight."
 ]
 },
 "foes/Catfolk Bazaar": {
 "man": [
 "Here, puss... no? Sorry, that was rude of me!",
 "I swapped my boots for a whistle at market. Best day!",
-"Oh, they walk like they're dancing!"
+"Oh, they walk like they're dancing!",
+"They've got such clever fingers! Hold on to your buttons!",
+"I'd pay you in jokes! I've got plenty of jokes!",
+"Do you purr? Is that a rude question?",
+"Ooh, what do you sell? I love a good stall!",
+"A cat used to sit in my window. I told it everything!",
+"How much to just call this off? I've got a button!",
+"They're smiling! I think it's a selling smile!"
 ],
 "woman": [
 "Oh, the tails! I mustn't look at the tails!",
 "Where did that one go? They were just there!",
-"I haggled at market for years. They'd still fleece me!"
+"I haggled at market for years. They'd still fleece me!",
+"I got sold for less than a goat! Cheeky, wasn't it?",
+"Do you like having your ears scratched? I'm only asking!",
+"I'd love to see your bazaar! All those colours!",
+"Ooh, such soft feet! I can't hear a thing!",
+"I haven't got a penny, and I'm still cheerful! Fancy that!",
+"Ooh, a cat winked at me! Do I wink back?",
+"My laugh's not for sale, cats! You can have it free!"
 ]
 },
 "foes/Elven Woods": {
 "man": [
 "Do the trees know you by name? I'd love that!",
 "I climbed every tree at home. Fell out of most!",
-"Good day! Sorry about my singing, it carries!"
+"Good day! Sorry about my singing, it carries!",
+"What do you do all day, when you've got forever?",
+"I'd be so chatty by three hundred! Imagine!",
+"Shh, everyone! No, don't shh! I hate shh!",
+"Do you remember every spring? Which was the best?",
+"I can't see where they're aiming! Can anybody see?",
+"Do elves get the giggles? I'd love to see that!",
+"We won't hurt your trees! I'd hug one, if you'd let me!"
 ],
 "woman": [
 "All that hair, and not one twig in it! How?",
 "You must have met my great-great-grandmother! Was she nice?",
-"Keep moving, everyone, they don't miss much!"
+"Keep moving, everyone, they don't miss much!",
+"Have you got a favourite tree? I'd want the biggest!",
+"I feel so clumsy! I just stepped on every twig!",
+"How do you make up, after a quarrel? Does it take years?",
+"Get behind a trunk, everyone! They won't shoot their own trees!",
+"All those years, and you still look so cross! Cheer up!",
+"Druids! I hope the ground's on our side!",
+"I've only got one short life! I'm having such fun with it!"
 ]
 },
 "foes/Dragon Throne": {
 "man": [
 "Look at those scales shine! Aren't they grand?",
 "Do your horns itch when they're growing?",
-"I was tall in my village, you know. Really, I was!"
+"I was tall in my village, you know. Really, I was!",
+"Ooh, I can feel the heat coming off them!",
+"Somebody that big must give wonderful hugs!",
+"I've seen myself in a scale! I look terrified! Ha!",
+"Do you hatch? I've always wondered! Is it cosy?",
+"Don't get under them if they fall, everyone!",
+"I serve somebody too! Do you get enough to eat?",
+"I'd rather guard a cheese! You could nibble at it!"
 ],
 "woman": [
 "Horns and scales! Oh, I've got the best view!",
 "Is it warm, sleeping near a dragon? I'd love that.",
-"Well, nobody back in my village will believe this!"
+"Well, nobody back in my village will believe this!",
+"Do your scales get cold in the winter? Poor things!",
+"Oh, they stand so proudly! I've stopped slouching!",
+"Watch for smoke, everyone! Smoke means duck! I think!",
+"Does your lord say good night to you all?",
+"I had a shiny pebble I guarded like that!",
+"I'm little and loud, dragon guards! Here I come!",
+"Ooh, dragonkin! I've gone all shivery, and a bit thrilled!"
 ]
 },
 "foes/Orc Horde": {
 "man": [
 "Well, somebody had a big breakfast!",
 "I had bigger brothers. I know how to duck!",
-"Stand with me, everyone, and yell your heads off!"
+"Stand with me, everyone, and yell your heads off!",
+"Do you lot share, after you've taken it all?",
+"I hid under a cart from raiders. I'm not hiding now!",
+"What do orcs sing to their babies? Something loud?",
+"I'll make you laugh before this is over, orcs!",
+"My knees have given up! The rest of me hasn't!",
+"Nobody try to be as strong as them! Be quick!",
+"They took everything from me but my whistling!"
 ],
 "woman": [
 "Nobody's taking anything of ours! I've only got one blanket!",
 "My brothers were big and loud too. Go for the shins!",
-"I'm shaking, look! It's nearly like dancing!"
+"I'm shaking, look! It's nearly like dancing!",
+"They're so loud, they've scared my hiccups away!",
+"What do you want it all for? Does it make you happy?",
+"Hold my hand until they charge! Then let go, quick!",
+"I want a voice like that! They'd hear me for miles!",
+"Don't let them pick anybody up! They throw!",
+"Ooh, I'm so scared I could burst! Let's get going!",
+"I bet somebody over there's soft as butter underneath!"
 ]
 },
 "boss/Bandits": {

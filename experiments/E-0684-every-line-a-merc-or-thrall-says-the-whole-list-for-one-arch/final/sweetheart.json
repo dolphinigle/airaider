@@ -851,432 +851,936 @@
 "man": [
 "When did you last have a proper meal, all of you?",
 "Go now, and I'll forget I saw you.",
-"You're not robbing my friends. I won't allow it."
+"You're not robbing my friends. I won't allow it.",
+"Who looks after you when one of you falls ill?",
+"Please, can't we all just talk?",
+"If it's money for medicine, you only had to ask.",
+"Stay close to me, dear. Robbers go for stragglers.",
+"My brother fell in with robbers once. I still worry.",
+"I'd find you a bed tonight, if you gave up robbing.",
+"I cried when they led our village robber away."
 ],
 "woman": [
 "You look frozen. Have you slept out here all week?",
 "No. You don't get to frighten my squad.",
-"Nobody's cross yet. Just let us past."
+"Nobody's cross yet. Just let us past.",
+"Did any of you have a choice about this?",
+"People cry when you've robbed them. I've sat with them.",
+"Anybody who's tired of robbing, come and stand by me.",
+"Please don't make me be firm with you.",
+"Be kind if they give up, won't you?",
+"They call me love and expect me to step aside. No.",
+"I'd rather share with you than fight you."
 ]
 },
 "foes/Beasts": {
 "man": [
 "I can't be angry with them. They're only hungry.",
 "Don't run, dear. Hold my arm and back away slowly.",
-"I nursed a dog once. He bit me too, poor lad."
+"I nursed a dog once. He bit me too, poor lad.",
+"Easy now. We haven't come to take your home.",
+"Have they got little ones nearby? I'd hate that.",
+"Off you go, sweethearts. Please.",
+"I wish they understood a kind word.",
+"I say hello to every animal. I'll try it with these.",
+"The other boys teased me for crying over a lame horse.",
+"I expect their hearts are racing as fast as mine."
 ],
 "woman": [
 "Growling like that... are you frightened of us?",
 "If one jumps at you, it meets me first.",
-"I used to feed a stray fox at our back step."
+"I used to feed a stray fox at our back step.",
+"Hush now, hush. Nobody wants to fight you.",
+"Is one of them limping? I can't bear it.",
+"I'd so love to stroke one. Is that silly?",
+"Keep your fingers away from their teeth, please.",
+"No! Leave them be! Come to me instead.",
+"Stay close together, loves. They'll pick out anyone alone.",
+"They look after each other too. That makes it harder."
 ]
 },
 "foes/Celestials": {
 "man": [
 "Whatever we did, couldn't you forgive it?",
 "As a boy I used to say goodnight to you.",
-"Scold me all you like. You'll not touch my friends."
+"Scold me all you like. You'll not touch my friends.",
+"I still pray to you. That's why this is so hard.",
+"Don't listen to them, dear. You're a good person.",
+"No. You're wrong about my friends.",
+"Does it make you sad, being sent to do this?",
+"I prayed for everyone here last night. Didn't you hear?",
+"Is somebody I buried up there with you? Are they well?",
+"Heaven can watch me, then. I'm standing by my squad."
 ],
 "woman": [
 "Your wings must ache. Won't you rest them first?",
 "I was brought up to kneel to you. Not today.",
-"Heaven ought to be kinder than this."
+"Heaven ought to be kinder than this.",
+"Who do angels go to when they're sad?",
+"I lit candles for you every winter.",
+"All that light, and you seem so cold.",
+"Everyone makes mistakes. Even you, I think.",
+"I won't step aside, not even for heaven.",
+"Please don't be so stern with my friends.",
+"I thought meeting angels would feel nicer."
 ]
 },
 "foes/Constructs": {
 "man": [
 "Does it ache, being wound up so tight?",
 "Somebody spent years making these. It's a shame to break them.",
-"I still said hello to them. It seemed rude not to."
+"I still said hello to them. It seemed rude not to.",
+"Can you stop? Please try, if you can.",
+"I keep wanting to smile at them. It doesn't help.",
+"Nobody will miss them. That makes me a bit sad.",
+"It isn't their fault. They were only made this way.",
+"Not another step, please. These are my friends.",
+"I mended a music box once. Poor little springs.",
+"If you get pinched, let me see it straight away."
 ],
 "woman": [
 "Such cold metal. Has everyone got gloves on?",
 "Nobody inside to be kind to. I don't like that.",
-"I can't talk these round, so I'll have to be firm."
+"I can't talk these round, so I'll have to be firm.",
+"They can't get tired, but you can. Rest when you need.",
+"I wish somebody had made them to help people.",
+"I'd feel better if they could say ouch.",
+"Stay back! They won't be careful with you.",
+"They can't feel it, can they? Please say they can't.",
+"I had a little tin bird that sang. I loved it.",
+"All that ticking. Is everyone's head all right?"
 ]
 },
 "foes/Cultists": {
 "man": [
 "Was it lonely, before they took you in?",
 "You can leave them, you know. We'd walk with you.",
-"Who told you the dark was kinder? I'd have listened to you."
+"Who told you the dark was kinder? I'd have listened to you.",
+"Do they let you write home?",
+"Are they kind to you, the ones in charge?",
+"Come and stand with us. Nobody will be cross.",
+"You're allowed to change your mind, you know.",
+"I was lonely once. I might have gone with them too.",
+"Don't listen to their prayers, dear. Listen to me.",
+"I'd like to sit with one of them and just talk."
 ],
 "woman": [
 "You must get chilly, kneeling on stone all night.",
 "A girl I knew joined them. I still write to her.",
-"What did you ask the dark for? Did it answer?"
+"What did you ask the dark for? Did it answer?",
+"Does anybody there call you by your own name?",
+"They all had friends before this. Please remember that.",
+"I'll leave a lamp lit, if any of you want out.",
+"Are you frightened of the dark too?",
+"I've said a little prayer for them. Do you mind?",
+"Stay where I can see you, dear. They take people.",
+"Did they promise you'd never be sad again?"
 ]
 },
 "foes/Demons": {
 "man": [
 "Roar if you must. I'm not moving.",
 "Did anybody ever speak softly to you down there?",
-"They say I'm too soft for this. Get behind me anyway."
+"They say I'm too soft for this. Get behind me anyway.",
+"You don't have to be angry up here. Really, you don't.",
+"Nobody faces one of those alone. Promise me.",
+"I never liked fighting. For you lot, I will.",
+"Would you like to live up here quietly? I'd help.",
+"Is it ever quiet, down below? I do hope so.",
+"I can't hate them, horns and all. I have tried.",
+"You're not dragging a single one of them below."
 ],
 "woman": [
 "Do those horns get heavy? I'd be cross too.",
 "I won't shout back. I'll just stand here.",
-"You're very strong. You're still not touching them."
+"You're very strong. You're still not touching them.",
+"Is it horrible, where you come from?",
+"Pick on me, then. Leave them alone.",
+"You don't have to be what they made you.",
+"They laugh at girls like me. Let them. I'm staying.",
+"If one knocks you down, call me. I'll come straight away.",
+"Has anything ever made you happy down there?",
+"All that fury. It must wear them out."
 ]
 },
 "foes/Devils": {
 "man": [
 "That's nicely put, but no. I'm not signing.",
 "Don't bargain with them, dear. Not even for my sake.",
-"You needn't pretend with me. What's the matter, really?"
+"You needn't pretend with me. What's the matter, really?",
+"Thank you for being polite. Please leave us alone.",
+"Did you ever have a friend who wanted nothing from you?",
+"I do like to trust people. I can't trust these.",
+"Your contracts make people cry. Tear them up, please.",
+"You can't have my soul. I've people to look after.",
+"No means no, however nicely you ask.",
+"I can forgive a fib. I won't let you harm them."
 ],
 "woman": [
 "All that smiling. Do your cheeks get sore?",
 "They always think I'll say yes. No, thank you.",
-"My squad isn't part of any bargain. Not one of them."
+"My squad isn't part of any bargain. Not one of them.",
+"You could just ask nicely, and mean it.",
+"Do you ever get to be honest with anyone?",
+"Let the poor souls you've tricked go home.",
+"I'd give you a biscuit for nothing. No contract needed.",
+"I signed something once, just to be kind. Never again.",
+"Stay away from my friends. That's my only offer.",
+"They're so charming. I wish they meant it."
 ]
 },
 "foes/Dragons": {
 "man": [
 "Oh, you're beautiful. Must we really fight?",
 "When they breathe in, you get behind me. No arguing.",
-"You little ones can run along. We shan't chase you."
+"You little ones can run along. We shan't chase you.",
+"Is there a nest? We'd go round it, I promise.",
+"Any burn at all, you come to me straight away.",
+"Does your throat get sore, with all that fire?",
+"Breathe on me, if you must. Not on them.",
+"No fire near my friends, please.",
+"Wrap your hands up, loves. Hot scales will blister them.",
+"I'd hate there to be one less dragon because of me."
 ],
 "woman": [
 "You must be so warm to sleep beside.",
 "Burn my squad and I'll be very cross with you.",
-"One kettle burn had me crying. Do be careful, all of you."
+"One kettle burn had me crying. Do be careful, all of you.",
+"In stories, I always wanted the dragon to live.",
+"Stay near me. I'll pat out the sparks.",
+"Have some water first, everyone. It'll get so hot.",
+"I'd love to touch those scales, just once.",
+"No! You'll not eat a single one of them.",
+"That fire makes me want to run. I'm staying with you.",
+"Keep low if there's smoke, loves. It's bad for your chests."
 ]
 },
 "foes/Eldritch": {
 "man": [
 "Don't look at them, dear. Look at me.",
 "Does your head ache too? Lean on me a moment.",
-"So many eyes. Do they ever get to rest?"
+"So many eyes. Do they ever get to rest?",
+"Are you in pain? I can't understand you.",
+"Hold my hand. Squeeze it if your head feels strange.",
+"I don't know which eye to look at. I'm trying.",
+"Think of your own bed, dear. Think of home.",
+"I want to be kind to it. I don't know how.",
+"Is everybody still with me? Say yes, please.",
+"I had bad dreams as a boy. They looked like this."
 ],
 "woman": [
 "Are you far from where you belong, poor thing?",
 "Somebody say my name, if I go quiet.",
-"Is that you in my head? Be gentle in there."
+"Is that you in my head? Be gentle in there.",
+"Were you calling for help, all this time?",
+"I'll hum something. Follow it if your mind wanders.",
+"You're getting into my friends' heads. Please stop it.",
+"Do all those eyes cry when you're sad?",
+"If I say something cruel, it isn't me, I promise.",
+"You can't have them. Not even their dreams.",
+"I'd hold one of those tentacles, if it would calm you."
 ]
 },
 "foes/Ensorcelled thralls": {
 "man": [
 "I know this isn't you. I won't hold it against you.",
 "Go easy on them. Somebody's waiting up for them.",
-"Whoever did this, I shan't forgive so quickly."
+"Whoever did this, I shan't forgive so quickly.",
+"Not their heads, please. They've been through enough.",
+"You'll be among friends when you wake up.",
+"I can't bear to hit them. I'll just hold them off.",
+"Once they're free, they can all have my supper.",
+"Whatever they shout at us, loves, don't take it to heart.",
+"If I hit one too hard, I shan't sleep.",
+"Fall down and stay down, poor loves. We'll carry you out."
 ],
 "woman": [
 "Knock them down softly. They'll wake up sore enough.",
 "Let them go, whoever you are. I won't ask twice.",
-"I'll sit with them after, when they wake."
+"I'll sit with them after, when they wake.",
+"Look at me, love. Try to come back.",
+"Has anyone been feeding them, I wonder?",
+"Spare them all you can. Please.",
+"I can't let you harm them. You'd never forgive yourself.",
+"I'll help every one of them get home.",
+"It's all right to cry for them, dear. I might.",
+"Fight it, please. You're stronger than any spell."
 ]
 },
 "foes/Fae": {
 "man": [
 "Don't eat anything they offer. I've packed plenty.",
 "If you must trick somebody, trick me. Leave the others be.",
-"I'm easily fooled. Somebody hold on to my arm."
+"I'm easily fooled. Somebody hold on to my arm.",
+"Are you bored? Is that why you trick people?",
+"Hold hands, everyone, and keep counting us.",
+"I left milk out for you, when I was little.",
+"Give back anyone you've taken. Please. They're missed.",
+"They're so beautiful. I wish they were kind.",
+"Laugh at me all you like. Leave my friends alone.",
+"Don't say thank you to them. I nearly did."
 ],
 "woman": [
 "If you hear me calling you away, it isn't me.",
 "Your games make someone cry. Don't you mind?",
-"Play nicely, or don't play with us."
+"Play nicely, or don't play with us.",
+"Would you like a friend, instead of a toy?",
+"I wanted to be a fairy once. Not this kind.",
+"No, you can't keep one. They're people.",
+"Let me go first. I'll look for tricks.",
+"I'd make you a daisy chain, if you'd only stop.",
+"I'm not playing. I want everyone home safe.",
+"Would you keep a promise, fair folk? I'd so like to believe you."
 ]
 },
 "foes/Gargoyles": {
 "man": [
 "Were you lonely up there, with only the pigeons?",
 "Mind your knuckles, dear. They're solid stone.",
-"I used to wave to a gargoyle on my way to market."
+"I used to wave to a gargoyle on my way to market.",
+"Did the rain bother you, all those years?",
+"Weren't you put up there to protect people?",
+"Let me take the knocks. Stone's no good for you.",
+"I always felt safe under the stone ones at home.",
+"Is it frightening, waking up all at once?",
+"Can they feel it when they crack? I hope not.",
+"You won't crush anyone while I'm standing."
 ],
 "woman": [
 "Is it sore, moving after so long?",
 "Do be careful. You'll chip yourselves on us.",
-"Stone or not, you're not falling on my squad."
+"Stone or not, you're not falling on my squad.",
+"Don't let one lean on you, dear. Move away quickly.",
+"Statues used to scare me. Now I worry about them.",
+"Stop right there, please. You'll squash somebody.",
+"Did they carve you cross, or are you sad?",
+"Hitting stone jars your arms. Rest if it aches.",
+"Do birds still nest on you? Do mind the eggs.",
+"Those stone claws could break a bone. Let me go first."
 ]
 },
 "foes/Ghosts": {
 "man": [
 "There, there. Who were you waiting for?",
 "Cry as long as you need. Just leave my friends be.",
-"What was your name, dear? I'll remember it for you."
+"What was your name, dear? I'll remember it for you.",
+"Is there a message you'd like taken to someone?",
+"You can rest now. We'll keep a lamp lit for you.",
+"Poor ghosts. I wish I could hold your hands.",
+"Leave them be. They've still got their lives to live.",
+"I sat with a dying neighbour once. It was so quiet.",
+"How long have you been crying like this?",
+"Did everyone forget you? I'll light you a candle every year."
 ],
 "woman": [
 "I'm sorry nobody sat with you.",
 "I still talk to someone I buried. Do you hear us?",
-"No. You can't take one of us with you."
+"No. You can't take one of us with you.",
+"Would a lullaby help? I know a few.",
+"Oh, don't wail so. I'm listening now.",
+"Keep away from them. They're warm, and they're staying warm.",
+"Is it us you're cross with, or someone long gone?",
+"Show me where you're buried. I'll keep it tidy.",
+"I used to leave my door open for ghosts.",
+"Do you remember being happy? Try, for me."
 ]
 },
 "foes/Golems": {
 "man": [
 "Doesn't anybody ever let you sit down?",
 "They never tire, but you will. Tell me when you do.",
-"Go round them, dear. I'll keep them looking at me."
+"Go round them, dear. I'll keep them looking at me.",
+"Stop a moment. Nobody's going to scold you.",
+"You're not flattening anyone. Not one of them.",
+"I can't blame them. They were never allowed to say no.",
+"Couldn't we just rub the runes out gently?",
+"I made a little clay man once. I gave him a smile.",
+"If your arms get heavy, swap with me.",
+"Those hands could have built somebody a house."
 ],
 "woman": [
 "Does whoever made you say thank you?",
 "They say I never stop working. Look at you, though.",
-"You'll have to go round me. I won't budge."
+"You'll have to go round me. I won't budge.",
+"I wish I could read those runes. Is any of it kind?",
+"Somebody ought to have given you names.",
+"Do they even know we're alive? That's so sad.",
+"If one topples, don't be underneath it, loves.",
+"I do nearly anything I'm asked. I'd never do this.",
+"You can choose for yourselves, just this once. Try.",
+"Break them if you must. Don't be cruel about it."
 ]
 },
 "foes/Greenskins": {
 "man": [
 "Goodness, what a noise. Has anybody got a headache yet?",
 "You're enjoying this, aren't you? I'm afraid I'm not.",
-"Do watch out for your little goblins. They'll get trampled."
+"Do watch out for your little goblins. They'll get trampled.",
+"Could we just arm wrestle? Nobody need bleed.",
+"Do you look after your wounded? I do hope so.",
+"Don't let them rile you, dear. Stay by me.",
+"I never joined the other boys' fights. I held their coats.",
+"It isn't fun for everyone, you know.",
+"Would you stop, orcs, if somebody asked you nicely?",
+"Be as loud as you like. You shan't get past."
 ],
 "woman": [
 "You'll have sore throats by supper, the lot of you.",
 "I can't shout over that. Come closer, would you?",
-"My brother's mates wrestled like this. Somebody always cried."
+"My brother's mates wrestled like this. Somebody always cried.",
+"Does anybody ever cuddle you lot?",
+"You may fight me, orcs. You may not fight them.",
+"All this shouting makes me want to hide. I won't.",
+"Come to supper instead. I'd cook for every one of you.",
+"Somebody's going to lose a tooth. I do hate that.",
+"I could never hit somebody for fun. I'd feel sick all night.",
+"Couldn't you have a dance instead, orcs? I'd clap for you."
 ]
 },
 "foes/Inquisitors": {
 "man": [
 "Nobody here is wicked. I've had breakfast with them all.",
 "If you need somebody to blame, I'll do.",
-"It must be dreadful, trusting nobody at all."
+"It must be dreadful, trusting nobody at all.",
+"Do you lie awake, thinking of the ones you burned?",
+"I hope somebody's sitting with the ones you locked up.",
+"As a boy I took the blame, so others wouldn't be scolded.",
+"Is this what your god asked for? Truly?",
+"Ask me about them, inquisitor. I've only good things to say.",
+"I'm frightened of you. I still won't give you a name.",
+"It isn't too late to let your prisoners out, you know."
 ],
 "woman": [
 "You look worn out. When did you last laugh?",
 "They took our herb woman. She only cured coughs.",
-"I'd forgive you, if you'd only stop."
+"I'd forgive you, if you'd only stop.",
+"What are you so afraid of finding?",
+"I spoke up for an accused neighbour once. My voice shook.",
+"They think quiet girls are hiding something. I'm only shy.",
+"Does it make you happy, everyone being afraid of you?",
+"Hold your head up, dear. I know you're good.",
+"Did somebody frighten you with witches when you were small?",
+"If they arrest you, I'm coming too."
 ]
 },
 "foes/Insects": {
 "man": [
 "Do spiders frighten you? Take my arm, then.",
 "I can't even tread on a beetle. This is dreadful.",
-"Show me any bites afterwards, even the little ones."
+"Show me any bites afterwards, even the little ones.",
+"All those legs. I feel quite faint.",
+"At home I carry spiders outside. I wish I could now.",
+"Back to your nest, now. Go on, nobody's cross.",
+"Not their faces! Keep away from their faces!",
+"Do insects feel pain? I've never known. I do worry.",
+"Some of them are rather pretty, aren't they?",
+"Mind their feelers, loves. I think those are tender."
 ],
 "woman": [
 "Check your collars, everyone. Then check mine.",
 "I try to like everything. I'm trying very hard.",
-"Do they have young somewhere? Now I'm sorry for them."
+"Do they have young somewhere? Now I'm sorry for them.",
+"Take my hand. I'll stand on the side with the spiders.",
+"I used to rescue bees from the water barrel.",
+"Has anyone been stung before? Did you swell up?",
+"Sting me, if you have to. Not them.",
+"Don't squash any more of them than you must.",
+"If you dream of spiders tonight, come and wake me.",
+"Shoo. Oh, do shoo. I don't want to do this."
 ]
 },
 "foes/Mermen": {
 "man": [
 "Did we come too near your water? We're sorry.",
 "Doesn't the air dry out your poor scales?",
-"Nobody's getting dragged under. Hold on to me."
+"Nobody's getting dragged under. Hold on to me.",
+"Is something wrong in the sea? We might help.",
+"We didn't come to fish. Truly.",
+"Did somebody's net take one of yours? I'd be angry too.",
+"You must miss the sea when you're up here.",
+"I always threw the little fish back.",
+"You shan't drown anyone. I won't have it.",
+"If they get you soaked, come and sit by my fire."
 ],
 "woman": [
 "Is it cold, right down at the bottom?",
 "Salt stings in a cut. Be careful of those fins.",
-"You can't have them. The sea's got enough of ours."
+"You can't have them. The sea's got enough of ours.",
+"Do you sing to your babies, under the water?",
+"Swim home, loves. Nobody will follow you.",
+"Can everyone here swim? Stay near me if you can't.",
+"Such lovely scales. I do hope we don't spoil them.",
+"Hands off them, sea folk. I'm being serious.",
+"Do you ever save sailors? The drowning ones?",
+"Does any sunlight reach your home? I do hope so."
 ]
 },
 "foes/Plants": {
 "man": [
 "Thorn scratches go bad so quickly. I'll check everyone tonight.",
 "I talk to my seedlings. Would you listen too, flowers?",
-"Grab me, vines. I won't have you grabbing them."
+"Grab me, vines. I won't have you grabbing them.",
+"Would you settle, if I found you some good soil?",
+"Don't you dare squeeze anyone. Not even a little.",
+"Cut as little as you can. They might grow back kinder.",
+"If a vine has your arm, don't tug. I'm coming.",
+"I never thought a flower could frighten me.",
+"A flower that walks! I do wish it were gentle.",
+"Those thorns aren't touching you. I'll hold them back myself."
 ],
 "woman": [
 "If a thorn goes in, don't pull. Come to me.",
 "Are you hungry, is that it? Please don't bite them.",
-"I water the ones at home. I feel awful about this."
+"I water the ones at home. I feel awful about this.",
+"I press flowers in a book. I'd never press one alive.",
+"Does it sting when we cut you? I've always wondered.",
+"You only want some sun, don't you?",
+"No, you don't, vines. They need those arms and legs.",
+"I'd plant you somewhere quiet, away from everyone's feet.",
+"Stay in the middle, loves, where no vine can reach.",
+"Leave their roots in, won't you? Let them have another spring."
 ]
 },
 "foes/Skeletons": {
 "man": [
 "Are you all right? Walking bones frighten me a little too.",
 "Your war's over, soldiers. You did enough.",
-"They wanted me for a soldier once. I'd be bones too."
+"They wanted me for a soldier once. I'd be bones too.",
+"Be gentle with those bones. They were somebody.",
+"I keep thinking how young they might have been.",
+"Were you frightened, at the end?",
+"I'd like to stay behind and lay them all straight.",
+"Stay back, soldiers. I want this lot to grow old.",
+"I'm so afraid I'll break you, soldiers.",
+"Do your bones feel the cold? I'd light you a fire."
 ],
 "woman": [
 "Does it still hurt, being like that?",
 "You're not taking mine with you, poor soldiers. I won't have it.",
-"Somebody waited at home for each of them."
+"Somebody waited at home for each of them.",
+"I wish I knew all their names.",
+"Rattling bones give me such a chill. Are you warm enough?",
+"They don't mean it. They've just forgotten how to stop.",
+"Don't kick the bones about. Promise me, all of you.",
+"Behind me, dear. You're not ending up as bones.",
+"Did you have a favourite marching song, soldiers? I'd sing it.",
+"If they fall apart, loves, keep each one's bones together."
 ]
 },
 "foes/Slavers": {
 "man": [
 "Did somebody sell you too, once? Is that how it starts?",
 "No chains on my friends. No.",
-"Are you shaking? So am I. We'll still stop these slavers."
+"Are you shaking? So am I. We'll still stop these slavers.",
+"How do you sleep, hearing them cry?",
+"I never shout. I'd like to shout at you.",
+"Let them out first. Then I'll talk to you.",
+"Somebody is still looking for everyone you sold.",
+"I've never wanted to hit anyone. I do now.",
+"If you've ever been in chains, stand by me.",
+"You could free them all. I'd help you do it."
 ],
 "woman": [
 "I forgive most things. I can't forgive this.",
 "Who have you got locked up? Are they eating?",
-"A slaver called me sweet once. I still feel sick."
+"A slaver called me sweet once. I still feel sick.",
+"Don't you touch them. Don't you dare.",
+"Slavers look for trusting girls. I was lucky, I think.",
+"Hold hands. Nobody gets taken from us.",
+"Will you beg their pardon? Every single one?",
+"They don't belong to you. They never did.",
+"I want blankets ready, for anyone they've got locked up.",
+"I'm not leaving until every lock is open."
 ]
 },
 "foes/Slimes": {
 "man": [
 "If a slime swallows you, I'm climbing in to fetch you.",
 "I couldn't even salt a slug. Now look at me.",
-"I packed burn salve. Plenty for everyone."
+"I packed burn salve. Plenty for everyone.",
+"Have they swallowed anyone? We must get them out.",
+"Poor slimes. Nobody can ever hold you.",
+"Go the other way, would you? There's a good slime.",
+"How would I bandage a slime? I'd want to try.",
+"Not their feet! Keep off their feet!",
+"I kept frogspawn in a jar as a boy. I loved it.",
+"You'll have to burn through me first, slimes."
 ],
 "woman": [
 "If it touches you, tell me. Don't be brave about it.",
 "Is it in pain, do you think? It wobbles so.",
-"Burns take weeks to heal. Please, stand back from it."
+"Burns take weeks to heal. Please, stand back from it.",
+"Are you hungry, slimes, or just curious?",
+"Keep your hands well up, loves. Slime burns.",
+"Do slimes have mothers? I do hope so.",
+"I'm sure they don't mean to burn anyone.",
+"You're not swallowing anybody of mine.",
+"Everyone says ugh at slimes. I'd feel dreadful.",
+"Can you hear me, slimes? Wobble if you can."
 ]
 },
 "foes/Soldiers": {
 "man": [
 "Youngest soldiers, go to the back. Nobody will blame you.",
 "A sergeant sent me away for being soft. I was glad.",
-"So many soldiers. Are you frightened? Squeeze my arm."
+"So many soldiers. Are you frightened? Squeeze my arm.",
+"If a soldier gives up, leave them be.",
+"I'd be a poor soldier. I'd keep stopping for the wounded.",
+"Stop there, all of you. That's close enough.",
+"Don't let them cut you off, dear. I'd be frantic.",
+"Do your letters reach you, soldiers? I hope it's good news.",
+"I wish I could send every one of you on leave.",
+"If they march at us, loves, link arms with me."
 ],
 "woman": [
 "You could all just go home. I wouldn't tell.",
 "There are so many of them. Stand close to me.",
-"I always wonder who writes to their mothers."
+"I always wonder who writes to their mothers.",
+"Stand easy, loves. Isn't that what they say?",
+"I used to carry water out to soldiers on the march.",
+"You can't march over them. I'm in the way.",
+"Is it your first battle, any of you? I'm scared too.",
+"Whoever sent you should have come and talked to us.",
+"They're all somebody's sweethearts. I hate this.",
+"Girls like me wait at home for soldiers. I couldn't bear to."
 ]
 },
 "foes/Spirits": {
 "man": [
 "Nobody visits you any more, do they? I would, spirits.",
 "Speak softly, everyone. Old spirits startle so easily.",
-"I'll come back tomorrow, spirits, and say sorry properly."
+"I'll come back tomorrow, spirits, and say sorry properly.",
+"Have we forgotten something we used to do for you?",
+"We'll walk softly, spirits. We won't even snap a twig.",
+"Old ones, I'd listen all night, if you'd talk.",
+"Did you love this place very much?",
+"Were you having a good sleep, spirits? I feel dreadful.",
+"These are good souls, spirits. Watch over them, don't fight them.",
+"Harming a spirit would break my heart. Losing you would, too."
 ],
 "woman": [
 "Are you someone's grandmother? I'm sorry we woke you.",
 "Did we tread on something of yours? Please, tell us.",
-"I'd have brought flowers, if I'd known."
+"I'd have brought flowers, if I'd known.",
+"What can we put right? I'll start straight away.",
+"Do you know any of us? Look closely, spirits.",
+"Has someone been cutting down your trees?",
+"I hope my own ancestors are kinder than this.",
+"Scold us, then. But leave them standing.",
+"I thanked our stream every morning as a girl.",
+"Would you let us by, if we promised to take care?"
 ]
 },
 "foes/Tribesmen": {
 "man": [
 "You guard your tribe. I've got mine, right here.",
 "Such brave warriors. I wish we were on their side.",
-"Show me which ground is sacred. I'll walk round it."
+"Show me which ground is sacred. I'll walk round it.",
+"Who speaks for your tribe? I'd listen all day.",
+"Have you got old ones to keep safe back there?",
+"Don't mock their war cries, dear. They mean them.",
+"How do you say peace in your tongue? Teach me.",
+"If we win, nobody takes a thing from their tribe.",
+"I got lost as a boy. A tribe took me in.",
+"You're brave, all of you. You're still not touching them."
 ],
 "woman": [
 "Is this your home? I'd be upset too.",
 "They're frightened for their own people. So am I.",
-"Shout at me, if you must. Not at them."
+"Shout at me, if you must. Not at them.",
+"Did somebody take land from you before we came?",
+"I'd much rather bring you a gift than a fight.",
+"Leave their homes standing, loves. Promise me.",
+"Nobody call them savages. I won't have it.",
+"Does your tribe have a good healer? I could help.",
+"I'd love to sit at their fire and hear their stories.",
+"I know how it feels, strangers walking in without asking."
 ]
 },
 "foes/Vampires": {
 "man": [
 "Have my blood, vampires. I've plenty. Leave theirs alone.",
 "Do you miss the ones who grew old, vampires?",
-"Is it awful, being so thirsty all the time?"
+"Is it awful, being so thirsty all the time?",
+"Did somebody do this to you? Were you very young?",
+"Your hands must be like ice, vampires.",
+"Don't let them charm you, love. They don't mean it.",
+"I'd sit up nights with you, if you'd stop biting.",
+"I can't hate them. They didn't all choose it.",
+"No. Not their necks. Not a drop.",
+"Does it make you sad, biting somebody you like?"
 ],
 "woman": [
 "You're so pale. Are you well? No, stay there.",
 "Nobody bites my people. Not one of you.",
-"If one gets you, don't hide it. Show me the bite."
+"If one gets you, don't hide it. Show me the bite.",
+"Does it frighten you, living for ever?",
+"Couldn't you ask for blood? Somebody kind might say yes.",
+"Vampires like shy girls, in the stories. They can't have me.",
+"I'd make you a good broth, if you'd try it.",
+"Cover any little cut, loves. They'll smell it.",
+"If one bites me, don't you dare come close.",
+"They're so fast. I'm frightened I'll lose sight of you."
 ]
 },
 "foes/Zombies": {
 "man": [
 "If you see someone you knew, call me. I'll do it.",
 "I'll wash their faces when it's over. Somebody should.",
-"Is the smell too much? Lean on me a moment."
+"Is the smell too much? Lean on me a moment.",
+"Do you know where you're walking to?",
+"Let's be quick about it. They've suffered enough.",
+"Come and sit with me tonight, if you keep seeing them.",
+"Back, you poor souls. You shan't bite them.",
+"I helped dig graves one bad winter. I thought they'd rest.",
+"Whoever woke them up should be ashamed.",
+"I feel a bit sick. I'm not leaving you, though."
 ],
 "woman": [
 "Oh, your poor hands. Does it hurt to walk?",
 "They're slow, I know. Please don't take chances with them.",
-"I've nursed people who smelled worse. I'll manage."
+"I've nursed people who smelled worse. I'll manage.",
+"I'd like to comb their hair and lay them down.",
+"Somebody kissed them goodbye. I can't stop thinking of it.",
+"Tie something over your nose, loves. It helps.",
+"Slowly, you poor things. You'll come to bits.",
+"If I ever end up like this, be gentle with me.",
+"They don't disgust me. I just want to cry.",
+"Wash your hands well tonight, all of you."
 ]
 },
 "foes/Northern Jarldom": {
 "man": [
 "Does your jarl ask how you all are?",
 "Did the crossing make you sick, northerners? It always does me.",
-"Axes or no axes, nobody's touching my friends."
+"Axes or no axes, nobody's touching my friends.",
+"It's such a long way from home to die, northerners.",
+"Did you leave somebody at home, keeping the fire in?",
+"Mind their shields, dear. They'll shove you over.",
+"You needn't prove you're brave, northerners. I believe you.",
+"Is it all right to cry, up north? I do hope so.",
+"If you fall, I'll help carry you to your ship.",
+"Are your winters really so long? I'd worry about you all."
 ],
 "woman": [
 "Mind their axes. I can't stitch an arm back on.",
 "Are your fingers numb from rowing? Come and warm them instead.",
-"I'm told to be tougher, like northerners. I don't want to."
+"I'm told to be tougher, like northerners. I don't want to.",
+"I've always wanted to see the northern lights. Not like this.",
+"Who minds your farms while you're away fighting?",
+"You'll do the bleeding, not your jarl. Is that fair?",
+"Northern women seem so fearless. I'm shaking, but I'm staying.",
+"Stay close, loves. They'll try to break us apart.",
+"Not one axe near them, northerners. Not one.",
+"A northerner carved me a little bear. I still have it."
 ]
 },
 "foes/Western Kingdom": {
 "man": [
 "Who looks after your squires, knights, if you fall today?",
 "A knight once called me too gentle. I said thank you.",
-"I'll bow to knights. I won't step aside."
+"I'll bow to knights. I won't step aside.",
+"Archers, couldn't you aim over our heads?",
+"Do they let you cry, in the castle?",
+"You have my word, knights. Let us by, we'll go quietly.",
+"Keep low, dear. I can't stop every arrow.",
+"Didn't you swear to be kind, knights? I loved that part.",
+"You'd be no less a knight for sparing them.",
+"Archers scare me most. They're too far off to talk to."
 ],
 "woman": [
 "Good knights, where's the honour in hurting my people?",
 "Do your foot soldiers eat as well as your knights?",
-"Knights always offer to protect me. I'm busy protecting you."
+"Knights always offer to protect me. I'm busy protecting you.",
+"I do hope they've kept the horses out of this.",
+"Knights kneel to ladies. I'd rather they listened to me.",
+"I won't yield, knights. They're relying on me.",
+"Do you write home, archers? What do you say?",
+"A knight smiled at me when I was small. I never forgot.",
+"Do your fingers get sore, archers, from all that practice?",
+"I'd trust a knight with my life. Not with theirs."
 ]
 },
 "foes/Eastern Empire": {
 "man": [
 "Are you allowed to be frightened, guards? I am, a bit.",
 "I'd never pass the Empire's drill. I'd keep stopping to help.",
-"Does anyone say well done to you, guards? You're very good."
+"Does anyone say well done to you, guards? You're very good.",
+"When does your watch end? You must be aching.",
+"The Empire's guards never shout. I do like that.",
+"I think we'd have got on, guards, you and I.",
+"Slip out of line, if you'd like. I'd hide you.",
+"I'm not calm like you, guards. I'm not leaving, either.",
+"Not one step past me, guards. I do mean it.",
+"Did they scold you, when you got a step wrong?"
 ],
 "woman": [
 "They're so calm. My heart's going terribly fast.",
 "You can blink, you know. I won't tell your captain.",
-"Drilled or not, they aren't getting past me to you."
+"Drilled or not, they aren't getting past me to you.",
+"Is it tiring, holding everything in?",
+"I hope somebody hugs them when they're off watch.",
+"Has the Empire been good to you? I do hope so.",
+"Keep your perfect line away from them.",
+"I was told to hide my feelings too. I never learned.",
+"You've practised so hard, guards. I wish it were for dancing.",
+"Does your captain notice when one of you is poorly, guards?"
 ]
 },
 "foes/Southern Isles": {
 "man": [
 "Who waves you off, sailors? They'll want you back whole.",
 "Islanders hug everyone, even me. I'd rather have that today.",
-"No harpoon's reaching you. It'll have to go through me."
+"No harpoon's reaching you. It'll have to go through me.",
+"Do you get homesick, sailors? I would, leaving all that sun.",
+"I don't like those curved swords near you, dear.",
+"I nearly ran away to sea. I'd have missed everyone.",
+"Raid us if you must. You're not carrying anybody off.",
+"If a sailor goes down, give them some water.",
+"It feels wrong, fighting somebody so warm.",
+"You've such lovely big voices. Won't you use them kindly?"
 ],
 "woman": [
 "Such warm voices. I wish we'd met over supper.",
 "Salt stings in a cut. Who sees to your hands, sailors?",
-"If a harpoon hits you, don't pull it out. Call me."
+"If a harpoon hits you, don't pull it out. Call me.",
+"Which island's yours? Is it beautiful?",
+"Do you take presents home, when you've been away?",
+"If the sailors rush us, hold tight to me.",
+"I'd gladly sing with you, islanders. I don't want to fight.",
+"An island sailor winked at me. I blushed for a week.",
+"Are you warm enough here, islanders? It isn't like home.",
+"I wish you'd come to trade, islanders. I'd have made you welcome."
 ]
 },
 "foes/Wolfkin Tribes": {
 "man": [
 "They can hear your heart racing, wolfkin can. Breathe with me.",
 "Is everyone in your pack well, wolfkin? Truly?",
-"In a wolf pack, I'd be the one watching the cubs."
+"In a wolf pack, I'd be the one watching the cubs.",
+"Don't pull their tails, loves. It isn't kind.",
+"I don't want to make anybody's pack smaller.",
+"Is my voice soft enough for your ears, wolfkin?",
+"Wolfkin cubs used to climb all over me at market.",
+"Chase me, wolfkin. Let the others be.",
+"Do you all sleep in a heap? That must be lovely.",
+"Go and hunt somewhere else. You can't have these ones."
 ],
 "woman": [
 "If one of them falls, let the others fetch them.",
 "They'll go for the one who's alone. Stay by me.",
-"Growl at me all you want. I'm not moving."
+"Growl at me all you want. I'm not moving.",
+"I had a wolfkin neighbour. They always walked me home.",
+"They aren't animals, loves. Don't talk as if they were.",
+"You're not picking off a single one of mine, wolfkin.",
+"Does the whole pack grieve, when you lose one?",
+"When wolfkin howl, it makes me want to cry.",
+"Who waits for the slowest in your pack?",
+"Is it rude to say your tails are lovely?"
 ]
 },
 "foes/Catfolk Bazaar": {
 "man": [
 "Catfolk never believe me when I give things away.",
 "Cats are quick, love. Keep your back against mine.",
-"Sneak all you like, cats. I'm still in the way."
+"Sneak all you like, cats. I'm still in the way.",
+"Did somebody pay you for this? Was it worth it?",
+"What would it cost to make up with you, catfolk?",
+"You needn't steal from me. You could just ask.",
+"I gave a catfolk beggar my lunch. They bowed so nicely.",
+"Mind your sides, dear. Those knives are so thin.",
+"You can't buy me off, catfolk. I love this lot.",
+"I believe every sad story at the bazaar. I can't help it."
 ],
 "woman": [
 "My people aren't for bargaining. Not at any price.",
 "Their knives are so quick. Check yourselves for cuts, please.",
-"Your bazaar always overcharges me. I never minded. This, I mind."
+"Your bazaar always overcharges me. I never minded. This, I mind.",
+"Do you ever give each other presents, catfolk?",
+"I can't hear cats coming. Keep hold of my hand.",
+"If you owe somebody money, we could help you.",
+"A catfolk trader said I'm too trusting. I cried all evening.",
+"Do you curl up somewhere warm at night, catfolk?",
+"I'm easy to trick. I'm watching you very closely, catfolk.",
+"Careful of their tails. I'd hate to tread on one."
 ]
 },
 "foes/Elven Woods": {
 "man": [
 "We must seem so short-lived to you, elves. Be gentle.",
 "An elf once said I walk too loudly. I've practised since.",
-"Shoot at me, wardens. Not one arrow at them."
+"Shoot at me, wardens. Not one arrow at them.",
+"Do you remember your oldest trees as saplings, wardens?",
+"If we broke a rule of yours, I'd like to learn it.",
+"How many of your own have you buried, elves?",
+"You've so many years ahead. Don't lose them here.",
+"You shan't shoot them just for being clumsy.",
+"I cried when they felled the oak by our house.",
+"Can your druids heal? I'd love to learn from them."
 ],
 "woman": [
 "Did we hurt one of your trees? I'd be so sorry.",
 "I'm very young to you, I know. It's still no.",
-"You must be tired of strangers. We'll tread softly, I promise."
+"You must be tired of strangers. We'll tread softly, I promise.",
+"An elf showed me which herbs bring a fever down.",
+"Do you get fond of us, elves, and then we die?",
+"Behind me, dear. I'll listen for the bowstrings.",
+"Does it wear you out, being so proud?",
+"If an arrow finds you, lie still. I'll crawl to you.",
+"Don't be so cold to them, elves. They've good hearts.",
+"We may not matter to you, elves. They matter to me."
 ]
 },
 "foes/Dragon Throne": {
 "man": [
 "If your lord's unkind, guards, there's room at our fort.",
 "Is it lonely, guarding gold? It can't even talk to you.",
-"I'd not swap this squad for a dragon's hoard."
+"I'd not swap this squad for a dragon's hoard.",
+"Does your lord share any of that gold with you?",
+"Would your lord weep if you fell? I would.",
+"Did you choose your lord, or were you born to it?",
+"You're so strong, guards. You could be so gentle.",
+"I nursed a dragonkin through a fever. Such warm scales.",
+"You'll not lay a claw on them, guards.",
+"Do your scales itch when they're growing?"
 ],
 "woman": [
 "Do your horns ache in winter? I've always wondered.",
 "They're so big. Hold my hand until it starts.",
-"Have all the gold you like. These people are mine."
+"Have all the gold you like. These people are mine.",
+"When did your lord last let you see your families?",
+"I won't kneel to your lord while they're in danger.",
+"Were you teased about your horns, when you were small?",
+"If a dragonkin knocks you flat, roll towards me.",
+"A dragonkin carried me through a flood. I never thanked them.",
+"I'd be scared of a lord like that. Are you?",
+"No trampling them, guards. I'm standing right here."
 ]
 },
 "foes/Orc Horde": {
 "man": [
 "Do your throats get sore, orcs? Honey helps with that.",
 "They're only loud, love. Look at me, not the orcs.",
-"Have you orcs eaten today? You needn't take it from people."
+"Have you orcs eaten today? You needn't take it from people.",
+"Who taught you orcs to take, instead of asking?",
+"Strong arms like yours could help so many.",
+"No. You can't just take them.",
+"I was never the strong boy. I can still stand here.",
+"Do you ever give any of it back? Even a bit?",
+"Has nobody ever sung to you, orcs? I'd try.",
+"I don't hate orcs. I hate finding villages all empty."
 ],
 "woman": [
 "You needn't shout. I can hear you perfectly well.",
 "Take my purse, if you want. You can't take them.",
-"Orcs laugh when I stand in front. I don't mind."
+"Orcs laugh when I stand in front. I don't mind.",
+"That last village you robbed, was it all they had?",
+"You needn't be the strongest, orcs. You'd still be loved.",
+"Their shouting goes right through me. Hum with me, love.",
+"I hid from orcs as a girl. I'm not hiding now.",
+"Do the strong ones feed the weak ones, in your Horde?",
+"Not one of them, orcs. You can go without.",
+"An orc gave me their seat by the fire. So thoughtful."
 ]
 },
 "boss/Bandits": {

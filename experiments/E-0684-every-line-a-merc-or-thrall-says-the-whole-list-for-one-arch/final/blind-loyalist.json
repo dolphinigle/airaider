@@ -851,432 +851,936 @@
 "man": [
 "This road's closed to thieves. It's been decided.",
 "Bandits. Just say when.",
-"Hand back the loot. I don't do discussions."
+"Hand back the loot. I don't do discussions.",
+"Thieves, surrender to my commander. Not to me.",
+"Do we take prisoners today?",
+"Nobody tells them when to stop. That's awful.",
+"I'll take whichever bandit you point at.",
+"Say they're bandits and that's enough for me.",
+"I hope they've got a leader. Somebody should answer.",
+"Ready for robbers."
 ],
 "woman": [
 "Join you robbers? And leave my company? Never!",
 "Do you want the loot brought back?",
-"Do I tie the robbers up, or worse?"
+"Do I tie the robbers up, or worse?",
+"Who told you to rob people? Nobody?",
+"I couldn't live like that, deciding everything myself.",
+"Bandits, you'll answer to my commander.",
+"Say go, and this road's clear.",
+"If they give up, I'll wait for your word.",
+"My old sergeant hated robbers. So I do too.",
+"Do their victims get everything back, or just some?"
 ]
 },
 "foes/Beasts": {
 "man": [
 "Which animal do I take?",
 "Even a pack follows somebody. Good for them.",
-"If they charge, I'm not moving. Unless you say."
+"If they charge, I'm not moving. Unless you say.",
+"Whistle if you want me back from the pack.",
+"No hunting for sport. You said fight, so I'll fight.",
+"Down! Down, I said! They don't obey at all.",
+"Beasts ahead. Waiting on you.",
+"I like animals. I like being told more.",
+"Nobody breaks the line for a growl.",
+"Bitten or not, I'm staying where you put me."
 ],
 "woman": [
 "Wolves or bears, my orders are the same.",
 "If they run, do we chase them?",
-"Keep the beasts off you. Understood."
+"Keep the beasts off you. Understood.",
+"Say the word and I'll run at them.",
+"Do we scare them off or finish them?",
+"Poor things. Still, you've decided.",
+"Nobody climbs a tree unless we're told to!",
+"Claws. Fine. Where do I stand?",
+"Walk, don't run. Running sets them off. Sergeant's advice.",
+"Nobody feeds them, pets them or names them. Agreed?"
 ]
 },
 "foes/Celestials": {
 "man": [
 "Heaven's wrong about you. I'm certain.",
 "Go home, angels. I've picked my side.",
-"Do I aim for the wings? Your choice."
+"Do I aim for the wings? Your choice.",
+"Say we fight heaven, and we fight heaven.",
+"I said my prayers. Then I asked you.",
+"Heaven never gave me a job. You did.",
+"Angels. Yes. Even angels.",
+"I'll look straight into that light for you.",
+"Show me your orders, angels! Written down!",
+"I feel wicked, squaring up to angels. It'll pass."
 ],
 "woman": [
 "Should I kneel to them? Only if you say.",
 "You've never even met my commander, angel!",
-"Our old priest would faint. I'm still going."
+"Our old priest would faint. I'm still going.",
+"Wings or no wings, I'm with my commander.",
+"I thought I'd be frightened of angels. You're here.",
+"Take your judgement back upstairs!",
+"If they fly, do I wait below?",
+"I used to pray for somebody to follow. Found them.",
+"Against heaven? At once.",
+"They look so certain. I know that feeling."
 ]
 },
 "foes/Constructs": {
 "man": [
 "Break the machines. Understood.",
 "They go where they're pointed. I respect that.",
-"Nobody has to wind me up, clockwork."
+"Nobody has to wind me up, clockwork.",
+"Where do I hit metal? Tell me once.",
+"I'd like to meet whoever gives them instructions.",
+"It won't tire. Neither will I, if you say.",
+"Stop, machine! No? Then I'm coming.",
+"Dent them. Yes.",
+"They can't be proud of who they serve. I am.",
+"I'll be the last one standing, if that's wanted."
 ],
 "woman": [
 "I get teased for being clockwork. I don't mind.",
 "Smash every cog. Yes.",
-"Do you want any of the pieces kept?"
+"Do you want any of the pieces kept?",
+"They never get thanked. You always thank me.",
+"Metal doesn't worry me. Disappointing you does.",
+"Scrap by sundown, if that's what you want.",
+"I'd march beside one quite happily. Not today.",
+"They can't choose to be loyal. I did.",
+"I hope somebody's proud of me. Nobody's proud of those.",
+"If one still twitches, do I hit it again?"
 ]
 },
 "foes/Cultists": {
 "man": [
 "Don't preach. I've already got somebody to follow.",
 "Which robe do I go for?",
-"Pray all you like. We've got a plan."
+"Pray all you like. We've got a plan.",
+"You picked the wrong one to follow, cultists.",
+"Does your god even know your names? Mine does.",
+"I don't need it explained. They're to be stopped.",
+"Say when, and the praying stops.",
+"They'd die for theirs. I'd do the same for you.",
+"Do we burn their books after?",
+"Curse me if you like. I've still got my instructions."
 ],
 "woman": [
 "Do you want any cultists left for questioning?",
 "They serve something wicked. I never have.",
-"Stop staring, cultists. You won't convert me."
+"Stop staring, cultists. You won't convert me.",
+"I nearly joined a temple. Then I met you.",
+"Does your master ever come out and fight beside you?",
+"Blind faith? Me? I've seen my commander.",
+"Shall I shut them up first?",
+"Curse my commander and I'll come for you first!",
+"Silence them. Understood.",
+"People say I'd fit in there. They're wrong."
 ]
 },
 "foes/Demons": {
 "man": [
 "Horns and all? Yes. Going.",
 "The biggest demon's mine, if you say so.",
-"Push, you brutes! I was put here. I'm staying."
+"Push, you brutes! I was put here. I'm staying.",
+"Say stand, and no demon shifts me.",
+"Shout all you want, demon. I only hear my commander.",
+"Brutes. At once.",
+"Nobody steps back till we're told!",
+"I've had sergeants louder than that one.",
+"Strong, are they? You still picked me. Thank you.",
+"I was picked last as a boy. Not for demons."
 ],
 "woman": [
 "Put me where the demons hit hardest.",
 "Back below, brutes! You're not wanted here!",
-"Hold against demons. Yes. Holding."
+"Hold against demons. Yes. Holding.",
+"Let them charge. I've got my spot.",
+"They want blood. I only want to do this properly.",
+"You think we can beat demons, so I do too.",
+"Shall I draw them away from the others?",
+"Say jump on its back and I'll jump.",
+"Is there a line you don't want them crossing?",
+"I'll be bruised all over tomorrow. Worth it, for you."
 ]
 },
 "foes/Devils": {
 "man": [
 "Is that devil lying? Just nod.",
 "No bargains. I'm spoken for.",
-"Don't offer me choices, devil. I hate choosing."
+"Don't offer me choices, devil. I hate choosing.",
+"Tell me when the talking's over.",
+"They're very polite. Should I be polite back?",
+"Say the word and I'll tear up their contracts.",
+"Save your breath, devil. I don't make the decisions.",
+"I signed up once. I'm not signing anything else.",
+"Can I put my fingers in my ears, or is that rude?",
+"Clever talk makes me sleepy. Is it time yet?"
 ],
 "woman": [
 "Can I hit them while they're talking?",
 "Better pay, devil? I've turned that down before.",
-"Stop smiling at me, devil. I'm working."
+"Stop smiling at me, devil. I'm working.",
+"Small print makes me dizzy. Just let me charge.",
+"I served somebody false once. I didn't see it.",
+"If I seem tempted, shout my name.",
+"Do we have to hear them out?",
+"Ask me anything, devil. The answer's still no.",
+"You want me to doubt. I don't know how.",
+"I don't read contracts. I only read the duty list."
 ]
 },
 "foes/Dragons": {
 "man": [
 "Through the fire? Understood.",
 "You chose dragons, so it's dragons. Good.",
-"Do I take the dragon or the little ones?"
+"Do I take the dragon or the little ones?",
+"Burn me if you can, dragon. I'm not leaving.",
+"I'd walk down its throat if you asked.",
+"Do you want the head brought home?",
+"I'm sweating already. Send me anyway.",
+"They said only fools fight dragons. They don't know you.",
+"Shout if my back's on fire. I won't look round.",
+"I'll go in by the teeth, if that's the plan."
 ],
 "woman": [
 "Fire scares me. Letting you down scares me more.",
 "If it flies off, do we wait?",
-"It's a dragon. Tell me I can."
+"It's a dragon. Tell me I can.",
+"Nobody scatters until we're told to scatter!",
+"Those little servants are brave. I'd be one too.",
+"Where do you want me when the fire comes?",
+"Singed is fine. Sent home isn't.",
+"Is there a soft bit? Point and I'll stab.",
+"Dragons. Yes. Now?",
+"I'd have run, on my own. Not with you."
 ]
 },
 "foes/Eldritch": {
 "man": [
 "I can't think near it. Luckily I needn't.",
 "That thing makes no sense. You always do.",
-"My head hurts. Tell me left or right."
+"My head hurts. Tell me left or right.",
+"It's whispering. I don't take instructions from that.",
+"Eyes shut. Just steer me.",
+"If I turn on you, have me tied up.",
+"Whatever that is. Going.",
+"Do I hit the middle, or the wobbly bits?",
+"It wants me to wonder about things. I won't.",
+"I'll forget this by morning, if you'd like me to."
 ],
 "woman": [
 "Something's in my head. It isn't your voice.",
 "My mind's slipping. Tell me the plan again.",
-"So many eyes. I'll only look at you."
+"So many eyes. I'll only look at you.",
+"It wants me to come closer. Do you?",
+"I've forgotten my own birthday. I haven't forgotten you.",
+"Nobody look up until we're told!",
+"Nobody sent for you, thing! Go back!",
+"You don't look worried. Then I won't either.",
+"My old drill count helps. One, two. One, two.",
+"If it makes me say something disloyal, I don't mean it."
 ]
 },
 "foes/Ensorcelled thralls": {
 "man": [
 "Nobody had to enchant me. I volunteered.",
 "Do we spare them? Just say.",
-"Whoever's commanding you is wrong. Stop!"
+"Whoever's commanding you is wrong. Stop!",
+"Flat of the blade, or the edge? You decide.",
+"Lay down your arms! Please. That's a command.",
+"I'd hate to serve somebody I hadn't chosen.",
+"Hold them down gently. Understood.",
+"Enchanter! Come out and lead them yourself!",
+"Don't blame them. They were only told to.",
+"If I'm taken like that, stop me."
 ],
 "woman": [
 "Wake up! That enchanter isn't your commander!",
 "Do I look like that to people? Surely not.",
-"Find the enchanter. Yes. Gladly."
+"Find the enchanter. Yes. Gladly.",
+"That's not loyalty, what's been done to them.",
+"Tell me how hard I may hit.",
+"They look so lost. Somebody should give them leave.",
+"I don't like this one. I'll still do it.",
+"Spare who we can. Yes.",
+"Once they're free, will you look after them?",
+"Should I take their weapons first, and be gentle after?"
 ]
 },
 "foes/Fae": {
 "man": [
 "If they copy your voice, how will I know?",
 "No games, fairies. I've got instructions.",
-"Your court has no say over me."
+"Your court has no say over me.",
+"Fairy, I don't dance unless I'm told to.",
+"No riddles! Give me a plain command any day.",
+"Do fairies count as soldiers? Do I salute?",
+"If I wander off, they've tricked me. Fetch me.",
+"You're cruel to your own servants, fairies. I've heard.",
+"They change their minds all day. It'd kill me.",
+"Don't play with my commander! Play with me!"
 ],
 "woman": [
 "Not one of you outshines my commander, fairy.",
 "I was always bad at games. Can we fight?",
-"Pretty things. Do I still hit them? Yes?"
+"Pretty things. Do I still hit them? Yes?",
+"I'll believe what you tell me, not my eyes.",
+"I loved fairy stories. Shall I forget them now?",
+"Fairies, you can't trick me. I don't wonder about things.",
+"Is this a game or a fight? You say.",
+"They'd laugh at me for asking permission. Let them.",
+"No dancing. Understood.",
+"If they offer a wish, I'll hand it to you."
 ]
 },
 "foes/Gargoyles": {
 "man": [
 "Smash the statues. Got it.",
 "I've done guard duty stiller than you, gargoyle.",
-"It's solid stone. I'll hit until you say stop."
+"It's solid stone. I'll hit until you say stop.",
+"Back on your ledge! That's a command!",
+"Who woke them? They were doing so well.",
+"Shall I go for the wings or the face?",
+"Stone can't frighten me while you're watching.",
+"Chip away. Yes.",
+"I'll break my arm on it, if you need that.",
+"Tell me they're not holy. Then I'll hit them."
 ],
 "woman": [
 "Shame on you, gargoyle! You had a post!",
 "Hitting stone hurts. You won't hear me complain.",
-"Stone, is it? Fine. Going in."
+"Stone, is it? Fine. Going in.",
+"Stand still, gargoyle! It's all you were asked!",
+"Hundreds of years on watch. I do admire that.",
+"Do we leave any standing?",
+"I'll tire before the stone does. I'll go on anyway.",
+"Say they'll break, and I'll believe it.",
+"I once stood in the rain till somebody dismissed me.",
+"Give me the heaviest one. I won't let you down."
 ]
 },
 "foes/Ghosts": {
 "man": [
 "Dismissed, the lot of you! Go and rest.",
 "Wail away. I'm not leaving my post.",
-"If I die, I'll still report to you."
+"If I die, I'll still report to you.",
+"Can steel hurt a ghost? I'll find out for you.",
+"Ghosts. At once.",
+"It went cold. I'm staying beside you.",
+"Spirits of the dead, make way for my commander!",
+"Nobody faint. We haven't got permission.",
+"Who were you serving when you died, ghost?",
+"Do we bury their bones afterwards?"
 ],
 "woman": [
 "Ghosts? Really? Sorry. Yes. Going.",
 "Ghosts frightened me as a girl. Not today.",
-"They're wailing. Do we let them finish?"
+"They're wailing. Do we let them finish?",
+"If one passes through me, I'll still hold the line.",
+"I'd haunt the fort gate, if you'd let me.",
+"They look lost without somebody to lead them.",
+"Send me in first. I'll say if it hurts.",
+"The dead as well? Understood.",
+"I'd come back too, if I'd left a job unfinished.",
+"Shall I read them their names, if we find the graves?"
 ]
 },
 "foes/Golems": {
 "man": [
 "It does as it's bid. I can't dislike that.",
 "Who's commanding that golem? Not us? Pity.",
-"Knock the big one down. Consider it done."
+"Knock the big one down. Consider it done.",
+"Where do the runes go? Shall I scratch them out?",
+"It'll step on me. Say go anyway.",
+"Clay, stone, iron. All the same to me.",
+"Nobody get under its feet without permission!",
+"Do we find its maker next?",
+"If it falls on me, count that as a win.",
+"Nobody praises a golem. I'd miss that terribly."
 ],
 "woman": [
 "Could we make it obey you instead?",
 "Golem! Halt! ...Worth trying.",
-"Its maker isn't half as clever as you."
+"Its maker isn't half as clever as you.",
+"People call me a golem. I do sleep, though.",
+"You need it toppled? Then it'll topple.",
+"I'd carry you out if it came to that.",
+"Aim me at a knee.",
+"It can't even wonder if it's serving somebody good.",
+"I'll go at it until you call me off.",
+"Doesn't it ever get a day's leave?"
 ]
 },
 "foes/Greenskins": {
 "man": [
 "Quiet, goblins! I'm listening for the signal!",
 "Orcs or goblins? Both? Both.",
-"Laugh at me, orc. Never at my commander."
+"Laugh at me, orc. Never at my commander.",
+"Nobody answers their insults until the commander does!",
+"Orcs follow whoever's strongest. You'd have them by supper.",
+"Which one's the chief? I'll bring them to you.",
+"Shout your worst, goblins. I've been drilled by worse.",
+"I don't enjoy fighting. I enjoy being useful.",
+"They never wait for a signal. Makes me itch.",
+"Form up! Let's show that mob some discipline!"
 ],
 "woman": [
 "They fight for fun. I'm here for you.",
 "What a racket. Wave when you want me.",
-"How many goblins do you want me to take?"
+"How many goblins do you want me to take?",
+"No goblin gets near you. I've decided... if that's allowed.",
+"Get in a line, you horrible lot!",
+"Is it a charge, or do we let them come?",
+"My sergeant made me shout louder than that.",
+"Loud doesn't scare me. Being left behind would.",
+"Green ones. Going.",
+"Hit me, orc! I'm not moving for you!"
 ]
 },
 "foes/Inquisitors": {
 "man": [
 "Guilty? Then so am I. Gladly.",
 "Nobody judges my commander. Nobody.",
-"You'll get no names from me, inquisitor."
+"You'll get no names from me, inquisitor.",
+"If they arrest you, they arrest me too.",
+"Should I swear an oath? I've only got the one.",
+"Blame me for all of it. I carried it out.",
+"Inquisitors. Without hesitation.",
+"I used to salute people like them. Not now.",
+"They never doubt themselves. I only never doubt you.",
+"Do we let any go back and report?"
 ],
 "woman": [
 "They want a confession. Do I say anything?",
 "I've obeyed every order, inquisitor. I'm proud of it.",
-"How dare you! We've done nothing wrong!"
+"How dare you! We've done nothing wrong!",
+"Accuse me all day. Leave my commander's name alone.",
+"Witch hunters. Understood.",
+"I'd sit through any trial for you.",
+"Who gave you leave to judge us?",
+"My old captain feared the inquisition. You don't. Good.",
+"You're holy? Then behave like it, inquisitors!",
+"Do you want their papers burned or brought?"
 ]
 },
 "foes/Insects": {
 "man": [
 "If one crawls on me, do I move?",
 "Squash them all. Understood.",
-"I hate bugs. Doesn't matter. Say go."
+"I hate bugs. Doesn't matter. Say go.",
+"Even ants have a queen. I've got you.",
+"So many legs. Which ones first?",
+"Spiders. Fine. Spiders.",
+"Nobody swats anything until the signal!",
+"If I'm webbed up, carry on without me.",
+"I'll check your tent for small ones tonight.",
+"Do they bite or sting? No matter. Send me."
 ],
 "woman": [
 "Pick me a small one? No? Fine.",
 "Don't scream. Don't scream. Yes, going.",
-"If there are eggs, do we smash those?"
+"If there are eggs, do we smash those?",
+"Worker bees would understand me. These don't look friendly.",
+"I slept in a barn full of spiders, on command.",
+"Crush them. Gladly.",
+"You're not scared of bugs? Then I'm finished being scared.",
+"Permission to shudder first?",
+"Should I stamp, or is that what wakes the rest?",
+"I shared a bunk with fleas. Nobody heard a word."
 ]
 },
 "foes/Mermen": {
 "man": [
 "Swim off! You haven't got permission!",
 "Fish folk. How many do you need beaten?",
-"The sea doesn't command me."
+"The sea doesn't command me.",
+"I can't swim. Send me in anyway.",
+"Do they understand us? Shall I shout slower?",
+"Mermen. Yes. Now?",
+"If they drag me under, I'll hold my breath.",
+"Scales are slippery. I'll grip harder.",
+"Nobody follows them into the water without permission!",
+"I'd have drowned for my last captain. You're better."
 ],
 "woman": [
 "If we capture one, does it need water?",
 "Fins or feet, they stop here.",
-"Years as a deckhand, and never a merman."
+"Years as a deckhand, and never a merman.",
+"You'd look after us better than any sea king.",
+"Point me at the one giving the signals.",
+"Back to the deep! My commander won't say it twice!",
+"Net them or fight them? Your choice.",
+"I was seasick for a month. I never complained.",
+"Wet boots. Doesn't matter. Going.",
+"Fish folk. Understood."
 ]
 },
 "foes/Plants": {
 "man": [
 "Roots and all?",
 "Thorns. Straight through, then.",
-"Do we burn them or chop them?"
+"Do we burn them or chop them?",
+"If a vine gets me, cut where you like.",
+"Plants shouldn't walk. Put them back? Yes.",
+"Which is the main root? Point.",
+"I dug ditches for a year. This is easier.",
+"I'd stand in nettles all night for you.",
+"Nobody sniff the flowers! Not without permission!",
+"A plant can't even salute. I don't trust it."
 ],
 "woman": [
 "You want these thorns gone. They'll be gone.",
 "Weeding, then. Understood.",
-"Even the flowers bite? Orders haven't changed."
+"Even the flowers bite? Orders haven't changed.",
+"Green things grow where they please. I never could.",
+"Scratches heal. Letting you down wouldn't.",
+"Stop growing! That's a command!",
+"I liked gardens. I'll stop, if you want.",
+"Leaves, stems, everything. Yes.",
+"If it swallows my arm, I've got another for you.",
+"I'll hold still if one grabs me. You do the cutting."
 ]
 },
 "foes/Skeletons": {
 "man": [
 "Would you still want me, as bones?",
 "I hope their general was worth it.",
-"Smash them small. Yes. Smashing."
+"Smash them small. Yes. Smashing.",
+"I hope I last that long in your service.",
+"Fall out, bones! You're dismissed with honour!",
+"Should I salute them before or after?",
+"Skeletons. At once.",
+"No flesh, no pay, and they turned up. Good soldiers.",
+"If they get up again, I'll hit them again.",
+"They scare me a little. Don't put it in reports."
 ],
 "woman": [
 "Who gave you your last order, bones?",
 "Still at their posts. I understand them.",
-"Nobody ever dismissed them. That's cruel."
+"Nobody ever dismissed them. That's cruel.",
+"Did your captain ever come back for you?",
+"Break the legs first? Or the arms?",
+"Dead soldiers. Understood.",
+"Can we bury them under their own flag?",
+"They rattle. I won't. Watch me.",
+"I hope they can't feel this. Can they?",
+"They've even lost their faces, and still they turned up."
 ]
 },
 "foes/Slavers": {
 "man": [
 "On your knees, slavers!",
 "I didn't need telling to hate these.",
-"They joke I'd obey anyone. Not you, slaver."
+"They joke I'd obey anyone. Not you, slaver.",
+"Slavers. Please say now.",
+"You'd never sell one of us. I know that.",
+"Hand over the keys, slaver! My commander's waiting!",
+"Let me go first. Just this once. Please.",
+"Burn their ledgers. May I do that bit?",
+"I've never begged for a job before. Give me this one.",
+"They call that obedience? It's only fear."
 ],
 "woman": [
 "I chose who I follow. Nobody chooses slavers.",
 "No slaver gets away. Understood.",
-"How dare they give anybody orders?"
+"How dare they give anybody orders?",
+"Say no mercy and there won't be any.",
+"Chains. I'm shaking. I'm ready.",
+"Can the people they caught come back with us?",
+"Following you feels nothing like chains.",
+"Do we march them to a judge, or finish it here?",
+"I've said yes all my life. Never to your sort.",
+"Find out who buys from them. Then send me there."
 ]
 },
 "foes/Slimes": {
 "man": [
 "Hit the slime where? You choose.",
 "Scrape it off me later. Carry on.",
-"I'd sooner fight something with a chief."
+"I'd sooner fight something with a chief.",
+"Does it have a front? I'd like to face it.",
+"If it eats my boots, I'll go barefoot.",
+"Slime. Yes. Wading in.",
+"It just oozes about. No purpose. Poor thing.",
+"I've cleaned latrines on command. I can do this.",
+"Stop spreading! Stay in one place!",
+"My stomach's turning. The rest of me's ready."
 ],
 "woman": [
 "Into the slime? Say so and I'll go.",
 "It burns. Noted. Still going.",
-"Nobody's in charge of that slime. Horrible."
+"Nobody's in charge of that slime. Horrible.",
+"If I get stuck, use me as a step.",
+"Spit that out, slime! It belongs to the company!",
+"How do I know when it's dead? You'll say.",
+"I'd rather have somebody who shouts back at me.",
+"Jelly. Fine. Going.",
+"It can't be reasoned with. I never reason anyway.",
+"My sword might melt. May I have another, afterwards?"
 ]
 },
 "foes/Soldiers": {
 "man": [
 "Drill time. I still wake up for it.",
 "Which of you soldiers doubts our chief? Speak up!",
-"You say left, I go left. Beat that, soldiers."
+"You say left, I go left. Beat that, soldiers.",
+"Good drill. I'd have been happy there, before you.",
+"Soldiers! Your officer's wrong and mine isn't!",
+"Shall I go for whoever's shouting the commands?",
+"They're only doing as they're bid. So am I.",
+"If I know any of them, it won't matter.",
+"Would they let us surrender? Not that you would.",
+"I left the ranks for you. I've never missed them."
 ],
 "woman": [
 "I was offered soldiers of my own. No, thanks.",
 "Lovely ranks. Wrong orders, though.",
-"Break their ranks. Yes. Breaking them."
+"Break their ranks. Yes. Breaking them.",
+"Nobody here breaks before they do!",
+"Take the flag first? I'd like to bring you it.",
+"Surrender to my commander, soldiers! You'll be treated well!",
+"They march better than us. We've got you, though.",
+"I know that stance. I stood like that for years.",
+"Orders are orders, soldiers. I'm sorry for yours.",
+"Front rank. Mine. Yes."
 ]
 },
 "foes/Spirits": {
 "man": [
 "Goosebumps. Never mind them. Say when.",
 "You'd like who I follow, old ones.",
-"Are there any spirits you want spared?"
+"Are there any spirits you want spared?",
+"If my ancestors are there, they'll see me obey.",
+"Should I leave an offering, or draw?",
+"Spirits. Yes. Respectfully.",
+"If we're cursed for this, curse me alone.",
+"Nobody apologises to the trees until we've finished!",
+"Show me which tree not to hit.",
+"My grandfather served one lord all his life. He'd understand."
 ],
 "woman": [
 "Scold me later, ancestors. I'm under orders.",
 "Can we hit spirits? You must think so.",
-"Spirits or not, we're going in."
+"Spirits or not, we're going in.",
+"My grandmother left them bread. I'll leave them alone afterwards.",
+"Ancient or not, you don't outrank my commander.",
+"Forgive me, old ones. I've given my word.",
+"Wild spirits. Understood.",
+"Be angry with me, spirits! I'm the one fighting!",
+"Which one leads them? The oldest?",
+"I'd guard a forest forever, if you posted me there."
 ]
 },
 "foes/Tribesmen": {
 "man": [
 "Drive them back? How far?",
 "My village wanted me for chief. I hid.",
-"Do you all vote, tribesmen? Sounds exhausting."
+"Do you all vote, tribesmen? Sounds exhausting.",
+"Would your chief talk to mine first?",
+"Tribesmen. Yes. Moving.",
+"Leave their camp standing, or flatten it?",
+"They know every bush here. I only know you.",
+"Nobody crosses their line until the signal!",
+"I do feel for them. It won't slow me.",
+"Do their drums mean yes or no?"
 ],
 "woman": [
 "If you sent us, it isn't their land.",
 "Go home, tribesmen. We've been sent.",
-"Living wild? I'd hate that."
+"Living wild? I'd hate that.",
+"A whole tribe behind one chief. I understand that.",
+"If they've got elders, do we let them pass?",
+"Wild or not, they'll respect you by tonight.",
+"War paint. Fine. Ready.",
+"I'd hate to lose our fort like this.",
+"Do we leave them their hunting grounds, at least?",
+"I've got no quarrel with them. I don't need one."
 ]
 },
 "foes/Vampires": {
 "man": [
 "Tell me not to look, and I won't.",
 "Bite me, vampire. I still won't serve you.",
-"If I go pale, tell me to sit."
+"If I go pale, tell me to sit.",
+"My blood's promised to this company, vampire.",
+"Stake, fire or steel? I'll use whichever you like.",
+"They talk so smoothly. I prefer a plain command.",
+"Do they really need inviting in? Don't invite them.",
+"I wouldn't change sides for a thousand years of life.",
+"Do I knock the teeth out, or is that cruel?",
+"Nobody follows a lovely voice! Only the one we know!"
 ],
 "woman": [
 "Centuries with nobody to answer to. Awful.",
 "Vampires are quick. Give me the word early.",
-"Don't whisper at me, vampire. I've got orders."
+"Don't whisper at me, vampire. I've got orders.",
+"Those servants you bite never chose you.",
+"If I start calling them master, hit me.",
+"Should we wait for daylight, or go now?",
+"Fangs. Yes. Going.",
+"I can't match their speed. I won't back off, either.",
+"Which is the eldest? The others might give up after.",
+"You could have my blood, if you ever needed it. They can't."
 ]
 },
 "foes/Zombies": {
 "man": [
 "Heads or legs? You pick.",
 "Tell me it's not catching. I'll believe you.",
-"Need somebody downwind of them? I'll do it."
+"Need somebody downwind of them? I'll do it.",
+"Halt, you dead! They never listen.",
+"If I rise again, I hope I walk to you.",
+"Zombies. Steady. Ready.",
+"One of them might've been a soldier. I'll be respectful.",
+"Slow march, all of them. No sergeant, though.",
+"I'm going to be sick. Then I'm going in.",
+"How close do I let them get?"
 ],
 "woman": [
 "They just wander. Nobody gave them anywhere to go.",
 "Put the dead down. Yes. Going.",
-"The smell's bad. The order's clear."
+"The smell's bad. The order's clear.",
+"If I turn, you do it, please. Nobody else.",
+"Lie down! By my commander's word, lie down!",
+"I'll stand here till the last one drops.",
+"They don't stop for anything. Neither do I, for you.",
+"Shall I lead them away from you?",
+"Are we allowed to feel sorry for zombies?",
+"I did burial duty once. I didn't complain then either."
 ]
 },
 "foes/Northern Jarldom": {
 "man": [
 "Over their shields, or under? Tell me.",
 "I wouldn't swap you for any jarl.",
-"Swing your axes. I've been told to stay."
+"Swing your axes. I've been told to stay.",
+"Do we want their longships whole?",
+"They swear oaths on rings. I'd do that for you.",
+"I was posted somewhere cold once. I never left it.",
+"If your jarl ran, would you still fight? I would.",
+"Lock together! Show those northerners a proper line!",
+"Will you drink with them after, if they yield?",
+"Axes worry me. You don't look worried. Good."
 ],
 "woman": [
 "Round shields. Break them? Breaking them.",
 "I'd live up north, if you sent me.",
-"One word against ours, northerner. Just one."
+"One word against ours, northerner. Just one.",
+"They sing about their chiefs. Somebody should sing about you.",
+"Which of them speaks for the jarl? I'll start there.",
+"They die for a good story. I'd do it unheard.",
+"I'll take an axe for you. Just one, hopefully.",
+"Northern steel. Fine. Forward?",
+"Put up your shields! My commander's being patient!",
+"I want to bring you a shield from this."
 ]
 },
 "foes/Western Kingdom": {
 "man": [
 "Do we bow to knights? No? Good.",
 "Other boys played knight. I played squire.",
-"Mind your tongue, knight. That's my chief."
+"Mind your tongue, knight. That's my chief.",
+"I'd polish armour all my life for you.",
+"Knights. Yes. Gladly.",
+"My father would've cheered for them. I won't.",
+"You haven't got a title. You don't need one.",
+"Do we take their banner, or leave them that?",
+"Call us hired swords, knights. I was hired by the best.",
+"If one offers me their sword, do I take it?"
 ],
 "woman": [
 "They said I'd make a knight. I'd rather follow.",
 "Keep your king, knights. I've picked mine.",
-"Everybody has a rank there. How restful."
+"Everybody has a rank there. How restful.",
+"Would your king know your face, soldier?",
+"I learned to curtsy to knights. I'm out of practice.",
+"Should I let them finish the challenge?",
+"I never took a vow. I simply turned up daily.",
+"Castles and banners. I'd sooner have our fort.",
+"Western soldiers. Understood.",
+"You'd make a better king than theirs."
 ]
 },
 "foes/Eastern Empire": {
 "man": [
 "Nobody's fidgeting over there. No fidgeting here, either.",
 "Do they ever ask why? Me neither.",
-"Stay calm, you said. I'm calm."
+"Stay calm, you said. I'm calm.",
+"Guards of the Empire, your emperor's far away. Yield!",
+"I'd like you to see me stand like that.",
+"Where's their weak spot? You'll have found it.",
+"Imperial guards. Steady.",
+"They frighten me. They're me, with better training.",
+"Do we wait for them to move first?",
+"I'd swap drill secrets with them, if you allowed it."
 ],
 "woman": [
 "I've practised being that still. Evenings, mostly.",
 "Good guards. Pity they're not yours.",
-"Drilled every day? Lucky Empire."
+"Drilled every day? Lucky Empire.",
+"Calm faces. Mine's calm too. I hope.",
+"One of us slips and they'll see. Nobody slip.",
+"I don't want an empire. This squad's plenty.",
+"Empire or not. Going.",
+"They'd never leave a post. We'll have to move them.",
+"One day I'd like us to drill like that.",
+"Do I salute them first? It feels wrong not to."
 ]
 },
 "foes/Southern Isles": {
 "man": [
 "I tried raiding once. Too much choosing.",
 "See a harpoon coming? Shout, and I'll move.",
-"Curved swords. Which side do I block?"
+"Curved swords. Which side do I block?",
+"Islanders. Ready when you are.",
+"Who's their captain? They all look like captains.",
+"I'd be lost on that crew. Nobody salutes.",
+"Should we go for their boats first?",
+"Nobody trades jokes with them until we've won!",
+"They seem friendly. Do I still fight them? Yes.",
+"If I'm harpooned, pull me back by the boots."
 ],
 "woman": [
 "So noisy. How do they hear their orders?",
 "Mind the harpoons. You'll want us all back.",
-"Be as friendly as you like, sailors. Orders."
+"Be as friendly as you like, sailors. Orders.",
+"Islanders, have you got a captain worth drowning for?",
+"They offered me a berth once. I had a commander.",
+"Everybody's grinning. Am I supposed to grin?",
+"I'd row all night if you called the stroke.",
+"Curved blades. Understood.",
+"Do you want their captain in one piece?",
+"They do as they like. It'd make me miserable."
 ]
 },
 "foes/Wolfkin Tribes": {
 "man": [
 "Lapdog, they call me. Come on, then, wolves.",
 "With those ears, they never miss an instruction.",
-"Do I chase them if they run?"
+"Do I chase them if they run?",
+"Your pack leader, wolfkin. Do they feed you first? Mine does.",
+"Wolfkin. On your mark.",
+"I can't howl. I can hold a line, though.",
+"They'll smell I'm nervous. They'll smell I'm staying, too.",
+"Heel, wolves! No? Then it's a fight.",
+"If I get bitten, I'll report it afterwards.",
+"Somebody throws a stick and I'd fetch it. They wouldn't."
 ],
 "woman": [
 "One howl and they all go. Beautiful.",
 "Growl at our orders and I'll growl back.",
-"I'd know your whistle from any wolf's."
+"I'd know your whistle from any wolf's.",
+"One of them alone would be miserable. So would I.",
+"I'd have made a good wolf. Somewhere near the back.",
+"Do wolfkin ever disobey their leader? I hope not.",
+"Pack or no pack. Going.",
+"I won't call them dogs. I've been called that.",
+"I eat last, too. I bet their lowest wolf does.",
+"Stay close, all of you. They'll want us scattered."
 ]
 },
 "foes/Catfolk Bazaar": {
 "man": [
 "Want our plans, cat? I never ask.",
 "Pay them or fight them? You decide.",
-"Say one sly thing about my boss. Go on."
+"Say one sly thing about my boss. Go on.",
+"You couldn't buy me with the whole bazaar, cat.",
+"Do we take their knives or their purses?",
+"I'm not clever enough for cats. You are.",
+"I've only got one loyalty, cat. It's taken.",
+"Free samples? No. Nobody takes any!",
+"Cats come when they like. I come when I'm called.",
+"If my purse goes, let it. I'm staying in line."
 ],
 "woman": [
 "They'd follow whoever pays? I couldn't sleep.",
 "Quick knives. Put me in front, please.",
-"No bargaining, cats. It's been decided."
+"No bargaining, cats. It's been decided.",
+"Nobody buys, sells or swaps until we've won!",
+"They whisper a lot. I'm not curious.",
+"Sly ones. Fine. Going.",
+"A cat offered me gold for your name. I walked off.",
+"Sell my commander out? I'd bite you first!",
+"I'd work for you unpaid. Don't let the cats hear.",
+"If they drop any coins, do we hand them in?"
 ]
 },
 "foes/Elven Woods": {
 "man": [
 "Archers or druids? I'll take whichever you say.",
 "You're old, elves. My chief still knows better.",
-"I can be that quiet. Just ask me."
+"I can be that quiet. Just ask me.",
+"I can't see them all. Just point me somewhere.",
+"Do I mind the trees, or go straight through?",
+"Elves. Quietly. Yes.",
+"A hundred years of duty. I've only managed a few.",
+"I'll stand in front. Let them waste their arrows.",
+"Nobody snaps a branch until the signal!",
+"They make me feel clumsy. You've never minded."
 ],
 "woman": [
 "Sneer at me, elf. Never at our orders.",
 "All those years guarding one wood. I'd love that.",
-"Archers first? Archers first. Going."
+"Archers first? Archers first. Going.",
+"I won't live as long as elves. You'll have all of it.",
+"If an arrow's meant for you, it's mine.",
+"I'd hoped elves would like us. Never mind. Ready.",
+"Druids. Roots. Fine.",
+"Should I say sorry to the wood first?",
+"You guard your trees, elves. I'll guard my people.",
+"Should I take my boots off, to be quieter?"
 ]
 },
 "foes/Dragon Throne": {
 "man": [
 "Horns down! Let my boss through.",
 "We've both got a boss, dragonkin. Sorry.",
-"Do you want the hoard as well?"
+"Do you want the hoard as well?",
+"Is your lord kind to you, dragonkin? Mine is.",
+"Dragonkin. Yes. At once.",
+"I'd look small beside them. I'd guard you better.",
+"Scales all over. Where would you like me to hit?",
+"I don't want treasure. A nod from you will do.",
+"They won't leave their lord. We'll have to go through.",
+"Is it the throne we're after, or whoever's on it?"
 ],
 "woman": [
 "They guard one lord forever. Lucky things.",
 "I'd guard you without the hoard.",
-"Dragonkin. My knees say no. You said yes."
+"Dragonkin. My knees say no. You said yes.",
+"I'd bring you that throne, if you wanted it.",
+"Good guards never step aside. I'm sorry, dragonkin.",
+"Shall I knock, or just charge?",
+"They're twice as strong. Are they twice as faithful? Never.",
+"Lower your weapons before my commander, scaly ones!",
+"Dragon Throne. Understood.",
+"Do we spare the ones who kneel?"
 ]
 },
 "foes/Orc Horde": {
 "man": [
 "Who keeps this lot in line?",
 "You're sure about fighting orcs? Good. So am I.",
-"Push me, orc. I've been told to stand here."
+"Push me, orc. I've been told to stand here.",
+"Orcs. Yes. Forward.",
+"If I fly backwards, I'll come straight back.",
+"They'd never wait for permission. I can't imagine it.",
+"Which warlord do you want brought down?",
+"Stand fast! No orc moves us without leave!",
+"I wasn't the strongest recruit. I was never late, though.",
+"They're shouting for their warlord. Shall we shout for you?"
 ],
 "woman": [
 "They're big. I wasn't told to worry.",
 "Give me the biggest orc. I'll see to it.",
-"You're taking nothing, orcs. Those are my orders."
+"You're taking nothing, orcs. Those are my orders.",
+"An orc pushed my old captain once. Only once.",
+"If their warlord falls, will they follow you?",
+"The Horde. Understood.",
+"Do I hold here or meet them halfway?",
+"Hands off our stores, orcs! They've been counted!",
+"I'm half as loud as them. I'm twice as obedient.",
+"Do orcs ever say sorry? Should I wait for it?"
 ]
 },
 "boss/Bandits": {

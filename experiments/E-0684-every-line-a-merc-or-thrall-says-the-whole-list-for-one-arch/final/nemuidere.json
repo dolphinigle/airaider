@@ -851,432 +851,936 @@
 "man": [
 "I've only got crumbs in my pockets, bandits...",
 "Watch my back... I turn round slowly...",
-"Mm... you want my purse... or a fight...?"
+"Mm... you want my purse... or a fight...?",
+"Mm... robbers. Stand close to me...",
+"Couldn't you find a sitting-down job, bandits...?",
+"Surrender, outlaws... then we can all sit down...",
+"Do bandits get to sleep in...?",
+"I'm awake, robbers. Mm... mostly...",
+"I dozed by a road once... woke up bootless...",
+"Let's stop them... then travellers can nap in peace..."
 ],
 "woman": [
 "Mm... rob me quietly, please...",
 "Hands off my blanket, bandits.",
-"Don't you outlaws ever need a lie-down...?"
+"Don't you outlaws ever need a lie-down...?",
+"Yawning isn't surrendering, bandits...",
+"Give it back, thieves... whatever you took...",
+"I bet they rob people who're sleeping... that's horrid...",
+"Five more minutes, bandits... then rob us...",
+"Which one's the robber chief...? Mm... point me...",
+"Mm... thieves. Somebody hold my pillow while I fight...",
+"You can have my yawns, bandits... nothing else..."
 ]
 },
 "foes/Beasts": {
 "man": [
 "Mm... they'd be so warm to nap on...",
 "So many teeth... I'm up. I'm up...",
-"I had an old dog... he snored too..."
+"I had an old dog... he snored too...",
+"Some beasts sleep all winter... why not these?",
+"Curl up somewhere else, beasts... please...",
+"Don't run from them... I can't keep up...",
+"They sleep in a heap... I'd like that too...",
+"Easy, beasts... I move slowly... see?",
+"I look like easy meat... don't I?",
+"Would scratching their ears help...? Mm... you try..."
 ],
 "woman": [
 "I'll play dead... I'm good at it...",
 "Shh... lie down, beasties...",
-"Mm... whose tummy's rumbling? Theirs...?"
+"Mm... whose tummy's rumbling? Theirs...?",
+"Do they bite sleepy people first...?",
+"Stay by me... they hunt stragglers. I straggle...",
+"Mm... hungry, aren't you? Not us, please...",
+"I'd rather cuddle them than hurt them...",
+"A den sounds lovely... dark, snug... lucky beasts...",
+"They can smell us... mm, you smell nice...",
+"No howling... I'm only just awake..."
 ]
 },
 "foes/Celestials": {
 "man": [
 "Mm... who left heaven's curtains open...?",
 "I prayed for a quiet day...",
-"Those feathers... they'd make a lovely quilt..."
+"Those feathers... they'd make a lovely quilt...",
+"Mm... angels. Am I in trouble...?",
+"Is sleeping in a sin, angels...?",
+"Fold your wings... sit down with us...",
+"I used to doze through prayers... they've noticed...",
+"Angels never look tired... I don't trust that...",
+"Don't take me up there... my friends are here...",
+"Heaven can wait... five more minutes..."
 ],
 "woman": [
 "Could you angels dim yourselves...?",
 "Mm... are clouds as soft as they look...?",
-"Heaven sent you? At this hour...?"
+"Heaven sent you? At this hour...?",
+"Mm... I'd pictured angels kinder...",
+"What did I do, angels...? I've been asleep...",
+"We're fighting angels...? Mm... if you say so...",
+"Softer voices, angels... please...",
+"Those wings make a draught... hold me...",
+"I hoped heaven was one long lie-in...",
+"You're nicer than any angel... stay close..."
 ]
 },
 "foes/Constructs": {
 "man": [
 "Do they run down...? I do, by lunchtime...",
 "Metal on metal... oh, my poor ears...",
-"Find the key... then let them stop..."
+"Find the key... then let them stop...",
+"They never sleep...? Poor machines...",
+"Nothing to cuddle there... all cogs and corners...",
+"No heartbeat in them... I don't like that...",
+"Machines won't tire... so hurry, before I do...",
+"Who builds a thing that can't yawn...?",
+"Stand by me... you're warm, they're only metal...",
+"Metal can't feel it... can it? Mm... I hope..."
 ],
 "woman": [
 "Don't let that ticking send me off...",
 "I broke a clock once. It woke me...",
-"Pull out a cog... any cog..."
+"Pull out a cog... any cog...",
+"I yawned at them... no machine ever yawns back...",
+"Nobody's in there...? Mm... that's lonely...",
+"Do machines dream...? I hope so...",
+"Clockwork's always on time... I never am...",
+"They don't get sleepy... that's not fair...",
+"All that whirring... mm... it's making my eyelids droop...",
+"Cold metal fingers... don't let them tuck me in..."
 ]
 },
 "foes/Cultists": {
 "man": [
 "Don't wake whatever you worship... let it sleep...",
 "Mm... I'd miss every service, cultists...",
-"Midnight rites...? I'd never manage..."
+"Midnight rites...? I'd never manage...",
+"Don't put me on your altar... I'd doze off...",
+"Does your god tuck you in, cultists...?",
+"You've been up praying too late... haven't you?",
+"Do cultists get a day off...?",
+"I don't want to join... I want to lie down...",
+"Stay near me... cults like taking people...",
+"Mm... poor things. Somebody promised them something..."
 ],
 "woman": [
 "Nice robes... are they for bed...?",
 "Chanting puts me right under... pinch me...",
-"Mm... I've dreamt up stranger gods than yours..."
+"Mm... I've dreamt up stranger gods than yours...",
+"Mm... is it a comfy sort of cult...?",
+"Hush, cultists... some of us were dreaming...",
+"Summon it tomorrow... mm... or the day after...",
+"I tried praying all night... I lasted two breaths...",
+"I only kneel on cushions, cultists...",
+"I believe in you lot... not their god...",
+"If the cult grabs me... come and fetch me..."
 ]
 },
 "foes/Demons": {
 "man": [
 "So much muscle... I'm tired just looking...",
 "Somebody take the first one... I start slowly...",
-"My heart's thumping... I'll never nod off now..."
+"My heart's thumping... I'll never nod off now...",
+"Don't throw me, demons... I bruise...",
+"People wanted me fierce... like a demon? Mm... no...",
+"Mind their horns, everyone... I need you whole...",
+"Not so loud, demons... I'm right here...",
+"I'm properly awake, demons... and I don't like it...",
+"Could you punch a cushion instead, demons...?",
+"I'll hug you all after... if the demons leave any..."
 ],
 "woman": [
 "Stop stamping, demons... my poor head...",
 "Go back down... and shut the door...",
-"Prop me up, somebody. Demons hit hard..."
+"Prop me up, somebody. Demons hit hard...",
+"You climbed all that way up... just to fight...?",
+"I'd be a hopeless demon... rage is so tiring...",
+"Mm... tire the brutes out. Then it's easy...",
+"Don't get squashed... I need your shoulder tonight...",
+"I thought demons were only bad dreams...",
+"Breathe slowly, demons... in... out... there...",
+"Demons don't nap... so I can't either... mm..."
 ]
 },
 "foes/Devils": {
 "man": [
 "No bargains, devil... I'd sleep through my half...",
 "You talk to them... I agree too easily...",
-"Ask my soul later... it's dozing..."
+"Ask my soul later... it's dozing...",
+"Mm... too many words, devil...",
+"Don't whisper to me, devils... I drift...",
+"I don't need your offers... I've got my friends...",
+"I can't sign... my hand's gone to sleep...",
+"You smile so much, devils... doesn't it ache?",
+"If I wander towards the devils... pull me back...",
+"Don't read me the contract... I'll drop off..."
 ],
 "woman": [
 "If I nod, that's not a yes, devil...",
 "How much for a week in bed, devil...?",
-"Mm... such smooth voices... I'm going..."
+"Mm... such smooth voices... I'm going...",
+"You can't have my dreams, devil...",
+"Did I promise them something...? I was half asleep...",
+"Mm... somebody tell them no... I'm too yawny...",
+"Everyone calls me easily led... not today, devils...",
+"Enough talking, devils... mm... come here...",
+"I'd trade plenty for a nap... never you, though...",
+"Such polite devils... why don't I feel cosy...?"
 ]
 },
 "foes/Dragons": {
 "man": [
 "Who woke the dragon...? That's just cruel...",
 "Mm... whisper. It might nod off...",
-"Fire...? All right... I'm up..."
+"Fire...? All right... I'm up...",
+"Mm... sleeping dragons are the nice ones...",
+"Don't singe my pillow... please, dragon...",
+"Scales... nowhere soft to lean at all...",
+"I always dozed off before the dragon in stories...",
+"Breathe out gently, dragon... just warm us...",
+"Swallow me and I'll snore in there, dragon...",
+"My heart's racing... hold me. Dragons..."
 ],
 "woman": [
 "Mm... toasty... oh. Dragons...",
 "Is gold comfy to lie on, dragon...?",
-"Drag me clear if they breathe in..."
+"Drag me clear if they breathe in...",
+"Back to bed, dragon... there's a dear...",
+"Is this my dragon dream...? I get those...",
+"Nobody's cooking my friends, dragon...",
+"Even small dragons bite... mm... careful, you...",
+"I rolled into a campfire once... no more fire...",
+"Don't roar, dragon... I startle when I'm drowsy...",
+"Mm... my blanket's only wool, dragon... blow elsewhere..."
 ]
 },
 "foes/Eldritch": {
 "man": [
 "I'm closing mine... tell me where to swing...",
 "Mm... am I still dreaming? Somebody answer...",
-"I won't sleep tonight... that never happens..."
+"I won't sleep tonight... that never happens...",
+"So many arms... and I wouldn't cuddle one...",
+"Mm... my head's gone funny... keep talking to me...",
+"Get out of my dreams... you things...",
+"Is there any night, where they come from...?",
+"Mm... which way's up...? Point me at them...",
+"Did that thing just say my name...? Mm... don't answer...",
+"Too many feelers... count my fingers for me... still ten...?"
 ],
 "woman": [
 "Do you blink in turns...?",
 "I've dreamt you before... you were smaller...",
-"Pinch me. Ow... oh dear, they're real..."
+"Pinch me. Ow... oh dear, they're real...",
+"Mm... those tentacles are too awake...",
+"They make me cold all over... where's your arm...?",
+"Something's humming in my head... it's no lullaby...",
+"Go back to your beyond... let us rest...",
+"Counting those eyes... it's like awful sheep...",
+"No tentacles round me... only friends do that...",
+"If I mumble strange words... shake me..."
 ]
 },
 "foes/Ensorcelled thralls": {
 "man": [
 "They can't wake up... that frightens me...",
 "Shake them gently... that's how I like it...",
-"Mm... that empty stare... that's me, mornings..."
+"Mm... that empty stare... that's me, mornings...",
+"Nobody should be dragged out of themselves like that...",
+"Gently... like carrying somebody up to bed...",
+"Who did this to them...? I'm cross now...",
+"If the spell gets me too... don't let go...",
+"You're nearly awake... I can tell... fight it...",
+"Somebody's waiting up for them... mm... be careful...",
+"I know that fog... but mine's a nice one..."
 ],
 "woman": [
 "I've sleepwalked... it's horrid, coming round somewhere strange...",
 "Once they're free, they'll need a lie-down...",
-"Are they dreaming in there...? I hope it's nice."
+"Are they dreaming in there...? I hope it's nice.",
+"That enchanter won't even let them rest... I'm furious...",
+"Nobody's putting that spell on you... I won't let them...",
+"They must ache so much... and they can't say...",
+"Come back to yourselves... it's warm here...",
+"Lay them down softly... mind their heads...",
+"Mm... they're moving, but nobody's home... it's making me cry...",
+"Save them, and I'll give up my blanket tonight..."
 ]
 },
 "foes/Fae": {
 "man": [
 "Don't you dare draw on my face, fairies...",
 "If I sleep a hundred years... wait for me...",
-"Mm... no dancing till dawn, fairies..."
+"Mm... no dancing till dawn, fairies...",
+"Pretty voices, fairies... but I'm wide awake. Nearly...",
+"Mm... don't hide my pillow, fairies...",
+"Don't laugh at me, fairies... I'm only sleepy...",
+"I napped in a fairy ring once... odd dreams...",
+"No tricks, fairies... I'm slow. It isn't kind...",
+"Fairies... is that really you? Squeeze my hand...",
+"If they lead me off... I'll just follow... stop me..."
 ],
 "woman": [
 "The neighbours said fairies swapped me...",
 "Mm... did you fairies make me this drowsy...?",
-"Don't let me nap near fairies. Promise...?"
+"Don't let me nap near fairies. Promise...?",
+"No sleeping dust, please... I've got plenty...",
+"I left milk out for you, fairies... be nice...",
+"Fairies are beautiful... mm... I like you better...",
+"Your court sounds exhausting... mm... all that dancing...",
+"I can't tell a glamour from a daydream... help me...",
+"Mm... such tiny bells. They're making me droop...",
+"You can't swap my friends for copies... I'd know their shoulders..."
 ]
 },
 "foes/Gargoyles": {
 "man": [
 "My brother called me a statue... I'm softer...",
 "Statues walking about... am I still dreaming?",
-"So heavy... don't let a stone one fall on me..."
+"So heavy... don't let a stone one fall on me...",
+"Mm... go back to being still... it's lovely...",
+"Stone doesn't get tired... my arms do...",
+"Were those statues listening... while I napped...?",
+"Even the statues are up before me...",
+"You're soft, they're stone... stay on my side...",
+"Do gargoyles get stiff necks, perching like that...?",
+"Somebody bring a hammer... mm... a light one..."
 ],
 "woman": [
 "You were statues... why ever get up...?",
 "I used to nap against statues. Never again...",
-"Mm... all stone. Nowhere comfy on them..."
+"Mm... all stone. Nowhere comfy on them...",
+"Shh... maybe the statues will settle again...",
+"I was proud of how still I sit... gargoyles...",
+"Stone eyes... they never got to shut them...",
+"Back to your roof, gargoyles... lovely quiet roof...",
+"Mm... you'll chip yourselves... do sit down...",
+"Stone shouldn't walk... I'm frightened... hold me up...",
+"Don't let them fall on you... you're my pillow..."
 ]
 },
 "foes/Ghosts": {
 "man": [
 "Who tucked you in so badly, ghosts...?",
 "Mm... that wailing... I'd only just settled...",
-"Let's help them drop off... gently..."
+"Let's help them drop off... gently...",
+"Mm... don't float through me, ghosts... I'm ticklish...",
+"You're pale, ghosts... I'd give you my blanket...",
+"I sleep like the dead... or I thought so...",
+"Will my arm go straight through...? Mm... you try...",
+"Did you miss your bed, ghost...? I would...",
+"Don't hover over my bunk later, ghosts... promise...",
+"I'm not one of you, ghosts... I'm only drowsy..."
 ],
 "woman": [
 "You could rest forever... and you won't...?",
 "Hush, ghosts... lie back... that's it...",
-"Do the dead still get tired...? I'm worried..."
+"Do the dead still get tired...? I'm worried...",
+"Were you lonely, ghosts...? Is that why you're up...?",
+"I can see through them... or are my eyes closing...?",
+"Let go, ghosts... like just before you drop off...",
+"You won't ever haunt me, will you...? Stay alive...",
+"Ghosts make me want a candle left burning...",
+"Mm... ghosts. I keep wanting to plump a pillow for them...",
+"Don't moan in my ear, ghost... whisper, if you must..."
 ]
 },
 "foes/Golems": {
 "man": [
 "Never tired...? Not ever...? Poor golem...",
 "It won't flag... I will. Let's be quick...",
-"You take that leg... I'll... mm... help..."
+"You take that leg... I'll... mm... help...",
+"Mm... a clay one would be cool in summer...",
+"I get told what to do too, golem... I doze...",
+"It'd never notice me leaning on it... sad...",
+"Could we tip a golem over...? All together... slowly...",
+"Its maker's lazier than me... sending a golem...",
+"Say no to them, golem... I do... it's easy...",
+"Golems can't hug back... you can. Stay whole..."
 ],
 "woman": [
 "Who forgot to give you a bedtime, golem...?",
 "I wish a golem would lift me to bed...",
-"Rub out the runes... then we can rest..."
+"Rub out the runes... then we can rest...",
+"Mm... those runes swim when I read them...",
+"Don't pick me up, golem... not like that...",
+"Golem... who looks after you...?",
+"I'd have made you softer, golem...",
+"Everybody duck... mm... golems swing wide, don't they...?",
+"I could never be that obedient... I'd nod off...",
+"If a golem falls, roll me out of the way..."
 ]
 },
 "foes/Greenskins": {
 "man": [
 "One fight, orcs... then everybody hush... mm...?",
 "Don't let them trample me if I drift off...",
-"My ears want to go back to bed..."
+"My ears want to go back to bed...",
+"Mm... you start, orcs. I'll catch up...",
+"I can't shout back... somebody shout for me...",
+"Don't slap my back, orcs... I'll fall over...",
+"Goblins go for ankles... mm... lift me...?",
+"I never liked rough games, orcs... I hid and napped...",
+"Do orcs ever all sleep at once...?",
+"Too many elbows in that crowd... hold on to me..."
 ],
 "woman": [
 "Shh... indoor voices, orcs...",
 "I've dozed off at louder weddings, orcs...",
-"Mm... give me the quietest goblin... please..."
+"Mm... give me the quietest goblin... please...",
+"Mm... I'd like orcs better after a big supper...",
+"Couldn't we have a yawning contest instead, orcs...?",
+"Goblins are quick... I'm not. Watch my feet...",
+"I bet orcs snore beautifully...",
+"Don't get carried off in that crowd... I need you...",
+"One goblin... mm... then I'm having a sit...",
+"All that bouncing, goblins... you'll wear yourselves out..."
 ]
 },
 "foes/Inquisitors": {
 "man": [
 "I confess... I slept in. Every day...",
 "Mm... don't shout questions... I answer slowly...",
-"Never any doubts...? That must be tiring..."
+"Never any doubts...? That must be tiring...",
+"Mm... I can't be wicked. I'm never up...",
+"Don't wake us for a trial... please, inquisitors...",
+"Ask anyone, inquisitors... I was in bed...",
+"You hunt witches all night...? Go home... rest...",
+"Do I look guilty when I yawn...? I'm not...",
+"My dreams are my own, inquisitors... don't ask...",
+"They stare so hard... I want to hide behind you..."
 ],
 "woman": [
 "Guilty of what? Napping...?",
 "They called me bewitched... I was only tired...",
-"Mm... will there be a sermon? Prop me up..."
+"Mm... will there be a sermon? Prop me up...",
+"Mm... I talk in my sleep... don't write it down...",
+"You'd feel kinder after a nap, inquisitors...",
+"Is it a sin to love my friends, inquisitors...?",
+"They'd call you a witch... and you're lovely...",
+"Don't burn anybody... mm... please. It's cruel...",
+"Who hurt you, inquisitors...? You're wound so tight...",
+"I can't stand for a trial... I'd slide down..."
 ]
 },
 "foes/Insects": {
 "man": [
 "Mm... do they buzz all night...?",
 "I'll see those legs when I shut my eyes...",
-"Bugs that big... where's my slipper...?"
+"Bugs that big... where's my slipper...?",
+"Don't wrap me up, spider... I'd never get out...",
+"Mm... too many knees...",
+"Moths are fine... they're soft. Not these...",
+"Check my back... mm... is one on me...?",
+"I'd sooner share a bed with fleas...",
+"Do caterpillars get that big...? I'd like a cocoon...",
+"You squash them... I'll hold your hand... mm..."
 ],
 "woman": [
 "Mm... something tickles. Is it a leg...?",
 "One gnat ruins my night. Now this...",
-"Spiders that big... I'm never lying down again..."
+"Spiders that big... I'm never lying down again...",
+"A web's just a hammock... until somebody comes home...",
+"Shake my bedding out tonight... please... every bit...",
+"Mm... they're between me and a nice rest...",
+"No crawling on my friends, bugs...",
+"I felt one move in my dreams once... like that...",
+"Back under your log, bugs... it's cosy there...",
+"Stingers...? Mm... I don't want that sort of sleep..."
 ]
 },
 "foes/Mermen": {
 "man": [
 "They used to wake me with cold water...",
 "No sea songs, mermen... I'd be gone...",
-"Mm... they smell of the sea... I'm drifting..."
+"Mm... they smell of the sea... I'm drifting...",
+"Mm... is the sea floor soft to lie on...?",
+"Don't drag me under... I'd forget to come up...",
+"Cold hands, sea folk... don't touch my neck...",
+"My pillow takes days to dry... stay back, mermen...",
+"How do you cuddle with fins...? Carefully...?",
+"I'd like to hear the sea tonight... not fight it...",
+"Mm... you'd have to carry me to the sea, mermen..."
 ],
 "woman": [
 "Do you float while you doze, mermen...?",
 "Mm... no splashing, fish folk...",
-"Damp beds, all of you... poor things..."
+"Damp beds, all of you... poor things...",
+"You could just drift all day, mermen... I would...",
+"Seaweed beds... are they nice...? Tell me, mermen...",
+"I'm no swimmer... I stop halfway. Hold on to me...",
+"Scales are chilly... mm... I want your arm instead...",
+"Did we wake you, sea folk...? I'm sorry...",
+"Back to the water, mermen... mm... gently...",
+"Lend me a shell after... I like the hushing..."
 ]
 },
 "foes/Plants": {
 "man": [
 "No biting... I only wanted some shade...",
 "Mm... vines... let go...",
-"I nodded off in brambles once. Never again..."
+"I nodded off in brambles once. Never again...",
+"Mm... moss. Why can't they be moss...?",
+"I thought flowers closed up and slept... go on...",
+"Leaves make a good mattress... mm... not with teeth...",
+"Vines creep up on you... I never notice things...",
+"Go back to soaking up sun, plants... it's nice...",
+"Plants cuddle too tight... you do it right...",
+"If I stand still, will they grow on me...?"
 ],
 "woman": [
 "Plants... can't you just... stand still?",
 "Thorns... keep away from my pillow...",
-"Somebody pull me out if I'm... mm... tangled..."
+"Somebody pull me out if I'm... mm... tangled...",
+"Mm... something smells sweet... don't let me follow it...",
+"I slept in a meadow once... nothing bit me...",
+"Lavender never did this... I keep some by me...",
+"You had a whole flower bed... and you got up...?",
+"Wilt a little, flowers... mm... just droop...",
+"Winter's when plants rest... I wish it'd hurry...",
+"Creepers... mm... I'm not a trellis. I only stand still..."
 ]
 },
 "foes/Skeletons": {
 "man": [
 "You left a quiet grave... for this?",
 "Shh, bones... less rattling...",
-"Bony shoulders... no good to lean on..."
+"Bony shoulders... no good to lean on...",
+"Mm... they've got no eyelids... how awful...",
+"Who's been getting you up, bones...? Leave them be...",
+"My bones ache when I'm tired too, soldiers...",
+"I'd be cross, if somebody dug me up...",
+"You can't be comfy, bones... nothing to sink into...",
+"Mm... keep your flesh on, you... I like it...",
+"Don't bury me near anything noisy... not like them..."
 ],
 "woman": [
 "Bones... aren't you cold like that?",
 "Your watch is over, bones... mm... truly...",
-"Stand close, squad... bones make me shivery..."
+"Stand close, squad... bones make me shivery...",
+"Is there an order that lets bones rest...? Shout it...",
+"Mm... careful. I don't want ribs in my pillow...",
+"They were soft once... somebody cuddled them...",
+"I can hear their teeth... it makes mine ache...",
+"I'd never come back just to fight, bones...",
+"Knock them down gently... then let them lie...",
+"You're all warm and padded... don't turn into bones..."
 ]
 },
 "foes/Slavers": {
 "man": [
 "Mm... no. I'm not for sale.",
 "I'm properly up now, slavers. You did that.",
-"Do you lot ever... rest easy?"
+"Do you lot ever... rest easy?",
+"You'd chain people who just want to sleep...? Horrid...",
+"Nobody takes the one I lean on... nobody...",
+"People used to call me useless... you'd sell me anyway...",
+"Don't go easy on slavers... not for my sake...",
+"I like being held... never like that...",
+"If they catch me asleep... you'd come, wouldn't you?",
+"Mm... chains would be so cold to lie in... never..."
 ],
 "woman": [
 "You take people from their beds... don't you?",
 "Drowsy woman, easy catch...? Mm... try...",
-"I won't yawn... not till they're beaten..."
+"I won't yawn... not till they're beaten...",
+"I choose whose arms I'm in, slavers...",
+"No slaver gets to wake anybody up again...",
+"I picked this lot myself... nobody bought me...",
+"Imagine never being allowed a lie-in... I hate slavers...",
+"Put the chains down... mm... I'm asking once...",
+"I trust people easily... slavers like that. Stay close...",
+"I'll sleep better with no slavers about..."
 ]
 },
 "foes/Slimes": {
 "man": [
 "Looks like a mattress... it isn't, is it?",
 "So wobbly... mm... my eyes are going...",
-"Ooze slower... I've only just got up..."
+"Ooze slower... I've only just got up...",
+"Mm... don't sit in it... don't sit in it...",
+"My feet drag... pull me off the slime...",
+"Slime took my boot once... I'd only dozed a minute...",
+"It looks so relaxed... I wish it'd stay that way...",
+"Settle, slime... be a nice puddle...",
+"Mm... not my pillow arm... don't burn that one...",
+"Do slimes know we're people...? Or just warm...?"
 ],
 "woman": [
 "Does it... swallow pillows too?",
 "No hugs, slime... you burn...",
-"I drool too, slime... mine's harmless..."
+"I drool too, slime... mine's harmless...",
+"Mm... it's like pudding... angry pudding...",
+"Don't touch the slime... even if it looks soft...",
+"If I flop over, flop me away from it...",
+"It doesn't hurry... I rather like that about slimes...",
+"Does a slime ever lie down...? How'd you tell...?",
+"It'll ruin my blanket... keep it over there...",
+"Slime... couldn't you go and ooze somewhere shady...?"
 ]
 },
 "foes/Soldiers": {
 "man": [
 "Did they all get up at dawn...?",
 "At ease, soldiers... mm... go on...",
-"I dozed off on parade once. They shouted..."
+"I dozed off on parade once. They shouted...",
+"Mm... I'd be the gap in that line...",
+"You could all desert and have a nap, soldiers...",
+"Did they get any breakfast...? Marching's horrid without it...",
+"We're not neat like soldiers... I like us rumpled...",
+"I hated the morning bugle... don't blow it... please...",
+"So many soldiers... mm... stay where I can reach you...",
+"Whoever's in charge, let your soldiers go to bed..."
 ],
 "woman": [
 "Mm... so many boots... my poor head...",
 "My old sergeant used to tip my bunk over...",
-"Don't make me keep in step... mm... I can't..."
+"Don't make me keep in step... mm... I can't...",
+"Mm... I could sleep standing in a row like that...",
+"I bet half those soldiers want to go home...",
+"They wanted me to march once... I lay down...",
+"Don't salute me... I'd have to lift my arm...",
+"If they charge, hold me up between you...",
+"Those ranks are so close... they must be warm...",
+"Halt, soldiers... mm... halt for an hour or two..."
 ]
 },
 "foes/Spirits": {
 "man": [
 "Mm... spirits... have I dreamt you before?",
 "Were you napping here too, old ones?",
-"Don't follow me into my dreams... all right?"
+"Don't follow me into my dreams... all right?",
+"Mm... I dozed under your trees, spirits... thank you...",
+"Is one of you a bear...? Bears understand me...",
+"I'll tread softly, spirits... I always do...",
+"Rest in the hills again, spirits... they're nice hills...",
+"I feel watched... mm... like being tucked in, almost...",
+"Old spirits... I don't want to hurt you... go back...",
+"Don't take my friends off to your world, spirits..."
 ],
 "woman": [
 "Can I lean on a spirit... or fall through?",
 "I always leave spirits some warm milk...",
-"Be gentle with us, spirits... mm... I'm slow..."
+"Be gentle with us, spirits... mm... I'm slow...",
+"Mm... are you cross that I slept on your grass...?",
+"My ancestors must've been tired people... are you them...?",
+"Sing like the wind does, spirits... don't fight...",
+"We'll be gone soon... then you can settle, spirits...",
+"Spirits make the air so heavy... my eyes... mm...",
+"Was it us who disturbed you...? I'd be grumpy too...",
+"Stay by me... I don't know if spirits are kind..."
 ]
 },
 "foes/Tribesmen": {
 "man": [
 "Your land's lovely... I nearly dozed off...",
 "Less wild... mm... a bit less wild...",
-"Somebody took my napping spot once. I cried..."
+"Somebody took my napping spot once. I cried...",
+"Mm... we'll be quiet guests, tribe... let us by...",
+"You belong somewhere... that's all I ever wanted, tribe...",
+"I'd guard my corner of the fort like this...",
+"Don't be angry, tribe... I only lie on land...",
+"Is there a spot here we may use, tribe...?",
+"Somebody tell the tribe we're leaving by supper...",
+"I don't feel right, fighting people at home..."
 ],
 "woman": [
 "Could we fight... mm... tomorrow, tribe?",
 "I'd fight for my bed too... I understand...",
-"Do you all bed down round one fire?"
+"Do you all bed down round one fire?",
+"Mm... sorry, tribe. Did I flatten your grass...?",
+"Show me the border, tribe... I'll roll back over...",
+"I get fierce about my blanket... they've got a valley...",
+"Don't chase us far, tribe... I run badly...",
+"My home's wherever you lot are... theirs is here...",
+"Mm... their war cries gave me goosebumps... rub my arms...",
+"I'd have liked a seat by your fire, tribe..."
 ]
 },
 "foes/Vampires": {
 "man": [
 "Your coffins have lids...? Mm... lovely...",
 "They're in bed all day... and I'm called lazy?",
-"No biting while I'm dozing, vampires... promise?"
+"No biting while I'm dozing, vampires... promise?",
+"Mm... my blood's slow, vampires... you'd get bored...",
+"Close the shutters and go back in, vampires...",
+"Cold cheeks... I'd never lean on a vampire...",
+"Centuries of being awake at night... I'd weep...",
+"You can't have my friends' blood... it keeps them warm...",
+"I bare my neck when I nod... watch it for me...",
+"Do vampires get drowsy after supper...? I do..."
 ],
 "woman": [
 "Vampires... who tucks you in at dawn?",
 "They're so quick... and I'm... mm... me...",
-"Up all night... and still so elegant?"
+"Up all night... and still so elegant?",
+"Mm... is your coffin lined with velvet, vampire...?",
+"Nobody's drinking from you... you're my favourite...",
+"Living forever... and never a sunny doze...? Poor vampires...",
+"Could we wait for sunrise...? I'm good at waiting...",
+"I bruise, vampires... so don't nibble...",
+"I faint easily... don't let a vampire catch me...",
+"Vampires dress up for the night... I just flop..."
 ]
 },
 "foes/Zombies": {
 "man": [
 "I'm not a zombie... don't hit me...",
 "Mm... that smell... now I'm properly up...",
-"Don't you shamble... anywhere near my blanket..."
+"Don't you shamble... anywhere near my blanket...",
+"Dead people should get to stay in bed...",
+"No leaning on me, zombies... that's my habit...",
+"You're worn out, poor corpses... stop walking...",
+"Mm... something squelched. I want my pillow...",
+"They can't even yawn any more... let's end it...",
+"I'm too drowsy to run from zombies... let's stand here...",
+"Put a blanket over them after... mm... not mine..."
 ],
 "woman": [
 "I daren't yawn... that smell gets in...",
 "No groaning, zombies... that's my noise...",
-"Let them shamble to us... mm... saves walking..."
+"Let them shamble to us... mm... saves walking...",
+"Dig them in deep this time... and comfy...",
+"Zombies keep reaching out... I do that, half awake...",
+"Don't get bitten... I can't cuddle a zombie...",
+"I'll need a bath after zombies... hold me upright...",
+"You look dreadful, poor dead... lie down, loves...",
+"Nobody let them fall on my pillow...",
+"They're so tired they're dropping bits... stop them... gently..."
 ]
 },
 "foes/Northern Jarldom": {
 "man": [
 "Do longships rock you... off to... mm...",
 "Northerners... can I borrow a fur?",
-"I could curl up in a round shield..."
+"I could curl up in a round shield...",
+"Mm... cold country, the Jarldom... you need more cuddling...",
+"I'd hibernate up there... does your jarl allow it...?",
+"Northerners look so awake... is it the cold...?",
+"Don't splinter that shield, northerner... it's a good bedhead...",
+"Sail home, northerners... there's a hearth waiting...",
+"Mm... shield wall. They get to lean together...",
+"I'd bring you hot bricks, northerners... if you'd stop..."
 ],
 "woman": [
 "Is it true... your winter nights last months?",
 "Axes... mm... couldn't it be snowballs?",
-"I'd be no use on your oars... mm..."
+"I'd be no use on your oars... mm...",
+"Tell me a long northern story... I'll miss the end...",
+"Mm... I shiver just hearing the word Jarldom...",
+"Do northerners share blankets...? I hope you do...",
+"All that pride, northerners... put it down a minute...",
+"Somebody warm stand between me and the north...",
+"Snow's so hushed... you should be too, northerners...",
+"Your jarl's indoors by the fire, isn't he...? Or she...?"
 ]
 },
 "foes/Western Kingdom": {
 "man": [
 "Knights... can you lie down in armour?",
 "On my honour... I was only resting my eyes...",
-"Do castles have... a quiet room...?"
+"Do castles have... a quiet room...?",
+"Mm... castle beds have curtains. Is that true, knights...?",
+"Who carries the knights when they're tired...?",
+"I'd make a bad squire... I'd lose your horse...",
+"Ranks... mm... put me at the bottom. It's lower...",
+"Honour can wait till you've sat down, knights...",
+"Bow later, knights... I get dizzy...",
+"Knights clank... mm... I'll hear that all night..."
 ],
 "woman": [
 "Mm... what rank gets to lie in?",
 "If I kneel, knights... I won't get up...",
-"Archers... wait... I'm still yawning..."
+"Archers... wait... I'm still yawning...",
+"Mm... I was meant to marry a castle... draughty...",
+"Foot soldiers... aren't your feet sore? Mine are...",
+"I swore to stay by my friends, knights... that's mine...",
+"Don't shoot my pillow, archers... it's full of feathers...",
+"Mm... shiny Kingdom people. Don't scratch my friends...",
+"I'd doze through the king's speeches... do you...?",
+"In the stories, a knight would carry me..."
 ]
 },
 "foes/Eastern Empire": {
 "man": [
 "So calm... mm... you're making me nod off...",
 "Imperial guards never doze? Not once...?",
-"I'd slouch... and spoil their nice rows..."
+"I'd slouch... and spoil their nice rows...",
+"Mm... they don't even sway. I'm swaying...",
+"I can't be calm like that... mine's just drowsiness...",
+"I had a drill teacher... he gave up on me...",
+"They'll spot me drooping... stand in front of me...",
+"Loosen your shoulders, Empire... mm... like this... ahh...",
+"Mm... nobody in the Empire gets to be rumpled...",
+"You can rest your eyes, guards... I won't tell..."
 ],
 "woman": [
 "Straighten me up, squad... it's the Empire...",
 "My teachers wanted me like that... mm... upright...",
-"Empire... when do you get to flop?"
+"Empire... when do you get to flop?",
+"Do you hug each other off duty, guards...?",
+"I'd fail your drills by breakfast, Empire...",
+"Empire... you forgot to yawn. It's good for you...",
+"They're so orderly... who's scruffy enough to comfort them...?",
+"Mm... one guard must be dreaming of home...",
+"Mm... does the Empire ring a bell for everything...? Even supper...?",
+"Empire... may I keep my eyes shut while you line up...?"
 ]
 },
 "foes/Southern Isles": {
 "man": [
 "Islanders... got a spare hammock?",
 "Mm... are the Isles always this loud?",
-"Harpoons... and I'm so slow at ducking..."
+"Harpoons... and I'm so slow at ducking...",
+"I'd lie on your beach till I turned pink...",
+"Put the swords down, islanders... have a siesta...",
+"Mind that hook... mm... harpoons pull you in...",
+"Your decks are made for dozing, sailors... not raiding...",
+"I get seasick... then drowsy... don't take me aboard...",
+"Mm... curved swords. Everything's at a slant today...",
+"Raiders... leave us our beds, at least..."
 ],
 "woman": [
 "Is the sand warm at night, islanders?",
 "I want your sunshine... not your harpoons...",
-"Sailors carried me ashore snoring... nice sailors..."
+"Sailors carried me ashore snoring... nice sailors...",
+"Mm... is there a breeze through your houses, islanders...?",
+"I'd be happy as ballast, sailors... just lying there...",
+"Islanders have sunshine in their voices... pity they're cross...",
+"Palm trees... mm... do the coconuts ever wake you...?",
+"If they've got a ship, I want a bunk...",
+"Sing us something slow, sailors... then nobody's hurt...",
+"Don't harpoon the one I'm leaning on..."
 ]
 },
 "foes/Wolfkin Tribes": {
 "man": [
 "Do wolfkin nap in one big pile...?",
 "No howling after dark, wolves... deal?",
-"Wolfkin... they'll want to run about. I don't..."
+"Wolfkin... they'll want to run about. I don't...",
+"Mm... they can hear me yawning from there...",
+"I'd be the pup that never leaves the den...",
+"Do wolf ears fold down when you're drowsy, wolfkin...?",
+"I don't bite, wolfkin... I snuggle...",
+"Somebody in that pack must be a slowcoach too...",
+"They'll follow my scent... it's mostly pillow...",
+"Hunters... I'm not running. It's no fun for you..."
 ],
 "woman": [
 "Tails... mm... so soft... no... fight...",
 "This is my pack, wolfkin... I nap on them...",
-"I'm the slow one... don't let them hunt me..."
+"I'm the slow one... don't let them hunt me...",
+"Wag for me, wolfkin... mm... just a little...",
+"You share warmth in that pack... I'd fit in...",
+"I'm no hunter, wolfkin... I wait for supper...",
+"My ears aren't much use... yours hear everything, wolfkin...",
+"They'd never leave a packmate behind... don't leave me...",
+"Mm... ears like that... I'd stroke them for hours...",
+"Hunt something else, wolfkin... we're all gristle and yawns..."
 ]
 },
 "foes/Catfolk Bazaar": {
 "man": [
 "You cats nap all day too... don't you?",
 "How much for... mm... a sunny windowsill?",
-"Purr for me... just once..."
+"Purr for me... just once...",
+"Mm... you can't buy my spot beside them, cats...",
+"I haven't any coins, cats... have half my blanket...",
+"Cats always find the warmest chair... teach me...",
+"They'll have my pillow away before I've blinked...",
+"Knives... mm... I liked you better purring...",
+"Catfolk... does a stretch cost anything...? I'm having one...",
+"Don't pounce, cats... I'm barely upright..."
 ],
 "woman": [
 "How do you wake up so quick, cats?",
 "I'd sell you my mornings... mm... cheap...",
-"Cats usually sit on me... not stab me..."
+"Cats usually sit on me... not stab me...",
+"Mm... what's a whole quiet afternoon worth, cats...?",
+"I know that slow blink, cats... I do it too...",
+"Curl up in my lap, cats... leave the knives...",
+"They sold me a pillow full of straw... cats...",
+"No scratching, catfolk... I've got tender arms...",
+"Cats want things... I just want somebody's shoulder...",
+"Is anything free at your Bazaar...? A bench...?"
 ]
 },
 "foes/Elven Woods": {
 "man": [
 "Are elf beds made of moss? I've wondered...",
 "So quiet... mm... thank you, elves...",
-"Elves... ever drooled on a friend's shoulder?"
+"Elves... ever drooled on a friend's shoulder?",
+"Mm... I can't hear them coming... can you...?",
+"I've yawned at your age, elves... I'm sorry...",
+"I snore in woods... is that why they're cross...?",
+"Druids... ask the leaves to hush for me...",
+"I'm not graceful, elves... I'm comfortable...",
+"Mm... proud people never lean on anyone... poor elves...",
+"Dappled light does it every time, elves... I'm going..."
 ],
 "woman": [
 "Elves... did somebody sing you to... mm...",
 "They're all so graceful... I trip over blankets...",
-"Arrows... mm... somebody pull me down quick..."
+"Arrows... mm... somebody pull me down quick...",
+"Mm... I only borrowed your ferns, elves... for a bed...",
+"Don't shoot, elves... I'm far too slow to matter...",
+"I'd love a hollow tree... could you spare one, elves...?",
+"Talk to me, squad... elven quiet drags me under...",
+"Mm... is that birdsong, or elves signalling...? I was enjoying it...",
+"Druids... have you a tea for waking up...? I need it...",
+"Don't let ivy grow over me, elves... I stay put for ages..."
 ]
 },
 "foes/Dragon Throne": {
 "man": [
 "Gold's a lumpy bed... tell your lord...",
 "Are scales cosy... or... mm... cold?",
-"No fire, dragonkin... I'd just got comfy..."
+"No fire, dragonkin... I'd just got comfy...",
+"Does your lord ever let you sit, dragonkin...?",
+"Mm... big dragonkin shadow... cosy, if it weren't cross...",
+"A throne's a hard chair... I'd want cushions...",
+"Guarding a heap of coins... mm... I'd drift off...",
+"Dragonkin... do horns tear your pillows...?",
+"I'd serve a softer lord... mine lets me doze...",
+"So large... mm... if one topples, drag me sideways..."
 ],
 "woman": [
 "Mind their horns, me... mm... I nod forwards...",
 "Big warm dragonkin... why must we fight...?",
-"Let's whisper... their lord might be napping..."
+"Let's whisper... their lord might be napping...",
+"Mm... I'd curl up by your belly, dragonkin... peacefully...",
+"Hoards are all cold and clinky... where's the comfort...?",
+"Do you get chilly in winter, dragonkin...? Share my blanket...",
+"I can't look up that far, dragonkin... my neck...",
+"Nobody's serving my friends up to your lord...",
+"You could guard a bed instead, dragonkin... mine...",
+"Mm... scales leave marks on your cheek, I expect..."
 ]
 },
 "foes/Orc Horde": {
 "man": [
 "Shh, orcs... some of us are dozing...",
 "Strong orcs... could one carry me home after?",
-"I was meant to grow up loud... like orcs..."
+"I was meant to grow up loud... like orcs...",
+"Mm... shouting before I'm upright, orcs... that's rude...",
+"I haven't the breath to roar back, orcs... hah... mm...",
+"Orcs wouldn't tuck you in... come back to me...",
+"You can want less, orcs... I want one pillow...",
+"Do orcs get cuddled when they're poorly...?",
+"Big Horde... mm... I'll take whoever trips over me...",
+"They'll tramp through our beds... no. Stop them..."
 ],
 "woman": [
 "How are you never tired, orcs?",
 "My yawn's louder than you, orcs... mm... listen...",
-"People call me soft... orcs will too... mm..."
+"People call me soft... orcs will too... mm...",
+"Mm... is there a shy orc...? Come stand here...",
+"Take my turn on watch, orcs... you can have that...",
+"You'd wake the whole valley, Horde... hush now...",
+"An orc's lap would be roomy... pity... mm...",
+"I don't want to be tough, orcs... I want supper...",
+"Horde... when did anyone last stroke your hair...?",
+"Stay close, squad... orcs grab first... I grab you..."
 ]
 },
 "boss/Bandits": {

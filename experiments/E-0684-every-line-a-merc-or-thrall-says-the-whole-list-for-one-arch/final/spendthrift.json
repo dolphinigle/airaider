@@ -851,432 +851,936 @@
 "man": [
 "Bad luck, bandits. I've already spent it all!",
 "Do you lot ever spend it, or just keep it?",
-"Mind my pocket, there's a honey cake in there!"
+"Mind my pocket, there's a honey cake in there!",
+"Not the new purse!",
+"I owe half the town. Join the queue!",
+"Squad, if they ask, I'm the poor one.",
+"I like giving it away myself, thank you!",
+"Come back after payday!",
+"Did you rob the toy seller? I'd ordered a kite!",
+"Let's get the road open. The fair's on soon!"
 ],
 "woman": [
 "Which of you has my good umbrella? Own up!",
 "Careful, squad! I've a parcel coming up this road!",
-"Where does the stolen stuff go? Is there a market?"
+"Where does the stolen stuff go? Is there a market?",
+"So that's why the cheese cart never came!",
+"Nobody touches my shopping!",
+"You'd get a lovely welcome if you bought things!",
+"I hid a coin somewhere. Don't let them find it!",
+"Was it you who took the candied plums?",
+"Everybody thinks I'm rich. I just look busy!",
+"Give it all back! People chose those things!"
 ]
 },
 "foes/Beasts": {
 "man": [
 "No biting! I've only just paid the healer!",
 "Someone sold me a wolf once. As a puppy!",
-"Can they smell the sausage in my pocket?"
+"Can they smell the sausage in my pocket?",
+"I've got biscuits! Would they take biscuits?",
+"Keep them away from the packs! There's cake in mine!",
+"Oh, they're bigger than the painted ones!",
+"I bought a book on wild animals. I should've read it.",
+"The man swore this scent kept animals off!",
+"Could one be tamed? I'd get it a lovely collar!",
+"Somebody stand by me. I'm the best fed!"
 ],
 "woman": [
 "Did anyone pack my whistle for scaring beasts?",
 "Stay back! I've got a rug arriving on Thursday!",
-"I came home with a goat once. This is worse!"
+"I came home with a goat once. This is worse!",
+"I'd have brought a ham if I'd known!",
+"Nobody let me take one home. I mean it!",
+"I only ever buy the carved ones. They're so calm!",
+"Not my good bootlaces, you beasts!",
+"There's a stall for bear bells. Why didn't I stop?",
+"Back, all of you! I've got plans for payday!",
+"Watch your legs, squad! You can't buy new ones!"
 ]
 },
 "foes/Celestials": {
 "man": [
 "Is it the spending? It's the spending, isn't it?",
 "I put silver in the temple box! Twice!",
-"Oh, that glow! Where does one get that?"
+"Oh, that glow! Where does one get that?",
+"I gave most of it away! Doesn't that count?",
+"Could you look again? I bought a beggar boots!",
+"Don't look in my accounts!",
+"I bought a little painted angel. It was smiling.",
+"I'll be thrifty! From Monday, I promise!",
+"Oh, they're gorgeous! I feel so shabby.",
+"Squad, tell them I'm generous! Quickly!"
 ],
 "woman": [
 "Is everything free in heaven?",
 "Don't scold me. The moneylender's wife does it better.",
-"Mind those feathers, squad! They'd cost a fortune!"
+"Mind those feathers, squad! They'd cost a fortune!",
+"I know, I know, I should've saved!",
+"Please, not a lecture!",
+"I bought the whole temple new cushions! Ask anyone!",
+"I'd have shared with you too, you know!",
+"Is wanting nice things really so wicked?",
+"You can't shame me. My banker's tried for years!",
+"Shade your eyes, squad! I knew I should've bought parasols!"
 ]
 },
 "foes/Constructs": {
 "man": [
 "My clockwork duck is much friendlier than this.",
 "Think what they cost! And we're to smash them?",
-"Who sells these? I'd only need one."
+"Who sells these? I'd only need one.",
+"Listen to them tick! Oh, I want to look inside!",
+"Do they come in a smaller size?",
+"I can't keep a watch going a week. Now this!",
+"Could we keep one? It could carry the shopping!",
+"Save me the shiny bits, would you?",
+"Somebody spent years on these. I feel awful.",
+"It won't take a present, will it? Then I'm stuck."
 ],
 "woman": [
 "Do they play a tune? My music box does!",
 "Look for the maker's name before you hit it!",
-"Don't break! I mean you, squad, not them!"
+"Don't break! I mean you, squad, not them!",
+"If there's a key, I want it!",
+"I had a singing tin bird. I overwound it.",
+"Can they be mended after? I know a tinker!",
+"I can't chat to it. I don't like that.",
+"Go for the springs! Springs always go first!",
+"Whoever ordered these has more money than me!",
+"I'd have had them painted. Something cheerful!"
 ]
 },
 "foes/Cultists": {
 "man": [
 "How much did they charge you to join?",
 "I fall for any good talker too. Come away!",
-"Don't let them sell me a charm. I'd say yes."
+"Don't let them sell me a charm. I'd say yes.",
+"Who's buying all your candles? That's a fortune!",
+"Don't give them everything!",
+"Is there anything nice in your faith? Anything at all?",
+"I'd make a terrible cultist. I'd miss the shops!",
+"Was it the free supper? I'd join for a free supper!",
+"Let's find you a jollier god!",
+"Don't sacrifice me! I've got concert seats for tonight!"
 ],
 "woman": [
 "Come to market with me instead! Bring your friends!",
 "You can have my wages, but not my friends.",
-"Has your dark god ever got you a present?"
+"Has your dark god ever got you a present?",
+"Don't sacrifice anybody! Buy your god some flowers!",
+"I bought a cursed candlestick once. Was that yours?",
+"You could worship anything, and you picked the gloomy one?",
+"I'd have brought cakes if you'd been friendly!",
+"My money's gone, so what would you want me for?",
+"Your temple must be so gloomy! Let me send lamps!",
+"Don't trust me with holy relics! I'd pawn them by Tuesday!"
 ]
 },
 "foes/Demons": {
 "man": [
 "Stay close, friends. The healer's on me today!",
 "Can't I just treat you all to supper?",
-"My knees! I'm getting myself something nice after this."
+"My knees! I'm getting myself something nice after this.",
+"Oh, I should've bought the bigger shield!",
+"Is there anything you'd like? Anything? I'll fetch it!",
+"I've changed my mind!",
+"Everyone who lives gets a present from me!",
+"I haven't even tried my new fishing rod yet!",
+"Do they have shops down there? Is that why they're angry?",
+"Big, aren't they? I'd thought the pictures were showing off."
 ],
 "woman": [
 "Those horns need ribbons!",
 "I'm frightened. Somebody tell me about something pretty.",
-"Don't break us! We're all one of a kind!"
+"Don't break us! We're all one of a kind!",
+"I lent somebody my lucky coin. Today, of all days!",
+"Whoever brings one down, I'm buying you a hat!",
+"Too big! Much too big!",
+"I've got theatre tickets! I can't die before Saturday!",
+"Would they like some toffee? No? Oh dear.",
+"Everyone says I'm reckless with money. Look at this!",
+"I wanted an exciting life. I meant shopping!"
 ]
 },
 "foes/Devils": {
 "man": [
 "Hold me back, it might be a good offer!",
 "My signature's on enough bills already, thanks.",
-"One of you sold me a lame horse, I'm sure."
+"One of you sold me a lame horse, I'm sure.",
+"What's the interest? No, don't tell me!",
+"Somebody take my pen!",
+"I've already promised my soul to the baker. Sort of.",
+"You had me at good morning. That's the trouble!",
+"Don't show me samples! I'm weak with samples!",
+"I still owe for a boat. I've learned, honestly!",
+"Nobody here's for sale! Not even for a lot!"
 ],
 "woman": [
 "Devils always say it suits you. Don't believe them!",
 "First month free, is it? I know that one!",
-"Do you deliver? No, forget I asked!"
+"Do you deliver? No, forget I asked!",
+"I'd give you nothing! And I give everybody something!",
+"I bought a magic mirror off somebody just like you.",
+"They're so charming! I hate how well it works.",
+"Don't haggle with them! I've never once won!",
+"I want to see the last customer first!",
+"No, I won't just have a little look!",
+"Flattery works on me, devils! Please don't be nice!"
 ]
 },
 "foes/Dragons": {
 "man": [
 "Is it true you never spend any of your gold?",
 "Nine silver, my fire charm. It had best work!",
-"Don't anyone burn! I can't replace you lot."
+"Don't anyone burn! I can't replace you lot.",
+"I could empty your hoard by Friday! Happily!",
+"I've a tin dragon at home. It's nothing like this!",
+"Is the hoard nearby? I'm only asking!",
+"If we win, I'm buying everybody a pony!",
+"Save some breath! I'd toast buns with that!",
+"Would you take a gold watch, dragon? It's nearly gold!",
+"People would queue all day to see you, dragon!"
 ],
 "woman": [
 "Just one goblet! You'd never miss it, dragon!",
 "Please don't follow us home! I've just got curtains!",
-"Get down low! No lotion fixes burnt hair, I've tried!"
+"Get down low! No lotion fixes burnt hair, I've tried!",
+"Have you any idea what you could buy?",
+"Do you ever count it? I never dare count mine!",
+"I'd swap you a music box for a crown!",
+"Ooh, those scales! They'd make such a lamp!",
+"Lend me a little! I'm ever so honest!",
+"I've dreamed about a hoard. There wasn't a dragon in it.",
+"Squad, first pick of the treasure's yours! Just live!"
 ]
 },
 "foes/Eldritch": {
 "man": [
 "Ooh, my head. That's worse than my bills.",
 "Think of something nice, squad! Think of new socks!",
-"Whatever you're selling, no. And I never say no!"
+"Whatever you're selling, no. And I never say no!",
+"I've found something I don't want. I feel ill.",
+"Nobody's ever made a toy of that. Good!",
+"Too many eyes!",
+"Is it pricing me up? It feels like it is.",
+"What would you even get it for a present?",
+"I had a list for market. It's gone right out!",
+"Tonight I'm buying every candle in town."
 ],
 "woman": [
 "I know ninety colours of ribbon. That's none of them!",
 "It's making me feel poor, right down inside.",
-"Where did I put those tinted spectacles?"
+"Where did I put those tinted spectacles?",
+"I'm thinking of the toy shop. I'm staying there!",
+"Oh, I don't like it!",
+"Does it want something? Everybody wants something, don't they?",
+"I bought a jar with an eye in. Never again!",
+"Quick, somebody, what's my favourite colour? I can't think!",
+"I'd give my whole purse to forget that face!",
+"It's got no front! Where would you even pin a brooch?"
 ]
 },
 "foes/Ensorcelled thralls": {
 "man": [
 "What does this enchanter want? I'll pay it!",
 "My hands spend without me too. Horrid, isn't it?",
-"Be gentle! They're having a hot breakfast on me after."
+"Be gentle! They're having a hot breakfast on me after.",
+"Wake up! It's market day! You'll miss it!",
+"Did they get anything for it? Not even a penny?",
+"I know that look. I get it in toy shops!",
+"I hate this. They can't even say no to us.",
+"Fight it! Nobody else gets to choose what you want!",
+"Hire a spell breaker, somebody! Put it on my bill!",
+"I've got a wake up bell at home! The loudest they had!"
 ],
 "woman": [
 "What's your favourite thing? Think of it, hard!",
 "I've been talked into things, but never this. Wake up!",
-"Careful! Those are somebody's favourite people!"
+"Careful! Those are somebody's favourite people!",
+"Let them go! They've got birthdays and everything!",
+"Would a smell of fresh buns wake them?",
+"Hello? Is anyone in?",
+"You can't just have people! You have to ask!",
+"Which shop do you like best? Come on, tell me!",
+"I'd empty my purse to hear one of them laugh.",
+"Who'd want friends they had to enchant? Just buy buns!"
 ]
 },
 "foes/Fae": {
 "man": [
 "I paid for fairy dust once. It was flour!",
 "No bargains, thank you. I only pay in silver.",
-"Do you ever treat anyone, just to be kind?"
+"Do you ever treat anyone, just to be kind?",
+"I'm easily tempted, so please just fight me!",
+"Ooh, they sparkle!",
+"I bought a fairy in a jar. It was a moth!",
+"Don't buy anything here, squad! Not even a berry!",
+"Where's your market? Is it true it's at midnight?",
+"I lost a good kettle to a riddle once.",
+"Don't grant me a wish! I'd use it all at once!"
 ],
 "woman": [
 "Don't accept presents from them! Yes, I'm telling myself too.",
 "So lovely, and so horrid. What a waste!",
-"What do you play for? I only bet buttons now."
+"What do you play for? I only bet buttons now.",
+"They've got better taste than me. I'm furious!",
+"Did you swap my silver buttons for acorns?",
+"Don't dazzle me! It works!",
+"If I wander after them, grab my sleeve!",
+"I left you a thimble! A good one! Remember?",
+"Whatever it costs, it's never money with them, is it?",
+"They laugh at me like shopkeepers do. I know that laugh!"
 ]
 },
 "foes/Gargoyles": {
 "man": [
 "And I was going to get one for the gate!",
 "Oh no. I've a stone frog by my bed.",
-"Who pays extra for teeth on a statue?"
+"Who pays extra for teeth on a statue?",
+"It's looking at me! I only wanted to admire it!",
+"Oh, it's off its stand!",
+"I ordered a stone lion in spring. I'm cancelling it!",
+"Would it sit still if we bought it a plinth?",
+"I need a bigger hammer! I saw one, too!",
+"Did the carver know? They should put up a sign!",
+"No more statues for me. Paintings! I'll get paintings!"
 ],
 "woman": [
 "I had a marble lady once. She never bit anyone!",
 "Don't scratch it! Oh, wait. We have to, don't we?",
-"Real stone, and it moves! I'm trying not to want one."
+"Real stone, and it moves! I'm trying not to want one.",
+"I do like the carving. I don't like the walking!",
+"They'd look sweet with a flowerpot on top.",
+"I bought a chipped one once, out of pity.",
+"It'll ruin our good blades! Those are dear, you know!",
+"Is it cross about the pigeons? I'd buy it a net!",
+"I tipped the last statue I met. It was ever so polite!",
+"I've gone right off stone! I'm having everything in wicker!"
 ]
 },
 "foes/Ghosts": {
 "man": [
 "Is it something you owed? I'll settle it for you!",
 "Did you spend it all in time? I hope so.",
-"Brr! Hot chestnuts after this, and I'm paying."
+"Brr! Hot chestnuts after this, and I'm paying.",
+"Did you have a favourite shop? Is it still there?",
+"I'd hate to be dead with money left over!",
+"Don't take me yet! I've got a hammock on order!",
+"Would flowers help? I know a lovely stall for flowers!",
+"You can't even hold a bun. That's so sad!",
+"What do ghosts like? I want to get it right!",
+"The seller swore this bell kept the dead away!"
 ],
 "woman": [
 "That old mirror I got wasn't yours, was it?",
 "Did your family keep your lovely things, at least?",
-"Don't cry! I'll order you the prettiest headstone!"
+"Don't cry! I'll order you the prettiest headstone!",
+"I'd haunt the market. Why would you come here?",
+"Is there something you never got? Tell me what!",
+"I rented a haunted room once. It was so cheap!",
+"Stay close, squad! I'll get us all night lights!",
+"I wish I could wrap you in something warm.",
+"Nobody wail at me! I'll start crying too!",
+"When I go, spend my savings on a party!"
 ]
 },
 "foes/Golems": {
 "man": [
 "Don't they pay you? Not even on feast days?",
 "Somebody paid a fortune for you, and you're hitting people?",
-"Imagine it carrying my parcels home! Can't we keep it?"
+"Imagine it carrying my parcels home! Can't we keep it?",
+"Where do you even order one that size?",
+"Don't let it step on our supplies! I chose those!",
+"It's as big as my debts!",
+"Could somebody copy those runes? I'd love a small one!",
+"Doesn't it ever want a day out?",
+"I had a clay pig for savings. I broke it weekly.",
+"They never get tired? I get tired just shopping!"
 ],
 "woman": [
 "Did you even get a name? I name my teapots!",
 "Whoever ordered this should've asked for a gentler one.",
-"A wardrobe fell on me once. Stand well clear!"
+"A wardrobe fell on me once. Stand well clear!",
+"All that work, and nobody gave it a nice face!",
+"Careful! It'd flatten a whole china shop!",
+"Can it be sent back?",
+"It never wants anything. I can't imagine that!",
+"I'd give it Sundays off and a big straw hat.",
+"I ordered a garden gnome. They said golem was extra!",
+"Don't just stand there, squad! You're precious, and it's heavy!"
 ]
 },
 "foes/Greenskins": {
 "man": [
 "What a crowd! Pies for this lot would ruin me.",
 "Ooh, it's like fair day! I always overspend.",
-"Any goblins selling something? Quick, before we start!"
+"Any goblins selling something? Quick, before we start!",
+"I'd put money on them, if I had any!",
+"Is there a prize for this? There ought to be!",
+"They're so loud! I love it!",
+"Let's settle it with a pie contest! I'll supply the pies!",
+"I lost a whole month's wages betting on an orc.",
+"Do goblins take credit? Somebody told me they do!",
+"You lot know how to enjoy yourselves! Could we not fight?"
 ],
 "woman": [
 "Oh, you'd be such fun at my birthday party!",
 "My big drum's wasted at home!",
-"Elbows out, squad! This is how I get my bargains!"
+"Elbows out, squad! This is how I get my bargains!",
+"A goblin sold me a map once. Lovely colours!",
+"Ooh, they've brought everybody!",
+"I'd hire you all for a parade!",
+"Can't we just have a dance instead? I'll hire a band!",
+"I want to shout like that at my moneylender.",
+"No, orcs, I can't lend you anything! Not this week!",
+"I'd have sold tickets for this, you noisy darlings!"
 ]
 },
 "foes/Inquisitors": {
 "man": [
 "Yes, I'm guilty! But it was half price!",
 "You haven't been talking to my tailor, have you?",
-"Is there a fine? I'm very good at fines."
+"Is there a fine? I'm very good at fines.",
+"All right, I confess! There's a second hat box!",
+"Is it a sin if it's a present?",
+"Don't burn my catalogues!",
+"I gave to your collection! The man had a tin!",
+"Have you ever had a treat? Just one? Ever?",
+"I can't remember what I spent, never mind my sins!",
+"You'd find me guilty by the receipts alone."
 ],
 "woman": [
 "Three bankers have lectured me. Do your worst!",
 "It isn't a potion, it's perfume!",
-"Don't you search my friends' rooms! Half of it's mine!"
+"Don't you search my friends' rooms! Half of it's mine!",
+"Which bit's the crime? The lace or the spoons?",
+"My cards only tell fortunes! They had gold edges!",
+"Oh no, they're checking everything!",
+"I've never kept a secret or a shilling!",
+"Nobody here's wicked! I know what they like for breakfast!",
+"Don't you dare make a bonfire of nice things!",
+"I bet you were never given toys, inquisitor."
 ]
 },
 "foes/Insects": {
 "man": [
 "Do any of them spin silk? Real silk?",
 "Ugh! That pedlar's bug powder was a swindle!",
-"If one gets in my bed, I'm buying a new bed."
+"If one gets in my bed, I'm buying a new bed.",
+"I sent off for a beetle kit. They were tiny!",
+"Ooh, that shell! You'd get a fine tea tray!",
+"Do they make honey? I'd forgive them for honey!",
+"I'll give anybody a silver to go first!",
+"Keep them out of the food, squad! I got figs!",
+"I'd hire a giant frog this minute! Who rents out frogs?",
+"Could we ride one home? I'd get it a little saddle!"
 ],
 "woman": [
 "Are there moths? Keep them off my good wool!",
 "Imagine the bill for stockings!",
-"I've gone all itchy. I need a bath, with salts!"
+"I've gone all itchy. I need a bath, with salts!",
+"They're shiny as brooches! Horrid, horrid brooches!",
+"I knew I should've got the giant fly swatter!",
+"I'd give my whole purse for a big glass jar!",
+"Spiders live free in my room. Small ones, mind!",
+"Don't squash it on me! This scent's from the capital!",
+"Even I wouldn't take one of those home! Not even free!",
+"My butterfly book never said they came this big!"
 ]
 },
 "foes/Mermen": {
 "man": [
 "Would any of you sell me a pearl?",
 "Do you have stalls down there? Do you haggle?",
-"You didn't sink my boat, did you? I'd just paid!"
+"You didn't sink my boat, did you? I'd just paid!",
+"I could eat oysters till I'm penniless. I have!",
+"Ooh, what shiny scales! Do you polish them?",
+"Mind the fins, everyone!",
+"You can have my shell collection back! Just let us by!",
+"What do you spend, down there? Is it shells?",
+"I've got a bathtub coming. It's the nearest I'll swim!",
+"A sailor sold me a mermaid's comb. Was it real?"
 ],
 "woman": [
 "My goldfish had a little castle. You'd have loved it!",
 "My best ring fell in the sea. Have you seen it?",
-"All those sunken ships! You must have wonderful plates!"
+"All those sunken ships! You must have wonderful plates!",
+"I've always wanted a holiday by the sea. Not this!",
+"Is it true you've got coral beds? I'm so jealous!",
+"Keep your wet hands off!",
+"I'd trade you a parasol for a big pink shell!",
+"I threw you a coin from every bridge, merfolk!",
+"What do you get somebody who lives in the sea?",
+"I nearly took a house on the beach. Lucky escape!"
 ]
 },
 "foes/Plants": {
 "man": [
 "My orchid cost a fortune, and it never bit!",
 "I always tip gardeners. Now I know why!",
-"Grabby vines! You're worse than my creditors."
+"Grabby vines! You're worse than my creditors.",
+"I ordered seeds off a stranger. Please, not these!",
+"What do you feed it? No, don't say it!",
+"I'd sooner have a cactus. A cactus stays in its pot!",
+"Somebody lend me some shears! Mine were only for show!",
+"I used to send roses to everybody. Maybe just cards now.",
+"Let's chop it up! I'll get nice pots for the bits!",
+"Do they grow fruit? Is it good? Could we sell it?"
 ],
 "woman": [
 "Ooh, I want a cutting for my windowsill!",
 "Thorns! I should've got us all thick gloves.",
-"Imagine what a florist would charge for you!"
+"Imagine what a florist would charge for you!",
+"I kill every houseplant I get. Let me at it!",
+"Nobody sniff the flowers! I always sniff the flowers!",
+"I've got a greenhouse half built. I may stop there!",
+"The seed man said it'd brighten up a corner!",
+"Oh, but the colour! Why must it bite?",
+"I'd get you a lovely trellis if you'd settle!",
+"Silk flowers from now on. I know just the stall!"
 ]
 },
 "foes/Skeletons": {
 "man": [
 "Not even a pocket left. That's awful!",
 "I've a new fiddle to learn, bones. Stay dead!",
-"When I'm bones, bury me with all my hats."
+"When I'm bones, bury me with all my hats.",
+"You served all that time! Did you ever get a treat?",
+"Oh, they're rattling!",
+"I'd better start enjoying my money faster!",
+"I'll find you all a nice plot, with a view!",
+"What did you save up for, bones? I never know!",
+"A bone flute cost me a week's wages. Sorry!",
+"Can you still taste cake? No? Oh, I'd hate that!"
 ],
 "woman": [
 "Still soldiering? Does anybody even give you wages?",
 "I'm throwing out my bone dice tonight.",
-"All bones! I'd treat you to supper if I could."
+"All bones! I'd treat you to supper if I could.",
+"Does anything still make you happy, bones? Anything at all?",
+"I'd put cushions in with you. That looks so uncomfortable!",
+"I've picked out my tomb already. It's got lions!",
+"They took nothing with them. I knew it! Spend, everybody!",
+"I had a sugar skull at the fair. Much sweeter!",
+"Squad, keep your skin on! I've got creams for it!",
+"Were you young? Did you get to see the sights?"
 ]
 },
 "foes/Slavers": {
 "man": [
 "I love money. I wouldn't touch yours.",
 "What did you buy with it, slavers? Tell me!",
-"I owed a slaver once. I hardly slept."
+"I owed a slaver once. I hardly slept.",
+"I'd give away my last coin before I'd join you!",
+"Nobody's yours to sell!",
+"I can't even sell my old boots. And you sell people!",
+"I've spent badly, but I've never spent like that.",
+"Did my money ever end up with you? I need to know.",
+"Those people had plans! They had things they wanted!",
+"When did they last choose their own supper? Let them go!"
 ],
 "woman": [
 "I'd buy nearly anything. Never a person!",
 "A dealer told me what I'd fetch. I still feel sick.",
-"Everyone you caught gets new shoes. My treat!"
+"Everyone you caught gets new shoes. My treat!",
+"Who are your customers? I want to know who buys!",
+"I'll spend every coin I have on getting them home!",
+"You'd sell my friends? My friends? Oh, I'm furious!",
+"I owe money everywhere. Is that how you catch people?",
+"I've never wanted anything as much as I want you stopped!",
+"I've been skint for years, and I never sold anybody!",
+"I'd sell every pretty thing I own to shut you down!"
 ]
 },
 "foes/Slimes": {
 "man": [
 "I had a jelly mould that shape. Lovely copper!",
 "If it swallows my money, do I get change?",
-"I've got the good burn ointment. Help yourselves!"
+"I've got the good burn ointment. Help yourselves!",
+"It'd look marvellous in a big glass bowl!",
+"Is that somebody's buckle in there? Ooh, can we fish it out?",
+"I ordered a slime lamp. They sent a candle!",
+"Throw it something cheap! Has anyone got something cheap?",
+"Use the old swords, squad! It'll ruin the nice ones!",
+"I'd pay for a long spoon right now!",
+"Throw sand on it! I'll get us more sand!"
 ],
 "woman": [
 "Rings off, everybody! That slime eats anything!",
 "Ooh, it wobbles! Do they come in other colours?",
-"It swallows everything it sees? I know that feeling."
+"It swallows everything it sees? I know that feeling.",
+"I had a face cream just like that. It stung too!",
+"Could it get wine stains out, do you think?",
+"Quick, give me a bucket! I own eleven at home!",
+"Don't let it touch you! You're worth more than rings!",
+"I had a pudding wobble like that. I cried when it fell.",
+"If it eats my purse, it'll still be hungry!",
+"Everybody's getting new boots after this slime. Tell me your sizes!"
 ]
 },
 "foes/Soldiers": {
 "man": [
 "A soldier owes me ten silver. Any of you?",
 "Have you got a drummer? I've always wanted a drum!",
-"Everybody said the army would teach me thrift!"
+"Everybody said the army would teach me thrift!",
+"I had the whole set of tin soldiers. Painted!",
+"Look how straight they stand!",
+"Who's your cook, soldiers? Are they treating you well?",
+"Let me talk to your captain! I'll stand you all lunch!",
+"I could never do it. They make you save!",
+"Do you get to choose anything, soldiers? Even your socks?",
+"They've practised. I spent our practice money on a picnic."
 ],
 "woman": [
 "A whole company! Imagine the bill for boots.",
 "When's your payday, soldiers? I know a wonderful shop!",
-"I joined up for the buttons. I lasted a week."
+"I joined up for the buttons. I lasted a week.",
+"I'd give each of you a different hat!",
+"Who polishes all that? I'd hire them tomorrow!",
+"Oh, they march so nicely!",
+"I always throw flowers at parades. I've none today!",
+"Break ranks, soldiers! There's a fair in town somewhere!",
+"A sergeant still writes to me about a borrowed tent.",
+"Did you join for the money? Is it any good?"
 ]
 },
 "foes/Spirits": {
 "man": [
 "If I pawned anything of yours, ancestors, I'm sorry!",
 "I throw silver in every wishing well. Remember me?",
-"Don't be cross, spirits! I'll get your shrine gilded!"
+"Don't be cross, spirits! I'll get your shrine gilded!",
+"I carry a lucky acorn! Does that help, spirits?",
+"What would you like? Milk? Honey? A really nice bell?",
+"Oh, you're so beautiful!",
+"I picked those bluebells! I only wanted something for free!",
+"Did my ancestors spend like me? Is one of you laughing?",
+"I'd never sell the old forest! Nobody's asked, but still!",
+"I left you a tin whistle under the oak, spirits!"
 ],
 "woman": [
 "Ancestors, please don't look at what I owe.",
 "I left honey cakes at your shrine. The expensive ones!",
-"I own nine spirit charms. All in my room!"
+"I own nine spirit charms. All in my room!",
+"Great grandmother's brooch is at the pawnshop. Please don't be her!",
+"I'd plant you a whole orchard, spirits! I'd start tomorrow!",
+"What do you give a river? I'd really like to know!",
+"I tie a silver bell on every sacred tree I pass!",
+"Nobody offer it coins! I tried that once. It sulked.",
+"Do you remember when there wasn't any money? Was it dull?",
+"I named my best teapot after a river spirit! Was that you?"
 ]
 },
 "foes/Tribesmen": {
 "man": [
 "Would a present help, tribe? I love choosing presents!",
 "I lost my house to debts. I understand, tribe.",
-"Does somebody here carve? I'd love a mask!"
+"Does somebody here carve? I'd love a mask!",
+"I had a tribal drum once. Should I give it back?",
+"You made all this yourselves? With no shops?",
+"I'll send blankets! Good ones! Just let us through!",
+"Would you trade, tribe? I've got a lovely brass kettle!",
+"I'd love your drummers at my birthday! Must we fight?",
+"Is there a feast day coming, tribe? I'd send a cake!",
+"I'd swap my good compass for a song, tribe! Please?"
 ],
 "woman": [
 "Your land's safe from me. I've never saved enough!",
 "If we've trodden on anything sacred, I'll replace it!",
-"You'd never pawn your land, would you? I admire that."
+"You'd never pawn your land, would you? I admire that.",
+"Honestly, we're only passing!",
+"You share everything here, don't you? I'd love that!",
+"I swapped a clock for a tribal blanket. Best swap ever!",
+"Don't tread on the flowers, squad! Those might be special!",
+"I wish I'd learned how to say hello properly.",
+"Would your chief like a music box? I've got a spare!",
+"You've kept it all so long. I can't keep a teacup!"
 ]
 },
 "foes/Vampires": {
 "man": [
 "Centuries old! Your debts must be enormous.",
 "Is it true about the velvet in your coffins?",
-"Silver! Why did I let all my silver go?"
+"Silver! Why did I let all my silver go?",
+"Do you get the good tailors, living that long?",
+"I'd be so bored without puddings! Aren't you bored?",
+"Don't bite! I'm all sugar!",
+"I rented my cellar to a pale gentleman once. Oh no!",
+"Who does your portraits? You can't use a mirror!",
+"I've got tickets for a morning boat! I need to like sunshine!",
+"Can I offer you a nice blood orange instead?"
 ],
 "woman": [
 "Where do vampires shop? Everything shuts at sundown!",
 "Not my neck! I've a necklace on order!",
-"I had garlic for vampires. I gave it all away!"
+"I had garlic for vampires. I gave it all away!",
+"All those years of collecting! Your attics must be heavenly!",
+"Don't stare, they're too elegant!",
+"Whoever gets bitten, I'm fetching the best doctor in town!",
+"They look so expensive! It's making me shy!",
+"Is it lonely, outliving everybody you gave presents to?",
+"I've got a sun lamp at home! At home, of course!",
+"Keep your velvet! I like being warm!"
 ]
 },
 "foes/Zombies": {
 "man": [
 "They shuffle like me on rent day.",
 "Oh, that stink! And I'd ordered oysters!",
-"A silver each to keep them off me! They're dripping!"
+"A silver each to keep them off me! They're dripping!",
+"Go back to bed! I'll throw in a pillow!",
+"They're slow! We could stop for a pie and still win!",
+"I had a cheese that smelt like this. I miss it.",
+"Somebody's buried them in their best, and look at it!",
+"I'm getting us all scented hankies by tonight!",
+"Did you never get to do the nice things first?",
+"Keep them off the picnic basket! It's wicker!"
 ],
 "woman": [
 "That smell! I know a wonderful soap seller.",
 "Poor rotten dears. I'd have got you nicer coffins.",
-"Rosewater for everyone after this. Zombies cling!"
+"Rosewater for everyone after this. Zombies cling!",
+"I'll never complain about the fish market again!",
+"Don't let it drip on the presents, squad!",
+"I've a whole drawer of scented candles, and none here!",
+"I'd hoped for a quiet afternoon choosing wallpaper.",
+"Nobody get bitten! I've got us a table booked!",
+"I'd spend my last penny on a peg for my nose!",
+"Zombies! And I've just treated myself to new bed sheets!"
 ]
 },
 "foes/Northern Jarldom": {
 "man": [
 "I've three Northern furs. It isn't even cold!",
 "Your jarl hands out rings? I'd be a marvellous jarl!",
-"Do you really drink from horns? I want one!"
+"Do you really drink from horns? I want one!",
+"Could I have a go in the longship after?",
+"Ooh, proper Northern axes!",
+"Do your bards write songs to order? I'd like three!",
+"A Northerner taught me dice. I walked home barefoot!",
+"You must spend a fortune on firewood up there!",
+"I'd trade you my best cheese for a dragon prow!",
+"Doesn't a feast sound nicer, Northerners? I'll get the boar!"
 ],
 "woman": [
 "How much is a longship? Roughly?",
 "Northerners! Did you bring any amber? I adore amber!",
-"Painted round shields would look gorgeous over my bed!"
+"Painted round shields would look gorgeous over my bed!",
+"I tried a Northern steam bath. I booked ten more!",
+"Don't you get tired of grey, up there in the snow?",
+"I've a whalebone comb from the North. I'd never lose it!",
+"They bury their chiefs with the ship? The whole ship?",
+"I'd come north for the lights. Are they free?",
+"Do you sell those longship rides, Northerners? I'd book tonight!",
+"I sent for a Northern cheese once. The whole street complained!"
 ]
 },
 "foes/Western Kingdom": {
 "man": [
 "I ordered a coat of arms. It's got a peacock!",
 "Aren't goose feathers dear? Save your arrows, archers!",
-"If I were a lord, everybody would get a cow!"
+"If I were a lord, everybody would get a cow!",
+"I went to a tournament for the snacks. I stayed a week!",
+"Would your king lend to me? Everybody else has stopped!",
+"I rode in a joust once. I'd hired the horse!",
+"They've got ranks for everything! Where would I go?",
+"Do foot soldiers get a share, or just the knights?",
+"I tipped a knight once. They were terribly offended!",
+"Could I sponsor one of you knights? I'd choose the colours!"
 ],
 "woman": [
 "How much does a knighthood cost? I'm only curious!",
 "A knight told me ladies don't haggle. I never do!",
-"I'd love a castle. Imagine choosing all the curtains!"
+"I'd love a castle. Imagine choosing all the curtains!",
+"I gave a knight my scarf. I'd like it back!",
+"Do you have to be born a lord? Can't you save up?",
+"Mind those arrows, darlings!",
+"Your castles are so draughty! Has nobody heard of rugs?",
+"I threw a banquet fit for a king. I'm still hiding!",
+"Honour's lovely, knights, but do you ever have fun?",
+"I'd have a moat with swans. Do yours have swans?"
 ]
 },
 "foes/Eastern Empire": {
 "man": [
 "I broke an Imperial vase. I'm still paying it off.",
 "Did you bring fireworks? Please say you brought fireworks!",
-"My lacquer box came from your Empire! It's gorgeous!"
+"My lacquer box came from your Empire! It's gorgeous!",
+"I got an Imperial puzzle box. My wages are still inside!",
+"Are they allowed pocket change? They look so serious!",
+"Not one wobble! Amazing!",
+"I'd love a paper lantern as big as a house!",
+"Which of you do I ask about the noodles?",
+"I tried your breathing lessons. I left to go shopping!",
+"Could I send you all kites? You need some kites!"
 ],
 "woman": [
 "Your Empire's silk is heaven! Must we fight?",
 "Imperial guards, does nothing tempt you? Not even cake?",
-"I saved up for Eastern tea. Two whole days!"
+"I saved up for Eastern tea. Two whole days!",
+"I've an Eastern screen with cranes on. I talk to them!",
+"Oh, they're so tidy!",
+"I'd spoil that line in a minute. I'd see a butterfly!",
+"They don't even look at us. I tried so hard today!",
+"I learned to write one Imperial word. It means plum!",
+"Is the capital truly full of night markets? I'd never sleep!",
+"I wish I had their patience. I'd own a house!"
 ]
 },
 "foes/Southern Isles": {
 "man": [
 "An islander sold me a parrot. It swears!",
 "Raiders! You get through money like I do!",
-"Which island makes the best rum? I'll order a barrel!"
+"Which island makes the best rum? I'll order a barrel!",
+"I've always wanted a hammock from the Isles! A striped one!",
+"Did you bury any treasure? I could never leave it buried!",
+"Let's all go south after this! I'll find the fare!",
+"I like them! Oh, why do I have to like them?",
+"I grew a pineapple from your islands. It took all my wages!",
+"Could you teach me to dance, if nobody dies?",
+"I lost a week's wages on your boat race, islanders!"
 ],
 "woman": [
 "You raid ships? My parcel was on a ship!",
 "Islanders! Did you bring any of that coral?",
-"I ate Island mangoes till I was skint. Worth it!"
+"I ate Island mangoes till I was skint. Worth it!",
+"Do you do trips round the islands? With lunch?",
+"I'd swap my winter boots for one week on your beach!",
+"Ooh, those curved swords!",
+"I've an island shell that sings. I listen to it nightly!",
+"Would you come and play at our fort? I'd pay double!",
+"They'd get on with us so well! It's such a shame!",
+"Share the loot evenly, do you? I'd give mine away!"
 ]
 },
 "foes/Wolfkin Tribes": {
 "man": [
 "Your pack stays when the money's gone? Lucky wolves.",
 "Could you sniff out a ring I lost?",
-"Do wolfkin wear earrings? You've got the ears for it!"
+"Do wolfkin wear earrings? You've got the ears for it!",
+"I'd be a dreadful hunter! I'd just order the pheasant!",
+"Is it rude to offer you a bone? It's a good one!",
+"A wolfkin made me a cloak pin. I won't ever pawn it!",
+"Do you howl for fun? I'd come and listen!",
+"They've each got somebody beside them. I try to buy that!",
+"What does your pack do on a feast day? Could I come?",
+"They can smell what I had for lunch! It was truffles!"
 ],
 "woman": [
 "What do you brush your tails with? I must know!",
 "Wolfkin! I had sausages, and I gave them all away.",
-"The whole pack shares dinner? I'd fit right in!"
+"The whole pack shares dinner? I'd fit right in!",
+"I got a whistle only wolfkin can hear. Sorry about that!",
+"Your ears are so soft looking! I'd better not ask!",
+"Could I send your whole pack some winter mittens?",
+"I wore too much perfume for this! They'll find me first!",
+"Do wolfkin keep treasures, or do you travel light?",
+"A wolfkin told me I own too much. I cried!",
+"I'd swap half my things to run like that!"
 ]
 },
 "foes/Catfolk Bazaar": {
 "man": [
 "The Bazaar sees me coming. They put out cushions!",
 "Put the knives away and show me your carpets!",
-"Never let me haggle with catfolk! I end up paying more!"
+"Never let me haggle with catfolk! I end up paying more!",
+"How much to go home? Name it! No, don't name it!",
+"Do I still get my tenth cushion free, catfolk?",
+"They know my birthday at the Bazaar! They send vouchers!",
+"I'd miss the Bazaar terribly! Please let's not fall out!",
+"Were those knives in the spring sale? I missed it!",
+"Is this about the rug, catfolk? I'll settle up on Friday!",
+"My whole purse went on one Bazaar teapot. It's perfect!"
 ],
 "woman": [
 "I still owe the Bazaar. Stand in front of me!",
 "Catfolk traders always call me darling. I know why!",
-"Is the Bazaar open after this? I need lamps!"
+"Is the Bazaar open after this? I need lamps!",
+"That's my favourite lamp seller's cousin, I'm sure of it!",
+"Who'd you get the contract from? I'll offer more! On credit!",
+"Don't say a price, squad!",
+"I went in for a button. I came out with a camel!",
+"They're going to rob me, and I'll thank them!",
+"You're always so nice to me at the counter, catfolk!",
+"I once beat a catfolk down to half. I still boast!"
 ]
 },
 "foes/Elven Woods": {
 "man": [
 "An elf's carving me a spoon. Ready in sixty years!",
 "Did you find my present, elves? Under the oak?",
-"Just trees? No lamps, no cushions? Oh, elves!"
+"Just trees? No lamps, no cushions? Oh, elves!",
+"I carved my name on a bench, not a tree! Honest!",
+"Where do you get bowstrings? Is there an elven shop?",
+"Which tree are they in?",
+"They've had that bow for centuries! I can't keep gloves!",
+"I had an elven cloak. I lost it! It's very good!",
+"I'd put lanterns all through these woods. You'd love it!",
+"Druids! Can you make a plum tree grow faster?"
 ],
 "woman": [
 "Elven bows! Nobody tell me the price.",
 "An elf called my taste loud. I was thrilled!",
-"I can't bear this quiet. Elves, do you like ribbons?"
+"I can't bear this quiet. Elves, do you like ribbons?",
+"I've an elven flute. It won't play for me!",
+"They look at me as if I'm a cheap vase.",
+"Oh, they're graceful! I'm jealous!",
+"Wouldn't you like a swing in those trees? I'd send one!",
+"I told an elf I'd be thrifty. They waited ten years!",
+"You only take what you need? I'd be lost by noon!",
+"Elves, I planted one tree! It came in a lovely pot!"
 ]
 },
 "foes/Dragon Throne": {
 "man": [
 "If I had a hoard, it'd be gone by Friday!",
 "What's the nicest thing in the hoard? Do tell!",
-"Your lord should throw a party! Has nobody said?"
+"Your lord should throw a party! Has nobody said?",
+"Does your lord need somebody to do the spending? I'm free!",
+"I'd guard it badly. I'd keep giving people bits!",
+"Do you get a goblet each at midwinter? You should!",
+"I asked a dragon lord for a loan once. By letter!",
+"They're huge, squad! I'll get us all a ladder!",
+"What's it like, dusting all that gold?",
+"Come and work with us! I'd shower you with presents!"
 ],
 "woman": [
 "Lend me your lord's hoard. Just for one afternoon!",
 "Dragonkin! I know somewhere marvellous for horn polish.",
-"You guard a hoard and never touch it? How?"
+"You guard a hoard and never touch it? How?",
+"Is it true nobody's ever been given a gift from it?",
+"I'd cry, guarding all that and never trying on a crown!",
+"Scales and gold! How grand!",
+"I got my horned hat for a play. I feel silly now!",
+"Dragonkin, would you like a day off? I'll write the note!",
+"I keep my treasure in a biscuit tin. It's mostly biscuits!",
+"All that gold lying still! It makes my fingers itch!"
 ]
 },
 "foes/Orc Horde": {
 "man": [
 "Orcs robbed me once. They ended up lending me money!",
 "You'd love my gong, orcs. It's so loud!",
-"An orc sat on my new chair. We're still friends!"
+"An orc sat on my new chair. We're still friends!",
+"You can have the cheese, orcs! Leave me the gramophone!",
+"I'd have shared my dinner! It was a big one!",
+"Orcs, I've got nothing left! Ask my landlord!",
+"Don't take the presents! They've got names on!",
+"Would the Horde like a mascot? I know a pig!",
+"I armwrestled an orc for a hat. I've still got a wrist!",
+"Who feeds you all? They must be ruined!"
 ],
 "woman": [
 "You just grab things? You're missing the fun of choosing!",
 "Stop shouting, orcs! I'd have given you some!",
-"An orc carried my parcels for me. Such a sweetheart!"
+"An orc carried my parcels for me. Such a sweetheart!",
+"Take the curtains, take the clock, but leave my friends!",
+"What do you even do with it all, Horde?",
+"I lent an orc my umbrella. It came back mended!",
+"There's an orc baker in town! Giant buns! Go and see!",
+"If you break my teapot, orcs, I'll be heartbroken!",
+"I want big boots like an orc's! Who makes them?",
+"Shall I write you a list, orcs? I know what's worth having!"
 ]
 },
 "boss/Bandits": {

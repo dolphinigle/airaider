@@ -851,432 +851,936 @@
 "man": [
 "Robbers, jobbers, clobbers... Oh, this lot's easy!",
 "I'll call you forty thieves. You're welcome!",
-"I was paid in soup for years. Rob that!"
+"I was paid in soup for years. Rob that!",
+"Which of you is the chief? I need a name to rhyme!",
+"Highway, my way... No, give me a moment.",
+"I used to sing on lonely roads, in case of you lot.",
+"Somebody shout something daring! I'll tidy it up later.",
+"Does anyone sing about you? Would you like them to?",
+"Every inn will ask for this one. Everybody's been robbed.",
+"One at a time, bandits! I lose track in crowd scenes."
 ],
 "woman": [
 "All I've got is verses. Take two, they're dreadful!",
 "Every bandit ballad has a weeping maiden. Not mine!",
-"Stand up straight, leader! I'm making you the handsome one."
+"Stand up straight, leader! I'm making you the handsome one.",
+"Your money or your life. It does have a lovely beat.",
+"Surrender now and I'll call you misunderstood!",
+"The bandit songs I learnt were all far too kind.",
+"Have you robbed any other bards? Who? I'm curious!",
+"Mind my throat, you ruffians! I'm singing tonight.",
+"Outlaws! Oh, they'll want every detail back at the fort.",
+"You'll be the heroes here, friends. I've already decided."
 ]
 },
 "foes/Beasts": {
 "man": [
 "Growl again, please. Lower. That's my chorus!",
 "What rhymes with teeth? Beneath! Oh, I don't like that.",
-"Lovely wild eyes. I'm putting a full moon in."
+"Lovely wild eyes. I'm putting a full moon in.",
+"Nobody howl back. I tried that once, and they answered.",
+"I can sing lullabies. Shall I try one?",
+"Bite, fright, night... That's a good dark start!",
+"I've sung about wild beasts for years. From indoors.",
+"Listen to them breathe. It's all in time!",
+"Please don't eat the bard. Nobody else knows the tune.",
+"I'll call them monsters. Beasts sounds a bit small for you."
 ],
 "woman": [
 "Easy, beauties. I'm all gristle and high notes.",
 "Paws, claws, jaws... Somebody stop me there!",
-"Did you hear that snort? Perfect timing!"
+"Did you hear that snort? Perfect timing!",
+"Hush, all of you. I want to hear what they sound like.",
+"I'll say they had red eyes. Everyone likes red eyes.",
+"Do animals like music? Quick, does anybody know?",
+"I do a very good growl on stage. It feels silly now.",
+"Fur, grr... Does that count as a rhyme?",
+"I'm frightened, so I'm humming. Don't mind me.",
+"Nobody gets eaten! I've grown fond of this cast."
 ]
 },
 "foes/Celestials": {
 "man": [
 "Wings, kings, stings... Heaven's making this easy!",
 "I was a choirboy till my voice broke. Does that count?",
-"Leader, stand in their light. Oh, that's gorgeous!"
+"Leader, stand in their light. Oh, that's gorgeous!",
+"I've sung so many hymns to you. Were they any good?",
+"Who do I pray to for a good ending now?",
+"Bright, smite, flight... I'd better stop at smite.",
+"Is it true you've got harps? Could I hear one?",
+"They sound so certain. I change my mind every verse.",
+"Aim for the wings, friends! Sorry, that sounded awful.",
+"I always hoped they'd come for my singing."
 ],
 "woman": [
 "They've got light and wings. We need a better entrance!",
 "Glare back at them, leader! It's going in the first verse.",
-"Do you take requests up there? Something with a tune?"
+"Do you take requests up there? Something with a tune?",
+"I practised for heaven's choir. I suppose that's off.",
+"Could you be a little less perfect? You're hard to describe!",
+"What did we do, angels? Tell me, I'll put it in.",
+"I had the solo in every hymn. Put in a word!",
+"I'm scared of them, and I still want to sing along.",
+"I had a lovely soft ending planned for heaven. Not now!",
+"Somebody gasp! An army from heaven deserves a gasp."
 ]
 },
 "foes/Constructs": {
 "man": [
 "No hearts, no names. How do I write a villain?",
 "Hit one! I want to know what note it makes.",
-"They won't even clap when we win."
+"They won't even clap when we win.",
+"Listen to that ticking. It's faster than I'd play it.",
+"I can't charm a machine. What am I for?",
+"Somebody made you. Did they ever hum while they worked?",
+"I'll say they had burning hearts. It helps the story.",
+"Break them in time, friends! One, two, and hit!",
+"I'd love to borrow one of those springs for my drum.",
+"Whirr, purr... It's almost sweet, until it hits you."
 ],
 "woman": [
 "Not a blink from any of them. I've had suitors like that.",
 "Cogs, dogs, frogs... No, that's not frightening anybody.",
-"Swear at them, leader! Somebody has to have feelings in this."
+"Swear at them, leader! Somebody has to have feelings in this.",
+"Metal men! That's half my chorus already.",
+"I can't tell which one hates us. I like to know.",
+"Come on, squad, make some noise! They've got us beaten there.",
+"Tick, trick, quick... Oh, that goes along nicely!",
+"I'd give them names, but then I'd feel sorry.",
+"They never miss a beat. I've worked with drummers who did.",
+"Somebody scream when it's over. I want a proper finish."
 ]
 },
 "foes/Cultists": {
 "man": [
 "Such gloomy robes! Nobody ever worships anything cheerful.",
 "They've a whole choir. We've one tenor and some swearing.",
-"I've sat through worse recitals. Not many."
+"I've sat through worse recitals. Not many.",
+"Your chant's half a beat slow. Sorry, it's bothering me!",
+"What's your god called? I hope it's short.",
+"I'd believe in anything with a decent chorus. Nearly did, once.",
+"Chant, can't, shan't... That last one's my answer!",
+"They mean every word. I do envy that.",
+"Does your dark master ever clap? Mine would have to.",
+"I want everybody here for the last verse. Everybody!"
 ],
 "woman": [
 "Doom, gloom, tomb... They've practically done it for me!",
 "I bet there's dreadful gossip after prayers.",
-"Say something noble, leader! They'll only say something long."
+"Say something noble, leader! They'll only say something long.",
+"Who does your words? They want cutting by half.",
+"I do love a secret. Go on, what's yours?",
+"That prayer's going to be stuck in my head for days.",
+"Were any of you singers, before all this?",
+"I'll call it an evil temple. It doesn't matter where we are.",
+"A whole faith, and not one song you can dance to!",
+"Don't listen too closely. That's how a tune gets you."
 ]
 },
 "foes/Demons": {
 "man": [
 "Look at those shoulders! I'll have to make yours bigger.",
 "My brothers got the muscles. I got the rhymes. Help!",
-"Horns! At last, a brass section!"
+"Horns! At last, a brass section!",
+"Roar for me, demons! I want to get the sound right.",
+"I've rhymed hell with bell all my life. I'm sorry!",
+"Brawn, torn, mourn... No, let's stop before mourn.",
+"Do they have songs down there? I bet they're loud.",
+"Be quick, everyone! A short fight makes a lovely song.",
+"I told a whole tavern I'd fought demons. Now I must.",
+"Somebody remember this if I faint!"
 ],
 "woman": [
 "My knees are knocking. Nice rhythm, actually.",
 "They told me to sing about flowers. Flowers! Look at this!",
-"You wrestle the biggest one, leader. In verse two, anyway."
+"You wrestle the biggest one, leader. In verse two, anyway.",
+"I'll say the ground shook. Did it? I'm saying it did.",
+"Straight up from below! What an entrance!",
+"I can out-shout a demon. I've filled bigger halls.",
+"Hell, yell, farewell... Not farewell! I take it back!",
+"What makes you so angry? I'd honestly like to know.",
+"I want all of us in the last chorus.",
+"Gentle songs are no use here. Somebody give me a drum!"
 ]
 },
 "foes/Devils": {
 "man": [
 "Fame for my soul? How much fame, exactly?",
 "Contract, attacked... Close enough! Go!",
-"Beautiful liars. I'm almost jealous of the technique."
+"Beautiful liars. I'm almost jealous of the technique.",
+"They've got better lines than me. Hit them quickly!",
+"I lie too, but mine have a tune.",
+"Could you get me one perfect rhyme for orange? Just asking!",
+"Charm, harm, arm... Count your arms afterwards, friends!",
+"I dreamt I signed one of those. I woke up humming.",
+"Don't trust that voice. I do that voice myself!",
+"No bargains today, devils! We've a fine ending already."
 ],
 "woman": [
 "So polite! Check your pockets, everyone.",
 "A gentleman offered to make me famous, too. Same smile.",
-"Deal, steal, squeal... That's them from start to finish!"
+"Deal, steal, squeal... That's them from start to finish!",
+"I've had contracts from innkeepers. You don't frighten me!",
+"Oh, what a voice! Don't listen to a word of it.",
+"Whose souls have you got? Anyone I've heard of?",
+"Leader, you're the one nobody could tempt. Please be that one!",
+"Sign, mine, fine... It's never fine, is it?",
+"I want their promises in the song. Every broken one.",
+"My best compliments sound just like theirs. I'm rather ashamed."
 ]
 },
 "foes/Dragons": {
 "man": [
 "Dragons! I've been lying about meeting these for years.",
 "Whoever lands the last blow, hold the pose a moment.",
-"By supper, the smallest one will be big as a barn."
+"By supper, the smallest one will be big as a barn.",
+"Dragons! Oh, I hope I do this justice.",
+"Scales! I practise those every morning.",
+"Smoke, choke, croak... My poor voice! Be quick!",
+"Do dragons like being sung about? You look the type.",
+"In the old songs, the bard always lives. I'm trusting that.",
+"What do I call you, dragon? Something with thunder in it!",
+"I can't make this any grander. It's already dragons!"
 ],
 "woman": [
 "I'm nobody's princess! I'm here to do the words.",
 "Fire, dire, pyre... I'd like a cheerier rhyme.",
-"What colour is that? Gold? I'm saying gold."
+"What colour is that? Gold? I'm saying gold.",
+"I've waited my whole life for this verse. I feel sick.",
+"Could you roar once more, dragon? I was too busy screaming.",
+"Somebody get a scale for me! They'll never believe it otherwise.",
+"The old songs never say how hot it is.",
+"Spread out! I want all of you in the last verse.",
+"I played the dragon once, at a fair. I was marvellous.",
+"Dragon slayers! Doesn't that sound like us?"
 ]
 },
 "foes/Eldritch": {
 "man": [
 "How many eyes? Call it a hundred. I'm not counting.",
 "Nothing rhymes with that. Nothing should.",
-"I looked once and forgot my own chorus."
+"I looked once and forgot my own chorus.",
+"It's humming. Please, somebody tell me it's humming.",
+"Sing with me, friends. Anything with a tune we know!",
+"Slither, wither, whither... I've lost where I was going.",
+"I always wanted to see something new. Not this new.",
+"I'll leave this verse out when I sing to people.",
+"Where does it start? I can't even find the first line.",
+"I had a lovely opening ready. It's gone. It's just gone."
 ],
 "woman": [
 "I've got no word for that. Me! No word!",
 "Tell me some gossip, quick. Anything ordinary.",
-"Let's say it was a big squid. People like squid."
+"Let's say it was a big squid. People like squid.",
+"Could it be beautiful, to another one of those?",
+"My rhymes have all gone. Give me a word, anyone!",
+"Every note in my head's gone sour. Is it just me?",
+"Gaze, daze, maze... Oh, don't let me look again.",
+"I'll tell this one in daylight, with the door open.",
+"What does it want? All my villains want something.",
+"Hit it before I start to understand it!"
 ]
 },
 "foes/Ensorcelled thralls": {
 "man": [
 "They're not the villains. I'll write them kindly.",
 "You in there! What's your favourite tune? Hum it!",
-"That enchanter's getting the nastiest rhyme I've got."
+"That enchanter's getting the nastiest rhyme I've got.",
+"Somebody's waiting for each of them. Go gently, please.",
+"Who were they before? I want to ask every one of them.",
+"The song's about waking them up. Help me make it true!",
+"Spell, fell... and then all's well. Let it be all's well!",
+"Leader, be a gentle hero today. That's much harder to rhyme.",
+"I've charmed crowds. I always let them go home after.",
+"Don't cheer when they fall. Not this time."
 ],
 "woman": [
 "No boasting today, leader. I'll tell this one straight.",
 "People have put words in my mouth. Never like this.",
-"Softly, everyone. I'm no good at sad endings."
+"Softly, everyone. I'm no good at sad endings.",
+"It's like a song with somebody else's words in it.",
+"Mind, kind, unbind... Yes, that one! Let's do that!",
+"Sorry, all of you! I'll say you fought it bravely.",
+"Does it hurt, being made to fight? I'm so sorry.",
+"I'd love to see what their own smiles look like.",
+"Somewhere in there, somebody's fighting harder than any of us.",
+"Free them, friends! I've got my heart set on happy tears."
 ]
 },
 "foes/Fae": {
 "man": [
 "They're prettier than us. I'll fix that later.",
 "Fair, hair, beware... There, that's the whole warning!",
-"How about a rhyming contest instead? No? Pity."
+"How about a rhyming contest instead? No? Pity.",
+"Is it true you steal musicians? I'm asking for myself.",
+"Don't dance! Whatever they play, do not dance!",
+"I've borrowed a few fairy tunes. I hope they don't recognise them.",
+"Everything I say about them rhymes by itself. I don't trust it.",
+"Court, sport, caught... Let's not end on caught.",
+"What are the rules? They always have rules in the songs.",
+"I'd trade a year of my life for that fairy fiddling. Don't let me!"
 ],
 "woman": [
 "Oh, what a gorgeous lot! I'm furious.",
 "No real names, leader! I'll call you Buttercup.",
-"They'd keep my voice in a jar. Well, they can't have it!"
+"They'd keep my voice in a jar. Well, they can't have it!",
+"One song at your court! Just one! No, hold me back.",
+"I grew up on fairy songs. Nobody mentioned the cruelty.",
+"Glitter, bitter... See, that's them in two words!",
+"Who's feuding with whom at court? Just a little hint!",
+"They'll want to win prettily. Let's win loudly!",
+"I've called so many people fair as the fae. I'm sorry.",
+"Is that music, or is it just me?"
 ]
 },
 "foes/Gargoyles": {
 "man": [
 "I've played to faces like that. Mostly at weddings.",
 "Aim for the nose! Statues always lose the nose.",
-"Stone, bone, groan... I don't like where this is going."
+"Stone, bone, groan... I don't like where this is going.",
+"I sang to a statue for practice. It never moved!",
+"What have you seen from up there? Tell me everything!",
+"Somebody knock on one. I bet it rings!",
+"Turn back to stone, please! You were lovely as statues.",
+"I'll say a whole cathedral got up and fought us.",
+"Even the gargoyles want a bigger part these days!",
+"I hope the sculptor never finds out what we did here."
 ],
 "woman": [
 "Did that one just blink? There's my opening line!",
 "Crumble, tumble, rumble... Go on, make it come true!",
-"All those statues back home, and not one lady bard."
+"All those statues back home, and not one lady bard.",
+"Living stone! I made that up once, and now look.",
+"I always wondered what statues would say. Well? Go on!",
+"Rock, knock, shock... Start with the knock, everyone!",
+"You must know centuries of gossip. Couldn't we just talk?",
+"Break them gently if you can. Somebody worked hard on those.",
+"Gargoyles always get the gloomy parts. Would you like a love story?",
+"I'd like some moonlight for this. Stone looks wonderful in moonlight."
 ]
 },
 "foes/Ghosts": {
 "man": [
 "Hold that wail! No, you've gone flat.",
 "What was your name, friend? I'd like to get it right.",
-"My grandad did ghosts by the fire. I hid then, too."
+"My grandad did ghosts by the fire. I hid then, too.",
+"I'd wail too, if everyone had forgotten me.",
+"Do you remember any old tunes? There's nobody else to ask.",
+"Pale, wail, frail... I'm rhyming because I'm frightened.",
+"Should I sing softly? It feels rude to be loud.",
+"I've told ghost stories for supper. I did the voices wrong.",
+"If you're after a good listener, ghosts, I'm here!",
+"Go to sleep, poor souls. I know a lullaby."
 ],
 "woman": [
 "Stay near me, leader. I'll say I stayed near you.",
 "Boo! No? I thought I'd go first.",
-"Who broke your heart? You can tell me. I'm nearly discreet."
+"Who broke your heart? You can tell me. I'm nearly discreet.",
+"That's real sorrow. I've only ever acted it.",
+"Don't go through me, please! I need this voice!",
+"Tell me how you died, and I'll make it braver.",
+"My high notes sound just like that. Oh dear.",
+"Ghosts! And I've been singing about them so cheerfully.",
+"I could pass on a message, ghosts. I'd hardly change a word.",
+"Did you leave a love letter somewhere? I'd deliver it!"
 ]
 },
 "foes/Golems": {
 "man": [
 "When they stomp, swing on the beat!",
 "My father wanted me in the quarry. He'd love this.",
-"They never tire? Neither does my chorus!"
+"They never tire? Neither does my chorus!",
+"Giants of old, woken by our footsteps! How's that for an opening?",
+"Clay, sway, give way... Please give way!",
+"What do those runes say? I hate not knowing the words.",
+"Golems! Leader, you'll look wonderfully brave next to one.",
+"I'd love to hear one of them say no.",
+"They can't hear a word of this, can they? What a waste.",
+"I'm worried, friends. I can't think how this one ends."
 ],
 "woman": [
 "Always do as they're told? Mother wanted a daughter like that.",
 "Boom, doom, broom... No, nobody's afraid of a broom.",
-"Walking mountains! Yes, I'm saying mountains."
+"Walking mountains! Yes, I'm saying mountains.",
+"Could somebody carve a better word on them? I've got several!",
+"I've had stiffer dancing partners. Not many, though.",
+"That'll be a thump they hear three valleys away!",
+"I'll give you a voice, golems. Something deep and sad.",
+"Don't get flattened, anyone! I've no rhyme for flattened.",
+"Obey, they say, all day... I'd go mad by noon.",
+"Nobody's ever asked them what they'd like. I'm asking!"
 ]
 },
 "foes/Greenskins": {
 "man": [
 "Finally, a crowd that's awake!",
 "Orc, pork, fork... Now I'm just hungry.",
-"Everyone shout back! On three, and from the belly!"
+"Everyone shout back! On three, and from the belly!",
+"They're enjoying this! Oh, it's catching, isn't it?",
+"You shout from the throat, orcs. You'll be hoarse tomorrow.",
+"Goblins laugh in the right places. I've always liked that.",
+"Green, mean, seen... The meanest greens I've ever seen!",
+"I'll tell it your way in orc taverns, I promise!",
+"Boo us, greenskins! I do my best work when I'm booed.",
+"I hope the goblins do impressions of us afterwards."
 ],
 "woman": [
 "Oi! Which of you can hold a tune?",
 "I've played rowdier harvest suppers. The aunts were worse.",
-"Give me a grand insult, leader! I'll polish it after."
+"Give me a grand insult, leader! I'll polish it after.",
+"Louder, greenskins! I'm planning on making you legendary!",
+"I'd love to hear the goblins do a harmony.",
+"I've got goosebumps. That's a proper battle roar!",
+"Bash, crash, smash... I hardly need the other words!",
+"Let's give them a fight they'll brag about.",
+"Do orcs have bards? Is the post open?",
+"Cheer for me too, orcs! I'm doing all the words!"
 ]
 },
 "foes/Inquisitors": {
 "man": [
 "I rhymed love with glove once. Fine, I'm guilty!",
 "I exaggerate. That's not heresy, that's my job!",
-"Not one smile. What a dreadful audience."
+"Not one smile. What a dreadful audience.",
+"Which of my tunes offended you? I'd like to know.",
+"Leader, if they ask, I made you up.",
+"Holy, slowly... They do go on, don't they?",
+"I've sung for sinners. They were lovely to me.",
+"Have you never once been wrong? I'd find that lonely.",
+"I'll sing what you did here in the next town.",
+"Don't let them make us whisper, friends."
 ],
 "woman": [
 "A woman with a loud voice? I'm top of their list.",
 "I confess! I made your chin nobler, leader.",
-"Everybody's guilty? Ooh, of what? Tell me everything!"
+"Everybody's guilty? Ooh, of what? Tell me everything!",
+"I once sang a cheeky hymn. Do they know about that?",
+"No witches here! Just one enchanting voice, and it's mine.",
+"They want me quiet. I've never managed it yet.",
+"Judge, grudge, budge... We're not going to budge!",
+"They'd ban dancing next. I won't have it!",
+"Who told on us? I want the gossip before we fight.",
+"I'd hate to live in a world with only your hymns."
 ]
 },
 "foes/Insects": {
 "man": [
 "That high note was me. Nobody needs to know.",
 "Crickets, I like. Crickets have rhythm. What are these?",
-"They'll be dragons by the time we reach a tavern."
+"They'll be dragons by the time we reach a tavern.",
+"Something's clicking. Please be somebody's knees.",
+"I had such a pretty rhyme about a spider. I'm taking it back.",
+"Creep, leap, sleep... I shan't sleep tonight.",
+"Squash them, and I'll call you Lord of the Swarm! Or Lady!",
+"Hum something, friends! I can't bear that scuttling.",
+"I can do thunder, horses and rain. I can't do that buzzing.",
+"Wings, legs, feelers... Where do I even begin describing this?"
 ],
 "woman": [
 "Which eyes do I sing to?",
 "If one's in my hair, lie to me.",
-"I'm calling them monsters. Nobody cheers for beating a beetle."
+"I'm calling them monsters. Nobody cheers for beating a beetle.",
+"Do they spin, or just bite? I'd like some silk in it.",
+"I shall be very brave in the telling.",
+"Itch, twitch, which... Which one's nearest to me?",
+"Stamp, everybody! Big loud boots, all together!",
+"I can't make these romantic. I'm honestly trying.",
+"My voice goes up when I'm scared. They'll hear bats next.",
+"Leader, please do something heroic before one touches me."
 ]
 },
 "foes/Mermen": {
 "man": [
 "Fins, shins, wins... Yes, keep the wins!",
 "I know eleven sea shanties. Not one mentions this.",
-"I was seasick on a pond once. I say ocean."
+"I was seasick on a pond once. I say ocean.",
+"Is it true the sea sings at night? You'd know!",
+"Wave, brave, grave... I'll stop at brave, thank you.",
+"I've rhymed about the deep for years. What's it really like?",
+"I'd trade you three good tunes for a safe way past.",
+"I learnt my breathing from a diver. It's wonderful for long notes.",
+"They'll have sunk a few ships. I want the names.",
+"Do you tell stories about us? Are we the monsters?"
 ],
 "woman": [
 "Splendid scales! I practise mine every morning.",
 "How do you sing down there? Doesn't it all go bubbly?",
-"I'm adding a storm. It feels bare without one."
+"I'm adding a storm. It feels bare without one.",
+"Everyone wants a mermaid story. I'll say there was one.",
+"Do you have pearls down there? I'm asking for a rhyme.",
+"I've done sailors' laments in six taverns. Was that your fault?",
+"Somebody make a noise like waves! It'll set the mood.",
+"Tide, pride, hide... I know which one I'd pick.",
+"Will you tell me what drowned bells sound like?",
+"I always sang that the sea was lonely. Look at them all!"
 ]
 },
 "foes/Plants": {
 "man": [
 "My father grew turnips. They never did this.",
 "Does anything rhyme with chrysanthemum? Quick, before it bites!",
-"I'm calling it a forest. A whole dark, hungry forest."
+"I'm calling it a forest. A whole dark, hungry forest.",
+"Don't pick one for me. I'll take a tune instead.",
+"I've compared people to flowers. I owe them all an apology.",
+"Do plants like music? I heard they grow faster. Oh no.",
+"Somebody trim them, please! I've only got sharp words.",
+"The rustling's nice. I'd enjoy it from a window.",
+"I always sang that spring was gentle. Nobody corrected me.",
+"Whoever gets bitten, tell me exactly how it felt."
 ],
 "woman": [
 "Roses are red, and these ones have teeth. Lovely opening!",
 "I've rhymed so many flowers badly. Is this revenge?",
-"Thorn, torn, mourn... No, too gloomy. Nobody get mourned!"
+"Thorn, torn, mourn... No, too gloomy. Nobody get mourned!",
+"I asked for flowers after a performance. Not these!",
+"Are you poisonous or just rude?",
+"Leaf, thief, grief... It's stealing my good mood already.",
+"I'd have called you Blossom, if you'd behaved.",
+"Let's prune them, friends! Is prune a heroic word?",
+"What do they whisper about? I bet it's the trees.",
+"No throttling, please! My neck's how I make a living."
 ]
 },
 "foes/Skeletons": {
 "man": [
 "I could play a tune on those ribs. Who's got spoons?",
 "They probably marched off to a song like mine. I feel awful.",
-"Bones, stones, groans... Oh, this is going nicely!"
+"Bones, stones, groans... Oh, this is going nicely!",
+"Who's calling the march for them? I can't hear anyone.",
+"Skull, dull, lull... I could lull them back to sleep!",
+"Somebody promised them glory. I do that. I'm sorry, lads and lasses.",
+"Dance, if you like, bones! I'd much prefer dancing.",
+"Was it a good battle, at least? What did they call it?",
+"I'd give you all a better ending, if you'd let me.",
+"War's over, soldiers! Hasn't anyone sung you home?"
 ],
 "woman": [
 "Listen to that rattle! They're almost in time.",
 "Who were you, soldier? You deserved a proper ballad.",
-"No lungs, no tongues. Worst chorus I've ever met."
+"No lungs, no tongues. Worst chorus I've ever met.",
+"Do you still know the old marching tunes? I'll start one!",
+"They've got the best grins I've ever played to.",
+"Click, clack... I'm using that for the chorus!",
+"Oh, don't let me end up rattling about without a voice.",
+"Rest, blessed, rest... I can't get past rest.",
+"You fought well, I'm sure of it. I'll tell people so.",
+"Did somebody forget your names? I hate it when that happens."
 ]
 },
 "foes/Slavers": {
 "man": [
 "I'm using your real names. Everybody will know what you did.",
 "No grand entrance for them. Just hit them.",
-"For a change, I shan't exaggerate a thing."
+"For a change, I shan't exaggerate a thing.",
+"I can't find a tune for this. I don't want one.",
+"I want this sung in the market where you sell them.",
+"Chain, pain, never again. I mean that last one.",
+"They'd sell my voice and call it a bargain.",
+"I've sung for rich folk who bought from you. I'm ashamed.",
+"I'd like to hear you beg, slavers. I'd remember it perfectly.",
+"Let's get to the part where the cages open."
 ],
 "woman": [
 "I've a very rude tune about you lot. It's catching on.",
 "Knave, slave, grave... Well, that one wrote itself.",
-"I refuse to make these ones handsome."
+"I refuse to make these ones handsome.",
+"What would you ask for me, slavers? Go on. I dare you.",
+"I want the freed ones to have the last word.",
+"I can be charming to anyone. Not to them.",
+"You'll be booed in towns you've never visited, slavers.",
+"No clever words today, leader. Just stop them.",
+"Sold, cold... I can't play with these words. Let's fight.",
+"I hope somebody in chains can hear us coming!"
 ]
 },
 "foes/Slimes": {
 "man": [
 "What colour is that? I need something grander than snot.",
 "Squelch! What a marvellous word. Do it again!",
-"How do I give it a wicked laugh? Where's its mouth?"
+"How do I give it a wicked laugh? Where's its mouth?",
+"Ooze, lose, bruise... Ooze is a gift, truly!",
+"It burns, does it? Then I'll admire you all from here.",
+"Does it like music? I think it wobbled!",
+"Nobody will believe I was scared of a puddle.",
+"I miss villains who make speeches.",
+"How do I make a hero out of somebody covered in slime?",
+"Wobble, gobble... Oh, I don't care for gobble!"
 ],
 "woman": [
 "What a noise! Just like my aunt eating soup.",
 "Can I call it a dragon? Slime won't impress anybody.",
-"Slime, grime, crime... Finally, an easy one!"
+"Slime, grime, crime... Finally, an easy one!",
+"Plop! No, splat! I'm trying to get the sound right.",
+"I do hope it isn't somebody we'd have liked.",
+"What does it want? I can't do a villain without a reason.",
+"Stand back, my best notes don't work on jelly!",
+"I was hoping for a knight today. Ah well. Slime!",
+"Goo, you, adieu... Adieu, goo! That's perfect!",
+"Don't swallow anyone I've already found a rhyme for!"
 ]
 },
 "foes/Soldiers": {
 "man": [
 "I was an army drummer for a week. I kept adding bits.",
 "Drum, glum, come... Cheer up, you lot, it's only us!",
-"Who writes your marching songs? I've got ideas."
+"Who writes your marching songs? I've got ideas.",
+"Do any of you hate the marching? I did.",
+"One of them's humming inside. There's one in any company.",
+"Who sent you? I'd like to rhyme them with something nasty.",
+"March, starch, arch... They've certainly got the starch!",
+"Leader, shout an order! It doesn't matter what, just sound grand.",
+"I've played for soldiers. They always ask for the one about home.",
+"Nobody will sing your names, soldiers. Doesn't that bother you?"
 ],
 "woman": [
 "Which of you has the prettiest name? I need one for the chorus.",
 "So tidy! I'll say there were a thousand.",
-"My mother wanted me to marry a soldier. Sorry, Mother!"
+"My mother wanted me to marry a soldier. Sorry, Mother!",
+"Rank, thank, flank... Somebody watch our flank!",
+"I like us better. You can tell our voices apart.",
+"Who's homesick? I know a tune for that, if you'd stop.",
+"Boots like that make a marvellous drumbeat.",
+"Your captain gets the statue, soldiers. I'd name the rest of you.",
+"I want to know what you soldiers grumble about at night.",
+"Somebody in that company must be madly in love. Who is it?"
 ]
 },
 "foes/Spirits": {
 "man": [
 "Grandad, if that's you, I did finish the song.",
 "The hairs on my arms are up. That's always a good sign.",
-"What should I call you? I'd hate to get it wrong."
+"What should I call you? I'd hate to get it wrong.",
+"I feel as if I should take my shoes off.",
+"Could you teach me one lost tune before we fight?",
+"Root, hoot, flute... A flute! That's what this needs!",
+"Somebody must have made you angry. I'd like to hear it.",
+"I won't make them wicked. I don't think they are.",
+"I'd be honoured to get one nod from something that old.",
+"Were you here before there was music? What was it like?"
 ],
 "woman": [
 "Oh, that hum. I've been chasing that note for years.",
 "Are you from the old ballads? I've changed some of your words.",
-"Shh. Even I want to be quiet for this."
+"Shh. Even I want to be quiet for this.",
+"Please don't be cross, old ones. I've always sung you kindly.",
+"Who remembers you now? I could help with that.",
+"My voice feels tiny next to theirs.",
+"You knew the first bard, didn't you? What were they like?",
+"Hoof, paw, feather... I don't even want it to rhyme.",
+"I'd swap my best note to hear their stories.",
+"If an ancestor of mine's there, I got the voice! Thank you!"
 ]
 },
 "foes/Tribesmen": {
 "man": [
 "Who remembers your battles for you? I'd love to meet them.",
 "I know a war chant too, but mine's about cheese.",
-"Somebody should write down their side. Fine, I'll do it."
+"Somebody should write down their side. Fine, I'll do it.",
+"I came for your legends, and we've got to fight. What a shame.",
+"Did we step on something sacred? I'd hate that.",
+"Tribe, bribe... Would you take a bribe?",
+"I've never belonged anywhere long enough to defend it. Lucky things.",
+"Let's not be the wicked strangers in their story.",
+"Your grandchildren will get a grand story out of today.",
+"Do your warriors boast before a fight? I could listen all day!"
 ],
 "woman": [
 "They think we're the villains. Quick, everybody look noble!",
 "You must have marvellous old stories. Could we swap some after?",
-"Fierce, pierce... Oh, what else goes with fierce?"
+"Fierce, pierce... Oh, what else goes with fierce?",
+"Those war cries have real feeling in them! Ours need work.",
+"We could settle this with a drumming contest. I'm serious!",
+"Land, stand, hand... Won't anybody offer me a hand?",
+"Leader, bow or something. I want us to look respectful.",
+"I've only got one side of this story. It bothers me.",
+"Wild, they say. I get that after two drinks and a fiddle.",
+"Be fierce, tribe! I'd never forgive a dull battle."
 ]
 },
 "foes/Vampires": {
 "man": [
 "Pale, frail... No, they're not frail at all, are they?",
 "Slow down, will you? I can't write that fast!",
-"Not the throat! Anything but my throat!"
+"Not the throat! Anything but my throat!",
+"They've seen all the great bards. I can't compete with that.",
+"I've used eternal in so many love lyrics. I take it back.",
+"Could you live for ever and still worry about your second line?",
+"Bite, night, white... It's practically finished already!",
+"Don't swoon, anyone! I've seen swooning. It spreads.",
+"Who did you love, before all this? There's always somebody.",
+"I'm far too sweet to drink. It's all honey for my throat."
 ],
 "woman": [
 "Vampire ballads always make the front row swoon. I see why.",
 "You must remember the old tunes! How did they really go?",
-"Don't gaze at them, stab them!"
+"Don't gaze at them, stab them!",
+"Never growing old sounds lovely. Never having an ending doesn't.",
+"Did you know any scandalous queens? Quick, before we start!",
+"I've played pale and tragic. It's exhausting.",
+"Blood, flood, thud... I'm looking forward to the thud!",
+"Nobody offer them your neck, however nicely they ask!",
+"I'll give them velvet and candlelight. They'd sulk otherwise.",
+"I've sighed over vampires in so many stories. I feel silly now."
 ]
 },
 "foes/Zombies": {
 "man": [
 "Shamble, ramble, bramble... Keep coming, I've got more!",
 "I look like that before breakfast. That stays between us.",
-"Did something just fall off? I'm not writing that down."
+"Did something just fall off? I'm not writing that down.",
+"I can't make this pretty. I've tried it three ways.",
+"Did they have a favourite tune? I keep wondering that.",
+"They drag their feet on the offbeat. It's driving me mad.",
+"Moan, groan, alone... Oh, now I'm sad for them.",
+"Leader, finish this quickly. It isn't a scene to linger on.",
+"No mention of this at supper. I do have some manners.",
+"I've had sleepy crowds before, but they stayed in their seats."
 ],
 "woman": [
 "Phew! I'm leaving the smell out.",
 "They're so slow. I'll have to call it a chase anyway.",
-"That moan is flat. Up a little, all of you!"
+"That moan is flat. Up a little, all of you!",
+"I'll leave out their faces. Somebody might know them.",
+"Rot, clot, what... What have I got myself into?",
+"Did they just groan at me? I haven't even started!",
+"I need a deep breath for my big note. Oh, I can't!",
+"Back to bed, all of you! The show's over!",
+"I'll put roses in the story. It needs something that smells nice.",
+"They just won't leave the stage, will they?"
 ]
 },
 "foes/Northern Jarldom": {
 "man": [
 "In your sagas the poet fights too. I'd hoped you'd forgotten.",
 "Have you all got splendid nicknames? I want one!",
-"That's my father's frown exactly, on every one of them."
+"That's my father's frown exactly, on every one of them.",
+"Fjord, sword, roared... Oh, I could do this all winter!",
+"I've borrowed your sea kings for years. I owe you a drink.",
+"I hope I'm in somebody's saga. Even one line.",
+"Beat those shields, northerners! Give me something to work with!",
+"Who'll speak for your dead in the great hall? Nobody need die.",
+"Cold lands make good storytellers. I'd love a night by your fire.",
+"I'm nervous, Jarldom. Your poets are better than me."
 ],
 "woman": [
 "Axes, taxes... No. Nobody wants taxes in a saga.",
 "Give me a good scowl! Oh, that's perfect.",
-"I knew every shield maiden's saga by heart. Drove my family mad."
+"I knew every shield maiden's saga by heart. Drove my family mad.",
+"Longships! I'm putting a dragon's head on the front of this story.",
+"What's your jarl really like? I won't repeat it. Much.",
+"I always did the axe fights with a spoon. I'm ready!",
+"Do your skalds take pupils? I'd come, if you'd stop scowling.",
+"Sagas always kill off my favourites. Not today, all right?",
+"Let's make them proud to lose to us!",
+"Mind the axes! I've grown attached to all my heroes."
 ]
 },
 "foes/Western Kingdom": {
 "man": [
 "I begged to be a squire. They handed me a lute.",
 "Say your titles slowly! I'm still writing down the first.",
-"Honour's so hard to rhyme. Would you settle for brave?"
+"Honour's so hard to rhyme. Would you settle for brave?",
+"Which of you has a sweetheart waiting? There's always one.",
+"I've played in your castles. The applause was very polite.",
+"Castle, hassle... That'll do for a first try!",
+"I used to believe all the knight stories. I still want to.",
+"Leader, they've got titles. I'm making you one immediately!",
+"Could we do this properly, with trumpets? I can manage the trumpet.",
+"The foot soldiers never get a mention. What are your names?"
 ],
 "woman": [
 "Real knights! I've been making them up for years.",
 "They always gave me the maiden's part. I wanted the horse.",
-"Knight, fight, might... It's almost too easy!"
+"Knight, fight, might... It's almost too easy!",
+"A knight never ran in any story of mine. Don't start now!",
+"Who's in disgrace at court? I've been away for ages!",
+"Crown, renown, down... Down you go, then!",
+"I've bowed to plenty of lords. They never remembered my name.",
+"Honour them if they fall, friends. I've got the words ready.",
+"Do you practise looking noble, or are you born with it?",
+"I'd have loved a knight's oath. All those gorgeous long words."
 ]
 },
 "foes/Eastern Empire": {
 "man": [
 "Did any of them blink? I've blinked for all of us.",
 "Calm, palm, balm... I feel better already. Do you?",
-"Quiet lot. I'll have to make up everything they say."
+"Quiet lot. I'll have to make up everything they say.",
+"Is there music in your palace? I've always wanted to go.",
+"They make no mistakes. I don't know where to put the joke.",
+"I get nervous in a silence. Somebody cough, for pity's sake!",
+"Serene, keen, routine... That's exactly what scares me.",
+"I'd love to know what one of them is thinking.",
+"I improvise, Empire. I'm told it's very annoying.",
+"I can't spot the hero. They've hidden them in the middle."
 ],
 "woman": [
 "Not one cough. How do I describe that?",
 "Let's be terribly untidy at them. It'll make a lovely contrast.",
-"I'm putting a thunderstorm in. They're far too calm."
+"I'm putting a thunderstorm in. They're far too calm.",
+"I rushed all my lessons. You can tell, next to them.",
+"I'll give one of them a broken heart. It'll warm things up.",
+"Fan, plan... They've got one, haven't they? What's ours?",
+"Do you laugh when you're off duty? I hope you do.",
+"They're like one long held note. It makes me want to shout.",
+"I can't even be rude about them. They're too good!",
+"Show me one little temper, guards! I'll be very discreet."
 ]
 },
 "foes/Southern Isles": {
 "man": [
 "Which of you starts the choruses? I want a word!",
 "Harpoon, moon, lagoon... Oh, thank you for coming!",
-"Stamp your feet, everyone! We can't be the quiet ones."
+"Stamp your feet, everyone! We can't be the quiet ones.",
+"I want your drummer on our side. Name a price!",
+"Warm nights, loud friends, good tunes. I'd have been happy there.",
+"Leader, give them a pirate's laugh! From the belly!",
+"Sail, gale, tale... You lot do half my work for me!",
+"They'll be boasting about this in a harbour somewhere. So shall I!",
+"If they win, they'd better get my name right.",
+"I'm sorry to be fighting you. You'd join in with my chorus."
 ],
 "woman": [
 "I know nine of your shanties! Two are fit for company.",
 "They're loud! I'll have to use my market voice.",
-"They look such fun. Why couldn't we meet at a party?"
+"They look such fun. Why couldn't we meet at a party?",
+"I'd run off to sea with you, if you'd asked nicely.",
+"Who's the best liar aboard? I'd like a go against them.",
+"Sun, fun, run... Not run! We're staying!",
+"Is that famous sea captain real? The one with all the husbands?",
+"They'll forgive us by sunset, I think. I do hope so.",
+"Raiders always get the best tunes. It's so unfair.",
+"I'm adding parrots. Nobody can stop me."
 ]
 },
 "foes/Wolfkin Tribes": {
 "man": [
 "My howl cracked when I was fifteen. It's never recovered.",
 "Who's leading you? I need somebody for the big speech.",
-"They move like one big tune. How do they do that?"
+"They move like one big tune. How do they do that?",
+"I've always been a solo act. They make me wish I wasn't.",
+"Pack, attack, back... Get back to back, friends!",
+"Are your old hunting tales true? I've only got the town versions.",
+"No one gets left out of a pack. I like that.",
+"I'll make the moon enormous for you, wolfkin. My gift!",
+"I'm putting us down as a pack as well. May I?",
+"If you lose one of them, I'll feel dreadful. Go gently."
 ],
 "woman": [
 "Somebody start a howl! I'll take the high part.",
 "Those ears must catch every wrong note. Now I'm nervous.",
-"The wolf's always the villain. I could fix that for you!"
+"The wolf's always the villain. I could fix that for you!",
+"Tail, trail, hail... Hail, wolfkin! That sounds rather grand!",
+"Do you all take turns at being the hero? How lovely.",
+"I want to run with them in this story. Just for a page.",
+"Leader, show some teeth! I'm giving you fangs anyway.",
+"Who tells your pups their stories at night? I'd be marvellous.",
+"I bet wolfkin whisper beautifully. You'd have to, with those ears.",
+"Who's the romantic in your pack? I need one for the story!"
 ]
 },
 "foes/Catfolk Bazaar": {
 "man": [
 "Never play cards with them. I lost a good lute that way.",
 "I'll swap you a flattering verse for a head start.",
-"Ears like that, and you've never heard of me?"
+"Ears like that, and you've never heard of me?",
+"What's the going rate for a legend? I've got several spare.",
+"Sly, buy, goodbye... I'd like to skip to goodbye!",
+"I've been paid less than a cat's supper. I respect your prices.",
+"Quick paws make good fiddlers. What a waste on knives.",
+"I'd buy a good ending from you. How much?",
+"They smile just like I do when I'm asking for money.",
+"Cats! Friends, guard your purses. I'll guard my best lines."
 ],
 "woman": [
 "Hold on to your purses! I want us rich at the end.",
 "I've got gossip worth more than gold! Any takers?",
-"Oh, that smirk! I'm putting that in exactly as it is."
+"Oh, that smirk! I'm putting that in exactly as it is.",
+"Ooh, what's the juiciest thing you've ever sold?",
+"I've flirted my way past worse prices than yours!",
+"Purr, fur... No, I'm not going to be charmed!",
+"What would my name fetch in your bazaar? Be kind!",
+"I love a clever thief. I just don't want to be robbed.",
+"They never applaud for free, do they? I've had landlords like that.",
+"If you steal my tunes, cats, at least play them well!"
 ]
 },
 "foes/Elven Woods": {
 "man": [
 "Do your songs really last three days? When do you eat?",
 "We'll be the funny part in their version, won't we?",
-"Duck first, admire them later!"
+"Duck first, admire them later!",
+"Hush, hush, whoosh... That's how it'll go. I'm terribly worried.",
+"I got your elvish vowels wrong for ten years. I do apologise.",
+"What's the oldest tune you know? I'd give up supper for it.",
+"Leader, don't be impressed. I'll be impressed for all of us.",
+"I once cried at an elven harp. I'd cry again.",
+"I hate quiet archers. I like to know when my cue is.",
+"Could you be proud and a bit friendlier? Just for the story?"
 ],
 "woman": [
 "Would it hurt you to gasp a little?",
 "Arrow goes with sparrow. Please don't make me need it.",
-"They even stand beautifully. It's very annoying."
+"They even stand beautifully. It's very annoying.",
+"I'd like to be in an elf's memory. Even as the noisy one.",
+"Glade, blade, shade... Oh, it's pretty, even when it's deadly!",
+"Do you have gossip that's a thousand years old? I'd adore that!",
+"I played an elf once. I stood very still and itched.",
+"Be loud, squad! Somebody ought to wake these woods up.",
+"I can't be graceful and fight. I'm choosing fight!",
+"I'd love to make one of those wardens giggle. Just once!"
 ]
 },
 "foes/Dragon Throne": {
 "man": [
 "Everybody always asks me for a dragon. This is nearly one!",
 "I bet they're all basses. Nobody ever needs another tenor.",
-"You go in front of me. I need the view."
+"You go in front of me. I need the view.",
+"How big is the hoard? Don't be modest, I'll double it anyway.",
+"Gold, bold, old... I'm hoping to get old, mostly!",
+"Guards never get a stanza. I'll give you one, dragonkin!",
+"What's it like, guarding treasure you can't touch?",
+"Does your lord like flattery? I've got some very good flattery.",
+"I need a horn blast for this. Somebody, blow something!",
+"I want us rich and alive at the end. Alive first."
 ],
 "woman": [
 "Look at those horns! I needn't add a thing.",
 "Does your lord want a court bard? I'm only asking.",
-"A hoard! Now that's how you finish a ballad."
+"A hoard! Now that's how you finish a ballad.",
+"Hiss, kiss... No! How did that get in?",
+"I've dreamt of playing before a throne like yours. Not like this.",
+"I want a deep drum for the dragonkin. Boom, like that!",
+"They'll say we were mad to try. I love that part.",
+"A throne, a hoard, us! I couldn't have set it better.",
+"I'd faint if a dragon lord asked me for an encore.",
+"Dragonkin, does your lord snore? I bet the gold rattles!"
 ]
 },
 "foes/Orc Horde": {
 "man": [
 "My uncles were that sort of size. I was the delicate one.",
 "Big as barns! No, bigger. Big as hills!",
-"If we win this, I'll never pay for supper again."
+"If we win this, I'll never pay for supper again.",
+"Horde, sword, floored... Let's make sure it's them!",
+"I play for orcs at a distance. This isn't a distance.",
+"Leader, I've already made you the winner. Don't make me change it.",
+"You take a lot, orcs. Have you ever been given anything?",
+"Mighty Horde! There, I've been polite. Now I'm hiding.",
+"I'd cheer for you lot, if you were on my side.",
+"They can have my boots. They're not having my best chorus!"
 ],
 "woman": [
 "You just take what you want? I always got scolded for that.",
 "Somebody insult them! I'll polish the wording later.",
-"I'm making us all a head taller in this one."
+"I'm making us all a head taller in this one.",
+"Ha! They'll be so cross when they're the comic part!",
+"What's the finest thing you ever took? I want details!",
+"Strong, long, wrong... You're strong, and you're still wrong!",
+"Nobody takes a thing from us! How's that for a chorus?",
+"I've been heckled by orcs before. I won them round.",
+"Hold the line, friends! It's my favourite line!",
+"We're the little ones who win. People always weep at that."
 ]
 },
 "boss/Bandits": {

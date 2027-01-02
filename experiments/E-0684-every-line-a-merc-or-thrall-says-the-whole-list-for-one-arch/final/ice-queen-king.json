@@ -851,432 +851,936 @@
 "man": [
 "Earn your own coin. I did.",
 "This is why I dislike roads.",
-"Lay down your weapons, thieves. I ask one time."
+"Lay down your weapons, thieves. I ask one time.",
+"Step off the road. I am walking there.",
+"Nobody shouts at me for money. Nobody.",
+"Which of you speaks? I will hear one.",
+"You may go. Take your friends with you.",
+"How do you sleep, thieves, beside each other?",
+"Keep them at a distance. I always do.",
+"You want my money. The answer is no."
 ],
 "woman": [
 "That is close enough, all of you.",
 "You may look at my purse. From there.",
-"Thieves. I see. How tiresome."
+"Thieves. I see. How tiresome.",
+"Ask somebody warmer for your coin.",
+"Hiding by roads to meet strangers. How desperate.",
+"Threaten me properly or not at all.",
+"Call me darling, bandit, and you go first.",
+"I keep nothing worth stealing. I made sure.",
+"Touch my pocket and lose the hand.",
+"I do not pay tolls to bandits."
 ]
 },
 "foes/Beasts": {
 "man": [
 "A pack. I never saw the need for one.",
 "Back to the wild. I envy you the quiet.",
-"Do not look to me for kindness, beast."
+"Do not look to me for kindness, beast.",
+"Nobody is to name one.",
+"Which of you hunts alone? I respect that one.",
+"Take your teeth elsewhere.",
+"They sleep in a heap. I could not bear it.",
+"I had a dog. It preferred somebody else.",
+"Hold your line. I will not fetch you out.",
+"Make it clean. They did nothing to me."
 ],
 "woman": [
 "Growl all you like. I was never friendly either.",
 "I fed a stray all winter. Never again.",
-"Do not stroke one. Do not even think it."
+"Do not stroke one. Do not even think it.",
+"Stop staring, beast. I am not your mother.",
+"No animal has ever lied to me. Pity.",
+"You were right not to trust us, beasts.",
+"If one leaps at me, I want room.",
+"Drive them off. I do not need a pelt.",
+"Warm fur tempts fools. Stay back from it.",
+"Nobody is to whistle at them. They might come."
 ]
 },
 "foes/Celestials": {
 "man": [
 "Heaven may keep its opinion of me.",
 "Fly home. Nobody here sent for you.",
-"Watch the sky. I will not warn you twice."
+"Watch the sky. I will not warn you twice.",
+"I have been judged before. Get on with it.",
+"Do you ever doubt yourselves, up there?",
+"Keep your blessing. I manage without.",
+"They are certain. I was certain of somebody once.",
+"If the light hurts, look at me instead.",
+"I confess nothing.",
+"My own stare is worse than yours, angels."
 ],
 "woman": [
 "Better than you have disapproved of me.",
 "Lower your wings. I am not impressed.",
-"So much light, and no warmth. I approve."
+"So much light, and no warmth. I approve.",
+"I wept for a month. None of you came.",
+"Forgive me? I have not apologised.",
+"Take your glow out of my face.",
+"Is it lonely, being always right? I like it.",
+"Heaven sounds crowded. I decline.",
+"Aim for the wings. I want them down here.",
+"Save your sermon, angel."
 ]
 },
 "foes/Constructs": {
 "man": [
 "Cold metal. I find it restful.",
 "That ticking annoys me. End it.",
-"Expect no mercy from clockwork. Nor from me."
+"Expect no mercy from clockwork. Nor from me.",
+"They feel nothing, so do not hold back.",
+"Who winds you? I would like them to stop.",
+"You have never missed anybody, machine. I envy that.",
+"Do not plead with it. I never listen either.",
+"Do they rust? I have patience.",
+"Somebody called me a machine. It was meant to hurt.",
+"Leave one whole. It may guard my door."
 ],
 "woman": [
 "Finally, an enemy that will not chat.",
 "No heart inside. I have heard that about me.",
-"Break the joints. Be quick about it."
+"Break the joints. Be quick about it.",
+"You may cry out. Machines will not care.",
+"Which part stops it? Find that part.",
+"I want them in pieces, and the pieces sorted.",
+"It comes when it is wound. I never did.",
+"Good. Nobody inside to be sorry for.",
+"Somebody built themselves company. How sad.",
+"Metal does not tire. Finish before I do."
 ]
 },
 "foes/Cultists": {
 "man": [
 "Your god will not thank you for this.",
 "Do not preach at me.",
-"Silence whoever leads the prayers. I want quiet."
+"Silence whoever leads the prayers. I want quiet.",
+"Show me your hands, cultists.",
+"Somebody promised you love, I suppose. You believed it.",
+"I sit in the dark most evenings. Without chanting.",
+"Which of you has doubts? You may go.",
+"Spare any who run. They have finally thought.",
+"Your prayers are loud. Is your god far away?",
+"Leave my soul where it is. I hardly use it."
 ],
 "woman": [
 "Stop chanting. You are not interesting.",
 "I kneel to nobody. Begin.",
-"Join you? I can barely stand company at supper."
+"Join you? I can barely stand company at supper.",
+"Your god may speak to me directly.",
+"I have been worshipped. It was a nuisance.",
+"If they offer you comfort, refuse it.",
+"Split them up. They cannot bear being alone.",
+"Keep your dark secrets. I never asked.",
+"Somebody told you to adore this. I would have refused.",
+"Put me on an altar and I will find fault."
 ]
 },
 "foes/Demons": {
 "man": [
 "My temper is colder than yours, demon. It lasts.",
 "Go back below. I shall not miss you.",
-"So much anger. It must tire you, demons."
+"So much anger. It must tire you, demons.",
+"You roar as I did, once.",
+"Let it charge. I am not moving.",
+"Stand behind me, and say nothing about it.",
+"Mind the horns. I will not carry you.",
+"I hear it is warm below. I would hate it.",
+"You want me frightened. Want something else.",
+"Tire the brutes out. I can wait all day."
 ],
 "woman": [
 "Muscle. I see. Is there anything else?",
 "Let them rage. I shall be brief.",
-"You are too loud. Be quiet or be gone."
+"You are too loud. Be quiet or be gone.",
+"I have broken stronger hearts than yours, demon.",
+"You may stop puffing out your chest.",
+"Do you hit because nobody answers you?",
+"Go for the throat. It will stop the roaring.",
+"Back below, and close it after you.",
+"I do not flinch. Try it, demon.",
+"I want it finished before it touches me."
 ]
 },
 "foes/Devils": {
 "man": [
 "Never call me friend, devil.",
 "Give them silence. It works. I know.",
-"I made one promise too many already. No bargains."
+"I made one promise too many already. No bargains.",
+"Your manners are better than mine. I distrust that.",
+"If it flatters you, it is lying. I never flatter.",
+"You would offer me somebody back. I refuse.",
+"No compliments, devil.",
+"Hit the one that talks most.",
+"Nobody here is lonely enough to listen to you.",
+"How many have believed you, devil? I want the number."
 ],
 "woman": [
 "I believed a smile like that. Never again.",
 "Your terms are refused. All of them.",
-"Charming. Stop it."
+"Charming. Stop it.",
+"You are being kind. What is it for?",
+"Keep your sweet voice for somebody stupid.",
+"Do not pretend to know my heart, devil.",
+"Tempt me, then. I am curious how badly.",
+"Better liars have courted me.",
+"You promise forever too easily. So did somebody else.",
+"Smile again and I aim for the teeth."
 ]
 },
 "foes/Dragons": {
 "man": [
 "You will not thaw me, dragon.",
 "A cave all to itself. I understand dragons.",
-"Keep your fire. I was comfortable cold."
+"Keep your fire. I was comfortable cold.",
+"Breathe on me and we are finished.",
+"What do you guard, dragon? I guard myself.",
+"Kill the servants first. I dislike an audience.",
+"How many years alone, dragon? I would like to know.",
+"Scales would have saved me some trouble.",
+"Even your servants fear you. I would sleep well.",
+"You were a legend, dragon. I expected more distance."
 ],
 "woman": [
 "Spread out. I prefer that anyway.",
 "Fire. I see. I dislike it already.",
-"Watch the small ones. They get too near."
+"Watch the small ones. They get too near.",
+"Why keep servants, dragon? They only talk.",
+"I never need rescuing from dragons. Remember that.",
+"Close your mouth, dragon. It is unbecoming.",
+"Singe me and I will take it personally.",
+"Old, proud and undisturbed. I want that.",
+"Stay out of its breath. I will not nurse you.",
+"Cold blood, I am told. We have that in common."
 ]
 },
 "foes/Eldritch": {
 "man": [
 "Blink, at least.",
 "I shall sleep badly after this. Nobody is to ask.",
-"Go back beyond. You are not wanted here."
+"Go back beyond. You are not wanted here.",
+"So many arms. Keep them to yourself.",
+"Look at the ground. Strike at what moves.",
+"It is looking inside me. It may leave.",
+"You will find nothing you like in my mind.",
+"I have never wanted a wall so badly.",
+"Is that its face? Nobody answer.",
+"I felt nothing for years. Now this."
 ],
 "woman": [
 "That is far too many eyes on me.",
 "No tentacle is to touch me. Not one.",
-"It hurts to look. I shall be quick."
+"It hurts to look. I shall be quick.",
+"Stay out of my memories. I do.",
+"Stop reaching for me.",
+"I can feel it thinking. Kill it.",
+"You are further from everybody than I am. Impressive.",
+"If I start weeping, look away.",
+"If I say something tender, hit me.",
+"I have outstared everyone. Not this."
 ]
 },
 "foes/Ensorcelled thralls": {
 "man": [
 "I want a word with that enchanter. Alone.",
 "Wake up. That is an order.",
-"When you are free, do not thank me."
+"When you are free, do not thank me.",
+"Somebody chose this for you. I am sorry. Once.",
+"Fight it. Nobody should have that much of you.",
+"Save your hatred for the enchanter. I am.",
+"I will knock you down. You may curse me later.",
+"Stand aside, if any of you still can.",
+"They will be ashamed tomorrow. Nobody is to mention it.",
+"Give them back their own minds, enchanter. I am waiting."
 ],
 "woman": [
 "Strike gently. I will deny saying so.",
 "Shut them out of your head. I learned to.",
-"I would rather die than be held so."
+"I would rather die than be held so.",
+"That empty stare is not the same as mine.",
+"Say no to it. It is a short word.",
+"Enchanter, you had to force them. How pathetic.",
+"I obeyed somebody too. Without a spell.",
+"No tears for them yet. Work.",
+"Tie them up. Apologise afterwards, if you must.",
+"I hate this. Do not repeat that."
 ]
 },
 "foes/Fae": {
 "man": [
 "Your court bores me already.",
 "Do not smile at me, fairy.",
-"If they whisper sweetly, do not listen. I did."
+"If they whisper sweetly, do not listen. I did.",
+"Do not ask my name, fairy. It is mine.",
+"You tire of your toys. I was somebody's.",
+"I do not laugh. You have wasted your tricks.",
+"Which of you is in charge of this nonsense?",
+"You break hearts for sport. Mine is not available.",
+"If one wears a face I knew, strike first.",
+"Do not pity the little ones."
 ],
 "woman": [
 "You are beautiful. It will not help you.",
 "Cruel and pretty. I loved one like that.",
-"Games? No. I lost badly at one."
+"Games? No. I lost badly at one.",
+"No riddles. Ask plainly or be silent.",
+"Your queen could learn coldness from me.",
+"Whatever they promise, you are not special to them.",
+"Trick me once and I stop being polite.",
+"Do you torment each other when nobody else comes?",
+"Be cruel openly, fairies. I have the manners to.",
+"Flatter me, fairy, and I strike harder."
 ]
 },
 "foes/Gargoyles": {
 "man": [
 "You had years of silence. Why give it up?",
 "Hit hard. Stone does not bruise.",
-"I will not be stared down by a statue."
+"I will not be stared down by a statue.",
+"Who woke you? I would be furious.",
+"I have been called stone. They had not met you.",
+"Nobody could ever make you weep, could they?",
+"Back to your roof.",
+"You let pigeons sit on you. I would not.",
+"Tip them over. Let the ground do it.",
+"I used to sit among statues. You have ruined that."
 ],
 "woman": [
 "Stone all through. I confess I am envious.",
 "Go back to being still. It suited you.",
-"I trusted statues. They stayed where they were."
+"I trusted statues. They stayed where they were.",
+"What did you feel, that made you move?",
+"Ugly, and quite unashamed. I can respect that.",
+"Keep chipping at them. Even I cracked once.",
+"Keep off me. You are heavy.",
+"Somebody carved you with love, and look.",
+"Rubble, please. All of them.",
+"If one goes still, do not believe it."
 ]
 },
 "foes/Ghosts": {
 "man": [
 "Let go of this place. It can be done.",
 "That chill does not bother me, ghost.",
-"The dead should keep to themselves."
+"The dead should keep to themselves.",
+"Who left you waiting here, ghost?",
+"I do not turn round for voices.",
+"Do not answer if one calls your name.",
+"Be dead. It looks restful.",
+"You died, and you still want company?",
+"Go to your grave. I would be glad of one.",
+"Ghosts never knock. I hold that against them."
 ],
 "woman": [
 "I am haunted enough. Go.",
 "Whoever you are mourning, stop. I did.",
-"Wail quietly, or not at all."
+"Wail quietly, or not at all.",
+"There is nobody here you know, ghost.",
+"Your sorrow is showing. Cover it.",
+"I want my death to be private.",
+"Was it love? It usually is, with ghosts.",
+"Haunt whoever hurt you. I would.",
+"Move on, ghost.",
+"I can see through you. I see through most."
 ]
 },
 "foes/Golems": {
 "man": [
 "Your maker is not worth it, golem.",
 "It never tires. I do. Be quick.",
-"Put those fists down."
+"Put those fists down.",
+"Who carved those orders into you? Ignore them.",
+"Patient, silent, and no trouble. What a waste.",
+"Rub out the runes. Leave the rest to me.",
+"You would stand guard for ever. I would hire you.",
+"Out of my way, clay.",
+"I will not be moved either, golem.",
+"Find me whoever gives it orders."
 ],
 "woman": [
 "No complaints, no questions. I could like you.",
 "You simply obey? I was never any good at it.",
-"Large. I see. Aim for the knees."
+"Large. I see. Aim for the knees.",
+"Made to please somebody. I pity you, golem.",
+"Can it be told to go away?",
+"Crack it open. I want to see nothing inside.",
+"Turn round, golem. Walk until you meet the sea.",
+"My maker had opinions too. I left home.",
+"You were built to stay, golem. Others were not.",
+"Fists like that, and no temper. I am impressed."
 ]
 },
 "foes/Greenskins": {
 "man": [
 "Do not bellow at me, orc.",
 "Goblins get underfoot. Watch your ankles.",
-"Is a little quiet so much to ask, orcs?"
+"Is a little quiet so much to ask, orcs?",
+"No, I do not want to wrestle.",
+"Goblins, you may go. Quietly, if you can.",
+"Do not cheer back at them.",
+"I would sooner fight ten silent orcs.",
+"They will want a song afterwards. Refuse.",
+"Do you ever sit alone and think, orc?",
+"I never liked a party. This is worse."
 ],
 "woman": [
 "Such a din. My head aches already.",
 "You are enjoying this. I see. Stop.",
-"If an orc hugs me, I shall blame you."
+"If an orc hugs me, I shall blame you.",
+"Laugh at me, goblin. See what follows.",
+"Fight me properly, orc. I will not play.",
+"How many friends does one goblin need?",
+"Something has pinched me. Find that goblin.",
+"An orc proposed to me. I did not reply.",
+"I am not good sport. Ask anybody.",
+"Send them home hoarse and sorry."
 ]
 },
 "foes/Inquisitors": {
 "man": [
 "Take your holy questions home.",
 "And who judges you, inquisitor?",
-"I know that look. My neighbours had it."
+"I know that look. My neighbours had it.",
+"Burn my letters, inquisitor. I already did.",
+"I have no friends to betray. Ask elsewhere.",
+"I answer to nobody. You are nobody.",
+"You hunt witches. Did one refuse you?",
+"You want tears from me. Others tried longer.",
+"My sins are private, inquisitor. So are theirs.",
+"Somebody I loved questioned me harder than you will."
 ],
 "woman": [
 "My heart is not your business, inquisitor.",
 "Guilty of what? Preferring my own company?",
-"Witch. I hear it whenever I won't smile."
+"Witch. I hear it whenever I won't smile.",
+"I was cleared of having a heart. Write that.",
+"My door is shut to you, holy or not.",
+"I live alone. That is not witchcraft.",
+"Spare me your pity, inquisitor. It is false.",
+"They will ask who you love. Say nobody.",
+"No fire of yours will warm me.",
+"So sure of yourselves. I find it ugly."
 ]
 },
 "foes/Insects": {
 "man": [
 "Spiders cling. I detest clinging.",
 "Aim for the belly. The shell is hard.",
-"No feelers near my face. I warn you."
+"No feelers near my face. I warn you.",
+"Do not let it wrap you. I will not unpick you.",
+"Eyes all over, and not one kind. Good.",
+"Crawl back under something.",
+"A spider lives alone. These have forgotten how.",
+"Something touched my neck. Tell me it was you.",
+"I prefer the small ones. They hide from me.",
+"Strike the legs, then step away from it."
 ],
 "woman": [
 "I am not screaming. Kindly notice that.",
 "I used to let spiders stay. No more.",
-"Kill that one quickly. It is looking at me."
+"Kill that one quickly. It is looking at me.",
+"Nothing with six legs comes near my bed.",
+"If it lays eggs, we are leaving.",
+"Is it on my back? Answer calmly.",
+"That web took patience. Tear it down.",
+"I do not share a room with moths. Kill it.",
+"Let me be bitten before I am cuddled.",
+"Swat them. Do not make friends."
 ]
 },
 "foes/Mermen": {
 "man": [
 "Do not drip on me, merman.",
 "I swim alone, at dawn. You have spoiled that.",
-"It is peaceful underwater. Why ever come up?"
+"It is peaceful underwater. Why ever come up?",
+"Sing to somebody else, merman. I am not listening.",
+"Does the sea reject you too?",
+"The tide goes out. Follow it.",
+"Salt water never healed anything of mine.",
+"I threw a ring in the sea. Did you find it?",
+"If I go under, nobody dives after me.",
+"Your sea is colder than I am. I am offended."
 ],
 "woman": [
 "You have a whole sea. Stay in it.",
 "Scales. I see. Strike where there are none.",
-"I used to love the sea. With somebody."
+"I used to love the sea. With somebody.",
+"No, I will not be your sea bride.",
+"How deep must one go to be left alone?",
+"Mermen drown those they love. I have heard the songs.",
+"Gills. Strike there.",
+"Drag me down and I take you with me.",
+"Return to your water. I will not wave.",
+"They look cold to the bone. It suits them."
 ]
 },
 "foes/Plants": {
 "man": [
 "Vines. They cling. I despise clinging.",
 "Cut anything that reaches for me.",
-"I was sent flowers once. I returned them."
+"I was sent flowers once. I returned them.",
+"Roots. I never put any down.",
+"I had one plant. I let it die.",
+"Does it need sun? I can stand in the way.",
+"Do not smell it. That is how they begin.",
+"Step back. It wants an embrace.",
+"Salt the ground when we have finished.",
+"Frost would finish you. I am the nearest thing."
 ],
 "woman": [
 "I was promised a garden. I see.",
 "I will not be held. Cut it down.",
-"Flowers with teeth. At least they are honest."
+"Flowers with teeth. At least they are honest.",
+"Roses had thorns. I should have taken the warning.",
+"Back into the soil with you.",
+"Is it growing? Kill it before it blooms.",
+"I prefer winter. Nothing grabs at you.",
+"It bites whoever waters it. I respect that.",
+"Tear it up by the root. I did, with mine.",
+"Get that leaf off my shoulder."
 ]
 },
 "foes/Skeletons": {
 "man": [
 "Still following orders. What a waste of soldiers.",
 "Good. Opponents without small talk.",
-"Break the bones small. I want this finished."
+"Break the bones small. I want this finished.",
+"Who is still giving you orders? Show me.",
+"I hope somebody leaves my bones alone.",
+"Knock the head off. See if it minds.",
+"You died together. Was that any comfort?",
+"They feel no cold. I have nearly managed that.",
+"Scatter them. Let them lie apart.",
+"You may go, soldiers. The war is over."
 ],
 "woman": [
 "Not a heart among them. I am almost jealous.",
 "Let go, soldiers. I managed it.",
-"Aim for the spine. I want them at rest."
+"Aim for the spine. I want them at rest.",
+"Nothing left to hurt you. And yet you fight.",
+"Rattle at somebody else.",
+"Burn me when I die. I will not do this.",
+"Do not look for a face. There is none.",
+"No flesh, no blushing. They have it easy.",
+"Your captain is dust, soldiers. Disobey.",
+"Even your grave could not hold you. I understand."
 ]
 },
 "foes/Slavers": {
 "man": [
 "You sell people. We have nothing to discuss.",
 "Touch one of mine and lose the hand.",
-"I chose to be alone. Your captives chose nothing."
+"I chose to be alone. Your captives chose nothing.",
+"I am cold. You are something worse.",
+"Let none of them leave. I mean it.",
+"What does loneliness fetch at your market, slaver?",
+"I have never belonged to anybody. Remember that.",
+"Your money disgusts me.",
+"Somebody is missing whoever you sold. Think of that.",
+"I want their chains at the bottom of a river."
 ],
 "woman": [
 "Put a price on me. Say it aloud.",
 "If they run, they are mine.",
-"I have no pity for slavers. None. Begin."
+"I have no pity for slavers. None. Begin.",
+"Nobody owns me. One person tried.",
+"Run now. I will give you until three.",
+"Whoever you have taken walks home tonight.",
+"Bring me the one who counts the money.",
+"You would get nothing for me. I spoil everything.",
+"Do you lock your own door at night, slaver?",
+"If I am taken, burn the market down."
 ]
 },
 "foes/Slimes": {
 "man": [
 "Ten paces from me, slime. At least.",
 "It would swallow us whole. Revolting.",
-"They say I'm unpleasant to hug. Look at that."
+"They say I'm unpleasant to hug. Look at that.",
+"It has no shape and no shame.",
+"Dissolve somewhere else.",
+"It takes in everything. I take in nothing.",
+"Freeze it, if anybody can. I would help.",
+"It wants to be close to us. Refuse it.",
+"Can it be reasoned with? No. Good.",
+"I would rather be stabbed than swallowed."
 ],
 "woman": [
 "It burns whatever it holds. I knew someone similar.",
 "If it grabs you, I will pull you out. Once.",
-"Do not splash me with that. I am serious."
+"Do not splash me with that. I am serious.",
+"That is what comes of having no edges.",
+"Will it follow us home? It must not.",
+"It is warm. Somehow that is worse.",
+"I want a long pole and no conversation.",
+"Nothing that soft should be trusted.",
+"Ooze away. I am being patient.",
+"Whoever falls in washes before speaking to me."
 ]
 },
 "foes/Soldiers": {
 "man": [
 "Shoulder to shoulder. I could never bear it.",
 "Who commands here? I speak to nobody else.",
-"Split them up. Few people manage well alone."
+"Split them up. Few people manage well alone.",
+"I do not march. Move aside.",
+"Do not salute them. I owe no one that.",
+"I was a soldier for a week. They talked.",
+"Go back to your barracks, all of you.",
+"Hold here. I will not fall into step.",
+"They eat together, sleep together. I would desert.",
+"Your captain will not remember your name, soldier."
 ],
 "woman": [
 "Not one gap in that line. I admire it.",
 "Soldiers used to tell me to smile. Begin.",
-"Let us pass. I am asking nicely. Briefly."
+"Let us pass. I am asking nicely. Briefly.",
+"Have them send their best. I dislike queues.",
+"You were ordered here. I came by choice.",
+"No uniform ever impressed me. Ask the last one.",
+"Lower your weapons, soldiers. I will not ask sweetly.",
+"I do not take orders in that tone.",
+"One step forward and I choose you first.",
+"Somebody will wait for these soldiers. Foolish of them."
 ]
 },
 "foes/Spirits": {
 "man": [
 "If you are my ancestors, we are not speaking.",
 "Can they see into a person? Answer me.",
-"You were here long before us. I regret this."
+"You were here long before us. I regret this.",
+"An old wolf may walk alone. Why not me?",
+"Did my grandfather send you? He was cold too.",
+"The forest may have its peace. I want mine.",
+"I will not apologise to a tree.",
+"Spirits remember everything. I would hate that.",
+"Forgive me or fight me. Decide.",
+"Speak low. Something old is listening."
 ],
 "woman": [
 "Is that pity? Take it back, spirit.",
 "I stopped praying to you years ago. You noticed?",
-"I am uneasy. That stays between us."
+"I am uneasy. That stays between us.",
+"Whatever you know of me, do not say it.",
+"My grandmother had that stare. I won then, too.",
+"Return to your river, or wherever you sleep.",
+"You watched me cry, spirit. I have not forgiven it.",
+"Strike, but do not mock them. I forbid it.",
+"I do not need watching over. I never did.",
+"Old things want quiet. I would have given it."
 ]
 },
 "foes/Tribesmen": {
 "man": [
 "You want strangers gone. I understand completely.",
 "No more blood than we need. They have cause.",
-"I guard my own door just as fiercely."
+"I guard my own door just as fiercely.",
+"I want nothing you have, tribesmen. Believe that or fight.",
+"No gifts, no feasts. Let us through.",
+"They will never forgive this. Nor would I.",
+"Shout at me in any language. The answer is no.",
+"Draw your border. I will respect it from afar.",
+"If they yield, back away. Say nothing clever.",
+"Strangers took my peace, too. I sympathise, tribesmen."
 ],
 "woman": [
 "Your land does not interest me. Step aside.",
 "A whole tribe to stand beside you. I see.",
-"Call me trespasser. I have been called worse."
+"Call me trespasser. I have been called worse.",
+"I would have put up a fence, tribesmen.",
+"We leave by nightfall. You have my word.",
+"Hate me if it helps. I am used to it.",
+"Your welcome is worse than my own. Well done.",
+"Is there a path around you? I would take it.",
+"I was the stranger in a village. It was mutual.",
+"Warn me again, tribesmen. Slower."
 ]
 },
 "foes/Vampires": {
 "man": [
 "How many centuries before you missed nobody?",
 "Your charm is wasted here.",
-"People call me bloodless. Believe them, vampires."
+"People call me bloodless. Believe them, vampires.",
+"My throat is not an invitation, vampire.",
+"For ever, with the same company? I would go mad.",
+"You drink from strangers. I will not share a cup.",
+"Elegance. I prefer it at a distance.",
+"If I am bitten, lock me out.",
+"Return to your coffin. It sounds private.",
+"They will say you are special. You are supper."
 ],
 "woman": [
 "Stop staring. It has never worked.",
 "Someone charming cost me years. Strike first.",
-"Are your hands colder than mine? I doubt it."
+"Are your hands colder than mine? I doubt it.",
+"My blood would disagree with you.",
+"No dancing, no wine, no biting. Good night.",
+"You never age, and never learn. I did.",
+"Somebody quick, guard my left side. Silently.",
+"Ask me in, vampire, and I will refuse.",
+"A kiss on the neck. Is that still your trick?",
+"Were you lonely, or only thirsty?"
 ]
 },
 "foes/Zombies": {
 "man": [
 "Dead, and still they come looking for company.",
 "Be quick about it. They were people.",
-"What I bury stays buried. Usually."
+"What I bury stays buried. Usually.",
+"Nobody who died wanted to be seen like this.",
+"Get those fingers away from me.",
+"Lie still. It is the one thing asked of you.",
+"If I come back like this, finish it.",
+"Even the grave is crowded now.",
+"Strike the head, and look elsewhere.",
+"That one may have been loved. Be decent about it."
 ],
 "woman": [
 "That smell will follow me home. Unacceptable.",
 "They are slow. Nobody has an excuse.",
-"I pity them. Tell nobody."
+"I pity them. Tell nobody.",
+"Rot somewhere private.",
+"Walk backwards and strike. They cannot hurry.",
+"Was nobody left to close your eyes?",
+"I refuse to be eaten by somebody I never met.",
+"If you knew one of them, stand back. I will.",
+"Burn them. I want no second visit.",
+"You are falling apart in public. Have some pride."
 ]
 },
 "foes/Northern Jarldom": {
 "man": [
 "I considered moving north. Too much singing.",
 "Mind the axes. I dislike funerals.",
-"Is the snow as quiet as they say?"
+"Is the snow as quiet as they say?",
+"No toasts, no boasting. Fight.",
+"Go home to your jarl. Tell him I was rude.",
+"I hear you burn your dead at sea. Sensible.",
+"They will want to die singing. Be prompt.",
+"Is it true you share one hall? All of you?",
+"You sailed a long way to be refused.",
+"Northern pride. At last, something I recognise."
 ],
 "woman": [
 "They call me cold, Northerners. You be the judge.",
 "Too proud to turn back? So am I.",
-"Mind that shield. Go around it."
+"Mind that shield. Go around it.",
+"I never shiver, Northerner. You may try.",
+"A Northerner said I would thaw by spring. I did not.",
+"Push off in your longships. I will not watch.",
+"No saga is to have me in it.",
+"Let them charge. I prefer to be approached.",
+"How many of you to one longship? Unbearable.",
+"I expected better silence from the North."
 ]
 },
 "foes/Western Kingdom": {
 "man": [
 "Spare me the courtesies, knights. Begin.",
 "Your ranks mean nothing to me.",
-"A castle with a moat. That, I envy you."
+"A castle with a moat. That, I envy you.",
+"Honour. Somebody swore on that to me.",
+"I will not give you my name, knight. Fight.",
+"Who do you bow to when nobody is looking?",
+"If a knight yields, accept it. Coldly.",
+"No, I will not join your order.",
+"They will call it a duel. Ignore that.",
+"Return to your castle and raise the bridge."
 ],
 "woman": [
 "A knight wrote me verses. I corrected them.",
 "I curtsey to no one.",
-"Nobody here needs rescuing, knights. Go home."
+"Nobody here needs rescuing, knights. Go home.",
+"Save the chivalry. I hit back.",
+"How many of you are here because of a lady?",
+"Put the knights on their backs. They rise slowly.",
+"I outrank you all. I have decided it.",
+"I would like your tower, knight. Without you in it.",
+"No speeches about honour. I have a headache.",
+"Foot soldiers, you may go. Leave me the knights."
 ]
 },
 "foes/Eastern Empire": {
 "man": [
 "Finally. People who won't ask how I feel.",
 "Who taught you to show nothing? I taught myself.",
-"Find the one who blinks. Start there."
+"Find the one who blinks. Start there.",
+"Impressive calm. I have had longer to practise.",
+"Whom do you write to, when the drill is over?",
+"At last, an enemy with manners I can bear.",
+"You serve an emperor. I could not serve breakfast.",
+"I would have trained with you, in a separate yard.",
+"Show me one honest feeling, guard. I am curious.",
+"They will not hate us. I find that fair."
 ],
 "woman": [
 "Which of you is frightened? I can tell.",
 "Beautifully drilled. I am sorry about this.",
-"No shouting. I see. Good."
+"No shouting. I see. Good.",
+"We could stand here until winter. I would win.",
+"Strike out of time. It will upset them.",
+"Was it hard, learning not to weep?",
+"Your faces are shut. I know how heavy that is.",
+"An empire, and nobody in it may slouch. Tempting.",
+"Bow if you must, guards. I will nod.",
+"I want no noise from our side either."
 ]
 },
 "foes/Southern Isles": {
 "man": [
 "Which of your islands has nobody on it?",
 "An islander embraced me once. I had not agreed.",
-"Harpoons. So even distance is not safe."
+"Harpoons. So even distance is not safe.",
+"Too much sunshine. It has made you friendly.",
+"If one calls me friend, strike harder.",
+"I spent a summer in the Isles. Everybody waved.",
+"Cut the harpoon line before it pulls you in.",
+"How does anybody sulk on an island like yours?",
+"Laugh if you like, raider. I will not join in.",
+"I want this done before they start singing."
 ],
 "woman": [
 "I liked the sea. I liked it empty.",
 "Watch those curved swords. They come round the side.",
-"Lower your voices, islanders. Then we fight."
+"Lower your voices, islanders. Then we fight.",
+"Nobody is throwing me over a shoulder, raider.",
+"An islander promised to sail back to me. I moved.",
+"I burn in the sun, and I resent you for it.",
+"Step inside the swing. They hate that.",
+"Take your boats and your good mood elsewhere.",
+"They will flirt while they fight. Ignore it.",
+"No harpoon has my name on it. See to that."
 ]
 },
 "foes/Wolfkin Tribes": {
 "man": [
 "Does your pack ever let one leave?",
 "They hunt whoever strays. That would be me.",
-"People tell me I need a pack. Nonsense."
+"People tell me I need a pack. Nonsense.",
+"Sniff at me and lose the nose.",
+"Would you howl for one who left you?",
+"Your tails give you away. I have no such trouble.",
+"Divide the pack. Then see who is brave.",
+"I will not run, wolfkin. Hunt something else.",
+"Howl at the moon. It does not answer either.",
+"If I am cut off, I will manage. Hold here."
 ],
 "woman": [
 "Can those ears hear my heart? Ignore it.",
 "You sleep in a heap, I hear. Horrifying.",
-"Fight as a pack, then. I have my squad."
+"Fight as a pack, then. I have my squad.",
+"Which of you is the lone wolf? We should talk.",
+"Call off your pack. I asked civilly.",
+"You may growl. My silence is worse.",
+"Loyal, all of them. I had forgotten how it looks.",
+"What did the pack do to those who doubted?",
+"Those tails wag for somebody, I suppose. Not for me.",
+"Your pack would mourn you, wolfkin. Go home to it."
 ]
 },
 "foes/Catfolk Bazaar": {
 "man": [
 "Cats choose their distance. I approve of that.",
 "You smile too easily, cats. I have seen that before.",
-"Do not purr at me. It is wasted."
+"Do not purr at me. It is wasted.",
+"How much to be left alone? I might pay that.",
+"Watch the one who seems bored. That is the killer.",
+"My affection is not in stock, cat.",
+"I bought a promise at a bazaar. It was faulty.",
+"Slink off. I will look the other way.",
+"They will sell you sympathy. Decline it.",
+"Leave my back to me, cats."
 ],
 "woman": [
 "Name your price, cats. I enjoy refusing.",
 "You cannot steal what I never show you.",
-"Count their knives. Then count again."
+"Count their knives. Then count again.",
+"A cat ignored me for a year. We were happy.",
+"Flattery costs extra, I suppose. Save your breath.",
+"I will not be toyed with, cat. I am no mouse.",
+"Somebody sold my letters. Was it your bazaar?",
+"Hiss. I have done it better.",
+"No haggling. Leave or bleed.",
+"Land on your feet, then. Somewhere else."
 ]
 },
 "foes/Elven Woods": {
 "man": [
 "Such silence. I could have lived in your woods.",
 "Listen for the bowstring. Nothing else will warn you.",
-"Elves. Does the pride ever wear thin?"
+"Elves. Does the pride ever wear thin?",
+"Old, proud and hard to reach. I had the same idea.",
+"We will leave your trees alone, elves. Extend the courtesy.",
+"Look up. They prefer to look down.",
+"Turn us away politely, or fight us. Choose.",
+"I carved two names in a tree. I regret the tree.",
+"Nobody is to break a branch. They will take offence.",
+"Your contempt is excellent. I have taken notes."
 ],
 "woman": [
 "Get behind something. Their archers rarely miss.",
 "Say something, elves. Even I would answer.",
-"An elf called me cold. I was flattered."
+"An elf called me cold. I was flattered.",
+"Shoot, or lower your bows. I dislike hesitation.",
+"Spread out and stay quiet. I should enjoy this.",
+"Does it heal, elves? You have had the time.",
+"I asked for solitude in your woods. You refused me.",
+"An elf could wait a century for love. Foolish.",
+"Druids first. I will not be tangled in anything.",
+"You were colder in the stories, elves."
 ]
 },
 "foes/Dragon Throne": {
 "man": [
 "Fire. It would have to be fire.",
 "Does your lord trust even one of you?",
-"I have been burnt before. Not by you."
+"I have been burnt before. Not by you.",
+"Roar for your lord. He will not roar for you.",
+"I guard nothing but my own temper. Test it.",
+"Dragonkin run warm, I am told. Stay over there.",
+"Tell your lord he has a visitor. An unwilling one.",
+"Somebody hoarded me. I got out.",
+"No throne has ever made me bow, dragonkin.",
+"Bring those horns any closer and I take one."
 ],
 "woman": [
 "Your lord loves gold. Gold cannot leave. Sensible.",
 "Stand aside, guards. I have no use for gold.",
-"You guard one lord. I would find that stifling."
+"You guard one lord. I would find that stifling.",
+"Lower your horns. I am not a gate.",
+"Let your lord come out and refuse me himself.",
+"Scales outside. What are you protecting inside?",
+"Breathe on my hair and we have a war.",
+"Somebody tried to buy me back with gold. Move.",
+"Let us pass, and your lord may sulk in peace.",
+"Swallow that fire, guard. I am not cold by accident."
 ]
 },
 "foes/Orc Horde": {
 "man": [
 "Lower your voices, orcs. I am right here.",
 "No. Learn that word, orc.",
-"Big and loud. I have ignored worse."
+"Big and loud. I have ignored worse.",
+"Nothing of me is there for the taking, orc.",
+"Strong, yes. Can you sit through an evening's silence?",
+"Let them come. I have turned away more.",
+"Hit me and I will only think less of you.",
+"Get behind them while they are bellowing.",
+"The Horde never asks. That alone would do it.",
+"Turn round, orcs. This door is shut."
 ],
 "woman": [
 "Roaring. I see. Are you finished?",
 "I am not a prize, orcs. Look elsewhere.",
-"Someone big tried to frighten me. I stayed seated."
+"Someone big tried to frighten me. I stayed seated.",
+"You want a fight. I want an empty room.",
+"Beat your chests. I will wait for the end.",
+"No orc is carrying any of you off. Clear?",
+"How do you whisper, orc? Show me.",
+"Too much muscle and no restraint. Use that.",
+"The whole Horde, and not one of you knocked.",
+"Take one step, orc. I would like an excuse."
 ]
 },
 "boss/Bandits": {
