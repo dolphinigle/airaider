@@ -62,14 +62,16 @@ The covers flying off ([the reveal screen](concept-art.md#to-build-it-in-v6-ft-1
 
 | When | Sound |
 |---|---|
-| A cover shakes | `cover-shake-<stuff>`, from the shake's start; the burst cuts it off (0.06 s) |
+| A cover shakes | `cover-shake-<stuff>`, from the shake's start; the burst cuts it off (0.06 s). Over it `cover-rise-<1 to 5>`, a drum roll that rises to the burst, by the highest star among those shaking |
 | It bursts | `cover-burst-<stuff>` |
 | 5 stars | `cover-five`, a low boom, under the burst |
 | Feet, or the carried thing, land | `step-stone`; `drop` |
-| The big card of 4, 4½ or 5 stars | `loot-epic`; `loot-epic-plus`; `loot-legendary`. Below 4 stars no tune |
+| With the burst, by the highest star among them | 1 star `loot-common`, 2 `loot-uncommon`, 3 `loot-rare` |
+| The big card of 4, 4½ or 5 stars | `loot-epic`; `loot-epic-plus`; `loot-legendary` |
+| The reveal screen is open | the music sinks to a seventh of its volume in 0.9 s, and returns as it closes |
 
 - **The stuff:** cloaked people `cloak`; a cage `iron` or `wood`; a tied captive `rope`, `chain`, `wood` or `iron`; a relic tied in cloth `bundle`; a relic under a cloth shakes as `cloak` and bursts as `veil`. Which cage and bond is which, by kind and star: `covers.json`.
-- **Nothing is given away early** (FT-085): the shake tells only what the cover is made of, which is in plain sight. The boom and the tunes start with the burst or after it.
+- **Nothing is given away early** (FT-085): the shake tells only what the cover is made of, which is in plain sight. The boom and the tunes start with the burst or after it. The rising roll tells the star, which stands over every cover anyway (D-1103, 2 January 2027).
 - **Several at once:** of one stuff one sound, at most three stuffs, each at 0.6 of its volume.
 - **A treasure chest** keeps [its own opening's sounds](concept-art.md#the-lootbox-notes-for-the-v6-implementor-ft-118); a find of 4½ stars plays `loot-epic-plus`.
 
