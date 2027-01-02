@@ -1,0 +1,1 @@
+NAME = dict(kingdom='western-kingdom', jarldom='northern-jarldom', empire='eastern-empire', isles='southern-isles', tribes='wolfkin-tribes', bazaar='catfolk-bazaar', woods='elven-woods', throne='dragon-throne', horde='orc-horde')

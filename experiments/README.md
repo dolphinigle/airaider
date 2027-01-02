@@ -678,4 +678,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0800](E-0800-a-plate-of-its-own-for-each-quest-title-in-place-of-the-one-/) | A plate of its own for each quest title, in place of the one paper strip | sim | planned |  | 2027-01-02 |
 | [E-0801](E-0801-a-woodcut-life-bar-for-the-bosses-of-each-of-the-36-enemy-ty/) | A woodcut life bar for the bosses of each of the 36 enemy types | lab | done | "Yes: 36 pieces, all with a measured slot and name strip, a plain red life in them; in the assets as v6/quest-ui/boss." | 2027-01-02 |
 | [E-0802](E-0802-the-people-who-party-behind-quest-complete-one-drawing-for-e/) | The people who party behind Quest Complete: one drawing for each race, gender and fighting style or work skill | lab | running |  | 2027-01-02 |
+| [E-0803](E-0803-three-more-homes-for-each-of-the-nine-factions-so-that-the-e/) | Three more homes for each of the nine factions, so that the Embassy has four backdrops each | lab | running |  | 2027-01-02 |
 <!-- index:end -->

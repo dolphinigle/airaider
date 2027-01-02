@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Faction backdrops</title>
+<meta name="claude:search" content="A proposal of painted backdrops for the nine factions of the fantasy game Airaider. Each faction has a section with the picture now in the game, three new ones beside it, and one sample with an envoy standing in it. Press a picture to see it large. A gallery of castles, halls, harbours and caves.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grenze:wght@500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4ead6,#17130f);--ink:light-dark(#2a1d12,#f1e6d0);--dim:light-dark(#5d4a37,#c3b295)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:12px}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 19px/1.45 Grenze,Georgia,serif;overflow-x:clip}
+header{padding:clamp(24px,4vw,52px) max(4vw,16px) 24px;max-width:1700px;margin:auto}
+h1{font-size:clamp(36px,5vw,56px);line-height:1.05;margin:0 0 12px;font-weight:700;text-wrap:balance}
+header p{max-width:66ch;margin:0 0 18px}
+nav{display:flex;flex-wrap:wrap;gap:8px}nav a{background:var(--c);color:var(--t);text-decoration:none;padding:0 14px;min-height:44px;display:flex;align-items:center;border-radius:3px}
+section h2{margin:0;background:var(--c);color:var(--t);font-size:clamp(30px,4vw,44px);line-height:1.1;font-weight:700;padding:16px max(4vw,16px)}
+.g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 20px;padding:22px max(4vw,16px) 56px;max-width:1700px;margin:auto}
+figure{margin:0}.use{grid-column:1/-1;max-width:1156px;width:100%;margin-inline:auto}
+button{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;border-radius:4px;overflow:hidden}
+img{display:block;width:100%;height:auto}
+button:focus-visible,a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+figcaption{padding-top:8px;display:flex;flex-wrap:wrap;gap:2px 12px;align-items:baseline}figcaption b{font-size:24px;line-height:1.15}
+figcaption p{margin:0;flex-basis:100%;color:var(--dim)}.tag{color:var(--dim)}.now .tag{background:var(--c);color:var(--t);padding:1px 10px;border-radius:3px}
+dialog{border:0;padding:0;background:#0d0a08;color:#f6ecd8;width:100vw;height:100dvh;max-width:none;max-height:none}
+dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}dialog div{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:6px 16px;font-size:22px}
+dialog .x{width:auto;min-width:88px;min-height:44px;font:inherit;color:#f6ecd8;background:#3b2c20;cursor:pointer}
+dialog img{width:100%;height:100%;object-fit:contain;cursor:zoom-out}
+@media(max-width:620px){.g{grid-template-columns:minmax(0,1fr)}}
+</style></head><body>
+<header><h1>Four backdrops for each faction</h1>
+<p>Each faction has the picture that is in the game now and three new ones, A, B and C: other places of the same people, as grand as the first. Below them, one new picture with an envoy in front of it. Nothing is in the game yet. Press a picture to see it large.</p>
+<nav><!--NAV--></nav></header>
+<!--BODY-->
+<dialog id="big" aria-label="Large picture"><div><span id="cap"></span><button type="button" class="x" id="close">Close</button></div><img id="pic" alt=""></dialog>
+<script>{const d=document.getElementById('big'),p=document.getElementById('pic'),c=document.getElementById('cap');
+document.querySelectorAll('figure button').forEach(b=>b.onclick=()=>{const i=b.querySelector('img');p.src=i.src;p.alt=i.alt;c.textContent=b.dataset.t;d.showModal()});
+document.getElementById('close').onclick=()=>d.close();p.onclick=()=>d.close()}</script>
+</body></html>
