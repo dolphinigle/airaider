@@ -234,7 +234,7 @@ public sealed record EventDealt
 public sealed record NicknameDealt
 {
     [JsonPropertyName("who")] public required Person Who { get; init; }
-    /// <summary>None: the name says who they are.</summary>
+    /// <summary>None: after twenty years the name says who they are, and never comes from the years (D-1103 point 3281). Then who has to have a life.</summary>
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     [JsonPropertyName("deed")] public string? Deed { get; init; }
     /// <summary>What else is true of that deed.</summary>
@@ -320,7 +320,7 @@ public sealed record Room
     /// <summary>How each of them looks, front to back. Their names are asked for.</summary>
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     [JsonPropertyName("foes")] public IReadOnlyList<string>? Foes { get; init; }
-    /// <summary>What came of it. Who speaks before it does not know it.</summary>
+    /// <summary>What came of it. Who speaks before it does not know it. How somebody was felled stands in it as it was done: shot with a bow, stabbed, burned.</summary>
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     [JsonPropertyName("came")] public string? Came { get; init; }
 }

@@ -129,7 +129,7 @@ internal static class WarmUp
     {
         Scene = new(new("common-room"), 1, new("spring")),
         IsOnVacation = true,
-        Stamp = new(StampKind.Away, Line.Of("people/on-quest"), 2),
+        Stamp = new(StampKind.OnQuest, Line.Of("people/on-quest"), 2),
         Spirits = Amount.Of(50),
         Captive = standing == Units.Standing.Captive ? new(Share.All, IsTrained: true, null, Amount.Of(100), default) : null,
     });

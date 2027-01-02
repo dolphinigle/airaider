@@ -134,6 +134,7 @@ internal sealed partial class KitTrial
     {
         game.Go(Goes.Quests);
         await Settle(20);
+        await TheBoardExplained(game);
         await Look("the-board");
         QuestsPage page = All<QuestsPage>().Single();
         NoticeCard notice = In<QuestsPage, NoticeCard>().First(card => card.Id is not null);

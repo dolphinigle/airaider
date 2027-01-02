@@ -18,14 +18,11 @@ namespace Misfits.Game.Board;
 /// <param name="stock">What the fort's page knows of a good.</param>
 internal sealed partial class SideDrawer(KitTools kit, Playing playing, Func<Key<Good>, GoodView?> stock, Action closes) : Screen<SideDrawerView>
 {
-    public const float Wide = 626;
+    public const float Wide = UnitSelector.Wide;
     private const float Edge = 16, HeadHigh = 62, FootHigh = 78, CloseSide = BoardPage.CloseSide;
-    private const int Across = 4;
     private readonly Control _below = new() { MouseFilter = MouseFilterEnum.Pass };
-    private PickerBar? _bar;
-    private ScrollList? _list;
+    private UnitSelector? _selector;
     private PickedBy _by = PickedBy.Everybody;
-    private Seq<CanGoView> _shown = [];
 
     public Id<SideQuest>? Id => HasView ? View.Quest.Id : null;
 
@@ -37,7 +34,8 @@ internal sealed partial class SideDrawer(KitTools kit, Playing playing, Func<Key
 
     protected override void Lay(SideDrawerView? before)
     {
-        if (before?.Quest.Id != View.Quest.Id) _by = PickedBy.Everybody with { Sort = View.Quest.Wants switch { WantView.Merc merc => BySkill(merc.Skill), WantView.Captive captive => BySkill(captive.Skill), _ => SortBy.Level } };
+        if (before is { } shown && shown.Quest.Id == View.Quest.Id) _by = _selector?.By ?? _by;
+        else _by = PickedBy.Everybody with { Sort = View.Quest.Wants switch { WantView.Merc merc => BySkill(merc.Skill), WantView.Captive captive => BySkill(captive.Skill), _ => SortBy.Level } };
         Build();
 
         static SortBy BySkill(Key<Units.Skill> skill) => new(SortKind.Skill, skill.Name);
@@ -52,16 +50,20 @@ internal sealed partial class SideDrawer(KitTools kit, Playing playing, Func<Key
             if (old != _below) old.QueueFree();
         }
         foreach (Node old in _below.GetChildren()) old.QueueFree();
-        (_bar, _list) = (null, null);
+        if (View.Quest.Wants is WantView.Merc or WantView.Captive)
+        {
+            People();
+            Foot();
+            return;
+        }
         AddChild(new Ornament(kit, "selector-sheet") { Size = Size });
         AddChild(_below);
         (_below.Position, _below.Size) = (new(Edge, HeadHigh + 12), new(Size.X - 2 * Edge, Size.Y - HeadHigh - FootHigh - 18));
-        Rect2 head = new(Edge, 8, Size.X - 2 * Edge - CloseSide - 8, PickerBar.High);
+        Rect2 head = new(Edge, 8, Size.X - 2 * Edge - CloseSide - 8, HeadHigh - 8);
         switch (View.Quest.Wants)
         {
             case WantView.Goods goods: Title(goods.Name, head); Goods(goods); break;
             case WantView.Relic relic: Title(relic.Name, head); Relics(); break;
-            default: People(head); break;
         }
         Foot();
         AddChild(new SignButton(kit, "cross", Line.Of("kit/close"), closes) { Position = new(Size.X - Edge - CloseSide, 9), Size = new(CloseSide, CloseSide) });
@@ -69,28 +71,27 @@ internal sealed partial class SideDrawer(KitTools kit, Playing playing, Func<Key
 
     private void Title(Line says, Rect2 where) => AddChild(new Words(kit, says, TextSize.Heading, Weight.Heavy) { IsSign = true, GivesWay = true, Position = where.Position + new Vector2(6, 0), Size = where.Size });
 
-    private void People(Rect2 head)
+    /// <summary>Whoever could go, by what each would earn.</summary>
+    private void People()
     {
         bool isCaptives = View.Quest.Wants is WantView.Captive;
-        _bar = new(kit, isCaptives ? Picking.OfWanted : Picking.OfLent, () => View.Who.Select(one => one.Who).ToSeq(), _below, by => { _by = by; Fill(); }, asCards: null) { Position = head.Position, Size = head.Size };
-        AddChild(_bar);
-        _list = new(kit, GoesCard.HighOf(isCaptives), () => new GoesCard(kit, Pick), (card, at) => ((GoesCard)card).Show(_by.Sort, _shown[at]), Line.Of("people/nobody")) { Columns = Across, Gap = 10, Size = _below.Size };
-        _below.AddChild(_list);
-        Fill();
+        UnitSelector who = new(kit, isCaptives ? Picking.OfWanted : Picking.OfLent, Pick) { Size = Size, Foot = FootHigh - 14, Closes = closes, Under = isCaptives ? CardFoot.StarsAndStrip : CardFoot.Strip };
+        who.Show(View.Who.Select(Choosable).ToSeq(), _by);
+        AddChild(_selector = who);
     }
 
-    private void Fill()
+    private static Choosable Choosable(CanGoView one) => new(one.Who)
     {
-        Dictionary<Id<Units.Unit>, CanGoView> goes = View.Who.ToDictionary(one => one.Who.Unit);
-        // Whoever can't go stands behind those who can, however the list is sorted.
-        _shown = View.Who.Select(one => one.Who).ToSeq().By(_by).Select(who => goes[who.Unit]).OrderBy(one => one.WhyNot is null || one.IsPromised ? 0 : 1).ToSeq();
-        _bar?.Show(_by, isCards: true, _shown.Count, View.Who.Count);
-        _list?.Show(_shown.Count);
-    }
+        WhyNot = one.WhyNot,
+        IsPromised = one.IsPromised,
+        IsInSquad = one.IsInSquad,
+        Says = new("company-numbers/gold", Numbers.Rounded(one.Gold)),
+        Beside = one.Who.Captive is { IsTrained: false } captive ? new("company-numbers/obedience", captive.Weeks is { } weeks ? $"{weeks}" : "…", Line.Of("people/until-obeys")) : null,
+    };
 
-    private void Pick(CanGoView who)
+    private void Pick(Choosable who)
     {
-        if (playing.Does(who.Does) && !who.IsPromised) closes();
+        if (View.Who.FirstOrDefault(one => one.Who.Unit == who.Who.Unit) is { } goes && playing.Does(goes.Does) && !goes.IsPromised) closes();
     }
 
     private void Relics()

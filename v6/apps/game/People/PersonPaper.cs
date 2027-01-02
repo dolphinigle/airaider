@@ -289,18 +289,24 @@ internal abstract partial class PersonPaper : Pressable
     }
 
     /// <summary>Whoever isn't to be had is pale under a red stamp.</summary>
-    protected void Stamp(PersonView person, Rect2 picture)
+    /// <param name="corner">The stamp is small and ends here, off the face (D-1103 point 4683). None: it goes over the whole picture.</param>
+    protected void Stamp(PersonView person, Rect2 picture, Vector2? corner = null)
     {
         if (person.Stamp is not { } stamp) return;
         Between.Frame(picture, Colours.Card with { A = .5f }, Colors.Transparent, 0, 0);
-        Over.Stamp(Say(stamp.Kind switch
+        string word = Say(stamp.Kind switch
         {
+            StampKind.OnQuest => Line.Of("people/stamp/quest"),
+            StampKind.OnLoan => Line.Of("people/stamp/loan"),
             StampKind.Busy => Line.Of("people/stamp/busy"),
             StampKind.Sold => Line.Of("people/stamp/sold"),
             StampKind.Leaves => Line.Of("people/stamp/leaves"),
             StampKind.Retires => Line.Of("people/stamp/retires"),
             _ => Line.Of("people/stamp/away"),
-        }), stamp.Weeks is { } weeks ? Say(Line.Of("people/stamp/weeks", ("weeks", Amount.Of(weeks)))) : null, picture);
+        });
+        string? weeks = stamp.Weeks is { } many ? Say(Line.Of("people/stamp/weeks", ("weeks", Amount.Of(many)))) : null;
+        if (corner is { } ends) Over.StampAt(word, weeks, ends);
+        else Over.Stamp(word, weeks, picture);
     }
 
     /// <summary>Attributes, skills and traits, each with its bonus or its word.</summary>

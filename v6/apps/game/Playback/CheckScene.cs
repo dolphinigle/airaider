@@ -16,7 +16,7 @@ namespace Misfits.Game.Playback;
 /// </summary>
 internal sealed partial class CheckScene : StopScene
 {
-    private const float Beside = 130, FarthestAlong = 1380, ShowsDown = 520, Nearer = .05f;
+    private const float Beside = 130, ShowsDown = 520, Nearer = .05f;
     private readonly CheckStop _stop;
     private readonly int _by;
     private readonly CurioPicture? _curio;
@@ -38,20 +38,16 @@ internal sealed partial class CheckScene : StopScene
         CheckBars bars = new(tools.Kit, Stage, tools.Tally, _by, line);
 
         Actor by = Ours(_by);
-        // So that hand or tool is at the thing. Whoever only talks to it keeps a step away.
-        (string doing, Vector2? touches) = TouchOf(by);
+        CheckPlace place = CheckPlace.Of(by, _curio, stop.How.Pose);
         (Vector2 At, string? Burst, Color? Colour)? hit = _curio?.HitOf(stop.Skill.Name);
-        float reach = touches is { } hand ? by.From(Vector2.Zero, doing, hand).X : 0, edge = _curio is { } there ? there.Left + Math.Min(there.Wide * .16f, 70) : FarthestAlong + Beside;
-        // As near to the marked place as leaves most of the thing in sight.
-        if (hit is { } marked && _curio is { LiesAcross: false } thing) edge = Math.Clamp(marked.At.X, edge, Math.Max(edge, thing.Left + thing.Wide * .4f));
-        float to = Math.Min(FarthestAlong, touches is null ? edge - Beside : edge - reach) - by.Home.X;
+        float to = place.X - by.Home.X;
         // They go to it while it is talked about (D-1103 point 4350), but not past an envoy who stands there.
         bool isFree = stop.Number > 0 || tools.Show.Envoy is null;
         ComeIn(isFree ? (_by, to) : null);
         if (!isFree) GoesTo(_by, to);
         double begins = At = Math.Max(At, StopsAt(by));
         // Where it is done, on the stage.
-        Vector2 stands = by.Home + new Vector2(to, 0), work = hit?.At ?? stands + (touches is { } tip ? by.From(Vector2.Zero, doing, tip) : new(Beside, -by.Tall * by.Centimetre * .55f));
+        Vector2 stands = by.Home + new Vector2(to, 0), work = hit?.At ?? stands + (place.Touches is { } tip ? by.From(Vector2.Zero, place.Doing, tip) : new(Beside, -by.Tall * by.Centimetre * .55f));
         Time.At(begins, () => tools.Heard?.Say(tools.Show.Squad[_by].Voice?.Name, "leave-it-to-me"));
         CheckActing.Lay(Time, begins, by, stop.How.Pose);
         _heard?.Lay(Time, begins);
@@ -158,14 +154,6 @@ internal sealed partial class CheckScene : StopScene
         _heard?.Dispose();
         _pieces.Dispose();
     }
-
-    /// <summary>In which picture they do it, and what of it touches the thing. None: nothing does.</summary>
-    private (string Pose, Vector2? At) TouchOf(Actor by) => _stop.How.Pose switch
-    {
-        CurioPose.Attack => ("attack", by.Marks.Weapon("attack")?.Held.Tip ?? by.Marks.Point("attack", "handR")),
-        CurioPose.Work => ("work-b", by.Marks.Poses["work-b"].Contact is { } lands ? by.Marks.In("work-b", lands.At) : by.Marks.Point("work-b", "handR")),
-        _ => ("idle", null),
-    };
 
     /// <summary>What the curio says to it: a sound of its own, an animal's cry, a grunt (D-1103 point 4123).</summary>
     private void Answer()

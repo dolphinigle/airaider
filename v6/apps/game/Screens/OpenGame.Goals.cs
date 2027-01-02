@@ -81,8 +81,13 @@ internal sealed partial class OpenGame
                 if (building is not null && _pages is [.., JobsPage jobs]) jobs.Pick(building);
                 break;
             case GoalWay.ToSquad:
-                Go(Goes.Quests);
-                if (_pages is [.., QuestsPage quests] && _game?.Reading.PlanNow().Quest is { } quest) quests.OpenSquad(quest);
+                // Straight to the squad, which the board's help says nothing of.
+                if (_game?.Reading.PlanNow().Quest is not { } quest) Go(Goes.Quests);
+                else
+                {
+                    OpenBoard();
+                    if (_pages is [.., QuestsPage quests]) quests.OpenSquad(quest);
+                }
                 break;
             case GoalWay.ToRecruits when _game?.Reading.WhoWaits().Count > 0: WhoStays(); break;
             case GoalWay.ToRecruits: Go(Goes.Fortune); break;

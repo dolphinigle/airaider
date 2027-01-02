@@ -22,6 +22,7 @@ internal sealed partial class KitTrial
         int week = game.Week;
         game.Go(Goes.Quests);
         await Settle(20);
+        await TheBoardExplained(game);
         QuestsPage page = All<QuestsPage>().Single();
         Must(Plan().Squad.Count > 0, "the company has somebody to call back");
         await Click(Middle(Within<WordButton>()[0]));
@@ -76,6 +77,19 @@ internal sealed partial class KitTrial
     }
 
     /// <summary>The last of Clear, Auto-Pick, Send.</summary>
+    /// <summary>The first time the board says by itself what its signs mean, and after that only when it is asked (D-1103 points 4680, 4691).</summary>
+    private async Task TheBoardExplained(OpenGame game)
+    {
+        if (!All<BoardHelp>().Any()) return;
+        await Look("the-board-explained");
+        await Click(Middle(All<BoardHelp>().Single().FindChildren("*", owned: false).OfType<WordButton>().Single()));
+        Must(!All<BoardHelp>().Any() && All<QuestsPage>().Any(), "Continue leads to the board");
+        open.CloseAll();
+        game.Go(Goes.Quests);
+        await Settle(20);
+        Must(!All<BoardHelp>().Any(), "the board explains itself by itself only once");
+    }
+
     private async Task Sends(QuestsPage page, Id<Quest>? quest)
     {
         await Click(Middle(In<QuestsPage, WordButton>()[2]));

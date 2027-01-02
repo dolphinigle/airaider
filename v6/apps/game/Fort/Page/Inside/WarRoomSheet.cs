@@ -155,7 +155,7 @@ internal sealed partial class WarRoomSheet : InsideSheet
             float wide = (Size.X - 2 * Edge - Sign - MostCards * Between) / MostCards, high = Math.Min(MixHigh - 2 * Edge + 4, Size.Y - 8);
             foreach ((int at, int skulls) in _mix.Skulls.Index())
             {
-                Board.Plate plate = new(Hard[skulls - 1]) { Position = new(Edge + at * (wide + Between), (Size.Y - high) / 2), Size = new(wide, high) };
+                Board.NailedPlate plate = new(Hard[skulls - 1]) { Position = new(Edge + at * (wide + Between), (Size.Y - high) / 2), Size = new(wide, high) };
                 float left = (wide - skulls * Skull) / 2;
                 for (int skull = 0; skull < skulls; skull++) plate.AddChild(new Icon(Kit, "quest-and-route/difficulty", null) { CustomMinimumSize = Vector2.Zero, Position = new(left + skull * Skull, (high - Skull) / 2), Size = new(Skull, Skull) });
                 AddChild(plate);

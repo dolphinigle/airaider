@@ -71,7 +71,7 @@ internal sealed partial class UnitCard : Pressable
     /// <summary>The one thing that counts most, if it isn't their work: a small card has room for one.</summary>
     private static string? SignOf(PersonView card) => card switch
     {
-        { Stamp: { Kind: StampKind.Away } } => "on-a-quest",
+        { Stamp: { Kind: StampKind.OnQuest or StampKind.OnLoan or StampKind.Away } } => "on-a-quest",
         { IsPatient: true } => "in-a-sickbed",
         { IsHurt: true } => "hurt",
         { IsOnVacation: true } => "on-vacation",

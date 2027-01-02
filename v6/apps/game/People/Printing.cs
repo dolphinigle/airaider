@@ -137,26 +137,43 @@ internal sealed partial class Printing : Control
     /// <summary>Red ink across a picture, a little askew: AWAY, and for how long.</summary>
     public void Stamp(string word, string? below, Rect2 over)
     {
-        const int Drawn = 40;
+        const int Large = 100;
+        float wide = Type.Of(Weight.Heavy).GetStringSize(word, fontSize: Large).X;
+        Stamp(word, below, over.Position + over.Size * new Vector2(.5f, .42f), (int)Math.Min(Large * over.Size.X * .82f / wide, over.Size.Y * .3f));
+    }
+
+    /// <summary>A small one whose lower right corner lies there.</summary>
+    public void StampAt(string word, string? below, Vector2 corner)
+    {
+        const int Letters = 34;
+        float wide = Type.Of(Weight.Heavy).GetStringSize(word, fontSize: Letters).X;
+        // Turned a little, it is higher than its letters.
+        Stamp(word, below, corner - new Vector2(wide / 2 + 6, Letters * (below is null ? .8f : 1.6f) + wide * .09f), Letters);
+    }
+
+    // The letters are drawn as large as they are seen, never enlarged: so they stay sharp (D-1103 point 4683).
+    private void Stamp(string word, string? below, Vector2 middle, int letters)
+    {
         Font font = Type.Of(Weight.Heavy);
-        float wide = font.GetStringSize(word, fontSize: Drawn).X, scale = Math.Min(over.Size.X * .82f / wide, over.Size.Y * .3f / Drawn);
+        float wide = font.GetStringSize(word, fontSize: letters).X;
+        int small = Math.Max(1, letters * 13 / 20);
         _all.Add(() =>
         {
-            DrawSetTransform(over.Position + over.Size * new Vector2(.5f, .42f), Mathf.DegToRad(-10), new(scale, scale));
-            Vector2 at = new(-wide / 2, Drawn * .36f);
+            DrawSetTransform(middle, Mathf.DegToRad(-10));
+            Vector2 at = new(-wide / 2, letters * .36f);
             // A light edge round the letters, so that they are read on any picture.
-            DrawStringOutline(font, at, word, fontSize: Drawn, size: 14, modulate: Colours.Card with { A = .85f });
-            foreach (float y in new[] { -Drawn * .62f, Drawn * .62f })
+            DrawStringOutline(font, at, word, fontSize: letters, size: letters * 7 / 20, modulate: Colours.Card with { A = .85f });
+            foreach (float y in new[] { -letters * .62f, letters * .62f })
             {
-                DrawLine(new(-wide / 2, y), new(wide / 2, y), Colours.Card with { A = .85f }, 12);
-                DrawLine(new(-wide / 2, y), new(wide / 2, y), Colours.Stamp, 5);
+                DrawLine(new(-wide / 2, y), new(wide / 2, y), Colours.Card with { A = .85f }, letters * .3f);
+                DrawLine(new(-wide / 2, y), new(wide / 2, y), Colours.Stamp, letters * .125f);
             }
-            DrawString(font, at, word, fontSize: Drawn, modulate: Colours.Stamp);
+            DrawString(font, at, word, fontSize: letters, modulate: Colours.Stamp);
             if (below is not null)
             {
-                float own = font.GetStringSize(below, fontSize: 26).X;
-                DrawStringOutline(font, new(-own / 2, Drawn * 1.35f), below, fontSize: 26, size: 12, modulate: Colours.Card with { A = .9f });
-                DrawString(font, new(-own / 2, Drawn * 1.35f), below, fontSize: 26, modulate: Colours.Stamp);
+                float own = font.GetStringSize(below, fontSize: small).X;
+                DrawStringOutline(font, new(-own / 2, letters * 1.35f), below, fontSize: small, size: letters * 3 / 10, modulate: Colours.Card with { A = .9f });
+                DrawString(font, new(-own / 2, letters * 1.35f), below, fontSize: small, modulate: Colours.Stamp);
             }
             DrawSetTransform(Vector2.Zero);
         });

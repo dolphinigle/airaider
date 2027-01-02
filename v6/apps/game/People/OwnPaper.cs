@@ -15,7 +15,7 @@ namespace Misfits.Game.People;
 /// </summary>
 internal sealed partial class OwnPaper : PersonPaper
 {
-    private const float Most = 92, Gap = 8;
+    private const float Most = 92, Gap = 8, Foot = 293;
     private readonly OwnPlan _plan;
     private readonly PictureBox _splash;
     private readonly PaperDrawing _drawing;
@@ -65,7 +65,7 @@ internal sealed partial class OwnPaper : PersonPaper
         _drawing.Show(page);
         Under.Glow = _drawing.Paper with { A = .9f };
         (_splash.Key, _splash.Position, _splash.Size) = ($"people/{person.Look}/splash", splash.Position, splash.Size);
-        Stamp(person, splash);
+        Stamp(person, splash, corner: new(splash.End.X - 14, Size.Y - Foot - 8));
         Called(page, person);
         Attributes(person, new(_plan.Left, 18, _plan.MiddleWide, 84), isTall: true, isExact: true);
         for (int at = 0; at < page.Skills.Count; at++) Skill(page.Skills[at], at, page.Skills.Count);
@@ -80,7 +80,7 @@ internal sealed partial class OwnPaper : PersonPaper
     /// <summary>Over the foot of the splash: what they are called and are like.</summary>
     private void Called(PersonPageView page, PersonView person)
     {
-        const float Foot = 293, Edge = 24, Kind = 74;
+        const float Edge = 24, Kind = 74;
         float from = Size.Y - Foot;
         Color shade = Colours.Shade with { A = .78f };
         Between.Fade(new(0, from - 90, _plan.Splash, 130), shade);

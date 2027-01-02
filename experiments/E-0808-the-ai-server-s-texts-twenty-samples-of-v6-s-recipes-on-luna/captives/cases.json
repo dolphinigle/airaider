@@ -1,0 +1,464 @@
+[
+  {
+    "name": "Captive 1: a wolfkin man who works wood",
+    "kind": "card",
+    "dealt": {
+      "company": "Brotherhood of Chains",
+      "who": {
+        "name": "Harl Dunmoor",
+        "gender": "man",
+        "race": "Wolfkin",
+        "archetypes": [
+          "gentle-giant"
+        ],
+        "traits": [
+          "Strong"
+        ],
+        "skills": [
+          "crafting",
+          "handling animals"
+        ],
+        "standing": "captive"
+      },
+      "from": "bought at the Captive Market",
+      "backgrounds": [
+        {
+          "key": "farmer",
+          "jobs": [
+            "shepherd",
+            "ploughman"
+          ]
+        },
+        {
+          "key": "craftsman",
+          "jobs": [
+            "carpenter",
+            "cooper"
+          ]
+        },
+        {
+          "key": "hunter",
+          "jobs": [
+            "fur trapper",
+            "gamekeeper"
+          ]
+        }
+      ]
+    },
+    "fields": [
+      {
+        "name": "background",
+        "sort": "one-of",
+        "of": [
+          "farmer",
+          "craftsman",
+          "hunter"
+        ]
+      },
+      {
+        "name": "archetypes",
+        "sort": "some-of",
+        "of": [
+          "gentle-giant",
+          "blunt",
+          "reformed-villain",
+          "slacker",
+          "coward",
+          "braggart"
+        ],
+        "least": 1,
+        "most": 2
+      },
+      {
+        "name": "about",
+        "sort": "text",
+        "longest": 60
+      },
+      {
+        "name": "biography",
+        "sort": "text",
+        "longest": 480
+      },
+      {
+        "name": "shown-as",
+        "sort": "text",
+        "longest": 30
+      }
+    ]
+  },
+  {
+    "name": "Captive 2: a southern woman who steals",
+    "kind": "card",
+    "dealt": {
+      "company": "Brotherhood of Chains",
+      "who": {
+        "name": "Sefa Marrun",
+        "gender": "woman",
+        "race": "Southerner",
+        "archetypes": [
+          "braggart"
+        ],
+        "traits": [
+          "Greedy"
+        ],
+        "skills": [
+          "sneaking and tricks",
+          "bargaining"
+        ],
+        "standing": "captive"
+      },
+      "from": "given by the Orc Horde",
+      "backgrounds": [
+        {
+          "key": "thief",
+          "jobs": [
+            "pickpocket",
+            "burglar"
+          ]
+        },
+        {
+          "key": "merchant",
+          "jobs": [
+            "spice seller",
+            "pawnbroker"
+          ]
+        },
+        {
+          "key": "sailor",
+          "jobs": [
+            "smuggler",
+            "ship's cook"
+          ]
+        }
+      ]
+    },
+    "fields": [
+      {
+        "name": "background",
+        "sort": "one-of",
+        "of": [
+          "thief",
+          "merchant",
+          "sailor"
+        ]
+      },
+      {
+        "name": "archetypes",
+        "sort": "some-of",
+        "of": [
+          "smooth-talker",
+          "braggart",
+          "opportunist",
+          "ambitious",
+          "coward",
+          "lone-wolf"
+        ],
+        "least": 1,
+        "most": 2
+      },
+      {
+        "name": "about",
+        "sort": "text",
+        "longest": 60
+      },
+      {
+        "name": "biography",
+        "sort": "text",
+        "longest": 480
+      },
+      {
+        "name": "shown-as",
+        "sort": "text",
+        "longest": 30
+      }
+    ]
+  },
+  {
+    "name": "Captive 3: an elf who heals",
+    "kind": "card",
+    "dealt": {
+      "company": "Brotherhood of Chains",
+      "who": {
+        "name": "Ilvaren Moss",
+        "gender": "man",
+        "race": "Elf",
+        "archetypes": [
+          "zen-master"
+        ],
+        "traits": [
+          "Patient"
+        ],
+        "skills": [
+          "treating wounds",
+          "growing things"
+        ],
+        "standing": "captive"
+      },
+      "from": "bought at the Captive Market",
+      "backgrounds": [
+        {
+          "key": "healer",
+          "jobs": [
+            "village healer",
+            "army surgeon"
+          ]
+        },
+        {
+          "key": "farmer",
+          "jobs": [
+            "herb grower",
+            "orchard keeper"
+          ]
+        },
+        {
+          "key": "priest",
+          "jobs": [
+            "temple priest",
+            "chapel keeper"
+          ]
+        }
+      ]
+    },
+    "fields": [
+      {
+        "name": "background",
+        "sort": "one-of",
+        "of": [
+          "healer",
+          "farmer",
+          "priest"
+        ]
+      },
+      {
+        "name": "archetypes",
+        "sort": "some-of",
+        "of": [
+          "zen-master",
+          "nerd",
+          "snob",
+          "team-mom-dad",
+          "gentle-giant",
+          "slacker"
+        ],
+        "least": 1,
+        "most": 2
+      },
+      {
+        "name": "about",
+        "sort": "text",
+        "longest": 60
+      },
+      {
+        "name": "biography",
+        "sort": "text",
+        "longest": 480
+      },
+      {
+        "name": "shown-as",
+        "sort": "text",
+        "longest": 30
+      }
+    ]
+  },
+  {
+    "name": "Thrall 3: defiant",
+    "kind": "thrall-words",
+    "dealt": {
+      "who": {
+        "name": "Kessra Vane",
+        "gender": "woman",
+        "race": "Westerner",
+        "archetypes": [
+          "blunt"
+        ],
+        "traits": [
+          "Brave"
+        ],
+        "skills": [
+          "fighting up close",
+          "smithing"
+        ],
+        "disposition": "defiant",
+        "background": "Blacksmith",
+        "standing": "thrall"
+      }
+    },
+    "fields": [
+      {
+        "name": "speech",
+        "sort": "text",
+        "longest": 140
+      },
+      {
+        "name": "orders/put-to-bed",
+        "sort": "texts",
+        "longest": 140,
+        "most": 1
+      },
+      {
+        "name": "skill/everyday-remark",
+        "sort": "texts",
+        "longest": 140,
+        "most": 2
+      },
+      {
+        "name": "skill/given-a-relic",
+        "sort": "texts",
+        "longest": 140,
+        "most": 2
+      },
+      {
+        "name": "skill/own-page",
+        "sort": "texts",
+        "longest": 140,
+        "most": 2
+      },
+      {
+        "name": "skill/put-to-work",
+        "sort": "texts",
+        "longest": 140,
+        "most": 2
+      },
+      {
+        "name": "skill/sent-on-a-quest",
+        "sort": "texts",
+        "longest": 140,
+        "most": 2
+      }
+    ]
+  },
+  {
+    "name": "Thrall 4: fearful",
+    "kind": "thrall-words",
+    "dealt": {
+      "who": {
+        "name": "Pim Oddwick",
+        "gender": "man",
+        "race": "Catfolk",
+        "archetypes": [
+          "coward"
+        ],
+        "traits": [
+          "Quiet"
+        ],
+        "skills": [
+          "cooking",
+          "tailoring"
+        ],
+        "disposition": "fearful",
+        "background": "Cook",
+        "standing": "thrall"
+      }
+    },
+    "fields": [
+      {
+        "name": "speech",
+        "sort": "text",
+        "longest": 140
+      },
+      {
+        "name": "orders/put-to-bed",
+        "sort": "texts",
+        "longest": 140,
+        "most": 1
+      },
+      {
+        "name": "skill/everyday-remark",
+        "sort": "texts",
+        "longest": 140,
+        "most": 2
+      },
+      {
+        "name": "skill/given-a-relic",
+        "sort": "texts",
+        "longest": 140,
+        "most": 2
+      },
+      {
+        "name": "skill/own-page",
+        "sort": "texts",
+        "longest": 140,
+        "most": 2
+      },
+      {
+        "name": "skill/put-to-work",
+        "sort": "texts",
+        "longest": 140,
+        "most": 2
+      },
+      {
+        "name": "skill/sent-on-a-quest",
+        "sort": "texts",
+        "longest": 140,
+        "most": 2
+      }
+    ]
+  },
+  {
+    "name": "Thrall 5: cheerful",
+    "kind": "thrall-words",
+    "dealt": {
+      "who": {
+        "name": "Ragnild Torv",
+        "gender": "woman",
+        "race": "Northerner",
+        "archetypes": [
+          "team-mom-dad"
+        ],
+        "traits": [
+          "Kind"
+        ],
+        "skills": [
+          "mining",
+          "leading people"
+        ],
+        "disposition": "cheerful-survivor",
+        "background": "Miner",
+        "standing": "thrall"
+      }
+    },
+    "fields": [
+      {
+        "name": "speech",
+        "sort": "text",
+        "longest": 140
+      },
+      {
+        "name": "orders/put-to-bed",
+        "sort": "texts",
+        "longest": 140,
+        "most": 1
+      },
+      {
+        "name": "skill/everyday-remark",
+        "sort": "texts",
+        "longest": 140,
+        "most": 2
+      },
+      {
+        "name": "skill/given-a-relic",
+        "sort": "texts",
+        "longest": 140,
+        "most": 2
+      },
+      {
+        "name": "skill/own-page",
+        "sort": "texts",
+        "longest": 140,
+        "most": 2
+      },
+      {
+        "name": "skill/put-to-work",
+        "sort": "texts",
+        "longest": 140,
+        "most": 2
+      },
+      {
+        "name": "skill/sent-on-a-quest",
+        "sort": "texts",
+        "longest": 140,
+        "most": 2
+      }
+    ]
+  }
+]
