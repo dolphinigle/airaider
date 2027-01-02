@@ -13,7 +13,7 @@ Left:
 | | What | Where it stands |
 |---|---|---|
 | A3 | **The key art:** the one big picture of the game | once the game is playable (pt 3792) |
-| A4 | **The game's logo:** Fort Misfits | once the game is playable (pt 3792) |
+| A4 | **The game's logo:** Fort Misfits | in work, folder 4: proposals after the lag test (pt 4496) |
 | A5 | **The Steam page's pictures,** made from the key art | once the game is playable (pt 3792) |
 
 Not drawn, and nothing to draw: they follow an accepted screen (*Claude's reading*): "skip battle" (C11), the warning before building (C9), the switch for sharing art (C8), changing the flag later (the picker of the new company), the credits for music and fonts (a general dialog). A bedroom (C5) gets a picture once it is designed.
