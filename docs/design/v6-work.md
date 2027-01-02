@@ -155,7 +155,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | | Task | Done when |
 |---|---|---|
 | 7.1 | *Done 2 January; the text game has it, too.* **NewGame:** story, difficulty, your own merc rolled or made, companions, place, name and flag; changing every flavor text; the title | a new player gets from the title to the first week without help |
-| 7.2 | *In work, folder 3.* **Goals' screens** are core: before the designer's first week: *done 2 January;* **Journal** *(2 January: in, without Find)* **and achievements** may be built now too, but nothing waits for them (4467) | every goal can be finished in the full fort's game or is marked as later |
+| 7.2 | *Done 2 January (folder 3):* Goals' screens, the Journal with Find, achievements | every goal can be finished in the full fort's game or is marked as later |
 | 7.3 | *In work, folder 1: the box itself is done but for what comes with other tasks (v6-screens.md, "Options", As built); credits; an error while playing is said, written down and played again with `tools/again.sh`.* **Options** (orientations, men or women in the pictures, the AI's switches, the rooms' shading: C27, C48), saves, credits, the help of an error report | an error made on purpose is played again from its report |
 | 7.4 | **Drawing and voices** (S5: part 7, D, E, F): Character whole, AI credit | a look drawn, kept, thrown away, saved; a voice too |
 | 7.5 | *In work, folder 1:* **Weather, seasons, night, ships and birds (C21); decorations on the screen, Decorate and a decoration's popup (C41); animations (C12)** | beside their notes; no lag |
