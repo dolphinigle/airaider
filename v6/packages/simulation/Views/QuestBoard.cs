@@ -125,14 +125,19 @@ public static class QuestBoards
     internal static RoomOnNotice Room(Reading reading, Place place, RoomAt where) =>
         new(where.OfPlace is { } own ? $"{place.Picture}-{own}" : null, where.OfFort is { } building ? (building, reading.Standing(building)?.Tier ?? 1) : null);
 
+    internal static Seq<ChangeOnNotice> ChangesOf(QuestCondition rules)
+    {
+        (Changed What, Share By)[] all = [(Changed.FoeHp, rules.FoeHp), (Changed.StartHp, rules.StartHp), (Changed.Reward, rules.Reward), (Changed.Gold, rules.Gold)];
+        return [.. all.Where(one => one.By != Share.None).Select(one => new ChangeOnNotice(one.What, one.By)), .. rules.PaysFavour ? [new ChangeOnNotice(Changed.Favour, Share.None)] : Array.Empty<ChangeOnNotice>()];
+    }
+
     internal static ConditionOnNotice Condition(Reading reading, Quest quest, OnCard on)
     {
         QuestCondition rules = reading.Def(on.What);
-        (Changed What, Share By)[] all = [(Changed.FoeHp, rules.FoeHp), (Changed.StartHp, rules.StartHp), (Changed.Reward, rules.Reward), (Changed.Gold, rules.Gold)];
         return new(on.What, reading.NameOf(on.What), reading.WordOf(on.What, "about"), on.Favour)
         {
             Country = rules.On == LiesOn.Country ? reading.Def(quest.Place).Country : null,
-            Changes = [.. all.Where(one => one.By != Share.None).Select(one => new ChangeOnNotice(one.What, one.By)), .. rules.PaysFavour ? [new ChangeOnNotice(Changed.Favour, Share.None)] : Array.Empty<ChangeOnNotice>()],
+            Changes = ChangesOf(rules),
         };
     }
 

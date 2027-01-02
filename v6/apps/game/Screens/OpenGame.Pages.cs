@@ -249,7 +249,7 @@ internal sealed partial class OpenGame
     private void Ask(Topic topic)
     {
         if (_game is not { } game) return;
-        TopicPopups.Open(_kit, _open, new(one => game.Reading.TopicView(one, game.Reading.FortPageView(_coming), _coming), Meet, ShowGood, Inside, OpenSpirits, need => (game.Reading.BuildingFor(need), game.Reading.Def(need).Whose), one => game.Reading.Def(one), Go), topic);
+        TopicPopups.Open(_kit, _open, new(one => game.Reading.TopicView(one, game.Reading.FortPageView(_coming), _coming), Meet, ShowGood, Inside, OpenSpirits, need => (game.Reading.BuildingFor(need), game.Reading.Def(need).Whose), one => game.Reading.Def(one), one => game.Reading.Def(one), Go), topic);
     }
 
     /// <summary>An enemy's own page, over the quest it waits on.</summary>

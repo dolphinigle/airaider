@@ -22,7 +22,7 @@ public sealed class EpithetsOfOneTests
         game.Must(before.All[^1].Shows!);
         EpithetsView chosen = game.Now.EpithetsView(who);
         Assert.Equal((before.All[^1].Epithet, null), (Assert.Single(chosen.All, one => one.IsShown).Epithet, chosen.All[^1].Shows));
-        Assert.Equal(new OwnEpithet(who, before.All[^1].Epithet), game.Now.PersonPage(who).Epithet);
+        Assert.Equal(new OwnEpithet(who, before.All[^1].Epithet.Key), game.Now.PersonPage(who).Epithet);
 
         game.Must(chosen.Newest!);
         Assert.Equal(before, game.Now.EpithetsView(who));
