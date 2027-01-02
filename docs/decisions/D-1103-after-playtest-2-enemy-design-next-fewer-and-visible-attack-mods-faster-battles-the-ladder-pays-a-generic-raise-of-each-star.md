@@ -9623,3 +9623,5 @@ Next: the remaining concept art (concept-art.md section 7).
 4817. **The small news of a building's upgrade (to tier 2, 3, 4 and on) is 2★** (3 January 2027, the designer, to folder 2; it was 1★). Verbatim: "the (building upgraded to T2, T3, ...) MINOR events should be 2*". Done for all 330 rows (`building-rises` in `v6/content/records/news.jsonl`, and their source `one.jsonl` in E-0553). Its stars only set how high it stands among the week's small news; it still gives nothing.
 
 4818. **The spring pilots are accepted** (3 January 2027, the designer, to folder 2; the six pictures of point 4816). Verbatim: "the spring ones are good". So the other 50 pictures of the first spring's events are drawn.
+
+4819. **The small news "Spring begins" (n0042) stays out in the first spring** (3 January 2027, the designer, to folder 2; as "Winter begins", n0201, in the first winter, point 4805). Verbatim: "as before, the first spring should not proc the spring minor news". From the next spring on it comes as always.
