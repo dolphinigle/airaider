@@ -5,10 +5,11 @@ G=(4000,-392,1.2); P,sc=see.place(*G)[:2]
 #       SET: row of the picture (0: its middle crest; below 1: that part of its height), its height on the screen at the Gate, size, factor, mirrored copies at the sides; MIST: row, height, thickness; SMALL: the side woods' size
 LANDS={'forest':{'SET':{'back':(150,145,1.45,.04,0),'bowl':(0,262,1.5,.09,0),'r3':(0,310,1.35,.16,1),'r2':(0,362,1.15,.25,1),'r1':(0,425,1.0,.36,1),'woods':(0,480,.78,.5,1)},
 'MIST':{'back':(330,150,.5),'bowl':(420,170,.4),'r3':(480,120,.35),'r2':(560,110,.3),'r1':(640,100,.3),'woods':(760,90,.3)},'SMALL':.58},
-'jungle':{'SET':{'back':(.25,250,1.0,.04,1),'valley':(.25,250,1.15,.1,1),'ridge':(.45,425,.64,.28,1),'near':(.56,505,.75,.5,1)},   # from the original concept picture (the designer: "original concept art is best"); the first number is a height in the picture
-'MIST':{'back':(330,150,.35),'valley':(430,150,.3),'ridge':(600,100,.25),'near':(740,80,.25)},'ASIDE':{'valley':-150,'back':-60},'SMALL':.45},   # ASIDE: a layer moved along, so that the ziggurat stands in the Gate view
-'riverlands':{'SET':{'back':(0,203,1.4,.02,0),'ground':(.31,235,1.4,.02,0),'slope':(.68,545,.65,.45,1)},   # the delta seen from our hill (riverlands-concept h3): one water country from the horizon to our slope
-'MIST':{'back':(300,90,.35),'ground':(330,90,.25),'slope':(720,70,.2)},
+'jungle':{'SET':{'back':(.25,238,1.0,.04,1),'far':(.23,292,1.1,.07,1),'zig':(.38,324,1.1,.11,1),'river':(.39,362,1.05,.17,1),'ridge-b':(.46,404,.9,.25,1),'ridge':(.45,452,.62,.35,1),'near':(.56,505,.75,.5,1)},   # from the original concept picture (the designer: "original concept art is best"; the third layer "split to multiple layers"); the first number is a height in the picture
+'MIST':{'back':(330,150,.35),'far':(380,110,.3),'zig':(430,110,.25),'river':(480,100,.2),'ridge-b':(560,90,.2),'ridge':(620,80,.2),'near':(740,80,.2)},'ASIDE':{'zig':-150,'river':-120,'back':-60},'SMALL':.45},   # ASIDE: a layer moved along, so that the ziggurat stands in the Gate view
+'riverlands':{'SET':{'back':(0,203,1.4,.02,0),'ground':(.31,235,1.4,.02,0),'shore':(.69,520,.38,.39,1),'slope':(.68,572,.65,.45,1)},   # the delta seen from our hill (riverlands-concept h3): one water country from the horizon to our slope
+'MIST':{'back':(300,90,.35),'ground':(330,90,.25),'shore':(700,60,.1),'slope':(720,70,.2)},
+'CLEAR':('shore',.20,.60),   # the clear shallows at our bank: see-through at the first height of the picture, whole at the second, so that they melt into the river
 'COUNTRY':('ground',235,1.4,1.1,.02,((690,.5),(777,.6))),   # its layer, the horizon's height on the screen at the Gate, its size across and down (a plain may lie flatter than painted; what stands on it keeps its shape), the horizon's factor, page rows and their factors
 'SMALL':.45}}
 AIR=[[0,.26],[.04,.20],[.09,.13],[.16,.10],[.25,.07],[.36,.05],[.5,.03],[.62,.02]]   # lighter than elsewhere: the far forest must not go faint (the designer)
@@ -63,7 +64,9 @@ def top(a): return np.array([(a[:,x,3]>128).argmax() if (a[:,x,3]>128).any() els
 def go(keep=False):   # keep: the near ground as join.py has just joined it from its large pieces
     R=json.load(open(O+'near.json')); L=[]
     for k,(r,px,b,f,m) in SET.items():
-        a=load(k); t=top(a); r=int(r*a.shape[0]) if 0<r<1 else int(np.median(t[len(t)//4:-len(t)//4])) if k!='back' else int(np.percentile(t,10)); h,w=a.shape[:2]; j=b*1672/w; y=(px-P(0,0,f)[1])/sc(f)-r*j; Image.fromarray(a,'RGBA').save(O+f'n-{k}.webp',quality=92,method=4); x=836-w*j/2+LANDS[LAND].get('ASIDE',{}).get(k,0)
+        a=load(k); t=top(a)
+        if LANDS[LAND].get('CLEAR',('',))[0]==k: u0,u1=LANDS[LAND]['CLEAR'][1:]; v=np.clip((np.arange(len(a))/len(a)-u0)/(u1-u0),0,1); a=a.copy(); a[...,3]=(a[...,3]*(v*v*(3-2*v))[:,None]).round().astype('uint8')
+        r=int(r*a.shape[0]) if 0<r<1 else int(np.median(t[len(t)//4:-len(t)//4])) if k!='back' else int(np.percentile(t,10)); h,w=a.shape[:2]; j=b*1672/w; y=(px-P(0,0,f)[1])/sc(f)-r*j; Image.fromarray(a,'RGBA').save(O+f'n-{k}.webp',quality=92,method=4); x=836-w*j/2+LANDS[LAND].get('ASIDE',{}).get(k,0)
         print(k,a.shape,'upper edge rows',t.min(),int(np.median(t)),t.max(),'solid at the bottom',round(float((a[-3:,:,3]>200).mean()),2),'at',round(x),round(y),'size',round(w*j),round(h*j)); W=[{'f':f'n-{k}.webp','at':[round(x,2),round(y,2)],'size':[round(w*j,2),round(h*j,2)],'share':f}]
         W=hi(k,x,y,j,f) or W
         if m:
