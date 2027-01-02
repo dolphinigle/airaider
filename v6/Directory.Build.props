@@ -2,7 +2,7 @@
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
     <!-- The number of the build being worked on. release.sh raises it by one when that build is up. -->
-    <Version>0.6.6</Version>
+    <Version>0.6.7</Version>
     <LangVersion>14</LangVersion>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
