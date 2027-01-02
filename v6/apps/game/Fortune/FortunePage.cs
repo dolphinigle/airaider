@@ -12,7 +12,7 @@ using Misfits.Week;
 namespace Misfits.Game.Fortune;
 
 /// <summary>
-/// Where everything unopened waits (concept-art.md, "Fortune"): the best five, which open together, on large cards; the rest below. Nothing waiting, the woodcut stands alone.
+/// Where everything unopened waits (concept-art.md, "Fortune"): the best five, which open together, on large cards; the rest below. Nothing waiting, one line says where more comes from.
 /// </summary>
 internal sealed partial class FortunePage : Control, IOpenPage
 {
@@ -69,6 +69,7 @@ internal sealed partial class FortunePage : Control, IOpenPage
 
     private void LayFinds(FortuneView view)
     {
+        if (view.Finds.Count == 0) Put(new Words(_kit, Line.Of("fortune/nothing"), TextSize.Strong, Weight.Bold) { Ink = Colours.Faint }, new(Edge, CardsTop, 900, 40));
         foreach ((int at, FindView find) in view.Finds.Take(view.AtOnce).Index()) Lay(find, isLarge: true, new(Edge + at * CardStep, CardsTop));
         FindView[] rest = [.. view.Finds.Skip(view.AtOnce)];
         foreach ((int at, FindView find) in rest.Take(MostBelow).Index())

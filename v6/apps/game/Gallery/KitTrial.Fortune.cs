@@ -1,3 +1,5 @@
+using Misfits.Core;
+using Misfits.Finds;
 using Misfits.Game.Fortune;
 using Misfits.Game.Fortune.Reveal;
 using Misfits.Game.Fortune.Stays;
@@ -14,22 +16,11 @@ internal sealed partial class KitTrial
 {
     private async Task Fortune()
     {
-        const double LongerThanAll = 600;
         (Control ground, OpenGame game) = await Opened(SavedIn("fortune", of: "fortune"));
+        EveryCover(game.Reading!);
         game.Go(Goes.Fortune);
         await Settle(20);
-        int lie = game.Reading!.FortuneView().Finds.Count, atOnce = game.Reading!.FortuneView().AtOnce;
-        await Click(Middle(In<FortunePage, OpenButton>()[0]));
-        await Until(() => Top<RevealPage>() is not null);
-        Must(game.Reading!.FortuneView().Finds.Count != lie && Top<RevealPage>() is not null, "Open goes to the hall, and it is settled already", game.Reading!.FortuneView().Finds.Count);
-        await Click(Middle(In<RevealPage, OpenButton>()[0]));
-        RevealPage hall = Top<RevealPage>()!;
-        for (int part = 0; part < atOnce && !hall.IsAtRest; part++) hall.Skip(LongerThanAll);
-        await Settle();
-        Must(hall.IsAtRest && hall.FindChildren("*", owned: false).OfType<EndCard>().Any(), "Open all ends with a card for each");
-        await Click(Middle(In<RevealPage, SignButton>()[0]));
-        await Settle(20);
-        Must(Top<RevealPage>() is null, "Back leads to Fortune again");
+        await Uncovers(game);
 
         int waiting = game.Reading!.WhoStaysView().All.Count;
         WordButton? stays = In<FortunePage, WordButton>().FirstOrDefault();
@@ -57,5 +48,38 @@ internal sealed partial class KitTrial
         await Settle();
 
         int Mercs() => game.Reading!.Roster().Count(one => one.Standing == Standing.Merc);
+    }
+
+    /// <summary>Whatever may be promised of somebody has its picture, its size and its stuff, though it comes only once in a hundred weeks.</summary>
+    private void EveryCover(Reading now)
+    {
+        string?[] promised = [null, .. now.Defs<Skill>().Select(skill => skill.Key.Name), .. now.Defs<Misfits.Units.People>().Select(people => people.Key.Name)];
+        string[] missing = [.. (from of in promised
+                                from kind in new[] { FindKind.Recruit, FindKind.Captive }
+                                from isSecond in new[] { false, true }
+                                from stars in Enumerable.Range(1, 5)
+                                select Covers.PictureOf(new(default, kind, Star.Of(stars), new(of, isSecond), 0, [], new(SourceKind.Event, null, Line.Of("fortune/chest")))))
+                               .Where(picture => !kit.Pictures.Has(picture) || !kit.Tables.Read<CoverSizes>("places/covers/set").Size.ContainsKey(picture["covers/".Length..] + ".webp"))];
+        Must(missing.Length == 0, "every cover that may come is drawn", string.Join(", ", missing.Take(5)));
+        Dictionary<string, CoverSounds.Stuffs> stuffs = kit.Tables.Read<Dictionary<string, CoverSounds.Stuffs>>("places/covers/stuffs");
+        Must(promised.All(of => stuffs.ContainsKey(of ?? "plain")), "and is made of something one hears", string.Join(", ", promised.Where(of => !stuffs.ContainsKey(of ?? "plain"))));
+    }
+
+    /// <summary>From Fortune into the hall with what lies on top, and back.</summary>
+    private async Task Uncovers(OpenGame game)
+    {
+        const double LongerThanAll = 600;
+        int lie = game.Reading!.FortuneView().Finds.Count, atOnce = game.Reading!.FortuneView().AtOnce;
+        await Click(Middle(In<FortunePage, OpenButton>()[0]));
+        await Until(() => Top<RevealPage>() is not null);
+        Must(game.Reading!.FortuneView().Finds.Count != lie && Top<RevealPage>() is not null, "Open goes to the hall, and it is settled already", game.Reading!.FortuneView().Finds.Count);
+        if (In<RevealPage, OpenButton>() is [var all, ..]) await Click(Middle(all));
+        RevealPage hall = Top<RevealPage>()!;
+        for (int part = 0; part < atOnce && !hall.IsAtRest; part++) hall.Skip(LongerThanAll);
+        await Settle();
+        Must(hall.IsAtRest && hall.FindChildren("*", owned: false).OfType<EndCard>().Any(), "Open all ends with a card for each");
+        await Click(Middle(In<RevealPage, SignButton>()[0]));
+        await Settle(20);
+        Must(Top<RevealPage>() is null, "Back leads to Fortune again");
     }
 }

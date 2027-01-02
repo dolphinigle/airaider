@@ -478,7 +478,7 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 
 **Fortune** · step 5 · `opening/fortune` · [Fortune, where everything unopened waits](concept-art.md#fortune-where-everything-unopened-waits-1-notes-for-the-v6-implementor)
 - **Reads:** what waits, best first: cover or chest, stars, leans with chances, where from; how many people wait for an answer. **Sends:** `OpenFinds`. **Full:** five large, about six small, "+N".
-- **As built** (`Fortune/FortunePage`, `FindCard`, `Covers`; `Views/Fortune`; to see it: `--kit=fortune`). *Claude's:* a small card names at most two leans; nothing waiting, the woodcut stands alone.
+- **As built** (`Fortune/FortunePage`, `FindCard`, `Covers`; `Views/Fortune`; to see it: `--kit=fortune`). *Claude's:* a small card names at most two leans; nothing waiting, one line says where more comes from; once the last who waits on "Who stays" has an answer, that page closes itself.
 
 **Reveal** · step 5 · `opening/reveal-1-before` to `opening/reveal-6-end`; chests `opening/reveal-chest-1-before`, `opening/reveal-chest-2-burst`, `opening/reveal-chest-3-end`, `lootbox/open-1-lands` to `lootbox/open-9-one-star-only-gold`; rooms `opening/foyer-T1` to `opening/foyer-T6` · [Opening an unknown](concept-art.md#opening-an-unknown-the-reveal-screen-who-stays-the-covers-of-mercs-captives-and-relics-and-the-foyer-28), [The lootbox](concept-art.md#the-lootbox-notes-for-the-v6-implementor-ft-118)
 - **Reads:** the finds as facts: everybody's card, relics, a chest's contents; the Gate's tier. **Sends:** nothing. **Moves:** everything; times in the notes. **Full:** five at once, one with eight traits and six skills.

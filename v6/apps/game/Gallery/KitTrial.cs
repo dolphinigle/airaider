@@ -18,15 +18,16 @@ using Misfits.Views;
 namespace Misfits.Game.Gallery;
 
 /// <summary>Presses, drags, scrolls and types as a player would, and says what didn't answer as it should: <c>-- --try</c>, by tools/try.sh.</summary>
-internal sealed partial class KitTrial(Node on, KitTools kit, OpenThings open)
+/// <param name="seen">Takes a picture of what the player sees at each step into this folder: <c>--pictures=</c>, with a screen. Null: none.</param>
+internal sealed partial class KitTrial(Node on, KitTools kit, OpenThings open, string? seen)
 {
     private readonly List<string> _faults = [];
     private readonly IMediaSource _media = MediaHere.Open(out _);
     private SoundPlayer? _sounds;
 
-    public static async void Run(Node on, KitTools kit, OpenThings open)
+    public static async void Run(Node on, KitTools kit, OpenThings open, string? seen)
     {
-        KitTrial trial = new(on, kit, open);
+        KitTrial trial = new(on, kit, open, seen);
         await trial.All();
         foreach (string fault in trial._faults) GD.Print("FAULT: " + fault);
         GD.Print(trial._faults.Count == 0 ? "The Kit answers as it should." : $"{trial._faults.Count} faults.");
@@ -51,16 +52,19 @@ internal sealed partial class KitTrial(Node on, KitTools kit, OpenThings open)
         }
     }
 
-    /// <summary>A company is founded, plays some weeks with the board, is left, and is there again as it was.</summary>
+    /// <summary>A company is founded, goes on its first quest, plays some more weeks with the board, is left, and is there again as it was.</summary>
     private async Task AGame()
     {
         const int Weeks = 3;
         string folder = EmptyFolder("misfits-kit-game");
         (Control ground, OpenGame game) = await Opened(folder);
         await BeginsACompany();
+        await Look("the-fort-at-first");
         await TheFirstRoom(PageOn(ground), game);
         WoodenBoard board = (WoodenBoard)ground.FindChildren("*", owned: false).First(node => node is WoodenBoard);
-        for (int week = 1; week <= Weeks; week++)
+        await TheFirstQuest(ground, game);
+        await TheSecondWeek(ground, game);
+        for (int week = 2; week <= Weeks; week++)
         {
             await EndsTheWeek(board);
             await Until(() => game.Week > week);

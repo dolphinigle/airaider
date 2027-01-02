@@ -67,6 +67,17 @@ public sealed class ReportTests
     }
 
     [Fact]
+    public void WhatSomebodySaidLastWeekTheyDoNotSayAgain()
+    {
+        bool[] said = [.. Enumerable.Range(0, 3).Select(_ =>
+        {
+            Tell(Held(_ann));
+            return Close().Comments.Any(one => one.By == _ann && one.Moment.Name == "week/morale-too-low-to-level");
+        })];
+        Assert.Equal([true, false, true], said);
+    }
+
+    [Fact]
     public void AMomentOfMercsIsSaidByMercs()
     {
         Tell(Held(_cid));

@@ -192,6 +192,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 4385 | in Build a room held down is dragged, a double click opens the building (4441; in place of 4374) | |
 | 4441 | a room on the fort opens its building's page by a double click, in Build too; a single click opens nothing | |
 | 4386 | the cut-off rope on the second floor's corridor | |
+| 4465 | Grenze on titles, headings, banners, plates, signs, seals and big buttons (`Type.Sign()`; what stays Merriweather: ui-language.md "v6's second font") | the font is in the Kit; folder 3 uses it on the quest titles |
 | 4388 | the flag's pole and cloth drawn | the pictures from folder 4 |
 | 4390 | the quest screens as their concept pictures; a press on a quest opens its squad | folder 3, with 5.10 |
 | 4391, 4442 | one way back everywhere: on every full screen the same Back arrow at the top left (4442), on a popup or dialog the round cross at its own top right; a test that every page has it | |

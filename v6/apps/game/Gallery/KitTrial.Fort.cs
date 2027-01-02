@@ -59,9 +59,9 @@ internal sealed partial class KitTrial
         await Settle(20);
         Must(!page.Tree.Visible && page.Build.Marks.Any(mark => mark.Kind == PlaceKind.Free), "the tree puts the sign in hand, and places turn green");
         await Click(PlaceOn(page, page.Build.Marks.First(mark => mark.Kind == PlaceKind.Free && IsClear(page, mark.Where)).Where));
-        await Settle(20);
+        await Until(() => game.Reading!.Standing(wanted) is not null);
         Must(game.Reading!.Standing(wanted) is not null && open.IsGroundOnTop, "pressed on green it is built, and is seen coming", wanted);
-        await Settle(140);
+        await Until(() => !open.IsGroundOnTop);
         Must(!open.IsGroundOnTop, "and then its box opens");
         await Key(Godot.Key.Escape);
         Must(open.IsGroundOnTop, "Escape closes the box");
