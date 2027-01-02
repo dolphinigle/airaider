@@ -37,6 +37,8 @@ class Job:
         c,al=split(pic(f'{s.D}raw/pics/{n}'))
         if (getattr(s,'l',''),n[0]) in(('riverlands','f'),('riverlands','m'),('jungle','f'),('jungle','m')): import bowl; c=bowl.unpink(c,al,90 if s.l=='jungle' else 16)   # the background's pink that hung in the leaves
         d=.12
+        if (s.l,s.s)==('waterside','winter') and n[0] in 'wb':   # its bare twigs took the magenta's colour: grey-brown
+            m=np.clip((np.minimum(c[...,0],c[...,2])-c[...,1]-.012)/.04,0,1)[...,None]; c=c*(1-m)+((c@np.array([.3,.59,.11],np.float32))[...,None]*np.array([1.06,1.,.92],np.float32)).clip(0,1)*m
         if n[0] in OWN.get((s.l,s.s),''): return c,al
         if n[0] in 'mf' and s.s!='summer' and s.l in('savanna','waterside','wasteland'):   # the background's purple in the thin grass along the edge: no purple there (the designer on the Savanna)
             m=np.clip((c[...,2]-c[...,1]*1.02)/.08,0,1)*np.clip((c[...,0]-c[...,1]*.98)/.06,0,1)*(maximum_filter1d(maximum_filter1d((al<.5).astype('uint8'),91,0),91,1)>0); l_=c@np.array([.3,.59,.11],np.float32); w_=np.array([1.06,1.,.9],np.float32) if s.s!='winter' or s.l=='savanna' else np.array([1.0,1.,1.02],np.float32);
@@ -192,6 +194,7 @@ class Job:
         d=int(100/U*C.K); q=np.concatenate([f[k+2:k+d,x] for k,x in zip(e,X_)]); q=q[q[:,3]>.5]
         if len(q)<200: return [1,1,1]
         
+        if s.l=='waterside' and s.s!='summer': return [1.13,1.15,1.1]   # the sea's blue made the path lilac
         if s.l=='wasteland' and s.s in('spring','autumn'): return [1.13,1.2,1.13]   # its stone is violet enough: lighter, and no more lilac
         n=q[:,:3].mean(0)*np.array([.7,.7,.76]); im=see.render(s.D+'out/near.json',4000,-700,.5); y=int(540+(-(s.high+40)+700)*.5); b=im[y-30:y-5,300:1600].mean((0,1)); r=(b/np.maximum(n,.02))**.85; return [float(v) for v in np.clip(r,[.88,.88,.85],[1.15,1.15,1.4])]
 if __name__=='__main__':
