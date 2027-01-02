@@ -9010,3 +9010,5 @@ Next: the remaining concept art (concept-art.md section 7).
 4520. **The logo is accepted; its five people are mercenaries one can get in the game** (2 January 2027, the designer, to folder 4, on round 7 of E-0804: https://claude.ai/artifact/G2ikTNGnbfiikuRb3wPH7x). Verbatim: "logo is good now. make sure we have all those 5 characters as one of the possible mercs splash/arts in game, if not, pls make them." *Claude's:* taken as A1 (`logo-merc-a5`). Then, for the title screen: "same for all the untis present in the title, all should have splashes / corresponding units".
 
 4521. **The bare logo is accepted; every blue bird flag leaves the title screen; the party people with earrings are drawn again without** (2 January 2027, the designer, to folder 4). Verbatim: "bare logo is fine. blue bird flags on titel should all go. party people redraw without earrings".
+
+4522. **The stronger hits are accepted** (2 January 2027, the designer, to folder 4, on folder 3's film https://claude.ai/artifact/VhXG8HypxuaiqDKFLRS8Q6; settles 4478). Verbatim: "overall looks good".

@@ -10,7 +10,7 @@ def order():
     for n in range(max(map(len, by.values()))): out += [by[k][(n + 7 * i) % len(by[k])] for i, k in enumerate(keys) if n < len(by[k])]
     return out
 IDS = order(); assert sorted(IDS) == sorted(t['id'] for t in T); SHEETS = {f'{i // 6 + 1:03}': IDS[i:i + 6] for i in range(0, len(IDS), 6)}
-ROW = {t['id']: t for t in T}; REF = f'../{old.name}/raw/pics/party-2-m.png'; stop = threading.Event()
+ROW = {t['id']: t for t in T}; stop = threading.Event(); REF = 'raw/ref.png'  # the accepted sheet E-0791 party-2-m without its earrings (point 4521)
 HEAD = '''A sheet of {n} separate paper cut-outs for a finished medieval fantasy mercenary company game, in exactly the colour woodcut art of the attached sheet: bold carved dark brown outlines, flat ochre, brick red, muted blue, green and cream. They are {n} mercenaries of the same company at the same victory party, each an adult, attractive, seen from the front from the head down to the thighs, as large as those on the attached sheet. All of them are new people:
 
 {who}
