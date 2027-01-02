@@ -1,11 +1,11 @@
 """treasures_cut.py [sheet ...]: cuts the sheets of treasures_draw.py (and the trial's own-a..c) on flat magenta into assets v6/quest-ui/treasures/<place>-1.webp, -2.webp, longest side 480.
-Prints what is wrong with a sheet (not four pieces, one over two cells, touching the edge, touching each other, odd size) and writes raw/treasures-check.json. Skips pictures newer than their sheet."""
+Prints what is wrong with a sheet (not four pieces, one over two cells, touching the edge, touching each other, odd size) and writes raw/treasures-check.json. Skips pictures newer than their sheet. After a sheet is cut again by its number, cut the fix sheets again too: they hold the better picture of some places."""
 import json, pathlib, sys
 import numpy as np; from PIL import Image; from scipy import ndimage
 import treasures_draw as D
 OUT = pathlib.Path('/mnt/work/airaider/assets/v6/quest-ui/treasures'); OUT.mkdir(exist_ok=True); NEAR = ndimage.generate_binary_structure(2, 2)
-def cut(s, places):
-    src = D.old / f'raw/pics/{s}.png' if s.startswith('own') else D.here / f'raw/pics/treasures/{s}.png'; names = [f'{k}-{i}' for k in places for i in (1, 2)]; bad = []
+def cut(s):
+    src = D.old / f'raw/pics/{s}.png' if s.startswith('own') else D.here / f'raw/pics/treasures/{s}.png'; names = D.names(s); bad = []
     if not src.exists(): return ['not drawn']
     if all((OUT / f'{n}.webp').exists() and (OUT / f'{n}.webp').stat().st_mtime > src.stat().st_mtime for n in names) and not FORCE: return None
     P = np.asarray(Image.open(src).convert('RGB')).astype(float); H, W = P.shape[:2]; pink = np.minimum(P[..., 0], P[..., 2]) - P[..., 1]
@@ -31,9 +31,9 @@ def cut(s, places):
     return bad
 if __name__ == '__main__':
     FORCE = len(sys.argv) > 1; out = D.here / 'raw/treasures-check.json'; seen = json.loads(out.read_text()) if out.exists() else {}
-    for s, places in {**D.SHEETS, **D.TRIAL}.items():
+    for s in [*D.SHEETS, *D.TRIAL, *D.FIX]:
         if FORCE and s not in sys.argv[1:]: continue
-        b = cut(s, places)
+        b = cut(s)
         if b is None or b == ['not drawn']: continue
         seen[s] = b
         if b: print(s, b)
