@@ -1,0 +1,7 @@
+"""The woodcutter's two poses, the words of his own prompt but for the pose: prompts/orc-man~athletics-6-a.txt and -b.txt"""
+import json; i = 'orc-man~athletics-6'; p = open(f'prompts/{i}.txt').read(); x = json.load(open('pilot/splash.json'))['orc-man/athletics-6']; old = 'Dynamic action shot: ' + x['pose'].rstrip('.') + '. ' + x['place']; assert p.count(old) == 1
+SEE = ' His face is turned to the viewer, laughing wide, eyes on the viewer.'; PLACE = ' On a clear autumn morning, in a forest clearing with felled trunks and stumps.'
+P = {'a': "Dynamic action shot: He is cutting down a thick pine. He stands sideways to the trunk, legs apart, and his axe's sharp edge has just bitten into a wedge-shaped notch low in the trunk: the blade stands edge first, half sunk in the pale wood, its flat sides facing up and down, the long straight handle reaching out level from the trunk into both his hands. Big pale chips fly out of the notch." + SEE + PLACE,
+     'b': "Dynamic action shot: He is cutting down a thick pine, the moment before the blow. He stands sideways to the trunk, legs apart, the axe drawn far back at his side in both hands, its sharp edge leading, turned toward the deep wedge-shaped notch of pale wood already cut low into the trunk. Fresh pale chips lie on the ground." + SEE + PLACE}
+for k, t in P.items(): open(f'prompts/{i}-{k}.txt', 'w').write(p.replace(old, t))
+a = json.load(open('art-table.json')); I = a['pilot']['ids']; I += [f'{i}-{k}' for k in P if f'{i}-{k}' not in I]; json.dump(a, open('art-table.json', 'w'), indent=1)

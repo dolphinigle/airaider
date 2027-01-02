@@ -1,0 +1,10 @@
+"""roof.py <id>: the redrawn upper middle laid into title-bare.png -> raw/hand/title-bare-<id>.png, and with sign and board -> raw/hand/title-<id>.png"""
+import sys, numpy as np; from PIL import Image, ImageFilter; from scipy import ndimage
+i = sys.argv[1]; im = Image.open('raw/final/title-bare.png').convert('RGB'); W, H = im.size; b = (round(.1 * W), 0, round(.72 * W), round(.5 * H)); w, h = b[2] - b[0], b[3] - b[1]
+was = np.asarray(im.crop(b)).astype(float); new = np.asarray(Image.open(f'raw/pics/{i}.png').convert('RGB').resize((w, h), Image.LANCZOS)).astype(float); yy, xx = np.mgrid[0:h, 0:w]; rim = (xx < .1 * w) | (xx > .93 * w) | (yy > .85 * h)
+best = min(((np.abs(ndimage.shift(new.mean(2), (y, x), order=1, mode='nearest') - was.mean(2))[rim].mean(), y, x) for y in np.arange(-6, 6.1, 1) for x in np.arange(-6, 6.1, 1))); new = ndimage.shift(new, (*best[1:], 0), order=1, mode='nearest')
+for c in range(3): new[..., c] = (new[..., c] - new[..., c][rim].mean()) * (was[..., c][rim].std() / new[..., c][rim].std()) + was[..., c][rim].mean()
+d = ndimage.gaussian_filter(np.abs(new - was).max(2), 2); core = (xx > .1 * w) & (xx < .93 * w) & (yy < .6 * h); m = (d > 30) & core; m = ndimage.binary_fill_holes(ndimage.binary_closing(m, iterations=12)); m = ndimage.gaussian_filter(ndimage.binary_dilation(m, iterations=4).astype(float), 3)
+edge = np.clip(np.minimum.reduce([xx / (.03 * w), (w - xx) / (.03 * w), (h - yy) / (.05 * h)]), 0, 1); m = (m * edge)[..., None]
+im.paste(Image.fromarray((was * (1 - m) + new * m).clip(0, 255).astype('u1')), b[:2]); im.save(f'raw/hand/title-bare-{i}.png'); print(i, 'off by', [round(float(v), 1) for v in best], 'taken %.0f%%' % (100 * m.mean()))
+logo = Image.open('raw/final/logo-bare.png'); logo = logo.resize((830, round(logo.height * 830 / logo.width)), Image.LANCZOS); cv = im.convert('RGBA'); s = Image.new('RGBA', cv.size); s.paste((20, 12, 8, 150), (281, 15), logo.getchannel('A')); cv.alpha_composite(s.filter(ImageFilter.GaussianBlur(5))); cv.alpha_composite(logo, (277, 8)); cv.alpha_composite(Image.open('raw/final/board.png')); cv.convert('RGB').save(f'raw/hand/title-{i}.png')
