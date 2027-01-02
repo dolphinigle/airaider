@@ -74,7 +74,7 @@ public sealed class BoardTests
     [Fact]
     public void NoPlaceTwiceAndThePeoplesSeldom()
     {
-        TestGame game = AllOpen();
+        TestGame game = Company.With(new WorldOf(14));
         List<Quest> all = [];
         for (int week = 0; week < 150; week++)
         {
@@ -88,6 +88,30 @@ public sealed class BoardTests
         Assert.InRange(share, 0.3 * peoples * 0.1 / (others + peoples * 0.1), 2 * peoples * 0.1 / (others + peoples * 0.1));
         Assert.All(all, quest => Assert.Contains(quest.Weather, game.Now.Def(game.Now.Def(quest.Place).Kind).Weathers));
         Assert.True(all.Select(quest => quest.Hour).Distinct().Count() == 24);
+    }
+
+    /// <summary>Dragons aren't for a new company, nor for its first nightmare (D-1103 points 4776, 4780).</summary>
+    [Theory]
+    [InlineData(1)]
+    [InlineData(5)]
+    [InlineData(12)]
+    public void PlacesOpenWithTheWorldsLevel(int level)
+    {
+        TestGame game = Company.With(new WorldOf(level));
+        HashSet<int> seen = [];
+        for (int week = 0; week < 150; week++) seen.UnionWith(game.NextBoard().Select(quest => game.Now.Def(quest.Place).From));
+        seen.UnionWith(game.ManyCome(30, Nightmare).Select(quest => game.Now.Def(quest.Place).From));
+        Assert.Equal(game.Now.Defs<Place>().Select(place => place.From).Where(from => from <= level).Distinct().Order(), seen.Order());
+    }
+
+    /// <summary>A nation's collectors come at any level, and then to where it is soonest.</summary>
+    [Fact]
+    public void WhoIsWishedForComesBeforeItIsTime()
+    {
+        TestGame game = Company.New();
+        Key<EnemyKind> dragons = new("dragons");
+        Place[] theirs = [.. game.Now.Defs<Place>().Where(place => place.Enemy == dragons)];
+        Assert.All(game.ManyCome(20, Easy, QuestWish.None with { Against = dragons }), quest => Assert.Contains(theirs, place => place.Key == quest.Place && place.From == theirs.Min(one => one.From)));
     }
 
     [Fact]
@@ -183,7 +207,7 @@ public sealed class BoardTests
     [Fact]
     public void EachCardHasDiceOfItsOwn()
     {
-        TestGame one = Company.New(), other = one.Copy();
+        TestGame one = Company.With(new WorldOf(14)), other = one.Copy();
         other.Do(change => change.Wish(0, QuestWish.None with { Against = new("vampires") }));
         Seq<Quest> first = one.DealBoard(), second = other.DealBoard();
         Assert.Equal(first.Skip(1).Select(quest => quest with { Place = default }), second.Skip(1).Select(quest => quest with { Place = default }));

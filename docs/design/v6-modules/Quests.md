@@ -183,7 +183,7 @@ The names are those of the code: `Seat` is Work's. *(Claude's)*
 | Light nightmare; Nightmare | two medium, hard; medium, two hard; and one nightmare beside the others | Nightmare Quests |
 
 *Test:* Light medium, War Room tier 2 (it comes with Medium Quests, a tier 2 upgrade, 1839): three easy, one medium.
-2. **Level = Prestige tier held.** (1603) **Nightmare never under 20.** (3339) *Test:* tier 9, a nightmare: Lv 20.
+2. **Level = Prestige tier held.** (1603) **Nightmare never under 20.** (3339) *Test:* tier 9, a nightmare: Lv 20. **Places open with that level** (4776, 4780; not with a nightmare's 20): each of the 360 has the level it opens at (`from`; source [quest-levels.json](../quest-levels.json)), and an enemy turns up once one of its ten is open. So do a bounty on an enemy, "on the rise" and what lies on a land: their event comes only when quests lead there, and no card is dealt there for them before. Whoever is wished for (a nation's collectors, the enemy in a war) comes at any level, and then to the place that opens soonest. Cards that hang stay. *Test:* level 1, 150 boards: no place above level 1.
 3. **A nightmare stands four weeks** and has one try; a new one comes when it is gone, never a second beside it. It stays even if the War Room stops. (`nightmareWeeks`)
 4. **Size:** easy 1, and 2 for good once 5 manpower are in use; all others 3. (`squadManpower`)
 5. **Place:** first the enemy: every general kind weighs 1, a faction's own people 0.1; a wish may name or forbid one. Then one of its ten places by chance. **No place twice on a board.** (338, 2703) *Test:* the same enemy may come twice, at two places.

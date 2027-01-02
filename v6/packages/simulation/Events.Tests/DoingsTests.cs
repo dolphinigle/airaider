@@ -321,8 +321,8 @@ public sealed class DoingsTests
         foreach (Event[] some in full.Now.Defs<Event>().Where(row => row.Comes == Comes.Random).Chunk(500))
         {
             TestGame game = full.Copy();
-            // Two only become what they nearly are; and nobody is hurt before a wound is worth as much as the event.
-            foreach (Event row in some.Where(row => !row.Does.Any(what => what is TiesThem) && (full.Now.WoundOf(row.Star) is not null || !row.Does.Any(what => what is HurtsThem))))
+            // No quest leads yet to a land of fire. Two only become what they nearly are; and nobody is hurt before a wound is worth as much as the event.
+            foreach (Event row in some.Where(row => row.Does.OfType<LaysOnQuests>().All(lays => ToTheFort.IsTimeFor(full.Now, lays)) && !row.Does.Any(what => what is TiesThem) && (full.Now.WoundOf(row.Star) is not null || !row.Does.Any(what => what is HurtsThem))))
                 try
                 {
                     NewsStory story = game.Tells(row.Key.Name, row.Cast.A is { } a ? Who(a)[0] : null, row.Cast.B is { } b ? Who(b)[1] : null);

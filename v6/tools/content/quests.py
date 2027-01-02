@@ -21,6 +21,7 @@ lines = lambda path: [json.loads(line) for line in Path(path).read_text().splitl
 
 PLACES, SOUNDS = experiment('E-0676'), experiment('E-0758') / 'sounds'
 MAP = read(DESIGN / 'world-map.json')
+FROM = read(DESIGN / 'quest-levels.json')['places']  # D-1103 points 4776, 4780.
 PARAMS = v5()['params']
 FACTIONS = {one['id']: key(one['name']) for one in v5()['factions']}
 VOICES = Path('/mnt/work/airaider/assets/v6/voices')
@@ -190,7 +191,7 @@ class Drawn:
         heard = self.places[self.of['location']]
         ambience = lambda names: [sound('ambience', name) for name in names]
         return {'key': self.key, 'enemy': key(self.of['enemy']), 'kind': key(self.of['land']), 'country': FACTIONS[self.on_map['kingdom']], 'land': key(self.on_map['land']) if self.on_map['land'] else None,
-                'point': dict(zip('xy', map(round, self.on_map['point']))), 'outline': self.on_map['outline'], 'isLandmark': self.on_map['landmark'], 'picture': self.picture,
+                'point': dict(zip('xy', map(round, self.on_map['point']))), 'outline': self.on_map['outline'], 'isLandmark': self.on_map['landmark'], 'picture': self.picture, 'from': FROM[self.key],
                 'sounds': without_empty({'air': ambience(heard['air']), 'life': ambience(heard['life']), 'far': ambience(heard['far'])}),
                 'rooms': [self.room(room) for room in self.of['rooms']], 'curios': [self.curio(curio) for curio in self.of['curios']]}
 

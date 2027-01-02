@@ -9,10 +9,13 @@ namespace Misfits.Quests;
 internal static class ContentRules
 {
     private const int PlacesOfAnEnemy = 10, RoomsForCurios = 10, RoomsForBoss = 2;
+    /// <summary>All its own and whatever else could stand beside them.</summary>
+    private const int LargestBoard = 12;
 
     public static void Add(Registry to)
     {
         to.Check<EnemyKind>((reading, kind) => reading.Defs<Place>().Count(place => place.Enemy == kind.Key) is var places and not PlacesOfAnEnemy ? [$"it has {places} places, not {PlacesOfAnEnemy}."] : []);
+        to.Check<QuestNumbers>((reading, _) => OfLevels(reading));
         to.Check<Place>((reading, place) => OfPlace(reading, place).Concat(OfRooms(place)).Concat(place.Curios.SelectMany(curio => OfCurio(reading, place, curio))));
         to.Check<LandKind>((reading, kind) => reading.Defs<Season>().Where(season => !kind.Weathers.ContainsKey(season.Key)).Select(season => $"it has no weather for {season.Key}."));
         to.Check<PlaceKind>((_, kind) => kind.Weathers.Count == 0 ? ["it has no weather."] : []);
@@ -20,6 +23,13 @@ internal static class ContentRules
         to.Check<QuestShape>(OfShape);
         to.Check<Difficulty>((reading, difficulty) => reading.Find(new Key<QuestShape>(difficulty.Key.Name)) is null ? ["no row of quests/difficulties says what such a quest is like."] : []);
         to.Check<QuestCondition>((_, one) => one is { On: LiesOn.All, HasSureCard: true } ? ["it lies on every card, so it needs no sure one."] : one is { PaysFavour: true, On: not LiesOn.Country } ? ["favour is a country's."] : []);
+    }
+
+    /// <summary>More is open at every level than the largest board holds. From level to level it only gets more, so the first tells.</summary>
+    private static IEnumerable<string> OfLevels(Reading reading)
+    {
+        int open = reading.Defs<Place>().Count(place => place.From <= 1);
+        if (open <= LargestBoard) yield return $"only {open} places are open at level 1, and a board can hold {LargestBoard} cards.";
     }
 
     private static IEnumerable<string> OfShape(Reading reading, QuestShape shape)
@@ -32,6 +42,7 @@ internal static class ContentRules
 
     private static IEnumerable<string> OfPlace(Reading reading, Place place)
     {
+        if (place.From < 1) yield return "the first level is 1.";
         if (place.Land is { } land && reading.Def(land).Country != place.Country) yield return $"{land} lies in another country.";
         if (reading.Defs<Place>().Any(other => other.Key != place.Key && other.Picture == place.Picture)) yield return "another place has the same pictures.";
         foreach (Holds holds in Enum.GetValues<Holds>())

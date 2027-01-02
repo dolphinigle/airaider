@@ -23,6 +23,7 @@ internal static class Casts
     /// <param name="of">What it tells of, if it isn't random.</param>
     public static Telling? Find(Reading reading, Dice dice, Event row, Fact? of)
     {
+        if (!row.Does.OfType<LaysOnQuests>().All(lays => ToTheFort.IsTimeFor(reading, lays))) return null;
         Telling[][] all = [.. CastsOf(reading, row, of is null ? Cast.Nobody : Cast.Of(of))
             .Select(cast => (A: row.Cast.A is null ? (Id<Unit>?)null : cast.Who(UnitsModule.A), B: row.Cast.B is null ? (Id<Unit>?)null : cast.Who(UnitsModule.B)))
             .Where(cast => MayPlay(reading, row, cast.A, cast.B, of))

@@ -50,10 +50,11 @@ public sealed record PlaceKind(Key<PlaceKind> Key, Seq<Key<Weather>> Weathers, K
 /// <summary>Where a quest leads. Each has one enemy, and each enemy ten places. What its rooms and curios are called stands with the big words (PlaceWords).</summary>
 /// <param name="Point">On the map.</param>
 /// <param name="Picture">The name its pictures begin with: rooms "q001-r1", curios "q001-c1-4-1".</param>
+/// <param name="From">The level of the world from which quests lead there (D-1103 points 4776, 4780). Its enemy turns up from the lowest of its ten places.</param>
 /// <param name="Rooms">Twelve: ten for a fight or a curio, two for a fight or the boss.</param>
 /// <param name="Curios">Thirteen, one or two for each thing a curio can hold.</param>
 [Words("name", "short", "about")]
-public sealed record Place(Key<Place> Key, Key<EnemyKind> Enemy, Key<PlaceKind> Kind, Key<Country> Country, MapPoint Point, string Outline, string Picture, PlaceSounds Sounds, Seq<Room> Rooms, Seq<Curio> Curios) : IRow<Place>
+public sealed record Place(Key<Place> Key, Key<EnemyKind> Enemy, Key<PlaceKind> Kind, Key<Country> Country, MapPoint Point, string Outline, string Picture, int From, PlaceSounds Sounds, Seq<Room> Rooms, Seq<Curio> Curios) : IRow<Place>
 {
     /// <summary>None: in its country, but in no land.</summary>
     public Key<Land>? Land { get; init; }
