@@ -24,7 +24,7 @@ public sealed partial class GoodsBar(KitTools kit, Action<Key<Good>> showsGood) 
 
     public override void _Ready() => Resized += Fill;
 
-    public override void _Draw() => DrawRect(new(Vector2.Zero, Size), Colours.Shade);
+    public override void _Draw() => DrawRect(new(Vector2.Zero, Size), Colours.Veil);
 
     protected override void Lay(GoodsBarView? before) => Fill();
 

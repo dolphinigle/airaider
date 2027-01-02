@@ -34,6 +34,7 @@ internal sealed partial class KitTrial
         Must(game.Reading!.OpenPlaces().Count == places + 1, "a press opens a place", game.Reading!.OpenPlaces().Count);
 
         await Build(page, game, game.Reading!.BuildView().Families.SelectMany(family => family.Signs).First(sign => sign.State == SignState.CanBuild && sign.Tier is null).Building);
+        await ARoomIsDragged(page, game);
         await Key(Godot.Key.Escape);
         Must(open.IsGroundOnTop && !page.Build.Visible, "and then the layer");
 
@@ -46,6 +47,26 @@ internal sealed partial class KitTrial
         Must(page.Jobs is { Picked: null, Visible: true }, "Escape lets go of the room");
         await Key(Godot.Key.Escape);
         Must(!page.Jobs.Visible && open.IsGroundOnTop, "and then closes the layer");
+    }
+
+    /// <summary>With the Build layer open: let go beside every green place it goes back, over one it moves there (4385).</summary>
+    private async Task ARoomIsDragged(FortPage page, OpenGame game)
+    {
+        Spot from = page.Build.Marks.First(mark => mark.Kind == PlaceKind.Room && IsClear(page, mark.Where) && game.Reading!.Lifted(mark.Where).Places.Any(place => place.Does is not null && IsClear(page, place.Where))).Where;
+        Key<BuildingKind> building = game.Reading!.Lifted(from).Building;
+        Vector2 nowhere = new(page.FreeForFort.GetCenter().X, page.FreeForFort.Position.Y + 4);
+        await Drag(PlaceOn(page, from), nowhere);
+        Must(page.Build.Marks.Any(mark => mark.Kind == PlaceKind.Free), "a room that is dragged says where it can go");
+        await Look("a-room-is-dragged");
+        await Hold(nowhere, false);
+        await Settle(20);
+        Must(game.Reading!.BuildingAt(from) is not null && page.Build.Marks.All(mark => mark.Kind != PlaceKind.Free), "let go beside them it stays where it was");
+        Spot to = game.Reading!.Lifted(from).Places.First(place => place.Does is not null && IsClear(page, place.Where)).Where;
+        await Drag(PlaceOn(page, from), PlaceOn(page, to));
+        await Hold(PlaceOn(page, to), false);
+        await Until(() => game.Reading!.RoomsOf(building).Contains(to));
+        Must(game.Reading!.RoomsOf(building).Contains(to), "let go over a green place it stands there", to);
+        await Settle(60);
     }
 
     /// <summary>With the Build layer open: picked in the tree, and put into the first green place.</summary>
@@ -153,15 +174,19 @@ internal sealed partial class KitTrial
         }
     }
 
-    /// <summary>A room is pressed on the plain fort: its building from inside. Somebody gets a free place, a tile is painted by pressing, the next building comes, and Escape goes back.</summary>
+    /// <summary>A double click on a room of the plain fort: its building from inside. Somebody gets a free place, a tile is painted by pressing, the next building comes, and Escape goes back.</summary>
     private async Task Inside(FortPage fort, OpenGame game)
     {
         Key<BuildingKind> yard = new("work-yard");
         await Settle(20);
-        await Click(fort.Stage.OnPage(fort.Stage.Layout!.Rooms.First(one => one.Room.Building == yard).Frame).Position + new Vector2(20, 60));
+        Vector2 wall = fort.Stage.OnPage(fort.Stage.Layout!.Rooms.First(one => one.Room.Building == yard).Frame).Position + new Vector2(20, 60);
+        await Click(wall);
+        await Settle(20);
+        Must(open.IsGroundOnTop, "one click on a room opens nothing");
+        await DoubleClick(wall);
         await Settle(30);
         InsidePage page = (InsidePage)open.FindChildren("*", owned: false).Last(node => node is InsidePage);
-        Must(page.View?.Building == yard, "a room pressed on the plain fort opens its building", page.View?.Building);
+        Must(page.View?.Building == yard, "a double click opens the room's building", page.View?.Building);
 
         int people = Working();
         await Click(Middle(page.FindChildren("*", owned: false).OfType<EmptyPlace>().First()));

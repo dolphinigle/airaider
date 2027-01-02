@@ -58,6 +58,15 @@ internal sealed partial class KitTrial
         await Settle();
     }
 
+    /// <summary>As the system reports it: the second press of a double click says so itself.</summary>
+    private async Task DoubleClick(Vector2 at)
+    {
+        await Click(at);
+        await Push(new InputEventMouseButton { Position = at, GlobalPosition = at, ButtonIndex = MouseButton.Left, Pressed = true, DoubleClick = true, ButtonMask = MouseButtonMask.Left });
+        await Hold(at, false);
+        await Settle();
+    }
+
     /// <summary>The newest of these on the screen.</summary>
     private TPart? Top<TPart>() where TPart : Node => open.FindChildren("*", owned: false).OfType<TPart>().LastOrDefault();
 

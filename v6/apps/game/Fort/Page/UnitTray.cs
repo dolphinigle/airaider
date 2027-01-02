@@ -29,6 +29,14 @@ public sealed partial class UnitTray(KitTools kit, Action<PersonView> shows, int
     /// <summary>Only these, in this order, whatever else is picked. Null: everybody.</summary>
     public Seq<Id<Unit>>? Only { get; set { if (field != value) { (field, _first) = (value, 0); Fill(); } } }
 
+    /// <summary>Over the fort: a dark ground one sees through, as under the goods (D-1103 point 4361).</summary>
+    public bool HasVeil { private get; init; }
+
+    public override void _Draw()
+    {
+        if (HasVeil) DrawRect(new(0, Size.Y - High, Size.X, High), Colours.Veil);
+    }
+
     /// <summary>It is higher or lower now, or away.</summary>
     public event Action? HeightChanged;
 
@@ -66,6 +74,7 @@ public sealed partial class UnitTray(KitTools kit, Action<PersonView> shows, int
     private void Fill()
     {
         if (!HasView) return;
+        QueueRedraw();
         kit.Turns.Forget(this);
         ClearGone();
         // Cards that stay the same are only put elsewhere: making them is most of the work.
@@ -170,7 +179,7 @@ public sealed partial class UnitTray(KitTools kit, Action<PersonView> shows, int
         }
         Control over = new() { Position = new(FiltersWide, 0), Size = new(Size.X - FiltersWide, Size.Y - High - 6), MouseFilter = MouseFilterEnum.Ignore };
         AddChild(_menu = over);
-        Choices.Open(over, Choices.Orders(View.All).Select(order => new Toggle(kit, Choices.SignOf(order), Choices.NameOf(order), () => { Close(); Pick(_by with { Sort = order }); }) { HasName = true, IsOn = order == _by.Sort, SizeFlagsHorizontal = SizeFlags.ExpandFill }), Close, isBelow: true);
+        Choices.Open(over, Choices.Orders(kit, View.All).Select(order => new Toggle(kit, Choices.SignOf(order), Choices.NameOf(order), () => { Close(); Pick(_by with { Sort = order }); }) { HasName = true, IsOn = order == _by.Sort, SizeFlagsHorizontal = SizeFlags.ExpandFill }), Close, isBelow: true);
 
         void Close()
         {

@@ -31,7 +31,7 @@ internal sealed partial class ToggleGoods(KitTools kit, Action<Key<Good>> lights
     public override void _Draw()
     {
         float wide = Columns * (Column + Edge) + Edge;
-        DrawRect(new(Size.X - wide, 0, wide, Size.Y), Colours.Shade);
+        DrawRect(new(Size.X - wide, 0, wide, Size.Y), Colours.Veil);
     }
 
     private int InColumn => Math.Max(1, (int)((Size.Y - 2 * Edge) / Lowest));

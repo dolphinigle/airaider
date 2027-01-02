@@ -60,13 +60,14 @@ public sealed partial class FortPage : Screen<FortPageView>
         _tree = new(kit, _stage, BuildFromTree, CloseTree) { Visible = false };
         _stage.IsPressable = at => _layer == Goes.Build ? _build.CanPress(at) : _stage.RoomAt(at)?.Room.Building is not null;
         _stage.Pressed += Press;
+        _stage.Opens = Enter;
         _build.PictureOf = building => PictureOf(_playing!.Game()!, building);
         _build.NeedsRoom += Place;
         _build.Built += building => Built?.Invoke(building);
         _bar = new(kit, goes);
         _menu = new(kit, to => { if (to == Goes.Build) Switch(to); else goes(to); });
         _goods = new(kit, good => _playing?.ShowsGood(good));
-        _tray = new(kit, _ => goes(Goes.People));
+        _tray = new(kit, _ => goes(Goes.People)) { HasVeil = true };
         _goals = new(kit, goal => GoalPressed?.Invoke(goal));
         _endWeek = new(kit, Line.Of("fort-page/end-week"), () => goes(Goes.EndWeek), BoardWide);
         _allJobs = new(kit, Line.Of("fort-page/jobs/all"), () => goes(Goes.Jobs), size: ButtonSize.Small, icon: "menus-and-layers/jobs") { Visible = false };
@@ -156,7 +157,7 @@ public sealed partial class FortPage : Screen<FortPageView>
     internal void GoTo(Goes where) => _goes(where);
 
     /// <summary>What nothing of the page covers: there is the fort, and what is said over it.</summary>
-    internal Rect2 FreeForFort => new(_stage.Covers.X, _stage.Covers.Y, Size.X - _stage.Covers.X - _stage.Covers.Z, Size.Y - _stage.Covers.Y - _stage.Covers.W);
+    internal Rect2 FreeForFort => _stage.InSight;
     internal Rect2 FreeForWords => new Rect2(SideMenu.Wide, TopBar.High, Size.X - SideMenu.Wide, Size.Y - TopBar.High).Grow(-8);
 
     /// <summary>For pictures and tests: the camera on one place, and whoever is held.</summary>
@@ -248,14 +249,20 @@ public sealed partial class FortPage : Screen<FortPageView>
         Place();
     }
 
-    /// <summary>A press on the fort: in the Toggles layer on a toggle; in the layers with a panel it picks the room; else it goes into the building (4137).</summary>
+    /// <summary>A double click on a room opens its building, whatever layer lies over it; one click is too easily made by mistake (D-1103 point 4441).</summary>
+    /// <returns>Whether there is a room, and nothing of the layer over it that is pressed itself.</returns>
+    private bool Enter(Vector2 at)
+    {
+        if (_playing is null || _stage.RoomAt(at)?.Room.Building is not { } inside) return false;
+        if (_layer == Goes.Build ? !_build.IsRoom(at) : _layer == Goes.Toggles && _toggles.DoesAt(at) is not null) return false;
+        _kit.Sound("click");
+        _playing.Inside(inside);
+        return true;
+    }
+
+    /// <summary>A press on the fort: in the Toggles layer on a toggle; in the layers with a panel it picks the room. On the plain fort it does nothing.</summary>
     private void Press(Vector2 at)
     {
-        if (_layer is Goes.Rooms or Goes.DataView && _stage.RoomAt(at)?.Room.Building is { } inside)
-        {
-            _kit.Sound("click");
-            _playing?.Inside(inside);
-        }
         if (_layer is not (Goes.JobsLayer or Goes.Toggles)) return;
         if (_layer == Goes.Toggles && _toggles.DoesAt(at) is { } does)
         {

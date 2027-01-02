@@ -27,12 +27,19 @@ internal abstract partial class LargePaper : PersonPaper
     public override void _Draw() => DrawRect(new(Vector2.Zero, Size), Colours.Paper);
 
     /// <summary>The splash, and across its foot who they are: level, name, stars, people, and how far to the next level.</summary>
+    /// <param name="splash">Its place. Where that is lower than the picture would be, the whole picture stands smaller in its middle: nobody is cut off (D-1103 point 4363).</param>
     /// <param name="hasPlace">Where they work in the place of what their people are called.</param>
     protected void Head(PersonView person, Rect2 splash, bool hasPlace = false)
     {
-        const float Band = 122;
+        const float Band = 122, Shape = 4 / 3f;
         StripPlace = new(0, 0, Broad, Size.Y);
         (_splash.Key, _splash.Position, _splash.Size) = ($"people/{person.Look}/splash", splash.Position, splash.Size);
+        if (splash.Size.X * Shape > splash.Size.Y)
+        {
+            Under.Frame(splash, Colours.Dark, Colors.Transparent, 0, 0);
+            _splash.Size = new(MathF.Round(splash.Size.Y / Shape), splash.Size.Y);
+            _splash.Position = splash.Position + new Vector2(MathF.Round((splash.Size.X - _splash.Size.X) / 2), 0);
+        }
         Stamp(person, splash);
         Rect2 band = new(splash.Position.X, splash.End.Y - Band, splash.Size.X, Band);
         Between.Frame(band, Colours.Shade with { A = .74f }, Colors.Transparent, 0, 0);

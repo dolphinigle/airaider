@@ -8,13 +8,18 @@ namespace Misfits.Game.Fort;
 public sealed partial class FortStage(KitTools kit) : Control
 {
     private const float Step = 1.15f, StillAPress = 7;
+
+    /// <summary>What the pointer has hold of while its button is down.</summary>
+    private enum Holds { Nothing, NotYetClear, TheFort, ARoom }
+
     private readonly Walks _walks = new(Random.Shared);
     private FortPicture? _picture;
     private FortCamera _camera;
     private (FortCamera, Vector2, float)? _laidFor;
     private float _farthest;
     private int _turn;
-    private bool _isDragged, _isMoved;
+    private Holds _holds;
+    private bool _isMoved;
     private Vector2 _pressedAt;
 
     /// <summary>What the page's own things cover at its sides: left, top, right, bottom.</summary>
@@ -42,8 +47,17 @@ public sealed partial class FortStage(KitTools kit) : Control
     /// <summary>They have left their place for a moment.</summary>
     internal bool IsAway(FortPerson person) => _walks.Of(person) is not null;
 
-    /// <summary>A press that didn't move the camera, and where the pointer is.</summary>
-    public event Action<Vector2>? Pressed, Pointed;
+    /// <summary>What the page's own things leave free of it.</summary>
+    internal Rect2 InSight => new(Covers.X, Covers.Y, Size.X - Covers.X - Covers.Z, Size.Y - Covers.Y - Covers.W);
+
+    /// <summary>A press that didn't move the camera, where the pointer is, and where a dragged room was let go.</summary>
+    public event Action<Vector2>? Pressed, Pointed, Dropped;
+
+    /// <summary>A double click. Whoever takes it says so; otherwise it is two presses.</summary>
+    internal Func<Vector2, bool>? Opens { private get; set; }
+
+    /// <summary>Something held down and moved. Whoever takes it drags it from now on; otherwise the fort is moved.</summary>
+    internal Func<Vector2, bool>? Drags { private get; set; }
 
     /// <summary>Something can be pressed there.</summary>
     internal Func<Vector2, bool>? IsPressable { private get; set; }
@@ -176,15 +190,17 @@ public sealed partial class FortStage(KitTools kit) : Control
         switch (happened)
         {
             case InputEventMouseButton { ButtonIndex: MouseButton.Left } button:
-                _isDragged = button.Pressed;
-                if (button.Pressed) _pressedAt = button.Position;
-                else if (button.Position.DistanceTo(_pressedAt) < StillAPress) Pressed?.Invoke(button.Position);
                 AcceptEvent();
+                if (button.Pressed) Down(button);
+                else Up(button.Position);
                 return;
             case InputEventMouseButton { Pressed: true, ButtonIndex: MouseButton.WheelUp or MouseButton.WheelDown } wheel:
                 Move(_camera.Zoomed(wheel.ButtonIndex == MouseButton.WheelUp ? Step : 1 / Step, wheel.Position, Size, _farthest));
                 break;
-            case InputEventMouseMotion motion when _isDragged: Move(_camera with { Middle = _camera.Middle - motion.Relative / _camera.Scale }); break;
+            case InputEventMouseMotion motion when _holds is Holds.NotYetClear:
+                if (motion.Position.DistanceTo(_pressedAt) >= StillAPress) _holds = Drags?.Invoke(_pressedAt) == true ? Holds.ARoom : Holds.TheFort;
+                return;
+            case InputEventMouseMotion motion when _holds is Holds.TheFort: Move(_camera with { Middle = _camera.Middle - motion.Relative / _camera.Scale }); break;
             case InputEventMouseMotion motion:
                 MouseDefaultCursorShape = PersonAt(motion.Position) is null && IsPressable?.Invoke(motion.Position) != true ? CursorShape.Arrow : CursorShape.PointingHand;
                 Pointed?.Invoke(motion.Position);
@@ -193,6 +209,20 @@ public sealed partial class FortStage(KitTools kit) : Control
         }
         _isMoved = true;
         AcceptEvent();
+    }
+
+    private void Down(InputEventMouseButton button)
+    {
+        (_pressedAt, _holds) = (button.Position, Holds.NotYetClear);
+        if (button.DoubleClick && Opens?.Invoke(button.Position) == true) _holds = Holds.Nothing;
+    }
+
+    private void Up(Vector2 at)
+    {
+        Holds held = _holds;
+        _holds = Holds.Nothing;
+        if (held is Holds.ARoom) Dropped?.Invoke(at);
+        else if (held is Holds.NotYetClear) Pressed?.Invoke(at);
     }
 
     // How many points of the player's screen one of the page has.

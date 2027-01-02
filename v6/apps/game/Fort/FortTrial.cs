@@ -221,7 +221,7 @@ internal static class FortTrial
         if (view.Split("-tree") is [_, var picked]) page.ShowTree(picked.Length > 1 ? new(picked[1..]) : null);
         if (view.Contains("locked")) page.Build.Pick(signs.Last(sign => sign.State == SignState.Locked).Building);
         if (view.Contains("place")) page.Build.Press(page.Build.Marks.First(mark => mark.Kind == PlaceKind.Empty).Where);
-        if (view.Contains("lifted")) page.Build.Press(page.Build.Marks.Last(mark => mark.Kind == PlaceKind.Room).Where);
+        if (view.Contains("lifted")) page.Build.Lift(page.Build.Marks.Last(mark => mark.Kind == PlaceKind.Room).Where);
     }
 
     /// <summary>Somebody at work hangs over the seen room of which most can be said.</summary>
