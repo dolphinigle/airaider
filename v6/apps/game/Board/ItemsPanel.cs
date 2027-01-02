@@ -12,22 +12,23 @@ namespace Misfits.Game.Board;
 
 /// <summary>
 /// The battle items over the list of people (picture quest-5-battle-items): the squad side by side, under each what only their way to fight can carry, and
-/// below that what anyone can. The item for anyone goes to whoever is picked above.
+/// below that what anyone can. An item is dragged onto somebody, or pressed: then one for anyone goes to whoever is picked above.
 /// </summary>
 internal sealed partial class ItemsPanel : Control
 {
     private const float Edge = 24, Gap = 8, HeadHigh = 64, WhoHigh = 92;
     private readonly KitTools _kit;
     private readonly Playing _playing;
+    private readonly ItemHand _hand;
     private readonly SignButton _close;
     private readonly Words _title;
     private readonly Control _all = new() { MouseFilter = MouseFilterEnum.Ignore };
     private SquadSheet? _sheet;
     private int _for = 1;
 
-    public ItemsPanel(KitTools kit, Playing playing, Action closes)
+    public ItemsPanel(KitTools kit, Playing playing, ItemHand hand, Action closes)
     {
-        (_kit, _playing) = (kit, playing);
+        (_kit, _playing, _hand) = (kit, playing, hand);
         _close = new(kit, "cross", Line.Of("kit/close"), closes);
         _title = new(kit, Line.Of("board/items"), TextSize.Heading, Weight.Heavy) { Position = new(Edge + 4, 20), Size = new(420, 42) };
         Ornament sheet = new(kit, "seat-paper") { Ends = .3f };
@@ -45,6 +46,12 @@ internal sealed partial class ItemsPanel : Control
     {
         _for = place;
         Lay();
+    }
+
+    /// <summary>An item is held: whoever could take it glows.</summary>
+    public void Ask(Func<int, bool>? takes)
+    {
+        foreach (ItemSeat seat in _all.GetChildren().OfType<ItemSeat>()) seat.IsAsked = takes?.Invoke(seat.Place) ?? false;
     }
 
     public void Show(SquadSheet sheet)
@@ -67,7 +74,9 @@ internal sealed partial class ItemsPanel : Control
         {
             float left = Edge + column * (wide + Gap), down = HeadHigh + 6;
             if (seat.Who is not { } who) continue;
-            _all.AddChild(new ItemSeat(_kit, seat, seat.Place == _for, () => For(seat.Place), () => _playing.Does(new Unpack(who.Unit))) { Position = new(left, down), Size = new(wide, WhoHigh) });
+            ItemSeat head = new(_kit, seat, seat.Place == _for, () => For(seat.Place), () => _playing.Does(new Unpack(who.Unit))) { Position = new(left, down), Size = new(wide, WhoHigh) };
+            _hand.Binds(head, who.Item, seat.Place, onto: seat.Place);
+            _all.AddChild(head);
             down += WhoHigh + Gap;
             foreach (ItemChoice item in seat.Items.Where(item => !item.IsForAll))
             {
@@ -84,7 +93,12 @@ internal sealed partial class ItemsPanel : Control
             Put(item, taker, new(Edge + at % Columns * (wide + Gap), lowest + 36 + at / Columns * (ItemTile.High + Gap)), wide);
     }
 
-    private void Put(ItemChoice item, SquadSeat seat, Vector2 at, float wide) => _all.AddChild(new ItemTile(_kit, item, seat.Place, Does(item, seat)) { Position = at, Size = new(wide, ItemTile.High) });
+    private void Put(ItemChoice item, SquadSeat seat, Vector2 at, float wide)
+    {
+        ItemTile tile = new(_kit, item, seat.Place, Does(item, seat)) { Position = at, Size = new(wide, ItemTile.High) };
+        _hand.Binds(tile, item.Item, from: null, onto: null);
+        _all.AddChild(tile);
+    }
 
     /// <summary>A press takes it along, buys what is missing for it first, or puts it back.</summary>
     private Action Does(ItemChoice item, SquadSeat seat) => () =>
@@ -116,9 +130,13 @@ internal sealed partial class ItemSeat : Pressable
 {
     private readonly bool _isPicked;
 
+    public int Place { get; }
+    /// <summary>They could take the item that is held.</summary>
+    public bool IsAsked { get; set { field = value; QueueRedraw(); } }
+
     public ItemSeat(KitTools kit, SquadSeat seat, bool isPicked, Action picks, Action putsBack) : base(kit, picks)
     {
-        _isPicked = isPicked;
+        (_isPicked, Place) = (isPicked, seat.Place);
         SquadMember who = seat.Who!;
         AddChild(new PictureBox(kit, $"people/{who.Look}/face-1", fills: true) { Position = new(7, 7), Size = new(78, 78) });
         AddChild(new SeatNumber(kit, seat.Place, 34) { Position = new(0, 0) });
@@ -130,9 +148,9 @@ internal sealed partial class ItemSeat : Pressable
 
     public override void _Draw()
     {
-        StyleBoxFlat look = Sheet.LookOf(SheetKind.Card, _isPicked ? Colours.Picked : null);
+        StyleBoxFlat look = Sheet.LookOf(SheetKind.Card, IsAsked ? Colours.Good : _isPicked ? Colours.Picked : null);
         look.BgColor = _isPicked ? Colours.PickedCard : Colours.Card;
-        look.SetBorderWidthAll(_isPicked ? 4 : 2);
+        look.SetBorderWidthAll(_isPicked || IsAsked ? 4 : 2);
         DrawStyleBox(look, new(Vector2.Zero, Size));
         if (Tip is null)
         {
@@ -151,6 +169,8 @@ internal sealed partial class ItemTile : Pressable
     private const float Left = 64, Right = 204;
     private readonly ItemChoice _item;
     private readonly bool _isTheirs;
+
+    public ItemChoice Item => _item;
 
     /// <param name="place">Of whoever would carry it.</param>
     public ItemTile(KitTools kit, ItemChoice item, int place, Action does) : base(kit, does)

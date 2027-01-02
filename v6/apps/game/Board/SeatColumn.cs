@@ -15,13 +15,14 @@ internal sealed partial class SeatColumn : Control
     private const float Edge = 12, Face = 104, ItemHigh = 74;
     private readonly KitTools _kit;
     private readonly Action<int> _items;
+    private readonly ItemHand _hand;
     private SquadSeat? _seat;
 
     /// <param name="items">Opens what they could carry, by their place.</param>
-    public SeatColumn(KitTools kit, Action<int> items) => (_kit, _items, Size, CustomMinimumSize, MouseFilter) = (kit, items, Whole, Whole, MouseFilterEnum.Pass);
+    public SeatColumn(KitTools kit, ItemHand hand, Action<int> items) => (_kit, _hand, _items, Size, CustomMinimumSize, MouseFilter) = (kit, hand, items, Whole, Whole, MouseFilterEnum.Pass);
 
     public SquadSeat? Seat => _seat;
-    /// <summary>Somebody is held over it.</summary>
+    /// <summary>Somebody is held over it, or an item that they could take is held anywhere.</summary>
     public bool IsAsked { get; set { if (field == value) return; field = value; QueueRedraw(); } }
 
     public void Show(SquadSeat seat, Func<Key<Units.Skill>, Line> nameOf)
@@ -30,6 +31,7 @@ internal sealed partial class SeatColumn : Control
         _seat = seat;
         foreach (Node old in GetChildren()) old.QueueFree();
         QueueRedraw();
+        _hand.Binds(this, item: null, from: null, onto: seat.Place);
         AddChild(new Ornament(_kit, "seat-paper") { Size = Whole, Modulate = seat.Who is null ? new(.86f, .84f, .8f) : Colors.White });
         AddChild(new SeatNumber(_kit, seat.Place, 42) { Position = new(-4, -6), ZIndex = 1 });
         if (seat.Who is not { } who)
@@ -44,7 +46,9 @@ internal sealed partial class SeatColumn : Control
         Number("damage-types/" + who.Element, Line.Of("board/damage"), Numbers.Rounded(who.Damage), Edge + 70, who.Match switch { Fight.Match.Weak => true, Fight.Match.Resisted => false, _ => null }, new Topic.OfDamage(who.Element));
         Checks(who, nameOf);
         ItemChoice? carries = seat.Items.FirstOrDefault(item => item.Item == who.Item);
-        AddChild(new ItemBox(_kit, carries, () => _items(seat.Place)) { Position = new(Edge, Whole.Y - ItemHigh - Edge), Size = new(Whole.X - 2 * Edge, ItemHigh) });
+        ItemBox box = new(_kit, carries, () => _items(seat.Place)) { Position = new(Edge, Whole.Y - ItemHigh - Edge), Size = new(Whole.X - 2 * Edge, ItemHigh) };
+        _hand.Binds(box, who.Item, seat.Place, onto: seat.Place);
+        AddChild(box);
 
         void Number(string icon, Line name, string says, float top, bool? match, Topic? thing)
         {

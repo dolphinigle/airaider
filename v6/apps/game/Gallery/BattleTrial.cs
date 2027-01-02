@@ -9,17 +9,17 @@ using Misfits.Units;
 
 namespace Misfits.Game.Gallery;
 
-/// <summary>A fight of the rules, for the eye: <c>--kit=battle</c>, or in a room of one's choice: <c>--kit=battle@q030-r10</c>. The week of the company "quest" (tools/saves) is ended, and what happened on its quest is shown.</summary>
+/// <summary>A fight of the rules, for the eye: <c>--kit=battle</c>, or in a room of one's choice: <c>--kit=battle@q030-r10</c>, or of another company, and looking like others: <c>--kit=battle@q030-r10@magic@westerner-woman/ranged-unorthodox-2+...</c>. The week of the company "quest" (tools/saves) is ended, and what happened on its quest is shown.</summary>
 internal sealed partial class BattleTrial(BattleStage stage, Timeline time, FightOnStage shown) : Control
 {
-    public static Control Of(KitTools kit, string? room)
+    public static Control Of(KitTools kit, string? room, string company, string? looks)
     {
-        (Reading game, Seq<Fact> facts) = SomeCompany.AfterTheWeek("quest");
+        (Reading game, Seq<Fact> facts) = SomeCompany.AfterTheWeek(company);
         Quest quest = facts.OfType<SquadLeft>().First().Quest;
         FightEnded fight = facts.OfType<FightEnded>().First();
         Figures figures = new(kit.Tables);
         BattleStage stage = new(kit, StagePlace.OnTheWay(room ?? $"{game.Def(quest.Place).Picture}-{quest.Rooms[fight.Room].Where.OfPlace}"),
-            [.. fight.Bout.Squad.Select(one => $"people/{figures.DrawnAs(game.Unit(one.Unit).Look.Name)}")], [.. fight.Bout.Foes.Select(one => $"enemies/{one.Drawn!.Value.Name}")], sharpness: 1);
+            [.. (looks?.Split('+') ?? fight.Bout.Squad.Select(one => figures.DrawnAs(game.Unit(one.Unit).Look.Name))).Select(look => $"people/{look}")], [.. fight.Bout.Foes.Select(one => $"enemies/{one.Drawn!.Value.Name}")], sharpness: 1);
         // What the eye should see, to compare with the film.
         foreach (Blow blow in fight.Record.Blows.Where(blow => blow is not Began)) GD.Print($"{blow}"[..Math.Min(230, $"{blow}".Length)]);
         Timeline time = new();

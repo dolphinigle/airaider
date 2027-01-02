@@ -33,6 +33,7 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
     private readonly SquadPicker _picker;
     private readonly ItemsPanel _items;
     private readonly Hand _hand;
+    private readonly ItemHand _itemHand;
     private readonly List<SeatColumn> _seats = [];
     private SquadStage? _stage;
     private RouteRow? _route;
@@ -50,7 +51,8 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
         _win = new(kit, null, Line.Of("board/win"));
         _hurt = new(kit, "quest-and-route/injury-chance", Line.Of("board/injury"));
         _picker = new(kit, columns: 4);
-        _items = new(kit, playing, () => OpenItems(null)) { Visible = false };
+        _itemHand = new(kit, playing, Ask);
+        _items = new(kit, playing, _itemHand, () => OpenItems(null)) { Visible = false };
         _hand = new(kit, new SquadMoves(this, _picker, playing));
         _tabs.AddThemeConstantOverride("separation", TabGap);
     }
@@ -107,6 +109,13 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
         foreach (SeatColumn seat in _seats) seat.IsAsked = seat == over;
     }
 
+    /// <summary>A battle item is held: whoever could take it glows.</summary>
+    private void Ask(Func<int, bool>? takes)
+    {
+        foreach (SeatColumn seat in _seats) seat.IsAsked = seat.Seat is { } of && takes?.Invoke(of.Place) == true;
+        _items.Ask(takes);
+    }
+
     protected override void Lay(SquadSheet? before)
     {
         if (before?.Notice.Id != View.Notice.Id)
@@ -121,7 +130,7 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
         }
         while (_seats.Count < View.Seats.Count)
         {
-            SeatColumn seat = new(_kit, place => OpenItems(place));
+            SeatColumn seat = new(_kit, _itemHand, place => OpenItems(place));
             _seats.Add(seat);
             _middle.AddChild(seat);
         }

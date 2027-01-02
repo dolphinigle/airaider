@@ -37,6 +37,7 @@ internal sealed partial class KitTrial
         GD.Print($"the best squad was found after {clock.Elapsed.TotalSeconds:0.0} s");
         await Click(Middle(Within<WordButton>()[0]));
         Must(game.Reading!.IsSquadReady(), "Auto-Pick fills the squad", Plan().Squad.Count);
+        await AnItemInHand(page);
         // Clear, Auto-Pick, Send.
         await Click(Middle(Within<WordButton>()[2]));
         Must(Within<BoardPage>().Count == 1, "Send goes back to the board");
@@ -52,6 +53,26 @@ internal sealed partial class KitTrial
         await Settle();
 
         Plan Plan() => game.Reading!.PlanNow();
+
+        // From the list onto the foremost, and from them to the next.
+        async Task AnItemInHand(QuestsPage page)
+        {
+            await Click(Middle(Within<ItemBox>()[0]));
+            ItemTile tile = Within<ItemTile>().First(one => one.Item is { IsForAll: true, CarriedBy: null } && (one.Item.Does is not null || one.Item.Buys is not null));
+            SeatColumn[] seats = [.. Within<SeatColumn>().Where(seat => seat.Seat?.Who is not null).OrderBy(seat => seat.Seat!.Place)];
+            await Drag(Middle(tile), Middle(seats[0]));
+            Must(seats[0].IsAsked && seats[1].IsAsked, "whoever could take an item glows while it is held");
+            await Hold(Middle(seats[0]), false);
+            await Settle();
+            Must(Plan().Squad[0].Item == tile.Item.Item && !seats[1].IsAsked, "an item dragged onto somebody is theirs", Plan().Squad[0].Item);
+            Key<Misfits.Items.BattleItem>? others = Plan().Squad[1].Item;
+            await Drag(Middle(seats[0].GetChildren().OfType<ItemBox>().Last()), Middle(seats[1]));
+            await Hold(Middle(seats[1]), false);
+            await Settle();
+            Must(Plan().Squad[1].Item == tile.Item.Item && Plan().Squad[0].Item == others, "dragged on to another, they swap", Plan().Squad[1].Item);
+            await Key(Godot.Key.Escape);
+        }
+
         List<T> Within<T>() where T : Control => [.. page.FindChildren("*", owned: false).OfType<T>().Where(one => one.IsVisibleInTree() && !one.IsQueuedForDeletion())];
     }
 }

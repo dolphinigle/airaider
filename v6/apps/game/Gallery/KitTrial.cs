@@ -160,7 +160,7 @@ internal sealed partial class KitTrial(Node on, KitTools kit, OpenThings open)
         await Point(from);
         await Settle();
         await Hold(from, true);
-        for (int step = 1; step <= 8; step++) await Point(from.Lerp(to, step / 8f));
+        for (int step = 1; step <= 8; step++) await Pull(from.Lerp(to, step / 8f), (to - from) / 8);
         await Settle(20);
     }
 
@@ -357,6 +357,8 @@ internal sealed partial class KitTrial(Node on, KitTools kit, OpenThings open)
         for (Stopwatch clock = Stopwatch.StartNew(); !isSo() && clock.Elapsed.TotalSeconds < Longest;) await Settle(1);
     }
 
+    // The engine begins to drag a thing only when the button is down and the mouse has come some way.
+    private async Task Pull(Vector2 at, Vector2 by) => await Push(new InputEventMouseMotion { Position = at, GlobalPosition = at, Relative = by, ButtonMask = MouseButtonMask.Left });
     private async Task Point(Vector2 at) => await Push(new InputEventMouseMotion { Position = at, GlobalPosition = at });
 
     private async Task Click(Vector2 at)
