@@ -1,0 +1,7 @@
+"""cut_plate.py id ...: a title's plate off its flat green or magenta (raw pictures: E-0791 raw/pics/plate-<id>.png) into airaider-data/quest-plates, 1500 wide; prints its size."""
+import os, sys, glob; from PIL import Image
+here = os.getcwd(); root = '/mnt/work/airaider/4/experiments/'
+exec(open(glob.glob(root + 'E-0685*/cut_board.py')[0]).read().split("\nQ = 'quest-board-piece/'")[0])
+raw = glob.glob(root + 'E-0791*')[0]; os.chdir(raw)
+for k in sys.argv[1:]:
+    im = cut('plate-' + k); im.thumbnail((1500, 1500), Image.LANCZOS); im.save(f'{D}quest-plates/plate-{k}.webp', quality=95, exact=True, alpha_quality=100); print(k, im.size)
