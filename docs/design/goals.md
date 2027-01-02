@@ -14,7 +14,7 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 - **Unlocked is not appearing** (3017). Unlocked: it stands in the menu. A path is unlocked once its building can be built (`OPENS`, by Prestige) and the path before it is done (4435). Appears: the game opens the card by itself, once, unless the path is completed.
 - **"The first quest" is active when a game starts; up to five goals are active** at the top right with their steps (3014). A card that appears becomes active if there is room; the player can put any goal there or take it away. **A card comes at its moment** (4435, 4437); where several are due, they open one after the other in the same week (4748).
 - **Every step counts at any time, also before its path opens, and stays done in every later company** (2987). The deeds are tallied from week 1 and kept outside the saves.
-- **Every path pays the same** (2998): 3 points for making your own character, once. A company starts with 40, so any 20 paths reach the target of 100, and all 66 reach 238.
+- **Every path pays the same** (2998): 3 points for making your own character, once. A company starts with 40, so any 20 paths reach the target of 100, and all 67 reach 241.
 - **Hard** is only a mark. Some paths are done in any order, others in the order written (3001).
 - **The paths never lock the game:** everything can be built and done without them.
 - **A menu of its own, "Goals"** (3077): the open goals as cards, scrolling, and the player's list of up to five at the side; a finished goal is gone from it (3074).
@@ -210,6 +210,12 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 - Serve any need of your mercs. *Build the Mess Hall, Taproom or Wash House.*
 - Serve three needs of your mercs
 - Get a merc to level 4
+
+**Goods for your needs**: after Introduction to Morale; any order. Appears: when “Introduction to Morale” is done.
+"Serving needs uses up goods every week. You can produce these goods in your own buildings."
+- Produce 10 wood. *The Work Yard makes wood.*
+- Produce 10 vegetables. *The Farm grows vegetables, but not in winter.*
+- Produce 10 water. *Unlock water in the Work Yard, then paint a tile with it.*
 
 **The first winter**: unlocked when your first autumn begins; in order. Appears: when your first autumn begins.
 "Winter comes after autumn and lasts four weeks. The Farm grows no food then, and the Market is closed. Food does not spoil, so fill your stores in autumn."

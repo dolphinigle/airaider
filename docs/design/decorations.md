@@ -138,11 +138,11 @@ Read this before thinking up a decoration, then show the designer the concept, o
 4. `draw.sh`, then `finish.py cut`, `look`, `points`, for a wheel, a pendulum or the like `layers.py` (the part is drawn alone, seen exactly from the front), then `export.py`, which writes the game's files, and E-0744 `export.py deco` for `effects.json`. Never edit those by hand.
 5. What it should be: the part above.
 
-## All 169
+## All 172
 
 Written by E-0740 `doctable.py` from `decorations.json`; change it there. The names and the sentences are *Claude’s*, on the accepted list.
 
-### Goals: everyday things (62)
+### Goals: everyday things (65)
 
 | Won by | Decoration | What it is | Copies | Where |
 |---|---|---|---|---|
@@ -204,6 +204,9 @@ Written by E-0740 `doctable.py` from `decorations.json`; change it there. The na
 | Old friends | Mailbox | A red wooden mailbox with a small round roof on a tall carved post, a brass flag at its side, letters sticking out of it. | unlimited | room, wall |
 | A real fighter | Lion Shield | A tall shield painted with a golden lion, on a wooden stand between two small torches. | unlimited | room, wall |
 | Battle items | Fire Arrows | A tall iron stand of long arrows, points up, small flames burning on their tips. | unlimited | room, wall |
+| Morale workers | Dinner Gong | A big brass dinner gong hanging in a carved wooden frame, its padded mallet beside it. | unlimited | room, wall |
+| Avatar Romance | Love Chair | A cushioned love chair for two, its high back carved in the shape of a heart. | unlimited | room |
+| A Family of Your Own | Rocking Horse | A big painted rocking horse with a red saddle and little golden bells. | unlimited | room |
 | More production | Spinning Wheel | A wooden spinning wheel with a basket of colored wool beside it. | one | room |
 | Production Tiles | Flower Ladder | A wooden ladder stand with a pot on every step, a different flower blooming in each. | unlimited | room, wall |
 | More recruits | Mug Tree | A tall wooden post with painted mugs hanging from its pegs, all different, a candle burning on top. | unlimited | room, wall |

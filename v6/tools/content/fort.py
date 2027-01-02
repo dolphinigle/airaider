@@ -248,7 +248,7 @@ def decorations():
              'heard': f"ambience/{key(heard[name]['heard'])}" if heard[name]['heard'] else None} for name, one in of_assets.items()]
     if any('room' not in one['places'] for one in of_assets.values()):
         stop('one of them stands in no room')
-    write_rows('fort/decorations.json', rows, expect=169)
+    write_rows('fort/decorations.json', rows, expect=172)
     write_words('fort/decorations.json', {name: {'name': one['name'], 'text': one['text']} for name, one in of_assets.items()})
 
 
